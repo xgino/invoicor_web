@@ -2,6 +2,7 @@ import { createHash } from "node:crypto";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { getComparisons, getGuides, getIndustries, getTemplates } from "@/lib/content";
+import { getCountries, getLocalPages } from "@/lib/content-countries";
 import {
   contentPath,
   getLocalIndustries,
@@ -66,6 +67,10 @@ export function pageSources(root = process.cwd()): Record<string, unknown> {
   // Guides (task S7) and the document generator pages (G2–G5): their own text, not the route file.
   for (const g of getGuides()) sources[`/guides/${g.slug}`] = g;
   if (getGuides().length) sources["/guides"] = getGuides().map(card);
+  // Country pages (task S3): the English ones with their hub, and the local pages.
+  for (const c of getCountries()) sources[`/${c.slug}`] = c;
+  if (getCountries().length) sources["/countries"] = getCountries().map(card);
+  for (const l of LOCALES) for (const p of getLocalPages(l)) sources[`/${l}/${p.slug}`] = p;
   sources["/free-receipt-generator"] = DOC_PAGES.receipt;
   sources["/free-estimate-generator"] = DOC_PAGES.estimate;
   sources["/free-proforma-invoice-generator"] = DOC_PAGES.proforma;

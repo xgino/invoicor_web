@@ -1,7 +1,9 @@
+import { CountryView } from "@/components/sections/content/CountryView";
 import { HubPage } from "@/components/sections/content/hub";
 import { IndustryView } from "@/components/sections/content/IndustryView";
 import { TemplateView, firstSentence } from "@/components/sections/content/TemplateView";
 import { text } from "@/lib/content";
+import { getLocalPage, getLocalPages } from "@/lib/content-countries";
 import { pageUpdated } from "@/lib/page-dates";
 import {
   contentPath,
@@ -29,7 +31,9 @@ export type ContentRoute =
   | { kind: "templateHub" }
   | { kind: "template"; slug: string }
   | { kind: "industryHub" }
-  | { kind: "industry"; slug: string };
+  | { kind: "industry"; slug: string }
+  /** A local page (task S3): a country's rules or a local topic, at /{locale}/{slug}. */
+  | { kind: "local"; slug: string };
 
 const segmentsOf = (path: string) => path.split("/").filter(Boolean).slice(1);
 
@@ -52,6 +56,8 @@ export function contentRoutes(l: Locale): Array<{ route: ContentRoute; segments:
         segments: segmentsOf(contentPath("industries", l, i.slug)),
       });
   }
+  for (const p of getLocalPages(l))
+    out.push({ route: { kind: "local", slug: p.slug }, segments: [p.slug] });
   return out;
 }
 
@@ -97,6 +103,10 @@ export function contentMeta(l: Locale, route: ContentRoute) {
         languages: contentVersions("industries", d.translation_of),
         image: ogImagePath("industries", d.translation_of),
       };
+    }
+    case "local": {
+      const d = getLocalPage(l, route.slug)!;
+      return { title: d.title, description: d.meta_description, path: `/${l}/${d.slug}` };
     }
   }
 }
@@ -221,6 +231,11 @@ export function ContentRoutePage({ locale: l, route }: { locale: Locale; route: 
         }}
       />
     );
+  }
+
+  if (route.kind === "local") {
+    const d = getLocalPage(l, route.slug)!;
+    return <CountryView d={d} locale={l} updated={pageUpdated(`/${l}/${d.slug}`)} />;
   }
 
   const d = getLocalIndustry(l, route.slug)!;

@@ -121,6 +121,10 @@ export function Generator({
       for (const key of ["item", "qty", "price", "tax", "from", "currency"]) params.delete(key);
       const rest = params.toString();
       window.history.replaceState(null, "", window.location.pathname + (rest ? `?${rest}` : ""));
+    } else if (params.has("tax")) {
+      // A country page's preset (?currency=GBP&tax=20, task S3): the country's standard rate.
+      const tax = Number(params.get("tax"));
+      if (Number.isFinite(tax) && tax >= 0 && tax <= 100) next.tax_rate = String(tax);
     }
     const slug = params.get("example");
     const example = slug ? examples[slug] : undefined;

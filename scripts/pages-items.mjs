@@ -43,9 +43,9 @@ export const TASKS = [
   },
   {
     id: "S3",
-    done: false,
+    done: true,
     title: "Country page type (roadmap chunk 43)",
-    text: "The page code for country pages (CT) and the local pages (LO): the generator preset per country plus the rules section. The CT and LO groups wait for this (`needs`).",
+    text: "Done 2026-11-28 (R48): lib/content-countries.ts (one format for both: a short answer, the generator preset, the checklist, sections, a sample, FAQ and dated official sources), CountryView in any language, English pages in content/countries.json at the root (one small route file each, plus the /countries hub with the first one), local pages in content/{locale}/local.json through the language route, a countries sitemap, and the generator now opens with ?currency=&tax= alone. The CT and LO groups can be written.",
   },
   {
     id: "S4",

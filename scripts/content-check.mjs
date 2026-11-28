@@ -20,7 +20,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const RULES = {
   titleMax: 60,
   descriptionMax: 155,
-  minWords: { templates: 500, industries: 500, comparisons: 500, guides: 900 },
+  minWords: { templates: 500, industries: 500, comparisons: 500, guides: 900, countries: 600 },
 };
 
 const COLLECTIONS = [
@@ -28,6 +28,8 @@ const COLLECTIONS = [
   { name: "industries", path: "/industries", relatedKey: "related" },
   { name: "comparisons", path: "/compare", relatedKey: "related_comparisons" },
   { name: "guides", path: "/guides", relatedKey: "related" },
+  // English country pages live at the root (/invoice-generator-uk, task S3).
+  { name: "countries", path: "", relatedKey: "related" },
 ];
 
 const errors = [];

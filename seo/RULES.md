@@ -335,7 +335,9 @@ section here first (the site test checks the heading: `{letter} · {title}`).
 ### CT · Country pages (English)
 
 - **URL:** `/invoice-generator-{country}`, cross-border pages at `/{topic}` · **Key:** "{country}
-  VAT / GST / tax invoice (requirements)" · **Written in:** a new page type (task S3)
+  VAT / GST / tax invoice (requirements)" · **Written in:** `content/countries.json` (`countrySchema`, `lib/content-countries.ts`) plus
+  one small route file per page, since the site root is shared with the language routes (task S3;
+  `tests/unit/countries.test.ts` checks the pairs and shows the file)
 - **Intent:** what must be on an invoice in that country, then make one.
 - **Sections:** H1 + subtitle → the free generator preset for the country (currency, VAT/GST rate,
   the fields the rules require) → what must be on the invoice (a checklist, each rule with its
@@ -354,7 +356,8 @@ section here first (the site test checks the heading: `{letter} · {title}`).
 ### LO · Local pages (in the country's own language)
 
 - **URL:** `/{lang}/{local slug}` · **Key:** the country's own search words ("pflichtangaben
-  rechnung", "factuureisen") · **Written in:** page code under the language routes (task S3)
+  rechnung", "factuureisen") · **Written in:** `content/{locale}/local.json` (`countrySchema`, with its
+  headings in the language as `labels`), served by the language route (task S3)
 - **Types:** local country rules (as CT, in the language), local topics with no English parent
   (`local topic`: the German Kleinbetragsrechnung, the Swedish ROT/RUT deduction, reminder fees,
   payment references), and comparisons with that country's own rivals (`compare (local)`, as C).

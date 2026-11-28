@@ -1,5 +1,6 @@
 import { absoluteUrl } from "@/lib/config";
 import { getComparisons, getGuides, getIndustries, getTemplates } from "@/lib/content";
+import { getCountries, getLocalPages } from "@/lib/content-countries";
 import { pageUpdated } from "@/lib/page-dates";
 import {
   contentPath,
@@ -25,6 +26,7 @@ export const SITEMAP_TYPES = [
   "compare",
   "tools",
   "guides",
+  "countries",
 ] as const;
 export type SitemapType = (typeof SITEMAP_TYPES)[number];
 
@@ -116,6 +118,13 @@ export function sitemapEntries(): Record<SitemapType, SitemapEntry[]> {
     guides: getGuides().length
       ? [entry("/guides"), ...getGuides().map((g) => entry(`/guides/${g.slug}`))]
       : [],
+    // Task S3: the English country pages (with their hub) and the local pages in every language.
+    countries: [
+      ...(getCountries().length
+        ? [entry("/countries"), ...getCountries().map((c) => entry(`/${c.slug}`))]
+        : []),
+      ...PREFIXED_LOCALES.flatMap((l) => getLocalPages(l).map((p) => entry(`/${l}/${p.slug}`))),
+    ],
   };
 }
 
