@@ -5534,5 +5534,530 @@
       }
     ],
     "canonical": "https://invoicor.com/industries/bookkeepers"
+  },
+  {
+    "slug": "self-employed",
+    "industry": "Self-Employed & Sole Traders",
+    "icon": "Briefcase",
+    "color": "blue",
+    "title": "Invoice App for the Self-Employed | Invoicor",
+    "meta_description": "Invoice app for the self-employed and sole traders: professional invoices from your iPhone, the no-VAT note, clean numbering and 38 currencies.",
+    "badge_text": "Self-Employed Invoicing",
+    "h1": "The invoice app for the self-employed. Look like a business, invoice like one.",
+    "subtitle": "Whatever you do for a living, once you work for yourself you send invoices. Invoicor makes a proper invoice on your iPhone in a couple of minutes: your logo, your numbering, the right tax line and a PDF the client can pay from.",
+    "industry_stats": [
+      {
+        "label": "Who",
+        "value": "Sole traders, sole proprietors, one-person businesses"
+      },
+      {
+        "label": "Common need",
+        "value": "A proper invoice without accounting software"
+      },
+      {
+        "label": "Invoices",
+        "value": "From a few a month to several a week"
+      }
+    ],
+    "industry_mistakes_title": "Invoicing mistakes the self-employed make",
+    "industry_mistake_1_title": "Invoices that look homemade.",
+    "industry_mistake_1_text": "A Word file with a different layout each time makes a client's accounts team hesitate. One consistent template with your logo and details gets paid like a supplier's invoice.",
+    "industry_mistake_2_title": "Numbering by memory.",
+    "industry_mistake_2_text": "Skipped or repeated invoice numbers are the first thing a tax office questions. Let the numbers run in order and never reuse one.",
+    "industry_mistake_3_title": "The wrong tax line.",
+    "industry_mistake_3_text": "Charging VAT or GST when you're not registered, or forgetting the note that says why you don't, confuses clients and can cause trouble later. Get your status right once and keep it on every invoice.",
+    "feature_1_title": "One template, your logo, every time",
+    "feature_1_text": "Pick a template, add your logo and business details once, and every invoice looks the same. 21 templates are free.",
+    "feature_2_title": "The right tax line, saved",
+    "feature_2_text": "Set your tax rate once (or 0% with a note like 'not VAT registered'). Invoicor applies one rate per invoice and always prints the tax line, so your status is clear.",
+    "feature_3_title": "Clients and items saved",
+    "feature_3_text": "Save your clients and the services you sell. A repeat invoice is a duplicate with a new date, and the numbering carries on by itself.",
+    "expert_tip_title": "Pro tip: put your payment details on every invoice",
+    "expert_tip_text": "Add your bank details and, if you use one, your own PayPal or Stripe link to the invoice. Clients pay sooner when they don't have to ask how.",
+    "real_scenario_title": "Invoicing the job before you leave",
+    "real_scenario_text": "You finish a job at a client's office at 4 pm. In the car park you open Invoicor, pick the client, add two saved items and the extra hour, check the total and share the PDF by email. The invoice arrives while the client still remembers the work.",
+    "common_line_items": [
+      {
+        "name": "Service or project fee",
+        "desc": "The agreed price for the job.",
+        "type": "Fixed"
+      },
+      {
+        "name": "Hours",
+        "desc": "Time worked at your hourly rate.",
+        "type": "Hourly"
+      },
+      {
+        "name": "Materials or goods",
+        "desc": "Anything you supplied and pass on.",
+        "type": "Goods"
+      },
+      {
+        "name": "Travel",
+        "desc": "Mileage or a travel fee, if agreed.",
+        "type": "Expense"
+      },
+      {
+        "name": "Expenses",
+        "desc": "Costs paid on the client's behalf.",
+        "type": "Reimbursable"
+      }
+    ],
+    "industry_glossary_title": "Self-employed invoicing terms explained",
+    "industry_glossary": [
+      {
+        "term": "Sole trader",
+        "definition": "A person running a business on their own account (UK, Ireland, Australia); a sole proprietor in the US."
+      },
+      {
+        "term": "Invoice number",
+        "definition": "A unique, sequential number for each invoice."
+      },
+      {
+        "term": "VAT threshold",
+        "definition": "The turnover above which you must register for VAT; below it you don't charge VAT."
+      },
+      {
+        "term": "Payment terms",
+        "definition": "When the invoice must be paid, such as 14 days after the invoice date."
+      },
+      {
+        "term": "UTR",
+        "definition": "Unique Taxpayer Reference, the UK tax number for self-employed people."
+      }
+    ],
+    "tax_or_compliance_title": "Tax on invoices when you're self-employed",
+    "tax_or_compliance_text": "What your invoice must show depends on where you work and whether you're registered for VAT, GST or sales tax. Below the registration threshold you usually charge none, and many countries expect a short note saying so. Above it, the tax and your registration number go on the invoice. Invoicor makes the invoice; it doesn't do your bookkeeping or tax return, so keep an accountant or accounting software for those and check your country's rules.",
+    "faqs": [
+      {
+        "question": "Do I need a business to send invoices?",
+        "answer": "No. In most countries a self-employed person invoices under their own name. Add your business name if you have one, your contact details and any tax number you're required to show."
+      },
+      {
+        "question": "What if I'm not registered for VAT or GST?",
+        "answer": "Set the tax rate to 0% and add a note such as 'Not VAT registered'. The PDF always prints the tax line at 0%, so the client sees no tax was charged."
+      },
+      {
+        "question": "Can I invoice clients in other countries?",
+        "answer": "Yes. Each invoice can be in one of 38 currencies and 11 invoice languages. Invoicor doesn't convert exchange rates, so agree the currency with the client first."
+      },
+      {
+        "question": "Does Invoicor do my bookkeeping or tax return?",
+        "answer": "No. It makes and keeps your invoices, with each one's status (sent, paid, overdue). Use an accountant or accounting software for your books and tax return."
+      },
+      {
+        "question": "How do clients pay me?",
+        "answer": "By bank transfer to the details on your invoice, or through your own payment link (PayPal, Stripe or similar) that you add to the PDF. Clients pay you directly; Invoicor takes nothing."
+      }
+    ],
+    "related": [
+      {
+        "name": "Freelancers",
+        "slug": "freelancers"
+      },
+      {
+        "name": "Tradespeople",
+        "slug": "tradespeople"
+      }
+    ],
+    "templates": [
+      "freelance-invoice",
+      "no-vat-invoice"
+    ],
+    "canonical": "https://invoicor.com/industries/self-employed"
+  },
+  {
+    "slug": "freelancers",
+    "industry": "Freelancers",
+    "icon": "Laptop",
+    "color": "purple",
+    "title": "Invoice App for Freelancers | Invoicor",
+    "meta_description": "Invoice app for freelancers: project, hourly and retainer invoices in 38 currencies and 11 languages, sent as a PDF from your iPhone. Try it free.",
+    "badge_text": "Freelance Invoicing",
+    "h1": "The invoice app for freelancers. Bill any client, anywhere, from your phone.",
+    "subtitle": "Designers, writers, developers, translators, consultants: every freelancer ends up chasing the same thing, an invoice that's right the first time and paid on time. Invoicor makes it on your iPhone, in your client's currency and language.",
+    "industry_stats": [
+      {
+        "label": "Common models",
+        "value": "Per project, hourly, day rate, retainer"
+      },
+      {
+        "label": "Clients",
+        "value": "Often in other countries and currencies"
+      },
+      {
+        "label": "Biggest delay",
+        "value": "Missing details the client's accounts team needs"
+      }
+    ],
+    "industry_mistakes_title": "Invoicing mistakes freelancers make",
+    "industry_mistake_1_title": "Missing the client's purchase order or reference.",
+    "industry_mistake_1_text": "Bigger clients pay through an accounts team that matches invoices to a PO or project code. Without it, your invoice waits in a queue. Ask for it when you start.",
+    "industry_mistake_2_title": "Invoicing in the wrong currency.",
+    "industry_mistake_2_text": "A client paying in a currency they don't use pays late or loses money on conversion. Agree the currency up front and invoice in it.",
+    "industry_mistake_3_title": "Vague line items.",
+    "industry_mistake_3_text": "'Design work: $2,400' invites questions. 'Logo concepts, 3 rounds of revisions, brand guide (12 pages)' gets approved.",
+    "feature_1_title": "Any client's currency and language",
+    "feature_1_text": "Invoice a client in London in GBP and one in Paris in EUR with French labels: 38 currencies, 11 invoice languages.",
+    "feature_2_title": "Project, hourly and retainer lines",
+    "feature_2_text": "Save your rates and packages as items. A project invoice, an hourly one or a monthly retainer takes the same two minutes.",
+    "feature_3_title": "Know what's paid",
+    "feature_3_text": "Every invoice has a status: draft, sent, paid, overdue or cancelled. At a glance you see who still owes you, and you re-send the PDF to the ones who do.",
+    "expert_tip_title": "Pro tip: send the invoice with the delivery",
+    "expert_tip_text": "Attach the invoice to the email that delivers the final files, or send it the same day. Clients approve invoices fastest while the work is fresh and they're happy with it.",
+    "real_scenario_title": "Month-end with three clients in three countries",
+    "real_scenario_text": "On the last day of the month you invoice a retainer client in the UK in pounds, an hourly project for a US agency in dollars and a German startup in euros with German labels. In Invoicor you duplicate last month's retainer, add the new hours to the agency's invoice and create the third from saved items. Three PDFs, sent before lunch.",
+    "common_line_items": [
+      {
+        "name": "Project fee",
+        "desc": "The agreed price for a defined project.",
+        "type": "Fixed"
+      },
+      {
+        "name": "Hours",
+        "desc": "Time worked at your hourly rate.",
+        "type": "Hourly"
+      },
+      {
+        "name": "Day rate",
+        "desc": "Full days worked on site or remote.",
+        "type": "Daily"
+      },
+      {
+        "name": "Monthly retainer",
+        "desc": "An agreed amount of work each month.",
+        "type": "Retainer"
+      },
+      {
+        "name": "Expenses",
+        "desc": "Stock images, software or travel paid for the client.",
+        "type": "Reimbursable"
+      }
+    ],
+    "industry_glossary_title": "Freelance invoicing terms explained",
+    "industry_glossary": [
+      {
+        "term": "Purchase order (PO)",
+        "definition": "The client's reference for approving your work; put it on the invoice."
+      },
+      {
+        "term": "Retainer",
+        "definition": "A fixed monthly fee for an agreed amount of work or availability."
+      },
+      {
+        "term": "Reverse charge",
+        "definition": "In the EU, a business client accounts for VAT on services you sell across borders, so you charge none and note why."
+      },
+      {
+        "term": "Net 30",
+        "definition": "Payment due 30 days after the invoice date."
+      },
+      {
+        "term": "Kill fee",
+        "definition": "A fee paid when a client cancels a project partway through."
+      }
+    ],
+    "tax_or_compliance_title": "Tax when your clients are abroad",
+    "tax_or_compliance_text": "Working for clients in other countries can change how VAT or sales tax applies. Within the EU, services to business clients in another member state usually fall under the reverse charge: you charge no VAT and add both VAT numbers and a note. Rules depend on where you and your client are, so check with an accountant. Invoicor applies one tax rate per invoice and lets you add the note and both tax numbers.",
+    "faqs": [
+      {
+        "question": "What should a freelance invoice include?",
+        "answer": "Your name or business, contact details and any tax number you're required to show, the client and their PO or reference, an invoice number and date, the work with quantities and rates, tax or the reason for none, the total, the due date and how to pay."
+      },
+      {
+        "question": "Can I invoice clients in different currencies?",
+        "answer": "Yes. Each invoice can use one of 38 currencies and 11 languages. Invoicor doesn't convert exchange rates, so agree the currency with the client."
+      },
+      {
+        "question": "Does Invoicor track my time?",
+        "answer": "No, it has no timer. Keep your time tracker and enter the hours on the invoice."
+      },
+      {
+        "question": "How do I follow up on a late invoice?",
+        "answer": "Check the invoice's status, then re-send the PDF with a short, friendly email. Invoicor doesn't send reminders by itself, so put the due date in your calendar."
+      },
+      {
+        "question": "Can I run two freelance businesses from one account?",
+        "answer": "Yes, on Pro: up to 3 business profiles, each with its own details and logo."
+      }
+    ],
+    "related": [
+      {
+        "name": "Freelance Designers",
+        "slug": "freelance-designers"
+      },
+      {
+        "name": "Web Developers",
+        "slug": "web-developers"
+      }
+    ],
+    "templates": [
+      "freelance-invoice",
+      "hourly-invoice",
+      "retainer-invoice"
+    ],
+    "canonical": "https://invoicor.com/industries/freelancers"
+  },
+  {
+    "slug": "tradespeople",
+    "industry": "Tradespeople",
+    "icon": "Wrench",
+    "color": "orange",
+    "title": "Invoice App for Tradespeople | Invoicor",
+    "meta_description": "Invoice app for tradespeople: labour and materials, CIS and GST notes and a PDF sent from site before you leave. Plumbers, sparkies, chippies.",
+    "badge_text": "Trades Invoicing",
+    "h1": "The invoice app for tradespeople. Invoice on site, before you pack the van.",
+    "subtitle": "Plumbers, electricians, joiners, builders and decorators: the job's done, the customer is standing there. Invoicor makes the invoice on your iPhone with labour and materials on separate lines and sends the PDF before you drive off.",
+    "industry_stats": [
+      {
+        "label": "Where",
+        "value": "UK, Ireland, Australia, New Zealand and beyond"
+      },
+      {
+        "label": "Common split",
+        "value": "Labour and materials on separate lines"
+      },
+      {
+        "label": "Best time to invoice",
+        "value": "On site, the day the job is done"
+      }
+    ],
+    "industry_mistakes_title": "Invoicing mistakes tradespeople make",
+    "industry_mistake_1_title": "Invoicing at the weekend.",
+    "industry_mistake_1_text": "A week's jobs invoiced on Sunday night means a week's delay in getting paid and details already forgotten. Invoice each job before you leave the site.",
+    "industry_mistake_2_title": "Labour and materials in one lump.",
+    "industry_mistake_2_text": "Customers question a single total, and when you work for a contractor under a scheme like the UK's CIS, the deduction is worked out on labour only. Keep them on separate lines.",
+    "industry_mistake_3_title": "No job address.",
+    "industry_mistake_3_text": "Landlords and letting agents pay for several properties. Without the job address on the invoice, they can't match it.",
+    "feature_1_title": "Labour and materials, saved",
+    "feature_1_text": "Save your hourly or day rate and the materials you use most. An invoice is a few taps: labour, parts, done.",
+    "feature_2_title": "Send from site",
+    "feature_2_text": "Share the PDF by email, text or WhatsApp from your phone while you're still at the door, with your bank details and your own payment link on it.",
+    "feature_3_title": "Repeat customers in one tap",
+    "feature_3_text": "Landlords, agents and regulars are saved as clients. Duplicate last month's invoice for the same property and change the date and work.",
+    "expert_tip_title": "Pro tip: the job address and a one-line description",
+    "expert_tip_text": "Put the job address and a short description ('replaced kitchen mixer tap, fixed leak under sink') in the first line or the notes. It answers the landlord's question before they ask it.",
+    "real_scenario_title": "A boiler service and a call-out in one afternoon",
+    "real_scenario_text": "At 2 pm you finish a boiler service for a letting agent's tenant. You invoice the agent from the van: the service, a new seal, the property address in the notes. At 4 pm a homeowner's leaking tap: labour, a cartridge, sent before you leave. Both invoices are out the same day, and the evening is yours.",
+    "common_line_items": [
+      {
+        "name": "Labour",
+        "desc": "Hours or a day rate on site.",
+        "type": "Labour"
+      },
+      {
+        "name": "Call-out fee",
+        "desc": "Attending the job, often with the first half hour.",
+        "type": "Fixed"
+      },
+      {
+        "name": "Materials",
+        "desc": "Parts and materials supplied, at your price.",
+        "type": "Materials"
+      },
+      {
+        "name": "Waste disposal",
+        "desc": "Removing old units or rubble.",
+        "type": "Fixed"
+      },
+      {
+        "name": "Travel or parking",
+        "desc": "Where agreed, at cost.",
+        "type": "Expense"
+      }
+    ],
+    "industry_glossary_title": "Trades invoicing terms explained",
+    "industry_glossary": [
+      {
+        "term": "CIS",
+        "definition": "The UK Construction Industry Scheme: contractors deduct tax from a subcontractor's labour (20% if registered, 30% if not)."
+      },
+      {
+        "term": "Domestic reverse charge",
+        "definition": "UK VAT rule for some building work between VAT-registered businesses: the customer accounts for the VAT."
+      },
+      {
+        "term": "GST",
+        "definition": "Goods and Services Tax in Australia and New Zealand, charged once you're registered."
+      },
+      {
+        "term": "Call-out fee",
+        "definition": "A fixed charge for attending a job."
+      },
+      {
+        "term": "Retention",
+        "definition": "Part of the price held back by the contractor until a defects period ends."
+      }
+    ],
+    "tax_or_compliance_title": "CIS, VAT and GST on trades invoices",
+    "tax_or_compliance_text": "In the UK, when you work as a subcontractor for a contractor under the Construction Industry Scheme, the contractor deducts tax from the labour part of your invoice, so show labour and materials apart. Some building work between VAT-registered businesses falls under the domestic reverse charge. In Australia and New Zealand, GST goes on the invoice once you're registered. Rules change, so check HMRC, the ATO or Inland Revenue, or your accountant. Invoicor applies one tax rate per invoice.",
+    "faqs": [
+      {
+        "question": "What should a tradesperson's invoice include?",
+        "answer": "Your business name and contact details, any tax or registration number you're required to show, the customer and the job address, an invoice number and date, labour and materials on separate lines, tax or the reason for none, the total and how to pay."
+      },
+      {
+        "question": "How do I invoice a contractor under CIS?",
+        "answer": "Address the invoice to the contractor with the site and their reference, and keep labour and materials on separate lines. The contractor works out and deducts the CIS amount from the labour and gives you a statement."
+      },
+      {
+        "question": "Can I send the invoice by WhatsApp?",
+        "answer": "Yes. Invoicor shares the PDF through your iPhone's share sheet: email, Messages, WhatsApp or any other app."
+      },
+      {
+        "question": "Can customers pay by card on the spot?",
+        "answer": "Invoicor isn't a card reader. Add your own payment link (Stripe, PayPal, SumUp or similar) to the invoice and the customer pays from their phone, or use bank transfer."
+      },
+      {
+        "question": "Can I invoice in pounds, euros or Australian dollars?",
+        "answer": "Yes. Each invoice can be in one of 38 currencies and 11 invoice languages."
+      }
+    ],
+    "related": [
+      {
+        "name": "Plumbers & HVAC",
+        "slug": "plumbers-hvac"
+      },
+      {
+        "name": "Electricians",
+        "slug": "electricians"
+      }
+    ],
+    "templates": [
+      "labor-and-materials-invoice",
+      "subcontractor-invoice"
+    ],
+    "canonical": "https://invoicor.com/industries/tradespeople"
+  },
+  {
+    "slug": "home-service-businesses",
+    "industry": "Home Service Businesses",
+    "icon": "Home",
+    "color": "green",
+    "title": "Invoice App for Home Service Businesses | Invoicor",
+    "meta_description": "Invoice app for home service businesses: cleaning, lawn, pest and pool pros invoice at the door from an iPhone, without a field service suite.",
+    "badge_text": "Home Services Invoicing",
+    "h1": "The invoice app for home service businesses. Just the invoicing, done fast.",
+    "subtitle": "Cleaners, lawn crews, pest control, pool techs and handymen: if you don't need scheduling and dispatch software, you still need a good invoice. Invoicor makes it on your iPhone at the customer's door.",
+    "industry_stats": [
+      {
+        "label": "Typical jobs",
+        "value": "Recurring visits and one-off calls"
+      },
+      {
+        "label": "Customers",
+        "value": "Homeowners, landlords and property managers"
+      },
+      {
+        "label": "Best time to invoice",
+        "value": "At the door, when the job is done"
+      }
+    ],
+    "industry_mistakes_title": "Invoicing mistakes home service businesses make",
+    "industry_mistake_1_title": "Paying for software you don't use.",
+    "industry_mistake_1_text": "Field service suites bundle scheduling, dispatch and crews. If you're one person or a small team and mostly need invoices, you pay every month for screens you never open.",
+    "industry_mistake_2_title": "Invoicing regulars from scratch.",
+    "industry_mistake_2_text": "A weekly cleaning or biweekly mowing customer gets nearly the same invoice every time. Typing it again invites mistakes; duplicate the last one.",
+    "industry_mistake_3_title": "Leaving without invoicing.",
+    "industry_mistake_3_text": "The longer an invoice waits, the longer the payment does. Send it before you get back in the truck.",
+    "feature_1_title": "Regular customers in two taps",
+    "feature_1_text": "Customers and services are saved. Duplicate last visit's invoice, change the date, and send.",
+    "feature_2_title": "Invoice at the door",
+    "feature_2_text": "The PDF goes by email or text from your phone, with your own payment link on it, so customers can pay before you've left the street.",
+    "feature_3_title": "See who still owes you",
+    "feature_3_text": "Each invoice has a status (sent, paid, overdue), so a quick look tells you which customers to follow up with.",
+    "expert_tip_title": "Pro tip: one invoice per visit, or one per month",
+    "expert_tip_text": "Homeowners usually like an invoice per visit; property managers often want one a month listing every visit and address. Ask once, write it in the client's notes, and stick to it.",
+    "real_scenario_title": "A Tuesday route with eight stops",
+    "real_scenario_text": "You run a two-person lawn and garden service. After each stop you open Invoicor, duplicate that customer's last invoice, change the date and add any extra work (hedge trimming at stop 4), and text the PDF. By the end of the route all eight are sent, and three are already marked paid.",
+    "common_line_items": [
+      {
+        "name": "Regular visit",
+        "desc": "Weekly or biweekly service at the agreed price.",
+        "type": "Recurring"
+      },
+      {
+        "name": "One-off service",
+        "desc": "A deep clean, a treatment, a clean-up.",
+        "type": "Fixed"
+      },
+      {
+        "name": "Extra work",
+        "desc": "Anything added on the day, agreed with the customer.",
+        "type": "Add-on"
+      },
+      {
+        "name": "Materials or chemicals",
+        "desc": "Supplies used on the job.",
+        "type": "Materials"
+      },
+      {
+        "name": "Trip charge",
+        "desc": "For call-outs outside your route or area.",
+        "type": "Fee"
+      }
+    ],
+    "industry_glossary_title": "Home service invoicing terms explained",
+    "industry_glossary": [
+      {
+        "term": "Recurring service",
+        "definition": "A visit repeated on a fixed schedule, such as weekly cleaning."
+      },
+      {
+        "term": "Trip charge",
+        "definition": "A fee for travelling to a job, often outside your usual area."
+      },
+      {
+        "term": "Due on receipt",
+        "definition": "Payment expected when the invoice arrives."
+      },
+      {
+        "term": "Field service software",
+        "definition": "Tools for scheduling, dispatch and crews, usually with invoicing included."
+      },
+      {
+        "term": "Property manager",
+        "definition": "A company managing homes for owners, often paying for several addresses."
+      }
+    ],
+    "tax_or_compliance_title": "Sales tax on home services",
+    "tax_or_compliance_text": "Whether cleaning, lawn care, pest control or pool service is taxed depends on the state, and sometimes on the service. Some states tax most services, others almost none, and materials can be treated differently from labor. Invoicor applies one tax rate per invoice, so check your state's rule for each service you sell.",
+    "faqs": [
+      {
+        "question": "Do I need field service software or just an invoice app?",
+        "answer": "If you need scheduling, dispatch, crews and online booking, a field service suite like Jobber or Housecall Pro does that. If you mainly need to send good invoices fast, an invoice app is simpler and cheaper."
+      },
+      {
+        "question": "Can Invoicor send invoices automatically every week?",
+        "answer": "No. It has no recurring or scheduled invoices. Duplicating the last invoice and changing the date takes a few seconds, and you send it when the visit is done."
+      },
+      {
+        "question": "How do customers pay?",
+        "answer": "By the payment link you add (Stripe, PayPal, Square or similar), bank transfer, check or cash. Invoicor isn't a payment processor; customers pay you directly."
+      },
+      {
+        "question": "Can I invoice a property manager monthly?",
+        "answer": "Yes. Make one invoice listing each visit with its date and address, and send it at month-end."
+      },
+      {
+        "question": "Can I add my logo?",
+        "answer": "Yes. Your logo and business details go on every invoice, on any of the 31 templates (21 free)."
+      }
+    ],
+    "related": [
+      {
+        "name": "Cleaning Services",
+        "slug": "cleaning-services"
+      },
+      {
+        "name": "Landscaping & Lawn Care",
+        "slug": "landscaping-lawn-care"
+      }
+    ],
+    "templates": [
+      "service-invoice",
+      "monthly-invoice"
+    ],
+    "canonical": "https://invoicor.com/industries/home-service-businesses"
   }
 ]

@@ -241,43 +241,43 @@
   },
   "/de/branchen/rechnungsprogramm-berater-coaches": {
     "updated": "2026-11-28",
-    "hash": "28a9e55ef95fb04b"
+    "hash": "27492f1f6d5edc88"
   },
   "/de/branchen/rechnungsprogramm-dj": {
     "updated": "2026-11-28",
-    "hash": "6dfd8025b975caae"
+    "hash": "be91d060cac23d56"
   },
   "/de/branchen/rechnungsprogramm-elektriker": {
     "updated": "2026-11-28",
-    "hash": "6c92331c028cd923"
+    "hash": "c27d7277c75641f7"
   },
   "/de/branchen/rechnungsprogramm-fliesenleger": {
     "updated": "2026-11-28",
-    "hash": "87248c01e55f4e78"
+    "hash": "d8faa2af1ec81868"
   },
   "/de/branchen/rechnungsprogramm-fotografen": {
     "updated": "2026-11-28",
-    "hash": "5819436135dbaab7"
+    "hash": "1727af0b1891748a"
   },
   "/de/branchen/rechnungsprogramm-garten-landschaftsbau": {
     "updated": "2026-11-28",
-    "hash": "e7c86f53c6dbc893"
+    "hash": "e5fb8e45655140a4"
   },
   "/de/branchen/rechnungsprogramm-maler": {
     "updated": "2026-11-28",
-    "hash": "52c2062ba8cf6595"
+    "hash": "302e9e247a5e4b9a"
   },
   "/de/branchen/rechnungsprogramm-personal-trainer": {
     "updated": "2026-11-28",
-    "hash": "0607f5de22aae390"
+    "hash": "9cfab1515f46ba6a"
   },
   "/de/branchen/rechnungsprogramm-reinigungsfirma": {
     "updated": "2026-11-28",
-    "hash": "1ea55542af3717b4"
+    "hash": "3759fb0a5ab5da0f"
   },
   "/de/branchen/rechnungsprogramm-shk": {
     "updated": "2026-11-28",
-    "hash": "933b8a75da6cf0d7"
+    "hash": "1e88dadd4e6deb03"
   },
   "/de/hilfe": {
     "updated": "2026-11-18",
@@ -660,180 +660,196 @@
     "hash": "0aa3cd501103937d"
   },
   "/industries": {
-    "updated": "2026-11-26",
-    "hash": "b258fd38a452a2a8"
+    "updated": "2026-11-28",
+    "hash": "073049875acc6c91"
   },
   "/industries/appliance-repair": {
-    "updated": "2026-11-26",
-    "hash": "5675667679a2d817"
+    "updated": "2026-11-28",
+    "hash": "ca654a6146660408"
   },
   "/industries/auto-detailing-mechanics": {
-    "updated": "2026-11-18",
-    "hash": "d39b9d365695810e"
+    "updated": "2026-11-28",
+    "hash": "910386cee1f8e928"
   },
   "/industries/bookkeepers": {
-    "updated": "2026-11-26",
-    "hash": "8396edc73d85873e"
+    "updated": "2026-11-28",
+    "hash": "1fa56601f4278701"
   },
   "/industries/carpenters": {
-    "updated": "2026-11-26",
-    "hash": "aa189f9d9208b032"
+    "updated": "2026-11-28",
+    "hash": "d0284f1e0d23feeb"
   },
   "/industries/carpet-cleaners": {
-    "updated": "2026-11-26",
-    "hash": "9b053f49866ab927"
+    "updated": "2026-11-28",
+    "hash": "ed1ba2b8d35b537c"
   },
   "/industries/caterers": {
-    "updated": "2026-11-18",
-    "hash": "32fa262000b53f20"
+    "updated": "2026-11-28",
+    "hash": "433a97a348ed020f"
   },
   "/industries/cleaning-services": {
-    "updated": "2026-11-18",
-    "hash": "6a84762d0fba7061"
+    "updated": "2026-11-28",
+    "hash": "17d1146fe114c7f6"
   },
   "/industries/consultants-coaches": {
-    "updated": "2026-11-18",
-    "hash": "0c375bb448f8846e"
+    "updated": "2026-11-28",
+    "hash": "75c848fde8db5423"
   },
   "/industries/copywriters": {
-    "updated": "2026-11-26",
-    "hash": "d77425625183cd86"
+    "updated": "2026-11-28",
+    "hash": "8d0760764074095c"
   },
   "/industries/djs": {
-    "updated": "2026-11-26",
-    "hash": "c8ca273308409342"
+    "updated": "2026-11-28",
+    "hash": "3f46a6ff0a6a949f"
   },
   "/industries/electricians": {
-    "updated": "2026-11-18",
-    "hash": "2e4aec67b812e4a8"
+    "updated": "2026-11-28",
+    "hash": "a9aac04f79d49e40"
   },
   "/industries/event-planners": {
-    "updated": "2026-11-26",
-    "hash": "9ae227919da3982c"
+    "updated": "2026-11-28",
+    "hash": "7e6b856caf96b1c2"
   },
   "/industries/flooring-installers": {
-    "updated": "2026-11-26",
-    "hash": "02540be200a4c9b9"
+    "updated": "2026-11-28",
+    "hash": "00b662bd696a4277"
   },
   "/industries/florists": {
-    "updated": "2026-11-26",
-    "hash": "b759007194655201"
+    "updated": "2026-11-28",
+    "hash": "044151b302023a5e"
   },
   "/industries/freelance-designers": {
-    "updated": "2026-11-18",
-    "hash": "e64f0bc20c90fc62"
+    "updated": "2026-11-28",
+    "hash": "310aab41b2ac657c"
+  },
+  "/industries/freelancers": {
+    "updated": "2026-11-28",
+    "hash": "a8288b55ccbe6fb5"
   },
   "/industries/general-contractors": {
-    "updated": "2026-11-18",
-    "hash": "f8b2a76c3cb5c683"
+    "updated": "2026-11-28",
+    "hash": "63d0d75fdc859723"
   },
   "/industries/hair-makeup-artists": {
-    "updated": "2026-11-18",
-    "hash": "fe8548f54c8632e6"
+    "updated": "2026-11-28",
+    "hash": "899e537e189eb94d"
+  },
+  "/industries/home-service-businesses": {
+    "updated": "2026-11-28",
+    "hash": "e3c0cc4923b8d391"
   },
   "/industries/interior-designers": {
-    "updated": "2026-11-26",
-    "hash": "42c94334dd1cb574"
+    "updated": "2026-11-28",
+    "hash": "eb6f8f7a86f81378"
   },
   "/industries/junk-removal": {
-    "updated": "2026-11-26",
-    "hash": "08768bea48800a38"
+    "updated": "2026-11-28",
+    "hash": "395f90c052652a53"
   },
   "/industries/landscaping-lawn-care": {
-    "updated": "2026-11-18",
-    "hash": "d22a481d35e13b44"
+    "updated": "2026-11-28",
+    "hash": "b066f49649340acf"
   },
   "/industries/locksmiths": {
-    "updated": "2026-11-26",
-    "hash": "cd390f65d3c6be72"
+    "updated": "2026-11-28",
+    "hash": "2c1d2878b11e321d"
   },
   "/industries/masons": {
-    "updated": "2026-11-26",
-    "hash": "46e7f5c43e610b83"
+    "updated": "2026-11-28",
+    "hash": "3497a916a221f846"
   },
   "/industries/massage-therapists": {
-    "updated": "2026-11-26",
-    "hash": "75e91f2affd5877d"
+    "updated": "2026-11-28",
+    "hash": "94902745cc2eb5d6"
   },
   "/industries/movers": {
-    "updated": "2026-11-18",
-    "hash": "354b6fe17f41b388"
+    "updated": "2026-11-28",
+    "hash": "d291bf2e5305b9c5"
   },
   "/industries/music-teachers": {
-    "updated": "2026-11-26",
-    "hash": "151993a1adb93ca5"
+    "updated": "2026-11-28",
+    "hash": "54a36848f06f2f7a"
   },
   "/industries/painters": {
-    "updated": "2026-11-18",
-    "hash": "cfc2d35abdb77848"
+    "updated": "2026-11-28",
+    "hash": "a94de8178cec35d1"
   },
   "/industries/personal-trainers": {
-    "updated": "2026-11-18",
-    "hash": "e07f590a69b0bfa5"
+    "updated": "2026-11-28",
+    "hash": "7edceb887a123a78"
   },
   "/industries/pest-control": {
-    "updated": "2026-11-18",
-    "hash": "e881131fe7e4a4d5"
+    "updated": "2026-11-28",
+    "hash": "90a0c617f8ee3daf"
   },
   "/industries/pet-care": {
-    "updated": "2026-11-18",
-    "hash": "c79192907ebcd76a"
+    "updated": "2026-11-28",
+    "hash": "3b647830944eeb21"
   },
   "/industries/photographers-videographers": {
-    "updated": "2026-11-18",
-    "hash": "7555cc81dc7c2345"
+    "updated": "2026-11-28",
+    "hash": "bb71a4773a608a60"
   },
   "/industries/plumbers-hvac": {
-    "updated": "2026-11-18",
-    "hash": "6afacebcb569df70"
+    "updated": "2026-11-28",
+    "hash": "bd19cf63b6e94ff1"
   },
   "/industries/pool-service": {
-    "updated": "2026-11-26",
-    "hash": "aed14d2cd137c060"
+    "updated": "2026-11-28",
+    "hash": "aaa9d73ec40a9500"
   },
   "/industries/pressure-washing": {
-    "updated": "2026-11-26",
-    "hash": "3f35de4af71647ef"
+    "updated": "2026-11-28",
+    "hash": "682adc63e713cd55"
   },
   "/industries/roofers": {
-    "updated": "2026-11-18",
-    "hash": "c4518d53c2717b66"
+    "updated": "2026-11-28",
+    "hash": "d2797f8986bdb99c"
+  },
+  "/industries/self-employed": {
+    "updated": "2026-11-28",
+    "hash": "741e9c94154576fc"
   },
   "/industries/snow-removal": {
-    "updated": "2026-11-26",
-    "hash": "097b58e0fa6143aa"
+    "updated": "2026-11-28",
+    "hash": "bdbf2b7966d4e8c5"
   },
   "/industries/social-media-managers": {
-    "updated": "2026-11-26",
-    "hash": "c9456f4a73a98042"
+    "updated": "2026-11-28",
+    "hash": "c53530d6954e4719"
   },
   "/industries/tile-installers": {
-    "updated": "2026-11-26",
-    "hash": "3fa11b2d3cfe00c5"
+    "updated": "2026-11-28",
+    "hash": "6ce75fd7e0bc70ca"
+  },
+  "/industries/tradespeople": {
+    "updated": "2026-11-28",
+    "hash": "24296ba39b50a4b1"
   },
   "/industries/translators": {
-    "updated": "2026-11-26",
-    "hash": "e3fde08e35b2614f"
+    "updated": "2026-11-28",
+    "hash": "150e873e5757e6d9"
   },
   "/industries/tree-service": {
-    "updated": "2026-11-26",
-    "hash": "6bc35daf2ea20fb5"
+    "updated": "2026-11-28",
+    "hash": "5e0b492f62cc1758"
   },
   "/industries/tutors": {
-    "updated": "2026-11-18",
-    "hash": "5af0835c56a2a259"
+    "updated": "2026-11-28",
+    "hash": "938c9009211bb39e"
   },
   "/industries/virtual-assistants": {
-    "updated": "2026-11-18",
-    "hash": "46179d37f4dda023"
+    "updated": "2026-11-28",
+    "hash": "ce9eed2d30e69080"
   },
   "/industries/web-developers": {
-    "updated": "2026-11-18",
-    "hash": "807f991ce58588c7"
+    "updated": "2026-11-28",
+    "hash": "8ef4b109b426fd3d"
   },
   "/industries/window-cleaners": {
-    "updated": "2026-11-26",
-    "hash": "f423a698710fcda7"
+    "updated": "2026-11-28",
+    "hash": "cf15d0a4ba723f05"
   },
   "/it": {
     "updated": "2026-11-18",

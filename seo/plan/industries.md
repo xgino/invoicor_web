@@ -3,17 +3,17 @@
 > **Generated, don't edit by hand.** Rules: [RULES.md](../RULES.md); pages and briefs:
 > `seo/pages/`; then `npm run pages`. Back to the [plan](../PLAN.md).
 
-**53 done · 121 planned**
+**57 done · 112 planned**
 
 ## Direction
 
 URL, key, sections, what these pages can and can't do, links and languages: [RULES.md § I · Industry pages ("invoice app for …")](../RULES.md#i--industry-pages-invoice-app-for-).
 
-## Done (53): don't build these again
+## Done (57): don't build these again
 
-**I1** `plumbers-hvac` invoice app for plumbers · **I1-de** `/de/branchen/rechnungsprogramm-shk` rechnungsprogramm shk · **I2** `freelance-designers` invoicing app for freelance designers · **I3** `landscaping-lawn-care` landscaping invoicing software · **I3-de** `/de/branchen/rechnungsprogramm-garten-landschaftsbau` rechnungsprogramm garten- und landschaftsbau · **I4** `electricians` invoice app for electricians · **I4-de** `/de/branchen/rechnungsprogramm-elektriker` rechnungsprogramm elektriker · **I5** `general-contractors` invoice app for contractors · **I6** `photographers-videographers` invoicing software for photographers · **I6-de** `/de/branchen/rechnungsprogramm-fotografen` rechnungsprogramm für fotografen · **I7** `consultants-coaches` invoicing software for consultants · **I7-de** `/de/branchen/rechnungsprogramm-berater-coaches` rechnungsprogramm für coaches · **I8** `cleaning-services` invoice app for cleaning business · **I8-de** `/de/branchen/rechnungsprogramm-reinigungsfirma` rechnungsprogramm reinigungsfirma · **I9** `personal-trainers` invoicing for personal trainers · **I9-de** `/de/branchen/rechnungsprogramm-personal-trainer` rechnungsprogramm personal trainer · **I10** `auto-detailing-mechanics` invoice app for mechanics · **I11** `roofers` roofing invoice app · **I12** `painters` invoice app for painters · **I12-de** `/de/branchen/rechnungsprogramm-maler` rechnungsprogramm für maler · **I13** `web-developers` invoice app for freelance developers · **I14** `tutors` invoice app for tutors · **I15** `caterers` invoice app for caterers · **I16** `movers` invoice app for movers · **I17** `pest-control` pest control invoicing software · **I18** `virtual-assistants` invoice app for virtual assistants · **I19** `pet-care` invoice app for dog walkers · **I20** `hair-makeup-artists` invoice app for makeup artists · **I21** `carpenters` invoice app for carpenters · **I22** `flooring-installers` invoice app for flooring installers · **I23** `tile-installers` invoice app for tile installers · **I23-de** `/de/branchen/rechnungsprogramm-fliesenleger` rechnungsprogramm fliesenleger · **I24** `masons` invoice app for masons · **I25** `pool-service` invoice app for pool service companies · **I26** `window-cleaners` invoice app for window cleaners · **I27** `pressure-washing` invoice app for pressure washing businesses · **I28** `tree-service` invoice app for tree service companies · **I29** `snow-removal` invoice app for snow removal businesses · **I30** `locksmiths` invoice app for locksmiths · **I31** `appliance-repair` invoice app for appliance repair technicians · **I32** `junk-removal` invoice app for junk removal businesses · **I33** `carpet-cleaners` invoice app for carpet cleaners · **I34** `interior-designers` invoice app for interior designers · **I35** `djs` invoice app for djs · **I35-de** `/de/branchen/rechnungsprogramm-dj` dj rechnungsprogramm · **I36** `event-planners` invoice app for event planners · **I37** `florists` invoice app for florists · **I38** `massage-therapists` invoice app for massage therapists · **I39** `translators` invoice app for translators · **I40** `copywriters` invoice app for copywriters · **I41** `social-media-managers` invoice app for social media managers · **I42** `music-teachers` invoice app for music teachers · **I43** `bookkeepers` invoice app for bookkeepers
+**I1** `plumbers-hvac` invoice app for plumbers · **I1-de** `/de/branchen/rechnungsprogramm-shk` rechnungsprogramm shk · **I2** `freelance-designers` invoicing app for freelance designers · **I3** `landscaping-lawn-care` landscaping invoicing software · **I3-de** `/de/branchen/rechnungsprogramm-garten-landschaftsbau` rechnungsprogramm garten- und landschaftsbau · **I4** `electricians` invoice app for electricians · **I4-de** `/de/branchen/rechnungsprogramm-elektriker` rechnungsprogramm elektriker · **I5** `general-contractors` invoice app for contractors · **I6** `photographers-videographers` invoicing software for photographers · **I6-de** `/de/branchen/rechnungsprogramm-fotografen` rechnungsprogramm für fotografen · **I7** `consultants-coaches` invoicing software for consultants · **I7-de** `/de/branchen/rechnungsprogramm-berater-coaches` rechnungsprogramm für coaches · **I8** `cleaning-services` invoice app for cleaning business · **I8-de** `/de/branchen/rechnungsprogramm-reinigungsfirma` rechnungsprogramm reinigungsfirma · **I9** `personal-trainers` invoicing for personal trainers · **I9-de** `/de/branchen/rechnungsprogramm-personal-trainer` rechnungsprogramm personal trainer · **I10** `auto-detailing-mechanics` invoice app for mechanics · **I11** `roofers` roofing invoice app · **I12** `painters` invoice app for painters · **I12-de** `/de/branchen/rechnungsprogramm-maler` rechnungsprogramm für maler · **I13** `web-developers` invoice app for freelance developers · **I14** `tutors` invoice app for tutors · **I15** `caterers` invoice app for caterers · **I16** `movers` invoice app for movers · **I17** `pest-control` pest control invoicing software · **I18** `virtual-assistants` invoice app for virtual assistants · **I19** `pet-care` invoice app for dog walkers · **I20** `hair-makeup-artists` invoice app for makeup artists · **I21** `carpenters` invoice app for carpenters · **I22** `flooring-installers` invoice app for flooring installers · **I23** `tile-installers` invoice app for tile installers · **I23-de** `/de/branchen/rechnungsprogramm-fliesenleger` rechnungsprogramm fliesenleger · **I24** `masons` invoice app for masons · **I25** `pool-service` invoice app for pool service companies · **I26** `window-cleaners` invoice app for window cleaners · **I27** `pressure-washing` invoice app for pressure washing businesses · **I28** `tree-service` invoice app for tree service companies · **I29** `snow-removal` invoice app for snow removal businesses · **I30** `locksmiths` invoice app for locksmiths · **I31** `appliance-repair` invoice app for appliance repair technicians · **I32** `junk-removal` invoice app for junk removal businesses · **I33** `carpet-cleaners` invoice app for carpet cleaners · **I34** `interior-designers` invoice app for interior designers · **I35** `djs` invoice app for djs · **I35-de** `/de/branchen/rechnungsprogramm-dj` dj rechnungsprogramm · **I36** `event-planners` invoice app for event planners · **I37** `florists` invoice app for florists · **I38** `massage-therapists` invoice app for massage therapists · **I39** `translators` invoice app for translators · **I40** `copywriters` invoice app for copywriters · **I41** `social-media-managers` invoice app for social media managers · **I42** `music-teachers` invoice app for music teachers · **I43** `bookkeepers` invoice app for bookkeepers · **I144** `self-employed` invoice app for self employed · **I145** `freelancers` invoice app for freelancers · **I147** `tradespeople` invoice app for tradespeople · **I148** `home-service-businesses` invoice app for home service businesses
 
-## Planned (121)
+## Planned (112)
 
 ### I1–I20: Industry pages 1–20 (built) (4)
 
@@ -644,81 +644,6 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Don't write about:** The template's content (/templates/videography, /templates/video-production-milestone-invoice, /templates/videography-deposit-invoice): link it, don't repeat it; features outside BRAND.md §10.
 - **Notes:** template: videography, video-production-milestone-invoice, videography-deposit-invoice
 
-### I144–I152: Who invoices: self-employed, freelancers, sellers (9)
-
-#### I144 · /industries/self-employed
-
-- **Key:** invoice app for self employed · also: invoice app for sole traders; self employed invoicing app
-- **Group:** I144–I152 · **Score:** 3 (search results 2026-11-28: some dedicated pages (zoho.com, honeybook.com, billdu.com); worded as 'invoicing software'; App Store listings) · **Intent:** app for my trade · **Languages:** yes
-- **Write about:** Same fields and depth as the live industry pages (content/industries.json): stats, 3 mistakes, 3 real app features, a real day, 5 line items, glossary, FAQs. The self-employed and UK/AU sole traders in any trade: a professional invoice from the phone, the no-VAT note below the threshold, numbering that survives a tax inspection, invoices in the client's currency. Honest: no bookkeeping or tax returns (link accounting compares).
-- **Don't write about:** The template's content (/templates/freelance-invoice, /templates/no-vat-invoice): link it, don't repeat it; features outside BRAND.md §10.
-- **Notes:** template: freelance-invoice, no-vat-invoice
-
-#### I145 · /industries/freelancers
-
-- **Key:** invoice app for freelancers · also: freelance invoicing app; invoicing software for freelancers
-- **Group:** I144–I152 · **Score:** 3 (search results 2026-11-28: some dedicated pages (getharvest.com, zoho.com); mostly App Store listings: searchers want an app) · **Intent:** app for my trade · **Languages:** yes
-- **Write about:** Same fields and depth as the live industry pages (content/industries.json): stats, 3 mistakes, 3 real app features, a real day, 5 line items, glossary, FAQs. Freelancers across fields: foreign clients (currencies, languages, reverse charge), project, hourly and day-rate invoices, chasing payment by re-sending the PDF. Parent of the field pages (designers, developers, writers): link them.
-- **Don't write about:** The template's content (/templates/freelance-invoice, /templates/hourly-invoice, /templates/day-rate-invoice): link it, don't repeat it; features outside BRAND.md §10.
-- **Notes:** template: freelance-invoice, hourly-invoice, day-rate-invoice
-
-#### I147 · /industries/tradespeople
-
-- **Key:** invoice app for tradespeople · also: invoice app for tradesmen; trades invoicing app
-- **Group:** I144–I152 · **Score:** 3 (search results 2026-11-28: some dedicated pages (tradifyhq.com, fergus.com, buildops.com); a UK and Ireland term; mostly App Store listings) · **Intent:** app for my trade · **Languages:** yes
-- **Write about:** Same fields and depth as the live industry pages (content/industries.json): stats, 3 mistakes, 3 real app features, a real day, 5 line items, glossary, FAQs. UK, Irish, Australian and NZ tradespeople (the word they search): labour and materials, CIS or GST notes (hedge, link the country pages), invoicing on site before leaving. Link the trade pages (plumbers, electricians, carpenters).
-- **Don't write about:** The template's content (/templates/labor-and-materials-invoice): link it, don't repeat it; features outside BRAND.md §10.
-- **Notes:** template: labor-and-materials-invoice
-
-#### I148 · /industries/home-service-businesses
-
-- **Key:** invoice app for home service businesses · also: home services invoicing software; field service invoice app
-- **Group:** I144–I152 · **Score:** not scored · **Intent:** app for my trade · **Languages:** en-only
-- **Write about:** Same fields and depth as the live industry pages (content/industries.json): stats, 3 mistakes, 3 real app features, a real day, 5 line items, glossary, FAQs. US home service owners (cleaning, lawn, pest, pools, handymen): invoice at the door, repeat customers saved, a fast PDF instead of a field-service suite. Honest: no scheduling, dispatch or reminders (link the Jobber and Housecall Pro compares).
-- **Don't write about:** The template's content (/templates/service-invoice): link it, don't repeat it; features outside BRAND.md §10.
-- **Notes:** template: service-invoice
-
-#### I149 · /industries/gig-workers
-
-- **Key:** invoice app for gig workers · also: side hustle invoice app; invoicing for gig workers
-- **Group:** I144–I152 · **Score:** not scored · **Intent:** app for my trade · **Languages:** yes
-- **Write about:** Same fields and depth as the live industry pages (content/industries.json): stats, 3 mistakes, 3 real app features, a real day, 5 line items, glossary, FAQs. Side jobs and gig work (deliveries, odd jobs, tutoring, events): when an invoice is needed at all, a simple free one, and when side income must be registered (hedge per country).
-- **Don't write about:** The template's content (/templates/personal-invoice, /templates/freelance-invoice): link it, don't repeat it; features outside BRAND.md §10.
-- **Notes:** template: personal-invoice, freelance-invoice
-
-#### I151 · /industries/online-sellers
-
-- **Key:** invoice app for online sellers · also: invoice app for etsy sellers; ecommerce invoice app
-- **Group:** I144–I152 · **Score:** not scored · **Intent:** app for my trade · **Languages:** yes
-- **Write about:** Same fields and depth as the live industry pages (content/industries.json): stats, 3 mistakes, 3 real app features, a real day, 5 line items, glossary, FAQs. When a marketplace order needs a proper invoice (a business buyer asks for one, VAT invoice for EU buyers, a B2B order outside the platform). Honest: no store integration; each invoice is made by hand.
-- **Don't write about:** The template's content (/templates/sales-invoice, /templates/commercial-invoice): link it, don't repeat it; features outside BRAND.md §10.
-- **Notes:** template: sales-invoice, commercial-invoice
-
-#### I146 · /industries/independent-contractors
-
-- **Key:** invoice app for independent contractors · also: 1099 contractor invoice app
-- **Group:** I144–I152 · **Score:** 2 (search results 2026-11-28: weak (getharvest.com, expensify.com); drifts to trade-contractor apps and guides) · **Intent:** app for my trade · **Languages:** en-only
-- **Write about:** Same fields and depth as the live industry pages (content/industries.json): stats, 3 mistakes, 3 real app features, a real day, 5 line items, glossary, FAQs. US 1099 contractors: invoicing like a business (not an employee), monthly invoices to one client, expenses as lines; the app makes the invoice, taxes stay with your accountant (hedge).
-- **Don't write about:** The template's content (/templates/independent-contractor-invoice): link it, don't repeat it; features outside BRAND.md §10.
-- **Already covered (link, don't repeat):** /templates/independent-contractor-invoice (“independent contractor invoice template”) · /industries/general-contractors (“invoice app for contractors”)
-- **Notes:** template: independent-contractor-invoice
-
-#### I150 · /industries/crafters
-
-- **Key:** invoice app for crafters · also: invoice app for makers; handmade business invoicing
-- **Group:** I144–I152 · **Score:** 2 (small profession for an app search; the app's features are the same for every trade (doorway risk, RULES.md §5 I): build last, only with an 'invoice app / software for …' search found at the gate (plan review 2026-11-28)) · **Intent:** app for my trade · **Languages:** yes
-- **Write about:** Same fields and depth as the live industry pages (content/industries.json): stats, 3 mistakes, 3 real app features, a real day, 5 line items, glossary, FAQs. Makers and crafters selling wholesale to shops, at markets and on commission: per-item lines, deposits on custom work, shipping, VAT on goods. Honest: no inventory or shop integration.
-- **Don't write about:** The template's content (/templates/crafts, /templates/pottery, /templates/sales-invoice): link it, don't repeat it; features outside BRAND.md §10.
-- **Notes:** template: crafts, pottery, sales-invoice
-
-#### I152 · /industries/wholesalers
-
-- **Key:** invoice app for wholesalers · also: wholesale invoice app; distributor invoicing app
-- **Group:** I144–I152 · **Score:** 2 (small profession for an app search; the app's features are the same for every trade (doorway risk, RULES.md §5 I): build last, only with an 'invoice app / software for …' search found at the gate (plan review 2026-11-28)) · **Intent:** app for my trade · **Languages:** yes
-- **Write about:** Same fields and depth as the live industry pages (content/industries.json): stats, 3 mistakes, 3 real app features, a real day, 5 line items, glossary, FAQs. Small wholesalers and distributors: price lists by customer, case quantities, delivery dates, net terms, B2B VAT. Honest: no inventory, price lists or EDI.
-- **Don't write about:** The template's content (/templates/sales-invoice): link it, don't repeat it; features outside BRAND.md §10.
-- **Notes:** template: sales-invoice
-
 ### I153–I162: Specialist contractors (4)
 
 #### I153 · /industries/handymen
@@ -975,7 +900,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Already covered (link, don't repeat):** /industries/pet-care (“invoice app for dog walkers”)
 - **Notes:** template: dog-grooming
 
-## Parked (108): not built, key reserved
+## Parked (113): not built, key reserved
 
 No proven demand, or the parent page covers it. Unpark (`status: planned`) only with new evidence.
 
@@ -1029,6 +954,11 @@ No proven demand, or the parent page covers it. Unpark (`status: planned`) only 
 - **I130** `/industries/wildlife-removal-companies` invoice app for wildlife removal companies: template: wildlife-removal; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
 - **I131** `/industries/aquarium-services` invoice app for aquarium services: template: aquarium-maintenance; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
 - **I133** `/industries/professional-organizers` invoice app for professional organizers: template: professional-organizing; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+- **I146** `/industries/independent-contractors` invoice app for independent contractors: template: independent-contractor-invoice; demand gate 2026-11-28: the results drift to trade-contractor apps, App Store listings and how-to guides (getharvest.com, expensify.com only); the invoice document (/templates/independent-contractor-invoice) and /industries/freelancers cover the intent
+- **I149** `/industries/gig-workers` invoice app for gig workers: template: personal-invoice, freelance-invoice; demand gate 2026-11-28: only App Store listings and one vendor blog (i24app.com) for 'invoice app for gig workers'; /industries/freelancers and /industries/self-employed cover side work
+- **I150** `/industries/crafters` invoice app for crafters: template: crafts, pottery, sales-invoice; demand gate 2026-11-28: only one maker tool (craftybase.com) and generic App Store listings for 'invoice app for crafters'
+- **I151** `/industries/online-sellers` invoice app for online sellers: template: sales-invoice, commercial-invoice; demand gate 2026-11-28: searchers want marketplace integrations that import orders automatically (billbee.io, easybill.de, invoicequickly.com); Invoicor makes each invoice by hand: fit (RULES.md §3)
+- **I152** `/industries/wholesalers` invoice app for wholesalers: template: sales-invoice; demand gate 2026-11-28: searchers want B2B ordering, Shopify sync and inventory (softr.io, Shopify apps); Invoicor has no inventory or price lists and caps line items per invoice: fit (RULES.md §3)
 - **I156** `/industries/plasterers` invoice app for plasterers: template: plastering; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
 - **I158** `/industries/low-voltage-contractors` invoice app for low voltage contractors: template: low-voltage-cabling; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
 - **I159** `/industries/fire-protection-companies` invoice app for fire protection companies: template: fire-protection, hood-cleaning; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence

@@ -8,7 +8,7 @@
 > exists today: [PAGES.md](PAGES.md). Data: [pages/](pages/) (`id`, `brief`,
 > `avoid`), groups and tasks: `scripts/pages-items.mjs`. After any change: `npm run pages`.
 
-**393 / 4,000 pages live** (10%) · planned: 709 English and local pages + 5,612 language versions · **6,714 when everything is built** (fewer after the demand gate parks the weak ones)
+**397 / 4,000 pages live** (10%) · planned: 700 English and local pages + 5,572 language versions · **6,669 when everything is built** (fewer after the demand gate parks the weak ones)
 
 ## How to run
 
@@ -37,7 +37,7 @@ Say which: "do D4" (one page and its language versions), "do D4-de" (one languag
 | [Trade templates](#trade-templates-t) | T1–T313 | 20 | 65 | 247 | 50/2792 |
 | [Billing-type templates](#billing-type-templates-b) | B1–B178 | 15 | 0 | 37 | 0/370 |
 | [Invoice types (general documents)](#invoice-types-general-documents-d) | D1–D30 | 2 | 16 | 10 | 65/156 |
-| [Industry pages ("invoice app for …")](#industry-pages-invoice-app-for--i) | I1–I239 | 20 | 43 | 111 | 10/1467 |
+| [Industry pages ("invoice app for …")](#industry-pages-invoice-app-for--i) | I1–I239 | 20 | 47 | 102 | 10/1427 |
 | [Compare pages ("{competitor} alternative")](#compare-pages-competitor-alternative-c) | C1–C97 | 11 | 20 | 77 | none |
 | [Free tools](#free-tools-tl) | TL1–TL113 | 10 | 4 | 89 | 40/730 |
 | [Country pages (English)](#country-pages-english-ct) | CT1–CT39 | 6 | 0 | 39 | 0/10 |
@@ -48,7 +48,7 @@ Say which: "do D4" (one page and its language versions), "do D4-de" (one languag
 
 ## Best next (by score)
 
-The groups that can be built now (no task in the way), best first: the average `score` of their planned pages (blank counts as 3; how to score: [RULES.md §3](RULES.md#3-planning-new-items)), ties in the suggested order below. 230 of 709 planned pages are scored.
+The groups that can be built now (no task in the way), best first: the average `score` of their planned pages (blank counts as 3; how to score: [RULES.md §3](RULES.md#3-planning-new-items)), ties in the suggested order below. 224 of 700 planned pages are scored.
 
 | # | Group | Pages to build | Score | Scored |
 |---|---|---|---|---|
@@ -68,14 +68,14 @@ The groups that can be built now (no task in the way), best first: the average `
 | 14 | [B21–B40](#b21b40-billing-types-ii) Billing types II | 20 | 3.0 | 0/20 |
 | 15 | [T121–T140](#t121t140-beauty-creative-specialist) Beauty, creative, specialist | 20 | 3.0 | 2/20 |
 
-And 38 more ready groups. Waiting for a task: **S4** (TL26–TL45, TL76–TL90, TL91–TL106, TL107–TL113) · **S6** (G2–G5, G6–G10) · **S7** (GU1–GU10, P20–P20) · **S3** (CT1–CT7, CT8–CT13, CT14–CT23, CT24–CT31, CT32–CT35, CT36–CT39, LO1–LO12, LO33–LO40, LO41–LO45, LO46–LO51, LO52–LO59, LO60–LO66, LO67–LO71) · **S5** (P16–P19).
+And 37 more ready groups. Waiting for a task: **S4** (TL26–TL45, TL76–TL90, TL91–TL106, TL107–TL113) · **S6** (G2–G5, G6–G10) · **S7** (GU1–GU10, P20–P20) · **S3** (CT1–CT7, CT8–CT13, CT14–CT23, CT24–CT31, CT32–CT35, CT36–CT39, LO1–LO12, LO33–LO40, LO41–LO45, LO46–LO51, LO52–LO59, LO60–LO66, LO67–LO71) · **S5** (P16–P19).
 
 ## Suggested order
 
 The groups and tasks in the order that pays off most (parents first, bigger searches first, code
 before the pages that need it). A group's language versions follow once its English pages are live.
 
-~~S1~~ → ~~D1–D20~~ → ~~P10–P11~~ → ~~T141–T156~~ → **I144–I152** → **C21–C40** → **TL5–TL15** → **TL63–TL75** → **S6** → **G2–G5** → **S5** → **P16–P19** → **S7** → **GU1–GU10** → **P20–P20** → **B1–B20** → **I138–I143** → **I134–I137** → **T51–T60** → **S2** → **T61–T80** → **I44–I53** → **I153–I162** → **S3** → **CT1–CT7** → **LO13–LO32** → **LO1–LO12** → **LO33–LO40** → **TL16–TL25** → **TL55–TL62** → **TL46–TL54** → **D21–D30** → **T81–T100** → **I54–I73** → **CT8–CT13** → **LO41–LO45** → **T101–T120** → **I74–I93** → **B21–B40** → **T121–T140** → **I94–I113** → **I114–I133** → **S4** → **TL26–TL45** → **G6–G10** → **P12–P15** → **CT14–CT23** → **C41–C48** → **C49–C54** → **C88–C92** → **T157–T174** → **T175–T192** → **T193–T207** → **T208–T222** → **T223–T237** → **T238–T252** → **T253–T262** → **T263–T274** → **T275–T289** → **T290–T301** → **T302–T313** → **LO46–LO51** → **LO52–LO59** → **LO60–LO66** → **LO67–LO71** → **CT36–CT39** → **C60–C68** → **C69–C74** → **C75–C81** → **C93–C97** → **C55–C59** → **C82–C87** → **TL91–TL106** → **TL107–TL113** → **TL76–TL90** → **CT24–CT31** → **CT32–CT35** → **I163–I169** → **I170–I179** → **I180–I190** → **I191–I200** → **I201–I209** → **I210–I220** → **I221–I230** → **I231–I239**
+~~S1~~ → ~~D1–D20~~ → ~~P10–P11~~ → ~~T141–T156~~ → ~~I144–I152~~ → **C21–C40** → **TL5–TL15** → **TL63–TL75** → **S6** → **G2–G5** → **S5** → **P16–P19** → **S7** → **GU1–GU10** → **P20–P20** → **B1–B20** → **I138–I143** → **I134–I137** → **T51–T60** → **S2** → **T61–T80** → **I44–I53** → **I153–I162** → **S3** → **CT1–CT7** → **LO13–LO32** → **LO1–LO12** → **LO33–LO40** → **TL16–TL25** → **TL55–TL62** → **TL46–TL54** → **D21–D30** → **T81–T100** → **I54–I73** → **CT8–CT13** → **LO41–LO45** → **T101–T120** → **I74–I93** → **B21–B40** → **T121–T140** → **I94–I113** → **I114–I133** → **S4** → **TL26–TL45** → **G6–G10** → **P12–P15** → **CT14–CT23** → **C41–C48** → **C49–C54** → **C88–C92** → **T157–T174** → **T175–T192** → **T193–T207** → **T208–T222** → **T223–T237** → **T238–T252** → **T253–T262** → **T263–T274** → **T275–T289** → **T290–T301** → **T302–T313** → **LO46–LO51** → **LO52–LO59** → **LO60–LO66** → **LO67–LO71** → **CT36–CT39** → **C60–C68** → **C69–C74** → **C75–C81** → **C93–C97** → **C55–C59** → **C82–C87** → **TL91–TL106** → **TL107–TL113** → **TL76–TL90** → **CT24–CT31** → **CT32–CT35** → **I163–I169** → **I170–I179** → **I180–I190** → **I191–I200** → **I201–I209** → **I210–I220** → **I221–I230** → **I231–I239**
 
 ## Tasks (S): code, no pages
 
@@ -957,16 +957,16 @@ Rules: [RULES.md § I · Industry pages ("invoice app for …")](RULES.md#i--ind
 
 ### I144–I152: Who invoices: self-employed, freelancers, sellers
 
-- [ ] **I144–I152** · 0/9 live · [languages](#i144i152-in-every-language): 0/70
-  - [ ] **I144** [/industries/self-employed](plan/industries.md#i144--industriesself-employed) invoice app for self employed · score 3
-  - [ ] **I145** [/industries/freelancers](plan/industries.md#i145--industriesfreelancers) invoice app for freelancers · score 3
-  - [ ] **I147** [/industries/tradespeople](plan/industries.md#i147--industriestradespeople) invoice app for tradespeople · score 3
-  - [ ] **I148** [/industries/home-service-businesses](plan/industries.md#i148--industrieshome-service-businesses) invoice app for home service businesses
-  - [ ] **I149** [/industries/gig-workers](plan/industries.md#i149--industriesgig-workers) invoice app for gig workers
-  - [ ] **I151** [/industries/online-sellers](plan/industries.md#i151--industriesonline-sellers) invoice app for online sellers
-  - [ ] **I146** [/industries/independent-contractors](plan/industries.md#i146--industriesindependent-contractors) invoice app for independent contractors · score 2
-  - [ ] **I150** [/industries/crafters](plan/industries.md#i150--industriescrafters) invoice app for crafters · score 2
-  - [ ] **I152** [/industries/wholesalers](plan/industries.md#i152--industrieswholesalers) invoice app for wholesalers · score 2
+- [x] **I144–I152** · 4/4 live · 5 parked · [languages](#i144i152-in-every-language): 0/30
+  - [x] **I148** [/industries/home-service-businesses](https://invoicor.com/industries/home-service-businesses) invoice app for home service businesses
+  - [x] **I144** [/industries/self-employed](https://invoicor.com/industries/self-employed) invoice app for self employed
+  - [x] **I145** [/industries/freelancers](https://invoicor.com/industries/freelancers) invoice app for freelancers
+  - [x] **I147** [/industries/tradespeople](https://invoicor.com/industries/tradespeople) invoice app for tradespeople
+  - ~~**I146** /industries/independent-contractors~~ parked: template: independent-contractor-invoice; demand gate 2026-11-28: the results drift to trade-contractor apps, App Store listings and how-to guides (getharvest.com, expensify.com only); the invoice document (/templates/independent-contractor-invoice) and /industries/freelancers cover the intent
+  - ~~**I149** /industries/gig-workers~~ parked: template: personal-invoice, freelance-invoice; demand gate 2026-11-28: only App Store listings and one vendor blog (i24app.com) for 'invoice app for gig workers'; /industries/freelancers and /industries/self-employed cover side work
+  - ~~**I150** /industries/crafters~~ parked: template: crafts, pottery, sales-invoice; demand gate 2026-11-28: only one maker tool (craftybase.com) and generic App Store listings for 'invoice app for crafters'
+  - ~~**I151** /industries/online-sellers~~ parked: template: sales-invoice, commercial-invoice; demand gate 2026-11-28: searchers want marketplace integrations that import orders automatically (billbee.io, easybill.de, invoicequickly.com); Invoicor makes each invoice by hand: fit (RULES.md §3)
+  - ~~**I152** /industries/wholesalers~~ parked: template: sales-invoice; demand gate 2026-11-28: searchers want B2B ordering, Shopify sync and inventory (softr.io, Shopify apps); Invoicor has no inventory or price lists and caps line items per invoice: fit (RULES.md §3)
 
 ### I153–I162: Specialist contractors
 
@@ -2113,18 +2113,18 @@ One trade per page: split the combined industry pages · 6 pages
 
 ### I144–I152 in every language
 
-Who invoices: self-employed, freelancers, sellers · 7 pages
+Who invoices: self-employed, freelancers, sellers · 3 pages
 
-- [ ] [**I144–I152 in German**](plan/languages/de.md#i144i152-in-german) · 0/7
-- [ ] [**I144–I152 in Spanish**](plan/languages/es.md#i144i152-in-spanish) · 0/7
-- [ ] [**I144–I152 in French**](plan/languages/fr.md#i144i152-in-french) · 0/7
-- [ ] [**I144–I152 in Dutch**](plan/languages/nl.md#i144i152-in-dutch) · 0/7
-- [ ] [**I144–I152 in Swedish**](plan/languages/sv.md#i144i152-in-swedish) · 0/7
-- [ ] [**I144–I152 in Danish**](plan/languages/da.md#i144i152-in-danish) · 0/7
-- [ ] [**I144–I152 in Norwegian (Bokmål)**](plan/languages/nb.md#i144i152-in-norwegian-bokmål) · 0/7
-- [ ] [**I144–I152 in Italian**](plan/languages/it.md#i144i152-in-italian) · 0/7
-- [ ] [**I144–I152 in Portuguese**](plan/languages/pt.md#i144i152-in-portuguese) · 0/7
-- [ ] [**I144–I152 in Polish**](plan/languages/pl.md#i144i152-in-polish) · 0/7
+- [ ] [**I144–I152 in German**](plan/languages/de.md#i144i152-in-german) · 0/3
+- [ ] [**I144–I152 in Spanish**](plan/languages/es.md#i144i152-in-spanish) · 0/3
+- [ ] [**I144–I152 in French**](plan/languages/fr.md#i144i152-in-french) · 0/3
+- [ ] [**I144–I152 in Dutch**](plan/languages/nl.md#i144i152-in-dutch) · 0/3
+- [ ] [**I144–I152 in Swedish**](plan/languages/sv.md#i144i152-in-swedish) · 0/3
+- [ ] [**I144–I152 in Danish**](plan/languages/da.md#i144i152-in-danish) · 0/3
+- [ ] [**I144–I152 in Norwegian (Bokmål)**](plan/languages/nb.md#i144i152-in-norwegian-bokmål) · 0/3
+- [ ] [**I144–I152 in Italian**](plan/languages/it.md#i144i152-in-italian) · 0/3
+- [ ] [**I144–I152 in Portuguese**](plan/languages/pt.md#i144i152-in-portuguese) · 0/3
+- [ ] [**I144–I152 in Polish**](plan/languages/pl.md#i144i152-in-polish) · 0/3
 
 ### I153–I162 in every language
 

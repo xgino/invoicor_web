@@ -394,3 +394,7 @@
 /industries/social-media-managers
 /industries/music-teachers
 /industries/bookkeepers
+/industries/self-employed
+/industries/freelancers
+/industries/tradespeople
+/industries/home-service-businesses

@@ -7,7 +7,7 @@
 > `npm run pages:gaps -- de` (a language), `-- de D` (and a letter). Data: [pages/](pages/);
 > then `npm run pages`.
 
-**863 language versions missing** for 122 of 137 live pages · 863 can be written now, 0 wait for a task (the **Needs** column).
+**893 language versions missing** for 125 of 140 live pages · 893 can be written now, 0 wait for a task (the **Needs** column).
 
 Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet), **–** parked on purpose (no local demand; the reason is in its row).
 
@@ -17,7 +17,7 @@ Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | [T · Trade templates](#t-trade-templates) | 65 | 0 | 412 | none | 20 | 34 | 33 | 26 | 15 | 24 | 65 | 65 | 65 | 65 |
 | [D · Invoice types (general documents)](#d-invoice-types-general-documents) | 14 | 5 | 12 | none |  | 3 |  |  | 1 | 1 | 7 |  |  |  |
-| [I · Industry pages ("invoice app for …")](#i-industry-pages-invoice-app-for-) | 43 | 0 | 397 | none | 10 | 43 | 43 | 43 | 43 | 43 | 43 | 43 | 43 | 43 |
+| [I · Industry pages ("invoice app for …")](#i-industry-pages-invoice-app-for-) | 46 | 0 | 427 | none | 13 | 46 | 46 | 46 | 46 | 46 | 46 | 46 | 46 | 46 |
 | [TL · Free tools](#tl-free-tools) | 4 | 4 | 0 | none |  |  |  |  |  |  |  |  |  |  |
 | [G · Generators](#g-generators) | 1 | 1 | 0 | none |  |  |  |  |  |  |  |  |  |  |
 | [P · Core pages, hubs, trust and legal](#p-core-pages-hubs-trust-and-legal) | 10 | 5 | 42 | none | 3 | 4 | 4 | 4 | 4 | 4 | 4 | 5 | 5 | 5 |
@@ -158,6 +158,9 @@ Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet
 | I41 | /industries/social-media-managers |  | – | · | · | · | · | · | · | · | · | · |
 | I42 | /industries/music-teachers |  | – | · | · | · | · | · | · | · | · | · |
 | I43 | /industries/bookkeepers |  | – | · | · | · | · | · | · | · | · | · |
+| I144 | /industries/self-employed |  | · | · | · | · | · | · | · | · | · | · |
+| I145 | /industries/freelancers |  | · | · | · | · | · | · | · | · | · | · |
+| I147 | /industries/tradespeople |  | · | · | · | · | · | · | · | · | · | · |
 
 ## TL Free tools
 

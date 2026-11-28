@@ -2991,14 +2991,14 @@
 
 ## I144–I152 in German
 
-[ ] Who invoices: self-employed, freelancers, sellers · 0/7 live in de
+[ ] Who invoices: self-employed, freelancers, sellers · 0/3 live in de
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
 ### I144-de · /industries/self-employed → German
 
 - [ ] **Live in de**
-- **English page:** [invoice app for self employed](../industries.md#i144--industriesself-employed) (planned: write the English page first)
+- **English page:** [invoice app for self employed](https://invoicor.com/industries/self-employed) (live: use it as the source)
 - **Search words:** "Rechnungsprogramm für [self employed, in German]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The self-employed and UK/AU sole traders in any trade: a professional invoice from the phone, the no-VAT note below the threshold, numbering that survives a tax inspection, invoices in the client's currency. Honest: no bookkeeping or tax returns (link accounting compares).
 - **Don't:** The template's content (/templates/freelance-invoice, /templates/no-vat-invoice): link it, don't repeat it; features outside BRAND.md §10.
@@ -3006,7 +3006,7 @@
 ### I145-de · /industries/freelancers → German
 
 - [ ] **Live in de**
-- **English page:** [invoice app for freelancers](../industries.md#i145--industriesfreelancers) (planned: write the English page first)
+- **English page:** [invoice app for freelancers](https://invoicor.com/industries/freelancers) (live: use it as the source)
 - **Search words:** "Rechnungsprogramm für [freelancers, in German]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Freelancers across fields: foreign clients (currencies, languages, reverse charge), project, hourly and day-rate invoices, chasing payment by re-sending the PDF. Parent of the field pages (designers, developers, writers): link them.
 - **Don't:** The template's content (/templates/freelance-invoice, /templates/hourly-invoice, /templates/day-rate-invoice): link it, don't repeat it; features outside BRAND.md §10.
@@ -3014,42 +3014,10 @@
 ### I147-de · /industries/tradespeople → German
 
 - [ ] **Live in de**
-- **English page:** [invoice app for tradespeople](../industries.md#i147--industriestradespeople) (planned: write the English page first)
+- **English page:** [invoice app for tradespeople](https://invoicor.com/industries/tradespeople) (live: use it as the source)
 - **Search words:** "Rechnungsprogramm für [tradespeople, in German]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): UK, Irish, Australian and NZ tradespeople (the word they search): labour and materials, CIS or GST notes (hedge, link the country pages), invoicing on site before leaving. Link the trade pages (plumbers, electricians, carpenters).
 - **Don't:** The template's content (/templates/labor-and-materials-invoice): link it, don't repeat it; features outside BRAND.md §10.
-
-### I149-de · /industries/gig-workers → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for gig workers](../industries.md#i149--industriesgig-workers) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [gig workers, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Side jobs and gig work (deliveries, odd jobs, tutoring, events): when an invoice is needed at all, a simple free one, and when side income must be registered (hedge per country).
-- **Don't:** The template's content (/templates/personal-invoice, /templates/freelance-invoice): link it, don't repeat it; features outside BRAND.md §10.
-
-### I150-de · /industries/crafters → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for crafters](../industries.md#i150--industriescrafters) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [crafters, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Makers and crafters selling wholesale to shops, at markets and on commission: per-item lines, deposits on custom work, shipping, VAT on goods. Honest: no inventory or shop integration.
-- **Don't:** The template's content (/templates/crafts, /templates/pottery, /templates/sales-invoice): link it, don't repeat it; features outside BRAND.md §10.
-
-### I151-de · /industries/online-sellers → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for online sellers](../industries.md#i151--industriesonline-sellers) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [online sellers, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): When a marketplace order needs a proper invoice (a business buyer asks for one, VAT invoice for EU buyers, a B2B order outside the platform). Honest: no store integration; each invoice is made by hand.
-- **Don't:** The template's content (/templates/sales-invoice, /templates/commercial-invoice): link it, don't repeat it; features outside BRAND.md §10.
-
-### I152-de · /industries/wholesalers → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for wholesalers](../industries.md#i152--industrieswholesalers) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [wholesalers, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Small wholesalers and distributors: price lists by customer, case quantities, delivery dates, net terms, B2B VAT. Honest: no inventory, price lists or EDI.
-- **Don't:** The template's content (/templates/sales-invoice): link it, don't repeat it; features outside BRAND.md §10.
 
 ## I153–I162 in German
 

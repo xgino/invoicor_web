@@ -49,6 +49,9 @@ export const industrySchema = z.looseObject({
     .default([]),
   industry_glossary: z.array(z.object({ term: z.string(), definition: z.string() })).default([]),
   related: z.array(link).default([]),
+  /** Extra template pages to link (slugs), for pages no trade template points to: the
+   * "who invoices" pages (freelancers, self-employed …) link their invoice types this way. */
+  templates: z.array(z.string()).default([]),
 });
 
 const comparisonSchema = z.looseObject({
@@ -110,10 +113,12 @@ const templates: TemplateEntry[] = rawTemplates.map((t) => {
   }
   return { ...t, related: keepExistingLinks("templates", t.slug, t.related, templateSlugs) };
 });
-const industries: IndustryEntry[] = rawIndustries.map((i) => ({
-  ...i,
-  related: keepExistingLinks("industries", i.slug, i.related, industrySlugs),
-}));
+const industries: IndustryEntry[] = rawIndustries.map((i) => {
+  for (const slug of i.templates)
+    if (!templateSlugs.has(slug))
+      throw new Error(`content/industries.json ${i.slug}: template "${slug}" doesn't exist`);
+  return { ...i, related: keepExistingLinks("industries", i.slug, i.related, industrySlugs) };
+});
 
 const rawComparisons = parseCollection("comparisons", comparisonSchema, comparisonsJson);
 const comparisonSlugs = new Set(rawComparisons.map((c) => c.slug));
@@ -132,9 +137,15 @@ export const getTemplates = () => templates;
 export const getTradesForInvoiceType = (slug: string) =>
   templates.filter((t) => t.invoice_types.includes(slug));
 export const getTemplate = (slug: string) => templates.find((t) => t.slug === slug);
-/** Template pages that belong to an industry page (e.g. plumbing + hvac → plumbers-hvac). */
-export const getTemplatesForIndustry = (slug: string) =>
-  templates.filter((t) => t.industry === slug);
+/** Template pages that belong to an industry page (e.g. plumbing + hvac → plumbers-hvac), then
+ * the ones the industry page lists itself (`templates`). */
+export const getTemplatesForIndustry = (slug: string) => {
+  const own = templates.filter((t) => t.industry === slug);
+  const listed = (industries.find((i) => i.slug === slug)?.templates ?? [])
+    .map((s) => templates.find((t) => t.slug === s))
+    .filter((t): t is TemplateEntry => !!t && !own.includes(t));
+  return [...own, ...listed];
+};
 export const getIndustries = () => industries;
 export const getIndustry = (slug: string) => industries.find((i) => i.slug === slug);
 export const getComparisons = () => comparisons;

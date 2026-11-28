@@ -7,7 +7,7 @@
 > Is a key taken? `npm run pages -- --check "plumbing deposit invoice"` (`--lang de` for German).
 > The site test fails when this file or the CSV is behind the site.
 
-**393 live pages** · last change 2026-11-28 · 795 more planned in [PLAN.md](PLAN.md)
+**397 live pages** · last change 2026-11-28 · 786 more planned in [PLAN.md](PLAN.md)
 
 ## Counts
 
@@ -15,7 +15,7 @@
 |---|---|---|
 | other English pages | 9 | legal 2, trust 2, generator 1, home 1, support 1, program 1, android 1 |
 | /compare | 21 | compare 20, hub 1 |
-| /industries | 44 | industry 43, hub 1 |
+| /industries | 48 | industry 47, hub 1 |
 | /templates | 82 | template 65, template (invoice type) 16, hub 1 |
 | /tools | 4 | tool 4 |
 | /da | 31 | template (trade) 10, template (invoice type) 10, tool 4, trust 2, generator 1, home 1, hub 1, support 1, android 1 |
@@ -40,7 +40,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 |---|---|---|---|---|
 | template | yes | 65 | 0–10 | 640 |
 | template (invoice type) | yes, en-only | 16 | 0–12 | 75 |
-| industry | yes | 43 | 0–10 | 420 |
+| industry | yes, en-only | 47 | 0–10 | 450 |
 | compare | en-only | 20 | 0 |  |
 | tool | yes | 4 | 4 |  |
 | generator | yes | 1 | 1 |  |
@@ -52,7 +52,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | android | yes | 1 | 1 |  |
 | trust | yes | 2 | 2 |  |
 
-**1177 language versions still to write** for live pages.
+**1207 language versions still to write** for live pages.
 
 ### invoicor.com: page type × language
 
@@ -61,7 +61,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | template | 65 | · | 10 | · | · | · | · | · | · | · | · |
 | template (trade) | · | 10 | · | 10 | 10 | · | · | · | · | 10 | · |
 | template (invoice type) | 16 | 10 | 12 | 12 | 8 | · | · | · | 10 | 10 | 3 |
-| industry | 43 | · | 10 | · | · | · | · | · | · | · | · |
+| industry | 47 | · | 10 | · | · | · | · | · | · | · | · |
 | compare | 20 | · | · | · | · | · | · | · | · | · | · |
 | tool | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
 | generator | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
@@ -77,7 +77,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 
 | Date | Pages | What |
 |---|---|---|
-| 2026-11-28 | 138 | template 15, translations 123 (10 languages: template (invoice type) 53, template (trade) 40, trust 20, industry 10) |
+| 2026-11-28 | 142 | template 15, industry 4, translations 123 (10 languages: template (invoice type) 53, template (trade) 40, trust 20, industry 10) |
 | 2026-11-27 | 48 | template (invoice type) 16, trust 2, translations 30 (7 languages: template (invoice type) 12, template 10, hub 8) |
 | 2026-11-26 | 53 | template 30, industry 23 |
 | 2026-11-18 | 124 | template 10, industry 10, compare 10, tool 4, hub 3, legal 2, generator 1, home 1, support 1, program 1, android 1, translations 80 (10 languages: tool 40, generator 10, home 10, support 10, android 10) |
@@ -135,7 +135,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /compare/zervant | zervant alternative | compare | en-only | 2026-11-18 |
 | /compare/zoho-invoice | zoho invoice alternative | compare | en-only | 2026-11-17 |
 
-### /industries (44)
+### /industries (48)
 
 | URL | Key | Type | Languages | Made |
 |---|---|---|---|---|
@@ -155,8 +155,10 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /industries/flooring-installers | invoice app for flooring installers | industry | yes | 2026-11-26 |
 | /industries/florists | invoice app for florists | industry | yes | 2026-11-26 |
 | /industries/freelance-designers | invoicing app for freelance designers | industry | yes | 2026-11-17 |
+| /industries/freelancers | invoice app for freelancers | industry | yes | 2026-11-28 |
 | /industries/general-contractors | invoice app for contractors | industry | yes | 2026-11-17 |
 | /industries/hair-makeup-artists | invoice app for makeup artists | industry | yes | 2026-11-18 |
+| /industries/home-service-businesses | invoice app for home service businesses | industry | en-only | 2026-11-28 |
 | /industries/interior-designers | invoice app for interior designers | industry | yes | 2026-11-26 |
 | /industries/junk-removal | invoice app for junk removal businesses | industry | yes | 2026-11-26 |
 | /industries/landscaping-lawn-care | landscaping invoicing software | industry | yes | 2026-11-17 |
@@ -174,9 +176,11 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /industries/pool-service | invoice app for pool service companies | industry | yes | 2026-11-26 |
 | /industries/pressure-washing | invoice app for pressure washing businesses | industry | yes | 2026-11-26 |
 | /industries/roofers | roofing invoice app | industry | yes | 2026-11-18 |
+| /industries/self-employed | invoice app for self employed | industry | yes | 2026-11-28 |
 | /industries/snow-removal | invoice app for snow removal businesses | industry | yes | 2026-11-26 |
 | /industries/social-media-managers | invoice app for social media managers | industry | yes | 2026-11-26 |
 | /industries/tile-installers | invoice app for tile installers | industry | yes | 2026-11-26 |
+| /industries/tradespeople | invoice app for tradespeople | industry | yes | 2026-11-28 |
 | /industries/translators | invoice app for translators | industry | yes | 2026-11-26 |
 | /industries/tree-service | invoice app for tree service companies | industry | yes | 2026-11-26 |
 | /industries/tutors | invoice app for tutors | industry | yes | 2026-11-18 |

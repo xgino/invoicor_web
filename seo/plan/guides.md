@@ -80,6 +80,7 @@ _None yet._
 - **Group:** GU1–GU10 · **Score:** 4 (search results 2026-11-28: many dedicated pages (stripe.com, freshbooks.com, honeybook.com)) · **Intent:** learn (how-to) · **Languages:** yes
 - **Write about:** Needs task S7 (the guide page type). The process from the first client: agree the rate and terms in writing, what to ask the client for (legal name, billing email, PO number, tax ID), how to bill (per project, hourly, day rate, deposit then final: link the D pages), send and track, set money aside for tax (hedged per country), foreign clients (currency, reverse charge: link). A worked first freelance invoice. Only what BRAND.md §10 backs up. FAQ: do I need a business to invoice, a client asks for a W-9 or a tax number, how much to charge (link /tools/hourly-rate-calculator).
 - **Don't write about:** The freelance invoice document (/templates/freelance-invoice), the app pitch (/industries/freelancers once it exists), the field templates (design, writing, web): link them.
+- **Already covered (link, don't repeat):** /industries/freelancers (“invoice app for freelancers”)
 - **Notes:** local: als Freiberufler Rechnung schreiben (de), factureren als zzp'er (nl), facturer en freelance (fr), cómo facturar como autónomo (es)
 
 #### GU10 · /guides/how-to-track-invoices
