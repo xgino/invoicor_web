@@ -6,6 +6,10 @@
 /free-estimate-generator
 /free-proforma-invoice-generator
 /free-credit-note-generator
+/free-purchase-order-generator
+/free-delivery-note-generator
+/free-statement-of-account-generator
+/free-work-order-generator
 /templates
 /templates/photography
 /templates/plumbing

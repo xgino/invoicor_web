@@ -7,7 +7,7 @@
 > `npm run pages:gaps -- de` (a language), `-- de D` (and a letter). Data: [pages/](pages/);
 > then `npm run pages`.
 
-**949 language versions missing** for 139 of 154 live pages · 949 can be written now, 0 wait for a task (the **Needs** column).
+**989 language versions missing** for 143 of 158 live pages · 989 can be written now, 0 wait for a task (the **Needs** column).
 
 Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet), **–** parked on purpose (no local demand; the reason is in its row).
 
@@ -19,7 +19,7 @@ Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet
 | [D · Invoice types (general documents)](#d-invoice-types-general-documents) | 14 | 5 | 12 | none |  | 3 |  |  | 1 | 1 | 7 |  |  |  |
 | [I · Industry pages ("invoice app for …")](#i-industry-pages-invoice-app-for-) | 46 | 0 | 427 | none | 13 | 46 | 46 | 46 | 46 | 46 | 46 | 46 | 46 | 46 |
 | [TL · Free tools](#tl-free-tools) | 4 | 4 | 0 | none |  |  |  |  |  |  |  |  |  |  |
-| [G · Generators](#g-generators) | 5 | 1 | 40 | none | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
+| [G · Generators](#g-generators) | 9 | 1 | 80 | none | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 |
 | [GU · Guides](#gu-guides) | 9 | 0 | 90 | none | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 |
 | [P · Core pages, hubs, trust and legal](#p-core-pages-hubs-trust-and-legal) | 11 | 5 | 52 | none | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 6 | 6 | 6 |
 
@@ -181,6 +181,10 @@ Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet
 | G3 | /free-estimate-generator |  | · | · | · | · | · | · | · | · | · | · |
 | G4 | /free-proforma-invoice-generator |  | · | · | · | · | · | · | · | · | · | · |
 | G5 | /free-credit-note-generator |  | · | · | · | · | · | · | · | · | · | · |
+| G6 | /free-purchase-order-generator |  | · | · | · | · | · | · | · | · | · | · |
+| G7 | /free-delivery-note-generator |  | · | · | · | · | · | · | · | · | · | · |
+| G8 | /free-statement-of-account-generator |  | · | · | · | · | · | · | · | · | · | · |
+| G10 | /free-work-order-generator |  | · | · | · | · | · | · | · | · | · | · |
 
 ## GU Guides
 

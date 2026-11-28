@@ -8,7 +8,7 @@
 > exists today: [PAGES.md](PAGES.md). Data: [pages/](pages/) (`id`, `brief`,
 > `avoid`), groups and tasks: `scripts/pages-items.mjs`. After any change: `npm run pages`.
 
-**438 / 4,000 pages live** (11%) · planned: 665 English and local pages + 5,488 language versions · **6,591 when everything is built** (fewer after the demand gate parks the weak ones)
+**442 / 4,000 pages live** (11%) · planned: 660 English and local pages + 5,478 language versions · **6,580 when everything is built** (fewer after the demand gate parks the weak ones)
 
 ## How to run
 
@@ -42,13 +42,13 @@ Say which: "do D4" (one page and its language versions), "do D4-de" (one languag
 | [Free tools](#free-tools-tl) | TL1–TL113 | 10 | 4 | 89 | 40/730 |
 | [Country pages (English)](#country-pages-english-ct) | CT1–CT39 | 6 | 0 | 39 | 0/10 |
 | [Local pages (in the country's own language)](#local-pages-in-the-countrys-own-language-lo) | LO1–LO74 | 8 | 0 | 71 | none |
-| [Generators](#generators-g) | G1–G10 | 3 | 5 | 5 | 10/100 |
+| [Generators](#generators-g) | G1–G10 | 3 | 9 | 0 | 10/90 |
 | [Guides](#guides-gu) | GU1–GU10 | 1 | 10 | 0 | 0/90 |
 | [Core pages, hubs, trust and legal](#core-pages-hubs-trust-and-legal-p) | P1–P20 | 5 | 12 | 8 | 58/130 |
 
 ## Best next (by score)
 
-The groups that can be built now (no task in the way), best first: the average `score` of their planned pages (blank counts as 3; how to score: [RULES.md §3](RULES.md#3-planning-new-items)), ties in the suggested order below. 205 of 665 planned pages are scored.
+The groups that can be built now (no task in the way), best first: the average `score` of their planned pages (blank counts as 3; how to score: [RULES.md §3](RULES.md#3-planning-new-items)), ties in the suggested order below. 205 of 660 planned pages are scored.
 
 | # | Group | Pages to build | Score | Scored |
 |---|---|---|---|---|
@@ -66,16 +66,16 @@ The groups that can be built now (no task in the way), best first: the average `
 | 12 | [D21–D30](#d21d30-invoice-types-ii-special-cases-self-billing-revised-paid-po-) Invoice types II: special cases (self-billing, revised, paid, PO …) | 10 | 3.0 | 0/10 |
 | 13 | [B21–B40](#b21b40-billing-types-ii) Billing types II | 20 | 3.0 | 0/20 |
 | 14 | [T121–T140](#t121t140-beauty-creative-specialist) Beauty, creative, specialist | 20 | 3.0 | 2/20 |
-| 15 | [G6–G10](#g6g10-document-generators-ii-purchase-order-delivery-note-statement-debit-note-work-order) Document generators II (purchase order, delivery note, statement, debit note, work order) | 5 | 3.0 | 0/5 |
+| 15 | [P12–P15](#p12p15-features-security-the-countries-hub-and-the-german-impressum) Features, security, the countries hub and the German Impressum | 4 | 3.0 | 0/4 |
 
-And 37 more ready groups. Waiting for a task: **S4** (TL26–TL45, TL76–TL90, TL91–TL106, TL107–TL113) · **S3** (CT1–CT7, CT8–CT13, CT14–CT23, CT24–CT31, CT32–CT35, CT36–CT39, LO1–LO12, LO33–LO40, LO41–LO45, LO46–LO51, LO52–LO59, LO60–LO66, LO67–LO71) · **S5** (P16–P19).
+And 36 more ready groups. Waiting for a task: **S4** (TL26–TL45, TL76–TL90, TL91–TL106, TL107–TL113) · **S3** (CT1–CT7, CT8–CT13, CT14–CT23, CT24–CT31, CT32–CT35, CT36–CT39, LO1–LO12, LO33–LO40, LO41–LO45, LO46–LO51, LO52–LO59, LO60–LO66, LO67–LO71) · **S5** (P16–P19).
 
 ## Suggested order
 
 The groups and tasks in the order that pays off most (parents first, bigger searches first, code
 before the pages that need it). A group's language versions follow once its English pages are live.
 
-~~S1~~ → ~~D1–D20~~ → ~~P10–P11~~ → ~~T141–T156~~ → ~~I144–I152~~ → ~~C21–C40~~ → **TL5–TL15** → **TL63–TL75** → ~~S6~~ → ~~G2–G5~~ → **S5** → **P16–P19** → ~~S7~~ → ~~GU1–GU10~~ → ~~P20–P20~~ → **B1–B20** → **I138–I143** → **I134–I137** → **T51–T60** → **S2** → **T61–T80** → **I44–I53** → **I153–I162** → **S3** → **CT1–CT7** → **LO13–LO32** → **LO1–LO12** → **LO33–LO40** → **TL16–TL25** → **TL55–TL62** → **TL46–TL54** → **D21–D30** → **T81–T100** → **I54–I73** → **CT8–CT13** → **LO41–LO45** → **T101–T120** → **I74–I93** → **B21–B40** → **T121–T140** → **I94–I113** → **I114–I133** → **S4** → **TL26–TL45** → ~~S8~~ → **G6–G10** → **P12–P15** → **CT14–CT23** → **C41–C48** → **C49–C54** → **C88–C92** → **T157–T174** → **T175–T192** → **T193–T207** → **T208–T222** → **T223–T237** → **T238–T252** → **T253–T262** → **T263–T274** → **T275–T289** → **T290–T301** → **T302–T313** → **LO46–LO51** → **LO52–LO59** → **LO60–LO66** → **LO67–LO71** → **CT36–CT39** → **C60–C68** → **C69–C74** → **C75–C81** → **C93–C97** → **C55–C59** → **C82–C87** → **TL91–TL106** → **TL107–TL113** → **TL76–TL90** → **CT24–CT31** → **CT32–CT35** → **I163–I169** → **I170–I179** → **I180–I190** → **I191–I200** → **I201–I209** → **I210–I220** → **I221–I230** → **I231–I239**
+~~S1~~ → ~~D1–D20~~ → ~~P10–P11~~ → ~~T141–T156~~ → ~~I144–I152~~ → ~~C21–C40~~ → **TL5–TL15** → **TL63–TL75** → ~~S6~~ → ~~G2–G5~~ → **S5** → **P16–P19** → ~~S7~~ → ~~GU1–GU10~~ → ~~P20–P20~~ → **B1–B20** → **I138–I143** → **I134–I137** → **T51–T60** → **S2** → **T61–T80** → **I44–I53** → **I153–I162** → **S3** → **CT1–CT7** → **LO13–LO32** → **LO1–LO12** → **LO33–LO40** → **TL16–TL25** → **TL55–TL62** → **TL46–TL54** → **D21–D30** → **T81–T100** → **I54–I73** → **CT8–CT13** → **LO41–LO45** → **T101–T120** → **I74–I93** → **B21–B40** → **T121–T140** → **I94–I113** → **I114–I133** → **S4** → **TL26–TL45** → ~~S8~~ → ~~G6–G10~~ → **P12–P15** → **CT14–CT23** → **C41–C48** → **C49–C54** → **C88–C92** → **T157–T174** → **T175–T192** → **T193–T207** → **T208–T222** → **T223–T237** → **T238–T252** → **T253–T262** → **T263–T274** → **T275–T289** → **T290–T301** → **T302–T313** → **LO46–LO51** → **LO52–LO59** → **LO60–LO66** → **LO67–LO71** → **CT36–CT39** → **C60–C68** → **C69–C74** → **C75–C81** → **C93–C97** → **C55–C59** → **C82–C87** → **TL91–TL106** → **TL107–TL113** → **TL76–TL90** → **CT24–CT31** → **CT32–CT35** → **I163–I169** → **I170–I179** → **I180–I190** → **I191–I200** → **I201–I209** → **I210–I220** → **I221–I230** → **I231–I239**
 
 ## Tasks (S): code, no pages
 
@@ -1587,12 +1587,12 @@ Rules: [RULES.md § G · Generators](RULES.md#g--generators) · every brief: [pl
 
 ### G6–G10: Document generators II (purchase order, delivery note, statement, debit note, work order)
 
-- [ ] **G6–G10** · 0/5 live · needs task S8 · [languages](#g6g10-in-every-language): 0/50
-  - [ ] **G6** [/free-purchase-order-generator](plan/generators.md#g6--free-purchase-order-generator) purchase order generator
-  - [ ] **G7** [/free-delivery-note-generator](plan/generators.md#g7--free-delivery-note-generator) delivery note generator
-  - [ ] **G8** [/free-statement-of-account-generator](plan/generators.md#g8--free-statement-of-account-generator) statement of account generator
-  - [ ] **G9** [/free-debit-note-generator](plan/generators.md#g9--free-debit-note-generator) debit note generator
-  - [ ] **G10** [/free-work-order-generator](plan/generators.md#g10--free-work-order-generator) work order generator
+- [x] **G6–G10** · 4/4 live · 1 parked · needs task S8 · [languages](#g6g10-in-every-language): 0/40
+  - [x] **G6** [/free-purchase-order-generator](https://invoicor.com/free-purchase-order-generator) purchase order generator
+  - [x] **G7** [/free-delivery-note-generator](https://invoicor.com/free-delivery-note-generator) delivery note generator
+  - [x] **G10** [/free-work-order-generator](https://invoicor.com/free-work-order-generator) work order generator
+  - [x] **G8** [/free-statement-of-account-generator](https://invoicor.com/free-statement-of-account-generator) statement of account generator
+  - ~~**G9** /free-debit-note-generator~~ parked: local: note de débit (fr, Belgium), debetnota (nl), nota de débito (es); rare in de and the Nordics: park there if no search; demand gate 2026-11-28: 'debit note generator' returns accounting-software help pages (Oracle, Zoho, Odoo, ERPNext) and Indian GST tools (edesy.in); one small generator (depositfix.com). The debit note mode stays in the generator (task S8); unpark with Search Console evidence
 
 ## Guides (GU)
 
@@ -2489,18 +2489,18 @@ Document generators (receipt, estimate, proforma, credit note) · 4 pages
 
 ### G6–G10 in every language
 
-Document generators II (purchase order, delivery note, statement, debit note, work order) · 5 pages
+Document generators II (purchase order, delivery note, statement, debit note, work order) · 4 pages
 
-- [ ] [**G6–G10 in German**](plan/languages/de.md#g6g10-in-german) · 0/5
-- [ ] [**G6–G10 in Spanish**](plan/languages/es.md#g6g10-in-spanish) · 0/5
-- [ ] [**G6–G10 in French**](plan/languages/fr.md#g6g10-in-french) · 0/5
-- [ ] [**G6–G10 in Dutch**](plan/languages/nl.md#g6g10-in-dutch) · 0/5
-- [ ] [**G6–G10 in Swedish**](plan/languages/sv.md#g6g10-in-swedish) · 0/5
-- [ ] [**G6–G10 in Danish**](plan/languages/da.md#g6g10-in-danish) · 0/5
-- [ ] [**G6–G10 in Norwegian (Bokmål)**](plan/languages/nb.md#g6g10-in-norwegian-bokmål) · 0/5
-- [ ] [**G6–G10 in Italian**](plan/languages/it.md#g6g10-in-italian) · 0/5
-- [ ] [**G6–G10 in Portuguese**](plan/languages/pt.md#g6g10-in-portuguese) · 0/5
-- [ ] [**G6–G10 in Polish**](plan/languages/pl.md#g6g10-in-polish) · 0/5
+- [ ] [**G6–G10 in German**](plan/languages/de.md#g6g10-in-german) · 0/4
+- [ ] [**G6–G10 in Spanish**](plan/languages/es.md#g6g10-in-spanish) · 0/4
+- [ ] [**G6–G10 in French**](plan/languages/fr.md#g6g10-in-french) · 0/4
+- [ ] [**G6–G10 in Dutch**](plan/languages/nl.md#g6g10-in-dutch) · 0/4
+- [ ] [**G6–G10 in Swedish**](plan/languages/sv.md#g6g10-in-swedish) · 0/4
+- [ ] [**G6–G10 in Danish**](plan/languages/da.md#g6g10-in-danish) · 0/4
+- [ ] [**G6–G10 in Norwegian (Bokmål)**](plan/languages/nb.md#g6g10-in-norwegian-bokmål) · 0/4
+- [ ] [**G6–G10 in Italian**](plan/languages/it.md#g6g10-in-italian) · 0/4
+- [ ] [**G6–G10 in Portuguese**](plan/languages/pt.md#g6g10-in-portuguese) · 0/4
+- [ ] [**G6–G10 in Polish**](plan/languages/pl.md#g6g10-in-polish) · 0/4
 
 ### GU1–GU10 in every language
 

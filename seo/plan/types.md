@@ -155,6 +155,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Group:** D21–D30 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Billing a company that issued a purchase order: the PO number where their accounts team looks for it, the same item descriptions and prices as the PO, partial deliveries against one PO, why invoices without a PO get stuck (three-way match: hedge). Where to put the PO number in Invoicor (check: a reference field or the notes). Sample: a print job delivered in two parts against one PO.
 - **Don't write about:** Purchase orders themselves (not an Invoicor document); net terms (/tools/due-date-calculator: link it).
+- **Already covered (link, don't repeat):** /free-purchase-order-generator (“purchase order generator”)
 
 #### D28 · /templates/nonprofit-invoice
 

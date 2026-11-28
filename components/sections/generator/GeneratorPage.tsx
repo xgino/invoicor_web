@@ -35,6 +35,10 @@ export const DOC_PATHS: Record<DocPageKey, string> = {
   estimate: "/free-estimate-generator",
   proforma: "/free-proforma-invoice-generator",
   credit_note: "/free-credit-note-generator",
+  purchase_order: "/free-purchase-order-generator",
+  delivery_note: "/free-delivery-note-generator",
+  statement: "/free-statement-of-account-generator",
+  work_order: "/free-work-order-generator",
 };
 const DOC_LABELS: Record<DocPageKey | "invoice", string> = {
   invoice: "Invoice generator",
@@ -42,6 +46,10 @@ const DOC_LABELS: Record<DocPageKey | "invoice", string> = {
   estimate: "Estimate & quote generator",
   proforma: "Proforma invoice generator",
   credit_note: "Credit note generator",
+  purchase_order: "Purchase order generator",
+  delivery_note: "Delivery note generator",
+  statement: "Statement of account generator",
+  work_order: "Work order generator",
 };
 
 export async function GeneratorPage({ locale, doc }: { locale: Locale; doc?: DocPageKey }) {

@@ -8,7 +8,15 @@ import type { GeneratorDict } from "./en";
  * invoices only, so each page says so.
  */
 type Page = GeneratorDict["page"];
-export type DocPageKey = "receipt" | "estimate" | "proforma" | "credit_note";
+export type DocPageKey =
+  | "receipt"
+  | "estimate"
+  | "proforma"
+  | "credit_note"
+  | "purchase_order"
+  | "delivery_note"
+  | "statement"
+  | "work_order";
 
 const COMMON = {
   home: "Home",
@@ -544,6 +552,526 @@ export const DOC_PAGES: Record<DocPageKey, Page> = {
         question: "Does a credit note have a due date?",
         answer:
           "No. The generator hides the due date when you pick Credit Note. Say in the notes whether you'll refund the money or deduct it from the next invoice.",
+      },
+    ],
+  },
+
+  purchase_order: {
+    ...COMMON,
+    meta: {
+      title: "Free Purchase Order Generator: Make a PDF PO | Invoicor",
+      description:
+        "Make a purchase order online for free: what you're buying, quantities, prices, delivery date and address, as a PDF for your supplier. No signup.",
+    },
+    crumb: "Free purchase order generator",
+    eyebrow: "Free · no signup",
+    h1: "Free Purchase Order Generator",
+    lead: "Order from a supplier in writing: what you need, how many, at what price and by when, as a clean PDF purchase order. Free, no account needed.",
+    howTitle: "How to make a purchase order in 3 steps",
+    howDescription: "Create a purchase order online and download it as a PDF.",
+    steps: [
+      {
+        name: "Add your business and the supplier",
+        text: "Your business is the buyer at the top; the supplier goes where the client would on an invoice. The generator labels that box “Supplier”.",
+      },
+      {
+        name: "List what you're ordering",
+        text: "Each item with its supplier's product code if you have it, the quantity and the agreed price, plus the delivery date and, in the notes, the delivery address.",
+      },
+      {
+        name: "Download and send it",
+        text: "Check the preview and download the PDF. Ask the supplier to quote your PO number on their delivery note and invoice.",
+      },
+    ],
+    mustTitle: "What a purchase order should include",
+    mustIntro:
+      "A purchase order is your written order to a supplier. Once they accept it, it's the agreement their invoice will be checked against.",
+    mustHave: [
+      "The words “Purchase Order” and a PO number",
+      "The order date and the delivery date you need",
+      "Your business name, address and contact person",
+      "The supplier's name and address",
+      "Each item: description, product code, quantity and unit price",
+      "The total, with tax where it applies",
+      "Delivery address and any delivery instructions",
+      "Payment terms you've agreed with the supplier",
+    ],
+    typesTitle: "Purchase order, quote or invoice?",
+    types: [
+      {
+        title: "Quote",
+        text: "From the supplier: what they'd charge. It comes before your order.",
+      },
+      {
+        title: "Purchase order",
+        text: "From you, the buyer: what you're ordering at the agreed price.",
+      },
+      {
+        title: "Invoice",
+        text: "From the supplier, after delivery: the request to pay, quoting your PO number.",
+      },
+    ],
+    typesNote:
+      "Many businesses check every supplier invoice against the purchase order and the delivery note before paying. A PO number on all three makes that check take seconds.",
+    termsTitle: "Why bother with a purchase order?",
+    termsText:
+      "A purchase order puts the order in writing before money is committed: quantities, prices and dates are clear, and there's no argument later about what was agreed. When the supplier's invoice arrives, you compare it with your PO and with what was actually delivered, and pay only for what matches. For small businesses, it also keeps a record of what you ordered and from whom, which helps with budgets and with your accountant. Whether an accepted purchase order is a binding contract depends on its terms and your local law; for large orders, ask a professional.",
+    tipsTitle: "Purchase orders that save time later",
+    tips: [
+      {
+        title: "Use one PO number series",
+        text: "PO-0001, PO-0002: the generator switches the prefix when you pick Purchase Order. Ask suppliers to put the number on everything they send you.",
+      },
+      {
+        title: "Use the supplier's product codes",
+        text: "Their codes on your order mean the right item arrives, even when two products have similar names.",
+      },
+      {
+        title: "Put the delivery details in writing",
+        text: "The address, a contact person and any time window go in the notes. Missed deliveries usually start with a vague address.",
+      },
+    ],
+    vsTitle: "This generator or the Invoicor app?",
+    vsIntro:
+      "The generator makes purchase orders. The Invoicor app makes invoices only: it's for the other side, billing your own customers.",
+    vsCaption: "Free purchase order generator compared with the Invoicor app",
+    compare: [
+      ["Purchase orders", "Yes", "No, invoices only"],
+      ["Price", "Free", "{n} invoices free, then a plan"],
+      ["Watermark", "Small “Created with invoicor.com” line", "None"],
+      ["Line items", "Up to 10", "Up to 50 (Pro)"],
+      ["Where", "Any browser", "iPhone and iPad"],
+    ],
+    moreTitle: "On the supplier's side",
+    moreBefore: "If you also sell, see our",
+    moreAfter: ", or these:",
+    useCases: [
+      { href: "/templates/sales-invoice", label: "Sales invoice" },
+      { href: "/templates/commercial-invoice", label: "Commercial invoice" },
+      { href: "/templates/subcontractor-invoice", label: "Subcontractor invoice" },
+      { href: "/templates/equipment-rental", label: "Equipment rental" },
+    ],
+    faqTitle: "Free purchase order generator: questions",
+    faqs: [
+      {
+        question: "Is this purchase order generator free?",
+        answer:
+          "Yes. Making and downloading purchase orders here is free and needs no account. Each PDF has a small “Created with invoicor.com” line at the bottom.",
+      },
+      {
+        question: "Who sends a purchase order, the buyer or the seller?",
+        answer:
+          "The buyer. You send the purchase order to your supplier; the supplier later sends you an invoice that quotes your PO number.",
+      },
+      {
+        question: "What's the difference between a purchase order and an invoice?",
+        answer:
+          "A purchase order is the buyer's order before delivery; an invoice is the seller's request for payment after delivery. Pick Purchase Order or Invoice under “Document” and the generator changes the labels.",
+      },
+      {
+        question: "Is a purchase order legally binding?",
+        answer:
+          "Once the supplier accepts it, it usually forms part of the agreement, but that depends on its terms and local law. For large or unusual orders, ask a professional.",
+      },
+      {
+        question: "Does the Invoicor app make purchase orders?",
+        answer:
+          "No, the app makes invoices only. Make purchase orders here, in the free generator.",
+      },
+      {
+        question: "Can I order in another currency?",
+        answer:
+          "Yes. Pick one of 38 currencies and 11 languages, so a supplier abroad gets the order in a form they can use.",
+      },
+    ],
+  },
+
+  delivery_note: {
+    ...COMMON,
+    meta: {
+      title: "Free Delivery Note Generator: Packing Slip PDF | Invoicor",
+      description:
+        "Make a delivery note or packing slip online for free: items and quantities without prices, the delivery address and date, as a PDF. No signup.",
+    },
+    crumb: "Free delivery note generator",
+    eyebrow: "Free · no signup",
+    h1: "Free Delivery Note Generator",
+    lead: "Send goods with a delivery note: what's in the box and how many, with no prices on it. Free, no account, ready to print or send as a PDF.",
+    howTitle: "How to make a delivery note in 3 steps",
+    howDescription: "Create a delivery note or packing slip online and download it as a PDF.",
+    steps: [
+      {
+        name: "Add your business and the delivery address",
+        text: "Your details at the top; the customer and the address the goods go to in the “Deliver to” box.",
+      },
+      {
+        name: "List what's being delivered",
+        text: "Each item and its quantity. Prices and totals don't appear on a delivery note, so only the item list and quantities show.",
+      },
+      {
+        name: "Print it or send it",
+        text: "Download the PDF and put a copy in the parcel or hand it over on delivery. Leave space in the notes for a signature if you want proof of receipt.",
+      },
+    ],
+    mustTitle: "What a delivery note should include",
+    mustIntro:
+      "A delivery note travels with the goods. It tells the person unpacking what should be there and gives you a record of what was sent.",
+    mustHave: [
+      "The words “Delivery Note” and a number",
+      "The delivery date",
+      "Your business name and contact details",
+      "The customer and the delivery address",
+      "Each item with its description and quantity",
+      "The customer's order or PO number",
+      "The number of parcels, if there's more than one",
+      "A line for the receiver's name and signature",
+    ],
+    typesTitle: "Delivery note, packing slip or invoice?",
+    types: [
+      {
+        title: "Delivery note",
+        text: "Goes with the goods: what was delivered and how many, usually signed on arrival.",
+      },
+      {
+        title: "Packing slip",
+        text: "Much the same: the list in the parcel. Many businesses use the two names for one document.",
+      },
+      {
+        title: "Invoice",
+        text: "The request to pay, sent separately, with the prices the delivery note leaves out.",
+      },
+    ],
+    typesNote:
+      "Prices stay off the delivery note so the person receiving the goods, often not the one paying, doesn't see them, and so a gift or a resale parcel carries no price list.",
+    termsTitle: "Proof of delivery",
+    termsText:
+      "A delivery note signed by the receiver is your proof that the goods arrived, which settles most “we never got it” disputes. Note any damaged or missing items on it at the door. Many business customers check your invoice against their purchase order and the signed delivery note before they pay, so keep the order number on all three. In some countries transport documents have rules of their own; in Portugal, for example, goods in transit need a transport document communicated to the tax authority. Check what applies where you ship.",
+    tipsTitle: "Delivery notes that prevent disputes",
+    tips: [
+      {
+        title: "Match the customer's order",
+        text: "Use their item names and their order number. The person checking the delivery compares the two line by line.",
+      },
+      {
+        title: "Note part deliveries",
+        text: "If an order ships in parts, say so: “Delivery 1 of 2; 4 boxes to follow.” It stops a short delivery looking like an error.",
+      },
+      {
+        title: "Keep the signed copy",
+        text: "Photograph or scan the signed note and keep it with the invoice. It's the evidence if a payment is ever disputed.",
+      },
+    ],
+    vsTitle: "This generator or the Invoicor app?",
+    vsIntro:
+      "The generator makes delivery notes. The Invoicor app makes invoices only, so send the invoice from the app or this generator once the goods are delivered.",
+    vsCaption: "Free delivery note generator compared with the Invoicor app",
+    compare: [
+      ["Delivery notes", "Yes, without prices", "No, invoices only"],
+      ["Price", "Free", "{n} invoices free, then a plan"],
+      ["Watermark", "Small “Created with invoicor.com” line", "None"],
+      ["Saved clients and items", "This browser only", "Yes, on your account"],
+      ["Where", "Any browser", "iPhone and iPad"],
+    ],
+    moreTitle: "After the delivery",
+    moreBefore: "For the invoice that follows the delivery, see our",
+    moreAfter: ", or these:",
+    useCases: [
+      { href: "/templates/sales-invoice", label: "Sales invoice" },
+      { href: "/templates/commercial-invoice", label: "Commercial invoice" },
+      { href: "/templates/moving", label: "Moving" },
+      { href: "/templates/florist", label: "Florist" },
+    ],
+    faqTitle: "Free delivery note generator: questions",
+    faqs: [
+      {
+        question: "Is this delivery note generator free?",
+        answer:
+          "Yes. Making and downloading delivery notes here is free and needs no account. Each PDF has a small “Created with invoicor.com” line at the bottom.",
+      },
+      {
+        question: "Does a delivery note show prices?",
+        answer:
+          "No. When you pick Delivery Note, the generator hides the price columns and totals, so only items and quantities appear.",
+      },
+      {
+        question: "Is a packing slip the same as a delivery note?",
+        answer:
+          "Mostly, yes: both list what's in the shipment without prices. Some businesses use the packing slip inside the parcel and a delivery note for the receiver to sign.",
+      },
+      {
+        question: "How do I get it signed?",
+        answer:
+          "Print the PDF, or show it on your phone, and ask the receiver to sign and print their name. Add a line like “Received in good condition by:” in the notes.",
+      },
+      {
+        question: "Does the Invoicor app make delivery notes?",
+        answer:
+          "No, the app makes invoices only. Make delivery notes here, and the invoice in the app or this generator.",
+      },
+      {
+        question: "Can I make one delivery note for several parcels?",
+        answer:
+          "Yes. List everything that's shipped and note the number of parcels, for example “3 boxes”, in the notes.",
+      },
+    ],
+  },
+
+  statement: {
+    ...COMMON,
+    meta: {
+      title: "Free Statement of Account Generator: Make a PDF | Invoicor",
+      description:
+        "Make a statement of account online for free: open invoices, payments received and the balance due, as a PDF for your customer. No signup.",
+    },
+    crumb: "Free statement of account generator",
+    eyebrow: "Free · no signup",
+    h1: "Free Statement of Account Generator",
+    lead: "Show a customer where their account stands: the invoices, the payments and the balance still due, on one page. Free, no account needed.",
+    howTitle: "How to make a statement of account in 3 steps",
+    howDescription: "Create a customer statement of account online and download it as a PDF.",
+    steps: [
+      {
+        name: "Add your business and the customer",
+        text: "Your details and logo, then the customer whose account this is.",
+      },
+      {
+        name: "List the invoices and payments",
+        text: "One line per invoice (number, date, amount) and one per payment received, entered as a negative amount. Add any opening balance as the first line.",
+      },
+      {
+        name: "Download and send",
+        text: "The total shows as the balance due. Download the PDF and send it with a short note on how to pay what's outstanding.",
+      },
+    ],
+    mustTitle: "What a statement of account should include",
+    mustIntro:
+      "A statement summarises an account over a period. It doesn't replace the invoices; it shows how they and the payments add up.",
+    mustHave: [
+      "The word “Statement” and the statement date",
+      "The period it covers",
+      "Your business name and contact details",
+      "The customer's name and account details",
+      "Any opening balance from the previous statement",
+      "Each invoice with its number, date and amount",
+      "Each payment or credit with its date and amount",
+      "The balance due and how to pay it",
+    ],
+    typesTitle: "Statement, invoice or reminder?",
+    types: [
+      {
+        title: "Invoice",
+        text: "One sale, one request to pay. The statement refers to it; it doesn't replace it.",
+      },
+      {
+        title: "Statement",
+        text: "The whole account: every invoice, every payment and what's left.",
+      },
+      {
+        title: "Reminder",
+        text: "A message about one overdue invoice. A statement is calmer: it shows the full picture.",
+      },
+    ],
+    typesNote:
+      "Statements suit customers who buy from you often: instead of chasing invoices one by one, you show the account once a month.",
+    termsTitle: "Monthly statements for regular customers",
+    termsText:
+      "Businesses that sell to the same customers every week often send a statement at the start of each month. It catches invoices that slipped through, payments that went to the wrong invoice and credit notes nobody applied, before they turn into a dispute. List the open invoices with their dates so the customer can see which are overdue, show every payment you've received, and end with the balance due and your payment details. If the customer's figures differ from yours, the statement is where you find out quickly.",
+    tipsTitle: "Statements that get the balance paid",
+    tips: [
+      {
+        title: "Reference every invoice number",
+        text: "The customer's accounts team matches your statement to their records by invoice number. Without them, the statement can't be checked.",
+      },
+      {
+        title: "Show payments as negative lines",
+        text: "“Payment received 5 Dec: -$320” keeps the running total honest. The web generator accepts negative amounts for this.",
+      },
+      {
+        title: "Send it on the same day each month",
+        text: "A regular rhythm makes the statement routine for the customer, and late invoices stand out.",
+      },
+    ],
+    vsTitle: "This generator or the Invoicor app?",
+    vsIntro:
+      "The generator makes statements. The Invoicor app makes invoices only; its invoice list shows each invoice's status, which helps you put the statement together.",
+    vsCaption: "Free statement of account generator compared with the Invoicor app",
+    compare: [
+      ["Statements", "Yes", "No, invoices only"],
+      ["Negative lines (payments)", "Yes", "No"],
+      ["Price", "Free", "{n} invoices free, then a plan"],
+      ["Invoice history and status", "No", "Draft, sent, paid, overdue"],
+      ["Where", "Any browser", "iPhone and iPad"],
+    ],
+    moreTitle: "Related invoices",
+    moreBefore: "For the invoices a statement lists, see our",
+    moreAfter: ", or these:",
+    useCases: [
+      { href: "/templates/monthly-invoice", label: "Monthly invoice" },
+      { href: "/templates/past-due-invoice", label: "Past due invoice" },
+      { href: "/templates/sales-invoice", label: "Sales invoice" },
+      { href: "/guides/unpaid-invoice", label: "Unpaid invoices" },
+    ],
+    faqTitle: "Free statement of account generator: questions",
+    faqs: [
+      {
+        question: "Is this statement generator free?",
+        answer:
+          "Yes. Making and downloading statements here is free and needs no account. Each PDF has a small “Created with invoicor.com” line at the bottom.",
+      },
+      {
+        question: "What is a statement of account?",
+        answer:
+          "A summary of a customer's account over a period: the invoices you sent, the payments you received and the balance still due.",
+      },
+      {
+        question: "How do I show payments on the statement?",
+        answer:
+          "Add each payment as its own line with a negative amount, for example “Payment received 5 Dec” at -320. The total then shows the balance due.",
+      },
+      {
+        question: "Does a statement replace the invoices?",
+        answer:
+          "No. The invoices remain the documents for each sale; the statement summarises them and the payments.",
+      },
+      {
+        question: "Does the Invoicor app make statements?",
+        answer:
+          "No, the app makes invoices only. Make statements here; the app's invoice list shows which invoices are paid or overdue.",
+      },
+      {
+        question: "How often should I send a statement?",
+        answer:
+          "Monthly is common for regular customers, or whenever an account has several open invoices.",
+      },
+    ],
+  },
+
+  work_order: {
+    ...COMMON,
+    meta: {
+      title: "Free Work Order Generator: Make a PDF Work Order | Invoicor",
+      description:
+        "Make a work order online for free: the job, location, tasks, materials and completion date, as a PDF, then turn it into the invoice. No signup.",
+    },
+    crumb: "Free work order generator",
+    eyebrow: "Free · no signup",
+    h1: "Free Work Order Generator",
+    lead: "Put a job in writing before it starts: what's to be done, where, with which materials and by when. Then turn the same draft into the invoice.",
+    howTitle: "How to make a work order in 3 steps",
+    howDescription: "Create a work order online and download it as a PDF.",
+    steps: [
+      {
+        name: "Add your business and the customer",
+        text: "Your details, then the customer and, in the notes, the job address and who to contact on site.",
+      },
+      {
+        name: "Describe the work",
+        text: "The tasks, materials and expected hours with prices if agreed, and the completion date. The generator labels it as the completion date on the document.",
+      },
+      {
+        name: "Download, then invoice",
+        text: "Download the PDF for the job or the customer's sign-off. When the work is done, switch the same draft to Invoice and send it.",
+      },
+    ],
+    mustTitle: "What a work order should include",
+    mustIntro:
+      "A work order authorises a job and tells whoever does it what's expected. Include enough that nobody has to phone for details.",
+    mustHave: [
+      "The words “Work Order” and a number",
+      "The date and the completion date",
+      "Your business and the customer",
+      "The job address and site contact",
+      "The tasks, step by step",
+      "Materials and parts, with quantities",
+      "Expected hours and agreed prices, if any",
+      "A line for the customer's sign-off",
+    ],
+    typesTitle: "Work order, estimate or invoice?",
+    types: [
+      {
+        title: "Estimate",
+        text: "Before the job is agreed: what it will probably cost.",
+      },
+      {
+        title: "Work order",
+        text: "Once it's agreed: the instruction to do the work, with scope and dates.",
+      },
+      {
+        title: "Invoice",
+        text: "After the work: the request to pay, built from the work order's lines.",
+      },
+    ],
+    typesNote:
+      "Some businesses use work orders internally, from the office to a technician; others send them to the customer to sign before work starts. This generator handles both.",
+    termsTitle: "From work order to invoice",
+    termsText:
+      "A signed work order is your record that the customer authorised the job, which matters when the bill arrives. Note on it anything that changes during the job (extra parts, extra hours) and get those approved. When the job is finished, the invoice uses the same lines plus the approved changes, so the customer recognises every item. In this generator, switch the draft from Work Order to Invoice under “Document”: the lines stay, and the number, labels and dates change.",
+    tipsTitle: "Work orders that keep jobs on track",
+    tips: [
+      {
+        title: "Be specific about the scope",
+        text: "“Replace bathroom extractor fan, make good the ceiling” beats “bathroom work”. Specific scope stops scope creep.",
+      },
+      {
+        title: "Get a signature before you start",
+        text: "Ask the customer to sign the work order, on paper or by replying to the email. It's your authorisation.",
+      },
+      {
+        title: "Record changes as they happen",
+        text: "Write down extra work and who approved it during the job, not afterwards. It's what makes the final invoice easy to accept.",
+      },
+    ],
+    vsTitle: "This generator or the Invoicor app?",
+    vsIntro:
+      "The generator makes work orders. The Invoicor app makes invoices only: use the work order here, and invoice from the app or this generator when the job is done.",
+    vsCaption: "Free work order generator compared with the Invoicor app",
+    compare: [
+      ["Work orders", "Yes", "No, invoices only"],
+      ["Turn into an invoice", "Switch the same draft", "Create the invoice in the app"],
+      ["Price", "Free", "{n} invoices free, then a plan"],
+      ["Watermark", "Small “Created with invoicor.com” line", "None"],
+      ["Where", "Any browser", "iPhone and iPad"],
+    ],
+    moreTitle: "Invoices after the job",
+    moreBefore: "For the invoice that follows the work, see our",
+    moreAfter: ", or these:",
+    useCases: [
+      { href: "/templates/labor-and-materials-invoice", label: "Labor and materials invoice" },
+      { href: "/templates/handyman", label: "Handyman" },
+      { href: "/templates/hvac", label: "HVAC" },
+      { href: "/templates/appliance-repair", label: "Appliance repair" },
+    ],
+    faqTitle: "Free work order generator: questions",
+    faqs: [
+      {
+        question: "Is this work order generator free?",
+        answer:
+          "Yes. Making and downloading work orders here is free and needs no account. Each PDF has a small “Created with invoicor.com” line at the bottom.",
+      },
+      {
+        question: "What's the difference between a work order and an invoice?",
+        answer:
+          "A work order authorises and describes a job before or during the work; an invoice asks for payment after it. Here you can switch the same draft from one to the other.",
+      },
+      {
+        question: "Should a work order show prices?",
+        answer:
+          "It can. Many include agreed prices or an estimate of hours so the customer approves the cost along with the scope; internal work orders often leave them out.",
+      },
+      {
+        question: "Who signs a work order?",
+        answer:
+          "Usually the customer, to approve the work, and sometimes the technician on completion. Add the sign-off lines in the notes.",
+      },
+      {
+        question: "Does the Invoicor app make work orders?",
+        answer:
+          "No, the app makes invoices only. Make work orders here, and the invoice in the app or this generator.",
+      },
+      {
+        question: "Can I add my logo?",
+        answer:
+          "Yes. Upload a PNG or JPG of up to 500 KB and it appears at the top of the work order.",
       },
     ],
   },

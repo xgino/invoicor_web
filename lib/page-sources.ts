@@ -70,6 +70,10 @@ export function pageSources(root = process.cwd()): Record<string, unknown> {
   sources["/free-estimate-generator"] = DOC_PAGES.estimate;
   sources["/free-proforma-invoice-generator"] = DOC_PAGES.proforma;
   sources["/free-credit-note-generator"] = DOC_PAGES.credit_note;
+  sources["/free-purchase-order-generator"] = DOC_PAGES.purchase_order;
+  sources["/free-delivery-note-generator"] = DOC_PAGES.delivery_note;
+  sources["/free-statement-of-account-generator"] = DOC_PAGES.statement;
+  sources["/free-work-order-generator"] = DOC_PAGES.work_order;
   for (const l of LOCALES) {
     for (const e of getLocalTemplates(l)) sources[contentPath("templates", l, e.slug)] = e;
     for (const e of getLocalIndustries(l)) sources[contentPath("industries", l, e.slug)] = e;
