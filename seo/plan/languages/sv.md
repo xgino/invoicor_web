@@ -20,371 +20,121 @@
 
 ## T1–T20 in Swedish
 
-[ ] Trade templates 1–20 (built) · 0/20 live in sv
+[ ] Trade templates 1–20 (built) · 0/0 live in sv
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
-### T1-sv · /templates/photography → Swedish
+- ~~**T1-sv** /templates/photography~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-- [ ] **Live in sv**
-- **English page:** [photography invoice template](https://invoicor.com/templates/photography) (live: use it as the source)
-- **Search words:** "fakturamall [photography, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T2-sv** /templates/plumbing~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-### T2-sv · /templates/plumbing → Swedish
+- ~~**T3-sv** /templates/hvac~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-- [ ] **Live in sv**
-- **English page:** [plumbing invoice template](https://invoicor.com/templates/plumbing) (live: use it as the source)
-- **Search words:** "fakturamall [plumbing, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T4-sv** /templates/freelance-design~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-### T3-sv · /templates/hvac → Swedish
+- ~~**T5-sv** /templates/handyman~~ skipped in sv: parked 2026-11-28 (demand gate, sv): some demand, but parked by your decision: Swedish demand is about ROT/RUT invoices, which must show the deduction and the amount to pay; Invoicor's PDF shows the full total (deduction only in the notes) and can't send the claim to Skatteverket. Revisit when the app has a ROT/RUT deduction line.
 
-- [ ] **Live in sv**
-- **English page:** [hvac invoice template](https://invoicor.com/templates/hvac) (live: use it as the source)
-- **Search words:** "fakturamall [hvac, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T6-sv** /templates/videography~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-### T4-sv · /templates/freelance-design → Swedish
+- ~~**T7-sv** /templates/landscaping~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-- [ ] **Live in sv**
-- **English page:** [graphic design invoice template](https://invoicor.com/templates/freelance-design) (live: use it as the source)
-- **Search words:** "fakturamall [graphic design, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T8-sv** /templates/consulting~~ skipped in sv: parked 2026-11-28 (demand gate, sv): some demand, but parked by your decision: Swedish demand is about ROT/RUT invoices, which must show the deduction and the amount to pay; Invoicor's PDF shows the full total (deduction only in the notes) and can't send the claim to Skatteverket. Revisit when the app has a ROT/RUT deduction line.
 
-### T5-sv · /templates/handyman → Swedish
+- ~~**T9-sv** /templates/cleaning-services~~ skipped in sv: parked 2026-11-28 (demand gate, sv): some demand, but parked by your decision: Swedish demand is about ROT/RUT invoices, which must show the deduction and the amount to pay; Invoicor's PDF shows the full total (deduction only in the notes) and can't send the claim to Skatteverket. Revisit when the app has a ROT/RUT deduction line.
 
-- [ ] **Live in sv**
-- **English page:** [handyman invoice template](https://invoicor.com/templates/handyman) (live: use it as the source)
-- **Search words:** "fakturamall [handyman, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T10-sv** /templates/auto-detailing~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-### T6-sv · /templates/videography → Swedish
+- ~~**T11-sv** /templates/electrician~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-- [ ] **Live in sv**
-- **English page:** [videography invoice template](https://invoicor.com/templates/videography) (live: use it as the source)
-- **Search words:** "fakturamall [videography, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T12-sv** /templates/construction~~ skipped in sv: parked 2026-11-28 (demand gate, sv): some demand, but parked by your decision: Swedish demand is about ROT/RUT invoices, which must show the deduction and the amount to pay; Invoicor's PDF shows the full total (deduction only in the notes) and can't send the claim to Skatteverket. Revisit when the app has a ROT/RUT deduction line.
 
-### T7-sv · /templates/landscaping → Swedish
+- ~~**T13-sv** /templates/roofing~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-- [ ] **Live in sv**
-- **English page:** [landscaping invoice template](https://invoicor.com/templates/landscaping) (live: use it as the source)
-- **Search words:** "fakturamall [landscaping, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T14-sv** /templates/painting~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-### T8-sv · /templates/consulting → Swedish
+- ~~**T15-sv** /templates/web-development~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-- [ ] **Live in sv**
-- **English page:** [consulting invoice template](https://invoicor.com/templates/consulting) (live: use it as the source)
-- **Search words:** "fakturamall [consulting, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T16-sv** /templates/personal-training~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-### T9-sv · /templates/cleaning-services → Swedish
+- ~~**T17-sv** /templates/tutoring~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-- [ ] **Live in sv**
-- **English page:** [cleaning invoice template](https://invoicor.com/templates/cleaning-services) (live: use it as the source)
-- **Search words:** "fakturamall [cleaning, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T18-sv** /templates/catering~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-### T10-sv · /templates/auto-detailing → Swedish
+- ~~**T19-sv** /templates/moving~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-- [ ] **Live in sv**
-- **English page:** [auto detailing invoice template](https://invoicor.com/templates/auto-detailing) (live: use it as the source)
-- **Search words:** "fakturamall [auto detailing, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T11-sv · /templates/electrician → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [electrician invoice template](https://invoicor.com/templates/electrician) (live: use it as the source)
-- **Search words:** "fakturamall [electrician, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T12-sv · /templates/construction → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [construction invoice template](https://invoicor.com/templates/construction) (live: use it as the source)
-- **Search words:** "fakturamall [construction, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T13-sv · /templates/roofing → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [roofing invoice template](https://invoicor.com/templates/roofing) (live: use it as the source)
-- **Search words:** "fakturamall [roofing, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T14-sv · /templates/painting → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [painting invoice template](https://invoicor.com/templates/painting) (live: use it as the source)
-- **Search words:** "fakturamall [painting, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T15-sv · /templates/web-development → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [web development invoice template](https://invoicor.com/templates/web-development) (live: use it as the source)
-- **Search words:** "fakturamall [web development, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T16-sv · /templates/personal-training → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [personal trainer invoice template](https://invoicor.com/templates/personal-training) (live: use it as the source)
-- **Search words:** "fakturamall [personal trainer, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T17-sv · /templates/tutoring → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [tutoring invoice template](https://invoicor.com/templates/tutoring) (live: use it as the source)
-- **Search words:** "fakturamall [tutoring, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T18-sv · /templates/catering → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [catering invoice template](https://invoicor.com/templates/catering) (live: use it as the source)
-- **Search words:** "fakturamall [catering, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T19-sv · /templates/moving → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [moving company invoice template](https://invoicor.com/templates/moving) (live: use it as the source)
-- **Search words:** "fakturamall [moving company, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T20-sv · /templates/pest-control → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [pest control invoice template](https://invoicor.com/templates/pest-control) (live: use it as the source)
-- **Search words:** "fakturamall [pest control, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T20-sv** /templates/pest-control~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
 ## T21–T35 in Swedish
 
-[ ] Trade templates 21–35 (built) · 0/15 live in sv
+[ ] Trade templates 21–35 (built) · 0/0 live in sv
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
-### T21-sv · /templates/virtual-assistant → Swedish
+- ~~**T21-sv** /templates/virtual-assistant~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-- [ ] **Live in sv**
-- **English page:** [virtual assistant invoice template](https://invoicor.com/templates/virtual-assistant) (live: use it as the source)
-- **Search words:** "fakturamall [virtual assistant, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T22-sv** /templates/pet-sitting~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-### T22-sv · /templates/pet-sitting → Swedish
+- ~~**T23-sv** /templates/makeup-artist~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-- [ ] **Live in sv**
-- **English page:** [pet sitting invoice template](https://invoicor.com/templates/pet-sitting) (live: use it as the source)
-- **Search words:** "fakturamall [pet sitting, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T24-sv** /templates/carpentry~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-### T23-sv · /templates/makeup-artist → Swedish
+- ~~**T25-sv** /templates/flooring~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-- [ ] **Live in sv**
-- **English page:** [makeup artist invoice template](https://invoicor.com/templates/makeup-artist) (live: use it as the source)
-- **Search words:** "fakturamall [makeup artist, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T26-sv** /templates/tile-installation~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-### T24-sv · /templates/carpentry → Swedish
+- ~~**T27-sv** /templates/drywall~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-- [ ] **Live in sv**
-- **English page:** [carpentry invoice template](https://invoicor.com/templates/carpentry) (live: use it as the source)
-- **Search words:** "fakturamall [carpentry, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T28-sv** /templates/masonry~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-### T25-sv · /templates/flooring → Swedish
+- ~~**T29-sv** /templates/fence-installation~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-- [ ] **Live in sv**
-- **English page:** [flooring invoice template](https://invoicor.com/templates/flooring) (live: use it as the source)
-- **Search words:** "fakturamall [flooring, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T30-sv** /templates/pool-service~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-### T26-sv · /templates/tile-installation → Swedish
+- ~~**T31-sv** /templates/window-cleaning~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-- [ ] **Live in sv**
-- **English page:** [tile installation invoice template](https://invoicor.com/templates/tile-installation) (live: use it as the source)
-- **Search words:** "fakturamall [tile installation, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T32-sv** /templates/pressure-washing~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-### T27-sv · /templates/drywall → Swedish
+- ~~**T33-sv** /templates/tree-service~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-- [ ] **Live in sv**
-- **English page:** [drywall invoice template](https://invoicor.com/templates/drywall) (live: use it as the source)
-- **Search words:** "fakturamall [drywall, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T34-sv** /templates/snow-removal~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-### T28-sv · /templates/masonry → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [masonry invoice template](https://invoicor.com/templates/masonry) (live: use it as the source)
-- **Search words:** "fakturamall [masonry, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T29-sv · /templates/fence-installation → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [fence installation invoice template](https://invoicor.com/templates/fence-installation) (live: use it as the source)
-- **Search words:** "fakturamall [fence installation, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T30-sv · /templates/pool-service → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [pool service invoice template](https://invoicor.com/templates/pool-service) (live: use it as the source)
-- **Search words:** "fakturamall [pool service, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T31-sv · /templates/window-cleaning → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [window cleaning invoice template](https://invoicor.com/templates/window-cleaning) (live: use it as the source)
-- **Search words:** "fakturamall [window cleaning, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T32-sv · /templates/pressure-washing → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [pressure washing invoice template](https://invoicor.com/templates/pressure-washing) (live: use it as the source)
-- **Search words:** "fakturamall [pressure washing, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T33-sv · /templates/tree-service → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [tree service invoice template](https://invoicor.com/templates/tree-service) (live: use it as the source)
-- **Search words:** "fakturamall [tree service, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T34-sv · /templates/snow-removal → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [snow removal invoice template](https://invoicor.com/templates/snow-removal) (live: use it as the source)
-- **Search words:** "fakturamall [snow removal, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T35-sv · /templates/locksmith → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [locksmith invoice template](https://invoicor.com/templates/locksmith) (live: use it as the source)
-- **Search words:** "fakturamall [locksmith, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T35-sv** /templates/locksmith~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
 ## T36–T50 in Swedish
 
-[ ] Trade templates 36–50 (built) · 0/15 live in sv
+[ ] Trade templates 36–50 (built) · 0/0 live in sv
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
-### T36-sv · /templates/appliance-repair → Swedish
+- ~~**T36-sv** /templates/appliance-repair~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-- [ ] **Live in sv**
-- **English page:** [appliance repair invoice template](https://invoicor.com/templates/appliance-repair) (live: use it as the source)
-- **Search words:** "fakturamall [appliance repair, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T37-sv** /templates/junk-removal~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-### T37-sv · /templates/junk-removal → Swedish
+- ~~**T38-sv** /templates/carpet-cleaning~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-- [ ] **Live in sv**
-- **English page:** [junk removal invoice template](https://invoicor.com/templates/junk-removal) (live: use it as the source)
-- **Search words:** "fakturamall [junk removal, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T39-sv** /templates/interior-design~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-### T38-sv · /templates/carpet-cleaning → Swedish
+- ~~**T40-sv** /templates/remodeling~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-- [ ] **Live in sv**
-- **English page:** [carpet cleaning invoice template](https://invoicor.com/templates/carpet-cleaning) (live: use it as the source)
-- **Search words:** "fakturamall [carpet cleaning, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T41-sv** /templates/garage-door-repair~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-### T39-sv · /templates/interior-design → Swedish
+- ~~**T42-sv** /templates/dj~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-- [ ] **Live in sv**
-- **English page:** [interior design invoice template](https://invoicor.com/templates/interior-design) (live: use it as the source)
-- **Search words:** "fakturamall [interior design, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T43-sv** /templates/event-planning~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-### T40-sv · /templates/remodeling → Swedish
+- ~~**T44-sv** /templates/florist~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-- [ ] **Live in sv**
-- **English page:** [remodeling invoice template](https://invoicor.com/templates/remodeling) (live: use it as the source)
-- **Search words:** "fakturamall [remodeling, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T45-sv** /templates/massage-therapy~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-### T41-sv · /templates/garage-door-repair → Swedish
+- ~~**T46-sv** /templates/translation~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-- [ ] **Live in sv**
-- **English page:** [garage door repair invoice template](https://invoicor.com/templates/garage-door-repair) (live: use it as the source)
-- **Search words:** "fakturamall [garage door repair, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T47-sv** /templates/copywriting~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-### T42-sv · /templates/dj → Swedish
+- ~~**T48-sv** /templates/social-media-management~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-- [ ] **Live in sv**
-- **English page:** [dj invoice template](https://invoicor.com/templates/dj) (live: use it as the source)
-- **Search words:** "fakturamall [dj, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T49-sv** /templates/music-lessons~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
-### T43-sv · /templates/event-planning → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [event planner invoice template](https://invoicor.com/templates/event-planning) (live: use it as the source)
-- **Search words:** "fakturamall [event planner, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T44-sv · /templates/florist → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [florist invoice template](https://invoicor.com/templates/florist) (live: use it as the source)
-- **Search words:** "fakturamall [florist, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T45-sv · /templates/massage-therapy → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [massage therapy invoice template](https://invoicor.com/templates/massage-therapy) (live: use it as the source)
-- **Search words:** "fakturamall [massage therapy, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T46-sv · /templates/translation → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [translation invoice template](https://invoicor.com/templates/translation) (live: use it as the source)
-- **Search words:** "fakturamall [translation, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T47-sv · /templates/copywriting → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [copywriter invoice template](https://invoicor.com/templates/copywriting) (live: use it as the source)
-- **Search words:** "fakturamall [copywriter, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T48-sv · /templates/social-media-management → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [social media manager invoice template](https://invoicor.com/templates/social-media-management) (live: use it as the source)
-- **Search words:** "fakturamall [social media manager, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T49-sv · /templates/music-lessons → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [music teacher invoice template](https://invoicor.com/templates/music-lessons) (live: use it as the source)
-- **Search words:** "fakturamall [music teacher, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T50-sv · /templates/bookkeeping → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [bookkeeping invoice template](https://invoicor.com/templates/bookkeeping) (live: use it as the source)
-- **Search words:** "fakturamall [bookkeeping, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T50-sv** /templates/bookkeeping~~ skipped in sv: parked 2026-11-28 (demand gate, sv): weak (no Swedish site has per-trade invoice pages; demand gathers around ROT/RUT and omvänd byggmoms), and the ROT/RUT product gap
 
 ## T51–T60 in Swedish
 

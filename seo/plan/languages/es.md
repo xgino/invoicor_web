@@ -20,371 +20,266 @@
 
 ## T1–T20 in Spanish
 
-[ ] Trade templates 1–20 (built) · 0/20 live in es
+[ ] Trade templates 1–20 (built) · 8/16 live in es
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
 ### T1-es · /templates/photography → Spanish
 
-- [ ] **Live in es**
+- [x] **Live in es**: /es/plantillas/factura-fotografo
 - **English page:** [photography invoice template](https://invoicor.com/templates/photography) (live: use it as the source)
 - **Search words:** "plantilla factura [photography, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T2-es · /templates/plumbing → Spanish
 
-- [ ] **Live in es**
+- [x] **Live in es**: /es/plantillas/factura-fontanero
 - **English page:** [plumbing invoice template](https://invoicor.com/templates/plumbing) (live: use it as the source)
 - **Search words:** "plantilla factura [plumbing, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T3-es · /templates/hvac → Spanish
 
-- [ ] **Live in es**
+- [ ] **Live in es**: /es/plantillas/factura-instalador-climatizacion
 - **English page:** [hvac invoice template](https://invoicor.com/templates/hvac) (live: use it as the source)
 - **Search words:** "plantilla factura [hvac, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T4-es · /templates/freelance-design → Spanish
 
-- [ ] **Live in es**
+- [ ] **Live in es**: /es/plantillas/factura-disenador-grafico
 - **English page:** [graphic design invoice template](https://invoicor.com/templates/freelance-design) (live: use it as the source)
 - **Search words:** "plantilla factura [graphic design, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### T5-es · /templates/handyman → Spanish
+- ~~**T5-es** /templates/handyman~~ skipped in es: parked 2026-11-28 (demand gate, es): weak
 
-- [ ] **Live in es**
-- **English page:** [handyman invoice template](https://invoicor.com/templates/handyman) (live: use it as the source)
-- **Search words:** "plantilla factura [handyman, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T6-es · /templates/videography → Spanish
-
-- [ ] **Live in es**
-- **English page:** [videography invoice template](https://invoicor.com/templates/videography) (live: use it as the source)
-- **Search words:** "plantilla factura [videography, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T6-es** /templates/videography~~ skipped in es: parked 2026-11-28 (demand gate, es): weak
 
 ### T7-es · /templates/landscaping → Spanish
 
-- [ ] **Live in es**
+- [x] **Live in es**: /es/plantillas/factura-jardinero
 - **English page:** [landscaping invoice template](https://invoicor.com/templates/landscaping) (live: use it as the source)
 - **Search words:** "plantilla factura [landscaping, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T8-es · /templates/consulting → Spanish
 
-- [ ] **Live in es**
+- [ ] **Live in es**: /es/plantillas/factura-consultor
 - **English page:** [consulting invoice template](https://invoicor.com/templates/consulting) (live: use it as the source)
 - **Search words:** "plantilla factura [consulting, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T9-es · /templates/cleaning-services → Spanish
 
-- [ ] **Live in es**
+- [x] **Live in es**: /es/plantillas/factura-limpieza
 - **English page:** [cleaning invoice template](https://invoicor.com/templates/cleaning-services) (live: use it as the source)
 - **Search words:** "plantilla factura [cleaning, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T10-es · /templates/auto-detailing → Spanish
 
-- [ ] **Live in es**
+- [x] **Live in es**: /es/plantillas/factura-taller-mecanico
 - **English page:** [auto detailing invoice template](https://invoicor.com/templates/auto-detailing) (live: use it as the source)
 - **Search words:** "plantilla factura [auto detailing, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T11-es · /templates/electrician → Spanish
 
-- [ ] **Live in es**
+- [x] **Live in es**: /es/plantillas/factura-electricista
 - **English page:** [electrician invoice template](https://invoicor.com/templates/electrician) (live: use it as the source)
 - **Search words:** "plantilla factura [electrician, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T12-es · /templates/construction → Spanish
 
-- [ ] **Live in es**
+- [ ] **Live in es**: /es/plantillas/factura-construccion
 - **English page:** [construction invoice template](https://invoicor.com/templates/construction) (live: use it as the source)
 - **Search words:** "plantilla factura [construction, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### T13-es · /templates/roofing → Spanish
-
-- [ ] **Live in es**
-- **English page:** [roofing invoice template](https://invoicor.com/templates/roofing) (live: use it as the source)
-- **Search words:** "plantilla factura [roofing, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T13-es** /templates/roofing~~ skipped in es: parked 2026-11-28 (demand gate, es): weak
 
 ### T14-es · /templates/painting → Spanish
 
-- [ ] **Live in es**
+- [x] **Live in es**: /es/plantillas/factura-pintor
 - **English page:** [painting invoice template](https://invoicor.com/templates/painting) (live: use it as the source)
 - **Search words:** "plantilla factura [painting, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T15-es · /templates/web-development → Spanish
 
-- [ ] **Live in es**
+- [ ] **Live in es**: /es/plantillas/factura-desarrollador-web
 - **English page:** [web development invoice template](https://invoicor.com/templates/web-development) (live: use it as the source)
 - **Search words:** "plantilla factura [web development, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T16-es · /templates/personal-training → Spanish
 
-- [ ] **Live in es**
+- [ ] **Live in es**: /es/plantillas/factura-entrenador-personal
 - **English page:** [personal trainer invoice template](https://invoicor.com/templates/personal-training) (live: use it as the source)
 - **Search words:** "plantilla factura [personal trainer, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T17-es · /templates/tutoring → Spanish
 
-- [ ] **Live in es**
+- [x] **Live in es**: /es/plantillas/factura-clases-particulares
 - **English page:** [tutoring invoice template](https://invoicor.com/templates/tutoring) (live: use it as the source)
 - **Search words:** "plantilla factura [tutoring, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T18-es · /templates/catering → Spanish
 
-- [ ] **Live in es**
+- [ ] **Live in es**: /es/plantillas/factura-catering
 - **English page:** [catering invoice template](https://invoicor.com/templates/catering) (live: use it as the source)
 - **Search words:** "plantilla factura [catering, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T19-es · /templates/moving → Spanish
 
-- [ ] **Live in es**
+- [ ] **Live in es**: /es/plantillas/factura-mudanza
 - **English page:** [moving company invoice template](https://invoicor.com/templates/moving) (live: use it as the source)
 - **Search words:** "plantilla factura [moving company, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### T20-es · /templates/pest-control → Spanish
-
-- [ ] **Live in es**
-- **English page:** [pest control invoice template](https://invoicor.com/templates/pest-control) (live: use it as the source)
-- **Search words:** "plantilla factura [pest control, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T20-es** /templates/pest-control~~ skipped in es: parked 2026-11-28 (demand gate, es): weak
 
 ## T21–T35 in Spanish
 
-[ ] Trade templates 21–35 (built) · 0/15 live in es
+[ ] Trade templates 21–35 (built) · 1/4 live in es
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
-### T21-es · /templates/virtual-assistant → Spanish
+- ~~**T21-es** /templates/virtual-assistant~~ skipped in es: parked 2026-11-28 (demand gate, es): weak, and often the 15 % retention
 
-- [ ] **Live in es**
-- **English page:** [virtual assistant invoice template](https://invoicor.com/templates/virtual-assistant) (live: use it as the source)
-- **Search words:** "plantilla factura [virtual assistant, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T22-es · /templates/pet-sitting → Spanish
-
-- [ ] **Live in es**
-- **English page:** [pet sitting invoice template](https://invoicor.com/templates/pet-sitting) (live: use it as the source)
-- **Search words:** "plantilla factura [pet sitting, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T22-es** /templates/pet-sitting~~ skipped in es: parked 2026-11-28 (demand gate, es): weak
 
 ### T23-es · /templates/makeup-artist → Spanish
 
-- [ ] **Live in es**
+- [ ] **Live in es**: /es/plantillas/factura-maquilladora
 - **English page:** [makeup artist invoice template](https://invoicor.com/templates/makeup-artist) (live: use it as the source)
 - **Search words:** "plantilla factura [makeup artist, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T24-es · /templates/carpentry → Spanish
 
-- [ ] **Live in es**
+- [x] **Live in es**: /es/plantillas/factura-carpintero
 - **English page:** [carpentry invoice template](https://invoicor.com/templates/carpentry) (live: use it as the source)
 - **Search words:** "plantilla factura [carpentry, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### T25-es · /templates/flooring → Spanish
+- ~~**T25-es** /templates/flooring~~ skipped in es: parked 2026-11-28 (demand gate, es): weak
 
-- [ ] **Live in es**
-- **English page:** [flooring invoice template](https://invoicor.com/templates/flooring) (live: use it as the source)
-- **Search words:** "plantilla factura [flooring, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T26-es** /templates/tile-installation~~ skipped in es: parked 2026-11-28 (demand gate, es): weak
 
-### T26-es · /templates/tile-installation → Spanish
-
-- [ ] **Live in es**
-- **English page:** [tile installation invoice template](https://invoicor.com/templates/tile-installation) (live: use it as the source)
-- **Search words:** "plantilla factura [tile installation, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T27-es · /templates/drywall → Spanish
-
-- [ ] **Live in es**
-- **English page:** [drywall invoice template](https://invoicor.com/templates/drywall) (live: use it as the source)
-- **Search words:** "plantilla factura [drywall, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T27-es** /templates/drywall~~ skipped in es: parked 2026-11-28 (demand gate, es): weak; often subcontracting (inversión del sujeto pasivo)
 
 ### T28-es · /templates/masonry → Spanish
 
-- [ ] **Live in es**
+- [ ] **Live in es**: /es/plantillas/factura-albanil
 - **English page:** [masonry invoice template](https://invoicor.com/templates/masonry) (live: use it as the source)
 - **Search words:** "plantilla factura [masonry, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### T29-es · /templates/fence-installation → Spanish
+- ~~**T29-es** /templates/fence-installation~~ skipped in es: parked 2026-11-28 (demand gate, es): weak
 
-- [ ] **Live in es**
-- **English page:** [fence installation invoice template](https://invoicor.com/templates/fence-installation) (live: use it as the source)
-- **Search words:** "plantilla factura [fence installation, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T30-es** /templates/pool-service~~ skipped in es: parked 2026-11-28 (demand gate, es): weak
 
-### T30-es · /templates/pool-service → Spanish
+- ~~**T31-es** /templates/window-cleaning~~ skipped in es: parked 2026-11-28 (demand gate, es): weak; covered by factura-limpieza
 
-- [ ] **Live in es**
-- **English page:** [pool service invoice template](https://invoicor.com/templates/pool-service) (live: use it as the source)
-- **Search words:** "plantilla factura [pool service, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T32-es** /templates/pressure-washing~~ skipped in es: parked 2026-11-28 (demand gate, es): weak
 
-### T31-es · /templates/window-cleaning → Spanish
+- ~~**T33-es** /templates/tree-service~~ skipped in es: parked 2026-11-28 (demand gate, es): covered by factura-jardinero
 
-- [ ] **Live in es**
-- **English page:** [window cleaning invoice template](https://invoicor.com/templates/window-cleaning) (live: use it as the source)
-- **Search words:** "plantilla factura [window cleaning, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T32-es · /templates/pressure-washing → Spanish
-
-- [ ] **Live in es**
-- **English page:** [pressure washing invoice template](https://invoicor.com/templates/pressure-washing) (live: use it as the source)
-- **Search words:** "plantilla factura [pressure washing, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T33-es · /templates/tree-service → Spanish
-
-- [ ] **Live in es**
-- **English page:** [tree service invoice template](https://invoicor.com/templates/tree-service) (live: use it as the source)
-- **Search words:** "plantilla factura [tree service, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T34-es · /templates/snow-removal → Spanish
-
-- [ ] **Live in es**
-- **English page:** [snow removal invoice template](https://invoicor.com/templates/snow-removal) (live: use it as the source)
-- **Search words:** "plantilla factura [snow removal, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T34-es** /templates/snow-removal~~ skipped in es: parked 2026-11-28 (demand gate, es): no Spanish market
 
 ### T35-es · /templates/locksmith → Spanish
 
-- [ ] **Live in es**
+- [ ] **Live in es**: /es/plantillas/factura-cerrajero
 - **English page:** [locksmith invoice template](https://invoicor.com/templates/locksmith) (live: use it as the source)
 - **Search words:** "plantilla factura [locksmith, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ## T36–T50 in Spanish
 
-[ ] Trade templates 36–50 (built) · 0/15 live in es
+[ ] Trade templates 36–50 (built) · 1/9 live in es
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
 ### T36-es · /templates/appliance-repair → Spanish
 
-- [ ] **Live in es**
+- [ ] **Live in es**: /es/plantillas/factura-reparacion-electrodomesticos
 - **English page:** [appliance repair invoice template](https://invoicor.com/templates/appliance-repair) (live: use it as the source)
 - **Search words:** "plantilla factura [appliance repair, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### T37-es · /templates/junk-removal → Spanish
+- ~~**T37-es** /templates/junk-removal~~ skipped in es: parked 2026-11-28 (demand gate, es): weak
 
-- [ ] **Live in es**
-- **English page:** [junk removal invoice template](https://invoicor.com/templates/junk-removal) (live: use it as the source)
-- **Search words:** "plantilla factura [junk removal, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T38-es · /templates/carpet-cleaning → Spanish
-
-- [ ] **Live in es**
-- **English page:** [carpet cleaning invoice template](https://invoicor.com/templates/carpet-cleaning) (live: use it as the source)
-- **Search words:** "plantilla factura [carpet cleaning, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T38-es** /templates/carpet-cleaning~~ skipped in es: parked 2026-11-28 (demand gate, es): weak; covered by factura-limpieza
 
 ### T39-es · /templates/interior-design → Spanish
 
-- [ ] **Live in es**
+- [ ] **Live in es**: /es/plantillas/factura-interiorista
 - **English page:** [interior design invoice template](https://invoicor.com/templates/interior-design) (live: use it as the source)
 - **Search words:** "plantilla factura [interior design, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T40-es · /templates/remodeling → Spanish
 
-- [ ] **Live in es**
+- [x] **Live in es**: /es/plantillas/factura-reformas
 - **English page:** [remodeling invoice template](https://invoicor.com/templates/remodeling) (live: use it as the source)
 - **Search words:** "plantilla factura [remodeling, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### T41-es · /templates/garage-door-repair → Spanish
-
-- [ ] **Live in es**
-- **English page:** [garage door repair invoice template](https://invoicor.com/templates/garage-door-repair) (live: use it as the source)
-- **Search words:** "plantilla factura [garage door repair, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T41-es** /templates/garage-door-repair~~ skipped in es: parked 2026-11-28 (demand gate, es): weak
 
 ### T42-es · /templates/dj → Spanish
 
-- [ ] **Live in es**
+- [ ] **Live in es**: /es/plantillas/factura-dj
 - **English page:** [dj invoice template](https://invoicor.com/templates/dj) (live: use it as the source)
 - **Search words:** "plantilla factura [dj, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### T43-es · /templates/event-planning → Spanish
+- ~~**T43-es** /templates/event-planning~~ skipped in es: parked 2026-11-28 (demand gate, es): borderline; 15 % retention when billing businesses
 
-- [ ] **Live in es**
-- **English page:** [event planner invoice template](https://invoicor.com/templates/event-planning) (live: use it as the source)
-- **Search words:** "plantilla factura [event planner, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T44-es · /templates/florist → Spanish
-
-- [ ] **Live in es**
-- **English page:** [florist invoice template](https://invoicor.com/templates/florist) (live: use it as the source)
-- **Search words:** "plantilla factura [florist, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T44-es** /templates/florist~~ skipped in es: parked 2026-11-28 (demand gate, es): weak (only general recargo pages)
 
 ### T45-es · /templates/massage-therapy → Spanish
 
-- [ ] **Live in es**
+- [ ] **Live in es**: /es/plantillas/factura-masajista
 - **English page:** [massage therapy invoice template](https://invoicor.com/templates/massage-therapy) (live: use it as the source)
 - **Search words:** "plantilla factura [massage therapy, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T46-es · /templates/translation → Spanish
 
-- [ ] **Live in es**
+- [ ] **Live in es**: /es/plantillas/factura-traductor
 - **English page:** [translation invoice template](https://invoicor.com/templates/translation) (live: use it as the source)
 - **Search words:** "plantilla factura [translation, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T47-es · /templates/copywriting → Spanish
 
-- [ ] **Live in es**
+- [ ] **Live in es**: /es/plantillas/factura-redactor
 - **English page:** [copywriter invoice template](https://invoicor.com/templates/copywriting) (live: use it as the source)
 - **Search words:** "plantilla factura [copywriter, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T48-es · /templates/social-media-management → Spanish
 
-- [ ] **Live in es**
+- [ ] **Live in es**: /es/plantillas/factura-community-manager
 - **English page:** [social media manager invoice template](https://invoicor.com/templates/social-media-management) (live: use it as the source)
 - **Search words:** "plantilla factura [social media manager, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T49-es · /templates/music-lessons → Spanish
 
-- [ ] **Live in es**
+- [ ] **Live in es**: /es/plantillas/factura-clases-de-musica
 - **English page:** [music teacher invoice template](https://invoicor.com/templates/music-lessons) (live: use it as the source)
 - **Search words:** "plantilla factura [music teacher, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### T50-es · /templates/bookkeeping → Spanish
-
-- [ ] **Live in es**
-- **English page:** [bookkeeping invoice template](https://invoicor.com/templates/bookkeeping) (live: use it as the source)
-- **Search words:** "plantilla factura [bookkeeping, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T50-es** /templates/bookkeeping~~ skipped in es: parked 2026-11-28 (demand gate, es): weak, and the 15 % retention
 
 ## T51–T60 in Spanish
 

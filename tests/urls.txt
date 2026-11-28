@@ -257,6 +257,16 @@
 /es/plantillas/factura-con-suplidos
 /es/plantillas/factura-sin-iva
 /es/plantillas/factura-subcontratista
+/es/plantillas/factura-fontanero
+/es/plantillas/factura-electricista
+/es/plantillas/factura-pintor
+/es/plantillas/factura-carpintero
+/es/plantillas/factura-reformas
+/es/plantillas/factura-jardinero
+/es/plantillas/factura-limpieza
+/es/plantillas/factura-taller-mecanico
+/es/plantillas/factura-fotografo
+/es/plantillas/factura-clases-particulares
 /it/aiuto
 /pt/ajuda
 /pl/pomoc

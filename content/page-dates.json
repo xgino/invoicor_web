@@ -441,7 +441,15 @@
   },
   "/es/plantillas": {
     "updated": "2026-11-28",
-    "hash": "34f9004fceb0422b"
+    "hash": "c440c7d523423aa3"
+  },
+  "/es/plantillas/factura-carpintero": {
+    "updated": "2026-11-28",
+    "hash": "47097d7c222c4d51"
+  },
+  "/es/plantillas/factura-clases-particulares": {
+    "updated": "2026-11-28",
+    "hash": "0ea516655eda9490"
   },
   "/es/plantillas/factura-comercial-exportacion": {
     "updated": "2026-11-28",
@@ -459,13 +467,41 @@
     "updated": "2026-11-28",
     "hash": "0f225fbbf7e765b4"
   },
+  "/es/plantillas/factura-electricista": {
+    "updated": "2026-11-28",
+    "hash": "4ca957ae4bfcb6ef"
+  },
+  "/es/plantillas/factura-fontanero": {
+    "updated": "2026-11-28",
+    "hash": "3f94a9a6e59644b4"
+  },
+  "/es/plantillas/factura-fotografo": {
+    "updated": "2026-11-28",
+    "hash": "2374339a87c1e8bd"
+  },
+  "/es/plantillas/factura-jardinero": {
+    "updated": "2026-11-28",
+    "hash": "63498fc353a1759e"
+  },
+  "/es/plantillas/factura-limpieza": {
+    "updated": "2026-11-28",
+    "hash": "60821da7983ec069"
+  },
   "/es/plantillas/factura-mano-de-obra-y-materiales": {
     "updated": "2026-11-28",
     "hash": "a24535751384ce27"
   },
+  "/es/plantillas/factura-pintor": {
+    "updated": "2026-11-28",
+    "hash": "f5b882fc9dd41c65"
+  },
   "/es/plantillas/factura-recurrente": {
     "updated": "2026-11-28",
     "hash": "0eab0f60c3894544"
+  },
+  "/es/plantillas/factura-reformas": {
+    "updated": "2026-11-28",
+    "hash": "0306c8f4da425595"
   },
   "/es/plantillas/factura-sin-iva": {
     "updated": "2026-11-28",
@@ -474,6 +510,10 @@
   "/es/plantillas/factura-subcontratista": {
     "updated": "2026-11-28",
     "hash": "9ad622a9166bd533"
+  },
+  "/es/plantillas/factura-taller-mecanico": {
+    "updated": "2026-11-28",
+    "hash": "40bbf49257e81922"
   },
   "/es/sobre-nosotros": {
     "updated": "2026-11-28",
