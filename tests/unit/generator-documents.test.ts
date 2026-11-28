@@ -77,6 +77,34 @@ describe("generator document modes", () => {
     expect(d.invoice_number).toBe("EST-0001");
   });
 
+  it("gives the S8 documents their own behaviour", () => {
+    const po = filled("purchase_order");
+    expect(po).toContain(">Purchase Order<");
+    expect(po).toContain("Supplier");
+    expect(po).toContain("Delivery Date");
+    expect(po).not.toContain("https://pay.example.com/abc");
+    const dn = filled("delivery_note");
+    expect(dn).toContain(">Delivery Note<");
+    expect(dn).toContain("Deliver To");
+    expect(dn).toContain(".zone_totals{display:none!important}");
+    expect(filled("invoice")).not.toContain("zone_totals{display:none");
+    const st = filled("statement");
+    expect(st).toContain("Balance Due");
+    expect(st).toContain("https://pay.example.com/abc");
+    expect(filled("debit_note")).toContain("https://pay.example.com/abc");
+    expect(filled("work_order")).toContain("Completion Date");
+    expect(filled("delivery_note", "de")).toContain(">Lieferschein<");
+    expect(renumber("INV-0003", "invoice", "purchase_order")).toBe("PO-0003");
+  });
+
+  it("hides prices with classes every template has", () => {
+    for (const slug of data.templates) {
+      const html = template(slug);
+      expect(html, slug).toContain("items_table");
+      expect(html, slug).toContain("zone_totals");
+    }
+  });
+
   it("accepts only known types (saved drafts and ?doc= links)", () => {
     expect(isDocumentType("receipt")).toBe(true);
     expect(isDocumentType("contract")).toBe(false);

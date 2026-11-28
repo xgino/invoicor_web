@@ -346,12 +346,14 @@ export function BusinessArea({ draft, dispatch }: { draft: Draft; dispatch: Disp
 // ── 4. Client ────────────────────────────────────────────────────────────────
 
 export function ClientArea({ draft, dispatch }: { draft: Draft; dispatch: Dispatcher }) {
-  const { t } = useGt();
+  const { t, intl } = useGt();
   const c = draft.client;
   const set = (key: keyof Draft["client"]) => (value: string) =>
     dispatch({ type: "client", key, value });
+  // A purchase order (task S8) goes to a supplier: the heading says so; the fields stay the same.
+  const party = formWords(draft.document_type ?? "invoice", intl.slice(0, 2))?.party;
   return (
-    <Area step={4} title={t.clientTitle} hint={t.clientHint}>
+    <Area step={4} title={party ?? t.clientTitle} hint={party ? undefined : t.clientHint}>
       <TextField label={t.clientName} value={c.company_name} onChange={set("company_name")} wide />
       <TextField
         label={t.contactPerson}

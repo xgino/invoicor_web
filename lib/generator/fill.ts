@@ -1,4 +1,4 @@
-import { documentWords } from "./documents";
+import { HIDE_PRICES_CSS, documentWords } from "./documents";
 import { type Draft, toPayload } from "./draft";
 
 /**
@@ -268,6 +268,7 @@ export function buildReplacements(p: Payload, data: FillData, today = new Date()
     else if (doc.due) r["t.DUE_DATE"] = safe(doc.due);
     if (doc.total) r["t.TOTAL"] = safe(doc.total);
     if (!doc.payment) r.PAYMENT_URL = "";
+    if (doc.party) r["t.BILL_TO"] = safe(doc.party);
   }
 
   return r;
@@ -276,9 +277,13 @@ export function buildReplacements(p: Payload, data: FillData, today = new Date()
 /** Template HTML with every {{placeholder}} filled; unknown ones become empty, like the API. */
 export function fillHtml(html: string, p: Payload, data: FillData, today?: Date): string {
   const r = buildReplacements(p, data, today);
-  return html.replace(/\{\{([^}]+)\}\}/g, (match, key: string) =>
+  const filled = html.replace(/\{\{([^}]+)\}\}/g, (match, key: string) =>
     key in r ? r[key]! : /^ITEM_\d+_/.test(key) ? "" : match,
   );
+  // A delivery note (task S8) shows what was delivered, without prices or totals.
+  if (!documentWords(p.document_type ?? "invoice", p.language || "en")?.hidePrices) return filled;
+  const style = `<style>${HIDE_PRICES_CSS}</style>`;
+  return filled.includes("</head>") ? filled.replace("</head>", `${style}</head>`) : style + filled;
 }
 
 /** The filled preview, with the same watermark line the PDF gets (added before </body>). */

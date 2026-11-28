@@ -67,9 +67,9 @@ export const TASKS = [
   },
   {
     id: "S8",
-    done: false,
+    done: true,
     title: "Document modes II: purchase order, delivery note, statement, debit note, work order",
-    text: "The G6–G10 documents need more than new words: a purchase order is from the buyer (the parties swap), a delivery note hides prices, a statement lists invoices and payments instead of items, a work order turns into an invoice. Each needs its own fields in lib/generator/documents.ts and the template fill. The G6–G10 group waits for this (`needs`).",
+    text: "Done 2026-11-28 (R46): five more modes in lib/generator/documents.ts, words in all 11 languages: a purchase order names the supplier and a delivery date; a delivery note hides prices and totals (one stylesheet, the classes all 21 templates share) and says Deliver to; a statement totals as Balance Due (payments as negative lines); a debit note asks for payment like an invoice; a work order has a completion date. Invoices unchanged. G6–G10 can now be written.",
   },
   {
     id: "S7",
