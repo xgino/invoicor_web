@@ -7,7 +7,7 @@
 > Is a key taken? `npm run pages -- --check "plumbing deposit invoice"` (`--lang de` for German).
 > The site test fails when this file or the CSV is behind the site.
 
-**378 live pages** · last change 2026-11-28 · 811 more planned in [PLAN.md](PLAN.md)
+**393 live pages** · last change 2026-11-28 · 795 more planned in [PLAN.md](PLAN.md)
 
 ## Counts
 
@@ -16,7 +16,7 @@
 | other English pages | 9 | legal 2, trust 2, generator 1, home 1, support 1, program 1, android 1 |
 | /compare | 21 | compare 20, hub 1 |
 | /industries | 44 | industry 43, hub 1 |
-| /templates | 67 | template 50, template (invoice type) 16, hub 1 |
+| /templates | 82 | template 65, template (invoice type) 16, hub 1 |
 | /tools | 4 | tool 4 |
 | /da | 31 | template (trade) 10, template (invoice type) 10, tool 4, trust 2, generator 1, home 1, hub 1, support 1, android 1 |
 | /de | 44 | template (invoice type) 12, template 10, industry 10, tool 4, hub 2, trust 2, generator 1, home 1, support 1, android 1 |
@@ -38,7 +38,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 
 | Page type | Decision | English | Per other language | Still to write |
 |---|---|---|---|---|
-| template | yes | 50 | 0–10 | 490 |
+| template | yes | 65 | 0–10 | 640 |
 | template (invoice type) | yes, en-only | 16 | 0–12 | 75 |
 | industry | yes | 43 | 0–10 | 420 |
 | compare | en-only | 20 | 0 |  |
@@ -52,13 +52,13 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | android | yes | 1 | 1 |  |
 | trust | yes | 2 | 2 |  |
 
-**1027 language versions still to write** for live pages.
+**1177 language versions still to write** for live pages.
 
 ### invoicor.com: page type × language
 
 | Type | en | nl | de | fr | es | it | pt | pl | sv | da | nb |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| template | 50 | · | 10 | · | · | · | · | · | · | · | · |
+| template | 65 | · | 10 | · | · | · | · | · | · | · | · |
 | template (trade) | · | 10 | · | 10 | 10 | · | · | · | · | 10 | · |
 | template (invoice type) | 16 | 10 | 12 | 12 | 8 | · | · | · | 10 | 10 | 3 |
 | industry | 43 | · | 10 | · | · | · | · | · | · | · | · |
@@ -77,7 +77,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 
 | Date | Pages | What |
 |---|---|---|
-| 2026-11-28 | 123 | translations 123 (10 languages: template (invoice type) 53, template (trade) 40, trust 20, industry 10) |
+| 2026-11-28 | 138 | template 15, translations 123 (10 languages: template (invoice type) 53, template (trade) 40, trust 20, industry 10) |
 | 2026-11-27 | 48 | template (invoice type) 16, trust 2, translations 30 (7 languages: template (invoice type) 12, template 10, hub 8) |
 | 2026-11-26 | 53 | template 30, industry 23 |
 | 2026-11-18 | 124 | template 10, industry 10, compare 10, tool 4, hub 3, legal 2, generator 1, home 1, support 1, program 1, android 1, translations 80 (10 languages: tool 40, generator 10, home 10, support 10, android 10) |
@@ -184,27 +184,35 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /industries/web-developers | invoice app for freelance developers | industry | yes | 2026-11-18 |
 | /industries/window-cleaners | invoice app for window cleaners | industry | yes | 2026-11-26 |
 
-### /templates (67)
+### /templates (82)
 
 | URL | Key | Type | Languages | Made |
 |---|---|---|---|---|
 | /templates | invoice templates | hub | yes | 2026-11-18 |
 | /templates/appliance-repair | appliance repair invoice template | template | yes | 2026-11-26 |
+| /templates/architect | architect invoice template | template | yes | 2026-11-28 |
+| /templates/auto-body | auto body invoice template | template | yes | 2026-11-28 |
 | /templates/auto-detailing | auto detailing invoice template | template | yes | 2026-11-17 |
+| /templates/auto-repair | auto repair invoice template | template | yes | 2026-11-28 |
+| /templates/bartending | bartending invoice template | template | yes | 2026-11-28 |
 | /templates/bookkeeping | bookkeeping invoice template | template | yes | 2026-11-26 |
 | /templates/carpentry | carpentry invoice template | template | yes | 2026-11-26 |
 | /templates/carpet-cleaning | carpet cleaning invoice template | template | yes | 2026-11-26 |
 | /templates/catering | catering invoice template | template | yes | 2026-11-18 |
 | /templates/cleaning-services | cleaning invoice template | template | yes | 2026-11-17 |
 | /templates/commercial-invoice | commercial invoice template | template (invoice type) | yes | 2026-11-27 |
+| /templates/concrete | concrete invoice template | template | yes | 2026-11-28 |
 | /templates/construction | construction invoice template | template | yes | 2026-11-18 |
 | /templates/consulting | consulting invoice template | template | yes | 2026-11-17 |
 | /templates/copywriting | copywriter invoice template | template | yes | 2026-11-26 |
 | /templates/deposit-invoice | deposit invoice template | template (invoice type) | yes | 2026-11-27 |
 | /templates/dj | dj invoice template | template | yes | 2026-11-26 |
+| /templates/dog-grooming | dog grooming invoice template | template | yes | 2026-11-28 |
 | /templates/drywall | drywall invoice template | template | yes | 2026-11-26 |
 | /templates/electrician | electrician invoice template | template | yes | 2026-11-18 |
+| /templates/equipment-rental | equipment rental invoice template | template | yes | 2026-11-28 |
 | /templates/event-planning | event planner invoice template | template | yes | 2026-11-26 |
+| /templates/event-venue | event venue invoice template | template | yes | 2026-11-28 |
 | /templates/expense-reimbursement-invoice | reimbursement invoice template | template (invoice type) | yes | 2026-11-27 |
 | /templates/fence-installation | fence installation invoice template | template | yes | 2026-11-26 |
 | /templates/final-invoice | final invoice template | template (invoice type) | yes | 2026-11-27 |
@@ -213,6 +221,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /templates/freelance-design | graphic design invoice template | template | yes | 2026-11-17 |
 | /templates/freelance-invoice | freelance invoice template | template (invoice type) | yes | 2026-11-27 |
 | /templates/garage-door-repair | garage door repair invoice template | template | yes | 2026-11-26 |
+| /templates/hair-salon | hair salon invoice template | template | yes | 2026-11-28 |
 | /templates/handyman | handyman invoice template | template | yes | 2026-11-17 |
 | /templates/hourly-invoice | hourly invoice template | template (invoice type) | yes | 2026-11-27 |
 | /templates/hvac | hvac invoice template | template | yes | 2026-11-17 |
@@ -221,6 +230,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /templates/junk-removal | junk removal invoice template | template | yes | 2026-11-26 |
 | /templates/labor-and-materials-invoice | labor and materials invoice template | template (invoice type) | yes | 2026-11-27 |
 | /templates/landscaping | landscaping invoice template | template | yes | 2026-11-17 |
+| /templates/life-coaching | life coach invoice template | template | yes | 2026-11-28 |
 | /templates/locksmith | locksmith invoice template | template | yes | 2026-11-26 |
 | /templates/makeup-artist | makeup artist invoice template | template | yes | 2026-11-26 |
 | /templates/masonry | masonry invoice template | template | yes | 2026-11-26 |
@@ -235,10 +245,14 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /templates/personal-training | personal trainer invoice template | template | yes | 2026-11-18 |
 | /templates/pest-control | pest control invoice template | template | yes | 2026-11-18 |
 | /templates/pet-sitting | pet sitting invoice template | template | yes | 2026-11-26 |
+| /templates/phone-repair | phone repair invoice template | template | yes | 2026-11-28 |
 | /templates/photography | photography invoice template | template | yes | 2026-11-17 |
+| /templates/plastering | plastering invoice template | template | yes | 2026-11-28 |
 | /templates/plumbing | plumbing invoice template | template | yes | 2026-11-17 |
 | /templates/pool-service | pool service invoice template | template | yes | 2026-11-26 |
 | /templates/pressure-washing | pressure washing invoice template | template | yes | 2026-11-26 |
+| /templates/private-investigator | private investigator invoice template | template | yes | 2026-11-28 |
+| /templates/real-estate | real estate invoice template | template | yes | 2026-11-28 |
 | /templates/remodeling | remodeling invoice template | template | yes | 2026-11-26 |
 | /templates/retainer-invoice | retainer invoice template | template (invoice type) | yes | 2026-11-27 |
 | /templates/roofing | roofing invoice template | template | yes | 2026-11-18 |
@@ -251,6 +265,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /templates/translation | translation invoice template | template | yes | 2026-11-26 |
 | /templates/tree-service | tree service invoice template | template | yes | 2026-11-26 |
 | /templates/tutoring | tutoring invoice template | template | yes | 2026-11-18 |
+| /templates/upholstery | upholstery invoice template | template | yes | 2026-11-28 |
 | /templates/videography | videography invoice template | template | yes | 2026-11-17 |
 | /templates/virtual-assistant | virtual assistant invoice template | template | yes | 2026-11-26 |
 | /templates/web-development | web development invoice template | template | yes | 2026-11-18 |

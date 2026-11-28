@@ -563,6 +563,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Group:** I134–I137 · **Score:** not scored · **Intent:** app for my trade · **Languages:** yes
 - **Write about:** Same fields and depth as the live industry pages (content/industries.json): stats, 3 mistakes, 3 real app features, a real day, 5 line items, glossary, FAQs. Solo architects and small practices: phase billing, reimbursables, invoicing after a site visit from the iPhone. Honest: no time tracking or project accounting (link the Harvest and QuickBooks compares).
 - **Don't write about:** The template's content (/templates/architect).
+- **Already covered (link, don't repeat):** /templates/architect (“architect invoice template”)
 - **Notes:** template: architect
 
 #### I135 · /industries/real-estate-agents
@@ -571,6 +572,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Group:** I134–I137 · **Score:** not scored · **Intent:** app for my trade · **Languages:** yes
 - **Write about:** Same fields and depth as the live industry pages (content/industries.json): stats, 3 mistakes, 3 real app features, a real day, 5 line items, glossary, FAQs. Commission invoices to the brokerage, referral fees to other agents, flat-fee services. The app makes the invoice; it isn't a transaction or CRM tool.
 - **Don't write about:** The template's content (/templates/real-estate).
+- **Already covered (link, don't repeat):** /templates/real-estate (“real estate invoice template”)
 - **Notes:** template: real-estate
 
 #### I137 · /industries/equipment-rental-companies
@@ -579,6 +581,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Group:** I134–I137 · **Score:** not scored · **Intent:** app for my trade · **Languages:** yes
 - **Write about:** Same fields and depth as the live industry pages (content/industries.json): stats, 3 mistakes, 3 real app features, a real day, 5 line items, glossary, FAQs. Small rental yards and owner-operators with a few machines: day, week and month rates, delivery. Honest: no booking calendar, inventory or availability tracking.
 - **Don't write about:** The template's content (/templates/equipment-rental).
+- **Already covered (link, don't repeat):** /templates/equipment-rental (“equipment rental invoice template”)
 - **Notes:** template: equipment-rental
 
 #### I136 · /industries/private-investigators
@@ -587,6 +590,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Group:** I134–I137 · **Score:** 2 (small profession for an app search; the app's features are the same for every trade (doorway risk, RULES.md §5 I): build last, only with an 'invoice app / software for …' search found at the gate (plan review 2026-11-28)) · **Intent:** app for my trade · **Languages:** yes
 - **Write about:** Same fields and depth as the live industry pages (content/industries.json): stats, 3 mistakes, 3 real app features, a real day, 5 line items, glossary, FAQs. Invoicing from the field after a surveillance shift; a retainer invoice, then hourly; discreet line descriptions.
 - **Don't write about:** The template's content (/templates/private-investigator).
+- **Already covered (link, don't repeat):** /templates/private-investigator (“private investigator invoice template”)
 - **Notes:** template: private-investigator
 
 ### I138–I143: One trade per page: split the combined industry pages (6)
@@ -740,7 +744,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Group:** I153–I162 · **Score:** not scored · **Intent:** app for my trade · **Languages:** yes
 - **Write about:** Same fields and depth as the live industry pages (content/industries.json): stats, 3 mistakes, 3 real app features, a real day, 5 line items, glossary, FAQs. Flatwork by square foot, yards poured, pump and short-load fees passed on, deposits before the pour, progress billing on larger jobs.
 - **Don't write about:** The template's content (/templates/concrete, /templates/concrete-cutting): link it, don't repeat it; features outside BRAND.md §10.
-- **Already covered (link, don't repeat):** /industries/general-contractors (“invoice app for contractors”)
+- **Already covered (link, don't repeat):** /industries/general-contractors (“invoice app for contractors”) · /templates/concrete (“concrete invoice template”)
 - **Notes:** template: concrete, concrete-cutting
 
 #### I155 · /industries/gas-engineers
@@ -777,6 +781,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Group:** I170–I179 · **Score:** not scored · **Intent:** app for my trade · **Languages:** yes
 - **Write about:** Same fields and depth as the live industry pages (content/industries.json): stats, 3 mistakes, 3 real app features, a real day, 5 line items, glossary, FAQs. Insurance jobs with deductibles and supplements, customer-pay work, sublets, invoicing at pickup. Honest: no estimating software (CCC, Mitchell).
 - **Don't write about:** The template's content (/templates/auto-body, /templates/paintless-dent-repair): link it, don't repeat it; features outside BRAND.md §10.
+- **Already covered (link, don't repeat):** /templates/auto-body (“auto body invoice template”)
 - **Notes:** template: auto-body, paintless-dent-repair
 
 #### I172 · /industries/tire-shops
@@ -885,7 +890,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Group:** I191–I200 · **Score:** not scored · **Intent:** app for my trade · **Languages:** yes
 - **Write about:** Same fields and depth as the live industry pages (content/industries.json): stats, 3 mistakes, 3 real app features, a real day, 5 line items, glossary, FAQs. Small venues: hire fees, F&B minimums, damage deposits, payment schedules. Honest: no booking calendar.
 - **Don't write about:** The template's content (/templates/event-venue): link it, don't repeat it; features outside BRAND.md §10.
-- **Already covered (link, don't repeat):** /industries/event-planners (“invoice app for event planners”)
+- **Already covered (link, don't repeat):** /templates/event-venue (“event venue invoice template”) · /industries/event-planners (“invoice app for event planners”)
 - **Notes:** template: event-venue
 
 #### I194 · /industries/tour-operators

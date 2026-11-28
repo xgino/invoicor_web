@@ -1163,27 +1163,27 @@
   },
   {
     "slug": "auto-detailing",
-    "niche": "Auto Detailing & Mechanics",
-    "title": "Auto Detailing & Mechanic Invoice Template (Free) | Invoicor",
-    "meta_description": "Free auto detailing and mechanic invoice template with a filled-in example. Bill packages, add-ons and travel fees, then download a PDF.",
-    "h1": "Free Auto Detailing & Mechanic Invoice Template",
-    "subtitle": "A complete invoicing guide for auto detailers, mobile mechanics, and tint shops. Learn how to structure service packages, document vehicle conditions, and upsell effectively on paper.",
-    "intro_paragraph": "Automotive services require meticulous record-keeping. Whether you are installing a $1,500 ceramic coating or replacing brake pads in a customer's driveway, your invoice is both a receipt and a vehicle maintenance record. A properly structured invoice protects you from liability claims, clearly separates parts from labor, and provides a professional edge that justifies premium pricing over the 'guy down the street.'",
-    "what_to_include_intro": "An automotive invoice must tie the specific services and parts to a specific vehicle, protecting both your business and the customer's warranty.",
+    "niche": "Auto Detailing",
+    "title": "Auto Detailing Invoice Template & Example (Free) | Invoicor",
+    "meta_description": "Free auto detailing invoice template with a filled-in example: packages, add-ons, coatings and the mobile fee. Fill it in online and download a PDF.",
+    "h1": "Free Auto Detailing Invoice Template",
+    "subtitle": "For auto detailers, mobile detailers and ceramic coating installers: how to bill packages and add-ons, record the car's condition and price the extras customers say yes to.",
+    "intro_paragraph": "A detail is easy to undersell on paper. 'Car wash, $250' makes the customer wonder; 'Full interior and exterior detail: clay bar, iron decontamination, 6-month sealant, steam-cleaned seats' explains the price before they ask. Whether it's a weekly maintenance wash or a $1,500 ceramic coating, your invoice is the receipt, the record of the car's condition when you got it, and the reminder of what's due next.",
+    "what_to_include_intro": "A detailing invoice ties the work to the car and shows what each package includes. Include these parts.",
     "req_1_title": "Vehicle Information (VIN, Make, Model)",
     "req_1_text": "Always include the Year, Make, Model, License Plate, and VIN (Vehicle Identification Number) at the top of the invoice or in the notes. This proves exactly which car you worked on, which is vital for Carfax reporting or warranty claims.",
     "req_2_title": "Package or Flat-Rate Descriptions",
     "req_2_text": "If detailing, don't just write 'Car Wash'. Write 'Premium Exterior Detail: Wash, clay bar, iron decontamination, and 6-month silica sealant.' This justifies the $200 price tag.",
-    "req_3_title": "Itemized Parts and Fluids",
-    "req_3_text": "For mechanics, explicitly list parts separately from labor. 'OEM Brake Pads (Front)', 'Synthetic Oil (5W-30) 6 Quarts'. This is required by law in many states to ensure transparent automotive repair billing.",
+    "req_3_title": "Products, coatings and their warranty",
+    "req_3_text": "For coatings, sealants and paint protection film, name the product, the number of layers and the warranty term. Customers compare coatings by brand and years, and the warranty often depends on the maintenance you note here.",
     "req_4_title": "Upsells and Add-ons",
     "req_4_text": "If you are on-site and the customer agrees to add 'Pet Hair Removal' or 'Headlight Restoration', add it as a distinct line item to show the added value.",
     "req_5_title": "Pre-existing Damage Notes",
-    "req_5_text": "If you notice a deep scratch on the door or a torn leather seat before you start working, document it in the invoice notes. This prevents the customer from claiming you caused the damage during the detail or repair.",
+    "req_5_text": "If you notice a deep scratch on the door or a torn leather seat before you start working, document it in the invoice notes. This prevents the customer from claiming you caused the damage during the detail.",
     "req_6_title": "Disclaimers and Warranties",
-    "req_6_text": "State the limits of your work. E.g., 'Paint correction removes 80-90% of defects; deeper scratches may remain.' For mechanics, state '30-day labor warranty; parts covered by manufacturer.'",
-    "what_to_include_outro": "Detailed automotive invoices build massive trust. When a customer sees exactly what chemicals were used or what parts were installed, they feel confident in the price they are paying.",
-    "sample_breakdown_title": "Auto Detailing & Mechanics invoice example",
+    "req_6_text": "State the limits of your work. E.g., 'Paint correction removes 80-90% of defects; deeper scratches may remain.' For coatings, state what voids the warranty (automatic car washes, skipped maintenance washes).",
+    "what_to_include_outro": "Detailed invoices build trust. When a customer sees exactly which products and steps went into the price, they're happy to book the next one.",
+    "sample_breakdown_title": "Auto detailing invoice example",
     "sample_breakdown_intro": "Here is an example invoice for a premium detailing package with a common upsell.",
     "sample_breakdown_rows": [
       {
@@ -1219,43 +1219,43 @@
     "industry_notes_title": "Automotive-specific billing notes",
     "industry_notes": [
       {
-        "title": "Sales tax complexities",
-        "text": "Auto repair taxation is heavily regulated. In many states, parts are taxable but labor is exempt. However, detailing (washing, waxing) is often considered a taxable 'maintenance service' in its entirety. You must know your local Bureau of Automotive Repair (or equivalent) tax rules."
+        "title": "Sales tax on detailing",
+        "text": "In many states washing, waxing and detailing are taxable services, while in others they aren't. Coatings sold as products may be taxed differently from the labor. Invoicor applies one tax rate per invoice, so check your state's rule before setting it."
       },
       {
         "title": "Ceramic coating deposits",
         "text": "High-end services like ceramic coatings or paint protection film (PPF) take all day and require expensive upfront chemicals. Always invoice for a 25% non-refundable deposit to secure the appointment."
       },
       {
-        "title": "Shop supplies charge",
-        "text": "Mechanics often add a 'Shop Supplies' line item (usually 5-10% of labor) to cover un-trackable consumables like brake cleaner, rags, and grease. Ensure your state allows this and cap it at a reasonable maximum."
+        "title": "Fleet and dealer accounts",
+        "text": "Dealers, rental branches and businesses with vans often want one invoice a month listing every car by plate or stock number and date. Agree the terms (often 15 or 30 days) and keep each car on its own line."
       }
     ],
     "mistakes_title": "Three mistakes auto pros make on invoices",
     "mistakes": [
       {
-        "title": "Not keeping a card on file for fleet accounts",
-        "text": "If you wash 5 vans weekly for a local plumber, don't chase them for $200 a week. Send a monthly invoice with a 'Net 15' term, or better, keep a corporate card on file to auto-bill."
+        "title": "Billing fleet accounts car by car",
+        "text": "If you wash five vans weekly for a local plumber, don't chase them for $200 a week. Send one monthly invoice with every visit listed and a 'Net 15' term."
       },
       {
         "title": "Failing to charge a mobile fee",
-        "text": "If you are a mobile detailer or mechanic, you bring the shop to them. This is a premium convenience. Either bake a travel fee into your higher baseline prices, or list a 'Mobile Convenience Fee' explicitly. Do not absorb gas costs."
+        "text": "If you're a mobile detailer, you bring the shop to them. That's a premium convenience. Either build the travel into your prices or list a 'Mobile convenience fee' explicitly. Don't absorb the fuel and time."
       },
       {
         "title": "Verbal upsells without written proof",
-        "text": "The customer verbally agrees to new wiper blades for $40 while you're under the hood. If you don't add it to the final invoice, they might 'forget' they authorized it. Put everything in writing."
+        "text": "The customer says yes to headlight restoration for $60 while you're working. If it isn't on the final invoice as its own line, they might 'forget' they agreed to it. Put everything in writing."
       }
     ],
     "pro_tip": "If you apply a ceramic coating, use the invoice to schedule the maintenance. Write in the notes: 'To maintain coating warranty, a maintenance wash is required every 6 months. We will contact you in November to schedule.' It creates a built-in pipeline for future work.",
     "format_pdf_desc": "PDF is the only acceptable format. It looks great on a smartphone screen, which is where most of your mobile customers will view and pay it while standing in their driveway.",
     "faqs": [
       {
-        "question": "Can I use an invoice as a repair estimate?",
-        "answer": "Many mobile mechanics send a written estimate first and the invoice once the work is done. Invoicor makes invoices, not estimates: for now, write 'Estimate' in the notes of a draft and get the customer's OK, then update the date and send it as the invoice when the job is finished."
+        "question": "Can I use an invoice as a detailing quote?",
+        "answer": "Many detailers send a written quote before a big job like paint correction or a coating. Invoicor makes invoices, not quotes: for now, write 'Quote' in the notes of a draft and get the customer's OK, then update the date and send it as the invoice when the job is finished."
       },
       {
-        "question": "Do I need to list part numbers?",
-        "answer": "It is highly recommended. Listing the exact brand and part number (e.g., 'Bosch Icon Wiper Blade 22A') proves you used quality parts rather than cheap generics."
+        "question": "Should I name the products I used?",
+        "answer": "For coatings, sealants and film, yes: the brand, the layers and the warranty term. It shows the customer what they paid for and supports any warranty claim with the product maker."
       },
       {
         "question": "How do I take payments on the go?",
@@ -1264,16 +1264,16 @@
     ],
     "related": [
       {
-        "name": "Landscaping",
-        "slug": "landscaping"
+        "name": "Auto Repair",
+        "slug": "auto-repair"
       },
       {
-        "name": "Handyman",
-        "slug": "handyman"
+        "name": "Auto Body",
+        "slug": "auto-body"
       },
       {
-        "name": "Moving",
-        "slug": "moving"
+        "name": "Pressure Washing",
+        "slug": "pressure-washing"
       }
     ],
     "invoice_types": [
@@ -8444,6 +8444,2031 @@
         "name": "Freelance",
         "slug": "freelance-invoice"
       }
+    ]
+  },
+  {
+    "slug": "auto-repair",
+    "niche": "Auto Repair",
+    "industry": "auto-detailing-mechanics",
+    "title": "Auto Repair Invoice Template (Free Example) | Invoicor",
+    "meta_description": "Free auto repair invoice template: parts with part numbers, labor by book time, the VIN and mileage, in one filled-in mechanic example. Try Invoicor.",
+    "h1": "Auto Repair Invoice Template for Mechanics, Filled In",
+    "subtitle": "For repair shops and mobile mechanics: how to bill parts, labor and the diagnostic so the customer, their warranty company and your state's repair rules are all satisfied.",
+    "intro_paragraph": "A car owner reading a repair bill wants to know three things: what was wrong, what you replaced and why the labor costs what it does. A mechanic invoice that names the vehicle, lists every part with its number and shows labor by the job answers all three before the phone rings. It's also the record that backs a parts warranty claim, a used-car sale and, in some states, an inspection by the agency that licenses repair shops.",
+    "what_to_include_intro": "Auto repair mixes parts, labor and fees on one bill, and some states regulate how they're shown. A good auto repair invoice covers these parts.",
+    "req_1_title": "The vehicle: year, make, model, VIN and mileage",
+    "req_1_text": "Year, make and model, the VIN and the odometer reading when the car came in and when it left. The VIN proves which car you worked on; the mileage dates the repair for warranty and resale.",
+    "req_2_title": "The complaint, the cause and the fix",
+    "req_2_text": "What the customer reported ('check engine light, rough idle'), what you found ('failed downstream O2 sensor, code P0141') and what you did. Vague lines like 'tune-up' invite disputes and don't meet the rules in states that require a description of all work done.",
+    "req_3_title": "Each part with its number and condition",
+    "req_3_text": "Every part on its own line with the part number and whether it's new, used, rebuilt or reconditioned, and OEM or aftermarket. Customers look parts up online; a clear line with the number builds trust better than a single 'parts' total.",
+    "req_4_title": "Labor by job, with book time or actual time",
+    "req_4_text": "Labor on its own lines, separate from parts. Say whether you bill book time (the standard hours a labor guide gives for the job) or the hours you actually spent, and keep the same method on every invoice.",
+    "req_5_title": "Diagnostic fee and shop supplies",
+    "req_5_text": "The diagnostic as its own line, and shop supplies (cleaners, lubricants, disposal) as a separate, explained line if you charge them. Some states limit or regulate supply and disposal fees, so check yours.",
+    "req_6_title": "Warranty, old parts and your shop details",
+    "req_6_text": "Your parts and labor warranty, whether the customer asked to keep the replaced parts, and your shop's registration or license number where your state requires one on invoices.",
+    "what_to_include_outro": "With the car, the fault, the parts and the labor each on their own lines, the invoice reads like the job itself, and a customer who calls back about the same car gets an answer in seconds.",
+    "sample_breakdown_title": "Auto repair invoice example",
+    "sample_breakdown_intro": "A 2017 sedan with a check engine light and worn front brakes: diagnostic, an O2 sensor, pads and rotors, labor by book time and shop supplies. Tax rules vary by state; in this example the state taxes parts but not labor, so the parts tax is its own line and the invoice's tax rate is 0%.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Diagnostic: check engine light (code P0141), scan and circuit test",
+        "qty": "1",
+        "rate": "$125.00",
+        "amount": "$125.00"
+      },
+      {
+        "description": "Downstream O2 sensor (new, aftermarket), part no. OS-4209",
+        "qty": "1",
+        "rate": "$70.00",
+        "amount": "$70.00"
+      },
+      {
+        "description": "Labor: replace O2 sensor (book time 0.6 hr)",
+        "qty": "0.6 hr",
+        "rate": "$140.00/hr",
+        "amount": "$84.00"
+      },
+      {
+        "description": "Front brake pads, ceramic (new, aftermarket), part no. BP-1102",
+        "qty": "1 set",
+        "rate": "$64.50",
+        "amount": "$64.50"
+      },
+      {
+        "description": "Front brake rotors (new, aftermarket), part no. BR-3511",
+        "qty": "2",
+        "rate": "$72.50",
+        "amount": "$145.00"
+      },
+      {
+        "description": "Labor: front pads and rotors, inspect calipers (book time 1.5 hr)",
+        "qty": "1.5 hr",
+        "rate": "$140.00/hr",
+        "amount": "$210.00"
+      },
+      {
+        "description": "Shop supplies (brake cleaner, lubricant, disposal)",
+        "qty": "1",
+        "rate": "$18.00",
+        "amount": "$18.00"
+      },
+      {
+        "description": "Sales tax on parts (8% of $279.50)",
+        "qty": "1",
+        "rate": "$22.36",
+        "amount": "$22.36"
+      }
+    ],
+    "sample_breakdown_subtotal": "$738.86",
+    "sample_breakdown_balance": "$738.86",
+    "sample_breakdown_notes": "Vehicle: 2017 Honda Accord LX, VIN ending 104821, odometer in 84,312, out 84,319. Parts $279.50, labor and diagnostic $419.00, shop supplies $18.00. Replaced parts returned to customer as requested. Labor guaranteed 12 months or 12,000 miles; parts per supplier warranty. Payment due on pickup.",
+    "industry_notes_title": "Auto repair billing notes",
+    "industry_notes": [
+      {
+        "title": "State repair rules",
+        "text": "Some states regulate repair invoices in detail. California, for example, requires every job to be recorded on an invoice that describes all work done and parts supplied (Business and Professions Code § 9884.8), with parts and labor listed separately and their subtotals shown (16 CCR § 3356; Bureau of Automotive Repair, 'Write It Right', checked 2026-11-28). Other states have their own rules: check with yours."
+      },
+      {
+        "title": "Tax on parts and labor",
+        "text": "Many states tax parts but not repair labor; others tax both. Invoicor applies one tax rate per invoice. If only the parts are taxed, one way is to set the invoice's rate to 0% and add the parts tax as its own line, as in the example. Ask your accountant which way your state expects."
+      },
+      {
+        "title": "Estimates and authorization",
+        "text": "Many states require a written estimate and the customer's OK before you start, and a new OK before you go over it. Invoicor makes invoices, not estimates: write your estimate and its approval into your work order, and note the approval on the invoice."
+      }
+    ],
+    "mistakes_title": "Three mistakes mechanics make on repair invoices",
+    "mistakes": [
+      {
+        "title": "One line for 'parts and labor'",
+        "text": "It hides what the customer paid for and, in states that require itemized invoices, it isn't enough. Give every part its own line and keep labor apart."
+      },
+      {
+        "title": "No VIN or mileage",
+        "text": "Without them a warranty claim on the part is harder and the next owner can't see the car's history. Copy both from the car, not from the customer's memory."
+      },
+      {
+        "title": "Going over the estimate without a note",
+        "text": "Finding a second problem is normal; billing it without a recorded OK is how disputes start. Note who approved the extra work and when, in the invoice notes."
+      }
+    ],
+    "pro_tip": "Save your common parts and labor jobs ('Front pads and rotors, book time 1.5 hr') as products in the app. On the next brake job the lines are two taps away, and every invoice describes the same job the same way.",
+    "format_pdf_desc": "Customers keep repair invoices with the car's papers and hand them over when they sell. A PDF keeps the VIN, part numbers and warranty exactly as written and opens on any phone, so a buyer or a warranty company can read it years later.",
+    "faqs": [
+      {
+        "question": "What should an auto repair invoice include?",
+        "answer": "Your shop's name, address and any registration number your state requires, the customer, the date, the vehicle's year, make, model, VIN and mileage, the complaint and what you did, each part with its number and condition, labor separately, the diagnostic and supply fees, tax, the total, your warranty and payment terms."
+      },
+      {
+        "question": "Do mechanics have to itemize parts and labor?",
+        "answer": "In some states, yes. California requires every job on an invoice describing all work and parts, with parts and labor listed separately. Other states have their own rules. Itemizing is good practice everywhere: it heads off most billing disputes."
+      },
+      {
+        "question": "Should I charge book time or actual time?",
+        "answer": "Both are common. Book time from a labor guide is predictable for the customer and rewards a fast mechanic; actual time is fairer on a stubborn job. Say which you use on the estimate and the invoice, and stay consistent."
+      },
+      {
+        "question": "Can I use this as a mechanic receipt?",
+        "answer": "Yes. When the customer pays at pickup, mark the invoice as paid and share the PDF; it serves as the receipt. In the Invoicor app the paid status keeps your own records in line."
+      },
+      {
+        "question": "Can I use this auto repair invoice template for free?",
+        "answer": "Yes. Open the example in the free online generator, change the vehicle, parts and labor and download the PDF. The Invoicor iPhone app saves your parts and labor jobs for the next car."
+      }
+    ],
+    "related": [
+      {
+        "name": "Auto Body",
+        "slug": "auto-body"
+      },
+      {
+        "name": "Auto Detailing",
+        "slug": "auto-detailing"
+      }
+    ],
+    "invoice_types": [
+      "labor-and-materials-invoice",
+      "service-invoice"
+    ]
+  },
+  {
+    "slug": "auto-body",
+    "niche": "Auto Body",
+    "industry": "auto-detailing-mechanics",
+    "title": "Auto Body Invoice Template for Collision Repair | Invoicor",
+    "meta_description": "Free auto body invoice template: insurance claim number, deductible, body and refinish hours, paint and materials, in one collision example. Try Invoicor.",
+    "h1": "Auto Body and Collision Repair Invoice Template",
+    "subtitle": "For body shops and collision repairers: how to bill an insured repair, so the insurer's share, the customer's deductible and every supplement add up on one invoice.",
+    "intro_paragraph": "A collision repair has three parties: the shop, the vehicle owner and usually an insurer. Each one reads the final bill for something different. The insurer checks it against the approved estimate and supplements, the owner wants to see that they only owe the deductible, and you need proof that every hour and part was authorized. A body shop invoice that follows the estimate line by line, names the claim and splits who pays what keeps all three happy and gets the car out of your bay.",
+    "what_to_include_intro": "Collision work is billed in body hours, refinish hours, materials and parts, and it's checked against an estimate. A good auto body invoice covers these parts.",
+    "req_1_title": "Claim number, insurer and adjuster",
+    "req_1_text": "The insurance company, the claim number and the adjuster or appraiser who approved the estimate. Without them, the insurer's payment can sit in a queue while someone matches it to a file.",
+    "req_2_title": "The vehicle and the damage",
+    "req_2_text": "Year, make, model, VIN, mileage and the area repaired ('right rear quarter, bumper, taillamp'). It ties the invoice to the photos and the estimate.",
+    "req_3_title": "Body, frame and refinish hours",
+    "req_3_text": "Labor split the way estimating systems split it: body hours, frame or structural hours and refinish hours, each with its rate. The insurer pays these rates per the estimate, so they need to match it.",
+    "req_4_title": "Paint and materials",
+    "req_4_text": "Paint and materials are usually billed per refinish hour at an agreed rate, not as a list of cans. Show the hours and the rate so the math is easy to check.",
+    "req_5_title": "Parts, with OEM or aftermarket",
+    "req_5_text": "Each part with whether it's OEM, aftermarket, used or reconditioned. Insurers and owners care about this more than almost anything else on a body shop bill, and some states require it to be disclosed.",
+    "req_6_title": "Sublets and supplements",
+    "req_6_text": "Work sent out (alignment, glass, calibration) as sublet lines, and each supplement with the date it was approved. The final invoice should equal the estimate plus the approved supplements.",
+    "what_to_include_outro": "When the final invoice mirrors the estimate and supplements, the insurer pays without a phone call, and the owner can see at a glance that the deductible is all they owe.",
+    "sample_breakdown_title": "Auto body invoice example",
+    "sample_breakdown_intro": "An insured repair to a right rear quarter panel, bumper and taillamp, with one supplement for hidden damage and the alignment sublet. The insurer pays its share directly and the owner pays the $500 deductible. Tax rules vary by state; this example applies 6% to the whole invoice.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Body labor: repair right quarter panel, R&I rear bumper cover",
+        "qty": "6.5 hr",
+        "rate": "$62.00/hr",
+        "amount": "$403.00"
+      },
+      {
+        "description": "Refinish labor: quarter panel and bumper, blend right rear door",
+        "qty": "5 hr",
+        "rate": "$62.00/hr",
+        "amount": "$310.00"
+      },
+      {
+        "description": "Paint and materials (per refinish hour)",
+        "qty": "5 hr",
+        "rate": "$45.00/hr",
+        "amount": "$225.00"
+      },
+      {
+        "description": "Rear bumper cover (OEM, new)",
+        "qty": "1",
+        "rate": "$412.00",
+        "amount": "$412.00"
+      },
+      {
+        "description": "Right taillamp assembly (OEM, new)",
+        "qty": "1",
+        "rate": "$286.00",
+        "amount": "$286.00"
+      },
+      {
+        "description": "Bumper clips and fasteners",
+        "qty": "1",
+        "rate": "$38.00",
+        "amount": "$38.00"
+      },
+      {
+        "description": "Sublet: four-wheel alignment",
+        "qty": "1",
+        "rate": "$129.00",
+        "amount": "$129.00"
+      },
+      {
+        "description": "Supplement 1: rear bumper energy absorber (approved Nov 12)",
+        "qty": "1",
+        "rate": "$96.00",
+        "amount": "$96.00"
+      }
+    ],
+    "sample_breakdown_subtotal": "$1,899.00",
+    "sample_breakdown_tax_label": "Sales tax (6%)",
+    "sample_breakdown_tax": "$113.94",
+    "sample_breakdown_deposit": "-$1,512.94",
+    "sample_breakdown_deposit_label": "Paid by insurer, claim no. 26-448193 (estimate + supplement, less $500 deductible)",
+    "sample_breakdown_balance": "$500.00",
+    "sample_breakdown_notes": "2019 Toyota RAV4, VIN ending 552019, mileage 41,870. Claim 26-448193, adjuster J. Ortiz. Final = approved estimate + supplement 1. Insurer pays $1,512.94 directly; deductible of $500.00 due at pickup. Lifetime warranty on workmanship and paint for as long as you own the car.",
+    "industry_notes_title": "Collision repair billing notes",
+    "industry_notes": [
+      {
+        "title": "Deductible and the insurer's share",
+        "text": "Most owners pay the deductible and the insurer pays the rest, either to you directly or by a check made out to both you and the owner. Show both amounts on the final invoice so the owner sees what they owe and the insurer sees what it's paying. In the free generator you can subtract the insurer's payment as a negative line; in the app, where line prices can't be negative, bill the deductible as the balance and name the claim and the insurer's amount in the notes."
+      },
+      {
+        "title": "Supplements",
+        "text": "Hidden damage found after teardown goes to the insurer as a supplement. Don't start that work before it's approved unless the owner agrees to pay, and date every approved supplement on the invoice."
+      },
+      {
+        "title": "Customer-pay extras",
+        "text": "Anything the owner adds that the claim doesn't cover (a scratch on another panel, a dent from before) belongs on a separate invoice to the owner, so the insurer's paperwork stays clean."
+      }
+    ],
+    "mistakes_title": "Three mistakes body shops make on invoices",
+    "mistakes": [
+      {
+        "title": "A final bill that doesn't match the estimate",
+        "text": "Every difference triggers a question from the adjuster. If it isn't in the estimate or an approved supplement, it shouldn't be on the insurer's invoice."
+      },
+      {
+        "title": "No OEM or aftermarket label",
+        "text": "Owners who find aftermarket parts they didn't expect start a complaint. Label every part, even when the insurer chose it."
+      },
+      {
+        "title": "Releasing the car before the deductible is paid",
+        "text": "Once the car leaves, the deductible becomes a debt to chase. Put the amount due at pickup on the invoice and collect it before handing over the keys."
+      }
+    ],
+    "pro_tip": "Keep the insurer's estimate open next to the invoice and enter the lines in the same order. Adjusters compare line by line, and a matching order cuts the questions to almost none.",
+    "format_pdf_desc": "Insurers, owners and sometimes lenders all need the same final bill. A PDF keeps the claim number, the part labels and the split between insurer and deductible exactly as you wrote them, and it attaches to any claims portal or email.",
+    "faqs": [
+      {
+        "question": "What should an auto body invoice include?",
+        "answer": "Your shop details, the owner, the vehicle with VIN and mileage, the insurer, claim number and adjuster, body, frame and refinish hours with rates, paint and materials, each part labelled OEM or aftermarket, sublets, approved supplements, tax, the insurer's share, the deductible and the balance due."
+      },
+      {
+        "question": "How do I show the deductible on a body shop invoice?",
+        "answer": "Show the full repair total, then the insurer's payment, so the balance is the deductible. If you work in the Invoicor app, bill the deductible as the balance and put the insurer's amount and claim number in the notes."
+      },
+      {
+        "question": "Who do I invoice, the insurer or the customer?",
+        "answer": "Usually both see the same final invoice: the insurer pays its share and the owner pays the deductible and any extras. Follow the insurer's billing instructions for its part and keep customer-pay extras on their own invoice."
+      },
+      {
+        "question": "Does the customer have to use the insurer's shop?",
+        "answer": "In many states the owner may choose the repair shop, but rules differ. Check your state's insurance rules before telling a customer either way."
+      },
+      {
+        "question": "Can I use this auto body invoice template for free?",
+        "answer": "Yes. Open the example in the free online generator, change the claim, hours and parts and download the PDF. The Invoicor iPhone app keeps each insurer as a client for the next claim."
+      }
+    ],
+    "related": [
+      {
+        "name": "Auto Repair",
+        "slug": "auto-repair"
+      },
+      {
+        "name": "Auto Detailing",
+        "slug": "auto-detailing"
+      }
+    ],
+    "invoice_types": [
+      "labor-and-materials-invoice",
+      "final-invoice"
+    ]
+  },
+  {
+    "slug": "dog-grooming",
+    "niche": "Dog Grooming",
+    "industry": "pet-care",
+    "title": "Dog Grooming Invoice Template & Example (Free) | Invoicor",
+    "meta_description": "Free dog grooming invoice template: prices by size and coat, add-ons, matting fees and the mobile van fee, with a two-dog example. Try Invoicor.",
+    "h1": "Dog Grooming Invoice Template with a Two-Dog Example",
+    "subtitle": "For salon and mobile dog groomers: how to price by size and coat, show add-ons and surcharges, and invoice regulars without awkward conversations at the door.",
+    "intro_paragraph": "Most grooming clients pay at pickup, so why an invoice? Because the price of a groom depends on things the owner didn't see: a matted coat, a dog who needed two people to hold, the extra half hour of drying a double coat. A dog grooming invoice that names each dog, the service and every add-on shows the owner where the price came from, and it gives you a clean record of each dog's coat and habits for the next visit.",
+    "what_to_include_intro": "Grooming is priced per dog, then adjusted for coat, condition and extras. A good pet grooming invoice covers these parts.",
+    "req_1_title": "Each dog by name, breed and size",
+    "req_1_text": "Name, breed and size or weight band for every dog on the invoice. Prices usually step up by size, and the name keeps multi-dog households clear.",
+    "req_2_title": "The service package",
+    "req_2_text": "Bath and tidy, full groom, hand strip or puppy intro, with what's included ('bath, blow-out, breed trim, ears, nails'). It stops the 'I thought nails were included' conversation.",
+    "req_3_title": "Add-ons as their own lines",
+    "req_3_text": "De-shedding, teeth brushing, flea bath, nail grinding, blueberry facial. Separate lines show the owner what they chose and make your extras easy to repeat next time.",
+    "req_4_title": "Matting and handling surcharges",
+    "req_4_text": "Dematting by time and any handling fee for a difficult dog, explained in a few words. Matting takes longer and is harder on the dog; owners accept the charge when they see it named.",
+    "req_5_title": "Mobile fee and travel",
+    "req_5_text": "If you groom from a van, the mobile fee or travel charge on its own line. Customers pay for the convenience; don't hide it in the groom price.",
+    "req_6_title": "Your policies",
+    "req_6_text": "No-show and late-cancellation fees, what happens with fleas found on arrival, and your payment terms. Put the short version in the invoice notes.",
+    "what_to_include_outro": "With every dog, service and surcharge named, the invoice doubles as the dog's grooming record: next visit, you know the coat, the cut and what it cost.",
+    "sample_breakdown_title": "Dog grooming invoice example",
+    "sample_breakdown_intro": "A mobile visit to a two-dog household: a full groom with de-shedding and some dematting for a Golden Retriever, a bath and tidy for a Shih Tzu, teeth for both and a multi-dog discount. Tax rules vary; grooming isn't taxed in this example, but some states tax pet services.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Full groom, large double coat (Maple, Golden Retriever): bath, blow-out, trim",
+        "qty": "1",
+        "rate": "$95.00",
+        "amount": "$95.00"
+      },
+      {
+        "description": "De-shedding treatment (Maple)",
+        "qty": "1",
+        "rate": "$25.00",
+        "amount": "$25.00"
+      },
+      {
+        "description": "Dematting, behind ears and legs (Maple)",
+        "qty": "0.25 hr",
+        "rate": "$60.00/hr",
+        "amount": "$15.00"
+      },
+      {
+        "description": "Bath and tidy, small (Bean, Shih Tzu): face, feet, sanitary trim",
+        "qty": "1",
+        "rate": "$55.00",
+        "amount": "$55.00"
+      },
+      {
+        "description": "Nail trim and grind (Bean)",
+        "qty": "1",
+        "rate": "$15.00",
+        "amount": "$15.00"
+      },
+      {
+        "description": "Teeth brushing",
+        "qty": "2 dogs",
+        "rate": "$10.00",
+        "amount": "$20.00"
+      },
+      {
+        "description": "Mobile van fee",
+        "qty": "1",
+        "rate": "$20.00",
+        "amount": "$20.00"
+      },
+      {
+        "description": "Multi-dog discount (second dog, same visit)",
+        "qty": "1",
+        "rate": "-$10.00",
+        "amount": "-$10.00"
+      }
+    ],
+    "sample_breakdown_subtotal": "$235.00",
+    "sample_breakdown_tax_label": "Sales tax (0%)",
+    "sample_breakdown_tax": "$0.00",
+    "sample_breakdown_balance": "$235.00",
+    "sample_breakdown_notes": "Maple: matting behind both ears, brushed out; recommend a groom every 6 weeks in shedding season. Bean: short face trim as requested. Next visit booked for Jan 9. Late cancellations (under 24 hours) are charged 50%. Payment due on the day.",
+    "industry_notes_title": "Dog grooming billing notes",
+    "industry_notes": [
+      {
+        "title": "Pricing by size and coat",
+        "text": "Most groomers price by size band and coat type, then add time-based charges for matting or handling. Keep your price list in the app as saved products ('Full groom, large double coat') so every invoice uses the same names and prices."
+      },
+      {
+        "title": "Regular clients",
+        "text": "For a client who comes every four to six weeks, duplicate their last invoice and change the date and add-ons. A business with several dogs (a kennel or daycare) can get one invoice a month listing every visit."
+      },
+      {
+        "title": "Sales tax on pet services",
+        "text": "Some states tax pet grooming as a service and others don't. Invoicor applies one tax rate per invoice; check your state's rule before setting it."
+      }
+    ],
+    "mistakes_title": "Three mistakes dog groomers make on invoices",
+    "mistakes": [
+      {
+        "title": "No dematting line",
+        "text": "Groomers often absorb the extra time to avoid a talk at the door. Name it on the invoice with the time it took; most owners accept a charge they can see."
+      },
+      {
+        "title": "One total for several dogs",
+        "text": "Owners with two or three dogs want to see each dog's price. Separate lines also show you which dog needs more time next visit."
+      },
+      {
+        "title": "No-show policy only said out loud",
+        "text": "A missed appointment in a van route costs you the slot. Put the policy in the invoice notes so it's in writing before it's needed."
+      }
+    ],
+    "pro_tip": "Write a short coat note in the invoice notes after every groom ('matting behind ears, #7 blade body, scissor legs'). Your past invoices become each dog's grooming card, on your phone when the client calls to book.",
+    "format_pdf_desc": "Owners pay on the spot or from a link, often standing at the van. A PDF on their phone shows each dog's services and your policies clearly, and it's the receipt they keep.",
+    "faqs": [
+      {
+        "question": "What should a dog grooming invoice include?",
+        "answer": "Your business details, the owner, the date, each dog's name, breed and size, the service package, add-ons, matting or handling charges, the mobile or travel fee, any discount, tax where it applies, the total and your cancellation policy."
+      },
+      {
+        "question": "How do I charge for matted dogs?",
+        "answer": "Most groomers charge dematting by time or as a fixed surcharge, and say so before starting. Put it on the invoice as its own line with the time it took."
+      },
+      {
+        "question": "Can I use this as a pet grooming receipt?",
+        "answer": "Yes. When the owner pays on the spot, mark the invoice as paid and share the PDF; it serves as the receipt. In the Invoicor app the paid status keeps your records in line."
+      },
+      {
+        "question": "How do I give a multi-dog discount?",
+        "answer": "In the free generator, add it as a negative line, as in the example. In the Invoicor app, use the invoice's discount field (a percentage or a fixed amount) instead, since line prices can't be negative there."
+      },
+      {
+        "question": "Can I use this dog grooming invoice template for free?",
+        "answer": "Yes. Open the example in the free online generator, change the dogs and services and download the PDF. The Invoicor iPhone app saves each owner and your price list for the next visit."
+      }
+    ],
+    "related": [
+      {
+        "name": "Pet Sitting",
+        "slug": "pet-sitting"
+      },
+      {
+        "name": "Hair Salon",
+        "slug": "hair-salon"
+      }
+    ],
+    "invoice_types": [
+      "service-invoice",
+      "monthly-invoice"
+    ]
+  },
+  {
+    "slug": "hair-salon",
+    "niche": "Hair Salon",
+    "industry": "hair-makeup-artists",
+    "title": "Hair Salon & Stylist Invoice Template (Free) | Invoicor",
+    "meta_description": "Free hair salon and stylist invoice template for bridal hair, on-location styling, booth rent and work for shoots, with a wedding example. Try Invoicor.",
+    "h1": "Hair Salon and Hair Stylist Invoice Template",
+    "subtitle": "For salon owners and freelance stylists: when an invoice beats the till, how to bill bridal and on-location work, and how to invoice booth or chair rent.",
+    "intro_paragraph": "Everyday salon visits end at the till with a receipt, and that's fine. An invoice is for the work that doesn't fit the till: a bridal party styled at the venue, hair for a photo shoot or a theatre run, a client who pays later, or the weekly booth rent a salon owner charges a self-employed stylist. Each of those needs a document that says who's paying, for what, and when it's due, and that's what a hair stylist invoice does.",
+    "what_to_include_intro": "A salon or stylist invoice covers work that's booked, travelled to or billed to a business. Include these parts.",
+    "req_1_title": "The client and the event or booking",
+    "req_1_text": "Who's paying (the bride, a production company, a renter), the date and the place. For on-location work, the venue address and the start time.",
+    "req_2_title": "Each person or service on its own line",
+    "req_2_text": "Bride, bridesmaids, mother of the bride, or each look for a shoot. Groups often split the bill, so per-person lines make that easy.",
+    "req_3_title": "Trials, travel and early starts",
+    "req_3_text": "The trial run, the travel fee and any early-start or waiting-time charge, each named. These are where on-location work costs more than the salon chair.",
+    "req_4_title": "Deposit and balance",
+    "req_4_text": "The deposit that secured the date and the balance due, with the deposit invoice's number. Many stylists ask for the balance before or on the day.",
+    "req_5_title": "Products sold, kept apart",
+    "req_5_text": "Retail products on separate lines from services. In many places goods and services are taxed differently, and your accountant will want them apart.",
+    "req_6_title": "Gratuity and cancellation terms",
+    "req_6_text": "Whether gratuity is included, and your cancellation and date-change rules for bookings. A line in the notes is enough.",
+    "what_to_include_outro": "Named services, a clear deposit and the travel spelled out mean the bride (or whoever is paying) can settle the balance without a single question on the wedding morning.",
+    "sample_breakdown_title": "Hair stylist invoice example",
+    "sample_breakdown_intro": "Bridal hair on location for a wedding party of seven, with the trial, travel and an early start, less the deposit paid at booking. Tax rules vary; hair services aren't taxed in this example, but check your state or country.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Bridal hair: updo with veil placement, on location (bride)",
+        "qty": "1",
+        "rate": "$185.00",
+        "amount": "$185.00"
+      },
+      {
+        "description": "Bridal hair trial (Oct 18)",
+        "qty": "1",
+        "rate": "$95.00",
+        "amount": "$95.00"
+      },
+      {
+        "description": "Bridesmaid styles",
+        "qty": "4",
+        "rate": "$85.00",
+        "amount": "$340.00"
+      },
+      {
+        "description": "Mother of the bride style",
+        "qty": "1",
+        "rate": "$85.00",
+        "amount": "$85.00"
+      },
+      {
+        "description": "Flower girl style",
+        "qty": "1",
+        "rate": "$40.00",
+        "amount": "$40.00"
+      },
+      {
+        "description": "Travel fee (venue 30 miles away)",
+        "qty": "1",
+        "rate": "$50.00",
+        "amount": "$50.00"
+      },
+      {
+        "description": "Early start fee (before 7 am)",
+        "qty": "1",
+        "rate": "$50.00",
+        "amount": "$50.00"
+      }
+    ],
+    "sample_breakdown_subtotal": "$845.00",
+    "sample_breakdown_tax_label": "Sales tax (0%)",
+    "sample_breakdown_tax": "$0.00",
+    "sample_breakdown_deposit": "-$250.00",
+    "sample_breakdown_deposit_label": "Less booking deposit, invoice #2041 (paid Aug 3)",
+    "sample_breakdown_balance": "$595.00",
+    "sample_breakdown_notes": "Wedding of Ana Ruiz, Saturday Nov 14, The Grange, start 6:30 am. Balance of $595.00 due by Nov 12. Gratuity not included. Date changes within 30 days of the wedding: deposit not refundable.",
+    "industry_notes_title": "Salon and stylist billing notes",
+    "industry_notes": [
+      {
+        "title": "Booth and chair rent",
+        "text": "Salon owners who rent a booth or chair to self-employed stylists usually bill weekly or monthly: '4 weeks booth rent at $250 = $1,000', plus any agreed product or utility charges. Each period is its own invoice; duplicate the last one and change the dates. Whether booth rent is taxed depends on your state or country."
+      },
+      {
+        "title": "Groups that split the bill",
+        "text": "Bridal parties often pay separately. You can invoice the bride for everything, or send each guest their own invoice for their style. Agree which before the day, not at the venue."
+      },
+      {
+        "title": "Work for businesses",
+        "text": "Shoots, theatres and agencies usually need a proper invoice with your business details and their purchase order or job number, and pay on terms (often 30 days)."
+      }
+    ],
+    "mistakes_title": "Three mistakes stylists make on invoices",
+    "mistakes": [
+      {
+        "title": "A day rate with no breakdown",
+        "text": "'Wedding hair: $845' leaves the bride guessing what she paid per person. List each person and the extras."
+      },
+      {
+        "title": "Travel and early starts left off",
+        "text": "A 5 am start and an hour's drive are real costs. Name them on the quote and the invoice, so they don't feel like surprises."
+      },
+      {
+        "title": "Deposit not referenced",
+        "text": "If the balance invoice doesn't show the deposit and its invoice number, clients pay the full amount twice or argue they already paid. Always subtract it, clearly."
+      }
+    ],
+    "pro_tip": "Send the deposit invoice the day the client books, and the balance invoice a week before the event. In the app, duplicate the deposit invoice to start the balance one, so the client details and services are already there.",
+    "format_pdf_desc": "Brides, mothers and production coordinators all forward invoices. A PDF keeps each person's service, the deposit and the due date exactly as you wrote them, on any phone.",
+    "faqs": [
+      {
+        "question": "What should a hair stylist invoice include?",
+        "answer": "Your business details, the client, the date and place, each person's style or each service, trials, travel and early-start fees, products sold, tax where it applies, the deposit paid, the balance and due date, and your cancellation terms."
+      },
+      {
+        "question": "Do I need an invoice for normal salon appointments?",
+        "answer": "Usually not: a till receipt does the job. Use an invoice for bookings paid later or by a business, on-location work, group bookings and booth or chair rent."
+      },
+      {
+        "question": "How do I invoice booth rent?",
+        "answer": "Send the renter an invoice per period (weekly or monthly) with the dates, the rent and any agreed extras. Duplicate last period's invoice and change the dates."
+      },
+      {
+        "question": "How do I show the bridal deposit?",
+        "answer": "Put the deposit on the final invoice with the number of the invoice it was paid on, then the balance. In the Invoicor app, where line prices can't be negative, bill the balance and name the deposit invoice in the notes."
+      },
+      {
+        "question": "Can I use this hair salon invoice template for free?",
+        "answer": "Yes. Open the example in the free online generator, change the party and services and download the PDF. The Invoicor iPhone app saves your services and clients for the next booking."
+      }
+    ],
+    "related": [
+      {
+        "name": "Makeup Artist",
+        "slug": "makeup-artist"
+      },
+      {
+        "name": "Massage Therapy",
+        "slug": "massage-therapy"
+      }
+    ],
+    "invoice_types": [
+      "deposit-invoice",
+      "service-invoice"
+    ]
+  },
+  {
+    "slug": "architect",
+    "niche": "Architecture",
+    "title": "Architect Invoice Template, Fees by Phase (Free) | Invoicor",
+    "meta_description": "Free architect invoice template: fees by design phase, percent complete, additional services and reimbursables, in one filled-in example. Try Invoicor.",
+    "h1": "Architect Invoice Template: Bill Fees by Phase",
+    "subtitle": "For architects and small practices: how to bill a fixed fee by phase and percent complete, plus hourly additional services and reimbursable expenses.",
+    "intro_paragraph": "Architecture projects run for months, sometimes years, and clients pay along the way. The usual way is to divide the fee into phases, from schematic design to construction administration, and bill each month for the share of each phase you've completed. An architect invoice that shows the phase, the percent complete and what's been billed to date lets the client see exactly where the project and the money stand.",
+    "what_to_include_intro": "An architect's invoice tracks a fee over time. A good architectural services invoice covers these parts.",
+    "req_1_title": "The project and the agreement",
+    "req_1_text": "The project name and address, the agreement date or number, and the fee basis: a fixed fee, a percentage of construction cost or hourly.",
+    "req_2_title": "Fee by phase and percent complete",
+    "req_2_text": "Each active phase with its share of the fee and the percent complete this period. A common split gives schematic design about 15%, design development 20%, construction documents 40%, bidding 5% and construction administration 20%; yours is whatever your agreement says.",
+    "req_3_title": "Billed to date",
+    "req_3_text": "What's been billed so far against the total fee, in the notes or a short summary. It's the line clients look for first.",
+    "req_4_title": "Additional services",
+    "req_4_text": "Work outside the base scope (extra design options, consultant coordination, extra site visits) as separate lines at the agreed rate, with a reference to the approval.",
+    "req_5_title": "Reimbursable expenses",
+    "req_5_text": "Printing, permit and application fees, travel and consultants' costs passed through, at cost or with the multiplier your agreement allows (often 1.1 to 1.15).",
+    "req_6_title": "Your license and payment terms",
+    "req_6_text": "Your practice details, any license or registration number you're required to show, and the payment terms from your agreement.",
+    "what_to_include_outro": "When every invoice shows the phase, the percent complete and the total billed, the client never has to ask how much of the fee is left.",
+    "sample_breakdown_title": "Architect invoice example",
+    "sample_breakdown_intro": "A monthly invoice for a house addition with a $30,000 fixed fee: design development is 40% complete this month, plus three hours of agreed additional service and two reimbursables. Architectural services aren't taxed in this example; rules vary, so check yours.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Design development (20% of $30,000.00 fixed fee = $6,000.00), 40% complete",
+        "qty": "0.4",
+        "rate": "$6,000.00",
+        "amount": "$2,400.00"
+      },
+      {
+        "description": "Additional service: structural engineer coordination (by agreement, hourly)",
+        "qty": "3 hr",
+        "rate": "$150.00/hr",
+        "amount": "$450.00"
+      },
+      {
+        "description": "Reimbursable: plan sets for zoning review (cost $130.00 × 1.1)",
+        "qty": "1",
+        "rate": "$143.00",
+        "amount": "$143.00"
+      },
+      {
+        "description": "Reimbursable: zoning application fee paid for client (at cost)",
+        "qty": "1",
+        "rate": "$275.00",
+        "amount": "$275.00"
+      }
+    ],
+    "sample_breakdown_subtotal": "$3,268.00",
+    "sample_breakdown_tax_label": "Sales tax (0%)",
+    "sample_breakdown_tax": "$0.00",
+    "sample_breakdown_balance": "$3,268.00",
+    "sample_breakdown_notes": "Project: Hale residence addition, agreement of Jun 2. Billed to date: schematic design 100% ($4,500.00, invoice #2), design development 40% ($2,400.00, this invoice). Fee billed: $6,900.00 of $30,000.00. Payment due within 30 days.",
+    "industry_notes_title": "Architecture billing notes",
+    "industry_notes": [
+      {
+        "title": "Phases and your agreement",
+        "text": "Standard agreements split the fee into phases, but the shares, the billing frequency and what counts as an additional service come from your own contract. Bill to its words, and quote the clause when you add an extra service."
+      },
+      {
+        "title": "Fee on construction cost",
+        "text": "When the fee is a percentage of construction cost, bill on the estimated cost until the real cost is known, then adjust. Say on the invoice which cost figure you used."
+      },
+      {
+        "title": "Fee rules by country",
+        "text": "Fee structures and any official fee guidance differ by country (Germany's HOAI is one example). Check the rules and customs where the project is, and hedge any number you quote."
+      }
+    ],
+    "mistakes_title": "Three mistakes architects make on invoices",
+    "mistakes": [
+      {
+        "title": "No billed-to-date summary",
+        "text": "Clients lose track over a long project and start to worry. One line with the fee billed to date answers it every month."
+      },
+      {
+        "title": "Additional services billed without approval",
+        "text": "Extra work that wasn't approved in writing is the most argued line on any architect's invoice. Get the OK first and reference it."
+      },
+      {
+        "title": "Reimbursables without receipts",
+        "text": "Pass-through costs need the receipt or a clear description, and the multiplier must match your agreement."
+      }
+    ],
+    "pro_tip": "Start each month's invoice by duplicating last month's: the project, the phases and the client are already there, and you only change the percent complete and add the new expenses. Keep the billed-to-date line in the notes updated each time.",
+    "format_pdf_desc": "Clients, lenders and project managers file architect invoices with the project records. A PDF holds the phase table, the percentages and the reimbursables exactly as you sent them, and it prints cleanly for a lender's draw request.",
+    "faqs": [
+      {
+        "question": "How do architects bill by phase?",
+        "answer": "The fee is split into design phases, and each invoice bills the percent of each phase completed since the last one. The phases and their shares come from your agreement."
+      },
+      {
+        "question": "What should an architect invoice include?",
+        "answer": "Your practice details, the client, project and agreement, the fee basis, each phase with its share and percent complete, additional services, reimbursable expenses, tax where it applies, the total billed to date and the payment terms."
+      },
+      {
+        "question": "How do I bill reimbursable expenses?",
+        "answer": "List each one with the cost and any multiplier your agreement allows, and keep the receipts. Permit fees paid for the client are usually billed at cost."
+      },
+      {
+        "question": "Can I bill hourly instead?",
+        "answer": "Yes. Small jobs and additional services are often hourly. Show the dates, hours and rate, and say which phase or task the time belongs to."
+      },
+      {
+        "question": "Can I use this architect invoice template for free?",
+        "answer": "Yes. Open the example in the free online generator, change the phases and amounts and download the PDF. In the Invoicor iPhone app, duplicate last month's invoice to start the next one."
+      }
+    ],
+    "related": [
+      {
+        "name": "Interior Design",
+        "slug": "interior-design"
+      },
+      {
+        "name": "Construction",
+        "slug": "construction"
+      }
+    ],
+    "invoice_types": [
+      "milestone-invoice",
+      "hourly-invoice",
+      "expense-reimbursement-invoice"
+    ]
+  },
+  {
+    "slug": "real-estate",
+    "niche": "Real Estate",
+    "title": "Real Estate Commission Invoice Template (Free) | Invoicor",
+    "meta_description": "Free real estate invoice template for agents and brokers: commission, split, referral fees and flat-fee services, with a filled-in example. Try Invoicor.",
+    "h1": "Real Estate Commission Invoice Template for Agents",
+    "subtitle": "For agents, brokers and real estate businesses: how to invoice a commission share, a referral fee or a flat-fee service, with the property and the agreement on the page.",
+    "intro_paragraph": "In most home sales the commission moves through the closing statement and the brokerage, not through an invoice. Real estate invoices are for everything around that: an agent operating as a company billing their brokerage for their share, a referral fee owed by another brokerage, a developer paying a sales fee, or a seller paying a flat fee for listing services. Each needs the property, the agreement and the math laid out so an accountant can match it to the closing.",
+    "what_to_include_intro": "A real estate invoice ties a fee to a property and an agreement. A good commission invoice covers these parts.",
+    "req_1_title": "The property and the closing",
+    "req_1_text": "The property address, the sale price, the closing date and, if you have it, the file or escrow number. It's how the brokerage or the other party finds the deal.",
+    "req_2_title": "The agreement behind the fee",
+    "req_2_text": "Which agreement sets the fee: the listing agreement, the written buyer agreement, a referral agreement or your independent contractor agreement with the brokerage, with its date.",
+    "req_3_title": "Commission rate and the math",
+    "req_3_text": "The rate and what it's calculated on ('2.5% of $400,000.00 = $10,000.00'), then your share. Spelled-out math is checked in seconds; a bare total gets queried.",
+    "req_4_title": "Splits and fees",
+    "req_4_text": "Your split with the brokerage, a co-op split, a referral share or the brokerage's transaction fee, each named and with its percentage or amount.",
+    "req_5_title": "Who pays",
+    "req_5_text": "The party that owes this invoice and on what basis. Who pays which commission is negotiated, so the invoice should follow the agreement, not habit.",
+    "req_6_title": "License and payee details",
+    "req_6_text": "Your license number where your state expects it, and the name payment should go to. In many states commissions and referral fees may only be paid to a licensee or their brokerage.",
+    "what_to_include_outro": "With the property, the agreement and the math on one page, the invoice matches the closing statement and nobody has to dig through emails to approve it.",
+    "sample_breakdown_title": "Real estate commission invoice example",
+    "sample_breakdown_intro": "An agent's company invoicing their brokerage for a 70% share of a 2.5% buyer-side commission on a $400,000 sale, less the brokerage's transaction fee. Commissions aren't subject to sales tax in this example; check your state.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Commission share, 412 Oak St, Springfield (closed Oct 30): 70% of the $10,000.00 buyer-side commission (2.5% of $400,000.00)",
+        "qty": "0.7",
+        "rate": "$10,000.00",
+        "amount": "$7,000.00"
+      },
+      {
+        "description": "Less transaction fee per independent contractor agreement",
+        "qty": "1",
+        "rate": "-$395.00",
+        "amount": "-$395.00"
+      }
+    ],
+    "sample_breakdown_subtotal": "$6,605.00",
+    "sample_breakdown_tax_label": "Sales tax (0%)",
+    "sample_breakdown_tax": "$0.00",
+    "sample_breakdown_balance": "$6,605.00",
+    "sample_breakdown_notes": "Per independent contractor agreement of Jan 15 (70/30 split, $395 transaction fee). Buyer-side commission per the written buyer agreement of Aug 4 and the closing statement of Oct 30, file 26-0915. Payee: Rivera Realty LLC, agent license on file with the brokerage. Payment due within 10 days of closing.",
+    "industry_notes_title": "Real estate billing notes",
+    "industry_notes": [
+      {
+        "title": "Buyer-agent pay since the 2024 settlement",
+        "text": "Since 17 August 2024, offers of compensation to buyer brokers can no longer be published on MLSs owned by Realtor associations, and agents working with a buyer need a written agreement with the buyer before touring a home (National Association of Realtors settlement FAQ, nar.realtor, checked 2026-11-28). Who pays the buyer's agent is negotiated, so name the agreement that sets your fee on the invoice."
+      },
+      {
+        "title": "Referral fees",
+        "text": "A referral fee is usually a share of the receiving agent's commission (often 20% to 35%), owed after closing under a written referral agreement. Invoice the receiving brokerage, not the agent, with the closing details. Most states allow referral fees only between licensees: check yours."
+      },
+      {
+        "title": "Flat-fee and limited services",
+        "text": "Flat-fee listings, consultations and transaction coordination are billed like any service: what was done, the agreed fee and the due date. Some flat fees are due at listing, others at closing; follow your agreement."
+      }
+    ],
+    "mistakes_title": "Three mistakes agents make on commission invoices",
+    "mistakes": [
+      {
+        "title": "No reference to the agreement",
+        "text": "Without it, the other side has to dig for the terms. Quote the agreement and its date on every invoice."
+      },
+      {
+        "title": "The math left out",
+        "text": "A total without the rate, the price and the split invites a recalculation and a delay. Show each step."
+      },
+      {
+        "title": "Invoicing the wrong party",
+        "text": "Commissions and referral fees usually flow between brokerages. Invoicing an agent personally, or a client who doesn't owe it, slows payment and can break licensing rules."
+      }
+    ],
+    "pro_tip": "Save each brokerage you work with as a client in the app, with its accounts email. When a deal closes, duplicate your last commission invoice and change the property, price and dates: the split and fee lines are already there.",
+    "format_pdf_desc": "Brokerages and title companies file commission paperwork with the transaction. A PDF keeps the property, the agreement and the math exactly as you wrote them, and attaches to any transaction file or email.",
+    "faqs": [
+      {
+        "question": "Do real estate agents send invoices?",
+        "answer": "For a standard sale, the commission is usually paid at closing through the brokerage, without an invoice from the agent. Invoices are common for agents operating as a company, referral fees, developer sales fees and flat-fee services."
+      },
+      {
+        "question": "What should a real estate commission invoice include?",
+        "answer": "Your name or company and license details, the party paying, the property address, sale price and closing date, the agreement that sets the fee, the rate and calculation, splits and fees, the amount due and payment terms."
+      },
+      {
+        "question": "How do I invoice a referral fee?",
+        "answer": "Invoice the receiving brokerage under your referral agreement after closing: the client's name, the property, the commission it was based on, your percentage and the amount."
+      },
+      {
+        "question": "Is a real estate commission taxable?",
+        "answer": "Commissions are income to you, and in most US states they're not subject to sales tax. Other countries may charge VAT on agents' fees. Ask your accountant about your situation."
+      },
+      {
+        "question": "Can I use this real estate invoice template for free?",
+        "answer": "Yes. Open the example in the free online generator, change the property and the math and download the PDF. The Invoicor iPhone app saves each brokerage as a client for the next closing."
+      }
+    ],
+    "related": [
+      {
+        "name": "Photography",
+        "slug": "photography"
+      },
+      {
+        "name": "Moving",
+        "slug": "moving"
+      }
+    ],
+    "invoice_types": [
+      "independent-contractor-invoice",
+      "service-invoice"
+    ]
+  },
+  {
+    "slug": "equipment-rental",
+    "niche": "Equipment Rental",
+    "title": "Equipment Rental Invoice Template (Free Example) | Invoicor",
+    "meta_description": "Free equipment rental invoice template: day, week and 4-week rates, delivery, damage waiver, fuel and hour meter, with an excavator example. Try Invoicor.",
+    "h1": "Equipment Rental Invoice Template with an Excavator Example",
+    "subtitle": "For tool and equipment rental businesses: how to bill rental periods, delivery, damage waiver, fuel and cleaning so the customer sees why the total is what it is.",
+    "intro_paragraph": "Rental invoices go wrong at the edges: the machine came back a day late, the tank was half empty, the bucket was caked in clay, or the customer expected the weekly rate and got charged by the day. An equipment rental invoice that shows the exact rental period, which rate applied, the hour meter readings and each extra charge turns those edges into simple lines the customer can check against what they signed at pickup.",
+    "what_to_include_intro": "Rental billing is about time, condition and extras. A good equipment rental invoice covers these parts.",
+    "req_1_title": "The equipment and unit number",
+    "req_1_text": "Each machine or tool with its size and your unit or serial number. When a customer has three of the same machine, the unit number is the only way to tell them apart.",
+    "req_2_title": "Rental period and the rate used",
+    "req_2_text": "Out and back dates and times, and whether the day, week or 4-week rate applied. When a week plus two days costs less than two weeks, bill it that way and show it.",
+    "req_3_title": "Hour meter in and out",
+    "req_3_text": "For engines, the hour meter at pickup and return, and the hours included per day (often 8). Overtime hours beyond the allowance go on their own line.",
+    "req_4_title": "Delivery, pickup and fuel",
+    "req_4_text": "Delivery and pickup charges, and any fuel or charging top-up at a stated price per gallon. Customers accept a fuel charge they can see on the gauge reading.",
+    "req_5_title": "Damage waiver, cleaning and damage",
+    "req_5_text": "The damage waiver percentage if the customer took it, a cleaning fee if the machine came back dirty, and any repair charge with a short description and photos on file.",
+    "req_6_title": "Deposit and terms",
+    "req_6_text": "The deposit taken at pickup and how it was applied, plus your late-return and payment terms.",
+    "what_to_include_outro": "With the dates, meter readings and extras on paper, a late return or a dirty machine becomes a line item, not an argument.",
+    "sample_breakdown_title": "Equipment rental invoice example",
+    "sample_breakdown_intro": "A mini excavator rented for nine days, billed as one week plus two days (cheaper than two weeks), with delivery, damage waiver, a fuel top-up and a cleaning fee, less the deposit taken at pickup. Tax rules vary; this example applies 7% to the whole invoice.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Mini excavator 3.5 t, unit EX-14: weekly rate (Nov 3–9)",
+        "qty": "1 week",
+        "rate": "$1,150.00",
+        "amount": "$1,150.00"
+      },
+      {
+        "description": "Mini excavator, extra days (Nov 10–11)",
+        "qty": "2 days",
+        "rate": "$325.00/day",
+        "amount": "$650.00"
+      },
+      {
+        "description": "Delivery and pickup (18 miles each way)",
+        "qty": "2 trips",
+        "rate": "$95.00",
+        "amount": "$190.00"
+      },
+      {
+        "description": "Damage waiver (12% of $1,800.00 rental)",
+        "qty": "1",
+        "rate": "$216.00",
+        "amount": "$216.00"
+      },
+      {
+        "description": "Fuel refill, diesel",
+        "qty": "6.5 gal",
+        "rate": "$4.20/gal",
+        "amount": "$27.30"
+      },
+      {
+        "description": "Cleaning fee (returned with packed mud in tracks)",
+        "qty": "1",
+        "rate": "$50.00",
+        "amount": "$50.00"
+      }
+    ],
+    "sample_breakdown_subtotal": "$2,283.30",
+    "sample_breakdown_tax_label": "Sales tax (7%)",
+    "sample_breakdown_tax": "$159.83",
+    "sample_breakdown_deposit": "-$500.00",
+    "sample_breakdown_deposit_label": "Less deposit paid at pickup (receipt #5521)",
+    "sample_breakdown_balance": "$1,943.13",
+    "sample_breakdown_notes": "Out Nov 3, 7:00 am; returned Nov 11, 4:30 pm. Hour meter 1,412.6 out, 1,468.1 in (55.5 hours, within 8 hours/day). Rates: day $325, week $1,150, 4 weeks $2,900. Damage waiver covers accidental damage, not misuse or theft. Payment due within 15 days.",
+    "industry_notes_title": "Equipment rental billing notes",
+    "industry_notes": [
+      {
+        "title": "Picking the cheapest rate",
+        "text": "Customers remember the weekly price. When a rental runs past a week, compare the combinations (week + days, two weeks, 4 weeks) and bill the cheapest; it's the fair thing and it avoids disputes. Put your rate table in the notes."
+      },
+      {
+        "title": "Long rentals",
+        "text": "For rentals running a month or more, invoice every 4 weeks instead of waiting for the return. Duplicate the last invoice, change the period and the meter readings, and send it the same day each cycle."
+      },
+      {
+        "title": "Sales tax on rentals",
+        "text": "Most US states tax equipment rentals, and some add a separate rental surcharge. Invoicor applies one tax rate per invoice; check your state's rate and whether delivery and damage waiver are taxed."
+      }
+    ],
+    "mistakes_title": "Three mistakes rental businesses make on invoices",
+    "mistakes": [
+      {
+        "title": "No return time",
+        "text": "Without it, a late fee looks invented. Record the time out and back and the grace period you allow."
+      },
+      {
+        "title": "Fuel and cleaning added without proof",
+        "text": "Note the gauge reading and take a photo on return. A line with the gallons and the price is easy to accept; 'fuel charge $60' isn't."
+      },
+      {
+        "title": "Deposit not shown",
+        "text": "If the deposit isn't on the final invoice, the customer can't see what they still owe. Show it as paid and bill the balance."
+      }
+    ],
+    "pro_tip": "Save each machine as a product in the app with its day, week and 4-week prices in the name ('Mini excavator 3.5 t, week'). Pick the right one when the machine comes back, and the invoice is done before the customer leaves the yard.",
+    "format_pdf_desc": "Contractors forward rental invoices to their office and charge them on to their own clients. A PDF keeps the unit number, dates and meter readings intact, so the rental can be matched to the job it was used on.",
+    "faqs": [
+      {
+        "question": "What should an equipment rental invoice include?",
+        "answer": "Your business details, the customer and job site, each machine with its unit number, the out and return dates and times, the rate applied, hour meter readings, delivery, fuel, damage waiver, cleaning or damage charges, tax, the deposit and the balance due."
+      },
+      {
+        "question": "How do I bill a rental that ran past a week?",
+        "answer": "Compare the week-plus-days total with the next longer rate and bill the cheaper one. Show the rate you used and the dates on the invoice."
+      },
+      {
+        "question": "Should the damage waiver be on the invoice?",
+        "answer": "Yes, as its own line with its percentage, if the customer chose it. State in the notes what it covers and what it doesn't."
+      },
+      {
+        "question": "How do I handle the deposit?",
+        "answer": "Show the deposit taken at pickup as paid and bill the balance. In the free generator you can subtract it as a negative line; in the Invoicor app, bill the balance and name the deposit receipt in the notes."
+      },
+      {
+        "question": "Can I use this equipment rental invoice template for free?",
+        "answer": "Yes. Open the example in the free online generator, change the machine, dates and charges and download the PDF. The Invoicor iPhone app saves your machines and rates for the next rental."
+      }
+    ],
+    "related": [
+      {
+        "name": "Construction",
+        "slug": "construction"
+      },
+      {
+        "name": "Landscaping",
+        "slug": "landscaping"
+      }
+    ],
+    "invoice_types": [
+      "deposit-invoice",
+      "service-invoice"
+    ]
+  },
+  {
+    "slug": "private-investigator",
+    "niche": "Private Investigation",
+    "title": "Private Investigator Invoice Template (Free) | Invoicor",
+    "meta_description": "Free private investigator invoice template: retainer, surveillance hours, report writing, mileage and database fees, in one example. Try Invoicor.",
+    "h1": "Private Investigator Invoice Template with an Example",
+    "subtitle": "For licensed private investigators: how to bill against a retainer, show hours and expenses clearly, and describe the work without exposing the case.",
+    "intro_paragraph": "Investigation clients often can't see the work: hours in a car, database searches, a report written late at night. What they see is the invoice, and often a lawyer or an insurer sees it too. A private investigator invoice that draws down the retainer, lists each task with dates and hours and itemizes expenses shows the work was real, while a case number instead of names keeps the subject's identity off a document that gets forwarded.",
+    "what_to_include_intro": "PI work is billed by time against a retainer, plus expenses. A good investigation invoice covers these parts.",
+    "req_1_title": "Case number and client",
+    "req_1_text": "Your case or file number, the client and, if a law firm or insurer engaged you, their reference. Avoid the subject's name on the invoice: the case number links it to your file.",
+    "req_2_title": "Tasks with dates and hours",
+    "req_2_text": "Surveillance, interviews, background research, report writing and court time, each with the dates and hours. Clients and their lawyers check hours against the report.",
+    "req_3_title": "Mileage and travel",
+    "req_3_text": "Miles driven at your agreed rate, plus tolls, parking and lodging at cost. Keep a mileage log for each case.",
+    "req_4_title": "Database and records fees",
+    "req_4_text": "Paid searches, court records and document fees, at cost or with your agreed markup, each on its own line.",
+    "req_5_title": "Retainer and balance",
+    "req_5_text": "The retainer received, the charges against it and the balance owed or remaining. Clients want to know how much of their retainer is left.",
+    "req_6_title": "Your license number",
+    "req_6_text": "Many US states require your license number on contracts, reports or advertising; putting it on the invoice too costs nothing and reassures the client. Check your state's licensing board.",
+    "what_to_include_outro": "With the case number, the hours and the expenses itemized, the invoice can go into a court file or an insurer's claim without a single redaction.",
+    "sample_breakdown_title": "Private investigator invoice example",
+    "sample_breakdown_intro": "Two days of surveillance, a written report, mileage, database searches and an evidence copy, with the retainer subtracted. Tax rules vary; investigation services aren't taxed in this example, but a few states tax them.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Surveillance, case 2026-114 (Nov 4 and Nov 5, two 6-hour shifts)",
+        "qty": "12 hr",
+        "rate": "$85.00/hr",
+        "amount": "$1,020.00"
+      },
+      {
+        "description": "Report writing: surveillance report with photo and video log",
+        "qty": "2 hr",
+        "rate": "$85.00/hr",
+        "amount": "$170.00"
+      },
+      {
+        "description": "Mileage",
+        "qty": "140 mi",
+        "rate": "$0.70/mi",
+        "amount": "$98.00"
+      },
+      {
+        "description": "Database searches (2 reports, at cost)",
+        "qty": "2",
+        "rate": "$35.00",
+        "amount": "$70.00"
+      },
+      {
+        "description": "Video evidence copied to encrypted USB",
+        "qty": "1",
+        "rate": "$25.00",
+        "amount": "$25.00"
+      }
+    ],
+    "sample_breakdown_subtotal": "$1,383.00",
+    "sample_breakdown_tax_label": "Sales tax (0%)",
+    "sample_breakdown_tax": "$0.00",
+    "sample_breakdown_deposit": "-$1,000.00",
+    "sample_breakdown_deposit_label": "Less retainer, invoice #318 (paid Oct 28)",
+    "sample_breakdown_balance": "$383.00",
+    "sample_breakdown_notes": "Case 2026-114, engaged by Harper & Lane LLP (ref. HL-5532). Report delivered Nov 7. Retainer of $1,000.00 fully applied; balance of $383.00 due within 15 days. Mileage log and receipts available on request. License no. on file.",
+    "industry_notes_title": "Private investigation billing notes",
+    "industry_notes": [
+      {
+        "title": "Retainers",
+        "text": "Most investigators take a retainer before starting and bill against it. Show the retainer as a payment on each invoice until it's used up, then bill the rest. If the case ends early, return or credit the unused part as your agreement says."
+      },
+      {
+        "title": "Confidentiality",
+        "text": "Invoices are read by accounts teams who have no business knowing who was watched. Describe the work by type and date ('surveillance, 6 hours') and keep names and findings in the report."
+      },
+      {
+        "title": "Clients who are lawyers or insurers",
+        "text": "Law firms and insurers often have billing rules (time in tenths of an hour, expense caps, their reference on every page). Follow them, or payment waits."
+      }
+    ],
+    "mistakes_title": "Three mistakes investigators make on invoices",
+    "mistakes": [
+      {
+        "title": "Hours without dates",
+        "text": "'14 hours surveillance' can't be checked. Give the dates and shift lengths that match your report."
+      },
+      {
+        "title": "Subject names on the invoice",
+        "text": "Invoices travel further than reports. A case number does the job without exposing anyone."
+      },
+      {
+        "title": "Retainer left off the final bill",
+        "text": "If the invoice doesn't subtract the retainer, the client thinks they're paying twice. Always show what was received and what's left."
+      }
+    ],
+    "pro_tip": "Keep each case's mileage and expense receipts in the same note as your hours, and invoice the day you deliver the report. In the app, duplicate the last invoice for a long case and only change the dates and hours.",
+    "format_pdf_desc": "PI invoices end up in law firm files, insurance claims and sometimes court records. A PDF keeps the case number, hours and expenses exactly as you sent them and can't be edited by accident.",
+    "faqs": [
+      {
+        "question": "What should a private investigator invoice include?",
+        "answer": "Your agency name, license number and contact details, the client and their reference, the case number, each task with dates and hours, mileage, expenses, the retainer received, tax where it applies, the balance and payment terms."
+      },
+      {
+        "question": "How do private investigators bill?",
+        "answer": "Usually a retainer up front, then hourly for surveillance, research, report writing and court time, plus mileage and expenses. Some tasks, like a standard background check, have a flat fee."
+      },
+      {
+        "question": "Should I put the subject's name on the invoice?",
+        "answer": "Better not. Use the case number and describe the work by type; the names belong in your report, which goes to the client only."
+      },
+      {
+        "question": "How do I show the retainer on the invoice?",
+        "answer": "List the charges, then subtract the retainer received, so the balance is clear. In the Invoicor app, where line prices can't be negative, bill the balance and note the retainer and its invoice number."
+      },
+      {
+        "question": "Can I use this private investigator invoice template for free?",
+        "answer": "Yes. Open the example in the free online generator, change the case, hours and expenses and download the PDF. The Invoicor iPhone app saves each client and your rates."
+      }
+    ],
+    "related": [
+      {
+        "name": "Consulting",
+        "slug": "consulting"
+      },
+      {
+        "name": "Translation",
+        "slug": "translation"
+      }
+    ],
+    "invoice_types": [
+      "retainer-invoice",
+      "hourly-invoice",
+      "expense-reimbursement-invoice"
+    ]
+  },
+  {
+    "slug": "phone-repair",
+    "niche": "Phone Repair",
+    "title": "Phone Repair Invoice Template & Example (Free) | Invoicor",
+    "meta_description": "Free phone repair invoice template: device and IMEI, parts by type, labor, warranty and data disclaimers, with a screen and battery example. Try Invoicor.",
+    "h1": "Phone Repair Invoice Template with a Filled-In Example",
+    "subtitle": "For phone and tablet repair shops and mobile technicians: how to bill parts and labor, record the device and protect yourself on data, water damage and part quality.",
+    "intro_paragraph": "A cracked screen is a quick job, but the invoice carries more weight than the repair suggests. It records which device you touched (by IMEI or serial), what part went in and whether it was original or aftermarket, and what you promised about warranty and data. When a customer comes back a month later with a flickering screen or a missing photo album, that invoice is what settles it.",
+    "what_to_include_intro": "Device repair is part quality plus a clear record. A good phone repair invoice covers these parts.",
+    "req_1_title": "Device, IMEI or serial, and condition",
+    "req_1_text": "Make, model, IMEI or serial number and the condition on arrival (cracked back, bent frame, liquid indicators). It proves which phone you repaired and what was wrong before you opened it.",
+    "req_2_title": "The fault and the repair",
+    "req_2_text": "What the customer reported and what you did ('screen unresponsive at bottom; replaced display assembly'). A clear line saves a long conversation if the fault returns.",
+    "req_3_title": "Parts and their quality",
+    "req_3_text": "Each part with its type: original, refurbished original or aftermarket, and the panel type for screens. Customers choose on price; the invoice shows what they chose.",
+    "req_4_title": "Labor or flat price",
+    "req_4_text": "Either a labor line or a flat repair price that includes it. If you charge a diagnostic fee when the customer declines the repair, say so on your intake ticket and invoice it as its own line.",
+    "req_5_title": "Warranty",
+    "req_5_text": "How long the part and your work are covered, and what's excluded (new drops, liquid damage, opened by someone else). One sentence in the notes is enough.",
+    "req_6_title": "Data and liquid-damage disclaimers",
+    "req_6_text": "That the customer was asked to back up, and that liquid-damaged devices carry no guarantee. Have them agree at intake and repeat it on the invoice.",
+    "what_to_include_outro": "With the device, the parts and your terms on paper, a warranty claim becomes a quick check instead of a dispute at the counter.",
+    "sample_breakdown_title": "Phone repair invoice example",
+    "sample_breakdown_intro": "An iPhone 13 with a cracked, partly unresponsive screen and a worn battery: an aftermarket OLED screen, a new battery, labor and a fitted screen protector. Tax rules vary; this example applies 8% to the whole invoice.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Replacement screen, OLED (aftermarket), iPhone 13",
+        "qty": "1",
+        "rate": "$129.00",
+        "amount": "$129.00"
+      },
+      {
+        "description": "Replacement battery (new, aftermarket), iPhone 13",
+        "qty": "1",
+        "rate": "$45.00",
+        "amount": "$45.00"
+      },
+      {
+        "description": "Labor: screen and battery replacement, new adhesive seals",
+        "qty": "1",
+        "rate": "$60.00",
+        "amount": "$60.00"
+      },
+      {
+        "description": "Tempered glass screen protector, fitted",
+        "qty": "1",
+        "rate": "$15.00",
+        "amount": "$15.00"
+      }
+    ],
+    "sample_breakdown_subtotal": "$249.00",
+    "sample_breakdown_tax_label": "Sales tax (8%)",
+    "sample_breakdown_tax": "$19.92",
+    "sample_breakdown_balance": "$268.92",
+    "sample_breakdown_notes": "Device: iPhone 13, IMEI ending 4471, back glass cracked on arrival (not repaired). Customer informed that iOS may show a non-genuine parts notice for the screen and battery. 90-day warranty on parts and labor; excludes drops and liquid damage. Customer confirmed backup before repair.",
+    "industry_notes_title": "Phone repair billing notes",
+    "industry_notes": [
+      {
+        "title": "Genuine and aftermarket parts",
+        "text": "Newer iPhones show a notice in Settings when a screen, battery or camera isn't a genuine Apple part. Tell the customer before the repair, and name the part type on the invoice, so a notice later isn't a surprise."
+      },
+      {
+        "title": "Business and school clients",
+        "text": "Companies and schools with many devices usually want one invoice a month listing each repair by device and serial, with their purchase order number. Duplicate last month's invoice and change the lines."
+      },
+      {
+        "title": "Sales tax on repairs",
+        "text": "Parts are taxable in most states, and some also tax repair labor. Invoicor applies one tax rate per invoice; check your state's rule and ask your accountant how to show parts and labor."
+      }
+    ],
+    "mistakes_title": "Three mistakes phone repair shops make on invoices",
+    "mistakes": [
+      {
+        "title": "No IMEI or serial",
+        "text": "Without it you can't prove which phone you repaired, and a returned device can't be matched to its warranty. Record it at intake."
+      },
+      {
+        "title": "Part quality not stated",
+        "text": "Selling an aftermarket screen at an aftermarket price is fine; letting the customer think it's original isn't. Name the part type every time."
+      },
+      {
+        "title": "Pre-existing damage not noted",
+        "text": "A cracked back or a bent frame noticed after the repair looks like your fault. Note it at intake and on the invoice."
+      }
+    ],
+    "pro_tip": "Save each repair you do often as a product with the model in the name ('iPhone 13 screen, aftermarket OLED'). At the counter you pick it, add the IMEI to the notes and share the PDF before the customer has put their phone back in their pocket.",
+    "format_pdf_desc": "Customers keep repair invoices for warranty and sometimes for an insurance claim. A PDF holds the IMEI, part types and your terms exactly as written, and it's easy to share by email or message.",
+    "faqs": [
+      {
+        "question": "What should a phone repair invoice include?",
+        "answer": "Your shop details, the customer, the date, the device make, model and IMEI or serial, its condition on arrival, the fault and the repair, each part with its type, labor or a flat price, tax, the total, your warranty and the data and liquid-damage disclaimers."
+      },
+      {
+        "question": "Do I need to say if a part is aftermarket?",
+        "answer": "It's good practice everywhere and helps avoid disputes; some places have rules about disclosing used or non-original parts. Name the part type on the invoice."
+      },
+      {
+        "question": "Can I charge a diagnostic fee if the customer doesn't go ahead?",
+        "answer": "Yes, if you told them before you started. Put it on its own line; many shops credit it against the repair when the customer goes ahead."
+      },
+      {
+        "question": "Can I use this as a phone repair receipt?",
+        "answer": "Yes. When the customer pays at the counter, mark the invoice as paid and share the PDF; it serves as the receipt. In the Invoicor app the paid status keeps your records in line."
+      },
+      {
+        "question": "Can I use this phone repair invoice template for free?",
+        "answer": "Yes. Open the example in the free online generator, change the device, parts and price and download the PDF. The Invoicor iPhone app saves your common repairs as products."
+      }
+    ],
+    "related": [
+      {
+        "name": "Appliance Repair",
+        "slug": "appliance-repair"
+      },
+      {
+        "name": "Locksmith",
+        "slug": "locksmith"
+      }
+    ],
+    "invoice_types": [
+      "service-invoice",
+      "labor-and-materials-invoice"
+    ]
+  },
+  {
+    "slug": "upholstery",
+    "niche": "Upholstery",
+    "title": "Upholstery Invoice Template & Example (Free) | Invoicor",
+    "meta_description": "Free upholstery invoice template: labor per piece, fabric by the yard, COM fees, foam and pickup, with a sofa and dining chairs example. Try Invoicor.",
+    "h1": "Upholstery Invoice Template with a Sofa Example",
+    "subtitle": "For upholsterers and reupholstery shops: how to bill labor per piece, fabric by the yard, customer's own material, foam and delivery, with the deposit taken off.",
+    "intro_paragraph": "Reupholstery quotes are easy to misread: the customer remembers the labor price and forgets that fabric, foam and delivery come on top, or brings their own fabric and expects no handling charge. An upholstery invoice that lists each piece with its labor, the fabric by the yard, the foam and the pickup turns the quote into a bill the customer recognizes, and the deposit line shows what's left to pay when the sofa comes home.",
+    "what_to_include_intro": "Upholstery is labor per piece plus materials by measure. A good upholstery invoice covers these parts.",
+    "req_1_title": "Each piece and the work done",
+    "req_1_text": "Sofa, armchair, dining seats, headboard: each with the work ('strip, re-tie springs, new cover'). Labor per piece is how most upholsterers price, so the invoice should read the same way.",
+    "req_2_title": "Fabric by the yard or metre",
+    "req_2_text": "The fabric, its yardage and price per yard, and who supplied it. Patterned fabric needs extra for matching; say so on the quote and the invoice shows the real amount.",
+    "req_3_title": "Customer's own material (COM)",
+    "req_3_text": "When the customer supplies fabric, a COM handling fee covers checking, cutting and the risk of working someone else's material. Name it, so it doesn't look like a fabric charge.",
+    "req_4_title": "Foam, springs and webbing",
+    "req_4_text": "New foam, webbing, springs or padding as separate lines. Inner materials are invisible once the job is done; the invoice is how the customer knows they're new.",
+    "req_5_title": "Pickup, delivery and the deposit",
+    "req_5_text": "Pickup and delivery charges, and the deposit taken to order fabric, with the invoice it was paid on.",
+    "req_6_title": "Care and warranty",
+    "req_6_text": "Your workmanship guarantee and the fabric's care instructions in the notes. It's the first thing a customer looks for when a seam opens.",
+    "what_to_include_outro": "With the pieces, the yardage and the materials listed, the final invoice matches the quote the customer approved, and the deposit makes the balance easy to see.",
+    "sample_breakdown_title": "Upholstery invoice example",
+    "sample_breakdown_intro": "A three-seat sofa reupholstered in new fabric with new cushion foam, plus six dining seats recovered in the customer's own fabric, with pickup and delivery and the fabric deposit subtracted. Tax rules vary; this example applies 6% to the whole invoice.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Reupholster 3-seat sofa: strip, re-tie springs, new cover (labor)",
+        "qty": "1",
+        "rate": "$1,150.00",
+        "amount": "$1,150.00"
+      },
+      {
+        "description": "Recover drop-in dining chair seats (labor)",
+        "qty": "6 seats",
+        "rate": "$45.00",
+        "amount": "$270.00"
+      },
+      {
+        "description": "Fabric: performance velvet, sofa",
+        "qty": "14 yd",
+        "rate": "$38.00/yd",
+        "amount": "$532.00"
+      },
+      {
+        "description": "Customer's own material for dining seats (COM handling fee)",
+        "qty": "1",
+        "rate": "$40.00",
+        "amount": "$40.00"
+      },
+      {
+        "description": "High-resilience foam, sofa seat cushions",
+        "qty": "3",
+        "rate": "$85.00",
+        "amount": "$255.00"
+      },
+      {
+        "description": "Jute webbing and spring twine",
+        "qty": "1",
+        "rate": "$95.00",
+        "amount": "$95.00"
+      },
+      {
+        "description": "Pickup and delivery",
+        "qty": "1",
+        "rate": "$120.00",
+        "amount": "$120.00"
+      }
+    ],
+    "sample_breakdown_subtotal": "$2,462.00",
+    "sample_breakdown_tax_label": "Sales tax (6%)",
+    "sample_breakdown_tax": "$147.72",
+    "sample_breakdown_deposit": "-$600.00",
+    "sample_breakdown_deposit_label": "Less fabric deposit, invoice #722 (paid Sep 9)",
+    "sample_breakdown_balance": "$2,009.72",
+    "sample_breakdown_notes": "Sofa fabric: performance velvet, colour Moss, 14 yd including pattern match. Dining seats: customer's own linen. Workmanship guaranteed 2 years. Clean with a damp cloth; no solvents. Balance due on delivery.",
+    "industry_notes_title": "Upholstery billing notes",
+    "industry_notes": [
+      {
+        "title": "Deposits for fabric",
+        "text": "Most upholsterers take a deposit before ordering fabric, since cut fabric can't be returned. Invoice it on its own when the customer approves the quote, and subtract it on the final invoice."
+      },
+      {
+        "title": "Trade work for designers",
+        "text": "Interior designers and businesses often order through you on trade terms: invoice them with their project or PO number and pay terms (often 30 days), and keep fabric supplied by the designer as COM."
+      },
+      {
+        "title": "Sales tax on materials and labor",
+        "text": "Fabric and foam are usually taxable as goods; whether reupholstery labor is taxed varies by state. Invoicor applies one tax rate per invoice, so check your state's rule and how your accountant wants it shown."
+      }
+    ],
+    "mistakes_title": "Three mistakes upholsterers make on invoices",
+    "mistakes": [
+      {
+        "title": "Fabric quantity not stated",
+        "text": "'Fabric $532' invites the question 'for how much?'. Give the yards and the price per yard."
+      },
+      {
+        "title": "No COM fee",
+        "text": "Working someone else's fabric takes time and carries risk if it's flawed. Charge a handling fee and say what it covers."
+      },
+      {
+        "title": "Hidden materials left off",
+        "text": "New foam and springs are part of the value. If they're not on the invoice, the customer doesn't know they paid for them."
+      }
+    ],
+    "pro_tip": "Save your labor prices per piece type as products in the app ('Dining seat, drop-in, labor'). The quote and the invoice then use the same names, and the customer can match them line by line.",
+    "format_pdf_desc": "Customers keep upholstery invoices with the furniture, and designers file them per project. A PDF holds the fabric name, yardage and warranty exactly as written and opens on any phone.",
+    "faqs": [
+      {
+        "question": "What should an upholstery invoice include?",
+        "answer": "Your business details, the customer, each piece and the work done, labor per piece, fabric with yardage and price, any COM fee, foam and other materials, pickup and delivery, tax, the deposit received, the balance and your warranty."
+      },
+      {
+        "question": "What is a COM fee?",
+        "answer": "A handling fee for working with the customer's own material: checking, cutting and taking the risk on fabric you didn't supply. Show it as its own line."
+      },
+      {
+        "question": "How much deposit should an upholsterer take?",
+        "answer": "Many take enough to cover the fabric, often a third to half of the job. Agree it on the quote and invoice it before ordering."
+      },
+      {
+        "question": "How do I show the deposit on the final invoice?",
+        "answer": "List the full job, then subtract the deposit with its invoice number. In the Invoicor app, where line prices can't be negative, bill the balance and note the deposit invoice."
+      },
+      {
+        "question": "Can I use this upholstery invoice template for free?",
+        "answer": "Yes. Open the example in the free online generator, change the pieces, fabric and charges and download the PDF. The Invoicor iPhone app saves your per-piece prices for the next job."
+      }
+    ],
+    "related": [
+      {
+        "name": "Carpentry",
+        "slug": "carpentry"
+      },
+      {
+        "name": "Interior Design",
+        "slug": "interior-design"
+      }
+    ],
+    "invoice_types": [
+      "deposit-invoice",
+      "final-invoice",
+      "labor-and-materials-invoice"
+    ]
+  },
+  {
+    "slug": "life-coaching",
+    "niche": "Life Coaching",
+    "industry": "consultants-coaches",
+    "title": "Life Coach Invoice Template & Example (Free) | Invoicor",
+    "meta_description": "Free life coach invoice template: session packages, instalments, single sessions and cancellation terms, with a 6-session example. Try Invoicor.",
+    "h1": "Life Coach Invoice Template for Sessions and Packages",
+    "subtitle": "For life, career and wellness coaches: how to invoice packages, instalments and single sessions, with your cancellation terms where clients will see them.",
+    "intro_paragraph": "Coaching clients buy change, not hours, so most coaches sell packages: six or twelve sessions over a few months, sometimes paid in instalments. The invoice has to make that structure obvious: what the package includes, which payment this is, how many sessions are left and what happens if a session is missed. A clear life coach invoice keeps the money conversation short, so the sessions can stay about the client.",
+    "what_to_include_intro": "Coaching is sold in packages and sessions. A good coaching invoice covers these parts.",
+    "req_1_title": "The package and what it includes",
+    "req_1_text": "Number and length of sessions, the period they run over, and anything included (an intake session, an assessment, messaging between sessions).",
+    "req_2_title": "Instalment number",
+    "req_2_text": "For a package paid in parts, say which payment this is ('instalment 1 of 2') and the package total. Clients can see at a glance how much is left.",
+    "req_3_title": "Session dates",
+    "req_3_text": "The dates of the sessions covered, or planned, in this invoice. For single sessions, the date and length of each.",
+    "req_4_title": "Extras at cost",
+    "req_4_text": "Assessments, workbooks or retreat costs passed through to the client, each on its own line.",
+    "req_5_title": "Cancellation and no-show terms",
+    "req_5_text": "How much notice you need to move a session and what a late cancellation costs. One sentence in the notes avoids awkward talks later.",
+    "req_6_title": "Business details and tax status",
+    "req_6_text": "Your business name and contact details, and your tax status: in the US coaching usually carries no sales tax, while in the UK and EU a VAT-registered coach charges VAT.",
+    "what_to_include_outro": "When the invoice shows the package, the instalment and the sessions left, clients renew instead of asking what they've already paid for.",
+    "sample_breakdown_title": "Life coach invoice example",
+    "sample_breakdown_intro": "The first of two payments for a six-session package, with the intake session included at no charge and an assessment billed at cost. Coaching isn't taxed in this example; VAT and sales tax rules vary, so check yours.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Intake session and goals assessment, 90 min (Nov 3): included in the package",
+        "qty": "1",
+        "rate": "$0.00",
+        "amount": "$0.00"
+      },
+      {
+        "description": "Coaching package: 6 × 60-min sessions, Nov 10 – Jan 26 ($960.00), instalment 1 of 2",
+        "qty": "0.5",
+        "rate": "$960.00",
+        "amount": "$480.00"
+      },
+      {
+        "description": "Strengths assessment report (third-party tool, at cost)",
+        "qty": "1",
+        "rate": "$35.00",
+        "amount": "$35.00"
+      }
+    ],
+    "sample_breakdown_subtotal": "$515.00",
+    "sample_breakdown_tax_label": "Sales tax (0%)",
+    "sample_breakdown_tax": "$0.00",
+    "sample_breakdown_balance": "$515.00",
+    "sample_breakdown_notes": "Package total $960.00 in 2 instalments: this invoice $480.00 + assessment, second instalment of $480.00 due Dec 15. Sessions can be moved with 24 hours' notice; later cancellations count as used. Coaching is not therapy or medical advice. Payment due within 7 days.",
+    "industry_notes_title": "Coaching billing notes",
+    "industry_notes": [
+      {
+        "title": "Packages and instalments",
+        "text": "Invoice the first instalment when the client signs up and the next on the agreed date. Duplicate the first invoice for the second one and change the instalment number and date; nothing else needs typing."
+      },
+      {
+        "title": "Corporate clients",
+        "text": "When an employer pays for coaching, invoice the company with its purchase order number, the coachee's name only if the company asks for it, and the company's payment terms."
+      },
+      {
+        "title": "Coaching, not therapy",
+        "text": "Describe what you sell as coaching sessions, not treatment, and don't make health claims on the invoice. If your clients sometimes need therapy, refer them and keep it off your bill."
+      }
+    ],
+    "mistakes_title": "Three mistakes coaches make on invoices",
+    "mistakes": [
+      {
+        "title": "Package without a session count",
+        "text": "'Coaching package: $960' tells the client nothing about what's left. Name the number of sessions and the period."
+      },
+      {
+        "title": "Instalments not numbered",
+        "text": "Clients lose track of which payment they're on. 'Instalment 1 of 2' fixes that."
+      },
+      {
+        "title": "Cancellation policy only in the contract",
+        "text": "Clients don't reread contracts. Repeat the short version in the invoice notes."
+      }
+    ],
+    "pro_tip": "Add your booking link as the last line of the invoice notes. Clients often pay and book their next session in the same minute, and you skip a round of emails.",
+    "format_pdf_desc": "Clients often claim coaching as a business or training expense, and companies file it with HR. A PDF keeps the package, dates and amounts exactly as you sent them and opens on any device.",
+    "faqs": [
+      {
+        "question": "What should a life coach invoice include?",
+        "answer": "Your business details, the client, the package or sessions with dates and lengths, the instalment number and package total, extras at cost, tax where it applies, the amount due, the due date and your cancellation terms."
+      },
+      {
+        "question": "How do I invoice a coaching package in instalments?",
+        "answer": "Send one invoice per instalment, each naming the package total and which payment it is. In the Invoicor app, duplicate the first invoice and change the date and instalment number."
+      },
+      {
+        "question": "Do life coaches charge sales tax or VAT?",
+        "answer": "In most US states, coaching isn't subject to sales tax. In the UK and the EU, a coach registered for VAT charges it. Check your own rules."
+      },
+      {
+        "question": "Can I invoice a client's employer?",
+        "answer": "Yes. Address the invoice to the company, add their purchase order number and agree in advance what personal details may appear on it."
+      },
+      {
+        "question": "Can I use this life coach invoice template for free?",
+        "answer": "Yes. Open the example in the free online generator, change the package and dates and download the PDF. The Invoicor iPhone app saves your packages and clients."
+      }
+    ],
+    "related": [
+      {
+        "name": "Consulting",
+        "slug": "consulting"
+      },
+      {
+        "name": "Personal Training",
+        "slug": "personal-training"
+      }
+    ],
+    "invoice_types": [
+      "service-invoice",
+      "monthly-invoice"
+    ]
+  },
+  {
+    "slug": "bartending",
+    "niche": "Bartending",
+    "industry": "caterers",
+    "title": "Bartender Invoice Template for Events (Free) | Invoicor",
+    "meta_description": "Free bartending invoice template: hours per bartender, setup, mixers per guest, glassware and the deposit, with a 120-guest wedding example. Try Invoicor.",
+    "h1": "Bartending Invoice Template for Weddings and Events",
+    "subtitle": "For mobile bartenders and bar services: how to bill bartender hours, setup, per-guest packages and rentals, and keep alcohol and gratuity clear.",
+    "intro_paragraph": "Event bartending is priced in several ways at once: bartenders by the hour, mixers and glassware by the guest, the bar itself as a rental, and sometimes the alcohol. Hosts compare quotes line by line, and they remember the number they agreed to. A bartender invoice that follows the quote, names the hours and guest count and subtracts the deposit makes the final payment a formality instead of a negotiation.",
+    "what_to_include_intro": "A bar service invoice covers people, packages and rentals. Include these parts.",
+    "req_1_title": "Event, date, venue and guest count",
+    "req_1_text": "The event, its date and service hours, the venue and the final guest count. Per-guest charges depend on the count, so state the one you billed on.",
+    "req_2_title": "Bartenders and hours",
+    "req_2_text": "Number of bartenders, the hours each worked and the rate, plus setup and breakdown time. Most services have a minimum booking (often 4 hours); show it if it applied.",
+    "req_3_title": "Per-guest packages",
+    "req_3_text": "Mixers, garnishes, ice and disposables as a per-guest package, or itemized if you bill them that way.",
+    "req_4_title": "Rentals",
+    "req_4_text": "Portable bar, glassware, coolers or a signature drink station, each with its price.",
+    "req_5_title": "Alcohol: who supplies it",
+    "req_5_text": "Say whether the host supplied the alcohol or you did. Selling alcohol usually needs a license; many mobile bartenders only serve what the host bought. Check your state's rules.",
+    "req_6_title": "Deposit, gratuity and terms",
+    "req_6_text": "The deposit paid, whether gratuity is included, and the balance due date.",
+    "what_to_include_outro": "When each part of the quote has its own line, the host can approve the final bill in one look, even late on the wedding night.",
+    "sample_breakdown_title": "Bartending invoice example",
+    "sample_breakdown_intro": "A 120-guest wedding with two bartenders for five hours, setup and breakdown, a mixer package and glassware per guest, a portable bar and travel; the host supplied the alcohol. Tax rules vary; this example applies 7% to the whole invoice.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Bartending service: 2 bartenders × 5 hours (6–11 pm)",
+        "qty": "10 hr",
+        "rate": "$45.00/hr",
+        "amount": "$450.00"
+      },
+      {
+        "description": "Setup and breakdown: 2 bartenders × 1 hour",
+        "qty": "2 hr",
+        "rate": "$45.00/hr",
+        "amount": "$90.00"
+      },
+      {
+        "description": "Mixers, garnishes and ice package",
+        "qty": "120 guests",
+        "rate": "$3.50/guest",
+        "amount": "$420.00"
+      },
+      {
+        "description": "Glassware rental (wine, rocks, highball)",
+        "qty": "120 guests",
+        "rate": "$2.25/guest",
+        "amount": "$270.00"
+      },
+      {
+        "description": "Portable bar rental",
+        "qty": "1",
+        "rate": "$150.00",
+        "amount": "$150.00"
+      },
+      {
+        "description": "Travel (venue beyond 25 miles)",
+        "qty": "1",
+        "rate": "$40.00",
+        "amount": "$40.00"
+      }
+    ],
+    "sample_breakdown_subtotal": "$1,420.00",
+    "sample_breakdown_tax_label": "Sales tax (7%)",
+    "sample_breakdown_tax": "$99.40",
+    "sample_breakdown_deposit": "-$400.00",
+    "sample_breakdown_deposit_label": "Less deposit, invoice #1207 (paid Jun 2)",
+    "sample_breakdown_balance": "$1,119.40",
+    "sample_breakdown_notes": "Wedding of Kim and Daniel Park, Saturday Jun 20, Willow Barn, service 6–11 pm, 120 guests. Host supplied all alcohol; our bartenders are certified in responsible alcohol service. Gratuity not included. Balance of $1,119.40 due by Jun 13.",
+    "industry_notes_title": "Bartending billing notes",
+    "industry_notes": [
+      {
+        "title": "Service charge vs gratuity",
+        "text": "A service charge is part of your price and your income; a gratuity is a tip for the bartenders. Label them clearly, and don't call a service charge a tip. Some places have rules on how service charges must be described."
+      },
+      {
+        "title": "Alcohol licensing and insurance",
+        "text": "Rules on who may sell and serve alcohol at events differ by state and venue. Many bar services carry liquor liability insurance and venues often ask for proof. Note on the invoice who supplied the alcohol."
+      },
+      {
+        "title": "Final guest count",
+        "text": "Per-guest packages are billed on the final count the host confirms, usually a week before the event. Put the count you used on the invoice."
+      }
+    ],
+    "mistakes_title": "Three mistakes bartenders make on invoices",
+    "mistakes": [
+      {
+        "title": "One price for 'bar service'",
+        "text": "Hosts can't see what's hours and what's rentals, and every question delays payment. Split the lines."
+      },
+      {
+        "title": "Setup time left off",
+        "text": "Arriving an hour early to set up is real work. Bill it, or say it's included."
+      },
+      {
+        "title": "Unclear gratuity",
+        "text": "Hosts don't know whether to tip if the invoice doesn't say. State whether gratuity is included."
+      }
+    ],
+    "pro_tip": "Send the balance invoice right after the final guest count comes in, a week before the event. In the app, duplicate the deposit invoice and change the lines to the final count, so the event details are already there.",
+    "format_pdf_desc": "Couples, planners and venues all pass invoices around. A PDF keeps the guest count, hours and deposit exactly as written and is easy to forward to whoever is paying.",
+    "faqs": [
+      {
+        "question": "What should a bartending invoice include?",
+        "answer": "Your business details, the client, the event date, venue and hours, the guest count, bartenders and hours, setup time, per-guest packages, rentals, who supplied the alcohol, tax, the deposit, the balance and whether gratuity is included."
+      },
+      {
+        "question": "How do bartenders charge for events?",
+        "answer": "Usually by the hour per bartender with a minimum, plus per-guest packages for mixers and glassware, rentals and travel. Full-bar packages that include alcohol need the right license."
+      },
+      {
+        "question": "Should gratuity be on the invoice?",
+        "answer": "Say whether it's included. If you add a suggested gratuity, keep it as its own line and separate from any service charge."
+      },
+      {
+        "question": "How do I show the deposit?",
+        "answer": "List the full event, then subtract the deposit with its invoice number. In the Invoicor app, where line prices can't be negative, bill the balance and name the deposit invoice in the notes."
+      },
+      {
+        "question": "Can I use this bartending invoice template for free?",
+        "answer": "Yes. Open the example in the free online generator, change the event and lines and download the PDF. The Invoicor iPhone app saves your packages for the next event."
+      }
+    ],
+    "related": [
+      {
+        "name": "Catering",
+        "slug": "catering"
+      },
+      {
+        "name": "Event Planning",
+        "slug": "event-planning"
+      }
+    ],
+    "invoice_types": [
+      "deposit-invoice",
+      "final-invoice"
+    ]
+  },
+  {
+    "slug": "plastering",
+    "niche": "Plastering",
+    "industry": "general-contractors",
+    "title": "Plastering Invoice Template & Example (Free) | Invoicor",
+    "meta_description": "Free plastering invoice template: skim and replaster by area, ceilings, beads, materials and waste, with a filled-in example. Try Invoicor.",
+    "h1": "Plastering Invoice Template for Plasterers",
+    "subtitle": "For plasterers and stucco contractors: how to bill by area, show prep, coats, materials and waste, and invoice a builder when you work as a subcontractor.",
+    "intro_paragraph": "Plastering is priced by the wall and the ceiling, but the customer sees only a smooth finish, not the stripping, the bonding coat, the beads or the trips to the tip. A plastering invoice that lists each surface with its area and treatment, then the materials and waste, shows where the price comes from and makes it easy for a homeowner or a builder to check against your quote.",
+    "what_to_include_intro": "Plastering is area, coats and prep. A good plasterer invoice covers these parts.",
+    "req_1_title": "Each room and surface",
+    "req_1_text": "Walls and ceilings per room, with the area (square metres or feet). It matches the quote and lets the customer see what each surface cost.",
+    "req_2_title": "The treatment: skim, replaster or patch",
+    "req_2_text": "Whether a surface was skimmed over sound plaster, stripped and replastered, or patched. Each is priced differently, so name it on the line.",
+    "req_3_title": "Prep and beads",
+    "req_3_text": "Stripping, PVA or bonding agents, angle and stop beads, scrim and mesh. Prep is a large share of the work and it disappears under the finish.",
+    "req_4_title": "Materials",
+    "req_4_text": "Plaster by the bag, beads and sundries, either itemized or as one materials line with the main items named.",
+    "req_5_title": "Waste and access",
+    "req_5_text": "Removal of old plaster and any scaffold tower or access equipment you hired.",
+    "req_6_title": "Drying and decorating advice",
+    "req_6_text": "When the plaster can be painted (once it's evenly pale and dry) and that a thinned mist coat goes first. It avoids peeling paint being blamed on your work.",
+    "what_to_include_outro": "Each surface, its area and the prep on separate lines make the invoice match the quote, and the drying advice protects your finish after you've gone.",
+    "sample_breakdown_title": "Plastering invoice example",
+    "sample_breakdown_intro": "A UK bedroom: walls stripped and replastered, the ceiling skimmed, beads, materials and waste removal, from a plasterer who isn't VAT registered. Tax rules vary; a VAT-registered plasterer adds VAT, and US stucco work follows state sales tax rules.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Strip old plaster, bedroom walls",
+        "qty": "38 m²",
+        "rate": "£9.00/m²",
+        "amount": "£342.00"
+      },
+      {
+        "description": "Bonding coat and multi-finish, bedroom walls",
+        "qty": "38 m²",
+        "rate": "£18.00/m²",
+        "amount": "£684.00"
+      },
+      {
+        "description": "Skim coat, ceiling over existing plasterboard",
+        "qty": "12 m²",
+        "rate": "£14.00/m²",
+        "amount": "£168.00"
+      },
+      {
+        "description": "Angle and stop beads, fitted",
+        "qty": "1",
+        "rate": "£46.00",
+        "amount": "£46.00"
+      },
+      {
+        "description": "Materials: bonding and finish plaster (14 bags), PVA",
+        "qty": "1",
+        "rate": "£148.00",
+        "amount": "£148.00"
+      },
+      {
+        "description": "Waste removal, tonne bags",
+        "qty": "2",
+        "rate": "£45.00",
+        "amount": "£90.00"
+      }
+    ],
+    "sample_breakdown_subtotal": "£1,478.00",
+    "sample_breakdown_tax_label": "VAT (0%): not VAT registered",
+    "sample_breakdown_tax": "£0.00",
+    "sample_breakdown_balance": "£1,478.00",
+    "sample_breakdown_notes": "Bedroom 2, 14 Mill Lane. Walls 38 m², ceiling 12 m². Leave to dry until evenly pale (usually at least a week in a heated room) before a thinned mist coat. Not VAT registered. Payment by bank transfer within 7 days.",
+    "industry_notes_title": "Plastering billing notes",
+    "industry_notes": [
+      {
+        "title": "Working for a builder (CIS)",
+        "text": "In the UK, when you plaster as a subcontractor for a contractor in the Construction Industry Scheme, the contractor deducts tax from the labour part of your invoice (20% if you're registered, 30% if not), not from materials. Show labour and materials apart so the deduction is right."
+      },
+      {
+        "title": "VAT",
+        "text": "A plasterer below the VAT threshold charges no VAT; once registered, VAT goes on the whole invoice, and some building work for builders falls under the domestic reverse charge. Invoicor applies one tax rate per invoice; check your situation with HMRC's guidance or your accountant."
+      },
+      {
+        "title": "Stucco and veneer plaster in the US",
+        "text": "For exterior stucco or veneer plaster, bill by square foot or square yard per coat (scratch, brown, finish), plus lath and mesh, and follow your state's sales tax rules for materials."
+      }
+    ],
+    "mistakes_title": "Three mistakes plasterers make on invoices",
+    "mistakes": [
+      {
+        "title": "One price per room",
+        "text": "'Bedroom: £1,478' leaves the customer guessing what was done. List walls and ceiling with their areas and treatment."
+      },
+      {
+        "title": "Prep left off",
+        "text": "Stripping and bonding take as long as the finish. If they're not on the invoice, the price looks high for what the customer can see."
+      },
+      {
+        "title": "No drying advice",
+        "text": "Painting too soon causes peeling, and you get the call. Put the advice in the notes every time."
+      }
+    ],
+    "pro_tip": "Measure each wall and ceiling when you quote and save the room as a note. The invoice then uses the same areas, and a returning customer's next room starts from a duplicate of the last invoice.",
+    "format_pdf_desc": "Homeowners file plastering invoices with renovation paperwork, and builders match them to a job. A PDF keeps the areas, treatments and terms exactly as written and opens on any phone.",
+    "faqs": [
+      {
+        "question": "What should a plastering invoice include?",
+        "answer": "Your details, the customer and address, each room and surface with its area and treatment, prep and beads, materials, waste and access, tax status, the total, payment terms and drying advice."
+      },
+      {
+        "question": "How do plasterers price jobs?",
+        "answer": "Usually by area per surface and treatment (skim, replaster, patch), sometimes by the day for small jobs, with materials and waste on top or included. Show whichever you use on the invoice."
+      },
+      {
+        "question": "Do plasterers charge VAT?",
+        "answer": "In the UK only if they're VAT registered, and some work for builders falls under the domestic reverse charge. Check your situation with HMRC's guidance or an accountant."
+      },
+      {
+        "question": "How do I invoice a builder as a subcontractor?",
+        "answer": "Address the invoice to the builder with the site and their job reference, split labour and materials, and expect a CIS deduction on the labour if you're in the UK."
+      },
+      {
+        "question": "Can I use this plastering invoice template for free?",
+        "answer": "Yes. Open the example in the free online generator, change the rooms and areas and download the PDF. The Invoicor iPhone app saves your rates per surface for the next job."
+      }
+    ],
+    "related": [
+      {
+        "name": "Drywall",
+        "slug": "drywall"
+      },
+      {
+        "name": "Painting",
+        "slug": "painting"
+      }
+    ],
+    "invoice_types": [
+      "labor-and-materials-invoice",
+      "subcontractor-invoice"
+    ]
+  },
+  {
+    "slug": "concrete",
+    "niche": "Concrete",
+    "industry": "masons",
+    "title": "Concrete Invoice Template & Example (Free) | Invoicor",
+    "meta_description": "Free concrete invoice template for contractors: slab by square foot, cubic yards poured, base, rebar and finish, with a driveway example. Try Invoicor.",
+    "h1": "Concrete Contractor Invoice Template with a Driveway Example",
+    "subtitle": "For concrete and flatwork contractors: how to bill demolition, base, reinforcement, the concrete poured and the finish, with the deposit taken off.",
+    "intro_paragraph": "A concrete job is mostly invisible once it's done: the old slab hauled away, the base compacted, the rebar laid and the yards poured all end up under a flat grey surface. A concrete invoice that lists each stage with its area or volume shows the customer what they paid for, explains why the price is more than 'a driveway', and gives you a record of the mix, thickness and finish if a crack ever starts an argument.",
+    "what_to_include_intro": "Flatwork is billed by area and volume. A good concrete contractor invoice covers these parts.",
+    "req_1_title": "The slab: area and thickness",
+    "req_1_text": "Driveway, patio or slab with its square footage and thickness. Thickness drives the volume and the strength, so it belongs on the invoice.",
+    "req_2_title": "Removal and base",
+    "req_2_text": "Breaking out and hauling the old surface, then grading and compacting the base. These stages are the most often questioned because they're the least visible.",
+    "req_3_title": "Reinforcement and forms",
+    "req_3_text": "Rebar or wire mesh with its spacing, and the forms. A customer seeing 'rebar on 18-inch grid' knows the slab was built to last.",
+    "req_4_title": "Concrete poured",
+    "req_4_text": "Cubic yards and the mix strength (psi), plus any short-load, pump-truck or after-hours fees from the supplier.",
+    "req_5_title": "Finish and joints",
+    "req_5_text": "Broom, stamped, exposed aggregate or smooth finish, and control joints. Decorative finishes cost more and should be named.",
+    "req_6_title": "Curing and care",
+    "req_6_text": "When the customer can walk and drive on it, and whether you'll come back to seal. Most contractors say no cars for about a week; follow your own mix and climate.",
+    "what_to_include_outro": "With each stage named and measured, the invoice explains a big number, and it's the record you'll want if a crack appears next winter.",
+    "sample_breakdown_title": "Concrete invoice example",
+    "sample_breakdown_intro": "A 600 sq ft driveway replacing old asphalt: removal, a compacted gravel base, rebar, 8 cubic yards of 4,000 psi concrete and a broom finish, less the 25% deposit. Construction labor isn't taxed in this example, and the contractor paid tax on materials when buying them; rules vary by state, so check yours.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Remove and haul away old asphalt driveway",
+        "qty": "600 sq ft",
+        "rate": "$2.50/sq ft",
+        "amount": "$1,500.00"
+      },
+      {
+        "description": "Grade and compact 4-inch gravel base",
+        "qty": "600 sq ft",
+        "rate": "$1.75/sq ft",
+        "amount": "$1,050.00"
+      },
+      {
+        "description": "Forms and #4 rebar on 18-inch grid",
+        "qty": "600 sq ft",
+        "rate": "$1.10/sq ft",
+        "amount": "$660.00"
+      },
+      {
+        "description": "Ready-mix concrete, 4,000 psi (7.4 cu yd needed, 8 ordered)",
+        "qty": "8 cu yd",
+        "rate": "$175.00/cu yd",
+        "amount": "$1,400.00"
+      },
+      {
+        "description": "Place, broom finish and saw-cut control joints, 4-inch slab",
+        "qty": "600 sq ft",
+        "rate": "$3.25/sq ft",
+        "amount": "$1,950.00"
+      }
+    ],
+    "sample_breakdown_subtotal": "$6,560.00",
+    "sample_breakdown_tax_label": "Sales tax (0%)",
+    "sample_breakdown_tax": "$0.00",
+    "sample_breakdown_deposit": "-$1,640.00",
+    "sample_breakdown_deposit_label": "Less deposit, invoice #904 (paid Apr 8)",
+    "sample_breakdown_balance": "$4,920.00",
+    "sample_breakdown_notes": "Driveway, 22 Elm Court: 600 sq ft at 4 inches (7.4 cu yd needed, 8 ordered for waste and grade). Poured May 6. Foot traffic after 2 days, cars after 7 days. Sealing recommended after 28 days (not included). Workmanship guaranteed 1 year. Balance due within 10 days.",
+    "industry_notes_title": "Concrete billing notes",
+    "industry_notes": [
+      {
+        "title": "Deposits and materials",
+        "text": "Concrete jobs need materials and a supplier booking before the pour, so most contractors take a deposit (often 25% to 50%) when the contract is signed. Invoice it on its own and subtract it on the final invoice."
+      },
+      {
+        "title": "Volume and waste",
+        "text": "Order a little more than the calculated volume to allow for an uneven base and spillage. Bill the yards actually delivered and say so, as in the example."
+      },
+      {
+        "title": "Sales tax on concrete work",
+        "text": "In many states a contractor who installs concrete pays tax on the materials when buying them and doesn't charge sales tax on the job; in others the customer is taxed. Invoicor applies one tax rate per invoice; check your state's rule."
+      }
+    ],
+    "mistakes_title": "Three mistakes concrete contractors make on invoices",
+    "mistakes": [
+      {
+        "title": "One price for the whole job",
+        "text": "'Driveway: $6,560' looks steep. Split removal, base, reinforcement, concrete and finish, and it looks like what it is."
+      },
+      {
+        "title": "No thickness or mix",
+        "text": "If the slab cracks, the first question is how thick and what strength. Put both on the invoice."
+      },
+      {
+        "title": "Curing advice only spoken",
+        "text": "A car parked on day two is the most common cause of complaints. Put the dates in the notes."
+      }
+    ],
+    "pro_tip": "Save your per-square-foot rates for removal, base, rebar and finishing as products in the app. On the next job you enter the square footage once per line and the invoice matches your quote to the cent.",
+    "format_pdf_desc": "Homeowners keep concrete invoices with the house papers, and buyers ask for them. A PDF holds the area, thickness, mix and warranty exactly as written, for years.",
+    "faqs": [
+      {
+        "question": "What should a concrete invoice include?",
+        "answer": "Your business details, the customer and address, the slab's area and thickness, removal and base work, reinforcement, the concrete poured with yards and mix, the finish, supplier fees, tax where it applies, the deposit, the balance, curing advice and your warranty."
+      },
+      {
+        "question": "How do concrete contractors charge?",
+        "answer": "Mostly by square foot for each stage (removal, base, finishing) plus the concrete by the cubic yard, or one price per square foot that includes everything. Show the stages either way."
+      },
+      {
+        "question": "How much deposit is normal for concrete work?",
+        "answer": "Often 25% to 50% at signing, to cover materials and the supplier booking, with the balance on completion. Agree it in the contract."
+      },
+      {
+        "question": "How do I show the deposit on the final invoice?",
+        "answer": "List the full job, then subtract the deposit with its invoice number. In the Invoicor app, where line prices can't be negative, bill the balance and name the deposit invoice in the notes."
+      },
+      {
+        "question": "Can I use this concrete invoice template for free?",
+        "answer": "Yes. Open the example in the free online generator, change the areas, yards and rates and download the PDF. The Invoicor iPhone app saves your rates for the next job."
+      }
+    ],
+    "related": [
+      {
+        "name": "Masonry",
+        "slug": "masonry"
+      },
+      {
+        "name": "Construction",
+        "slug": "construction"
+      }
+    ],
+    "invoice_types": [
+      "deposit-invoice",
+      "labor-and-materials-invoice",
+      "final-invoice"
+    ]
+  },
+  {
+    "slug": "event-venue",
+    "niche": "Event Venue",
+    "industry": "event-planners",
+    "title": "Event Venue Invoice Template & Example (Free) | Invoicor",
+    "meta_description": "Free event venue invoice template: venue hire by day or hour, setup time, security, cleaning and deposits, with a wedding example. Try Invoicor.",
+    "h1": "Event Venue Rental Invoice Template",
+    "subtitle": "For wedding and event venues: how to bill the hire, extra hours, required services and the deposit schedule, with the damage deposit kept apart.",
+    "intro_paragraph": "Venue bookings are made a year ahead and paid in stages, and by the final invoice the couple or the company has forgotten half of what they signed. A venue invoice that restates the date and hours, lists each extra and service, and subtracts every payment already made turns the last payment into a check against the contract, not a fresh negotiation weeks before the event.",
+    "what_to_include_intro": "Venue billing is a date, hours and a payment schedule. A good venue rental invoice covers these parts.",
+    "req_1_title": "Event date, hours and spaces",
+    "req_1_text": "The date, start and end time, and the spaces booked (ceremony lawn, barn, terrace). Access time for setup and breakdown is part of the booking; say how much is included.",
+    "req_2_title": "The hire fee",
+    "req_2_text": "The venue fee by day or by hour, and what it includes (tables, chairs, on-site coordinator). Hosts compare this line with the contract first.",
+    "req_3_title": "Extra hours and services",
+    "req_3_text": "Extra setup or late-finish hours, required security, cleaning, parking attendants, each with its rate and quantity.",
+    "req_4_title": "Food and beverage minimum",
+    "req_4_text": "If you run the catering or bar, the minimum spend and how much was reached; a shortfall goes on its own line. If outside caterers are used, any kitchen or outside-caterer fee.",
+    "req_5_title": "Service charge and gratuity",
+    "req_5_text": "A service charge is part of your price; a gratuity goes to staff. Label them correctly, as rules on describing them vary.",
+    "req_6_title": "Payments made and the damage deposit",
+    "req_6_text": "Each payment already received with its invoice number, the balance due date, and the refundable damage deposit shown apart from the hire.",
+    "what_to_include_outro": "When the invoice restates the booking and subtracts every payment, the final balance is one number nobody has to recalculate.",
+    "sample_breakdown_title": "Event venue invoice example",
+    "sample_breakdown_intro": "The final invoice for a Saturday wedding: venue hire, extra setup hours on Friday, required security and cleaning, less the 50% booking deposit. Tax rules vary; this example applies 6% to the whole invoice.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Venue hire, Saturday Jun 13, 3 pm – 11 pm (ceremony lawn and barn)",
+        "qty": "1",
+        "rate": "$6,500.00",
+        "amount": "$6,500.00"
+      },
+      {
+        "description": "Extra setup hours, Friday Jun 12, 4–8 pm",
+        "qty": "4 hr",
+        "rate": "$150.00/hr",
+        "amount": "$600.00"
+      },
+      {
+        "description": "Security: 2 guards × 6 hours (required for 100+ guests)",
+        "qty": "12 hr",
+        "rate": "$45.00/hr",
+        "amount": "$540.00"
+      },
+      {
+        "description": "Cleaning fee",
+        "qty": "1",
+        "rate": "$400.00",
+        "amount": "$400.00"
+      }
+    ],
+    "sample_breakdown_subtotal": "$8,040.00",
+    "sample_breakdown_tax_label": "Sales tax (6%)",
+    "sample_breakdown_tax": "$482.40",
+    "sample_breakdown_deposit": "-$3,250.00",
+    "sample_breakdown_deposit_label": "Less booking deposit, invoice #2310 (paid Jan 20)",
+    "sample_breakdown_balance": "$5,272.40",
+    "sample_breakdown_notes": "Booking of Jan 18 for 140 guests. Payments: deposit $3,250.00 (invoice #2310). Balance of $5,272.40 due by May 30. Refundable damage deposit of $1,000.00 held separately (receipt #2311), returned within 14 days after inspection. Music ends 10:30 pm per local rules.",
+    "industry_notes_title": "Event venue billing notes",
+    "industry_notes": [
+      {
+        "title": "Payment schedule",
+        "text": "Most venues take a booking deposit when the contract is signed and the balance a few weeks before the event, sometimes with a payment in between. Send each as its own invoice, and list earlier payments on the final one."
+      },
+      {
+        "title": "Damage deposits",
+        "text": "A refundable damage deposit isn't income until it's kept. Take it on its own receipt or invoice, not mixed into the hire, and say when it's returned."
+      },
+      {
+        "title": "Sales tax on venue hire",
+        "text": "Some states tax the rental of event space and some don't, and food and drink may be taxed differently. Invoicor applies one tax rate per invoice; check your state's rule and keep catering on a separate invoice if its tax differs."
+      }
+    ],
+    "mistakes_title": "Three mistakes venues make on invoices",
+    "mistakes": [
+      {
+        "title": "Earlier payments missing",
+        "text": "If the final invoice doesn't subtract the deposit, the couple panics or pays twice. List every payment with its invoice number."
+      },
+      {
+        "title": "Damage deposit mixed with the hire",
+        "text": "It makes the refund messy and the books wrong. Keep it apart."
+      },
+      {
+        "title": "Hours not restated",
+        "text": "Overtime charges start arguments when the booked hours aren't on the invoice. Repeat them."
+      }
+    ],
+    "pro_tip": "Create the balance invoice the day you take the deposit and keep it as a draft, with the due date in your calendar. When the date comes, the booking details are already in the draft: check the extras and send it.",
+    "format_pdf_desc": "Couples share venue invoices with family members who help pay, and companies send them to accounts. A PDF keeps the dates, payments and balance exactly as written and forwards cleanly.",
+    "faqs": [
+      {
+        "question": "What should an event venue invoice include?",
+        "answer": "Your venue's details, the client, the event date, hours and spaces, the hire fee, extra hours and services, any food and beverage shortfall, service charge or gratuity, tax, payments already made, the balance and due date, and the damage deposit terms."
+      },
+      {
+        "question": "How much deposit do event venues take?",
+        "answer": "Commonly 25% to 50% at booking, with the balance due a few weeks before the event. Your contract sets the schedule; the invoices should follow it."
+      },
+      {
+        "question": "Should the damage deposit be on the invoice?",
+        "answer": "Keep it on its own receipt or invoice and mention it in the notes of the final invoice, so the hire and the refundable deposit don't mix."
+      },
+      {
+        "question": "How do I show earlier payments?",
+        "answer": "List the hire and extras, then subtract each payment with its invoice number. In the Invoicor app, where line prices can't be negative, bill the balance and name the earlier invoices in the notes."
+      },
+      {
+        "question": "Can I use this event venue invoice template for free?",
+        "answer": "Yes. Open the example in the free online generator, change the date, hours and services and download the PDF. The Invoicor iPhone app saves each client for repeat bookings."
+      }
+    ],
+    "related": [
+      {
+        "name": "Event Planning",
+        "slug": "event-planning"
+      },
+      {
+        "name": "Catering",
+        "slug": "catering"
+      }
+    ],
+    "invoice_types": [
+      "deposit-invoice",
+      "final-invoice"
     ]
   }
 ]

@@ -1225,15 +1225,31 @@
   },
   "/templates": {
     "updated": "2026-11-28",
-    "hash": "b63d227e3c468b65"
+    "hash": "68771fe4cbd7937c"
   },
   "/templates/appliance-repair": {
     "updated": "2026-11-27",
     "hash": "10d6a3936c431cef"
   },
+  "/templates/architect": {
+    "updated": "2026-11-28",
+    "hash": "cba9656e5187bc3a"
+  },
+  "/templates/auto-body": {
+    "updated": "2026-11-28",
+    "hash": "563a7715f1c13970"
+  },
   "/templates/auto-detailing": {
-    "updated": "2026-11-27",
-    "hash": "ccb6cd7a9e1b98e7"
+    "updated": "2026-11-28",
+    "hash": "f48c19e2faa10704"
+  },
+  "/templates/auto-repair": {
+    "updated": "2026-11-28",
+    "hash": "870ae3a2c86a9592"
+  },
+  "/templates/bartending": {
+    "updated": "2026-11-28",
+    "hash": "19c5b5d1c9f82db7"
   },
   "/templates/bookkeeping": {
     "updated": "2026-11-27",
@@ -1259,6 +1275,10 @@
     "updated": "2026-11-27",
     "hash": "3ecefe570d781837"
   },
+  "/templates/concrete": {
+    "updated": "2026-11-28",
+    "hash": "f061b46c83156bf8"
+  },
   "/templates/construction": {
     "updated": "2026-11-27",
     "hash": "75cf9e842dd26656"
@@ -1279,6 +1299,10 @@
     "updated": "2026-11-27",
     "hash": "8c68ad93c007f2dc"
   },
+  "/templates/dog-grooming": {
+    "updated": "2026-11-28",
+    "hash": "044126fa6a8c660f"
+  },
   "/templates/drywall": {
     "updated": "2026-11-27",
     "hash": "6cc16fe82fb373b3"
@@ -1287,9 +1311,17 @@
     "updated": "2026-11-27",
     "hash": "3cf182303848ed35"
   },
+  "/templates/equipment-rental": {
+    "updated": "2026-11-28",
+    "hash": "22fce06db4d6992a"
+  },
   "/templates/event-planning": {
     "updated": "2026-11-27",
     "hash": "3a5fbcbf4a4e57f6"
+  },
+  "/templates/event-venue": {
+    "updated": "2026-11-28",
+    "hash": "50b58da385796e6c"
   },
   "/templates/expense-reimbursement-invoice": {
     "updated": "2026-11-27",
@@ -1323,6 +1355,10 @@
     "updated": "2026-11-27",
     "hash": "cf6d6ef13ac27271"
   },
+  "/templates/hair-salon": {
+    "updated": "2026-11-28",
+    "hash": "ad3ad88d11802a26"
+  },
   "/templates/handyman": {
     "updated": "2026-11-27",
     "hash": "ac1b780f25f3d86a"
@@ -1354,6 +1390,10 @@
   "/templates/landscaping": {
     "updated": "2026-11-27",
     "hash": "eadc1776671490e0"
+  },
+  "/templates/life-coaching": {
+    "updated": "2026-11-28",
+    "hash": "ffd7cd92c9a6d8e1"
   },
   "/templates/locksmith": {
     "updated": "2026-11-27",
@@ -1411,9 +1451,17 @@
     "updated": "2026-11-27",
     "hash": "1229a17d5b78a118"
   },
+  "/templates/phone-repair": {
+    "updated": "2026-11-28",
+    "hash": "2147b72e72f811f0"
+  },
   "/templates/photography": {
     "updated": "2026-11-27",
     "hash": "ae95a82e3ac83d2f"
+  },
+  "/templates/plastering": {
+    "updated": "2026-11-28",
+    "hash": "bec542a059a0d79e"
   },
   "/templates/plumbing": {
     "updated": "2026-11-27",
@@ -1426,6 +1474,14 @@
   "/templates/pressure-washing": {
     "updated": "2026-11-27",
     "hash": "0c5ec487c156c3ba"
+  },
+  "/templates/private-investigator": {
+    "updated": "2026-11-28",
+    "hash": "d4f7f52043be2d37"
+  },
+  "/templates/real-estate": {
+    "updated": "2026-11-28",
+    "hash": "27d8897c6f79c35c"
   },
   "/templates/remodeling": {
     "updated": "2026-11-27",
@@ -1474,6 +1530,10 @@
   "/templates/tutoring": {
     "updated": "2026-11-27",
     "hash": "f2a3a649d55b23b4"
+  },
+  "/templates/upholstery": {
+    "updated": "2026-11-28",
+    "hash": "c7691bf798cd152e"
   },
   "/templates/videography": {
     "updated": "2026-11-27",

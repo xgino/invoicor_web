@@ -2,11 +2,12 @@ import { describe, expect, it } from "vitest";
 import { getComparisons, getIndustries, getTemplates } from "@/lib/content";
 
 describe("content", () => {
-  it("loads all 129 pages with valid, unique slugs", () => {
+  it("loads all 144 pages with valid, unique slugs", () => {
     // 2026-11-26, wave 1 batch A: +30 templates, +23 industries (ROADMAP W1).
     // 2026-11-27, item D1: +16 invoice-type templates (4 parked at the demand gate).
+    // 2026-11-28, group T141–T156: +15 trade templates (T150 parked at the demand gate, R38).
     for (const [list, count] of [
-      [getTemplates(), 66],
+      [getTemplates(), 81],
       [getIndustries(), 43],
       [getComparisons(), 20],
     ] as const) {

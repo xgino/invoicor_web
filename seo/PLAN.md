@@ -8,7 +8,7 @@
 > exists today: [PAGES.md](PAGES.md). Data: [pages/](pages/) (`id`, `brief`,
 > `avoid`), groups and tasks: `scripts/pages-items.mjs`. After any change: `npm run pages`.
 
-**378 / 4,000 pages live** (9%) · planned: 725 English and local pages + 5,622 language versions · **6,725 when everything is built** (fewer after the demand gate parks the weak ones)
+**393 / 4,000 pages live** (10%) · planned: 709 English and local pages + 5,612 language versions · **6,714 when everything is built** (fewer after the demand gate parks the weak ones)
 
 ## How to run
 
@@ -34,7 +34,7 @@ Say which: "do D4" (one page and its language versions), "do D4-de" (one languag
 
 | Category | Page IDs | Groups | Pages done | Pages to build | Languages done |
 |---|---|---|---|---|---|
-| [Trade templates](#trade-templates-t) | T1–T313 | 20 | 50 | 263 | 50/2802 |
+| [Trade templates](#trade-templates-t) | T1–T313 | 20 | 65 | 247 | 50/2792 |
 | [Billing-type templates](#billing-type-templates-b) | B1–B178 | 15 | 0 | 37 | 0/370 |
 | [Invoice types (general documents)](#invoice-types-general-documents-d) | D1–D30 | 2 | 16 | 10 | 65/156 |
 | [Industry pages ("invoice app for …")](#industry-pages-invoice-app-for--i) | I1–I239 | 20 | 43 | 111 | 10/1467 |
@@ -48,34 +48,34 @@ Say which: "do D4" (one page and its language versions), "do D4-de" (one languag
 
 ## Best next (by score)
 
-The groups that can be built now (no task in the way), best first: the average `score` of their planned pages (blank counts as 3; how to score: [RULES.md §3](RULES.md#3-planning-new-items)), ties in the suggested order below. 238 of 725 planned pages are scored.
+The groups that can be built now (no task in the way), best first: the average `score` of their planned pages (blank counts as 3; how to score: [RULES.md §3](RULES.md#3-planning-new-items)), ties in the suggested order below. 230 of 709 planned pages are scored.
 
 | # | Group | Pages to build | Score | Scored |
 |---|---|---|---|---|
-| 1 | [T141–T156](#t141t156-trades-with-demand-of-their-own-auto-repair-auto-body-architect-) Trades with demand of their own: auto repair, auto body, architect … | 16 | 3.3 | 8/16 |
-| 2 | [C21–C40](#c21c40-20-more-compares-english-only) 20 more compares (English only) | 20 | 3.3 | 5/20 |
-| 3 | [T51–T60](#t51t60-10-trades-notary-home-inspection-it-services-) 10 trades: notary, home inspection, IT services … | 10 | 3.2 | 3/10 |
-| 4 | [TL5–TL15](#tl5tl15-free-tools-i) Free tools I | 11 | 3.2 | 6/11 |
-| 5 | [I138–I143](#i138i143-one-trade-per-page-split-the-combined-industry-pages) One trade per page: split the combined industry pages | 6 | 3.2 | 3/6 |
-| 6 | [T101–T120](#t101t120-professional-wellness-care) Professional, wellness, care | 20 | 3.1 | 8/20 |
-| 7 | [B1–B20](#b1b20-billing-types-i) Billing types I | 17 | 3.1 | 6/17 |
-| 8 | [T81–T100](#t81t100-makers-repair-transport-events) Makers, repair, transport, events | 20 | 3.0 | 3/20 |
-| 9 | [T61–T80](#t61t80-home-and-property-services) Home and property services | 20 | 3.0 | 0/20 |
-| 10 | [I153–I162](#i153i162-specialist-contractors) Specialist contractors | 4 | 3.0 | 2/4 |
-| 11 | [LO13–LO32](#lo13lo32-local-rivals-in-their-own-language-hl9) Local rivals, in their own language (HL9) | 20 | 3.0 | 0/20 |
-| 12 | [TL55–TL62](#tl55tl62-tax-tools-for-the-self-employed) Tax tools for the self-employed | 8 | 3.0 | 2/8 |
-| 13 | [TL46–TL54](#tl46tl54-vat-and-gst-calculators-per-country-english) VAT and GST calculators per country (English) | 9 | 3.0 | 0/9 |
-| 14 | [D21–D30](#d21d30-invoice-types-ii-special-cases-self-billing-revised-paid-po-) Invoice types II: special cases (self-billing, revised, paid, PO …) | 10 | 3.0 | 0/10 |
-| 15 | [B21–B40](#b21b40-billing-types-ii) Billing types II | 20 | 3.0 | 0/20 |
+| 1 | [C21–C40](#c21c40-20-more-compares-english-only) 20 more compares (English only) | 20 | 3.3 | 5/20 |
+| 2 | [T51–T60](#t51t60-10-trades-notary-home-inspection-it-services-) 10 trades: notary, home inspection, IT services … | 10 | 3.2 | 3/10 |
+| 3 | [TL5–TL15](#tl5tl15-free-tools-i) Free tools I | 11 | 3.2 | 6/11 |
+| 4 | [I138–I143](#i138i143-one-trade-per-page-split-the-combined-industry-pages) One trade per page: split the combined industry pages | 6 | 3.2 | 3/6 |
+| 5 | [T101–T120](#t101t120-professional-wellness-care) Professional, wellness, care | 20 | 3.1 | 8/20 |
+| 6 | [B1–B20](#b1b20-billing-types-i) Billing types I | 17 | 3.1 | 6/17 |
+| 7 | [T81–T100](#t81t100-makers-repair-transport-events) Makers, repair, transport, events | 20 | 3.0 | 3/20 |
+| 8 | [T61–T80](#t61t80-home-and-property-services) Home and property services | 20 | 3.0 | 0/20 |
+| 9 | [I153–I162](#i153i162-specialist-contractors) Specialist contractors | 4 | 3.0 | 2/4 |
+| 10 | [LO13–LO32](#lo13lo32-local-rivals-in-their-own-language-hl9) Local rivals, in their own language (HL9) | 20 | 3.0 | 0/20 |
+| 11 | [TL55–TL62](#tl55tl62-tax-tools-for-the-self-employed) Tax tools for the self-employed | 8 | 3.0 | 2/8 |
+| 12 | [TL46–TL54](#tl46tl54-vat-and-gst-calculators-per-country-english) VAT and GST calculators per country (English) | 9 | 3.0 | 0/9 |
+| 13 | [D21–D30](#d21d30-invoice-types-ii-special-cases-self-billing-revised-paid-po-) Invoice types II: special cases (self-billing, revised, paid, PO …) | 10 | 3.0 | 0/10 |
+| 14 | [B21–B40](#b21b40-billing-types-ii) Billing types II | 20 | 3.0 | 0/20 |
+| 15 | [T121–T140](#t121t140-beauty-creative-specialist) Beauty, creative, specialist | 20 | 3.0 | 2/20 |
 
-And 39 more ready groups. Waiting for a task: **S4** (TL26–TL45, TL76–TL90, TL91–TL106, TL107–TL113) · **S6** (G2–G5, G6–G10) · **S7** (GU1–GU10, P20–P20) · **S3** (CT1–CT7, CT8–CT13, CT14–CT23, CT24–CT31, CT32–CT35, CT36–CT39, LO1–LO12, LO33–LO40, LO41–LO45, LO46–LO51, LO52–LO59, LO60–LO66, LO67–LO71) · **S5** (P16–P19).
+And 38 more ready groups. Waiting for a task: **S4** (TL26–TL45, TL76–TL90, TL91–TL106, TL107–TL113) · **S6** (G2–G5, G6–G10) · **S7** (GU1–GU10, P20–P20) · **S3** (CT1–CT7, CT8–CT13, CT14–CT23, CT24–CT31, CT32–CT35, CT36–CT39, LO1–LO12, LO33–LO40, LO41–LO45, LO46–LO51, LO52–LO59, LO60–LO66, LO67–LO71) · **S5** (P16–P19).
 
 ## Suggested order
 
 The groups and tasks in the order that pays off most (parents first, bigger searches first, code
 before the pages that need it). A group's language versions follow once its English pages are live.
 
-~~S1~~ → ~~D1–D20~~ → ~~P10–P11~~ → **T141–T156** → **I144–I152** → **C21–C40** → **TL5–TL15** → **TL63–TL75** → **S6** → **G2–G5** → **S5** → **P16–P19** → **S7** → **GU1–GU10** → **P20–P20** → **B1–B20** → **I138–I143** → **I134–I137** → **T51–T60** → **S2** → **T61–T80** → **I44–I53** → **I153–I162** → **S3** → **CT1–CT7** → **LO13–LO32** → **LO1–LO12** → **LO33–LO40** → **TL16–TL25** → **TL55–TL62** → **TL46–TL54** → **D21–D30** → **T81–T100** → **I54–I73** → **CT8–CT13** → **LO41–LO45** → **T101–T120** → **I74–I93** → **B21–B40** → **T121–T140** → **I94–I113** → **I114–I133** → **S4** → **TL26–TL45** → **G6–G10** → **P12–P15** → **CT14–CT23** → **C41–C48** → **C49–C54** → **C88–C92** → **T157–T174** → **T175–T192** → **T193–T207** → **T208–T222** → **T223–T237** → **T238–T252** → **T253–T262** → **T263–T274** → **T275–T289** → **T290–T301** → **T302–T313** → **LO46–LO51** → **LO52–LO59** → **LO60–LO66** → **LO67–LO71** → **CT36–CT39** → **C60–C68** → **C69–C74** → **C75–C81** → **C93–C97** → **C55–C59** → **C82–C87** → **TL91–TL106** → **TL107–TL113** → **TL76–TL90** → **CT24–CT31** → **CT32–CT35** → **I163–I169** → **I170–I179** → **I180–I190** → **I191–I200** → **I201–I209** → **I210–I220** → **I221–I230** → **I231–I239**
+~~S1~~ → ~~D1–D20~~ → ~~P10–P11~~ → ~~T141–T156~~ → **I144–I152** → **C21–C40** → **TL5–TL15** → **TL63–TL75** → **S6** → **G2–G5** → **S5** → **P16–P19** → **S7** → **GU1–GU10** → **P20–P20** → **B1–B20** → **I138–I143** → **I134–I137** → **T51–T60** → **S2** → **T61–T80** → **I44–I53** → **I153–I162** → **S3** → **CT1–CT7** → **LO13–LO32** → **LO1–LO12** → **LO33–LO40** → **TL16–TL25** → **TL55–TL62** → **TL46–TL54** → **D21–D30** → **T81–T100** → **I54–I73** → **CT8–CT13** → **LO41–LO45** → **T101–T120** → **I74–I93** → **B21–B40** → **T121–T140** → **I94–I113** → **I114–I133** → **S4** → **TL26–TL45** → **G6–G10** → **P12–P15** → **CT14–CT23** → **C41–C48** → **C49–C54** → **C88–C92** → **T157–T174** → **T175–T192** → **T193–T207** → **T208–T222** → **T223–T237** → **T238–T252** → **T253–T262** → **T263–T274** → **T275–T289** → **T290–T301** → **T302–T313** → **LO46–LO51** → **LO52–LO59** → **LO60–LO66** → **LO67–LO71** → **CT36–CT39** → **C60–C68** → **C69–C74** → **C75–C81** → **C93–C97** → **C55–C59** → **C82–C87** → **TL91–TL106** → **TL107–TL113** → **TL76–TL90** → **CT24–CT31** → **CT32–CT35** → **I163–I169** → **I170–I179** → **I180–I190** → **I191–I200** → **I201–I209** → **I210–I220** → **I221–I230** → **I231–I239**
 
 ## Tasks (S): code, no pages
 
@@ -265,23 +265,23 @@ Rules: [RULES.md § T · Trade templates](RULES.md#t--trade-templates) · every 
 
 ### T141–T156: Trades with demand of their own: auto repair, auto body, architect …
 
-- [ ] **T141–T156** · 0/16 live · [languages](#t141t156-in-every-language): 0/160
-  - [ ] **T141** [/templates/auto-repair](plan/templates.md#t141--templatesauto-repair) auto repair invoice template · score 4
-  - [ ] **T145** [/templates/architect](plan/templates.md#t145--templatesarchitect) architect invoice template · score 4
-  - [ ] **T146** [/templates/real-estate](plan/templates.md#t146--templatesreal-estate) real estate invoice template · score 4
-  - [ ] **T147** [/templates/equipment-rental](plan/templates.md#t147--templatesequipment-rental) equipment rental invoice template · score 4
-  - [ ] **T155** [/templates/concrete](plan/templates.md#t155--templatesconcrete) concrete invoice template · score 4
-  - [ ] **T142** [/templates/auto-body](plan/templates.md#t142--templatesauto-body) auto body invoice template · score 3
-  - [ ] **T143** [/templates/dog-grooming](plan/templates.md#t143--templatesdog-grooming) dog grooming invoice template · score 3
-  - [ ] **T144** [/templates/hair-salon](plan/templates.md#t144--templateshair-salon) hair salon invoice template · score 3
-  - [ ] **T148** [/templates/private-investigator](plan/templates.md#t148--templatesprivate-investigator) private investigator invoice template
-  - [ ] **T149** [/templates/phone-repair](plan/templates.md#t149--templatesphone-repair) phone repair invoice template
-  - [ ] **T150** [/templates/furniture-assembly](plan/templates.md#t150--templatesfurniture-assembly) furniture assembly invoice template
-  - [ ] **T151** [/templates/upholstery](plan/templates.md#t151--templatesupholstery) upholstery invoice template
-  - [ ] **T152** [/templates/life-coaching](plan/templates.md#t152--templateslife-coaching) life coach invoice template
-  - [ ] **T153** [/templates/bartending](plan/templates.md#t153--templatesbartending) bartending invoice template
-  - [ ] **T154** [/templates/plastering](plan/templates.md#t154--templatesplastering) plastering invoice template
-  - [ ] **T156** [/templates/event-venue](plan/templates.md#t156--templatesevent-venue) event venue invoice template
+- [x] **T141–T156** · 15/15 live · 1 parked · [languages](#t141t156-in-every-language): 0/150
+  - [x] **T141** [/templates/auto-repair](https://invoicor.com/templates/auto-repair) auto repair invoice template
+  - [x] **T145** [/templates/architect](https://invoicor.com/templates/architect) architect invoice template
+  - [x] **T146** [/templates/real-estate](https://invoicor.com/templates/real-estate) real estate invoice template
+  - [x] **T147** [/templates/equipment-rental](https://invoicor.com/templates/equipment-rental) equipment rental invoice template
+  - [x] **T148** [/templates/private-investigator](https://invoicor.com/templates/private-investigator) private investigator invoice template
+  - [x] **T149** [/templates/phone-repair](https://invoicor.com/templates/phone-repair) phone repair invoice template
+  - [x] **T152** [/templates/life-coaching](https://invoicor.com/templates/life-coaching) life coach invoice template
+  - [x] **T153** [/templates/bartending](https://invoicor.com/templates/bartending) bartending invoice template
+  - [x] **T154** [/templates/plastering](https://invoicor.com/templates/plastering) plastering invoice template
+  - [x] **T155** [/templates/concrete](https://invoicor.com/templates/concrete) concrete invoice template
+  - [x] **T156** [/templates/event-venue](https://invoicor.com/templates/event-venue) event venue invoice template
+  - [x] **T142** [/templates/auto-body](https://invoicor.com/templates/auto-body) auto body invoice template
+  - [x] **T143** [/templates/dog-grooming](https://invoicor.com/templates/dog-grooming) dog grooming invoice template
+  - [x] **T144** [/templates/hair-salon](https://invoicor.com/templates/hair-salon) hair salon invoice template
+  - [x] **T151** [/templates/upholstery](https://invoicor.com/templates/upholstery) upholstery invoice template
+  - ~~**T150** /templates/furniture-assembly~~ parked: industry: none (link /templates/handyman as related); demand gate 2026-11-28: only two pages dedicated to 'furniture assembly invoice template' (clickup.com, aroundwire.com), the rest are furniture-store invoices, and FreshBooks pitches its handyman template for the job: a sub-niche of /templates/handyman (RULES.md §5 T)
 
 ### T157–T174: Home systems and specialist contractors
 
@@ -1783,18 +1783,18 @@ Beauty, creative, specialist · 20 pages
 
 ### T141–T156 in every language
 
-Trades with demand of their own: auto repair, auto body, architect … · 16 pages
+Trades with demand of their own: auto repair, auto body, architect … · 15 pages
 
-- [ ] [**T141–T156 in German**](plan/languages/de.md#t141t156-in-german) · 0/16
-- [ ] [**T141–T156 in Spanish**](plan/languages/es.md#t141t156-in-spanish) · 0/16
-- [ ] [**T141–T156 in French**](plan/languages/fr.md#t141t156-in-french) · 0/16
-- [ ] [**T141–T156 in Dutch**](plan/languages/nl.md#t141t156-in-dutch) · 0/16
-- [ ] [**T141–T156 in Swedish**](plan/languages/sv.md#t141t156-in-swedish) · 0/16
-- [ ] [**T141–T156 in Danish**](plan/languages/da.md#t141t156-in-danish) · 0/16
-- [ ] [**T141–T156 in Norwegian (Bokmål)**](plan/languages/nb.md#t141t156-in-norwegian-bokmål) · 0/16
-- [ ] [**T141–T156 in Italian**](plan/languages/it.md#t141t156-in-italian) · 0/16
-- [ ] [**T141–T156 in Portuguese**](plan/languages/pt.md#t141t156-in-portuguese) · 0/16
-- [ ] [**T141–T156 in Polish**](plan/languages/pl.md#t141t156-in-polish) · 0/16
+- [ ] [**T141–T156 in German**](plan/languages/de.md#t141t156-in-german) · 0/15
+- [ ] [**T141–T156 in Spanish**](plan/languages/es.md#t141t156-in-spanish) · 0/15
+- [ ] [**T141–T156 in French**](plan/languages/fr.md#t141t156-in-french) · 0/15
+- [ ] [**T141–T156 in Dutch**](plan/languages/nl.md#t141t156-in-dutch) · 0/15
+- [ ] [**T141–T156 in Swedish**](plan/languages/sv.md#t141t156-in-swedish) · 0/15
+- [ ] [**T141–T156 in Danish**](plan/languages/da.md#t141t156-in-danish) · 0/15
+- [ ] [**T141–T156 in Norwegian (Bokmål)**](plan/languages/nb.md#t141t156-in-norwegian-bokmål) · 0/15
+- [ ] [**T141–T156 in Italian**](plan/languages/it.md#t141t156-in-italian) · 0/15
+- [ ] [**T141–T156 in Portuguese**](plan/languages/pt.md#t141t156-in-portuguese) · 0/15
+- [ ] [**T141–T156 in Polish**](plan/languages/pl.md#t141t156-in-polish) · 0/15
 
 ### T157–T174 in every language
 

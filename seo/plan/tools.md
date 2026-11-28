@@ -592,6 +592,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Group:** TL91–TL106 · **Score:** not scored · **Intent:** tool · **Languages:** yes
 - **Write about:** Needs code: the calculator engine (task S4) with a config. The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Size and coat → time × hourly rate, add-ons, matting and behaviour fees, mobile fee.
 - **Don't write about:** What /templates/dog-grooming already explains (link it); rates without a source and date.
+- **Already covered (link, don't repeat):** /templates/dog-grooming (“dog grooming invoice template”)
 - **Notes:** links: /templates/dog-grooming, the tools hub
 
 #### TL96 · /tools/auto-detailing-pricing-calculator
