@@ -8,7 +8,7 @@
 > exists today: [PAGES.md](PAGES.md). Data: [pages/](pages/) (`id`, `brief`,
 > `avoid`), groups and tasks: `scripts/pages-items.mjs`. After any change: `npm run pages`.
 
-**407 / 4,000 pages live** (10%) · planned: 700 English and local pages + 5,488 language versions · **6,595 when everything is built** (fewer after the demand gate parks the weak ones)
+**423 / 4,000 pages live** (11%) · planned: 680 English and local pages + 5,488 language versions · **6,591 when everything is built** (fewer after the demand gate parks the weak ones)
 
 ## How to run
 
@@ -38,7 +38,7 @@ Say which: "do D4" (one page and its language versions), "do D4-de" (one languag
 | [Billing-type templates](#billing-type-templates-b) | B1–B178 | 15 | 0 | 37 | 0/370 |
 | [Invoice types (general documents)](#invoice-types-general-documents-d) | D1–D30 | 2 | 16 | 10 | 65/156 |
 | [Industry pages ("invoice app for …")](#industry-pages-invoice-app-for--i) | I1–I239 | 20 | 47 | 102 | 10/1427 |
-| [Compare pages ("{competitor} alternative")](#compare-pages-competitor-alternative-c) | C1–C97 | 11 | 20 | 77 | none |
+| [Compare pages ("{competitor} alternative")](#compare-pages-competitor-alternative-c) | C1–C97 | 11 | 36 | 57 | none |
 | [Free tools](#free-tools-tl) | TL1–TL113 | 10 | 4 | 89 | 40/730 |
 | [Country pages (English)](#country-pages-english-ct) | CT1–CT39 | 6 | 0 | 39 | 0/10 |
 | [Local pages (in the country's own language)](#local-pages-in-the-countrys-own-language-lo) | LO1–LO74 | 8 | 0 | 71 | none |
@@ -48,34 +48,34 @@ Say which: "do D4" (one page and its language versions), "do D4-de" (one languag
 
 ## Best next (by score)
 
-The groups that can be built now (no task in the way), best first: the average `score` of their planned pages (blank counts as 3; how to score: [RULES.md §3](RULES.md#3-planning-new-items)), ties in the suggested order below. 224 of 700 planned pages are scored.
+The groups that can be built now (no task in the way), best first: the average `score` of their planned pages (blank counts as 3; how to score: [RULES.md §3](RULES.md#3-planning-new-items)), ties in the suggested order below. 219 of 680 planned pages are scored.
 
 | # | Group | Pages to build | Score | Scored |
 |---|---|---|---|---|
-| 1 | [C21–C40](#c21c40-20-more-compares-english-only) 20 more compares (English only) | 20 | 3.3 | 5/20 |
-| 2 | [T51–T60](#t51t60-10-trades-notary-home-inspection-it-services-) 10 trades: notary, home inspection, IT services … | 10 | 3.2 | 3/10 |
-| 3 | [TL5–TL15](#tl5tl15-free-tools-i) Free tools I | 11 | 3.2 | 6/11 |
-| 4 | [I138–I143](#i138i143-one-trade-per-page-split-the-combined-industry-pages) One trade per page: split the combined industry pages | 6 | 3.2 | 3/6 |
-| 5 | [T101–T120](#t101t120-professional-wellness-care) Professional, wellness, care | 20 | 3.1 | 8/20 |
-| 6 | [B1–B20](#b1b20-billing-types-i) Billing types I | 17 | 3.1 | 6/17 |
-| 7 | [T81–T100](#t81t100-makers-repair-transport-events) Makers, repair, transport, events | 20 | 3.0 | 3/20 |
-| 8 | [T61–T80](#t61t80-home-and-property-services) Home and property services | 20 | 3.0 | 0/20 |
-| 9 | [I153–I162](#i153i162-specialist-contractors) Specialist contractors | 4 | 3.0 | 2/4 |
-| 10 | [LO13–LO32](#lo13lo32-local-rivals-in-their-own-language-hl9) Local rivals, in their own language (HL9) | 20 | 3.0 | 0/20 |
-| 11 | [TL55–TL62](#tl55tl62-tax-tools-for-the-self-employed) Tax tools for the self-employed | 8 | 3.0 | 2/8 |
-| 12 | [TL46–TL54](#tl46tl54-vat-and-gst-calculators-per-country-english) VAT and GST calculators per country (English) | 9 | 3.0 | 0/9 |
-| 13 | [D21–D30](#d21d30-invoice-types-ii-special-cases-self-billing-revised-paid-po-) Invoice types II: special cases (self-billing, revised, paid, PO …) | 10 | 3.0 | 0/10 |
-| 14 | [B21–B40](#b21b40-billing-types-ii) Billing types II | 20 | 3.0 | 0/20 |
-| 15 | [T121–T140](#t121t140-beauty-creative-specialist) Beauty, creative, specialist | 20 | 3.0 | 2/20 |
+| 1 | [T51–T60](#t51t60-10-trades-notary-home-inspection-it-services-) 10 trades: notary, home inspection, IT services … | 10 | 3.2 | 3/10 |
+| 2 | [TL5–TL15](#tl5tl15-free-tools-i) Free tools I | 11 | 3.2 | 6/11 |
+| 3 | [I138–I143](#i138i143-one-trade-per-page-split-the-combined-industry-pages) One trade per page: split the combined industry pages | 6 | 3.2 | 3/6 |
+| 4 | [T101–T120](#t101t120-professional-wellness-care) Professional, wellness, care | 20 | 3.1 | 8/20 |
+| 5 | [B1–B20](#b1b20-billing-types-i) Billing types I | 17 | 3.1 | 6/17 |
+| 6 | [T81–T100](#t81t100-makers-repair-transport-events) Makers, repair, transport, events | 20 | 3.0 | 3/20 |
+| 7 | [T61–T80](#t61t80-home-and-property-services) Home and property services | 20 | 3.0 | 0/20 |
+| 8 | [I153–I162](#i153i162-specialist-contractors) Specialist contractors | 4 | 3.0 | 2/4 |
+| 9 | [LO13–LO32](#lo13lo32-local-rivals-in-their-own-language-hl9) Local rivals, in their own language (HL9) | 20 | 3.0 | 0/20 |
+| 10 | [TL55–TL62](#tl55tl62-tax-tools-for-the-self-employed) Tax tools for the self-employed | 8 | 3.0 | 2/8 |
+| 11 | [TL46–TL54](#tl46tl54-vat-and-gst-calculators-per-country-english) VAT and GST calculators per country (English) | 9 | 3.0 | 0/9 |
+| 12 | [D21–D30](#d21d30-invoice-types-ii-special-cases-self-billing-revised-paid-po-) Invoice types II: special cases (self-billing, revised, paid, PO …) | 10 | 3.0 | 0/10 |
+| 13 | [B21–B40](#b21b40-billing-types-ii) Billing types II | 20 | 3.0 | 0/20 |
+| 14 | [T121–T140](#t121t140-beauty-creative-specialist) Beauty, creative, specialist | 20 | 3.0 | 2/20 |
+| 15 | [P12–P15](#p12p15-features-security-the-countries-hub-and-the-german-impressum) Features, security, the countries hub and the German Impressum | 4 | 3.0 | 0/4 |
 
-And 37 more ready groups. Waiting for a task: **S4** (TL26–TL45, TL76–TL90, TL91–TL106, TL107–TL113) · **S6** (G2–G5, G6–G10) · **S7** (GU1–GU10, P20–P20) · **S3** (CT1–CT7, CT8–CT13, CT14–CT23, CT24–CT31, CT32–CT35, CT36–CT39, LO1–LO12, LO33–LO40, LO41–LO45, LO46–LO51, LO52–LO59, LO60–LO66, LO67–LO71) · **S5** (P16–P19).
+And 36 more ready groups. Waiting for a task: **S4** (TL26–TL45, TL76–TL90, TL91–TL106, TL107–TL113) · **S6** (G2–G5, G6–G10) · **S7** (GU1–GU10, P20–P20) · **S3** (CT1–CT7, CT8–CT13, CT14–CT23, CT24–CT31, CT32–CT35, CT36–CT39, LO1–LO12, LO33–LO40, LO41–LO45, LO46–LO51, LO52–LO59, LO60–LO66, LO67–LO71) · **S5** (P16–P19).
 
 ## Suggested order
 
 The groups and tasks in the order that pays off most (parents first, bigger searches first, code
 before the pages that need it). A group's language versions follow once its English pages are live.
 
-~~S1~~ → ~~D1–D20~~ → ~~P10–P11~~ → ~~T141–T156~~ → ~~I144–I152~~ → **C21–C40** → **TL5–TL15** → **TL63–TL75** → **S6** → **G2–G5** → **S5** → **P16–P19** → **S7** → **GU1–GU10** → **P20–P20** → **B1–B20** → **I138–I143** → **I134–I137** → **T51–T60** → **S2** → **T61–T80** → **I44–I53** → **I153–I162** → **S3** → **CT1–CT7** → **LO13–LO32** → **LO1–LO12** → **LO33–LO40** → **TL16–TL25** → **TL55–TL62** → **TL46–TL54** → **D21–D30** → **T81–T100** → **I54–I73** → **CT8–CT13** → **LO41–LO45** → **T101–T120** → **I74–I93** → **B21–B40** → **T121–T140** → **I94–I113** → **I114–I133** → **S4** → **TL26–TL45** → **G6–G10** → **P12–P15** → **CT14–CT23** → **C41–C48** → **C49–C54** → **C88–C92** → **T157–T174** → **T175–T192** → **T193–T207** → **T208–T222** → **T223–T237** → **T238–T252** → **T253–T262** → **T263–T274** → **T275–T289** → **T290–T301** → **T302–T313** → **LO46–LO51** → **LO52–LO59** → **LO60–LO66** → **LO67–LO71** → **CT36–CT39** → **C60–C68** → **C69–C74** → **C75–C81** → **C93–C97** → **C55–C59** → **C82–C87** → **TL91–TL106** → **TL107–TL113** → **TL76–TL90** → **CT24–CT31** → **CT32–CT35** → **I163–I169** → **I170–I179** → **I180–I190** → **I191–I200** → **I201–I209** → **I210–I220** → **I221–I230** → **I231–I239**
+~~S1~~ → ~~D1–D20~~ → ~~P10–P11~~ → ~~T141–T156~~ → ~~I144–I152~~ → ~~C21–C40~~ → **TL5–TL15** → **TL63–TL75** → **S6** → **G2–G5** → **S5** → **P16–P19** → **S7** → **GU1–GU10** → **P20–P20** → **B1–B20** → **I138–I143** → **I134–I137** → **T51–T60** → **S2** → **T61–T80** → **I44–I53** → **I153–I162** → **S3** → **CT1–CT7** → **LO13–LO32** → **LO1–LO12** → **LO33–LO40** → **TL16–TL25** → **TL55–TL62** → **TL46–TL54** → **D21–D30** → **T81–T100** → **I54–I73** → **CT8–CT13** → **LO41–LO45** → **T101–T120** → **I74–I93** → **B21–B40** → **T121–T140** → **I94–I113** → **I114–I133** → **S4** → **TL26–TL45** → **G6–G10** → **P12–P15** → **CT14–CT23** → **C41–C48** → **C49–C54** → **C88–C92** → **T157–T174** → **T175–T192** → **T193–T207** → **T208–T222** → **T223–T237** → **T238–T252** → **T253–T262** → **T263–T274** → **T275–T289** → **T290–T301** → **T302–T313** → **LO46–LO51** → **LO52–LO59** → **LO60–LO66** → **LO67–LO71** → **CT36–CT39** → **C60–C68** → **C69–C74** → **C75–C81** → **C93–C97** → **C55–C59** → **C82–C87** → **TL91–TL106** → **TL107–TL113** → **TL76–TL90** → **CT24–CT31** → **CT32–CT35** → **I163–I169** → **I170–I179** → **I180–I190** → **I191–I200** → **I201–I209** → **I210–I220** → **I221–I230** → **I231–I239**
 
 ## Tasks (S): code, no pages
 
@@ -1121,27 +1121,27 @@ Rules: [RULES.md § C · Compare pages ("{competitor} alternative")](RULES.md#c-
 
 ### C21–C40: 20 more compares (English only)
 
-- [ ] **C21–C40** · 0/20 live
-  - [ ] **C21** [/compare/invoice-simple](plan/compare.md#c21--compareinvoice-simple) invoice simple alternative · score 4
-  - [ ] **C22** [/compare/invoice-home](plan/compare.md#c22--compareinvoice-home) invoice home alternative · score 4
-  - [ ] **C23** [/compare/moon-invoice](plan/compare.md#c23--comparemoon-invoice) moon invoice alternative · score 4
-  - [ ] **C24** [/compare/invoicely](plan/compare.md#c24--compareinvoicely) invoicely alternative · score 4
-  - [ ] **C25** [/compare/paypal-invoicing](plan/compare.md#c25--comparepaypal-invoicing) paypal invoicing alternative · score 4
-  - [ ] **C26** [/compare/tradify](plan/compare.md#c26--comparetradify) tradify alternative
-  - [ ] **C27** [/compare/fieldpulse](plan/compare.md#c27--comparefieldpulse) fieldpulse alternative
-  - [ ] **C28** [/compare/hiveage](plan/compare.md#c28--comparehiveage) hiveage alternative
-  - [ ] **C29** [/compare/sumup-invoices](plan/compare.md#c29--comparesumup-invoices) sumup invoices alternative
-  - [ ] **C30** [/compare/sage-accounting](plan/compare.md#c30--comparesage-accounting) sage accounting alternative
-  - [ ] **C31** [/compare/dubsado](plan/compare.md#c31--comparedubsado) dubsado alternative
-  - [ ] **C32** [/compare/17hats](plan/compare.md#c32--compare17hats) 17hats alternative
-  - [ ] **C33** [/compare/plutio](plan/compare.md#c33--compareplutio) plutio alternative
-  - [ ] **C34** [/compare/moxie](plan/compare.md#c34--comparemoxie) moxie alternative
-  - [ ] **C35** [/compare/kashoo](plan/compare.md#c35--comparekashoo) kashoo alternative
-  - [ ] **C36** [/compare/invoicera](plan/compare.md#c36--compareinvoicera) invoicera alternative
-  - [ ] **C37** [/compare/wix-invoices](plan/compare.md#c37--comparewix-invoices) wix invoices alternative
-  - [ ] **C38** [/compare/akaunting](plan/compare.md#c38--compareakaunting) akaunting alternative
-  - [ ] **C39** [/compare/due](plan/compare.md#c39--comparedue) due alternative
-  - [ ] **C40** [/compare/invoiceberry](plan/compare.md#c40--compareinvoiceberry) invoiceberry alternative
+- [x] **C21–C40** · 16/16 live · 4 parked
+  - [x] **C21** [/compare/invoice-simple](https://invoicor.com/compare/invoice-simple) invoice simple alternative
+  - [x] **C22** [/compare/invoice-home](https://invoicor.com/compare/invoice-home) invoice home alternative
+  - [x] **C23** [/compare/moon-invoice](https://invoicor.com/compare/moon-invoice) moon invoice alternative
+  - [x] **C24** [/compare/invoicely](https://invoicor.com/compare/invoicely) invoicely alternative
+  - [x] **C25** [/compare/paypal-invoicing](https://invoicor.com/compare/paypal-invoicing) paypal invoicing alternative
+  - [x] **C26** [/compare/tradify](https://invoicor.com/compare/tradify) tradify alternative
+  - [x] **C27** [/compare/fieldpulse](https://invoicor.com/compare/fieldpulse) fieldpulse alternative
+  - [x] **C31** [/compare/dubsado](https://invoicor.com/compare/dubsado) dubsado alternative
+  - [x] **C32** [/compare/17hats](https://invoicor.com/compare/17hats) 17hats alternative
+  - [x] **C33** [/compare/plutio](https://invoicor.com/compare/plutio) plutio alternative
+  - [x] **C36** [/compare/invoicera](https://invoicor.com/compare/invoicera) invoicera alternative
+  - [x] **C38** [/compare/akaunting](https://invoicor.com/compare/akaunting) akaunting alternative
+  - [x] **C40** [/compare/invoiceberry](https://invoicor.com/compare/invoiceberry) invoiceberry alternative
+  - [x] **C28** [/compare/hiveage](https://invoicor.com/compare/hiveage) hiveage alternative
+  - [x] **C29** [/compare/sumup-invoices](https://invoicor.com/compare/sumup-invoices) sumup invoices alternative
+  - [x] **C35** [/compare/kashoo](https://invoicor.com/compare/kashoo) kashoo alternative
+  - ~~**C30** /compare/sage-accounting~~ parked: demand gate 2026-11-28: Sage's own site blocked automated reading, so its UK prices came only from conflicting search excerpts (promotions differ per page), and Sage Accounting was retired in the US on 31 Dec 2024: no sourced price, no fair page (RULES.md §5 C). Unpark after checking sage.com/en-gb/pricing by hand
+  - ~~**C34** /compare/moxie~~ parked: demand gate 2026-11-28: weak demand: 'moxie alternative' is swamped by other products called Moxie; only g2.com and alternativeto.net (filed under Hectic) cover the freelancer app
+  - ~~**C37** /compare/wix-invoices~~ parked: demand gate 2026-11-28: weak demand: no pages dedicated to 'wix invoices alternative'; results compare the whole Wix website builder
+  - ~~**C39** /compare/due~~ parked: demand gate 2026-11-28: due.com blocks automated reading, now leads with annuity products and has no invoicing app in the App Store; its invoicing pricing couldn't be sourced or confirmed
 
 ### C41–C48: UK accounting and banking apps
 

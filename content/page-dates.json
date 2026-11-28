@@ -16,8 +16,16 @@
     "hash": "c81c69cbb7eb8c97"
   },
   "/compare": {
-    "updated": "2026-11-18",
-    "hash": "cc03be4ec1e8bcde"
+    "updated": "2026-11-28",
+    "hash": "734079d7c0babe64"
+  },
+  "/compare/17hats": {
+    "updated": "2026-11-28",
+    "hash": "ddb6efc4a4bd223d"
+  },
+  "/compare/akaunting": {
+    "updated": "2026-11-28",
+    "hash": "7cdaaef3bcd32c3b"
   },
   "/compare/billdu": {
     "updated": "2026-11-18",
@@ -31,6 +39,14 @@
     "updated": "2026-11-18",
     "hash": "78f7aedd7945e275"
   },
+  "/compare/dubsado": {
+    "updated": "2026-11-28",
+    "hash": "8a41fa3f30c3744d"
+  },
+  "/compare/fieldpulse": {
+    "updated": "2026-11-28",
+    "hash": "697e67072253e7d4"
+  },
   "/compare/freshbooks": {
     "updated": "2026-11-18",
     "hash": "be2f3a4c39623339"
@@ -38,6 +54,10 @@
   "/compare/harvest": {
     "updated": "2026-11-18",
     "hash": "628b80aa94942927"
+  },
+  "/compare/hiveage": {
+    "updated": "2026-11-28",
+    "hash": "44a5b6c04f28d16d"
   },
   "/compare/honeybook": {
     "updated": "2026-11-18",
@@ -51,13 +71,33 @@
     "updated": "2026-11-18",
     "hash": "c5b3ca09f388158b"
   },
+  "/compare/invoice-home": {
+    "updated": "2026-11-28",
+    "hash": "b5a46e802e4b70e7"
+  },
   "/compare/invoice-ninja": {
     "updated": "2026-11-18",
     "hash": "53d94a2be401177a"
   },
+  "/compare/invoice-simple": {
+    "updated": "2026-11-28",
+    "hash": "a3a325e1f08155e5"
+  },
   "/compare/invoice2go": {
     "updated": "2026-11-18",
     "hash": "6be7001bc6e14855"
+  },
+  "/compare/invoiceberry": {
+    "updated": "2026-11-28",
+    "hash": "7cfef9013135158a"
+  },
+  "/compare/invoicely": {
+    "updated": "2026-11-28",
+    "hash": "ab1ec8dd74a83a67"
+  },
+  "/compare/invoicera": {
+    "updated": "2026-11-28",
+    "hash": "21c3b1fb31ef0611"
   },
   "/compare/jobber": {
     "updated": "2026-11-18",
@@ -66,6 +106,22 @@
   "/compare/joist": {
     "updated": "2026-11-18",
     "hash": "e602a75853b072a9"
+  },
+  "/compare/kashoo": {
+    "updated": "2026-11-28",
+    "hash": "1ef873055a18e186"
+  },
+  "/compare/moon-invoice": {
+    "updated": "2026-11-28",
+    "hash": "527a948cdf96943b"
+  },
+  "/compare/paypal-invoicing": {
+    "updated": "2026-11-28",
+    "hash": "9335d1f4f1c75cf0"
+  },
+  "/compare/plutio": {
+    "updated": "2026-11-28",
+    "hash": "10c48f5ac7df7465"
   },
   "/compare/quickbooks": {
     "updated": "2026-11-18",
@@ -82,6 +138,14 @@
   "/compare/stripe-invoices": {
     "updated": "2026-11-18",
     "hash": "1ae05c37fc588943"
+  },
+  "/compare/sumup-invoices": {
+    "updated": "2026-11-28",
+    "hash": "85c50b19c294b087"
+  },
+  "/compare/tradify": {
+    "updated": "2026-11-28",
+    "hash": "27430642af9e3b3a"
   },
   "/compare/wave": {
     "updated": "2026-11-18",

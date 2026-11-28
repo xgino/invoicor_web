@@ -7,15 +7,16 @@ import {
 } from "@/lib/content";
 
 describe("content", () => {
-  it("loads all 148 pages with valid, unique slugs", () => {
+  it("loads all 164 pages with valid, unique slugs", () => {
     // 2026-11-26, wave 1 batch A: +30 templates, +23 industries (ROADMAP W1).
     // 2026-11-27, item D1: +16 invoice-type templates (4 parked at the demand gate).
     // 2026-11-28, group T141–T156: +15 trade templates (T150 parked at the demand gate, R38).
     // 2026-11-28, group I144–I152: +4 industry pages (5 parked at the demand gate, R39).
+    // 2026-11-28, group C21–C40: +16 compare pages (4 parked: Sage, Moxie, Wix Invoices, Due; R42).
     for (const [list, count] of [
       [getTemplates(), 81],
       [getIndustries(), 47],
-      [getComparisons(), 20],
+      [getComparisons(), 36],
     ] as const) {
       expect(list).toHaveLength(count);
       const slugs = list.map((e) => e.slug);

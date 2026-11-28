@@ -3,145 +3,17 @@
 > **Generated, don't edit by hand.** Rules: [RULES.md](../RULES.md); pages and briefs:
 > `seo/pages/`; then `npm run pages`. Back to the [plan](../PLAN.md).
 
-**20 done · 77 planned**
+**36 done · 57 planned**
 
 ## Direction
 
 URL, key, sections, what these pages can and can't do, links and languages: [RULES.md § C · Compare pages ("{competitor} alternative")](../RULES.md#c--compare-pages-competitor-alternative).
 
-## Done (20): don't build these again
+## Done (36): don't build these again
 
-**C1** `quickbooks` quickbooks alternative · **C2** `freshbooks` freshbooks alternative · **C3** `invoice2go` invoice2go alternative · **C4** `wave` wave alternative · **C5** `xero` xero alternative · **C6** `zoho-invoice` zoho invoice alternative · **C7** `square-invoices` square invoices alternative · **C8** `honeybook` honeybook alternative · **C9** `bonsai` bonsai alternative · **C10** `stripe-invoices` stripe invoicing alternative · **C11** `invoice-fly` invoice fly alternative · **C12** `bookipi` bookipi alternative · **C13** `joist` joist alternative · **C14** `jobber` jobber alternative · **C15** `housecall-pro` housecall pro alternative · **C16** `invoice-ninja` invoice ninja alternative · **C17** `harvest` harvest alternative · **C18** `servicem8` servicem8 alternative · **C19** `billdu` billdu alternative · **C20** `zervant` zervant alternative
+**C1** `quickbooks` quickbooks alternative · **C2** `freshbooks` freshbooks alternative · **C3** `invoice2go` invoice2go alternative · **C4** `wave` wave alternative · **C5** `xero` xero alternative · **C6** `zoho-invoice` zoho invoice alternative · **C7** `square-invoices` square invoices alternative · **C8** `honeybook` honeybook alternative · **C9** `bonsai` bonsai alternative · **C10** `stripe-invoices` stripe invoicing alternative · **C11** `invoice-fly` invoice fly alternative · **C12** `bookipi` bookipi alternative · **C13** `joist` joist alternative · **C14** `jobber` jobber alternative · **C15** `housecall-pro` housecall pro alternative · **C16** `invoice-ninja` invoice ninja alternative · **C17** `harvest` harvest alternative · **C18** `servicem8` servicem8 alternative · **C19** `billdu` billdu alternative · **C20** `zervant` zervant alternative · **C21** `invoice-simple` invoice simple alternative · **C22** `invoice-home` invoice home alternative · **C23** `moon-invoice` moon invoice alternative · **C24** `invoicely` invoicely alternative · **C25** `paypal-invoicing` paypal invoicing alternative · **C26** `tradify` tradify alternative · **C27** `fieldpulse` fieldpulse alternative · **C28** `hiveage` hiveage alternative · **C29** `sumup-invoices` sumup invoices alternative · **C31** `dubsado` dubsado alternative · **C32** `17hats` 17hats alternative · **C33** `plutio` plutio alternative · **C35** `kashoo` kashoo alternative · **C36** `invoicera` invoicera alternative · **C38** `akaunting` akaunting alternative · **C40** `invoiceberry` invoiceberry alternative
 
-## Planned (77)
-
-### C21–C40: 20 more compares (English only) (20)
-
-#### C21 · /compare/invoice-simple
-
-- **Key:** invoice simple alternative · also: invoice simple vs invoicor
-- **Group:** C21–C40 · **Score:** 4 (search results 2026-11-28: many dedicated pages (alternativeto.net, g2.com, billdu.com); mostly review directories: a vendor page can rank) · **Intent:** compare · **Languages:** en-only
-- **Write about:** Same blueprint as the other compares: Invoice Simple vs Invoicor, their prices and features from their own pricing page (sourced and dated), our facts from BRAND.md §10 and content/pricing.json.
-- **Already covered (link, don't repeat):** /compare (“invoice app alternatives”)
-- **Notes:** The biggest App Store competitors; missing today
-
-#### C22 · /compare/invoice-home
-
-- **Key:** invoice home alternative · also: invoice home vs invoicor
-- **Group:** C21–C40 · **Score:** 4 (search results 2026-11-28: many dedicated pages (g2.com, capterra.com, billdu.com); mostly review directories) · **Intent:** compare · **Languages:** en-only
-- **Write about:** Same blueprint as the live compares (content/comparisons.json): who they're for, their prices and plans from their own pricing page (source and date), features side by side, where Invoicor is simpler or cheaper and where they're the better choice. Check on their site before writing: their template library, the mobile app, pricing tiers. Be fair: say who should stay with Invoice Home.
-- **Already covered (link, don't repeat):** /compare (“invoice app alternatives”)
-
-#### C23 · /compare/moon-invoice
-
-- **Key:** moon invoice alternative · also: moon invoice vs invoicor
-- **Group:** C21–C40 · **Score:** 4 (search results 2026-11-28: many dedicated pages (g2.com, capterra.com, softwareadvice.com); mostly review directories) · **Intent:** compare · **Languages:** en-only
-- **Write about:** Same blueprint as the live compares (content/comparisons.json): who they're for, their prices and plans from their own pricing page (source and date), features side by side, where Invoicor is simpler or cheaper and where they're the better choice. Check on their site before writing: platforms (iOS, Android, web), plans, estimates and payments. Be fair: say who should stay with Moon Invoice.
-- **Already covered (link, don't repeat):** /compare (“invoice app alternatives”)
-
-#### C24 · /compare/invoicely
-
-- **Key:** invoicely alternative · also: invoicely vs invoicor
-- **Group:** C21–C40 · **Score:** 4 (search results 2026-11-28: many dedicated pages (capterra.com, softwareadvice.com, invoicera.com); directories plus vendor pages) · **Intent:** compare · **Languages:** en-only
-- **Write about:** Same blueprint as the live compares (content/comparisons.json): who they're for, their prices and plans from their own pricing page (source and date), features side by side, where Invoicor is simpler or cheaper and where they're the better choice. Check on their site before writing: free plan limits, plans, multi-business. Be fair: say who should stay with Invoicely.
-
-#### C25 · /compare/paypal-invoicing
-
-- **Key:** paypal invoicing alternative · also: paypal invoicing vs invoicor
-- **Group:** C21–C40 · **Score:** 4 (search results 2026-11-28: many dedicated pages (g2.com, capterra.com, softwareadvice.com); some drift to PayPal payment alternatives) · **Intent:** compare · **Languages:** en-only
-- **Write about:** Same blueprint as the live compares (content/comparisons.json): who they're for, their prices and plans from their own pricing page (source and date), features side by side, where Invoicor is simpler or cheaper and where they're the better choice. Check on their site before writing: fees per paid invoice (their fee page), no subscription, what you need a PayPal account for. Be fair: say who should stay with PayPal Invoicing.
-
-#### C26 · /compare/tradify
-
-- **Key:** tradify alternative · also: tradify vs invoicor
-- **Group:** C21–C40 · **Score:** not scored · **Intent:** compare · **Languages:** en-only
-- **Write about:** Same blueprint as the live compares (content/comparisons.json): who they're for, their prices and plans from their own pricing page (source and date), features side by side, where Invoicor is simpler or cheaper and where they're the better choice. Check on their site before writing: job management for trades, per-user pricing, quoting and scheduling. Be fair: say who should stay with Tradify.
-
-#### C27 · /compare/fieldpulse
-
-- **Key:** fieldpulse alternative · also: fieldpulse vs invoicor
-- **Group:** C21–C40 · **Score:** not scored · **Intent:** compare · **Languages:** en-only
-- **Write about:** Same blueprint as the live compares (content/comparisons.json): who they're for, their prices and plans from their own pricing page (source and date), features side by side, where Invoicor is simpler or cheaper and where they're the better choice. Check on their site before writing: field service features, pricing (often on request), team size. Be fair: say who should stay with FieldPulse.
-
-#### C28 · /compare/hiveage
-
-- **Key:** hiveage alternative · also: hiveage vs invoicor
-- **Group:** C21–C40 · **Score:** not scored · **Intent:** compare · **Languages:** en-only
-- **Write about:** Same blueprint as the live compares (content/comparisons.json): who they're for, their prices and plans from their own pricing page (source and date), features side by side, where Invoicor is simpler or cheaper and where they're the better choice. Check on their site before writing: plans, time tracking, recurring billing. Be fair: say who should stay with Hiveage.
-
-#### C29 · /compare/sumup-invoices
-
-- **Key:** sumup invoices alternative · also: sumup invoices vs invoicor
-- **Group:** C21–C40 · **Score:** not scored · **Intent:** compare · **Languages:** en-only
-- **Write about:** Same blueprint as the live compares (content/comparisons.json): who they're for, their prices and plans from their own pricing page (source and date), features side by side, where Invoicor is simpler or cheaper and where they're the better choice. Check on their site before writing: free invoicing tied to SumUp payments, card fees, countries. Be fair: say who should stay with SumUp Invoices.
-- **Already covered (link, don't repeat):** /compare (“invoice app alternatives”)
-
-#### C30 · /compare/sage-accounting
-
-- **Key:** sage accounting alternative · also: sage accounting vs invoicor
-- **Group:** C21–C40 · **Score:** not scored · **Intent:** compare · **Languages:** en-only
-- **Write about:** Same blueprint as the live compares (content/comparisons.json): who they're for, their prices and plans from their own pricing page (source and date), features side by side, where Invoicor is simpler or cheaper and where they're the better choice. Check on their site before writing: accounting suite vs a simple invoice app, monthly price, countries. Be fair: say who should stay with Sage Accounting.
-
-#### C31 · /compare/dubsado
-
-- **Key:** dubsado alternative · also: dubsado vs invoicor
-- **Group:** C21–C40 · **Score:** not scored · **Intent:** compare · **Languages:** en-only
-- **Write about:** Same blueprint as the live compares: who they're for, prices from their own pricing page (source and date), features side by side, where Invoicor is simpler or cheaper, where they're the better choice. First check the product still exists and is sold; check: client portal, contracts, scheduling, pricing.
-
-#### C32 · /compare/17hats
-
-- **Key:** 17hats alternative · also: 17hats vs invoicor
-- **Group:** C21–C40 · **Score:** not scored · **Intent:** compare · **Languages:** en-only
-- **Write about:** Same blueprint as the live compares: who they're for, prices from their own pricing page (source and date), features side by side, where Invoicor is simpler or cheaper, where they're the better choice. First check the product still exists and is sold; check: all-in-one features, pricing.
-
-#### C33 · /compare/plutio
-
-- **Key:** plutio alternative · also: plutio vs invoicor
-- **Group:** C21–C40 · **Score:** not scored · **Intent:** compare · **Languages:** en-only
-- **Write about:** Same blueprint as the live compares: who they're for, prices from their own pricing page (source and date), features side by side, where Invoicor is simpler or cheaper, where they're the better choice. First check the product still exists and is sold; check: project and invoicing features, pricing.
-
-#### C34 · /compare/moxie
-
-- **Key:** moxie alternative · also: moxie vs invoicor
-- **Group:** C21–C40 · **Score:** not scored · **Intent:** compare · **Languages:** en-only
-- **Write about:** Same blueprint as the live compares: who they're for, prices from their own pricing page (source and date), features side by side, where Invoicor is simpler or cheaper, where they're the better choice. First check the product still exists and is sold; check: freelancer suite, pricing.
-
-#### C35 · /compare/kashoo
-
-- **Key:** kashoo alternative · also: kashoo vs invoicor
-- **Group:** C21–C40 · **Score:** not scored · **Intent:** compare · **Languages:** en-only
-- **Write about:** Same blueprint as the live compares: who they're for, prices from their own pricing page (source and date), features side by side, where Invoicor is simpler or cheaper, where they're the better choice. First check the product still exists and is sold; check: accounting plus invoicing, countries.
-
-#### C36 · /compare/invoicera
-
-- **Key:** invoicera alternative · also: invoicera vs invoicor
-- **Group:** C21–C40 · **Score:** not scored · **Intent:** compare · **Languages:** en-only
-- **Write about:** Same blueprint as the live compares: who they're for, prices from their own pricing page (source and date), features side by side, where Invoicor is simpler or cheaper, where they're the better choice. First check the product still exists and is sold; check: plans, recurring billing.
-
-#### C37 · /compare/wix-invoices
-
-- **Key:** wix invoices alternative · also: wix invoices vs invoicor
-- **Group:** C21–C40 · **Score:** not scored · **Intent:** compare · **Languages:** en-only
-- **Write about:** Same blueprint as the live compares: who they're for, prices from their own pricing page (source and date), features side by side, where Invoicor is simpler or cheaper, where they're the better choice. First check the product still exists and is sold; check: tied to a Wix site, payments.
-- **Already covered (link, don't repeat):** /compare (“invoice app alternatives”)
-
-#### C38 · /compare/akaunting
-
-- **Key:** akaunting alternative · also: akaunting vs invoicor
-- **Group:** C21–C40 · **Score:** not scored · **Intent:** compare · **Languages:** en-only
-- **Write about:** Same blueprint as the live compares: who they're for, prices from their own pricing page (source and date), features side by side, where Invoicor is simpler or cheaper, where they're the better choice. First check the product still exists and is sold; check: open-source accounting, hosting.
-
-#### C39 · /compare/due
-
-- **Key:** due alternative · also: due vs invoicor
-- **Group:** C21–C40 · **Score:** not scored · **Intent:** compare · **Languages:** en-only
-- **Write about:** Same blueprint as the live compares: who they're for, prices from their own pricing page (source and date), features side by side, where Invoicor is simpler or cheaper, where they're the better choice. First check the product still exists and is sold; check: invoicing and payments, fees.
-
-#### C40 · /compare/invoiceberry
-
-- **Key:** invoiceberry alternative · also: invoiceberry vs invoicor
-- **Group:** C21–C40 · **Score:** not scored · **Intent:** compare · **Languages:** en-only
-- **Write about:** Same blueprint as the live compares: who they're for, prices from their own pricing page (source and date), features side by side, where Invoicor is simpler or cheaper, where they're the better choice. First check the product still exists and is sold; check: plans, templates.
+## Planned (57)
 
 ### C41–C48: UK accounting and banking apps (8)
 
@@ -569,3 +441,12 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Group:** C93–C97 · **Score:** not scored · **Intent:** compare · **Languages:** en-only
 - **Write about:** Same blueprint as the live compares (content/comparisons.json): who they're for, their prices and plans from their own pricing page (source and date), features side by side, where Invoicor is simpler or cheaper and where they're the better choice. First check the product still exists and is sold, and that people search 'Odoo Invoicing alternative' (the demand gate; park it if not). Key check: 'odoo invoicing alternative'. Check: the free one-app plan (Invoicing only), the paid plans, ERP scope. Fair: if you want to grow into an ERP, Odoo; for invoices from a phone, Invoicor.
 - **Don't write about:** A second compare's points (link 2 related compares instead); 'X vs Y' between two rivals; any Invoicor feature outside BRAND.md §10.
+
+## Parked (4): not built, key reserved
+
+No proven demand, or the parent page covers it. Unpark (`status: planned`) only with new evidence.
+
+- **C30** `/compare/sage-accounting` sage accounting alternative: demand gate 2026-11-28: Sage's own site blocked automated reading, so its UK prices came only from conflicting search excerpts (promotions differ per page), and Sage Accounting was retired in the US on 31 Dec 2024: no sourced price, no fair page (RULES.md §5 C). Unpark after checking sage.com/en-gb/pricing by hand
+- **C34** `/compare/moxie` moxie alternative: demand gate 2026-11-28: weak demand: 'moxie alternative' is swamped by other products called Moxie; only g2.com and alternativeto.net (filed under Hectic) cover the freelancer app
+- **C37** `/compare/wix-invoices` wix invoices alternative: demand gate 2026-11-28: weak demand: no pages dedicated to 'wix invoices alternative'; results compare the whole Wix website builder
+- **C39** `/compare/due` due alternative: demand gate 2026-11-28: due.com blocks automated reading, now leads with annuity products and has no invoicing app in the App Store; its invoicing pricing couldn't be sourced or confirmed

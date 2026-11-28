@@ -7,14 +7,14 @@
 > Is a key taken? `npm run pages -- --check "plumbing deposit invoice"` (`--lang de` for German).
 > The site test fails when this file or the CSV is behind the site.
 
-**407 live pages** · last change 2026-11-28 · 811 more planned in [PLAN.md](PLAN.md)
+**423 live pages** · last change 2026-11-28 · 791 more planned in [PLAN.md](PLAN.md)
 
 ## Counts
 
 | Section | Live | Page types |
 |---|---|---|
 | other English pages | 9 | legal 2, trust 2, generator 1, home 1, support 1, program 1, android 1 |
-| /compare | 21 | compare 20, hub 1 |
+| /compare | 37 | compare 36, hub 1 |
 | /industries | 48 | industry 47, hub 1 |
 | /templates | 82 | template 65, template (invoice type) 16, hub 1 |
 | /tools | 4 | tool 4 |
@@ -41,7 +41,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | template | yes | 65 | 0–10 | 640 |
 | template (invoice type) | yes, en-only | 16 | 0–12 | 75 |
 | industry | yes, en-only | 47 | 0–10 | 450 |
-| compare | en-only | 20 | 0 |  |
+| compare | en-only | 36 | 0 |  |
 | tool | yes | 4 | 4 |  |
 | generator | yes | 1 | 1 |  |
 | home | yes | 1 | 1 |  |
@@ -62,7 +62,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | template (trade) | · | 10 | · | 10 | 10 | · | · | · | · | 10 | 10 |
 | template (invoice type) | 16 | 10 | 12 | 12 | 8 | · | · | · | 10 | 10 | 3 |
 | industry | 47 | · | 10 | · | · | · | · | · | · | · | · |
-| compare | 20 | · | · | · | · | · | · | · | · | · | · |
+| compare | 36 | · | · | · | · | · | · | · | · | · | · |
 | tool | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
 | generator | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 | home | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
@@ -77,7 +77,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 
 | Date | Pages | What |
 |---|---|---|
-| 2026-11-28 | 152 | template 15, industry 4, translations 133 (10 languages: template (invoice type) 53, template (trade) 50, trust 20, industry 10) |
+| 2026-11-28 | 168 | compare 16, template 15, industry 4, translations 133 (10 languages: template (invoice type) 53, template (trade) 50, trust 20, industry 10) |
 | 2026-11-27 | 48 | template (invoice type) 16, trust 2, translations 30 (7 languages: template (invoice type) 12, template 10, hub 8) |
 | 2026-11-26 | 53 | template 30, industry 23 |
 | 2026-11-18 | 124 | template 10, industry 10, compare 10, tool 4, hub 3, legal 2, generator 1, home 1, support 1, program 1, android 1, translations 80 (10 languages: tool 40, generator 10, home 10, support 10, android 10) |
@@ -109,27 +109,43 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /privacy | invoicor privacy policy | legal | yes | 2026-11-18 |
 | /terms | invoicor terms of service | legal | yes | 2026-11-18 |
 
-### /compare (21)
+### /compare (37)
 
 | URL | Key | Type | Languages | Made |
 |---|---|---|---|---|
 | /compare | invoice app alternatives | hub | en-only | 2026-11-18 |
+| /compare/17hats | 17hats alternative | compare | en-only | 2026-11-28 |
+| /compare/akaunting | akaunting alternative | compare | en-only | 2026-11-28 |
 | /compare/billdu | billdu alternative | compare | en-only | 2026-11-18 |
 | /compare/bonsai | bonsai alternative | compare | en-only | 2026-11-17 |
 | /compare/bookipi | bookipi alternative | compare | en-only | 2026-11-18 |
+| /compare/dubsado | dubsado alternative | compare | en-only | 2026-11-28 |
+| /compare/fieldpulse | fieldpulse alternative | compare | en-only | 2026-11-28 |
 | /compare/freshbooks | freshbooks alternative | compare | en-only | 2026-11-17 |
 | /compare/harvest | harvest alternative | compare | en-only | 2026-11-18 |
+| /compare/hiveage | hiveage alternative | compare | en-only | 2026-11-28 |
 | /compare/honeybook | honeybook alternative | compare | en-only | 2026-11-17 |
 | /compare/housecall-pro | housecall pro alternative | compare | en-only | 2026-11-18 |
 | /compare/invoice-fly | invoice fly alternative | compare | en-only | 2026-11-18 |
+| /compare/invoice-home | invoice home alternative | compare | en-only | 2026-11-28 |
 | /compare/invoice-ninja | invoice ninja alternative | compare | en-only | 2026-11-18 |
+| /compare/invoice-simple | invoice simple alternative | compare | en-only | 2026-11-28 |
 | /compare/invoice2go | invoice2go alternative | compare | en-only | 2026-11-17 |
+| /compare/invoiceberry | invoiceberry alternative | compare | en-only | 2026-11-28 |
+| /compare/invoicely | invoicely alternative | compare | en-only | 2026-11-28 |
+| /compare/invoicera | invoicera alternative | compare | en-only | 2026-11-28 |
 | /compare/jobber | jobber alternative | compare | en-only | 2026-11-18 |
 | /compare/joist | joist alternative | compare | en-only | 2026-11-18 |
+| /compare/kashoo | kashoo alternative | compare | en-only | 2026-11-28 |
+| /compare/moon-invoice | moon invoice alternative | compare | en-only | 2026-11-28 |
+| /compare/paypal-invoicing | paypal invoicing alternative | compare | en-only | 2026-11-28 |
+| /compare/plutio | plutio alternative | compare | en-only | 2026-11-28 |
 | /compare/quickbooks | quickbooks alternative | compare | en-only | 2026-11-17 |
 | /compare/servicem8 | servicem8 alternative | compare | en-only | 2026-11-18 |
 | /compare/square-invoices | square invoices alternative | compare | en-only | 2026-11-17 |
 | /compare/stripe-invoices | stripe invoicing alternative | compare | en-only | 2026-11-17 |
+| /compare/sumup-invoices | sumup invoices alternative | compare | en-only | 2026-11-28 |
+| /compare/tradify | tradify alternative | compare | en-only | 2026-11-28 |
 | /compare/wave | wave alternative | compare | en-only | 2026-11-17 |
 | /compare/xero | xero alternative | compare | en-only | 2026-11-17 |
 | /compare/zervant | zervant alternative | compare | en-only | 2026-11-18 |
