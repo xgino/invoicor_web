@@ -913,15 +913,55 @@
   },
   "/nb/maler": {
     "updated": "2026-11-28",
-    "hash": "d732cd588611777b"
+    "hash": "b72f24c598aff1cb"
   },
   "/nb/maler/faktura-arbeid-og-materialer": {
     "updated": "2026-11-28",
     "hash": "9b6feef200d8a787"
   },
+  "/nb/maler/faktura-bilverksted": {
+    "updated": "2026-11-28",
+    "hash": "d7795be5bfb45a09"
+  },
+  "/nb/maler/faktura-elektriker": {
+    "updated": "2026-11-28",
+    "hash": "2bc455953ed3d963"
+  },
+  "/nb/maler/faktura-fotograf": {
+    "updated": "2026-11-28",
+    "hash": "ccca4d9bd52217f4"
+  },
+  "/nb/maler/faktura-malerfirma": {
+    "updated": "2026-11-28",
+    "hash": "0b359649183ed435"
+  },
+  "/nb/maler/faktura-musikklaerer": {
+    "updated": "2026-11-28",
+    "hash": "06547ebc787499f1"
+  },
+  "/nb/maler/faktura-personlig-trener": {
+    "updated": "2026-11-28",
+    "hash": "b17515905bc7af5f"
+  },
+  "/nb/maler/faktura-privatundervisning": {
+    "updated": "2026-11-28",
+    "hash": "e84fc6fba4e9fa5d"
+  },
+  "/nb/maler/faktura-rorlegger": {
+    "updated": "2026-11-28",
+    "hash": "df59f21ef4f27541"
+  },
+  "/nb/maler/faktura-snekker": {
+    "updated": "2026-11-28",
+    "hash": "965ccfbac53e1564"
+  },
   "/nb/maler/faktura-uten-mva": {
     "updated": "2026-11-28",
-    "hash": "fd8a66da28e98af4"
+    "hash": "0010faaefd5e00ff"
+  },
+  "/nb/maler/faktura-vaskehjelp": {
+    "updated": "2026-11-28",
+    "hash": "9c2fe87b7a403455"
   },
   "/nb/maler/handelsfaktura": {
     "updated": "2026-11-28",

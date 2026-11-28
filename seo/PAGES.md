@@ -7,7 +7,7 @@
 > Is a key taken? `npm run pages -- --check "plumbing deposit invoice"` (`--lang de` for German).
 > The site test fails when this file or the CSV is behind the site.
 
-**397 live pages** · last change 2026-11-28 · 786 more planned in [PLAN.md](PLAN.md)
+**407 live pages** · last change 2026-11-28 · 811 more planned in [PLAN.md](PLAN.md)
 
 ## Counts
 
@@ -23,7 +23,7 @@
 | /es | 29 | template (trade) 10, template (invoice type) 8, tool 4, trust 2, generator 1, home 1, hub 1, support 1, android 1 |
 | /fr | 33 | template (invoice type) 12, template (trade) 10, tool 4, trust 2, generator 1, home 1, hub 1, support 1, android 1 |
 | /it | 10 | tool 4, trust 2, generator 1, home 1, support 1, android 1 |
-| /nb | 14 | tool 4, template (invoice type) 3, trust 2, generator 1, home 1, hub 1, support 1, android 1 |
+| /nb | 24 | template (trade) 10, tool 4, template (invoice type) 3, trust 2, generator 1, home 1, hub 1, support 1, android 1 |
 | /nl | 31 | template (trade) 10, template (invoice type) 10, tool 4, trust 2, generator 1, home 1, hub 1, support 1, android 1 |
 | /pl | 10 | tool 4, trust 2, generator 1, home 1, support 1, android 1 |
 | /pt | 10 | tool 4, trust 2, generator 1, home 1, support 1, android 1 |
@@ -59,7 +59,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | Type | en | nl | de | fr | es | it | pt | pl | sv | da | nb |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | template | 65 | · | 10 | · | · | · | · | · | · | · | · |
-| template (trade) | · | 10 | · | 10 | 10 | · | · | · | · | 10 | · |
+| template (trade) | · | 10 | · | 10 | 10 | · | · | · | · | 10 | 10 |
 | template (invoice type) | 16 | 10 | 12 | 12 | 8 | · | · | · | 10 | 10 | 3 |
 | industry | 47 | · | 10 | · | · | · | · | · | · | · | · |
 | compare | 20 | · | · | · | · | · | · | · | · | · | · |
@@ -77,7 +77,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 
 | Date | Pages | What |
 |---|---|---|
-| 2026-11-28 | 142 | template 15, industry 4, translations 123 (10 languages: template (invoice type) 53, template (trade) 40, trust 20, industry 10) |
+| 2026-11-28 | 152 | template 15, industry 4, translations 133 (10 languages: template (invoice type) 53, template (trade) 50, trust 20, industry 10) |
 | 2026-11-27 | 48 | template (invoice type) 16, trust 2, translations 30 (7 languages: template (invoice type) 12, template 10, hub 8) |
 | 2026-11-26 | 53 | template 30, industry 23 |
 | 2026-11-18 | 124 | template 10, industry 10, compare 10, tool 4, hub 3, legal 2, generator 1, home 1, support 1, program 1, android 1, translations 80 (10 languages: tool 40, generator 10, home 10, support 10, android 10) |
@@ -456,7 +456,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /it/strumenti/calcolo-ore | calcolo ore | tool | yes | 2026-11-18 |
 | /it/strumenti/calcolo-tariffa-oraria | calcolo tariffa oraria | tool | yes | 2026-11-18 |
 
-### /nb (14)
+### /nb (24)
 
 | URL | Key | Type | Languages | Made |
 |---|---|---|---|---|
@@ -467,7 +467,17 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /nb/lag-faktura | lag faktura | generator | yes | 2026-11-18 |
 | /nb/maler | fakturamal | hub | yes | 2026-11-27 |
 | /nb/maler/faktura-arbeid-og-materialer | faktura arbeid og materialer | template (invoice type) | yes | 2026-11-28 |
+| /nb/maler/faktura-bilverksted | faktura bilverksted | template (trade) | yes | 2026-11-28 |
+| /nb/maler/faktura-elektriker | faktura elektriker | template (trade) | yes | 2026-11-28 |
+| /nb/maler/faktura-fotograf | faktura fotograf | template (trade) | yes | 2026-11-28 |
+| /nb/maler/faktura-malerfirma | faktura malerfirma | template (trade) | yes | 2026-11-28 |
+| /nb/maler/faktura-musikklaerer | faktura musikklærer | template (trade) | yes | 2026-11-28 |
+| /nb/maler/faktura-personlig-trener | faktura personlig trener | template (trade) | yes | 2026-11-28 |
+| /nb/maler/faktura-privatundervisning | faktura privatundervisning | template (trade) | yes | 2026-11-28 |
+| /nb/maler/faktura-rorlegger | faktura rørlegger | template (trade) | yes | 2026-11-28 |
+| /nb/maler/faktura-snekker | faktura snekker | template (trade) | yes | 2026-11-28 |
 | /nb/maler/faktura-uten-mva | faktura uten mva | template (invoice type) | yes | 2026-11-28 |
+| /nb/maler/faktura-vaskehjelp | faktura vaskehjelp | template (trade) | yes | 2026-11-28 |
 | /nb/maler/handelsfaktura | handelsfaktura | template (invoice type) | yes | 2026-11-28 |
 | /nb/om-oss | om invoicor | trust | yes | 2026-11-28 |
 | /nb/verktoy | gratis verktøy: faktura, mva og timepris | tool | yes | 2026-11-18 |

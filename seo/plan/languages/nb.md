@@ -20,368 +20,293 @@
 
 ## T1–T20 in Norwegian (Bokmål)
 
-[ ] Trade templates 1–20 (built) · 0/20 live in nb
+[ ] Trade templates 1–20 (built) · 8/18 live in nb
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
 ### T1-nb · /templates/photography → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [x] **Live in nb**: /nb/maler/faktura-fotograf
 - **English page:** [photography invoice template](https://invoicor.com/templates/photography) (live: use it as the source)
 - **Search words:** "fakturamal [photography, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T2-nb · /templates/plumbing → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [x] **Live in nb**: /nb/maler/faktura-rorlegger
 - **English page:** [plumbing invoice template](https://invoicor.com/templates/plumbing) (live: use it as the source)
 - **Search words:** "fakturamal [plumbing, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### T3-nb · /templates/hvac → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [hvac invoice template](https://invoicor.com/templates/hvac) (live: use it as the source)
-- **Search words:** "fakturamal [hvac, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T3-nb** /templates/hvac~~ skipped in nb: parked 2026-11-28 (demand gate, nb): weak; covered by rørlegger/elektriker
 
 ### T4-nb · /templates/freelance-design → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [ ] **Live in nb**: /nb/maler/faktura-grafisk-designer
 - **English page:** [graphic design invoice template](https://invoicor.com/templates/freelance-design) (live: use it as the source)
 - **Search words:** "fakturamal [graphic design, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T5-nb · /templates/handyman → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [ ] **Live in nb**: /nb/maler/faktura-altmuligmann
 - **English page:** [handyman invoice template](https://invoicor.com/templates/handyman) (live: use it as the source)
 - **Search words:** "fakturamal [handyman, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T6-nb · /templates/videography → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [ ] **Live in nb**: /nb/maler/faktura-videograf
 - **English page:** [videography invoice template](https://invoicor.com/templates/videography) (live: use it as the source)
 - **Search words:** "fakturamal [videography, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T7-nb · /templates/landscaping → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [ ] **Live in nb**: /nb/maler/faktura-anleggsgartner
 - **English page:** [landscaping invoice template](https://invoicor.com/templates/landscaping) (live: use it as the source)
 - **Search words:** "fakturamal [landscaping, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T8-nb · /templates/consulting → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [ ] **Live in nb**: /nb/maler/faktura-konsulent
 - **English page:** [consulting invoice template](https://invoicor.com/templates/consulting) (live: use it as the source)
 - **Search words:** "fakturamal [consulting, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T9-nb · /templates/cleaning-services → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [x] **Live in nb**: /nb/maler/faktura-vaskehjelp
 - **English page:** [cleaning invoice template](https://invoicor.com/templates/cleaning-services) (live: use it as the source)
 - **Search words:** "fakturamal [cleaning, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T10-nb · /templates/auto-detailing → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [x] **Live in nb**: /nb/maler/faktura-bilverksted
 - **English page:** [auto detailing invoice template](https://invoicor.com/templates/auto-detailing) (live: use it as the source)
 - **Search words:** "fakturamal [auto detailing, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T11-nb · /templates/electrician → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [x] **Live in nb**: /nb/maler/faktura-elektriker
 - **English page:** [electrician invoice template](https://invoicor.com/templates/electrician) (live: use it as the source)
 - **Search words:** "fakturamal [electrician, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T12-nb · /templates/construction → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [ ] **Live in nb**: /nb/maler/faktura-byggmester
 - **English page:** [construction invoice template](https://invoicor.com/templates/construction) (live: use it as the source)
 - **Search words:** "fakturamal [construction, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T13-nb · /templates/roofing → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [ ] **Live in nb**: /nb/maler/faktura-taktekker
 - **English page:** [roofing invoice template](https://invoicor.com/templates/roofing) (live: use it as the source)
 - **Search words:** "fakturamal [roofing, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T14-nb · /templates/painting → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [x] **Live in nb**: /nb/maler/faktura-malerfirma
 - **English page:** [painting invoice template](https://invoicor.com/templates/painting) (live: use it as the source)
 - **Search words:** "fakturamal [painting, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T15-nb · /templates/web-development → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [ ] **Live in nb**: /nb/maler/faktura-webutvikler
 - **English page:** [web development invoice template](https://invoicor.com/templates/web-development) (live: use it as the source)
 - **Search words:** "fakturamal [web development, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T16-nb · /templates/personal-training → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [x] **Live in nb**: /nb/maler/faktura-personlig-trener
 - **English page:** [personal trainer invoice template](https://invoicor.com/templates/personal-training) (live: use it as the source)
 - **Search words:** "fakturamal [personal trainer, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T17-nb · /templates/tutoring → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [x] **Live in nb**: /nb/maler/faktura-privatundervisning
 - **English page:** [tutoring invoice template](https://invoicor.com/templates/tutoring) (live: use it as the source)
 - **Search words:** "fakturamal [tutoring, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T18-nb · /templates/catering → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [ ] **Live in nb**: /nb/maler/faktura-catering
 - **English page:** [catering invoice template](https://invoicor.com/templates/catering) (live: use it as the source)
 - **Search words:** "fakturamal [catering, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T19-nb · /templates/moving → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [ ] **Live in nb**: /nb/maler/faktura-flyttebyra
 - **English page:** [moving company invoice template](https://invoicor.com/templates/moving) (live: use it as the source)
 - **Search words:** "fakturamal [moving company, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### T20-nb · /templates/pest-control → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [pest control invoice template](https://invoicor.com/templates/pest-control) (live: use it as the source)
-- **Search words:** "fakturamal [pest control, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T20-nb** /templates/pest-control~~ skipped in nb: parked 2026-11-28 (demand gate, nb): weak; contract-heavy business clients
 
 ## T21–T35 in Norwegian (Bokmål)
 
-[ ] Trade templates 21–35 (built) · 0/15 live in nb
+[ ] Trade templates 21–35 (built) · 1/8 live in nb
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
-### T21-nb · /templates/virtual-assistant → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [virtual assistant invoice template](https://invoicor.com/templates/virtual-assistant) (live: use it as the source)
-- **Search words:** "fakturamal [virtual assistant, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T21-nb** /templates/virtual-assistant~~ skipped in nb: parked 2026-11-28 (demand gate, nb): weak; term barely used; business clients
 
 ### T22-nb · /templates/pet-sitting → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [ ] **Live in nb**: /nb/maler/faktura-hundepass
 - **English page:** [pet sitting invoice template](https://invoicor.com/templates/pet-sitting) (live: use it as the source)
 - **Search words:** "fakturamal [pet sitting, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T23-nb · /templates/makeup-artist → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [ ] **Live in nb**: /nb/maler/faktura-sminkor
 - **English page:** [makeup artist invoice template](https://invoicor.com/templates/makeup-artist) (live: use it as the source)
 - **Search words:** "fakturamal [makeup artist, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T24-nb · /templates/carpentry → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [x] **Live in nb**: /nb/maler/faktura-snekker
 - **English page:** [carpentry invoice template](https://invoicor.com/templates/carpentry) (live: use it as the source)
 - **Search words:** "fakturamal [carpentry, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T25-nb · /templates/flooring → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [ ] **Live in nb**: /nb/maler/faktura-gulvlegger
 - **English page:** [flooring invoice template](https://invoicor.com/templates/flooring) (live: use it as the source)
 - **Search words:** "fakturamal [flooring, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### T26-nb · /templates/tile-installation → Norwegian (Bokmål)
+- ~~**T26-nb** /templates/tile-installation~~ skipped in nb: parked 2026-11-28 (demand gate, nb): covered by the planned murer page
 
-- [ ] **Live in nb**
-- **English page:** [tile installation invoice template](https://invoicor.com/templates/tile-installation) (live: use it as the source)
-- **Search words:** "fakturamal [tile installation, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T27-nb · /templates/drywall → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [drywall invoice template](https://invoicor.com/templates/drywall) (live: use it as the source)
-- **Search words:** "fakturamal [drywall, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T27-nb** /templates/drywall~~ skipped in nb: parked 2026-11-28 (demand gate, nb): not a separate trade; covered by faktura-snekker
 
 ### T28-nb · /templates/masonry → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [ ] **Live in nb**: /nb/maler/faktura-murer
 - **English page:** [masonry invoice template](https://invoicor.com/templates/masonry) (live: use it as the source)
 - **Search words:** "fakturamal [masonry, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### T29-nb · /templates/fence-installation → Norwegian (Bokmål)
+- ~~**T29-nb** /templates/fence-installation~~ skipped in nb: parked 2026-11-28 (demand gate, nb): covered by the planned anleggsgartner page
 
-- [ ] **Live in nb**
-- **English page:** [fence installation invoice template](https://invoicor.com/templates/fence-installation) (live: use it as the source)
-- **Search words:** "fakturamal [fence installation, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T30-nb** /templates/pool-service~~ skipped in nb: parked 2026-11-28 (demand gate, nb): weak, niche
 
-### T30-nb · /templates/pool-service → Norwegian (Bokmål)
+- ~~**T31-nb** /templates/window-cleaning~~ skipped in nb: parked 2026-11-28 (demand gate, nb): covered by faktura-vaskehjelp
 
-- [ ] **Live in nb**
-- **English page:** [pool service invoice template](https://invoicor.com/templates/pool-service) (live: use it as the source)
-- **Search words:** "fakturamal [pool service, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T31-nb · /templates/window-cleaning → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [window cleaning invoice template](https://invoicor.com/templates/window-cleaning) (live: use it as the source)
-- **Search words:** "fakturamal [window cleaning, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T32-nb · /templates/pressure-washing → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [pressure washing invoice template](https://invoicor.com/templates/pressure-washing) (live: use it as the source)
-- **Search words:** "fakturamal [pressure washing, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T32-nb** /templates/pressure-washing~~ skipped in nb: parked 2026-11-28 (demand gate, nb): weak
 
 ### T33-nb · /templates/tree-service → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [ ] **Live in nb**: /nb/maler/faktura-trefelling
 - **English page:** [tree service invoice template](https://invoicor.com/templates/tree-service) (live: use it as the source)
 - **Search words:** "fakturamal [tree service, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T34-nb · /templates/snow-removal → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [ ] **Live in nb**: /nb/maler/faktura-snomaking
 - **English page:** [snow removal invoice template](https://invoicor.com/templates/snow-removal) (live: use it as the source)
 - **Search words:** "fakturamal [snow removal, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T35-nb · /templates/locksmith → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [ ] **Live in nb**: /nb/maler/faktura-lasesmed
 - **English page:** [locksmith invoice template](https://invoicor.com/templates/locksmith) (live: use it as the source)
 - **Search words:** "fakturamal [locksmith, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ## T36–T50 in Norwegian (Bokmål)
 
-[ ] Trade templates 36–50 (built) · 0/15 live in nb
+[ ] Trade templates 36–50 (built) · 1/9 live in nb
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
-### T36-nb · /templates/appliance-repair → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [appliance repair invoice template](https://invoicor.com/templates/appliance-repair) (live: use it as the source)
-- **Search words:** "fakturamal [appliance repair, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T36-nb** /templates/appliance-repair~~ skipped in nb: parked 2026-11-28 (demand gate, nb): weak; often via dealer or insurer
 
 ### T37-nb · /templates/junk-removal → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [ ] **Live in nb**: /nb/maler/faktura-dodsbo-rydding
 - **English page:** [junk removal invoice template](https://invoicor.com/templates/junk-removal) (live: use it as the source)
 - **Search words:** "fakturamal [junk removal, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### T38-nb · /templates/carpet-cleaning → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [carpet cleaning invoice template](https://invoicor.com/templates/carpet-cleaning) (live: use it as the source)
-- **Search words:** "fakturamal [carpet cleaning, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T38-nb** /templates/carpet-cleaning~~ skipped in nb: parked 2026-11-28 (demand gate, nb): weak
 
 ### T39-nb · /templates/interior-design → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [ ] **Live in nb**: /nb/maler/faktura-interiordesigner
 - **English page:** [interior design invoice template](https://invoicor.com/templates/interior-design) (live: use it as the source)
 - **Search words:** "fakturamal [interior design, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### T40-nb · /templates/remodeling → Norwegian (Bokmål)
+- ~~**T40-nb** /templates/remodeling~~ skipped in nb: parked 2026-11-28 (demand gate, nb): covered by faktura-snekker and the planned byggmester page
 
-- [ ] **Live in nb**
-- **English page:** [remodeling invoice template](https://invoicor.com/templates/remodeling) (live: use it as the source)
-- **Search words:** "fakturamal [remodeling, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T41-nb · /templates/garage-door-repair → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [garage door repair invoice template](https://invoicor.com/templates/garage-door-repair) (live: use it as the source)
-- **Search words:** "fakturamal [garage door repair, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T41-nb** /templates/garage-door-repair~~ skipped in nb: parked 2026-11-28 (demand gate, nb): weak
 
 ### T42-nb · /templates/dj → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [ ] **Live in nb**: /nb/maler/faktura-dj
 - **English page:** [dj invoice template](https://invoicor.com/templates/dj) (live: use it as the source)
 - **Search words:** "fakturamal [dj, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T43-nb · /templates/event-planning → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [ ] **Live in nb**: /nb/maler/faktura-eventplanlegger
 - **English page:** [event planner invoice template](https://invoicor.com/templates/event-planning) (live: use it as the source)
 - **Search words:** "fakturamal [event planner, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### T44-nb · /templates/florist → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [florist invoice template](https://invoicor.com/templates/florist) (live: use it as the source)
-- **Search words:** "fakturamal [florist, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T44-nb** /templates/florist~~ skipped in nb: parked 2026-11-28 (demand gate, nb): weak; retail, mostly receipts
 
 ### T45-nb · /templates/massage-therapy → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [ ] **Live in nb**: /nb/maler/faktura-massor
 - **English page:** [massage therapy invoice template](https://invoicor.com/templates/massage-therapy) (live: use it as the source)
 - **Search words:** "fakturamal [massage therapy, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T46-nb · /templates/translation → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [ ] **Live in nb**: /nb/maler/faktura-oversetter
 - **English page:** [translation invoice template](https://invoicor.com/templates/translation) (live: use it as the source)
 - **Search words:** "fakturamal [translation, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T47-nb · /templates/copywriting → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [ ] **Live in nb**: /nb/maler/faktura-tekstforfatter
 - **English page:** [copywriter invoice template](https://invoicor.com/templates/copywriting) (live: use it as the source)
 - **Search words:** "fakturamal [copywriter, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### T48-nb · /templates/social-media-management → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [social media manager invoice template](https://invoicor.com/templates/social-media-management) (live: use it as the source)
-- **Search words:** "fakturamal [social media manager, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T48-nb** /templates/social-media-management~~ skipped in nb: parked 2026-11-28 (demand gate, nb): weak; business clients
 
 ### T49-nb · /templates/music-lessons → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [x] **Live in nb**: /nb/maler/faktura-musikklaerer
 - **English page:** [music teacher invoice template](https://invoicor.com/templates/music-lessons) (live: use it as the source)
 - **Search words:** "fakturamal [music teacher, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T50-nb · /templates/bookkeeping → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [ ] **Live in nb**: /nb/maler/faktura-regnskapsforer
 - **English page:** [bookkeeping invoice template](https://invoicor.com/templates/bookkeeping) (live: use it as the source)
 - **Search words:** "fakturamal [bookkeeping, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.

@@ -309,6 +309,16 @@
 /nb/maler/faktura-uten-mva
 /nb/maler/handelsfaktura
 /nb/maler/faktura-arbeid-og-materialer
+/nb/maler/faktura-rorlegger
+/nb/maler/faktura-elektriker
+/nb/maler/faktura-snekker
+/nb/maler/faktura-malerfirma
+/nb/maler/faktura-bilverksted
+/nb/maler/faktura-vaskehjelp
+/nb/maler/faktura-personlig-trener
+/nb/maler/faktura-privatundervisning
+/nb/maler/faktura-musikklaerer
+/nb/maler/faktura-fotograf
 # Wave 1 batch A (2026-11-26, ROADMAP W1)
 /templates/virtual-assistant
 /templates/pet-sitting
