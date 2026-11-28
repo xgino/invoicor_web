@@ -1,1 +1,1223 @@
-[]
+[
+  {
+    "slug": "invoice-generator-uk",
+    "kind": "country",
+    "country": "United Kingdom",
+    "title": "UK VAT Invoice Requirements (HMRC Rules) | Invoicor",
+    "meta_description": "What a UK VAT invoice must show under HMRC rules: full and simplified invoices, the £250 limit, VAT rates, the tax point and invoicing when not registered.",
+    "h1": "UK VAT invoice requirements",
+    "subtitle": "What HMRC expects on a VAT invoice, when a simplified invoice is enough, and what to do if you're not VAT registered.",
+    "answer": "If you're VAT registered, a full VAT invoice must show a unique sequential number, the time of supply, your name, address and VAT number, your customer's name and address, a description, quantities, unit prices, the VAT rate and the VAT total in sterling. Below £250 including VAT a simplified invoice is enough. If you're not registered, you can't issue a VAT invoice or charge VAT.",
+    "preset": {
+      "currency": "GBP",
+      "tax_rate": 20,
+      "label": "Standard VAT rate: 20%"
+    },
+    "checklist": [
+      {
+        "title": "A unique sequential number",
+        "text": "From one or more series that identifies the document."
+      },
+      {
+        "title": "The time of supply (tax point)",
+        "text": "And the date of issue, if that's different."
+      },
+      {
+        "title": "Your name, address and VAT registration number",
+        "text": "Once registered, the number goes on every invoice."
+      },
+      {
+        "title": "Your customer's name and address",
+        "text": "The person you supplied."
+      },
+      {
+        "title": "A description of the goods or services",
+        "text": "Enough to identify what was supplied."
+      },
+      {
+        "title": "Quantity, unit price and the VAT rate per item",
+        "text": "For each description, with the amount excluding VAT."
+      },
+      {
+        "title": "The total excluding VAT",
+        "text": "In any currency."
+      },
+      {
+        "title": "Any cash discount offered",
+        "text": "Its rate, if you offer one."
+      },
+      {
+        "title": "The total VAT charged, in sterling",
+        "text": "Even when the invoice is in another currency."
+      }
+    ],
+    "sections": [
+      {
+        "id": "simplified",
+        "heading": "Full, simplified and modified invoices",
+        "paragraphs": [
+          "HMRC recognises three kinds of VAT invoice. A full invoice works for every sale. For supplies of £250 or less including VAT, you can issue a simplified invoice instead, if your customer agrees; it can't include exempt supplies. Retailers selling from retail stock above £250 can issue a modified invoice showing VAT-inclusive amounts, if the customer agrees."
+        ],
+        "table": [
+          [
+            "Invoice",
+            "When",
+            "What changes"
+          ],
+          [
+            "Full VAT invoice",
+            "Always allowed",
+            "Every detail in the checklist"
+          ],
+          [
+            "Simplified",
+            "£250 or less incl. VAT, customer agrees",
+            "Your name, address and VAT number, the time of supply, a description, and per VAT rate the total incl. VAT and the rate"
+          ],
+          [
+            "Modified",
+            "Retail supplies over £250, customer agrees",
+            "VAT-inclusive values, with the VAT totals at the foot"
+          ]
+        ]
+      },
+      {
+        "id": "rates-and-registration",
+        "heading": "VAT rates and registration",
+        "paragraphs": [
+          "The standard rate is 20%, the reduced rate 5% (for example children's car seats and home energy) and the zero rate 0% (for example most food and children's clothes). You must register for VAT when your taxable turnover goes over £90,000 in 12 months; the threshold has been £90,000 since 1 April 2024.",
+          "Invoicor applies one tax rate per invoice. If a sale mixes standard-rated and zero-rated items, either send separate invoices per rate or check with your accountant how to show both rates; a VAT invoice must show the rate for each item."
+        ]
+      },
+      {
+        "id": "not-registered",
+        "heading": "If you're not VAT registered",
+        "paragraphs": [
+          "Only VAT-registered businesses can issue VAT invoices. If you're not registered, you can't charge VAT or show a VAT number, and HMRC can penalise the unauthorised issue of VAT invoices. Send a normal invoice instead: in Invoicor or the generator, set the tax rate to 0% and add a note such as “Not VAT registered”. The PDF still prints the tax line, at 0%."
+        ]
+      },
+      {
+        "id": "tax-point",
+        "heading": "The tax point and deadlines",
+        "paragraphs": [
+          "The basic tax point is when goods are sent or taken away, or when a service is performed. If you issue the invoice or receive payment first, that earlier date becomes the tax point. If you issue the invoice within 14 days after the basic tax point, the invoice date usually becomes the tax point. HMRC says you normally must issue a VAT invoice within 30 days of the supply, and keep VAT records for at least 6 years. Making Tax Digital doesn't change what an invoice must show."
+        ]
+      }
+    ],
+    "sample": {
+      "title": "Sample UK VAT invoice",
+      "intro": "A VAT-registered web designer invoicing a UK company at the standard rate.",
+      "body": "INVOICE INV-0142\nInvoice date and time of supply: 28 November 2026\nFrom: Ana Ruiz Design Ltd, 4 Mill Lane, Bristol BS1 4AA · VAT GB123456789\nTo: Northwind Ltd, 22 King Street, London EC2V 8AA\n\nWebsite redesign (5 pages)   1 × £1,200.00 · VAT 20%   £1,200.00\nHosting setup                1 × £150.00   · VAT 20%   £150.00\n\nTotal excluding VAT £1,350.00\nVAT at 20% £270.00\nTotal due £1,620.00"
+    },
+    "faqs": [
+      {
+        "question": "What must a UK VAT invoice include?",
+        "answer": "A unique sequential number, the time of supply, your name, address and VAT number, your customer's name and address, a description, quantity and unit price per item, the VAT rate and amount excluding VAT, the total excluding VAT and the total VAT in sterling."
+      },
+      {
+        "question": "When can I use a simplified VAT invoice?",
+        "answer": "For supplies of £250 or less including VAT, if your customer agrees and the invoice has no exempt supplies."
+      },
+      {
+        "question": "Can I send an invoice if I'm not VAT registered?",
+        "answer": "Yes, a normal invoice without VAT. You can't charge VAT, show a VAT number or call it a VAT invoice."
+      },
+      {
+        "question": "How quickly must I issue a VAT invoice?",
+        "answer": "HMRC says normally within 30 days of the supply. Issuing within 14 days of the basic tax point usually makes the invoice date the tax point."
+      },
+      {
+        "question": "Can I invoice in euros or dollars?",
+        "answer": "Yes, but a VAT invoice must show the total VAT in sterling. Add the sterling VAT figure in the notes if the invoice is in another currency."
+      }
+    ],
+    "sources": [
+      {
+        "title": "HMRC VAT Notice 700/21: record keeping for VAT (§3.1, §4.1, §4.4, §4.5)",
+        "url": "https://www.gov.uk/guidance/record-keeping-for-vat-notice-70021",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "HMRC VAT Notice 700: the VAT guide (tax point §14.2, penalties §19.5.1)",
+        "url": "https://www.gov.uk/guidance/vat-guide-notice-700",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "HMRC manual VATREC16043: modified invoices",
+        "url": "https://www.gov.uk/hmrc-internal-manuals/vat-trader-records/vatrec16043",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "GOV.UK: VAT rates",
+        "url": "https://www.gov.uk/vat-rates",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "GOV.UK: register for VAT (£90,000)",
+        "url": "https://www.gov.uk/register-for-vat",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "GOV.UK: keeping VAT records (6 years)",
+        "url": "https://www.gov.uk/charge-reclaim-record-vat/keeping-vat-records",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "HMRC VAT Notice 700/22: Making Tax Digital for VAT",
+        "url": "https://www.gov.uk/government/publications/vat-notice-70022-making-tax-digital-for-vat/vat-notice-70022-making-tax-digital-for-vat",
+        "checked": "2026-11-29"
+      }
+    ],
+    "links": [
+      {
+        "title": "VAT calculator",
+        "href": "/tools/vat-calculator"
+      },
+      {
+        "title": "Invoice without VAT",
+        "href": "/templates/no-vat-invoice"
+      },
+      {
+        "title": "EU reverse charge invoices",
+        "href": "/reverse-charge-invoice"
+      },
+      {
+        "title": "Irish VAT invoices",
+        "href": "/invoice-generator-ireland"
+      }
+    ]
+  },
+  {
+    "slug": "invoice-generator-ireland",
+    "kind": "country",
+    "country": "Ireland",
+    "title": "VAT Invoice Requirements in Ireland (Revenue) | Invoicor",
+    "meta_description": "What an Irish VAT invoice must show under Revenue rules: required details, 2026 VAT rates, the 15-day deadline, credit notes and e-invoicing plans.",
+    "h1": "VAT invoice requirements in Ireland",
+    "subtitle": "What Revenue expects on a VAT invoice, when you must issue one, and what changes with the coming e-invoicing rules.",
+    "answer": "A VAT-registered business must issue a VAT invoice to other businesses and public bodies within 15 days of the end of the month of supply. It must show the date, a unique sequential number, both parties' names and addresses, your VAT number, what was supplied, unit prices excluding VAT, the VAT per rate and the total VAT. If you're not registered, don't show any VAT.",
+    "preset": {
+      "currency": "EUR",
+      "tax_rate": 23,
+      "label": "Standard VAT rate: 23%"
+    },
+    "checklist": [
+      {
+        "title": "The date of issue and a unique sequential number",
+        "text": "Required on every VAT invoice."
+      },
+      {
+        "title": "Your full name, address and VAT number",
+        "text": "Required on every VAT invoice."
+      },
+      {
+        "title": "Your customer's full name and address",
+        "text": "Plus their VAT number for reverse-charge and intra-EU supplies."
+      },
+      {
+        "title": "The quantity and nature of goods, or the extent and nature of services",
+        "text": "Required on every VAT invoice."
+      },
+      {
+        "title": "The unit price excluding VAT",
+        "text": "And any discounts or price reductions."
+      },
+      {
+        "title": "The date of supply",
+        "text": "And the payment date for advance payments, if different from the issue date."
+      },
+      {
+        "title": "The VAT broken down by rate",
+        "text": "With the total VAT payable."
+      },
+      {
+        "title": "Euro amounts on foreign-currency invoices",
+        "text": "Converted at the Central Bank selling rate, or a method agreed with Revenue."
+      },
+      {
+        "title": "Special notes where they apply",
+        "text": "“Reverse charge applies”, “Intra-Community supply of goods” or the margin scheme endorsement."
+      }
+    ],
+    "sections": [
+      {
+        "id": "who-and-when",
+        "heading": "Who must get a VAT invoice, and when",
+        "paragraphs": [
+          "You must issue a VAT invoice to another VAT-registered business, a government department, a local authority, a statutory body, a business with exempt activities and a business customer in another EU country. Private individuals in Ireland aren't on Revenue's list. The invoice must be issued within 15 days of the end of the month in which you supplied the goods or services; for advance payments, by the 15th of the month after each payment."
+        ]
+      },
+      {
+        "id": "rates",
+        "heading": "VAT rates in 2026",
+        "paragraphs": [
+          "The standard rate is 23%, the reduced rate 13.5%, the second reduced rate 9% and the livestock rate 4.8%, with a zero rate for exports, certain food and drink, children's clothing and footwear and books. From 1 July 2026, catering and restaurant services (not alcohol, soft drinks or bottled water), hot take-away food, hot tea and coffee and hairdressing moved from 13.5% to 9%. Registration is required above €42,500 for services and €85,000 for goods (since 1 January 2025).",
+          "Invoicor applies one tax rate per invoice, while an Irish VAT invoice shows the VAT broken down by rate. If a sale mixes rates, send one invoice per rate or ask your accountant how to show both."
+        ]
+      },
+      {
+        "id": "credit-notes",
+        "heading": "Credit notes",
+        "paragraphs": [
+          "Issue a credit note when the price changes after an allowance, discount or similar adjustment, or when the VAT rate on the original invoice was wrong, within 15 days of the end of the month of supply. It must show its date and number, both parties' names, addresses and VAT numbers, the reason, a reference to the original invoice, the amended amount, and the VAT rate and amount."
+        ]
+      },
+      {
+        "id": "not-registered-and-einvoicing",
+        "heading": "Not registered, record keeping and e-invoicing",
+        "paragraphs": [
+          "A trader who isn't registered for VAT shouldn't issue an invoice showing VAT: they become liable for the VAT shown and may face penalties. Set the tax rate to 0% and say you're not VAT registered. Keep VAT records for six years.",
+          "Revenue announced in October 2026 that large corporates will have to issue e-invoices for domestic business sales from 1 November 2028, and that all businesses must be able to receive them from that date, with cross-border sales following in 2029 and 2030. These dates were still going through the legislative process when we checked. Until then, a PDF VAT invoice with the required details remains the normal way to invoice."
+        ]
+      }
+    ],
+    "sample": {
+      "title": "Sample Irish VAT invoice",
+      "intro": "A VAT-registered consultant invoicing an Irish company at 23%.",
+      "body": "INVOICE INV-0088 · Date of issue 30 November 2026 · Date of supply November 2026\nFrom: Byrne Consulting, 12 Quay Street, Galway · VAT IE1234567T\nTo: Harbour Foods Ltd, 3 Dock Road, Cork\n\nStrategy workshop (1 day)   1 × €800.00   VAT 23%\nWorkshop materials           1 × €120.00   VAT 23%\n\nTotal excl. VAT €920.00 · VAT 23% €211.60 · Total €1,131.60"
+    },
+    "faqs": [
+      {
+        "question": "What must an Irish VAT invoice show?",
+        "answer": "The date, a unique sequential number, your name, address and VAT number, the customer's name and address, the goods or services, unit prices excluding VAT, discounts, the date of supply, the VAT per rate and the total VAT."
+      },
+      {
+        "question": "When must I issue a VAT invoice in Ireland?",
+        "answer": "Within 15 days of the end of the month in which you made the supply, to business and public-sector customers."
+      },
+      {
+        "question": "What are the VAT rates in Ireland?",
+        "answer": "23% standard, 13.5% reduced, 9% second reduced, 4.8% livestock and a zero rate for some goods. Some catering and hairdressing moved to 9% on 1 July 2026."
+      },
+      {
+        "question": "Can I invoice in another currency?",
+        "answer": "Yes, but the invoice must also show the amounts in euro, converted at the Central Bank selling rate or a method agreed with Revenue."
+      },
+      {
+        "question": "Is e-invoicing mandatory in Ireland?",
+        "answer": "Not yet. Revenue has announced e-invoicing for large corporates from 1 November 2028, subject to legislation."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Revenue: information required on a VAT invoice",
+        "url": "https://www.revenue.ie/en/vat/vat-records-invoices-credit-notes/invoices/information-required-vat-invoice.aspx",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Revenue: who must issue a VAT invoice",
+        "url": "https://www.revenue.ie/en/vat/vat-records-invoices-credit-notes/invoices/who-must-issue-vat-invoice.aspx",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Revenue: what is a VAT invoice (15-day rule)",
+        "url": "https://www.revenue.ie/en/vat/vat-records-invoices-credit-notes/invoices/what-is-vat-invoice.aspx",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Revenue: current VAT rates",
+        "url": "https://www.revenue.ie/en/vat/vat-rates/search-vat-rates/current-vat-rates.aspx",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Revenue: second reduced rate (changes from 1 July 2026)",
+        "url": "https://www.revenue.ie/en/vat/vat-rates/what-are-vat-rates/second-reduced-rate-vat.aspx",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Revenue: VAT registration thresholds",
+        "url": "https://www.revenue.ie/en/vat/vat-registration/who-should-register-for-vat/persons-required-register-goods-services-abroad.aspx",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Revenue: credit notes, when and what",
+        "url": "https://www.revenue.ie/en/vat/vat-records-invoices-credit-notes/credit-notes/information-required.aspx",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Revenue: invoices issued by unregistered persons",
+        "url": "https://www.revenue.ie/en/vat/interest-and-penalties/invoices-issued-by-unregistered-persons/index.aspx",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Revenue press release: VAT modernisation (October 2026)",
+        "url": "https://www.revenue.ie/en/corporate/press-office/press-releases/2026/pr-102226-vat-modernisation.aspx",
+        "checked": "2026-11-29"
+      }
+    ],
+    "links": [
+      {
+        "title": "EU reverse charge invoices",
+        "href": "/reverse-charge-invoice"
+      },
+      {
+        "title": "VAT calculator",
+        "href": "/tools/vat-calculator"
+      },
+      {
+        "title": "Free credit note generator",
+        "href": "/free-credit-note-generator"
+      },
+      {
+        "title": "UK VAT invoices",
+        "href": "/invoice-generator-uk"
+      }
+    ]
+  },
+  {
+    "slug": "invoice-generator-australia",
+    "kind": "country",
+    "country": "Australia",
+    "title": "Tax Invoice Requirements in Australia (ATO) | Invoicor",
+    "meta_description": "What an Australian tax invoice must show under ATO rules: the 7 details, buyer details from $1,000, the ABN, 10% GST and invoices when not registered.",
+    "h1": "Tax invoice requirements in Australia",
+    "subtitle": "What the ATO expects on a tax invoice, the extra details from $1,000, and what to send if you're not registered for GST.",
+    "answer": "If you're registered for GST, a tax invoice must show that it's a tax invoice, your identity and ABN, the date, what you sold with quantity and price, the GST amount and how far each sale is taxable. From $1,000 it also needs the buyer's identity or ABN. If you're not registered, send a standard invoice without the words “tax invoice”.",
+    "preset": {
+      "currency": "AUD",
+      "tax_rate": 10,
+      "label": "GST rate: 10%"
+    },
+    "checklist": [
+      {
+        "title": "That it's intended to be a tax invoice",
+        "text": "The ATO says invoices from registered businesses should be called “tax invoice”."
+      },
+      {
+        "title": "Your identity",
+        "text": "Your name or business name."
+      },
+      {
+        "title": "Your ABN",
+        "text": "Required on every VAT invoice."
+      },
+      {
+        "title": "The date of issue",
+        "text": "Required on every VAT invoice."
+      },
+      {
+        "title": "A brief description of what you sold",
+        "text": "Including quantity and price."
+      },
+      {
+        "title": "The GST amount (if any)",
+        "text": "Or, if GST is exactly one-eleventh of the total, “Total price includes GST”."
+      },
+      {
+        "title": "The extent to which each sale is taxable",
+        "text": "Important when a sale mixes taxable and GST-free items."
+      },
+      {
+        "title": "From $1,000: the buyer's identity or ABN",
+        "text": "An invoice that meets the $1,000 rules can be used for smaller sales too."
+      }
+    ],
+    "sections": [
+      {
+        "id": "when-required",
+        "heading": "When you must give a tax invoice",
+        "paragraphs": [
+          "A GST-registered seller must give a tax invoice when the customer asks for one, within 28 days of the request. A tax invoice isn't required for sales of $82.50 or less including GST. Business customers need a tax invoice to claim GST credits on purchases over $82.50."
+        ]
+      },
+      {
+        "id": "gst-and-registration",
+        "heading": "GST and registration",
+        "paragraphs": [
+          "GST is 10% on most goods and services. You must register for GST when your GST turnover reaches $75,000 ($150,000 for non-profits), within 21 days of going over. Keep most records for 5 years.",
+          "In Invoicor and the free generator, the PDF heading reads “Invoice”. To make clear it's intended as a tax invoice, put “Tax invoice” in the first line or the notes, together with your ABN. If a sale mixes taxable and GST-free items, note which items are GST-free, since Invoicor applies one tax rate per invoice; separate invoices are the simplest way."
+        ]
+      },
+      {
+        "id": "not-registered",
+        "heading": "If you're not registered for GST",
+        "paragraphs": [
+          "Your invoices shouldn't include the words “tax invoice”: you issue standard invoices and can't claim GST credits. Set the tax rate to 0%. Show your ABN anyway: if a business pays you more than $75 (excluding GST) and you don't quote an ABN, the payer generally must withhold 47% of the payment. If you should have registered but didn't, you may owe GST on past sales even though you didn't charge it."
+        ]
+      },
+      {
+        "id": "einvoicing",
+        "heading": "E-invoicing",
+        "paragraphs": [
+          "Peppol e-invoicing is voluntary for Australian businesses; the ATO says it isn't mandatory. Commonwealth government agencies must be able to receive Peppol e-invoices. A PDF tax invoice with the required details remains valid."
+        ]
+      }
+    ],
+    "sample": {
+      "title": "Sample Australian tax invoice",
+      "intro": "A GST-registered electrician invoicing a business customer for over $1,000.",
+      "body": "INVOICE INV-0317\nTax invoice · Date of issue 29 November 2026\nFrom: Spark Electrical Services · ABN 12 345 678 901\nTo: Harbour Café Pty Ltd · ABN 98 765 432 109\n\nSwitchboard upgrade (labour and parts)   1 × A$950.00\nSafety inspection and certificate        1 × A$150.00\n\nSubtotal A$1,100.00 · GST 10% A$110.00 · Total A$1,210.00\nAll items are taxable."
+    },
+    "faqs": [
+      {
+        "question": "What must a tax invoice in Australia show?",
+        "answer": "That it's intended to be a tax invoice, your identity and ABN, the date, a description with quantity and price, the GST amount and the extent each sale is taxable. From $1,000, also the buyer's identity or ABN."
+      },
+      {
+        "question": "Do I need to issue a tax invoice for small sales?",
+        "answer": "Not for sales of $82.50 or less including GST. Above that, a registered seller must provide one within 28 days if asked."
+      },
+      {
+        "question": "What if I'm not registered for GST?",
+        "answer": "Send a standard invoice without the words “tax invoice” and without GST. Quote your ABN, or business payers may have to withhold 47%."
+      },
+      {
+        "question": "Can I write “Total price includes GST” instead of the GST amount?",
+        "answer": "Yes, if the GST is exactly one-eleventh of the total price."
+      },
+      {
+        "question": "Is e-invoicing required in Australia?",
+        "answer": "No. Peppol e-invoicing is voluntary for businesses."
+      }
+    ],
+    "sources": [
+      {
+        "title": "ATO: tax invoices",
+        "url": "https://www.ato.gov.au/businesses-and-organisations/gst-excise-and-indirect-taxes/gst/tax-invoices",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "ATO: setting up your business invoices (not registered)",
+        "url": "https://www.ato.gov.au/businesses-and-organisations/preparing-lodging-and-paying/record-keeping-for-business/setting-up-and-managing-records/setting-up-your-business-invoices",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "ATO: registering for GST",
+        "url": "https://www.ato.gov.au/businesses-and-organisations/gst-excise-and-indirect-taxes/gst/registering-for-gst",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "ATO: goods and services tax (10%)",
+        "url": "https://www.ato.gov.au/businesses-and-organisations/preparing-lodging-and-paying/business-activity-statements-bas/goods-and-services-tax-gst",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "ATO: withholding when a supplier doesn't quote an ABN",
+        "url": "https://www.ato.gov.au/businesses-and-organisations/hiring-and-paying-your-workers/payg-withholding/payments-you-need-to-withhold-from/withholding-from-suppliers/payments-you-don-t-withhold-from",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "ATO: record keeping for business (5 years)",
+        "url": "https://www.ato.gov.au/businesses-and-organisations/preparing-lodging-and-paying/record-keeping-for-business/overview-of-record-keeping-rules-for-business",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "ATO: eInvoicing for businesses",
+        "url": "https://www.ato.gov.au/businesses-and-organisations/einvoicing/einvoicing-for-businesses",
+        "checked": "2026-11-29"
+      }
+    ],
+    "links": [
+      {
+        "title": "New Zealand GST invoices",
+        "href": "/invoice-generator-new-zealand"
+      },
+      {
+        "title": "Invoice without VAT or GST",
+        "href": "/templates/no-vat-invoice"
+      },
+      {
+        "title": "VAT and GST calculator",
+        "href": "/tools/vat-calculator"
+      },
+      {
+        "title": "Electrician invoice template",
+        "href": "/templates/electrician"
+      }
+    ]
+  },
+  {
+    "slug": "invoice-generator-new-zealand",
+    "kind": "country",
+    "country": "New Zealand",
+    "title": "GST Invoice Requirements in New Zealand (IRD) | Invoicor",
+    "meta_description": "What a New Zealand GST invoice must show under the 2023 taxable supply information rules: details by amount, 15% GST and corrections.",
+    "h1": "GST invoice requirements in New Zealand",
+    "subtitle": "How the 2023 “taxable supply information” rules work, what your invoice must show at each amount, and when the words “tax invoice” matter.",
+    "answer": "Since 1 April 2023, New Zealand no longer requires a document called a tax invoice. Instead, GST-registered sellers must provide and keep “taxable supply information” (TSI), which can sit on an invoice. What it must show depends on the amount: from $200 your GST number and the GST, and above $1,000 the buyer's name and an identifier.",
+    "preset": {
+      "currency": "NZD",
+      "tax_rate": 15,
+      "label": "GST rate: 15%"
+    },
+    "checklist": [
+      {
+        "title": "Your name or trading name",
+        "text": "All amounts."
+      },
+      {
+        "title": "The invoice date",
+        "text": "Or the time of supply if there's no invoice. All amounts."
+      },
+      {
+        "title": "A description of the goods or services",
+        "text": "All amounts."
+      },
+      {
+        "title": "The amount paid",
+        "text": "All amounts."
+      },
+      {
+        "title": "Over $200: your GST number",
+        "text": "Required on every VAT invoice."
+      },
+      {
+        "title": "Over $200: the GST",
+        "text": "Either the amount excluding GST, the GST and the total, or the total with a statement that GST is included (only when everything is at the standard rate)."
+      },
+      {
+        "title": "Over $1,000: the buyer's name and an identifier",
+        "text": "If the buyer is GST registered: an address, phone, email, trading name, NZBN or website."
+      }
+    ],
+    "sections": [
+      {
+        "id": "how-tsi-works",
+        "heading": "How taxable supply information works",
+        "paragraphs": [
+          "Before 2023 you needed a single document, the tax invoice. Now the required details can come from an invoice, a bank statement, a contract or several together. In practice most businesses still put everything on one invoice, which is the simplest way to meet the rules. For supplies over $200, you must provide TSI to a GST-registered buyer within 28 days of a request, or by a date you've agreed.",
+          "You don't need to change the wording of your documents: IRD says you may keep providing the information in one document marked “tax invoice”, but the words are no longer required."
+        ],
+        "table": [
+          [
+            "Supply value",
+            "Extra details required"
+          ],
+          [
+            "$200 or less",
+            "Seller's name, date, description, amount paid"
+          ],
+          [
+            "Over $200 to $1,000",
+            "Plus your GST number and the GST (or “GST inclusive” at the standard rate)"
+          ],
+          [
+            "Over $1,000",
+            "Plus, for a GST-registered buyer, their name and one identifier"
+          ]
+        ]
+      },
+      {
+        "id": "gst-and-registration",
+        "heading": "GST rate and registration",
+        "paragraphs": [
+          "GST is 15% on most taxable supplies. You must register if your turnover was at least $60,000 in the last 12 months or you expect it to be in the next 12; you can register voluntarily below that. If you're not registered, you don't charge GST: set the tax rate to 0%. Keep records for at least 7 tax years."
+        ]
+      },
+      {
+        "id": "buyer-created-and-corrections",
+        "heading": "Buyer-created invoices and corrections",
+        "paragraphs": [
+          "A GST-registered buyer can create the taxable supply information for a GST-registered seller if both agree, without IRD approval; it must show both GST numbers and both keep a copy. Credit and debit notes are now “supply correction information”: your name and GST number, the date, a reference to the original (such as the invoice number) and the correction, including any change to GST."
+        ]
+      },
+      {
+        "id": "einvoicing",
+        "heading": "E-invoicing",
+        "paragraphs": [
+          "Large government agencies must be able to receive e-invoices from 1 January 2026 and must require large suppliers (revenue over $33 million) to send them from 1 January 2027, under the Government Procurement Rules. There's no general requirement for small businesses; IRD accepts e-invoicing as one way to provide TSI, and a PDF invoice remains fine."
+        ]
+      }
+    ],
+    "sample": {
+      "title": "Sample New Zealand GST invoice",
+      "intro": "A GST-registered builder invoicing a GST-registered business for over $1,000.",
+      "body": "INVOICE INV-0261 · 29 November 2026\nFrom: Tui Building Ltd · GST 123-456-789\nTo: Kowhai Dental Ltd · 18 Queen Street, Auckland\n\nShelving and counter installation   1 × NZ$1,100.00\nMaterials                           1 × NZ$200.00\n\nTotal excl. GST NZ$1,300.00 · GST 15% NZ$195.00 · Total incl. GST NZ$1,495.00"
+    },
+    "faqs": [
+      {
+        "question": "Do I still need a tax invoice in New Zealand?",
+        "answer": "No single document is required since 1 April 2023; you must provide and keep taxable supply information. Most businesses still put it on one invoice, and you may keep calling it a tax invoice."
+      },
+      {
+        "question": "What must a GST invoice over $1,000 show?",
+        "answer": "Your name, the date, a description, the amount, your GST number, the GST, and for a GST-registered buyer their name and an identifier such as an address, email or NZBN."
+      },
+      {
+        "question": "What's the GST rate and threshold?",
+        "answer": "15% on most supplies; registration is required at $60,000 turnover in 12 months."
+      },
+      {
+        "question": "How do I correct an invoice?",
+        "answer": "Issue supply correction information: your name and GST number, the date, a reference to the original invoice and the correction, including the GST change."
+      },
+      {
+        "question": "Is e-invoicing required in New Zealand?",
+        "answer": "Not for small businesses. Large suppliers to government agencies face requirements from 2027."
+      }
+    ],
+    "sources": [
+      {
+        "title": "IRD: tax invoices for GST (taxable supply information)",
+        "url": "https://www.ird.govt.nz/gst/tax-invoices-for-gst",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "IRD: how taxable supply information works",
+        "url": "https://www.ird.govt.nz/gst/tax-invoices-for-gst/how-tax-invoices-for-gst-work",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "IRD: buyer-created taxable supply information",
+        "url": "https://www.ird.govt.nz/gst/tax-invoices-for-gst/buyer-created-taxable-supply-information",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "IRD: credit and debit notes (supply correction information)",
+        "url": "https://www.ird.govt.nz/gst/tax-invoices-for-gst/credit-and-debit-notes",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "IRD: charging GST (15%)",
+        "url": "https://www.ird.govt.nz/gst/charging-gst",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "IRD: registering for GST ($60,000)",
+        "url": "https://www.ird.govt.nz/gst/registering-for-gst",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "IRD: record keeping (7 years)",
+        "url": "https://www.ird.govt.nz/managing-my-tax/record-keeping",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "NZ Government Procurement: eInvoicing capability (Rule 44)",
+        "url": "https://www.procurement.govt.nz/government-procurement-framework/government-procurement-rules/procurement-system-requirements/einvoicing-capability/",
+        "checked": "2026-11-29"
+      }
+    ],
+    "links": [
+      {
+        "title": "Australian tax invoices",
+        "href": "/invoice-generator-australia"
+      },
+      {
+        "title": "VAT and GST calculator",
+        "href": "/tools/vat-calculator"
+      },
+      {
+        "title": "Free credit note generator",
+        "href": "/free-credit-note-generator"
+      },
+      {
+        "title": "Construction invoice template",
+        "href": "/templates/construction"
+      }
+    ]
+  },
+  {
+    "slug": "invoice-generator-canada",
+    "kind": "country",
+    "country": "Canada",
+    "title": "GST/HST Invoice Requirements in Canada (CRA) | Invoicor",
+    "meta_description": "What a Canadian invoice must show for GST/HST: details by amount ($100 and $500), rates by province, the registration number, PST and QST.",
+    "h1": "GST/HST invoice requirements in Canada",
+    "subtitle": "What the CRA expects on an invoice at each amount, the GST and HST rates by province, and how to show PST or QST when Invoicor applies one tax rate.",
+    "answer": "What a Canadian invoice must show depends on its total: from $100 your GST/HST registration number and the tax charged, and from $500 also the buyer's name, a description and the payment terms. GST is 5%; Ontario and the Atlantic provinces charge a single HST instead. Small suppliers under $30,000 don't charge GST/HST.",
+    "preset": {
+      "currency": "CAD",
+      "tax_rate": 5,
+      "label": "GST rate: 5% (HST provinces: 13–15%)"
+    },
+    "checklist": [
+      {
+        "title": "Your business or trading name",
+        "text": "All amounts."
+      },
+      {
+        "title": "The invoice date",
+        "text": "All amounts."
+      },
+      {
+        "title": "The total amount paid or payable",
+        "text": "All amounts."
+      },
+      {
+        "title": "From $100: the GST/HST charged",
+        "text": "Or a statement that the price includes GST/HST at the applicable rate."
+      },
+      {
+        "title": "From $100: your GST/HST registration number",
+        "text": "Your business number plus RT, for example 123456789 RT 0001."
+      },
+      {
+        "title": "From $100: the status of each supply",
+        "text": "When an invoice mixes taxable and exempt supplies."
+      },
+      {
+        "title": "From $500: the buyer's name or trading name",
+        "text": "Required on every VAT invoice."
+      },
+      {
+        "title": "From $500: a brief description of the goods or services",
+        "text": "Required on every VAT invoice."
+      },
+      {
+        "title": "From $500: the terms of payment",
+        "text": "Required on every VAT invoice."
+      }
+    ],
+    "sections": [
+      {
+        "id": "rates",
+        "heading": "GST and HST rates by province",
+        "paragraphs": [
+          "Charge the rate of the province or territory where the supply is made. Where HST applies, show the total HST rate, not the federal and provincial parts separately. Nova Scotia's HST fell from 15% to 14% on 1 April 2025."
+        ],
+        "table": [
+          [
+            "Province or territory",
+            "Tax",
+            "Rate"
+          ],
+          [
+            "Alberta, NWT, Nunavut, Yukon",
+            "GST",
+            "5%"
+          ],
+          [
+            "British Columbia, Manitoba",
+            "GST + PST",
+            "5% + 7%"
+          ],
+          [
+            "Saskatchewan",
+            "GST + PST",
+            "5% + 6%"
+          ],
+          [
+            "Quebec",
+            "GST + QST",
+            "5% + 9.975%"
+          ],
+          [
+            "Ontario",
+            "HST",
+            "13%"
+          ],
+          [
+            "Nova Scotia",
+            "HST",
+            "14%"
+          ],
+          [
+            "New Brunswick, Newfoundland and Labrador, PEI",
+            "HST",
+            "15%"
+          ]
+        ]
+      },
+      {
+        "id": "pst-qst",
+        "heading": "PST and QST with one tax rate per invoice",
+        "paragraphs": [
+          "PST (British Columbia, Saskatchewan, Manitoba) and QST (Quebec) are provincial taxes separate from GST/HST, and GST is calculated on the price without PST. Invoicor and the free generator apply one tax rate to every line of an invoice, so adding PST as a line under a 5% invoice rate would charge GST on the PST. The correct way: set the invoice's tax rate to 0% and add GST and PST (or QST) as two lines, each calculated on the pre-tax price, as in the sample. In HST provinces and in GST-only territories, simply set the tax rate to the HST or GST rate."
+        ]
+      },
+      {
+        "id": "small-suppliers",
+        "heading": "Small suppliers and registration",
+        "paragraphs": [
+          "You're a small supplier if your taxable supplies are $30,000 or less in any single calendar quarter and over the last four consecutive quarters ($50,000 for public service bodies). If you choose not to register, you don't charge GST/HST: set the tax rate to 0%. If you go over $30,000 in a quarter, you must charge GST/HST on the sale that took you over. Keep invoices and records for six years from the end of the year they relate to."
+        ]
+      }
+    ],
+    "sample": {
+      "title": "Sample invoice from British Columbia",
+      "intro": "A GST-registered designer in BC invoicing a business: GST and PST each as their own line on the pre-tax price, the invoice's tax rate at 0%.",
+      "body": "INVOICE INV-0074 · 29 November 2026 · Terms: net 30\nFrom: Coastline Design · GST/HST 123456789 RT 0001\nTo: Granville Books Ltd, Vancouver\n\nBrand design package          1 × CA$1,200.00\nGST 5% on CA$1,200.00         1 × CA$60.00\nBC PST 7% on CA$1,200.00      1 × CA$84.00\n\nTotal CA$1,344.00 (tax line: 0%)\n\nCheck with your accountant that this layout suits your filings."
+    },
+    "faqs": [
+      {
+        "question": "What must a GST/HST invoice show in Canada?",
+        "answer": "Under $100: your name, the date and the total. From $100: also the GST/HST charged (or that it's included), your registration number and the status of mixed supplies. From $500: also the buyer's name, a description and the payment terms."
+      },
+      {
+        "question": "What are the GST/HST rates?",
+        "answer": "GST is 5%. HST is 13% in Ontario, 14% in Nova Scotia (since 1 April 2025) and 15% in New Brunswick, Newfoundland and Labrador and PEI."
+      },
+      {
+        "question": "Do I charge GST if I'm a small supplier?",
+        "answer": "Not if you're under $30,000 a quarter and over four quarters and choose not to register. You must charge it on the sale that takes you over."
+      },
+      {
+        "question": "How do I show GST and PST on one invoice?",
+        "answer": "In Invoicor, set the invoice's tax rate to 0% and add GST and PST (or QST) as two lines, each on the pre-tax price, so neither tax is charged on the other. Ask your accountant if your filings need a different layout."
+      },
+      {
+        "question": "Should I show the federal and provincial parts of HST?",
+        "answer": "No. The CRA says to show the total HST rate."
+      }
+    ],
+    "sources": [
+      {
+        "title": "CRA: GST/HST rates calculator by province",
+        "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate/calculator.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "CRA: charge and collect the tax, which rate",
+        "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "CRA: input tax credit information requirements ($100 / $500)",
+        "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/calculate-prepare-report/input-tax-credit.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "CRA RC4022: general information for GST/HST registrants",
+        "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4022/general-information-gst-hst-registrants.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "CRA GST/HST News No. 118 (threshold change 2021)",
+        "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/news118/news118-excise-gst-hst-news-no-118.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "CRA: confirming a GST/HST account number",
+        "url": "https://www.canada.ca/en/revenue-agency/services/e-services/digital-services-businesses/confirming-a-gst-hst-account-number.html",
+        "checked": "2026-11-29"
+      }
+    ],
+    "links": [
+      {
+        "title": "VAT and GST calculator",
+        "href": "/tools/vat-calculator"
+      },
+      {
+        "title": "Invoice without tax",
+        "href": "/templates/no-vat-invoice"
+      },
+      {
+        "title": "Freelance invoice template",
+        "href": "/templates/freelance-invoice"
+      },
+      {
+        "title": "How to write an invoice",
+        "href": "/guides/how-to-write-an-invoice"
+      }
+    ]
+  },
+  {
+    "slug": "invoice-generator-south-africa",
+    "kind": "country",
+    "country": "South Africa",
+    "title": "VAT Invoice Requirements in South Africa (SARS) | Invoicor",
+    "meta_description": "What a South African tax invoice must show under SARS rules: full and abridged invoices, the R5,000 limit, 15% VAT and the 21-day deadline.",
+    "h1": "VAT invoice requirements in South Africa",
+    "subtitle": "What SARS expects on a tax invoice, when an abridged invoice is enough, and the registration thresholds after the 2026 budget.",
+    "answer": "A VAT vendor must issue a tax invoice within 21 days of the supply. Above R5,000 it must be a full tax invoice with both parties' names, addresses and VAT numbers, a serial number, the date, a description, quantities, the price and the VAT. At R5,000 or less an abridged tax invoice is enough, and under R50 none is needed.",
+    "preset": {
+      "currency": "ZAR",
+      "tax_rate": 15,
+      "label": "VAT rate: 15%"
+    },
+    "checklist": [
+      {
+        "title": "The words “Tax invoice”, “VAT invoice” or “Invoice”",
+        "text": "SARS accepts any of the three."
+      },
+      {
+        "title": "Your name, address and VAT registration number",
+        "text": "Required on every VAT invoice."
+      },
+      {
+        "title": "A serial number and the date of issue",
+        "text": "Required on every VAT invoice."
+      },
+      {
+        "title": "A full and proper description of the goods or services",
+        "text": "Required on every VAT invoice."
+      },
+      {
+        "title": "The price and the VAT",
+        "text": "Shown by one of the methods SARS allows (for example VAT as a separate amount)."
+      },
+      {
+        "title": "Full invoice: the recipient's name, address and VAT number",
+        "text": "Their VAT number where the recipient is a vendor."
+      },
+      {
+        "title": "Full invoice: the quantity or volume",
+        "text": "Required on every VAT invoice."
+      }
+    ],
+    "sections": [
+      {
+        "id": "full-or-abridged",
+        "heading": "Full or abridged tax invoice",
+        "paragraphs": [
+          "For supplies over R5,000 you must issue a full tax invoice. For R5,000 or less an abridged tax invoice is allowed, which doesn't need the recipient's details or the quantity (SARS's own pages differ on whether exactly R5,000 counts as full or abridged, so treat R5,000 as the edge and use a full invoice when in doubt). Below R50 no tax invoice is needed; a till slip showing the VAT supports the claim."
+        ],
+        "table": [
+          [
+            "Supply",
+            "Document",
+            "Recipient details and quantity"
+          ],
+          [
+            "Under R50",
+            "No tax invoice needed",
+            "No"
+          ],
+          [
+            "Up to R5,000",
+            "Abridged tax invoice",
+            "Not required"
+          ],
+          [
+            "Over R5,000",
+            "Full tax invoice",
+            "Required"
+          ]
+        ]
+      },
+      {
+        "id": "rate-and-registration",
+        "heading": "VAT rate and registration",
+        "paragraphs": [
+          "VAT is 15%: the increases to 15.5% and 16% proposed in the 2025 budget were reversed. From 1 April 2026, SARS applies a compulsory registration threshold of R2.3 million in any 12 months and a voluntary threshold of R120,000, up from R1 million and R50,000. When we checked, the law change was still pending, but SARS was already processing registrations on the new thresholds.",
+          "If you're not a VAT vendor, don't charge VAT or issue a tax invoice: set the tax rate to 0%. Keep records for five years."
+        ]
+      },
+      {
+        "id": "deadline",
+        "heading": "Deadlines and the app",
+        "paragraphs": [
+          "Issue the tax invoice within 21 days of making the supply. Invoicor's PDF is headed “Invoice”, which SARS accepts; add your VAT number in your business details and, for full tax invoices, the customer's VAT number in theirs. Invoicor applies one tax rate per invoice, so put zero-rated items on a separate invoice."
+        ]
+      }
+    ],
+    "sample": {
+      "title": "Sample full tax invoice",
+      "intro": "A VAT vendor invoicing another vendor for more than R5,000.",
+      "body": "INVOICE INV-0129 · 29 November 2026\nFrom: Karoo Web Studio, 12 Long Street, Cape Town · VAT 4123456789\nTo: Table Bay Traders (Pty) Ltd, 8 Dock Road, Cape Town · VAT 4987654321\n\nE-commerce website build   1 × R8,000.00\nTraining session (2 hours)  1 × R1,500.00\n\nSubtotal R9,500.00 · VAT 15% R1,425.00 · Total R10,925.00"
+    },
+    "faqs": [
+      {
+        "question": "What must a South African tax invoice show?",
+        "answer": "The words “Tax invoice”, “VAT invoice” or “Invoice”, your name, address and VAT number, a serial number and date, a description and the price and VAT. Above R5,000 also the recipient's name, address and VAT number and the quantity."
+      },
+      {
+        "question": "When can I issue an abridged tax invoice?",
+        "answer": "For supplies of R5,000 or less. Use a full invoice when you're near the limit, since SARS's pages word the edge differently."
+      },
+      {
+        "question": "What's the VAT rate in South Africa?",
+        "answer": "15%. The proposed increases to 15.5% and 16% were reversed in 2025."
+      },
+      {
+        "question": "What's the VAT registration threshold?",
+        "answer": "SARS applies R2.3 million (compulsory) and R120,000 (voluntary) from 1 April 2026, with the law change still pending when we checked."
+      },
+      {
+        "question": "How soon must I issue a tax invoice?",
+        "answer": "Within 21 days of making the supply."
+      }
+    ],
+    "sources": [
+      {
+        "title": "SARS: tax invoices",
+        "url": "https://www.sars.gov.za/businesses-and-employers/tax-invoices/",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "SARS: VAT 404 Guide for Vendors (chapter 13)",
+        "url": "https://www.sars.gov.za/wp-content/uploads/Ops/Guides/Legal-Pub-Guide-VAT404-VAT-404-Guide-for-Vendors.pdf",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "SARS: value-added tax (15%, rate increase reversed)",
+        "url": "https://www.sars.gov.za/types-of-tax/value-added-tax/",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "SARS: register for VAT (thresholds from 1 April 2026)",
+        "url": "https://www.sars.gov.za/types-of-tax/value-added-tax/register-for-vat/",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "SARS: Budget 2026 frequently asked questions",
+        "url": "https://www.sars.gov.za/about/sars-tax-and-customs-system/budget/budget-2026-frequently-asked-questions/",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "SARS: obligations of a VAT vendor (5 years)",
+        "url": "https://www.sars.gov.za/types-of-tax/value-added-tax/obligations-of-a-vat-vendor/",
+        "checked": "2026-11-29"
+      }
+    ],
+    "links": [
+      {
+        "title": "VAT calculator",
+        "href": "/tools/vat-calculator"
+      },
+      {
+        "title": "Invoice without VAT",
+        "href": "/templates/no-vat-invoice"
+      },
+      {
+        "title": "Web development invoice template",
+        "href": "/templates/web-development"
+      },
+      {
+        "title": "How to write an invoice",
+        "href": "/guides/how-to-write-an-invoice"
+      }
+    ]
+  },
+  {
+    "slug": "reverse-charge-invoice",
+    "kind": "topic",
+    "country": "European Union",
+    "title": "EU Reverse Charge Invoice: Rules and Example | Invoicor",
+    "meta_description": "How to invoice an EU business in another member state under the reverse charge: both VAT numbers, no VAT, the “Reverse charge” mention and VIES checks.",
+    "h1": "EU reverse charge invoices",
+    "subtitle": "When you don't charge VAT to a business customer in another EU country, what the invoice must say, and how to check their VAT number.",
+    "answer": "When you sell services or goods to a VAT-registered business in another EU country, you usually don't charge VAT: your customer accounts for it in their country under the reverse charge. The invoice must show your VAT number and the customer's, no VAT, and the mention “Reverse charge”. Check the customer's number in VIES first.",
+    "preset": {
+      "currency": "EUR",
+      "tax_rate": 0,
+      "label": "No VAT charged: 0%, with “Reverse charge” in the notes"
+    },
+    "checklist": [
+      {
+        "title": "Your VAT identification number",
+        "text": "VAT Directive art. 226(3)."
+      },
+      {
+        "title": "Your customer's VAT identification number",
+        "text": "The number under which they receive the supply, art. 226(4)."
+      },
+      {
+        "title": "The mention “Reverse charge”",
+        "text": "Where the customer is liable for the VAT, art. 226(11a)."
+      },
+      {
+        "title": "No VAT amount",
+        "text": "Set the tax rate to 0%; the customer accounts for VAT in their country."
+      },
+      {
+        "title": "For goods: a reference to the exemption",
+        "text": "For example “Intra-Community supply of goods, exempt under art. 138 VAT Directive”, art. 226(11)."
+      },
+      {
+        "title": "Everything a normal invoice shows",
+        "text": "Number, date, both names and addresses, description, quantities, prices and the total."
+      }
+    ],
+    "sections": [
+      {
+        "id": "when",
+        "heading": "When the reverse charge applies",
+        "paragraphs": [
+          "For services to a business, the place of supply is generally where the customer is established (art. 44), and the customer pays the VAT if you're not established in their country (art. 196). For goods sent to a business in another EU country, you don't charge VAT if the customer has a valid EU VAT number and gave it to you (art. 138). If the customer has no valid VAT number, you usually charge your own country's VAT.",
+          "The reverse charge is for business-to-business sales. Selling to private consumers in another EU country follows different rules (often the One Stop Shop)."
+        ]
+      },
+      {
+        "id": "vies",
+        "heading": "Check the VAT number in VIES",
+        "paragraphs": [
+          "Before you invoice without VAT, check your customer's VAT number in the EU's VIES tool. An invalid result means the number isn't registered for cross-border trade: it may not exist, may not be activated for intra-EU transactions, or registration may be unfinished. Keep a record of your check in case of a tax inspection."
+        ]
+      },
+      {
+        "id": "deadlines-and-reporting",
+        "heading": "Deadlines and reporting",
+        "paragraphs": [
+          "For intra-EU goods and reverse-charge services, the invoice must be issued no later than the 15th day of the month after the supply (art. 222). You must also report these sales in a recapitulative statement (the EC Sales List) to your tax office, generally monthly (arts. 262–263); for goods, the VAT exemption can be lost if you don't file it correctly.",
+          "Under the VAT in the Digital Age package (Directive (EU) 2025/516, adopted March 2025), e-invoicing and digital reporting become the default for cross-border business sales from 1 July 2030, with a 10-day invoice deadline and the recapitulative statement replaced by digital reporting. Until then, a PDF invoice with the details above is the normal way."
+        ]
+      },
+      {
+        "id": "in-the-app",
+        "heading": "In Invoicor and the free generator",
+        "paragraphs": [
+          "Add your VAT number to your business details and the customer's VAT number to theirs, set the tax rate to 0% and write “Reverse charge” (and, for goods, the exemption reference) in the notes. The PDF prints the tax line at 0%. The button on this page opens the generator with 0% already set."
+        ]
+      }
+    ],
+    "sample": {
+      "title": "Sample reverse-charge invoice",
+      "intro": "A Dutch freelance developer invoicing a German company for services.",
+      "body": "INVOICE INV-2026-031 · 29 November 2026\nFrom: Jansen Development, Keizersgracht 10, Amsterdam · VAT NL123456789B01\nTo: Nordlicht GmbH, Hauptstraße 5, Berlin · VAT DE123456789\n\nApp development, November (40 hours)   40 × €85.00 = €3,400.00\n\nSubtotal €3,400.00 · VAT 0% €0.00 · Total €3,400.00\n\nReverse charge: VAT to be accounted for by the customer (art. 196 VAT Directive)."
+    },
+    "faqs": [
+      {
+        "question": "When do I charge no VAT to an EU customer?",
+        "answer": "When the customer is a VAT-registered business in another EU country and gives you a valid VAT number: for services generally, and for goods sent to them."
+      },
+      {
+        "question": "What must a reverse charge invoice say?",
+        "answer": "Both VAT numbers, no VAT charged and the mention “Reverse charge”. For goods, a reference to the intra-Community exemption."
+      },
+      {
+        "question": "How do I check a customer's VAT number?",
+        "answer": "In the EU's VIES tool. Keep a record of the result."
+      },
+      {
+        "question": "What if the customer has no VAT number?",
+        "answer": "You usually charge your own country's VAT, as for a domestic sale."
+      },
+      {
+        "question": "Does the reverse charge apply to UK customers?",
+        "answer": "The UK left the EU VAT system; invoices to UK businesses follow different rules. Check your own tax office's guidance for exports of services."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Your Europe: cross-border VAT",
+        "url": "https://europa.eu/youreurope/business/finance-and-tax/vat/cross-border-vat/index_en.htm",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Your Europe: check a VAT number (VIES)",
+        "url": "https://europa.eu/youreurope/business/finance-and-tax/vat/check-vat-number-vies/index_en.htm",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "VIES VAT number validation",
+        "url": "https://ec.europa.eu/taxation_customs/vies/",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "VAT Directive 2006/112/EC, consolidated text (arts. 44, 138, 196, 222, 226, 262)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02006L0112-20250414",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Directive (EU) 2025/516 (VAT in the Digital Age)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202500516",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "European Commission: VAT in the Digital Age, 2026 work programme",
+        "url": "https://taxation-customs.ec.europa.eu/news/vat-digital-age-2026-work-programme-available-2026-05-22_en",
+        "checked": "2026-11-29"
+      }
+    ],
+    "links": [
+      {
+        "title": "Irish VAT invoices",
+        "href": "/invoice-generator-ireland"
+      },
+      {
+        "title": "Freelance invoice template",
+        "href": "/templates/freelance-invoice"
+      },
+      {
+        "title": "Invoice without VAT",
+        "href": "/templates/no-vat-invoice"
+      },
+      {
+        "title": "How to invoice as a freelancer",
+        "href": "/guides/how-to-invoice-as-a-freelancer"
+      }
+    ]
+  }
+]

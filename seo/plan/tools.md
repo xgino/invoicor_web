@@ -274,7 +274,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Group:** TL46–TL54 · **Score:** not scored · **Intent:** tool · **Languages:** en-only
 - **Write about:** Needs code. Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Add and remove VAT at 20%, 5% and 0%, the VAT on a VAT-inclusive price (÷ 6 for 20%), a note on the flat rate scheme (link its calculator). Source: GOV.UK.
 - **Don't write about:** What /invoice-generator-uk already explains (link it); rates without a source and date.
-- **Already covered (link, don't repeat):** /tools/vat-calculator (“vat calculator”)
+- **Already covered (link, don't repeat):** /tools/vat-calculator (“vat calculator”) · /invoice-generator-uk (“uk vat invoice requirements”)
 - **Notes:** links: /invoice-generator-uk, the tools hub
 
 #### TL47 · /tools/ireland-vat-calculator
@@ -283,7 +283,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Group:** TL46–TL54 · **Score:** not scored · **Intent:** tool · **Languages:** en-only
 - **Write about:** Needs code. Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. 23%, 13.5%, 9%, 4.8% and 0%, add and remove; which goods and services sit at which rate (examples, link Revenue).
 - **Don't write about:** What /invoice-generator-ireland already explains (link it); rates without a source and date.
-- **Already covered (link, don't repeat):** /tools/vat-calculator (“vat calculator”)
+- **Already covered (link, don't repeat):** /invoice-generator-ireland (“vat invoice ireland”) · /tools/vat-calculator (“vat calculator”)
 - **Notes:** links: /invoice-generator-ireland, the tools hub
 
 #### TL48 · /tools/south-africa-vat-calculator
@@ -292,6 +292,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Group:** TL46–TL54 · **Score:** not scored · **Intent:** tool · **Languages:** en-only
 - **Write about:** Needs code. Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. 15% add and remove, the VAT fraction (15/115), zero-rated and exempt examples. Source: SARS.
 - **Don't write about:** What /invoice-generator-south-africa already explains (link it); rates without a source and date.
+- **Already covered (link, don't repeat):** /invoice-generator-south-africa (“vat invoice south africa”)
 - **Notes:** links: /invoice-generator-south-africa, the tools hub
 
 #### TL49 · /tools/uae-vat-calculator
@@ -317,6 +318,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Group:** TL46–TL54 · **Score:** not scored · **Intent:** tool · **Languages:** en-only
 - **Write about:** Needs code. Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. 15% add and remove (× 3/23 for the GST in a price), zero-rated exports. Source: Inland Revenue.
 - **Don't write about:** What /invoice-generator-new-zealand already explains (link it); rates without a source and date.
+- **Already covered (link, don't repeat):** /invoice-generator-new-zealand (“gst invoice nz”)
 - **Notes:** links: /invoice-generator-new-zealand, the tools hub
 
 #### TL52 · /tools/singapore-gst-calculator
@@ -341,6 +343,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Group:** TL46–TL54 · **Score:** not scored · **Intent:** tool · **Languages:** en-only
 - **Write about:** Needs code. Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. By province: GST 5%, HST provinces (13%, 15%: check), PST/QST where they apply, add and remove. Source: CRA and the provinces.
 - **Don't write about:** What /invoice-generator-canada already explains (link it); rates without a source and date.
+- **Already covered (link, don't repeat):** /invoice-generator-canada (“gst hst invoice canada”)
 - **Notes:** links: /invoice-generator-canada, the tools hub
 
 ### TL55–TL62: Tax tools for the self-employed (8)
@@ -392,6 +395,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Group:** TL55–TL62 · **Score:** not scored · **Intent:** tool · **Languages:** yes
 - **Write about:** Needs code. Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. A few questions (both businesses VAT-registered? in different EU countries? goods or services? B2B?) → whether the reverse charge applies and the wording to put on the invoice. Source: EU VAT Directive and the national tax offices.
 - **Don't write about:** What /reverse-charge-invoice already explains (link it); rates without a source and date.
+- **Already covered (link, don't repeat):** /reverse-charge-invoice (“eu reverse charge invoice”)
 - **Notes:** links: /reverse-charge-invoice, the tools hub
 
 #### TL62 · /tools/invoice-requirements-checker

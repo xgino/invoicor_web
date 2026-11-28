@@ -7,13 +7,13 @@
 > Is a key taken? `npm run pages -- --check "plumbing deposit invoice"` (`--lang de` for German).
 > The site test fails when this file or the CSV is behind the site.
 
-**442 live pages** · last change 2026-11-28 · 771 more planned in [PLAN.md](PLAN.md)
+**450 live pages** · last change 2026-11-28 · 763 more planned in [PLAN.md](PLAN.md)
 
 ## Counts
 
 | Section | Live | Page types |
 |---|---|---|
-| other English pages | 17 | generator 9, legal 2, trust 2, home 1, support 1, program 1, android 1 |
+| other English pages | 25 | generator 9, country 7, legal 2, trust 2, home 1, support 1, program 1, android 1, hub 1 |
 | /compare | 37 | compare 36, hub 1 |
 | /guides | 11 | guide 10, hub 1 |
 | /industries | 48 | industry 47, hub 1 |
@@ -44,17 +44,18 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | industry | yes, en-only | 47 | 0–10 | 450 |
 | compare | en-only | 36 | 0 |  |
 | tool | yes | 4 | 4 |  |
+| country | en-only, yes | 7 | 0 | 10 |
 | generator | yes | 9 | 1 | 80 |
 | guide | yes, en-only | 10 | 0 | 90 |
 | home | yes | 1 | 1 |  |
-| hub | yes, en-only | 4 | 0–2 | 22 |
+| hub | yes, en-only | 5 | 0–2 | 22 |
 | support | yes | 1 | 1 |  |
 | program | yes | 1 | 0 | 10 |
 | legal | yes | 2 | 0 | 20 |
 | android | yes | 1 | 1 |  |
 | trust | yes | 2 | 2 |  |
 
-**1387 language versions still to write** for live pages.
+**1397 language versions still to write** for live pages.
 
 ### invoicor.com: page type × language
 
@@ -66,10 +67,11 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | industry | 47 | · | 10 | · | · | · | · | · | · | · | · |
 | compare | 36 | · | · | · | · | · | · | · | · | · | · |
 | tool | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
+| country | 7 | · | · | · | · | · | · | · | · | · | · |
 | generator | 9 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 | guide | 10 | · | · | · | · | · | · | · | · | · | · |
 | home | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
-| hub | 4 | 1 | 2 | 1 | 1 | · | · | · | 1 | 1 | 1 |
+| hub | 5 | 1 | 2 | 1 | 1 | · | · | · | 1 | 1 | 1 |
 | support | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 | program | 1 | · | · | · | · | · | · | · | · | · | · |
 | legal | 2 | · | · | · | · | · | · | · | · | · | · |
@@ -80,7 +82,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 
 | Date | Pages | What |
 |---|---|---|
-| 2026-11-28 | 187 | compare 16, template 15, guide 10, generator 8, industry 4, hub 1, translations 133 (10 languages: template (invoice type) 53, template (trade) 50, trust 20, industry 10) |
+| 2026-11-28 | 195 | compare 16, template 15, guide 10, generator 8, country 7, industry 4, hub 2, translations 133 (10 languages: template (invoice type) 53, template (trade) 50, trust 20, industry 10) |
 | 2026-11-27 | 48 | template (invoice type) 16, trust 2, translations 30 (7 languages: template (invoice type) 12, template 10, hub 8) |
 | 2026-11-26 | 53 | template 30, industry 23 |
 | 2026-11-18 | 124 | template 10, industry 10, compare 10, tool 4, hub 3, legal 2, generator 1, home 1, support 1, program 1, android 1, translations 80 (10 languages: tool 40, generator 10, home 10, support 10, android 10) |
@@ -99,7 +101,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 
 ## All pages
 
-### other English pages (17)
+### other English pages (25)
 
 | URL | Key | Type | Languages | Made |
 |---|---|---|---|---|
@@ -108,6 +110,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /affiliate | invoicor affiliate program | program | yes | 2026-11-18 |
 | /android | invoicor for android: coming soon | android | yes | 2026-11-18 |
 | /contact | contact invoicor | trust | yes | 2026-11-27 |
+| /countries | invoice requirements by country | hub | en-only | 2026-11-28 |
 | /free-credit-note-generator | credit note generator | generator | yes | 2026-11-28 |
 | /free-delivery-note-generator | delivery note generator | generator | yes | 2026-11-28 |
 | /free-estimate-generator | free estimate generator | generator | yes | 2026-11-28 |
@@ -118,7 +121,14 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /free-statement-of-account-generator | statement of account generator | generator | yes | 2026-11-28 |
 | /free-work-order-generator | work order generator | generator | yes | 2026-11-28 |
 | /help | invoicor help | support | yes | 2026-11-18 |
+| /invoice-generator-australia | tax invoice australia | country | en-only | 2026-11-28 |
+| /invoice-generator-canada | gst hst invoice canada | country | en-only | 2026-11-28 |
+| /invoice-generator-ireland | vat invoice ireland | country | en-only | 2026-11-28 |
+| /invoice-generator-new-zealand | gst invoice nz | country | en-only | 2026-11-28 |
+| /invoice-generator-south-africa | vat invoice south africa | country | en-only | 2026-11-28 |
+| /invoice-generator-uk | uk vat invoice requirements | country | en-only | 2026-11-28 |
 | /privacy | invoicor privacy policy | legal | yes | 2026-11-18 |
+| /reverse-charge-invoice | eu reverse charge invoice | country | yes | 2026-11-28 |
 | /terms | invoicor terms of service | legal | yes | 2026-11-18 |
 
 ### /compare (37)

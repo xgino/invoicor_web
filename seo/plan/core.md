@@ -3,19 +3,19 @@
 > **Generated, don't edit by hand.** Rules: [RULES.md](../RULES.md); pages and briefs:
 > `seo/pages/`; then `npm run pages`. Back to the [plan](../PLAN.md).
 
-**12 done · 8 planned**
+**13 done · 7 planned**
 
 ## Direction
 
 URL, key, sections, what these pages can and can't do, links and languages: [RULES.md § P · Core pages, hubs, trust and legal](../RULES.md#p--core-pages-hubs-trust-and-legal).
 
-## Done (12): don't build these again
+## Done (13): don't build these again
 
-**P1** `/` invoice app iphone · **P2** `/templates` invoice templates · **P3** `/industries` invoicing software by industry · **P4** `/compare` invoice app alternatives · **P5** `/help` invoicor help · **P6** `/affiliate` invoicor affiliate program · **P7** `/terms` invoicor terms of service · **P8** `/privacy` invoicor privacy policy · **P9** `/android` invoicor for android: coming soon · **P10** `/about` about invoicor · **P11** `/contact` contact invoicor · **P20** `/guides` invoicing guides
+**P1** `/` invoice app iphone · **P2** `/templates` invoice templates · **P3** `/industries` invoicing software by industry · **P4** `/compare` invoice app alternatives · **P5** `/help` invoicor help · **P6** `/affiliate` invoicor affiliate program · **P7** `/terms` invoicor terms of service · **P8** `/privacy` invoicor privacy policy · **P9** `/android` invoicor for android: coming soon · **P10** `/about` about invoicor · **P11** `/contact` contact invoicor · **P14** `/countries` invoice requirements by country · **P20** `/guides` invoicing guides
 
-## Planned (8)
+## Planned (7)
 
-### P12–P15: Features, security, the countries hub and the German Impressum (4)
+### P12–P15: Features, security, the countries hub and the German Impressum (3)
 
 #### P12 · /features
 
@@ -30,13 +30,6 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Group:** P12–P15 · **Score:** not scored · **Intent:** trust · **Languages:** yes
 - **Write about:** Needs page code. Where the data lives (servers in Germany: BRAND.md), that Invoicor never handles payments (you paste your own payment link), how to export or delete your data and account (check the app and the privacy policy), who can see it. Only what's true today; no certificates or audits unless we have them.
 - **Don't write about:** The privacy policy text (/privacy: link it, don't repeat it).
-
-#### P14 · /countries
-
-- **Key:** invoice requirements by country · also: invoice rules by country
-- **Group:** P12–P15 · **Score:** not scored · **Intent:** hub · **Languages:** en-only
-- **Write about:** Needs task S3 (the country page type) and the first country pages. The hub of the country pages (CT): grouped by region, each with the currency and the one rule that matters most, plus the reverse-charge and cross-border pages. Links to each language's local country page where one exists.
-- **Don't write about:** The rules themselves (each country page owns its own).
 
 #### P15 · /de/impressum
 

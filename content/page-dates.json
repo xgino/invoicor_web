@@ -167,6 +167,10 @@
     "updated": "2026-11-28",
     "hash": "0303e3184d714992"
   },
+  "/countries": {
+    "updated": "2026-11-29",
+    "hash": "cddeb50652dded7f"
+  },
   "/da": {
     "updated": "2026-11-18",
     "hash": "d011b05c4963e3df"
@@ -991,6 +995,30 @@
     "updated": "2026-11-28",
     "hash": "cf15d0a4ba723f05"
   },
+  "/invoice-generator-australia": {
+    "updated": "2026-11-29",
+    "hash": "330960233d95442c"
+  },
+  "/invoice-generator-canada": {
+    "updated": "2026-11-29",
+    "hash": "b21236f4ecc800f3"
+  },
+  "/invoice-generator-ireland": {
+    "updated": "2026-11-29",
+    "hash": "8016417a2ac5f464"
+  },
+  "/invoice-generator-new-zealand": {
+    "updated": "2026-11-29",
+    "hash": "c78e8e58e2ff5ad5"
+  },
+  "/invoice-generator-south-africa": {
+    "updated": "2026-11-29",
+    "hash": "5ee6efc7720cf70b"
+  },
+  "/invoice-generator-uk": {
+    "updated": "2026-11-29",
+    "hash": "58cf577295acee84"
+  },
   "/it": {
     "updated": "2026-11-18",
     "hash": "ac509de1dd60529a"
@@ -1334,6 +1362,10 @@
   "/pt/sobre-nos": {
     "updated": "2026-11-28",
     "hash": "9eae2f0a95671120"
+  },
+  "/reverse-charge-invoice": {
+    "updated": "2026-11-29",
+    "hash": "5587ce38d0276c13"
   },
   "/sv": {
     "updated": "2026-11-18",

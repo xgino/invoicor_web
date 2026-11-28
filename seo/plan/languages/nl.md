@@ -4710,7 +4710,7 @@
 ### CT7-nl · /reverse-charge-invoice → Dutch
 
 - [ ] **Live in nl**
-- **English page:** [eu reverse charge invoice](../country.md#ct7--reverse-charge-invoice) (planned: write the English page first)
+- **English page:** [eu reverse charge invoice](https://invoicor.com/reverse-charge-invoice) (live: use it as the source)
 - **Search words:** the Dutch term for "eu reverse charge invoice"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S3): write it in content/countries.json (countrySchema in lib/content-countries.ts, a dated source for every rule) and add its route file (tests/unit/countries.test.ts says what goes in it; the first one also adds the /countries hub): EU business-to-business invoices across borders: when the reverse charge applies (services and goods between VAT-registered businesses in different EU countries), both VAT numbers, no VAT charged, the reverse-charge note (VAT Directive art. 196), checking the client's VAT number in VIES. A generator preset with 0% and the note filled in. Sources: the EU's Your Europe pages, dated.
 - **Don't:** Country VAT rates (owned by /tools/vat-calculator); the Irish rules (/invoice-generator-ireland).

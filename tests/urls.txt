@@ -10,6 +10,14 @@
 /free-delivery-note-generator
 /free-statement-of-account-generator
 /free-work-order-generator
+/countries
+/invoice-generator-uk
+/invoice-generator-ireland
+/invoice-generator-australia
+/invoice-generator-new-zealand
+/invoice-generator-canada
+/invoice-generator-south-africa
+/reverse-charge-invoice
 /templates
 /templates/photography
 /templates/plumbing

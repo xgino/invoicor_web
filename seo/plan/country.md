@@ -3,75 +3,17 @@
 > **Generated, don't edit by hand.** Rules: [RULES.md](../RULES.md); pages and briefs:
 > `seo/pages/`; then `npm run pages`. Back to the [plan](../PLAN.md).
 
-**0 done · 39 planned**
+**7 done · 32 planned**
 
 ## Direction
 
 URL, key, sections, what these pages can and can't do, links and languages: [RULES.md § CT · Country pages (English)](../RULES.md#ct--country-pages-english).
 
-## Done (0): don't build these again
+## Done (7): don't build these again
 
-_None yet._
+**CT1** `/invoice-generator-uk` uk vat invoice requirements · **CT2** `/invoice-generator-ireland` vat invoice ireland · **CT3** `/invoice-generator-australia` tax invoice australia · **CT4** `/invoice-generator-new-zealand` gst invoice nz · **CT5** `/invoice-generator-canada` gst hst invoice canada · **CT6** `/invoice-generator-south-africa` vat invoice south africa · **CT7** `/reverse-charge-invoice` eu reverse charge invoice
 
-## Planned (39)
-
-### CT1–CT7: Country pages I (English-speaking countries + EU reverse charge) (7)
-
-#### CT1 · /invoice-generator-uk
-
-- **Key:** uk vat invoice requirements · also: invoice generator uk; vat invoice template uk
-- **Group:** CT1–CT7 · **Score:** not scored · **Intent:** country rules + generator preset · **Languages:** en-only
-- **Write about:** Page type ready (task S3): write it in content/countries.json (countrySchema in lib/content-countries.ts, a dated source for every rule) and add its route file (tests/unit/countries.test.ts says what goes in it; the first one also adds the /countries hub): the free generator preset for the UK (GBP, the VAT rates) plus the UK rules. What a VAT invoice must show, full vs simplified invoices (under £250), the VAT number, rates 20/5/0%, the tax point, invoicing when you're not VAT-registered (no VAT shown). Every rule with its source on gov.uk and the date checked.
-- **Don't write about:** What every invoice includes in general (not this page's topic); how to use the generator (/free-invoice-generator).
-- **Notes:** GBP, 20/5/0% VAT, VAT number; replaces /guides/invoice-requirements-uk
-
-#### CT2 · /invoice-generator-ireland
-
-- **Key:** vat invoice ireland · also: invoice template ireland; irish vat invoice requirements
-- **Group:** CT1–CT7 · **Score:** not scored · **Intent:** country rules + generator preset · **Languages:** en-only
-- **Write about:** Page type ready (task S3): write it in content/countries.json (countrySchema in lib/content-countries.ts, a dated source for every rule) and add its route file (tests/unit/countries.test.ts says what goes in it; the first one also adds the /countries hub): the generator preset for Ireland (EUR, the VAT rates) plus what a VAT invoice must show per Revenue, the VAT number, rates (23/13.5/9/0%, check and date them), credit notes, not registered = no VAT. Sources: revenue.ie.
-- **Don't write about:** General invoice fields (not this page's topic); EU reverse charge (owned by /reverse-charge-invoice): one sentence and a link.
-- **Notes:** EUR, 23/13.5/9% VAT
-
-#### CT3 · /invoice-generator-australia
-
-- **Key:** tax invoice australia · also: abn invoice template; gst invoice australia
-- **Group:** CT1–CT7 · **Score:** not scored · **Intent:** country rules + generator preset · **Languages:** en-only
-- **Write about:** Page type ready (task S3): write it in content/countries.json (countrySchema in lib/content-countries.ts, a dated source for every rule) and add its route file (tests/unit/countries.test.ts says what goes in it; the first one also adds the /countries hub): the generator preset for Australia (AUD, 10% GST) plus the ATO tax invoice rules: the ABN, the words 'tax invoice', GST shown, the extra buyer details from A$1,000, not registered for GST = an 'invoice', not a tax invoice. Sources: ato.gov.au, dated.
-- **Don't write about:** General invoice fields (not this page's topic).
-- **Notes:** AUD, 10% GST, ABN
-
-#### CT4 · /invoice-generator-new-zealand
-
-- **Key:** gst invoice nz · also: tax invoice nz; nz invoice template
-- **Group:** CT1–CT7 · **Score:** not scored · **Intent:** country rules + generator preset · **Languages:** en-only
-- **Write about:** Page type ready (task S3): write it in content/countries.json (countrySchema in lib/content-countries.ts, a dated source for every rule) and add its route file (tests/unit/countries.test.ts says what goes in it; the first one also adds the /countries hub): the generator preset for New Zealand (NZD, 15% GST) plus the current IRD rules (since 2023 'taxable supply information' replaced the old tax invoice rules: check and explain), the GST number, thresholds. Sources: ird.govt.nz, dated.
-- **Don't write about:** General invoice fields (not this page's topic).
-- **Notes:** NZD, 15% GST, GST number
-
-#### CT5 · /invoice-generator-canada
-
-- **Key:** gst hst invoice canada · also: canada invoice template; invoice requirements canada
-- **Group:** CT1–CT7 · **Score:** not scored · **Intent:** country rules + generator preset · **Languages:** en-only
-- **Write about:** Page type ready (task S3): write it in content/countries.json (countrySchema in lib/content-countries.ts, a dated source for every rule) and add its route file (tests/unit/countries.test.ts says what goes in it; the first one also adds the /countries hub): the generator preset for Canada (CAD) plus the GST/HST rules: the registration number, rates by province (GST 5%, HST provinces, PST and QST separate), the small-supplier threshold, the information required by invoice amount. The app applies one tax rate per invoice: explain how to show GST + PST honestly. Sources: canada.ca, dated.
-- **Don't write about:** General invoice fields (not this page's topic); the VAT calculator (/tools/vat-calculator).
-- **Notes:** CAD, GST/HST/PST by province
-
-#### CT6 · /invoice-generator-south-africa
-
-- **Key:** vat invoice south africa · also: tax invoice south africa; sars invoice requirements
-- **Group:** CT1–CT7 · **Score:** not scored · **Intent:** country rules + generator preset · **Languages:** en-only
-- **Write about:** Page type ready (task S3): write it in content/countries.json (countrySchema in lib/content-countries.ts, a dated source for every rule) and add its route file (tests/unit/countries.test.ts says what goes in it; the first one also adds the /countries hub): the generator preset for South Africa (ZAR, 15% VAT) plus SARS tax invoice rules: full vs abridged tax invoices and their thresholds (check), the VAT number, the words 'tax invoice'. Sources: sars.gov.za, dated.
-- **Don't write about:** General invoice fields (not this page's topic).
-- **Notes:** ZAR, 15% VAT
-
-#### CT7 · /reverse-charge-invoice
-
-- **Key:** eu reverse charge invoice · also: vat reverse charge invoice; intra eu invoice
-- **Group:** CT1–CT7 · **Score:** not scored · **Intent:** country rules + generator preset · **Languages:** yes
-- **Write about:** Page type ready (task S3): write it in content/countries.json (countrySchema in lib/content-countries.ts, a dated source for every rule) and add its route file (tests/unit/countries.test.ts says what goes in it; the first one also adds the /countries hub): EU business-to-business invoices across borders: when the reverse charge applies (services and goods between VAT-registered businesses in different EU countries), both VAT numbers, no VAT charged, the reverse-charge note (VAT Directive art. 196), checking the client's VAT number in VIES. A generator preset with 0% and the note filled in. Sources: the EU's Your Europe pages, dated.
-- **Don't write about:** Country VAT rates (owned by /tools/vat-calculator); the Irish rules (/invoice-generator-ireland).
-- **Notes:** EU B2B: both VAT numbers + the reverse-charge note; chunk 43 called it /eu; localize yes (2026-11-26): every EU language searches for it (Reverse-Charge Rechnung, btw verlegd, autoliquidation, inversión del sujeto pasivo); language items in chunk 2
+## Planned (32)
 
 ### CT8–CT13: Country pages II (6)
 

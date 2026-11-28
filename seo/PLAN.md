@@ -8,7 +8,7 @@
 > exists today: [PAGES.md](PAGES.md). Data: [pages/](pages/) (`id`, `brief`,
 > `avoid`), groups and tasks: `scripts/pages-items.mjs`. After any change: `npm run pages`.
 
-**442 / 4,000 pages live** (11%) · planned: 660 English and local pages + 5,478 language versions · **6,580 when everything is built** (fewer after the demand gate parks the weak ones)
+**450 / 4,000 pages live** (11%) · planned: 652 English and local pages + 5,478 language versions · **6,580 when everything is built** (fewer after the demand gate parks the weak ones)
 
 ## How to run
 
@@ -40,15 +40,15 @@ Say which: "do D4" (one page and its language versions), "do D4-de" (one languag
 | [Industry pages ("invoice app for …")](#industry-pages-invoice-app-for--i) | I1–I239 | 20 | 47 | 102 | 10/1427 |
 | [Compare pages ("{competitor} alternative")](#compare-pages-competitor-alternative-c) | C1–C97 | 11 | 36 | 57 | none |
 | [Free tools](#free-tools-tl) | TL1–TL113 | 10 | 4 | 89 | 40/730 |
-| [Country pages (English)](#country-pages-english-ct) | CT1–CT39 | 6 | 0 | 39 | 0/10 |
+| [Country pages (English)](#country-pages-english-ct) | CT1–CT39 | 6 | 7 | 32 | 0/10 |
 | [Local pages (in the country's own language)](#local-pages-in-the-countrys-own-language-lo) | LO1–LO74 | 8 | 0 | 71 | none |
 | [Generators](#generators-g) | G1–G10 | 3 | 9 | 0 | 10/90 |
 | [Guides](#guides-gu) | GU1–GU10 | 1 | 10 | 0 | 0/90 |
-| [Core pages, hubs, trust and legal](#core-pages-hubs-trust-and-legal-p) | P1–P20 | 5 | 12 | 8 | 58/130 |
+| [Core pages, hubs, trust and legal](#core-pages-hubs-trust-and-legal-p) | P1–P20 | 5 | 13 | 7 | 58/130 |
 
 ## Best next (by score)
 
-The groups that can be built now (no task in the way), best first: the average `score` of their planned pages (blank counts as 3; how to score: [RULES.md §3](RULES.md#3-planning-new-items)), ties in the suggested order below. 205 of 660 planned pages are scored.
+The groups that can be built now (no task in the way), best first: the average `score` of their planned pages (blank counts as 3; how to score: [RULES.md §3](RULES.md#3-planning-new-items)), ties in the suggested order below. 205 of 652 planned pages are scored.
 
 | # | Group | Pages to build | Score | Scored |
 |---|---|---|---|---|
@@ -60,22 +60,22 @@ The groups that can be built now (no task in the way), best first: the average `
 | 6 | [T81–T100](#t81t100-makers-repair-transport-events) Makers, repair, transport, events | 20 | 3.0 | 3/20 |
 | 7 | [T61–T80](#t61t80-home-and-property-services) Home and property services | 20 | 3.0 | 0/20 |
 | 8 | [I153–I162](#i153i162-specialist-contractors) Specialist contractors | 4 | 3.0 | 2/4 |
-| 9 | [CT1–CT7](#ct1ct7-country-pages-i-english-speaking-countries--eu-reverse-charge) Country pages I (English-speaking countries + EU reverse charge) | 7 | 3.0 | 0/7 |
-| 10 | [LO13–LO32](#lo13lo32-local-rivals-in-their-own-language-hl9) Local rivals, in their own language (HL9) | 20 | 3.0 | 0/20 |
-| 11 | [LO1–LO12](#lo1lo12-invoice-rules-per-country-in-its-own-language) Invoice rules per country, in its own language | 12 | 3.0 | 0/12 |
-| 12 | [LO33–LO40](#lo33lo40-payment-reminders-and-the-fees-the-law-allows) Payment reminders and the fees the law allows | 8 | 3.0 | 0/8 |
-| 13 | [TL55–TL62](#tl55tl62-tax-tools-for-the-self-employed) Tax tools for the self-employed | 8 | 3.0 | 2/8 |
-| 14 | [TL46–TL54](#tl46tl54-vat-and-gst-calculators-per-country-english) VAT and GST calculators per country (English) | 9 | 3.0 | 0/9 |
-| 15 | [D21–D30](#d21d30-invoice-types-ii-special-cases-self-billing-revised-paid-po-) Invoice types II: special cases (self-billing, revised, paid, PO …) | 10 | 3.0 | 0/10 |
+| 9 | [LO13–LO32](#lo13lo32-local-rivals-in-their-own-language-hl9) Local rivals, in their own language (HL9) | 20 | 3.0 | 0/20 |
+| 10 | [LO1–LO12](#lo1lo12-invoice-rules-per-country-in-its-own-language) Invoice rules per country, in its own language | 12 | 3.0 | 0/12 |
+| 11 | [LO33–LO40](#lo33lo40-payment-reminders-and-the-fees-the-law-allows) Payment reminders and the fees the law allows | 8 | 3.0 | 0/8 |
+| 12 | [TL55–TL62](#tl55tl62-tax-tools-for-the-self-employed) Tax tools for the self-employed | 8 | 3.0 | 2/8 |
+| 13 | [TL46–TL54](#tl46tl54-vat-and-gst-calculators-per-country-english) VAT and GST calculators per country (English) | 9 | 3.0 | 0/9 |
+| 14 | [D21–D30](#d21d30-invoice-types-ii-special-cases-self-billing-revised-paid-po-) Invoice types II: special cases (self-billing, revised, paid, PO …) | 10 | 3.0 | 0/10 |
+| 15 | [CT8–CT13](#ct8ct13-country-pages-ii) Country pages II | 6 | 3.0 | 0/6 |
 
-And 49 more ready groups. Waiting for a task: **S4** (TL26–TL45, TL76–TL90, TL91–TL106, TL107–TL113) · **S5** (P16–P19).
+And 48 more ready groups. Waiting for a task: **S4** (TL26–TL45, TL76–TL90, TL91–TL106, TL107–TL113) · **S5** (P16–P19).
 
 ## Suggested order
 
 The groups and tasks in the order that pays off most (parents first, bigger searches first, code
 before the pages that need it). A group's language versions follow once its English pages are live.
 
-~~S1~~ → ~~D1–D20~~ → ~~P10–P11~~ → ~~T141–T156~~ → ~~I144–I152~~ → ~~C21–C40~~ → **TL5–TL15** → **TL63–TL75** → ~~S6~~ → ~~G2–G5~~ → **S5** → **P16–P19** → ~~S7~~ → ~~GU1–GU10~~ → ~~P20–P20~~ → **B1–B20** → **I138–I143** → **I134–I137** → **T51–T60** → **S2** → **T61–T80** → **I44–I53** → **I153–I162** → ~~S3~~ → **CT1–CT7** → **LO13–LO32** → **LO1–LO12** → **LO33–LO40** → **TL16–TL25** → **TL55–TL62** → **TL46–TL54** → **D21–D30** → **T81–T100** → **I54–I73** → **CT8–CT13** → **LO41–LO45** → **T101–T120** → **I74–I93** → **B21–B40** → **T121–T140** → **I94–I113** → **I114–I133** → **S4** → **TL26–TL45** → ~~S8~~ → ~~G6–G10~~ → **P12–P15** → **CT14–CT23** → **C41–C48** → **C49–C54** → **C88–C92** → **T157–T174** → **T175–T192** → **T193–T207** → **T208–T222** → **T223–T237** → **T238–T252** → **T253–T262** → **T263–T274** → **T275–T289** → **T290–T301** → **T302–T313** → **LO46–LO51** → **LO52–LO59** → **LO60–LO66** → **LO67–LO71** → **CT36–CT39** → **C60–C68** → **C69–C74** → **C75–C81** → **C93–C97** → **C55–C59** → **C82–C87** → **TL91–TL106** → **TL107–TL113** → **TL76–TL90** → **CT24–CT31** → **CT32–CT35** → **I163–I169** → **I170–I179** → **I180–I190** → **I191–I200** → **I201–I209** → **I210–I220** → **I221–I230** → **I231–I239**
+~~S1~~ → ~~D1–D20~~ → ~~P10–P11~~ → ~~T141–T156~~ → ~~I144–I152~~ → ~~C21–C40~~ → **TL5–TL15** → **TL63–TL75** → ~~S6~~ → ~~G2–G5~~ → **S5** → **P16–P19** → ~~S7~~ → ~~GU1–GU10~~ → ~~P20–P20~~ → **B1–B20** → **I138–I143** → **I134–I137** → **T51–T60** → **S2** → **T61–T80** → **I44–I53** → **I153–I162** → ~~S3~~ → ~~CT1–CT7~~ → **LO13–LO32** → **LO1–LO12** → **LO33–LO40** → **TL16–TL25** → **TL55–TL62** → **TL46–TL54** → **D21–D30** → **T81–T100** → **I54–I73** → **CT8–CT13** → **LO41–LO45** → **T101–T120** → **I74–I93** → **B21–B40** → **T121–T140** → **I94–I113** → **I114–I133** → **S4** → **TL26–TL45** → ~~S8~~ → ~~G6–G10~~ → **P12–P15** → **CT14–CT23** → **C41–C48** → **C49–C54** → **C88–C92** → **T157–T174** → **T175–T192** → **T193–T207** → **T208–T222** → **T223–T237** → **T238–T252** → **T253–T262** → **T263–T274** → **T275–T289** → **T290–T301** → **T302–T313** → **LO46–LO51** → **LO52–LO59** → **LO60–LO66** → **LO67–LO71** → **CT36–CT39** → **C60–C68** → **C69–C74** → **C75–C81** → **C93–C97** → **C55–C59** → **C82–C87** → **TL91–TL106** → **TL107–TL113** → **TL76–TL90** → **CT24–CT31** → **CT32–CT35** → **I163–I169** → **I170–I179** → **I180–I190** → **I191–I200** → **I201–I209** → **I210–I220** → **I221–I230** → **I231–I239**
 
 ## Tasks (S): code, no pages
 
@@ -1400,14 +1400,14 @@ Rules: [RULES.md § CT · Country pages (English)](RULES.md#ct--country-pages-en
 
 ### CT1–CT7: Country pages I (English-speaking countries + EU reverse charge)
 
-- [ ] **CT1–CT7** · 0/7 live · needs task S3 · [languages](#ct1ct7-in-every-language): 0/10
-  - [ ] **CT1** [/invoice-generator-uk](plan/country.md#ct1--invoice-generator-uk) uk vat invoice requirements
-  - [ ] **CT2** [/invoice-generator-ireland](plan/country.md#ct2--invoice-generator-ireland) vat invoice ireland
-  - [ ] **CT3** [/invoice-generator-australia](plan/country.md#ct3--invoice-generator-australia) tax invoice australia
-  - [ ] **CT4** [/invoice-generator-new-zealand](plan/country.md#ct4--invoice-generator-new-zealand) gst invoice nz
-  - [ ] **CT5** [/invoice-generator-canada](plan/country.md#ct5--invoice-generator-canada) gst hst invoice canada
-  - [ ] **CT6** [/invoice-generator-south-africa](plan/country.md#ct6--invoice-generator-south-africa) vat invoice south africa
-  - [ ] **CT7** [/reverse-charge-invoice](plan/country.md#ct7--reverse-charge-invoice) eu reverse charge invoice
+- [x] **CT1–CT7** · 7/7 live · needs task S3 · [languages](#ct1ct7-in-every-language): 0/10
+  - [x] **CT1** [/invoice-generator-uk](https://invoicor.com/invoice-generator-uk) uk vat invoice requirements
+  - [x] **CT3** [/invoice-generator-australia](https://invoicor.com/invoice-generator-australia) tax invoice australia
+  - [x] **CT5** [/invoice-generator-canada](https://invoicor.com/invoice-generator-canada) gst hst invoice canada
+  - [x] **CT7** [/reverse-charge-invoice](https://invoicor.com/reverse-charge-invoice) eu reverse charge invoice
+  - [x] **CT2** [/invoice-generator-ireland](https://invoicor.com/invoice-generator-ireland) vat invoice ireland
+  - [x] **CT4** [/invoice-generator-new-zealand](https://invoicor.com/invoice-generator-new-zealand) gst invoice nz
+  - [x] **CT6** [/invoice-generator-south-africa](https://invoicor.com/invoice-generator-south-africa) vat invoice south africa
 
 ### CT8–CT13: Country pages II
 
@@ -1637,10 +1637,10 @@ Rules: [RULES.md § P · Core pages, hubs, trust and legal](RULES.md#p--core-pag
 
 ### P12–P15: Features, security, the countries hub and the German Impressum
 
-- [ ] **P12–P15** · 0/4 live · [languages](#p12p15-in-every-language): 0/20
+- [ ] **P12–P15** · 1/4 live · [languages](#p12p15-in-every-language): 0/20
   - [ ] **P12** [/features](plan/core.md#p12--features) invoicor features
   - [ ] **P13** [/security](plan/core.md#p13--security) invoicor data security
-  - [ ] **P14** [/countries](plan/core.md#p14--countries) invoice requirements by country
+  - [x] **P14** [/countries](https://invoicor.com/countries) invoice requirements by country
   - [ ] **P15** [/de/impressum](plan/core.md#p15--deimpressum) impressum
 
 ### P16–P19: Invoice templates as files: Word, Excel, Google Docs, PDF
