@@ -4459,21 +4459,21 @@
 ### G2-sv · /free-receipt-generator → Swedish
 
 - [ ] **Live in sv**
-- **English page:** [free receipt generator](../generators.md#g2--free-receipt-generator) (planned: write the English page first)
+- **English page:** [free receipt generator](https://invoicor.com/free-receipt-generator) (live: use it as the source)
 - **Search words:** the Swedish term for "free receipt generator"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The generator's receipt mode exists (task S6, lib/generator/documents.ts): the page's tool opens /free-invoice-generator?doc=receipt (or embeds the generator in that mode). The page says plainly that the app itself makes invoices, not receipts.
 
 ### G3-sv · /free-estimate-generator → Swedish
 
 - [ ] **Live in sv**
-- **English page:** [free estimate generator](../generators.md#g3--free-estimate-generator) (planned: write the English page first)
+- **English page:** [free estimate generator](https://invoicor.com/free-estimate-generator) (live: use it as the source)
 - **Search words:** the Swedish term for "free estimate generator"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The generator's estimate mode exists (task S6, lib/generator/documents.ts): the page's tool opens /free-invoice-generator?doc=estimate (or embeds the generator in that mode). The page says plainly that the app has no estimates or quotes.
 
 ### G4-sv · /free-proforma-invoice-generator → Swedish
 
 - [ ] **Live in sv**
-- **English page:** [proforma invoice generator](../generators.md#g4--free-proforma-invoice-generator) (planned: write the English page first)
+- **English page:** [proforma invoice generator](https://invoicor.com/free-proforma-invoice-generator) (live: use it as the source)
 - **Search words:** the Swedish term for "proforma invoice generator"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Explain when a proforma is used (prepayment, customs, quotes for imports). The app itself makes invoices only.
 - **Don't:** What a proforma invoice is in depth: link /free-proforma-invoice-generator.
@@ -4481,7 +4481,7 @@
 ### G5-sv · /free-credit-note-generator → Swedish
 
 - [ ] **Live in sv**
-- **English page:** [credit note generator](../generators.md#g5--free-credit-note-generator) (planned: write the English page first)
+- **English page:** [credit note generator](https://invoicor.com/free-credit-note-generator) (live: use it as the source)
 - **Search words:** the Swedish term for "credit note generator"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The app has no credit notes: say so; in the app you cancel and duplicate.
 - **Don't:** What a credit note is in depth: link /free-credit-note-generator.

@@ -217,7 +217,7 @@ export const fr: GeneratorDict = {
       { title: "Reçu", text: "Après le paiement : la preuve que l'argent a bien été reçu." },
     ],
     typesNote:
-      "Ce générateur crée des factures. Une fois le paiement reçu, beaucoup d'entreprises renvoient la même facture avec la mention « Acquittée ».",
+      "À l’étape 2, sous « Document », choisissez facture, reçu, devis, facture proforma ou avoir : le titre, le numéro et les dates s’adaptent.",
 
     termsEyebrow: "Être payé",
     termsTitle: "Des conditions de paiement pour être payé à temps",

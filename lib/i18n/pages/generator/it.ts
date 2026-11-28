@@ -218,7 +218,7 @@ export const it: GeneratorDict = {
       { title: "Ricevuta", text: "Dopo il pagamento: la conferma che hai ricevuto i soldi." },
     ],
     typesNote:
-      "Questo generatore crea fatture in PDF. Se lo usi come proforma, scrivilo nelle note, ad esempio “Documento proforma, non valido ai fini fiscali”.",
+      "Al passo 2, in “Documento”, scegli fattura, ricevuta, preventivo, fattura proforma o nota di credito. In Italia la fattura con valore fiscale passa dallo SdI: questo PDF vale come proforma, preventivo o copia di cortesia.",
 
     termsEyebrow: "Farsi pagare",
     termsTitle: "Termini di pagamento per incassare in tempo",

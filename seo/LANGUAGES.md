@@ -7,7 +7,7 @@
 > `npm run pages:gaps -- de` (a language), `-- de D` (and a letter). Data: [pages/](pages/);
 > then `npm run pages`.
 
-**809 language versions missing** for 125 of 140 live pages · 809 can be written now, 0 wait for a task (the **Needs** column).
+**849 language versions missing** for 129 of 144 live pages · 849 can be written now, 0 wait for a task (the **Needs** column).
 
 Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet), **–** parked on purpose (no local demand; the reason is in its row).
 
@@ -19,7 +19,7 @@ Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet
 | [D · Invoice types (general documents)](#d-invoice-types-general-documents) | 14 | 5 | 12 | none |  | 3 |  |  | 1 | 1 | 7 |  |  |  |
 | [I · Industry pages ("invoice app for …")](#i-industry-pages-invoice-app-for-) | 46 | 0 | 427 | none | 13 | 46 | 46 | 46 | 46 | 46 | 46 | 46 | 46 | 46 |
 | [TL · Free tools](#tl-free-tools) | 4 | 4 | 0 | none |  |  |  |  |  |  |  |  |  |  |
-| [G · Generators](#g-generators) | 1 | 1 | 0 | none |  |  |  |  |  |  |  |  |  |  |
+| [G · Generators](#g-generators) | 5 | 1 | 40 | none | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
 | [P · Core pages, hubs, trust and legal](#p-core-pages-hubs-trust-and-legal) | 10 | 5 | 42 | none | 3 | 4 | 4 | 4 | 4 | 4 | 4 | 5 | 5 | 5 |
 
 ## T Trade templates
@@ -176,6 +176,10 @@ Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet
 | ID | Page | Needs | de | es | fr | nl | sv | da | nb | it | pt | pl |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | G1 | /free-invoice-generator | complete | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| G2 | /free-receipt-generator |  | · | · | · | · | · | · | · | · | · | · |
+| G3 | /free-estimate-generator |  | · | · | · | · | · | · | · | · | · | · |
+| G4 | /free-proforma-invoice-generator |  | · | · | · | · | · | · | · | · | · | · |
+| G5 | /free-credit-note-generator |  | · | · | · | · | · | · | · | · | · | · |
 
 ## P Core pages, hubs, trust and legal
 

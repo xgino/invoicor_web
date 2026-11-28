@@ -7,13 +7,13 @@
 > Is a key taken? `npm run pages -- --check "plumbing deposit invoice"` (`--lang de` for German).
 > The site test fails when this file or the CSV is behind the site.
 
-**423 live pages** · last change 2026-11-28 · 791 more planned in [PLAN.md](PLAN.md)
+**427 live pages** · last change 2026-11-28 · 787 more planned in [PLAN.md](PLAN.md)
 
 ## Counts
 
 | Section | Live | Page types |
 |---|---|---|
-| other English pages | 9 | legal 2, trust 2, generator 1, home 1, support 1, program 1, android 1 |
+| other English pages | 13 | generator 5, legal 2, trust 2, home 1, support 1, program 1, android 1 |
 | /compare | 37 | compare 36, hub 1 |
 | /industries | 48 | industry 47, hub 1 |
 | /templates | 82 | template 65, template (invoice type) 16, hub 1 |
@@ -43,7 +43,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | industry | yes, en-only | 47 | 0–10 | 450 |
 | compare | en-only | 36 | 0 |  |
 | tool | yes | 4 | 4 |  |
-| generator | yes | 1 | 1 |  |
+| generator | yes | 5 | 1 | 40 |
 | home | yes | 1 | 1 |  |
 | hub | yes, en-only | 3 | 0–2 | 12 |
 | support | yes | 1 | 1 |  |
@@ -52,7 +52,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | android | yes | 1 | 1 |  |
 | trust | yes | 2 | 2 |  |
 
-**1207 language versions still to write** for live pages.
+**1247 language versions still to write** for live pages.
 
 ### invoicor.com: page type × language
 
@@ -64,7 +64,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | industry | 47 | · | 10 | · | · | · | · | · | · | · | · |
 | compare | 36 | · | · | · | · | · | · | · | · | · | · |
 | tool | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
-| generator | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| generator | 5 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 | home | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 | hub | 3 | 1 | 2 | 1 | 1 | · | · | · | 1 | 1 | 1 |
 | support | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
@@ -77,7 +77,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 
 | Date | Pages | What |
 |---|---|---|
-| 2026-11-28 | 168 | compare 16, template 15, industry 4, translations 133 (10 languages: template (invoice type) 53, template (trade) 50, trust 20, industry 10) |
+| 2026-11-28 | 172 | compare 16, template 15, industry 4, generator 4, translations 133 (10 languages: template (invoice type) 53, template (trade) 50, trust 20, industry 10) |
 | 2026-11-27 | 48 | template (invoice type) 16, trust 2, translations 30 (7 languages: template (invoice type) 12, template 10, hub 8) |
 | 2026-11-26 | 53 | template 30, industry 23 |
 | 2026-11-18 | 124 | template 10, industry 10, compare 10, tool 4, hub 3, legal 2, generator 1, home 1, support 1, program 1, android 1, translations 80 (10 languages: tool 40, generator 10, home 10, support 10, android 10) |
@@ -90,12 +90,13 @@ They may compete for the same search: merge them, or give one a clearly differen
 
 | Alike | Page | Key | Page | Key |
 |---|---|---|---|---|
+| 68% | /free-invoice-generator | free invoice generator | /free-estimate-generator | free estimate generator |
 | 62% | /templates/cleaning-services | cleaning invoice template | /templates/window-cleaning | window cleaning invoice template |
 | 62% | /templates/cleaning-services | cleaning invoice template | /templates/carpet-cleaning | carpet cleaning invoice template |
 
 ## All pages
 
-### other English pages (9)
+### other English pages (13)
 
 | URL | Key | Type | Languages | Made |
 |---|---|---|---|---|
@@ -104,7 +105,11 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /affiliate | invoicor affiliate program | program | yes | 2026-11-18 |
 | /android | invoicor for android: coming soon | android | yes | 2026-11-18 |
 | /contact | contact invoicor | trust | yes | 2026-11-27 |
+| /free-credit-note-generator | credit note generator | generator | yes | 2026-11-28 |
+| /free-estimate-generator | free estimate generator | generator | yes | 2026-11-28 |
 | /free-invoice-generator | free invoice generator | generator | yes | 2026-11-18 |
+| /free-proforma-invoice-generator | proforma invoice generator | generator | yes | 2026-11-28 |
+| /free-receipt-generator | free receipt generator | generator | yes | 2026-11-28 |
 | /help | invoicor help | support | yes | 2026-11-18 |
 | /privacy | invoicor privacy policy | legal | yes | 2026-11-18 |
 | /terms | invoicor terms of service | legal | yes | 2026-11-18 |

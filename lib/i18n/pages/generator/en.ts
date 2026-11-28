@@ -220,7 +220,7 @@ export const en = {
       { title: "Receipt", text: "After payment: proof that the money was received." },
     ],
     typesNote:
-      "This generator makes invoices. Many businesses send the same document marked “Paid” as a receipt once the money arrives.",
+      "Pick the document under “Document” in step 2: invoice, receipt, estimate, proforma invoice or credit note. The heading, the number and the dates change to match.",
 
     termsEyebrow: "Getting paid",
     termsTitle: "Payment terms that get you paid on time",

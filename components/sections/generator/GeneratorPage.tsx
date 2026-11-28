@@ -11,6 +11,7 @@ import { examplesBySlug } from "@/lib/generator/examples";
 import { CHROME } from "@/lib/i18n/chrome";
 import { LOCALE_INFO, type Locale } from "@/lib/i18n/config";
 import { GENERATOR } from "@/lib/i18n/pages/generator";
+import { DOC_PAGES, type DocPageKey } from "@/lib/i18n/pages/generator/documents-en";
 import { ROUTES } from "@/lib/i18n/routes";
 import { howToLd, webAppLd } from "@/lib/jsonld";
 import { GeneratorGuide } from "./GeneratorGuide";
@@ -28,10 +29,36 @@ const FALLBACK_LANGUAGES = [{ code: "en", name: "English" }];
  * the same tool everywhere, with the text, local defaults (currency, date format, invoice
  * language) and the guide of the page's language.
  */
-export async function GeneratorPage({ locale }: { locale: Locale }) {
-  const t = GENERATOR[locale];
+/** The document generator pages (G2–G5, English; task S6 gives the generator these modes). */
+export const DOC_PATHS: Record<DocPageKey, string> = {
+  receipt: "/free-receipt-generator",
+  estimate: "/free-estimate-generator",
+  proforma: "/free-proforma-invoice-generator",
+  credit_note: "/free-credit-note-generator",
+};
+const DOC_LABELS: Record<DocPageKey | "invoice", string> = {
+  invoice: "Invoice generator",
+  receipt: "Receipt generator",
+  estimate: "Estimate & quote generator",
+  proforma: "Proforma invoice generator",
+  credit_note: "Credit note generator",
+};
+
+export async function GeneratorPage({ locale, doc }: { locale: Locale; doc?: DocPageKey }) {
+  const base = GENERATOR[locale];
+  const t = doc ? { ...base, page: DOC_PAGES[doc] } : base;
   const info = LOCALE_INFO[locale];
-  const path = ROUTES.generator[locale]!;
+  const path = doc ? DOC_PATHS[doc] : ROUTES.generator[locale]!;
+  // English only for now: the other document generators, linked from each generator page.
+  const docLinks =
+    locale === "en"
+      ? (["invoice", ...Object.keys(DOC_PATHS)] as Array<DocPageKey | "invoice">)
+          .filter((k) => k !== (doc ?? "invoice"))
+          .map((k) => ({
+            href: k === "invoice" ? "/free-invoice-generator" : DOC_PATHS[k],
+            label: DOC_LABELS[k],
+          }))
+      : [];
   const [templates, apiCurrencies, apiLanguages] = await Promise.all([
     getApiTemplates(),
     getApiCurrencies(),
@@ -80,6 +107,7 @@ export async function GeneratorPage({ locale }: { locale: Locale }) {
             templates={templates.map(({ slug, name, tier }) => ({ slug, name, tier }))}
             currencies={currencies}
             languages={languages}
+            documentType={doc ?? "invoice"}
             appCta={
               <div className="flex flex-wrap items-center gap-4">
                 <AppStoreBadge campaign="gen_success" top={CHROME[locale].badges.appStoreTop} />
@@ -89,7 +117,7 @@ export async function GeneratorPage({ locale }: { locale: Locale }) {
           />
         </Container>
       </section>
-      <GeneratorGuide t={t.page} />
+      <GeneratorGuide t={t.page} docLinks={docLinks} />
     </>
   );
 }

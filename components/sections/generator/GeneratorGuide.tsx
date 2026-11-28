@@ -10,11 +10,20 @@ import { FREE_INVOICES } from "@/lib/pricing";
  * The SEO content below the generator (ROADMAP 35b, HL1), in the page's language. Every claim
  * matches BRAND.md §10 and the public API's real limits (invoicor_api/docs/PUBLIC_GENERATOR.md).
  */
-export function GeneratorGuide({ t }: { t: GeneratorDict["page"] }) {
+export function GeneratorGuide({
+  t,
+  docLinks = [],
+}: {
+  t: GeneratorDict["page"];
+  /** The other document generators (receipt, estimate …; English pages only, task G2–G5). */
+  docLinks?: Array<{ href: string; label: string }>;
+}) {
   const n = { n: FREE_INVOICES };
   const faqs = t.faqs.map((f) => ({ question: f.question, answer: fill(f.answer, n) }));
   return (
-    <div className="border-line border-t">
+    // data-similarity-start: the near-copy check compares the text from here (the form above is
+    // the same tool on every generator page; scripts/similarity.mjs).
+    <div className="border-line border-t" data-similarity-start>
       <Container narrow className="py-section space-y-16">
         <section aria-labelledby="how-title">
           <Eyebrow>{t.howEyebrow}</Eyebrow>
@@ -61,6 +70,20 @@ export function GeneratorGuide({ t }: { t: GeneratorDict["page"] }) {
             ))}
           </div>
           <Text className="text-muted mt-5">{t.typesNote}</Text>
+          {docLinks.length > 0 && (
+            <ul className="mt-5 flex flex-wrap gap-2">
+              {docLinks.map((u) => (
+                <li key={u.href}>
+                  <Link
+                    href={u.href}
+                    className="text-small text-brand-700 hover:bg-brand-50 focus-visible:focus-ring ring-brand-200 rounded-full px-3 py-1 font-bold ring-1"
+                  >
+                    {u.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          )}
         </section>
 
         <section aria-labelledby="terms-title">

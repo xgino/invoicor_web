@@ -15,7 +15,7 @@ import { cx } from "@/components/ui/cx";
 import { track } from "@/lib/analytics";
 import { type Draft, MAX_ITEMS, filledItems, newDraft, newItemId } from "@/lib/generator/draft";
 import type { GeneratorExample } from "@/lib/generator/examples";
-import { isDocumentType, renumber } from "@/lib/generator/documents";
+import { type DocumentType, isDocumentType, renumber } from "@/lib/generator/documents";
 import { clearDraft, loadDraft, saveDraft } from "@/lib/generator/storage";
 import { computeTotals, formatMoney } from "@/lib/generator/totals";
 import {
@@ -50,6 +50,7 @@ export function Generator({
   t,
   intl = "en-US",
   defaults,
+  documentType,
 }: {
   /** The tool's text in the page's language (lib/i18n/pages/generator). */
   t: GeneratorUi;
@@ -64,6 +65,8 @@ export function Generator({
   examples?: Record<string, GeneratorExample>;
   /** Server-rendered App Store badge + QR code, shown after a download (chunk 34). */
   appCta?: ReactNode;
+  /** The document this page makes (task S6: /free-receipt-generator → "receipt"); ?doc= wins. */
+  documentType?: DocumentType;
 }) {
   const fresh = useCallback(() => ({ ...newDraft(), ...defaults }), [defaults]);
   const [draft, dispatch] = useReducer(reducer, undefined, fresh);
@@ -88,7 +91,7 @@ export function Generator({
     const cur = params.get("currency")?.toUpperCase();
     if (cur && currencies.some((c) => c.code === cur)) next.currency = cur;
     // ?doc=receipt|estimate|proforma|credit_note opens that mode (task S6; the G pages link it).
-    const doc = params.get("doc");
+    const doc = params.get("doc") ?? documentType;
     if (isDocumentType(doc) && doc !== next.document_type) {
       next.invoice_number = renumber(next.invoice_number, next.document_type, doc);
       next.document_type = doc;
@@ -132,7 +135,7 @@ export function Generator({
     }
     dispatch({ type: "replace", draft: next });
     ready.current = true;
-  }, [templates, currencies, languages, examples, fresh]);
+  }, [templates, currencies, languages, examples, fresh, documentType]);
 
   // Autosave (debounced) and the first-edit analytics event.
   useEffect(() => {

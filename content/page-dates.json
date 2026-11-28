@@ -185,7 +185,7 @@
   },
   "/da/lav-faktura": {
     "updated": "2026-11-28",
-    "hash": "ccdc6c8746e56f95"
+    "hash": "2b4b0be06312d40e"
   },
   "/da/om-os": {
     "updated": "2026-11-28",
@@ -353,7 +353,7 @@
   },
   "/de/rechnung-erstellen": {
     "updated": "2026-11-28",
-    "hash": "4bb56aafdfacf6ae"
+    "hash": "016f49f2c942b33e"
   },
   "/de/tools": {
     "updated": "2026-11-18",
@@ -485,7 +485,7 @@
   },
   "/es/crear-factura": {
     "updated": "2026-11-28",
-    "hash": "1822487d9a10a545"
+    "hash": "36ae51c9e401f469"
   },
   "/es/herramientas": {
     "updated": "2026-11-18",
@@ -605,7 +605,7 @@
   },
   "/fr/creer-une-facture": {
     "updated": "2026-11-28",
-    "hash": "6769ba7d8828dbfc"
+    "hash": "a6308c14323abe93"
   },
   "/fr/modeles": {
     "updated": "2026-11-28",
@@ -715,9 +715,25 @@
     "updated": "2026-11-18",
     "hash": "72960c99c88ca5f3"
   },
+  "/free-credit-note-generator": {
+    "updated": "2026-11-28",
+    "hash": "fbff4256eb766a82"
+  },
+  "/free-estimate-generator": {
+    "updated": "2026-11-28",
+    "hash": "a01c58f94140b9bf"
+  },
   "/free-invoice-generator": {
     "updated": "2026-11-28",
-    "hash": "bd2b05a4a8f5e04f"
+    "hash": "0ccd5323991bf13d"
+  },
+  "/free-proforma-invoice-generator": {
+    "updated": "2026-11-28",
+    "hash": "811c90dad5f8e642"
+  },
+  "/free-receipt-generator": {
+    "updated": "2026-11-28",
+    "hash": "7a4feb0e8a365766"
   },
   "/help": {
     "updated": "2026-11-18",
@@ -937,7 +953,7 @@
   },
   "/it/crea-fattura": {
     "updated": "2026-11-28",
-    "hash": "7f868f201c80c009"
+    "hash": "524f3faf53bf2a3d"
   },
   "/it/strumenti": {
     "updated": "2026-11-18",
@@ -973,7 +989,7 @@
   },
   "/nb/lag-faktura": {
     "updated": "2026-11-28",
-    "hash": "d36a501b2024110a"
+    "hash": "34f041cc13c75e2b"
   },
   "/nb/maler": {
     "updated": "2026-11-28",
@@ -1065,7 +1081,7 @@
   },
   "/nl/gratis-factuur-maken": {
     "updated": "2026-11-28",
-    "hash": "a044f3ab9133fd7b"
+    "hash": "3b4bdc4ed370ea38"
   },
   "/nl/help": {
     "updated": "2026-11-18",
@@ -1213,7 +1229,7 @@
   },
   "/pl/wystaw-fakture": {
     "updated": "2026-11-28",
-    "hash": "676a38a0d9f97f43"
+    "hash": "1b2d0925478d2bd6"
   },
   "/privacy": {
     "updated": "2026-11-25",
@@ -1237,7 +1253,7 @@
   },
   "/pt/criar-fatura": {
     "updated": "2026-11-28",
-    "hash": "07b055e8d27b0ad8"
+    "hash": "820a0c86b7b71570"
   },
   "/pt/ferramentas": {
     "updated": "2026-11-18",
@@ -1325,7 +1341,7 @@
   },
   "/sv/skapa-faktura": {
     "updated": "2026-11-28",
-    "hash": "aeba385a8110eee8"
+    "hash": "f61e7c4368849d92"
   },
   "/sv/verktyg": {
     "updated": "2026-11-18",

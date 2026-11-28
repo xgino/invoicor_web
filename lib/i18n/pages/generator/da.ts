@@ -213,7 +213,7 @@ export const da: GeneratorDict = {
       { title: "Kvittering", text: "Efter betaling: bevis for, at pengene er modtaget." },
     ],
     typesNote:
-      "Generatoren laver fakturaer. Mange virksomheder sender den samme faktura mærket “Betalt” som kvittering, når pengene er kommet.",
+      "Under “Dokument” i trin 2 vælger du faktura, kvittering, tilbud, proformafaktura eller kreditnota: overskrift, nummer og datoer tilpasses.",
 
     termsEyebrow: "Få betaling",
     termsTitle: "Betalingsbetingelser, der giver betaling til tiden",

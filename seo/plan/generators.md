@@ -3,49 +3,17 @@
 > **Generated, don't edit by hand.** Rules: [RULES.md](../RULES.md); pages and briefs:
 > `seo/pages/`; then `npm run pages`. Back to the [plan](../PLAN.md).
 
-**1 done · 9 planned**
+**5 done · 5 planned**
 
 ## Direction
 
 URL, key, sections, what these pages can and can't do, links and languages: [RULES.md § G · Generators](../RULES.md#g--generators).
 
-## Done (1): don't build these again
+## Done (5): don't build these again
 
-**G1** `/free-invoice-generator` free invoice generator
+**G1** `/free-invoice-generator` free invoice generator · **G2** `/free-receipt-generator` free receipt generator · **G3** `/free-estimate-generator` free estimate generator · **G4** `/free-proforma-invoice-generator` proforma invoice generator · **G5** `/free-credit-note-generator` credit note generator
 
-## Planned (9)
-
-### G2–G5: Document generators (receipt, estimate, proforma, credit note) (4)
-
-#### G2 · /free-receipt-generator
-
-- **Key:** free receipt generator
-- **Group:** G2–G5 · **Score:** 4 (search results 2026-11-28: many dedicated pages (waveapps.com, zoho.com, getharvest.com); big brands use it as a lead funnel) · **Intent:** tool (do) · **Languages:** yes
-- **Write about:** The generator's receipt mode exists (task S6, lib/generator/documents.ts): the page's tool opens /free-invoice-generator?doc=receipt (or embeds the generator in that mode). The page says plainly that the app itself makes invoices, not receipts.
-- **Already covered (link, don't repeat):** /free-invoice-generator (“free invoice generator”)
-
-#### G3 · /free-estimate-generator
-
-- **Key:** free estimate generator · also: free quote generator; quote maker; estimate template
-- **Group:** G2–G5 · **Score:** 4 (search results 2026-11-28: many dedicated pages (housecallpro.com, quickbooks.intuit.com, thryv.com); trades software dominates: our audience) · **Intent:** tool (do) · **Languages:** yes
-- **Write about:** The generator's estimate mode exists (task S6, lib/generator/documents.ts): the page's tool opens /free-invoice-generator?doc=estimate (or embeds the generator in that mode). The page says plainly that the app has no estimates or quotes.
-- **Already covered (link, don't repeat):** /free-invoice-generator (“free invoice generator”)
-- **Notes:** Owns both keys: quote = estimate (no separate quote page).
-
-#### G4 · /free-proforma-invoice-generator
-
-- **Key:** proforma invoice generator · also: proforma invoice template
-- **Group:** G2–G5 · **Score:** 4 (search results 2026-11-28: many dedicated pages (billdu.com, shiprocket.in, invoicefly.com); leans to Indian GST and export tools) · **Intent:** tool (do) · **Languages:** yes
-- **Write about:** Needs code first (chunk 44): a proforma mode in the web generator (the title 'Proforma invoice', 'not a tax invoice', no invoice number sequence). Explain when a proforma is used (prepayment, customs, quotes for imports). The app itself makes invoices only.
-- **Don't write about:** What a proforma invoice is in depth: link /free-proforma-invoice-generator.
-- **Already covered (link, don't repeat):** /free-invoice-generator (“free invoice generator”)
-
-#### G5 · /free-credit-note-generator
-
-- **Key:** credit note generator · also: credit memo template; credit note template
-- **Group:** G2–G5 · **Score:** 3 (search results 2026-11-28: some dedicated pages (billdu.com, template.net, getonecart.com); half the page is accounting and API docs) · **Intent:** tool (do) · **Languages:** yes
-- **Write about:** Needs code first (chunk 44): a credit note mode (refers to the original invoice number, negative amounts). The app has no credit notes: say so; in the app you cancel and duplicate.
-- **Don't write about:** What a credit note is in depth: link /free-credit-note-generator.
+## Planned (5)
 
 ### G6–G10: Document generators II (purchase order, delivery note, statement, debit note, work order) (5)
 
@@ -63,6 +31,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Group:** G6–G10 · **Score:** not scored · **Intent:** generator · **Languages:** yes
 - **Write about:** Needs code first (chunk 44): a document type in the web generator. Same blueprint as the invoice generator page. The page says plainly that the app itself makes invoices only. A delivery note or packing slip: what was delivered, quantities, the order or PO number, no prices (or an option to show them), a line for the receiver's signature and date (printed, not e-signed: the generator has no e-signatures). How it differs from the invoice that follows.
 - **Don't write about:** Customs documents (/templates/commercial-invoice: link it).
+- **Already covered (link, don't repeat):** /free-credit-note-generator (“credit note generator”)
 - **Notes:** local: Lieferschein (de), bon de livraison (fr), pakbon (nl), albarán (es): big local searches
 
 #### G8 · /free-statement-of-account-generator
@@ -79,6 +48,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Group:** G6–G10 · **Score:** not scored · **Intent:** generator · **Languages:** yes
 - **Write about:** Needs code first (chunk 44): a document type in the web generator. Same blueprint as the invoice generator page. The page says plainly that the app itself makes invoices only. A debit note: raising the amount of an earlier invoice (an extra charge, a price correction upward) or, in some countries, the buyer's note to the seller for a return (India GST: both uses, check; say which one the page means). It refers to the original invoice number. Pair it with the credit note.
 - **Don't write about:** Credit notes (/free-credit-note-generator: link it both ways); revised invoices (/templates/revised-invoice).
+- **Already covered (link, don't repeat):** /free-credit-note-generator (“credit note generator”)
 - **Notes:** local: note de débit (fr, Belgium), debetnota (nl), nota de débito (es); rare in de and the Nordics: park there if no search
 
 #### G10 · /free-work-order-generator

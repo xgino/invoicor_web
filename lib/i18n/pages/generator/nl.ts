@@ -217,7 +217,7 @@ export const nl: GeneratorDict = {
       { title: "Kwitantie", text: "Na de betaling: bewijs dat het geld is ontvangen." },
     ],
     typesNote:
-      "Deze generator maakt facturen. Veel ondernemers sturen hetzelfde document met “Betaald” erop als bewijs zodra het geld binnen is.",
+      "Kies in stap 2 bij “Document” een factuur, kwitantie, offerte, proforma factuur of creditnota: de titel, het nummer en de datums passen zich aan.",
 
     termsEyebrow: "Betaald krijgen",
     termsTitle: "Een betalingstermijn waarmee je op tijd betaald krijgt",

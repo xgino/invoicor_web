@@ -87,6 +87,10 @@ export function sitemapEntries(): Record<SitemapType, SitemapEntry[]> {
     pages: [
       entry("/"),
       entry("/free-invoice-generator"),
+      entry("/free-receipt-generator"),
+      entry("/free-estimate-generator"),
+      entry("/free-proforma-invoice-generator"),
+      entry("/free-credit-note-generator"),
       entry("/help"),
       entry("/android"),
       entry("/affiliate"),

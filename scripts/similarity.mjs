@@ -37,7 +37,11 @@ export function containment(a, b) {
 
 /** The visible text of a built page's <main>, without scripts and styles. */
 export function mainText(html) {
-  const main = html.match(/<main[\s\S]*?<\/main>/)?.[0] ?? "";
+  const full = html.match(/<main[\s\S]*?<\/main>/)?.[0] ?? "";
+  // A page whose top is a shared tool (the generators: the same form on every document page)
+  // marks where its own text starts; only that part is compared and counted.
+  const at = full.indexOf("data-similarity-start");
+  const main = at >= 0 ? full.slice(full.lastIndexOf("<", at)) : full;
   return main
     .replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, " ")
     .replace(/<[^>]+>/g, " ")

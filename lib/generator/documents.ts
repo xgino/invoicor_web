@@ -187,13 +187,13 @@ const WORDS: Record<string, Words> = {
   pl: {
     names: {
       invoice: "Faktura",
-      receipt: "Paragon",
+      receipt: "Pokwitowanie",
       estimate: "Kosztorys",
       proforma: "Faktura proforma",
       credit_note: "Nota kredytowa",
     },
     no: "nr",
-    receiptNumber: "Numer paragonu",
+    receiptNumber: "Numer pokwitowania",
     validUntil: "Ważne do",
     paymentDate: "Data płatności",
     amountPaid: "Zapłacono",

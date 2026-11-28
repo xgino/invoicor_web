@@ -2,6 +2,10 @@
 # A URL may only leave this list after a 301 redirect for it exists in deploy/nginx/ (see CONTENT.md).
 /
 /free-invoice-generator
+/free-receipt-generator
+/free-estimate-generator
+/free-proforma-invoice-generator
+/free-credit-note-generator
 /templates
 /templates/photography
 /templates/plumbing
