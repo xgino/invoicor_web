@@ -39,6 +39,7 @@ export const fr: GeneratorDict = {
 
     detailsTitle: "Détails de la facture",
     detailsHint: "Numéro, dates et échéance de paiement",
+    documentType: "Document",
     invoiceNumber: "Numéro de facture",
     invoiceNumberHint: "Numérotation continue et sans trou, par exemple F-2026-001, F-2026-002",
     issueDate: "Date d'émission",

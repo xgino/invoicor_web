@@ -1,5 +1,5 @@
 import { absoluteUrl } from "@/lib/config";
-import { getComparisons, getIndustries, getTemplates } from "@/lib/content";
+import { getComparisons, getGuides, getIndustries, getTemplates } from "@/lib/content";
 import { pageUpdated } from "@/lib/page-dates";
 import {
   contentPath,
@@ -18,7 +18,14 @@ import { TOOLS } from "@/lib/tools/registry";
  * adding more (seo/RULES.md §2). lastmod is each page's own date (lib/page-dates.ts: when its text
  * last changed), not the build date, so search engines only recrawl what actually changed.
  */
-export const SITEMAP_TYPES = ["pages", "templates", "industries", "compare", "tools"] as const;
+export const SITEMAP_TYPES = [
+  "pages",
+  "templates",
+  "industries",
+  "compare",
+  "tools",
+  "guides",
+] as const;
 export type SitemapType = (typeof SITEMAP_TYPES)[number];
 
 export interface SitemapEntry {
@@ -97,6 +104,10 @@ export function sitemapEntries(): Record<SitemapType, SitemapEntry[]> {
       ...TOOLS.filter((t) => t.href.startsWith("/tools/")).map((t) => entry(t.href)),
       ...translated((k) => TOOL_KEYS.includes(k)),
     ],
+    // Task S7: empty (and left out of the index) until the first guide exists.
+    guides: getGuides().length
+      ? [entry("/guides"), ...getGuides().map((g) => entry(`/guides/${g.slug}`))]
+      : [],
   };
 }
 

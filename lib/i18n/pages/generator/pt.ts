@@ -41,6 +41,7 @@ export const pt: GeneratorDict = {
 
     detailsTitle: "Dados da fatura",
     detailsHint: "Número, datas e quando quer receber",
+    documentType: "Documento",
     invoiceNumber: "Número",
     invoiceNumberHint: "Use uma numeração sequencial, por exemplo 2026/001, 2026/002",
     issueDate: "Data de emissão",

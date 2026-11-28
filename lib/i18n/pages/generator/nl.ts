@@ -38,6 +38,7 @@ export const nl: GeneratorDict = {
 
     detailsTitle: "Factuurgegevens",
     detailsHint: "Nummer, datums en wanneer je betaald wilt worden",
+    documentType: "Document",
     invoiceNumber: "Factuurnummer",
     invoiceNumberHint: "Gebruik een doorlopend nummer, zoals 2026-0001, 2026-0002",
     issueDate: "Factuurdatum",

@@ -7,6 +7,8 @@ import { z } from "zod";
 import templatesJson from "@/content/templates.json";
 import industriesJson from "@/content/industries.json";
 import comparisonsJson from "@/content/comparisons.json";
+import guidesJson from "@/content/guides.json";
+import { TOOLS } from "@/lib/tools/registry";
 
 const faq = z.object({ question: z.string().min(1), answer: z.string().min(1) });
 const link = z.object({ slug: z.string().min(1), name: z.string().min(1) });
@@ -54,6 +56,39 @@ export const industrySchema = z.looseObject({
   templates: z.array(z.string()).default([]),
 });
 
+/**
+ * Guide pages (/guides/{slug}, category GU, task S7): a question people search, answered in
+ * sections. Rules and blueprint: seo/RULES.md §5 "GU · Guides".
+ */
+export const guideSchema = z.looseObject({
+  ...base,
+  /** The short answer under the H1, 2–3 sentences. */
+  answer: z.string().min(1),
+  sections: z
+    .array(
+      z.object({
+        id: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
+        heading: z.string().min(1),
+        paragraphs: z.array(z.string().min(1)).default([]),
+        points: z.array(titled).default([]),
+        /** A comparison or a timeline: first row is the header. */
+        table: z.array(z.array(z.string())).optional(),
+      }),
+    )
+    .min(1),
+  /** A worked example (an invoice, an email): a title, a line of context and the text itself. */
+  example: z
+    .object({ title: z.string().min(1), intro: z.string().min(1), body: z.string().min(1) })
+    .optional(),
+  mistakes: z.array(titled).default([]),
+  /** Template pages it links (slugs in content/templates.json). */
+  templates: z.array(z.string()).default([]),
+  /** Tools it links (hrefs from lib/tools/registry.ts). */
+  tools: z.array(z.string()).default([]),
+  /** Other guides (slugs in this file). */
+  related: z.array(link).default([]),
+});
+
 const comparisonSchema = z.looseObject({
   ...base,
   competitor: z.string().min(1),
@@ -64,6 +99,7 @@ export type Faq = z.infer<typeof faq>;
 export type TemplateEntry = z.infer<typeof templateSchema>;
 export type IndustryEntry = z.infer<typeof industrySchema>;
 export type ComparisonEntry = z.infer<typeof comparisonSchema>;
+export type GuideEntry = z.infer<typeof guideSchema>;
 
 function parseCollection<S extends z.ZodType>(name: string, schema: S, raw: unknown): z.infer<S>[] {
   const result = z.array(schema).safeParse(raw);
@@ -131,6 +167,23 @@ const comparisons: ComparisonEntry[] = rawComparisons.map((c) => ({
     comparisonSlugs,
   ),
 }));
+
+const rawGuides = parseCollection("guides", guideSchema, guidesJson);
+const guideSlugs = new Set(rawGuides.map((g) => g.slug));
+const toolHrefs = new Set(TOOLS.map((t) => t.href));
+const guides: GuideEntry[] = rawGuides.map((g) => {
+  for (const slug of g.templates)
+    if (!templateSlugs.has(slug))
+      throw new Error(`content/guides.json ${g.slug}: template "${slug}" doesn't exist`);
+  for (const href of g.tools)
+    if (!toolHrefs.has(href))
+      throw new Error(`content/guides.json ${g.slug}: tool "${href}" doesn't exist`);
+  return { ...g, related: keepExistingLinks("guides", g.slug, g.related, guideSlugs) };
+});
+
+/** Guides (task S7). Empty until the first one is written: then /guides and its pages exist. */
+export const getGuides = () => guides;
+export const getGuide = (slug: string) => guides.find((g) => g.slug === slug);
 
 export const getTemplates = () => templates;
 /** The trade templates that link this invoice-type page (its "by trade" list). */

@@ -7,7 +7,7 @@ import { CookieSettingsButton } from "@/components/consent/CookieSettingsButton"
 import { AndroidButton } from "@/components/ui/AndroidButton";
 import { AppStoreBadge } from "@/components/ui/content";
 import { CONTACT_EMAIL } from "@/lib/config";
-import { getTemplates } from "@/lib/content";
+import { getGuides, getTemplates } from "@/lib/content";
 import { hubPath } from "@/lib/content-i18n";
 import { CHROME } from "@/lib/i18n/chrome";
 import { DEFAULT_LOCALE, type Locale } from "@/lib/i18n/config";
@@ -143,6 +143,11 @@ export function Footer({ locale = DEFAULT_LOCALE }: { locale?: Locale }) {
               <Item href="/compare" track="compare">
                 Compare invoice apps
               </Item>
+              {getGuides().length > 0 && (
+                <Item href="/guides" track="guides">
+                  Invoicing guides
+                </Item>
+              )}
             </Column>
             <Column title="Company">
               <Item href="/about" track="about">

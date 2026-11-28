@@ -39,6 +39,7 @@ export const es: GeneratorDict = {
 
     detailsTitle: "Datos de la factura",
     detailsHint: "Número, fechas y cuándo quieres cobrar",
+    documentType: "Documento",
     invoiceNumber: "Número de factura",
     invoiceNumberHint: "Usa una numeración correlativa, como 2026-001, 2026-002",
     issueDate: "Fecha de expedición",

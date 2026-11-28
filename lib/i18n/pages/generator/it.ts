@@ -41,6 +41,7 @@ export const it: GeneratorDict = {
 
     detailsTitle: "Dati della fattura",
     detailsHint: "Numero, date e quando vuoi essere pagato",
+    documentType: "Documento",
     invoiceNumber: "Numero fattura",
     invoiceNumberHint: "Usa una numerazione progressiva, ad es. 1/2026, 2/2026",
     issueDate: "Data di emissione",

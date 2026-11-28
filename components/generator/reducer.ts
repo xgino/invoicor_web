@@ -1,9 +1,11 @@
+import { type DocumentType, renumber } from "@/lib/generator/documents";
 import { type Draft, type DraftItem, MAX_ITEMS, emptyItem, newDraft } from "@/lib/generator/draft";
 
 /** All changes to the generator draft go through here (one typed store, ROADMAP 32d). */
 export type Action =
   | { type: "replace"; draft: Draft }
   | { type: "field"; key: keyof Draft; value: Draft[keyof Draft] }
+  | { type: "documentType"; value: DocumentType }
   | { type: "sender"; key: keyof Draft["sender"]; value: string }
   | { type: "client"; key: keyof Draft["client"]; value: string }
   | { type: "item"; id: string; key: keyof Omit<DraftItem, "id">; value: string }
@@ -27,6 +29,12 @@ export function reducer(draft: Draft, action: Action): Draft {
       return action.draft;
     case "field":
       return { ...draft, [action.key]: action.value };
+    case "documentType":
+      return {
+        ...draft,
+        document_type: action.value,
+        invoice_number: renumber(draft.invoice_number, draft.document_type, action.value),
+      };
     case "sender":
       return { ...draft, sender: { ...draft.sender, [action.key]: action.value } };
     case "client":

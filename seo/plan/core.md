@@ -81,6 +81,6 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 
 - **Key:** invoicing guides · also: how to invoice; invoice guide
 - **Group:** P20–P20 · **Score:** not scored · **Intent:** hub · **Languages:** yes
-- **Write about:** Needs task S7 (the guide page type). The hub of the GU guides (RULES.md §5 P, hubs): H1, a 2–3 sentence intro, a card per guide (from the data), a short explainer that walks an invoice from quote to payment and links each guide at its step, FAQ (3–5), one CTA. JSON-LD CollectionPage with an ItemList.
+- **Write about:** Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). The hub of the GU guides (RULES.md §5 P, hubs): H1, a 2–3 sentence intro, a card per guide (from the data), a short explainer that walks an invoice from quote to payment and links each guide at its step, FAQ (3–5), one CTA. JSON-LD CollectionPage with an ItemList.
 - **Don't write about:** The templates hub (/templates) and the tools hub (/tools): link them.
 - **Notes:** a language version once that language has guides

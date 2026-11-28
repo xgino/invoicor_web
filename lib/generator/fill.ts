@@ -1,3 +1,4 @@
+import { documentWords } from "./documents";
 import { type Draft, toPayload } from "./draft";
 
 /**
@@ -257,6 +258,17 @@ export function buildReplacements(p: Payload, data: FillData, today = new Date()
                 </tr>`;
     })
     .join("\n");
+
+  // Document modes (task S6): an invoice stays exactly as the API fills it.
+  const doc = documentWords(p.document_type ?? "invoice", lang);
+  if (doc) {
+    r["t.INVOICE"] = safe(doc.title);
+    r["t.INVOICE_NUMBER"] = safe(doc.number);
+    if (doc.due === null) r.DUE_DATE = "";
+    else if (doc.due) r["t.DUE_DATE"] = safe(doc.due);
+    if (doc.total) r["t.TOTAL"] = safe(doc.total);
+    if (!doc.payment) r.PAYMENT_URL = "";
+  }
 
   return r;
 }

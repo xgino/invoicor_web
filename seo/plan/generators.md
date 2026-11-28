@@ -21,14 +21,14 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 
 - **Key:** free receipt generator
 - **Group:** G2–G5 · **Score:** 4 (search results 2026-11-28: many dedicated pages (waveapps.com, zoho.com, getharvest.com); big brands use it as a lead funnel) · **Intent:** tool (do) · **Languages:** yes
-- **Write about:** Needs code first (chunk 44): a receipt mode in the web generator. The page says plainly that the app itself makes invoices, not receipts.
+- **Write about:** The generator's receipt mode exists (task S6, lib/generator/documents.ts): the page's tool opens /free-invoice-generator?doc=receipt (or embeds the generator in that mode). The page says plainly that the app itself makes invoices, not receipts.
 - **Already covered (link, don't repeat):** /free-invoice-generator (“free invoice generator”)
 
 #### G3 · /free-estimate-generator
 
 - **Key:** free estimate generator · also: free quote generator; quote maker; estimate template
 - **Group:** G2–G5 · **Score:** 4 (search results 2026-11-28: many dedicated pages (housecallpro.com, quickbooks.intuit.com, thryv.com); trades software dominates: our audience) · **Intent:** tool (do) · **Languages:** yes
-- **Write about:** Needs code first (chunk 44): an estimate mode in the web generator. The page says plainly that the app has no estimates or quotes.
+- **Write about:** The generator's estimate mode exists (task S6, lib/generator/documents.ts): the page's tool opens /free-invoice-generator?doc=estimate (or embeds the generator in that mode). The page says plainly that the app has no estimates or quotes.
 - **Already covered (link, don't repeat):** /free-invoice-generator (“free invoice generator”)
 - **Notes:** Owns both keys: quote = estimate (no separate quote page).
 

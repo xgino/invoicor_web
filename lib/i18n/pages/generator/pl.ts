@@ -38,6 +38,7 @@ export const pl: GeneratorDict = {
 
     detailsTitle: "Dane faktury",
     detailsHint: "Numer, daty i termin płatności",
+    documentType: "Dokument",
     invoiceNumber: "Numer faktury",
     invoiceNumberHint: "Numeruj po kolei, np. FV/1/2026, FV/2/2026",
     issueDate: "Data wystawienia",

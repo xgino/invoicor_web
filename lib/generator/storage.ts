@@ -1,3 +1,4 @@
+import { isDocumentType } from "./documents";
 import { type Draft, newDraft } from "./draft";
 
 /**
@@ -28,6 +29,7 @@ export function loadDraft(): Draft | null {
     return {
       ...base,
       ...parsed,
+      document_type: isDocumentType(parsed.document_type) ? parsed.document_type : "invoice",
       sender: pick(base.sender, parsed.sender),
       client: pick(base.client, parsed.client),
       items: Array.isArray(parsed.items) && parsed.items.length > 0 ? parsed.items : base.items,

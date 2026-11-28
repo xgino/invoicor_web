@@ -36,6 +36,7 @@ export const da: GeneratorDict = {
 
     detailsTitle: "Fakturaoplysninger",
     detailsHint: "Nummer, datoer og hvornår du vil have betaling",
+    documentType: "Dokument",
     invoiceNumber: "Fakturanummer",
     invoiceNumberHint: "Brug et fortløbende nummer, f.eks. 1001, 1002, 1003",
     issueDate: "Fakturadato",

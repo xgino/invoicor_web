@@ -35,6 +35,7 @@ export const sv: GeneratorDict = {
 
     detailsTitle: "Fakturauppgifter",
     detailsHint: "Nummer, datum och när du vill ha betalt",
+    documentType: "Dokument",
     invoiceNumber: "Fakturanummer",
     invoiceNumberHint: "Använd ett löpnummer, till exempel 1001, 1002",
     issueDate: "Fakturadatum",

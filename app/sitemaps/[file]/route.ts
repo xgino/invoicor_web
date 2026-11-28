@@ -5,7 +5,9 @@ export const dynamic = "force-static";
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return SITEMAP_TYPES.map((t) => ({ file: `${t}.xml` }));
+  // A type without pages (the guides before the first one) gets no file.
+  const all = sitemapEntries();
+  return SITEMAP_TYPES.filter((t) => all[t].length).map((t) => ({ file: `${t}.xml` }));
 }
 
 /** One page type's sitemap (lib/sitemap.ts, task S1). */

@@ -39,6 +39,7 @@ export const de: GeneratorDict = {
 
     detailsTitle: "Rechnungsdaten",
     detailsHint: "Nummer, Datum und wann Sie Ihr Geld erwarten",
+    documentType: "Dokument",
     invoiceNumber: "Rechnungsnummer",
     invoiceNumberHint: "Fortlaufend und einmalig, z. B. RE-0001, RE-0002",
     issueDate: "Rechnungsdatum",

@@ -389,7 +389,10 @@ section here first (the site test checks the heading: `{letter} · {title}`).
 ### GU · Guides
 
 - **URL:** `/guides/{topic}` · **Key:** the question as people search it ("how to write an invoice",
-  "invoice vs receipt", "net 30") · **Written in:** `content/guides.json` (task S7)
+  "invoice vs receipt", "net 30") · **Written in:** `content/guides.json` (fields: `guideSchema` in
+  `lib/content.ts`). With the first guide, also add the route file
+  `app/(en)/guides/[[...slug]]/page.tsx` (static export refuses a route with no page;
+  `tests/unit/guides.test.ts` says what goes in it)
 - **Intent:** learn. The visitor has a question about invoicing, not yet a document or a tool in
   mind: the top of the funnel, and the pages other sites link to.
 - **Title:** the question or the answer in a few words + `\| Invoicor`.

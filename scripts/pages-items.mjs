@@ -61,13 +61,19 @@ export const TASKS = [
   },
   {
     id: "S6",
-    done: false,
+    done: true,
     title: "Document modes in the web generator (roadmap chunk 44)",
-    text: "A `document_type` in the free web generator: receipt, estimate (quote), proforma invoice and credit note first (G2–G5), then purchase order, delivery note, statement, debit note and work order (G6–G10). Each its own heading, fields and PDF; the page says plainly that the app itself makes invoices only. The generator groups wait for this (`needs`).",
+    text: "Done 2026-11-28 (R43): a `document_type` in the free web generator for receipt, estimate (quote), proforma invoice and credit note (G2–G5), in lib/generator/documents.ts: its own heading, number and due-date labels in all 11 languages, no pay-online button where nothing is asked for, a ?doc= link for the G pages; the invoice is unchanged. The second set is task S8.",
+  },
+  {
+    id: "S8",
+    done: false,
+    title: "Document modes II: purchase order, delivery note, statement, debit note, work order",
+    text: "The G6–G10 documents need more than new words: a purchase order is from the buyer (the parties swap), a delivery note hides prices, a statement lists invoices and payments instead of items, a work order turns into an invoice. Each needs its own fields in lib/generator/documents.ts and the template fill. The G6–G10 group waits for this (`needs`).",
   },
   {
     id: "S7",
-    done: false,
+    done: true,
     title: "Guide page type and the /guides hub",
     text: "Page code for the guides (GU): `content/guides.json`, the /guides/{slug} page (H1, a short answer first, the steps or the comparison, a worked example, FAQ, the related templates and tools, one CTA), the /guides hub (P20), a `guides.xml` sitemap in the index, a footer link, `Article` + `FAQPage` + `BreadcrumbList` JSON-LD. The GU groups wait for this (`needs`).",
   },
@@ -184,7 +190,7 @@ export const GROUPS = [
     range: "G6–G10",
     title:
       "Document generators II (purchase order, delivery note, statement, debit note, work order)",
-    needs: ["S6"],
+    needs: ["S8"],
   },
   {
     range: "GU1–GU10",
@@ -301,6 +307,7 @@ export const ORDER = [
   "I114–I133",
   "S4",
   "TL26–TL45",
+  "S8",
   "G6–G10",
   "P12–P15",
   "CT14–CT23",

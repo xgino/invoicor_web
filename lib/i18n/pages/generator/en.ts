@@ -44,6 +44,7 @@ export const en = {
 
     detailsTitle: "Invoice details",
     detailsHint: "Number, dates and when you want to be paid",
+    documentType: "Document",
     invoiceNumber: "Invoice number",
     invoiceNumberHint: "Use a running number, like INV-0001, INV-0002",
     issueDate: "Issue date",

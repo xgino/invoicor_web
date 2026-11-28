@@ -6,7 +6,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { childSitemaps, builtSitemapPaths } from "../../scripts/sitemap-read.mjs";
-import { SITEMAP_TYPES } from "@/lib/sitemap";
+import { SITEMAP_TYPES, sitemapEntries } from "@/lib/sitemap";
 
 const OUT = join(process.cwd(), "out");
 const SITE = "https://invoicor.com";
@@ -67,7 +67,11 @@ describe("sitemap, robots and hidden pages", () => {
 
   it("is an index of one sitemap per page type, each in the build", () => {
     const children = childSitemaps(index).map((u) => u.replace(SITE, ""));
-    expect(children).toEqual(SITEMAP_TYPES.map((t) => `/sitemaps/${t}.xml`));
+    // A type without pages (the guides before the first one, task S7) is left out.
+    const all = sitemapEntries();
+    expect(children).toEqual(
+      SITEMAP_TYPES.filter((t) => all[t].length).map((t) => `/sitemaps/${t}.xml`),
+    );
     for (const c of children) expect(existsSync(join(OUT, c)), c).toBe(true);
   });
 

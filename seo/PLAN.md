@@ -52,30 +52,30 @@ The groups that can be built now (no task in the way), best first: the average `
 
 | # | Group | Pages to build | Score | Scored |
 |---|---|---|---|---|
-| 1 | [T51–T60](#t51t60-10-trades-notary-home-inspection-it-services-) 10 trades: notary, home inspection, IT services … | 10 | 3.2 | 3/10 |
-| 2 | [TL5–TL15](#tl5tl15-free-tools-i) Free tools I | 11 | 3.2 | 6/11 |
-| 3 | [I138–I143](#i138i143-one-trade-per-page-split-the-combined-industry-pages) One trade per page: split the combined industry pages | 6 | 3.2 | 3/6 |
-| 4 | [T101–T120](#t101t120-professional-wellness-care) Professional, wellness, care | 20 | 3.1 | 8/20 |
-| 5 | [B1–B20](#b1b20-billing-types-i) Billing types I | 17 | 3.1 | 6/17 |
-| 6 | [T81–T100](#t81t100-makers-repair-transport-events) Makers, repair, transport, events | 20 | 3.0 | 3/20 |
-| 7 | [T61–T80](#t61t80-home-and-property-services) Home and property services | 20 | 3.0 | 0/20 |
-| 8 | [I153–I162](#i153i162-specialist-contractors) Specialist contractors | 4 | 3.0 | 2/4 |
-| 9 | [LO13–LO32](#lo13lo32-local-rivals-in-their-own-language-hl9) Local rivals, in their own language (HL9) | 20 | 3.0 | 0/20 |
-| 10 | [TL55–TL62](#tl55tl62-tax-tools-for-the-self-employed) Tax tools for the self-employed | 8 | 3.0 | 2/8 |
-| 11 | [TL46–TL54](#tl46tl54-vat-and-gst-calculators-per-country-english) VAT and GST calculators per country (English) | 9 | 3.0 | 0/9 |
-| 12 | [D21–D30](#d21d30-invoice-types-ii-special-cases-self-billing-revised-paid-po-) Invoice types II: special cases (self-billing, revised, paid, PO …) | 10 | 3.0 | 0/10 |
-| 13 | [B21–B40](#b21b40-billing-types-ii) Billing types II | 20 | 3.0 | 0/20 |
-| 14 | [T121–T140](#t121t140-beauty-creative-specialist) Beauty, creative, specialist | 20 | 3.0 | 2/20 |
-| 15 | [P12–P15](#p12p15-features-security-the-countries-hub-and-the-german-impressum) Features, security, the countries hub and the German Impressum | 4 | 3.0 | 0/4 |
+| 1 | [GU1–GU10](#gu1gu10-guides-i-writing-sending-and-getting-paid-for-an-invoice) Guides I: writing, sending and getting paid for an invoice | 10 | 3.9 | 10/10 |
+| 2 | [G2–G5](#g2g5-document-generators-receipt-estimate-proforma-credit-note) Document generators (receipt, estimate, proforma, credit note) | 4 | 3.8 | 4/4 |
+| 3 | [T51–T60](#t51t60-10-trades-notary-home-inspection-it-services-) 10 trades: notary, home inspection, IT services … | 10 | 3.2 | 3/10 |
+| 4 | [TL5–TL15](#tl5tl15-free-tools-i) Free tools I | 11 | 3.2 | 6/11 |
+| 5 | [I138–I143](#i138i143-one-trade-per-page-split-the-combined-industry-pages) One trade per page: split the combined industry pages | 6 | 3.2 | 3/6 |
+| 6 | [T101–T120](#t101t120-professional-wellness-care) Professional, wellness, care | 20 | 3.1 | 8/20 |
+| 7 | [B1–B20](#b1b20-billing-types-i) Billing types I | 17 | 3.1 | 6/17 |
+| 8 | [T81–T100](#t81t100-makers-repair-transport-events) Makers, repair, transport, events | 20 | 3.0 | 3/20 |
+| 9 | [P20–P20](#p20p20-the-guides-hub) The guides hub | 1 | 3.0 | 0/1 |
+| 10 | [T61–T80](#t61t80-home-and-property-services) Home and property services | 20 | 3.0 | 0/20 |
+| 11 | [I153–I162](#i153i162-specialist-contractors) Specialist contractors | 4 | 3.0 | 2/4 |
+| 12 | [LO13–LO32](#lo13lo32-local-rivals-in-their-own-language-hl9) Local rivals, in their own language (HL9) | 20 | 3.0 | 0/20 |
+| 13 | [TL55–TL62](#tl55tl62-tax-tools-for-the-self-employed) Tax tools for the self-employed | 8 | 3.0 | 2/8 |
+| 14 | [TL46–TL54](#tl46tl54-vat-and-gst-calculators-per-country-english) VAT and GST calculators per country (English) | 9 | 3.0 | 0/9 |
+| 15 | [D21–D30](#d21d30-invoice-types-ii-special-cases-self-billing-revised-paid-po-) Invoice types II: special cases (self-billing, revised, paid, PO …) | 10 | 3.0 | 0/10 |
 
-And 36 more ready groups. Waiting for a task: **S4** (TL26–TL45, TL76–TL90, TL91–TL106, TL107–TL113) · **S6** (G2–G5, G6–G10) · **S7** (GU1–GU10, P20–P20) · **S3** (CT1–CT7, CT8–CT13, CT14–CT23, CT24–CT31, CT32–CT35, CT36–CT39, LO1–LO12, LO33–LO40, LO41–LO45, LO46–LO51, LO52–LO59, LO60–LO66, LO67–LO71) · **S5** (P16–P19).
+And 39 more ready groups. Waiting for a task: **S4** (TL26–TL45, TL76–TL90, TL91–TL106, TL107–TL113) · **S8** (G6–G10) · **S3** (CT1–CT7, CT8–CT13, CT14–CT23, CT24–CT31, CT32–CT35, CT36–CT39, LO1–LO12, LO33–LO40, LO41–LO45, LO46–LO51, LO52–LO59, LO60–LO66, LO67–LO71) · **S5** (P16–P19).
 
 ## Suggested order
 
 The groups and tasks in the order that pays off most (parents first, bigger searches first, code
 before the pages that need it). A group's language versions follow once its English pages are live.
 
-~~S1~~ → ~~D1–D20~~ → ~~P10–P11~~ → ~~T141–T156~~ → ~~I144–I152~~ → ~~C21–C40~~ → **TL5–TL15** → **TL63–TL75** → **S6** → **G2–G5** → **S5** → **P16–P19** → **S7** → **GU1–GU10** → **P20–P20** → **B1–B20** → **I138–I143** → **I134–I137** → **T51–T60** → **S2** → **T61–T80** → **I44–I53** → **I153–I162** → **S3** → **CT1–CT7** → **LO13–LO32** → **LO1–LO12** → **LO33–LO40** → **TL16–TL25** → **TL55–TL62** → **TL46–TL54** → **D21–D30** → **T81–T100** → **I54–I73** → **CT8–CT13** → **LO41–LO45** → **T101–T120** → **I74–I93** → **B21–B40** → **T121–T140** → **I94–I113** → **I114–I133** → **S4** → **TL26–TL45** → **G6–G10** → **P12–P15** → **CT14–CT23** → **C41–C48** → **C49–C54** → **C88–C92** → **T157–T174** → **T175–T192** → **T193–T207** → **T208–T222** → **T223–T237** → **T238–T252** → **T253–T262** → **T263–T274** → **T275–T289** → **T290–T301** → **T302–T313** → **LO46–LO51** → **LO52–LO59** → **LO60–LO66** → **LO67–LO71** → **CT36–CT39** → **C60–C68** → **C69–C74** → **C75–C81** → **C93–C97** → **C55–C59** → **C82–C87** → **TL91–TL106** → **TL107–TL113** → **TL76–TL90** → **CT24–CT31** → **CT32–CT35** → **I163–I169** → **I170–I179** → **I180–I190** → **I191–I200** → **I201–I209** → **I210–I220** → **I221–I230** → **I231–I239**
+~~S1~~ → ~~D1–D20~~ → ~~P10–P11~~ → ~~T141–T156~~ → ~~I144–I152~~ → ~~C21–C40~~ → **TL5–TL15** → **TL63–TL75** → ~~S6~~ → **G2–G5** → **S5** → **P16–P19** → ~~S7~~ → **GU1–GU10** → **P20–P20** → **B1–B20** → **I138–I143** → **I134–I137** → **T51–T60** → **S2** → **T61–T80** → **I44–I53** → **I153–I162** → **S3** → **CT1–CT7** → **LO13–LO32** → **LO1–LO12** → **LO33–LO40** → **TL16–TL25** → **TL55–TL62** → **TL46–TL54** → **D21–D30** → **T81–T100** → **I54–I73** → **CT8–CT13** → **LO41–LO45** → **T101–T120** → **I74–I93** → **B21–B40** → **T121–T140** → **I94–I113** → **I114–I133** → **S4** → **TL26–TL45** → **S8** → **G6–G10** → **P12–P15** → **CT14–CT23** → **C41–C48** → **C49–C54** → **C88–C92** → **T157–T174** → **T175–T192** → **T193–T207** → **T208–T222** → **T223–T237** → **T238–T252** → **T253–T262** → **T263–T274** → **T275–T289** → **T290–T301** → **T302–T313** → **LO46–LO51** → **LO52–LO59** → **LO60–LO66** → **LO67–LO71** → **CT36–CT39** → **C60–C68** → **C69–C74** → **C75–C81** → **C93–C97** → **C55–C59** → **C82–C87** → **TL91–TL106** → **TL107–TL113** → **TL76–TL90** → **CT24–CT31** → **CT32–CT35** → **I163–I169** → **I170–I179** → **I180–I190** → **I191–I200** → **I201–I209** → **I210–I220** → **I221–I230** → **I231–I239**
 
 ## Tasks (S): code, no pages
 
@@ -84,8 +84,9 @@ before the pages that need it). A group's language versions follow once its Engl
 - [ ] **S3** Country page type (roadmap chunk 43): The page code for country pages (CT) and the local pages (LO): the generator preset per country plus the rules section. The CT and LO groups wait for this (`needs`).
 - [ ] **S4** Calculator engine (for the pricing calculators): One calculator component driven by a config per trade (inputs, units, formula steps, the 'Put on an invoice' link), metric units per language. The pricing calculator groups wait for this (`needs`).
 - [ ] **S5** Downloadable invoice files: Word, Excel, Google Docs, PDF (roadmap chunk 53): Real files to download: a .docx and an .xlsx invoice (formulas for the totals), a Google Docs copy link and a blank PDF, in the brand's invoice design, offered on the file-format pages and the templates hub. The file-format pages P16–P19 wait for this (`needs`): RULES.md §5 P forbids them without the real files. Your decision first: the files are a product (kept up to date, in every language later).
-- [ ] **S6** Document modes in the web generator (roadmap chunk 44): A `document_type` in the free web generator: receipt, estimate (quote), proforma invoice and credit note first (G2–G5), then purchase order, delivery note, statement, debit note and work order (G6–G10). Each its own heading, fields and PDF; the page says plainly that the app itself makes invoices only. The generator groups wait for this (`needs`).
-- [ ] **S7** Guide page type and the /guides hub: Page code for the guides (GU): `content/guides.json`, the /guides/{slug} page (H1, a short answer first, the steps or the comparison, a worked example, FAQ, the related templates and tools, one CTA), the /guides hub (P20), a `guides.xml` sitemap in the index, a footer link, `Article` + `FAQPage` + `BreadcrumbList` JSON-LD. The GU groups wait for this (`needs`).
+- [x] **S6** Document modes in the web generator (roadmap chunk 44): Done 2026-11-28 (R43): a `document_type` in the free web generator for receipt, estimate (quote), proforma invoice and credit note (G2–G5), in lib/generator/documents.ts: its own heading, number and due-date labels in all 11 languages, no pay-online button where nothing is asked for, a ?doc= link for the G pages; the invoice is unchanged. The second set is task S8.
+- [ ] **S8** Document modes II: purchase order, delivery note, statement, debit note, work order: The G6–G10 documents need more than new words: a purchase order is from the buyer (the parties swap), a delivery note hides prices, a statement lists invoices and payments instead of items, a work order turns into an invoice. Each needs its own fields in lib/generator/documents.ts and the template fill. The G6–G10 group waits for this (`needs`).
+- [x] **S7** Guide page type and the /guides hub: Page code for the guides (GU): `content/guides.json`, the /guides/{slug} page (H1, a short answer first, the steps or the comparison, a worked example, FAQ, the related templates and tools, one CTA), the /guides hub (P20), a `guides.xml` sitemap in the index, a footer link, `Article` + `FAQPage` + `BreadcrumbList` JSON-LD. The GU groups wait for this (`needs`).
 
 ## Trade templates (T)
 
@@ -1586,7 +1587,7 @@ Rules: [RULES.md § G · Generators](RULES.md#g--generators) · every brief: [pl
 
 ### G6–G10: Document generators II (purchase order, delivery note, statement, debit note, work order)
 
-- [ ] **G6–G10** · 0/5 live · needs task S6 · [languages](#g6g10-in-every-language): 0/50
+- [ ] **G6–G10** · 0/5 live · needs task S8 · [languages](#g6g10-in-every-language): 0/50
   - [ ] **G6** [/free-purchase-order-generator](plan/generators.md#g6--free-purchase-order-generator) purchase order generator
   - [ ] **G7** [/free-delivery-note-generator](plan/generators.md#g7--free-delivery-note-generator) delivery note generator
   - [ ] **G8** [/free-statement-of-account-generator](plan/generators.md#g8--free-statement-of-account-generator) statement of account generator

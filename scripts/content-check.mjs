@@ -20,13 +20,14 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const RULES = {
   titleMax: 60,
   descriptionMax: 155,
-  minWords: { templates: 500, industries: 500, comparisons: 500 },
+  minWords: { templates: 500, industries: 500, comparisons: 500, guides: 900 },
 };
 
 const COLLECTIONS = [
   { name: "templates", path: "/templates", relatedKey: "related" },
   { name: "industries", path: "/industries", relatedKey: "related" },
   { name: "comparisons", path: "/compare", relatedKey: "related_comparisons" },
+  { name: "guides", path: "/guides", relatedKey: "related" },
 ];
 
 const errors = [];

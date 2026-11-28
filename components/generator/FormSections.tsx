@@ -20,6 +20,12 @@ import {
   MAX_LOGO_BYTES,
   toNumber,
 } from "@/lib/generator/draft";
+import {
+  DOCUMENT_TYPES,
+  type DocumentType,
+  documentName,
+  formWords,
+} from "@/lib/generator/documents";
 import { formatMoney } from "@/lib/generator/totals";
 import type { Action } from "./reducer";
 import { gf, useGt } from "./text";
@@ -212,16 +218,35 @@ export function SetupArea({
 // ── 2. Invoice details ───────────────────────────────────────────────────────
 
 export function DetailsArea({ draft, dispatch }: { draft: Draft; dispatch: Dispatcher }) {
-  const { t } = useGt();
-  const ids = { issue: useId(), due: useId() };
+  const { t, intl } = useGt();
+  const ids = { doc: useId(), issue: useId(), due: useId() };
   const set = (key: keyof Draft) => (value: string) => dispatch({ type: "field", key, value });
+  // Document mode (task S6): the field labels follow the chosen document, in the page's language.
+  const ui = intl.slice(0, 2);
+  const doc = draft.document_type ?? "invoice";
+  const words = formWords(doc, ui);
   return (
     <Area step={2} title={t.detailsTitle} hint={t.detailsHint}>
+      <Field id={ids.doc} label={t.documentType}>
+        <Select
+          id={ids.doc}
+          value={doc}
+          onChange={(e) =>
+            dispatch({ type: "documentType", value: e.target.value as DocumentType })
+          }
+        >
+          {DOCUMENT_TYPES.map((type) => (
+            <option key={type} value={type}>
+              {documentName(type, ui)}
+            </option>
+          ))}
+        </Select>
+      </Field>
       <TextField
-        label={t.invoiceNumber}
+        label={words?.number ?? t.invoiceNumber}
         value={draft.invoice_number}
         onChange={set("invoice_number")}
-        hint={t.invoiceNumberHint}
+        hint={words ? undefined : t.invoiceNumberHint}
         wide
       />
       <Field id={ids.issue} label={t.issueDate}>
@@ -232,14 +257,16 @@ export function DetailsArea({ draft, dispatch }: { draft: Draft; dispatch: Dispa
           onChange={(e) => set("issue_date")(e.target.value)}
         />
       </Field>
-      <Field id={ids.due} label={t.dueDate}>
-        <Input
-          id={ids.due}
-          type="date"
-          value={draft.due_date}
-          onChange={(e) => set("due_date")(e.target.value)}
-        />
-      </Field>
+      {words?.due !== null && (
+        <Field id={ids.due} label={words?.due ?? t.dueDate}>
+          <Input
+            id={ids.due}
+            type="date"
+            value={draft.due_date}
+            onChange={(e) => set("due_date")(e.target.value)}
+          />
+        </Field>
+      )}
       <TextField
         label={t.paymentTerms}
         value={draft.payment_terms}

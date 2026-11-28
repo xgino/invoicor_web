@@ -61,12 +61,17 @@ export function GeneratePanel({
       template: draft.template_slug,
       currency: draft.currency,
       language: draft.language,
+      document: draft.document_type ?? "invoice",
     });
     try {
       const blob = await makePdf(draft);
       if (file.current) URL.revokeObjectURL(file.current.url);
       const safe = draft.invoice_number.replace(/[^A-Za-z0-9_-]/g, "-") || t.fileName;
-      file.current = { url: URL.createObjectURL(blob), name: `${t.fileName}-${safe}.pdf` };
+      const base =
+        draft.document_type && draft.document_type !== "invoice"
+          ? draft.document_type.replace("_", "-")
+          : t.fileName;
+      file.current = { url: URL.createObjectURL(blob), name: `${base}-${safe}.pdf` };
       save(file.current.url, file.current.name);
       setFileName(file.current.name);
       track("gen_download");

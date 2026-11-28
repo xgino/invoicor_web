@@ -15,6 +15,7 @@ import { cx } from "@/components/ui/cx";
 import { track } from "@/lib/analytics";
 import { type Draft, MAX_ITEMS, filledItems, newDraft, newItemId } from "@/lib/generator/draft";
 import type { GeneratorExample } from "@/lib/generator/examples";
+import { isDocumentType, renumber } from "@/lib/generator/documents";
 import { clearDraft, loadDraft, saveDraft } from "@/lib/generator/storage";
 import { computeTotals, formatMoney } from "@/lib/generator/totals";
 import {
@@ -86,6 +87,12 @@ export function Generator({
     if (tpl && templates.some((t) => t.slug === tpl && t.tier === "free")) next.template_slug = tpl;
     const cur = params.get("currency")?.toUpperCase();
     if (cur && currencies.some((c) => c.code === cur)) next.currency = cur;
+    // ?doc=receipt|estimate|proforma|credit_note opens that mode (task S6; the G pages link it).
+    const doc = params.get("doc");
+    if (isDocumentType(doc) && doc !== next.document_type) {
+      next.invoice_number = renumber(next.invoice_number, next.document_type, doc);
+      next.document_type = doc;
+    }
     const lang = params.get("lang");
     if (lang && languages.some((l) => l.code === lang)) next.language = lang;
     // A line from a free tool (?item=&qty=&price=&tax=, ROADMAP T2): added to the invoice, never
