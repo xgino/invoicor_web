@@ -20,14 +20,14 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 #### G2 · /free-receipt-generator
 
 - **Key:** free receipt generator
-- **Group:** G2–G5 · **Score:** not scored · **Intent:** tool (do) · **Languages:** yes
+- **Group:** G2–G5 · **Score:** 4 (search results 2026-11-28: many dedicated pages (waveapps.com, zoho.com, getharvest.com); big brands use it as a lead funnel) · **Intent:** tool (do) · **Languages:** yes
 - **Write about:** Needs code first (chunk 44): a receipt mode in the web generator. The page says plainly that the app itself makes invoices, not receipts.
 - **Already covered (link, don't repeat):** /free-invoice-generator (“free invoice generator”)
 
 #### G3 · /free-estimate-generator
 
 - **Key:** free estimate generator · also: free quote generator; quote maker; estimate template
-- **Group:** G2–G5 · **Score:** not scored · **Intent:** tool (do) · **Languages:** yes
+- **Group:** G2–G5 · **Score:** 4 (search results 2026-11-28: many dedicated pages (housecallpro.com, quickbooks.intuit.com, thryv.com); trades software dominates: our audience) · **Intent:** tool (do) · **Languages:** yes
 - **Write about:** Needs code first (chunk 44): an estimate mode in the web generator. The page says plainly that the app has no estimates or quotes.
 - **Already covered (link, don't repeat):** /free-invoice-generator (“free invoice generator”)
 - **Notes:** Owns both keys: quote = estimate (no separate quote page).
@@ -35,7 +35,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 #### G4 · /free-proforma-invoice-generator
 
 - **Key:** proforma invoice generator · also: proforma invoice template
-- **Group:** G2–G5 · **Score:** not scored · **Intent:** tool (do) · **Languages:** yes
+- **Group:** G2–G5 · **Score:** 4 (search results 2026-11-28: many dedicated pages (billdu.com, shiprocket.in, invoicefly.com); leans to Indian GST and export tools) · **Intent:** tool (do) · **Languages:** yes
 - **Write about:** Needs code first (chunk 44): a proforma mode in the web generator (the title 'Proforma invoice', 'not a tax invoice', no invoice number sequence). Explain when a proforma is used (prepayment, customs, quotes for imports). The app itself makes invoices only.
 - **Don't write about:** What a proforma invoice is in depth: link /free-proforma-invoice-generator.
 - **Already covered (link, don't repeat):** /free-invoice-generator (“free invoice generator”)
@@ -43,7 +43,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 #### G5 · /free-credit-note-generator
 
 - **Key:** credit note generator · also: credit memo template; credit note template
-- **Group:** G2–G5 · **Score:** not scored · **Intent:** tool (do) · **Languages:** yes
+- **Group:** G2–G5 · **Score:** 3 (search results 2026-11-28: some dedicated pages (billdu.com, template.net, getonecart.com); half the page is accounting and API docs) · **Intent:** tool (do) · **Languages:** yes
 - **Write about:** Needs code first (chunk 44): a credit note mode (refers to the original invoice number, negative amounts). The app has no credit notes: say so; in the app you cancel and duplicate.
 - **Don't write about:** What a credit note is in depth: link /free-credit-note-generator.
 

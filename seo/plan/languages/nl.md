@@ -2664,7 +2664,7 @@
 
 ## I54–I73 in Dutch
 
-[ ] Industry pages for T61–T80's trades · 0/20 live in nl
+[ ] Industry pages for T61–T80's trades · 0/17 live in nl
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -2766,26 +2766,12 @@
 - **Search words:** "facturatie app voor [solar installers, in Dutch]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: system size in kW, panels and inverter, racking, permits and interconnection, progress payments; incentives change (hedge, check the current rules). Show it as their real week of invoicing from the iPhone.
 
-### I68-nl · /industries/home-stagers → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for home stagers](../industries.md#i68--industrieshome-stagers) (planned: write the English page first)
-- **Search words:** "facturatie app voor [home stagers, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: consultation fee, furniture and decor rental per month, install and de-stage, extending the rental when a house doesn't sell. Show it as their real week of invoicing from the iPhone.
-
 ### I69-nl · /industries/security-system-installers → Dutch
 
 - [ ] **Live in nl**
 - **English page:** [invoice app for security system installers](../industries.md#i69--industriessecurity-system-installers) (planned: write the English page first)
 - **Search words:** "facturatie app voor [security system installers, in Dutch]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: equipment (cameras, panels, sensors), install labor, monitoring per month (in the app: duplicate monthly), licensing in some states (hedge). Show it as their real week of invoicing from the iPhone.
-
-### I70-nl · /industries/av-installers → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for av installers](../industries.md#i70--industriesav-installers) (planned: write the English page first)
-- **Search words:** "facturatie app voor [av installers, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: TV mounting, in-wall wiring, speakers, calibration, equipment supplied or resold. Show it as their real week of invoicing from the iPhone.
 
 ### I71-nl · /industries/mold-remediation-companies → Dutch
 
@@ -2801,16 +2787,9 @@
 - **Search words:** "facturatie app voor [restoration companies, in Dutch]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: extraction, drying equipment per day (air movers, dehumidifiers), moisture logs, insurance-claim pricing (many insurers use Xactimate; mention, don't explain). Show it as their real week of invoicing from the iPhone.
 
-### I73-nl · /industries/duct-cleaners → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for duct cleaners](../industries.md#i73--industriesduct-cleaners) (planned: write the English page first)
-- **Search words:** "facturatie app voor [duct cleaners, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: per system or per vent, dryer vent add-on, sanitizing, before/after photos sent with the invoice (not attached in the app). Show it as their real week of invoicing from the iPhone.
-
 ## I74–I93 in Dutch
 
-[ ] Industry pages for T81–T100's trades · 0/20 live in nl
+[ ] Industry pages for T81–T100's trades · 0/10 live in nl
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -2835,54 +2814,12 @@
 - **Search words:** "facturatie app voor [screen printers, in Dutch]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: price per piece by quantity break, screen setup per color, garments supplied or bought, rush fees. Show it as their real week of invoicing from the iPhone.
 
-### I77-nl · /industries/embroidery-businesses → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for embroidery businesses](../industries.md#i77--industriesembroidery-businesses) (planned: write the English page first)
-- **Search words:** "facturatie app voor [embroidery businesses, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: stitch count, the digitizing fee, per piece by quantity, customer-supplied garments. Show it as their real week of invoicing from the iPhone.
-
 ### I78-nl · /industries/tailors → Dutch
 
 - [ ] **Live in nl**
 - **English page:** [invoice app for tailors](../industries.md#i78--industriestailors) (planned: write the English page first)
 - **Search words:** "facturatie app voor [tailors, in Dutch]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: per garment and alteration (hem, take in, zipper), rush, wedding dress fittings in stages. Show it as their real week of invoicing from the iPhone.
-
-### I79-nl · /industries/jewelers → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for jewelers](../industries.md#i79--industriesjewelers) (planned: write the English page first)
-- **Search words:** "facturatie app voor [jewelers, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: sizing, stone setting, soldering, cleaning, the item's description and insured value on the invoice (hedge appraisals). Show it as their real week of invoicing from the iPhone.
-
-### I80-nl · /industries/bike-mechanics → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for bike mechanics](../industries.md#i80--industriesbike-mechanics) (planned: write the English page first)
-- **Search words:** "facturatie app voor [bike mechanics, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: tune-up levels, parts and labor, e-bike work, pickup and delivery. Show it as their real week of invoicing from the iPhone.
-
-### I81-nl · /industries/small-engine-mechanics → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for small engine mechanics](../industries.md#i81--industriessmall-engine-mechanics) (planned: write the English page first)
-- **Search words:** "facturatie app voor [small engine mechanics, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: diagnostic fee, parts, labor, seasonal tune-ups, pickup fees. Show it as their real week of invoicing from the iPhone.
-
-### I82-nl · /industries/marine-mechanics → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for marine mechanics](../industries.md#i82--industriesmarine-mechanics) (planned: write the English page first)
-- **Search words:** "facturatie app voor [marine mechanics, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: haul-out and launch, engine hours, bottom paint, winterization, storage per month. Show it as their real week of invoicing from the iPhone.
-
-### I83-nl · /industries/rv-technicians → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for rv technicians](../industries.md#i83--industriesrv-technicians) (planned: write the English page first)
-- **Search words:** "facturatie app voor [rv technicians, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: mobile trip charge, roof sealing, appliances, parts with lead times. Show it as their real week of invoicing from the iPhone.
 
 ### I84-nl · /industries/towing-companies → Dutch
 
@@ -2905,33 +2842,12 @@
 - **Search words:** "facturatie app voor [owner operators, in Dutch]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: rate confirmation and load number, detention, lumper fees, fuel surcharge, the bill of lading number; factoring companies (mention). Show it as their real week of invoicing from the iPhone.
 
-### I87-nl · /industries/limo-services → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for limo services](../industries.md#i87--industrieslimo-services) (planned: write the English page first)
-- **Search words:** "facturatie app voor [limo services, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: hourly with a minimum, gratuity, tolls and parking, waiting time, airport transfers. Show it as their real week of invoicing from the iPhone.
-
-### I88-nl · /industries/photo-booth-rentals → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for photo booth rentals](../industries.md#i88--industriesphoto-booth-rentals) (planned: write the English page first)
-- **Search words:** "facturatie app voor [photo booth rentals, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: hours, prints, props and backdrops, setup and travel, the date-hold deposit. Show it as their real week of invoicing from the iPhone.
-
 ### I89-nl · /industries/party-rental-companies → Dutch
 
 - [ ] **Live in nl**
 - **English page:** [invoice app for party rental companies](../industries.md#i89--industriesparty-rental-companies) (planned: write the English page first)
 - **Search words:** "facturatie app voor [party rental companies, in Dutch]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: items per day (tents, tables, chairs), delivery and setup, a damage deposit, late returns. Show it as their real week of invoicing from the iPhone.
-
-### I90-nl · /industries/officiants → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for wedding officiants](../industries.md#i90--industriesofficiants) (planned: write the English page first)
-- **Search words:** "facturatie app voor [wedding officiants, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: ceremony fee, rehearsal, travel, custom ceremony writing, filing the license (rules vary). Show it as their real week of invoicing from the iPhone.
 
 ### I91-nl · /industries/illustrators → Dutch
 
@@ -2947,16 +2863,9 @@
 - **Search words:** "facturatie app voor [video editors, in Dutch]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: per hour or per finished minute, revision rounds, footage storage, rush delivery. Show it as their real week of invoicing from the iPhone.
 
-### I93-nl · /industries/podcast-producers → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for podcast producers](../industries.md#i93--industriespodcast-producers) (planned: write the English page first)
-- **Search words:** "facturatie app voor [podcast producers, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: per episode, editing and mixing, show notes, hosting passed through. Show it as their real week of invoicing from the iPhone.
-
 ## I94–I113 in Dutch
 
-[ ] Industry pages for T101–T120's trades · 0/19 live in nl
+[ ] Industry pages for T101–T120's trades · 0/15 live in nl
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -2974,26 +2883,12 @@
 - **Search words:** "facturatie app voor [marketing agencies, in Dutch]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: retainer plus campaigns, ad spend passed through, creative production. Show it as their real week of invoicing from the iPhone.
 
-### I96-nl · /industries/ux-designers → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for ux designers](../industries.md#i96--industriesux-designers) (planned: write the English page first)
-- **Search words:** "facturatie app voor [ux designers, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: research, wireframes, prototypes and testing by phase or sprint. Show it as their real week of invoicing from the iPhone.
-
 ### I97-nl · /industries/app-developers → Dutch
 
 - [ ] **Live in nl**
 - **English page:** [invoice app for app developers](../industries.md#i97--industriesapp-developers) (planned: write the English page first)
 - **Search words:** "facturatie app voor [app developers, in Dutch]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: milestones, app store fees passed through, maintenance after launch. Show it as their real week of invoicing from the iPhone.
-
-### I98-nl · /industries/data-analysts → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for data analysts](../industries.md#i98--industriesdata-analysts) (planned: write the English page first)
-- **Search words:** "facturatie app voor [data analysts, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: hourly or per project, dashboards and reports as deliverables, data access terms. Show it as their real week of invoicing from the iPhone.
 
 ### I100-nl · /industries/lawyers → Dutch
 
@@ -3051,13 +2946,6 @@
 - **Search words:** "facturatie app voor [dance teachers, in Dutch]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: monthly tuition, private lessons, costume and recital fees. Show it as their real week of invoicing from the iPhone.
 
-### I108-nl · /industries/swim-instructors → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for swim instructors](../industries.md#i108--industriesswim-instructors) (planned: write the English page first)
-- **Search words:** "facturatie app voor [swim instructors, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: per lesson and packages, pool rental, group vs private. Show it as their real week of invoicing from the iPhone.
-
 ### I109-nl · /industries/sports-coaches → Dutch
 
 - [ ] **Live in nl**
@@ -3079,13 +2967,6 @@
 - **Search words:** "facturatie app voor [caregivers, in Dutch]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: non-medical home care by the hour, overnights, mileage, errands; no medical claims. Show it as their real week of invoicing from the iPhone.
 
-### I112-nl · /industries/doulas → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for doulas](../industries.md#i112--industriesdoulas) (planned: write the English page first)
-- **Search words:** "facturatie app voor [doulas, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: the birth package, the deposit, on-call period, postpartum hours. Show it as their real week of invoicing from the iPhone.
-
 ### I113-nl · /industries/barbers → Dutch
 
 - [ ] **Live in nl**
@@ -3095,7 +2976,7 @@
 
 ## I114–I133 in Dutch
 
-[ ] Industry pages for T121–T140's trades · 0/20 live in nl
+[ ] Industry pages for T121–T140's trades · 0/10 live in nl
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -3113,13 +2994,6 @@
 - **Search words:** "facturatie app voor [estheticians, in Dutch]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: facials and treatments, packages, products sold. Show it as their real week of invoicing from the iPhone.
 
-### I116-nl · /industries/lash-technicians → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for lash technicians](../industries.md#i116--industrieslash-technicians) (planned: write the English page first)
-- **Search words:** "facturatie app voor [lash technicians, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: full sets and fills, removal, deposits for bookings. Show it as their real week of invoicing from the iPhone.
-
 ### I117-nl · /industries/artists → Dutch
 
 - [ ] **Live in nl**
@@ -3134,33 +3008,12 @@
 - **Search words:** "facturatie app voor [music producers, in Dutch]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: per track, mixing and mastering, beat leases vs exclusive rights, studio time. Show it as their real week of invoicing from the iPhone.
 
-### I119-nl · /industries/recording-studios → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for recording studios](../industries.md#i119--industriesrecording-studios) (planned: write the English page first)
-- **Search words:** "facturatie app voor [recording studios, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: hourly or day rates, engineer, mixing, file delivery. Show it as their real week of invoicing from the iPhone.
-
-### I120-nl · /industries/sound-engineers → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for sound engineers](../industries.md#i120--industriessound-engineers) (planned: write the English page first)
-- **Search words:** "facturatie app voor [sound engineers, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: day rates for events, equipment, load-in and overtime. Show it as their real week of invoicing from the iPhone.
-
 ### I121-nl · /industries/content-creators → Dutch
 
 - [ ] **Live in nl**
 - **English page:** [invoice app for content creators](../industries.md#i121--industriescontent-creators) (planned: write the English page first)
 - **Search words:** "facturatie app voor [content creators, in Dutch]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: deliverables per post or video, usage rights and term, exclusivity, whitelisting. Show it as their real week of invoicing from the iPhone.
-
-### I122-nl · /industries/proofreaders → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for proofreaders](../industries.md#i122--industriesproofreaders) (planned: write the English page first)
-- **Search words:** "facturatie app voor [proofreaders, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: per word or per page, levels of editing, turnaround. Show it as their real week of invoicing from the iPhone.
 
 ### I123-nl · /industries/driving-instructors → Dutch
 
@@ -3183,20 +3036,6 @@
 - **Search words:** "facturatie app voor [print shops, in Dutch]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: quantities and paper, design and proofs, finishing, delivery. Show it as their real week of invoicing from the iPhone.
 
-### I126-nl · /industries/3d-printing-services → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for 3d printing services](../industries.md#i126--industries3d-printing-services) (planned: write the English page first)
-- **Search words:** "facturatie app voor [3d printing services, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: per part by material and hours, design or modeling, setup. Show it as their real week of invoicing from the iPhone.
-
-### I127-nl · /industries/engravers → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for engravers](../industries.md#i127--industriesengravers) (planned: write the English page first)
-- **Search words:** "facturatie app voor [engravers, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: per item, setup and artwork, materials supplied or not. Show it as their real week of invoicing from the iPhone.
-
 ### I128-nl · /industries/furniture-makers → Dutch
 
 - [ ] **Live in nl**
@@ -3204,40 +3043,12 @@
 - **Search words:** "facturatie app voor [furniture makers, in Dutch]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: the design, the deposit, materials, finishing, delivery. Show it as their real week of invoicing from the iPhone.
 
-### I129-nl · /industries/glaziers → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for glaziers](../industries.md#i129--industriesglaziers) (planned: write the English page first)
-- **Search words:** "facturatie app voor [glaziers, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: glass by size and type, labor, board-ups and emergencies. Show it as their real week of invoicing from the iPhone.
-
-### I130-nl · /industries/wildlife-removal-companies → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for wildlife removal companies](../industries.md#i130--industrieswildlife-removal-companies) (planned: write the English page first)
-- **Search words:** "facturatie app voor [wildlife removal companies, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: inspection, trapping per visit, exclusion work, cleanup; local wildlife rules (hedge). Show it as their real week of invoicing from the iPhone.
-
-### I131-nl · /industries/aquarium-services → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for aquarium services](../industries.md#i131--industriesaquarium-services) (planned: write the English page first)
-- **Search words:** "facturatie app voor [aquarium services, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: monthly service visits, livestock and equipment, setups. Show it as their real week of invoicing from the iPhone.
-
 ### I132-nl · /industries/surveyors → Dutch
 
 - [ ] **Live in nl**
 - **English page:** [invoice app for surveyors](../industries.md#i132--industriessurveyors) (planned: write the English page first)
 - **Search words:** "facturatie app voor [surveyors, in Dutch]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: boundary, topographic and ALTA surveys, field crew hours, recording fees. Show it as their real week of invoicing from the iPhone.
-
-### I133-nl · /industries/professional-organizers → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for professional organizers](../industries.md#i133--industriesprofessional-organizers) (planned: write the English page first)
-- **Search words:** "facturatie app voor [professional organizers, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: hourly or per project, products bought, donation runs. Show it as their real week of invoicing from the iPhone.
 
 ## I134–I137 in Dutch
 
@@ -3395,7 +3206,7 @@
 
 ## I153–I162 in Dutch
 
-[ ] Specialist contractors · 0/8 live in nl
+[ ] Specialist contractors · 0/4 live in nl
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -3423,14 +3234,6 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): UK and EU heating engineers: boiler services, landlord safety certificates, parts and call-out fees, the registration number on every invoice (hedge). Honest: the app doesn't make gas safety certificates.
 - **Don't:** The template's content (/templates/gas-engineer): link it, don't repeat it; features outside BRAND.md §10.
 
-### I156-nl · /industries/plasterers → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for plasterers](../industries.md#i156--industriesplasterers) (planned: write the English page first)
-- **Search words:** "facturatie app voor [plasterers, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per room or per square metre, skim vs replaster, materials, day rates, invoicing at the end of a job (UK and EU first).
-- **Don't:** The template's content (/templates/plastering): link it, don't repeat it; features outside BRAND.md §10.
-
 ### I157-nl · /industries/concrete-contractors → Dutch
 
 - [ ] **Live in nl**
@@ -3439,33 +3242,9 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Flatwork by square foot, yards poured, pump and short-load fees passed on, deposits before the pour, progress billing on larger jobs.
 - **Don't:** The template's content (/templates/concrete, /templates/concrete-cutting): link it, don't repeat it; features outside BRAND.md §10.
 
-### I158-nl · /industries/low-voltage-contractors → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for low voltage contractors](../industries.md#i158--industrieslow-voltage-contractors) (planned: write the English page first)
-- **Search words:** "facturatie app voor [low voltage contractors, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per drop, certification reports, office jobs after hours, POs from GCs and IT firms.
-- **Don't:** The template's content (/templates/low-voltage-cabling): link it, don't repeat it; features outside BRAND.md §10.
-
-### I159-nl · /industries/fire-protection-companies → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for fire protection companies](../industries.md#i159--industriesfire-protection-companies) (planned: write the English page first)
-- **Search words:** "facturatie app voor [fire protection companies, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Inspection routes on a schedule, deficiency work invoiced separately, the report and licence number. Honest: no inspection reports or scheduling in the app.
-- **Don't:** The template's content (/templates/fire-protection, /templates/hood-cleaning): link it, don't repeat it; features outside BRAND.md §10.
-
-### I160-nl · /industries/scaffolding-companies → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for scaffolding companies](../industries.md#i160--industriesscaffolding-companies) (planned: write the English page first)
-- **Search words:** "facturatie app voor [scaffolding companies, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Erect and dismantle as a fixed price, weekly hire after the included period (duplicate the invoice each week), alterations, invoicing main contractors.
-- **Don't:** The template's content (/templates/scaffolding): link it, don't repeat it; features outside BRAND.md §10.
-
 ## I163–I169 in Dutch
 
-[ ] Cleaning, waste and property services · 0/3 live in nl
+[ ] Cleaning, waste and property services · 0/2 live in nl
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -3485,17 +3264,9 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per haul, tonnage overages, extra days, prohibited items, invoicing after the dump ticket comes back. Honest: no dispatch or container tracking.
 - **Don't:** The template's content (/templates/dumpster-rental): link it, don't repeat it; features outside BRAND.md §10.
 
-### I169-nl · /industries/appraisers → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for appraisers](../industries.md#i169--industriesappraisers) (planned: write the English page first)
-- **Search words:** "facturatie app voor [appraisers, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Private appraisals invoiced on delivery, AMC and lender orders, rush fees, the licence number.
-- **Don't:** The template's content (/templates/appraisal): link it, don't repeat it; features outside BRAND.md §10.
-
 ## I170–I179 in Dutch
 
-[ ] Auto shops and transport · 0/8 live in nl
+[ ] Auto shops and transport · 0/3 live in nl
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -3507,14 +3278,6 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Insurance jobs with deductibles and supplements, customer-pay work, sublets, invoicing at pickup. Honest: no estimating software (CCC, Mitchell).
 - **Don't:** The template's content (/templates/auto-body, /templates/paintless-dent-repair): link it, don't repeat it; features outside BRAND.md §10.
 
-### I171-nl · /industries/auto-glass-shops → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for auto glass shops](../industries.md#i171--industriesauto-glass-shops) (planned: write the English page first)
-- **Search words:** "facturatie app voor [auto glass shops, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Mobile installs, insurance claims and deductibles, calibration lines, invoicing at the car.
-- **Don't:** The template's content (/templates/auto-glass): link it, don't repeat it; features outside BRAND.md §10.
-
 ### I172-nl · /industries/tire-shops → Dutch
 
 - [ ] **Live in nl**
@@ -3522,30 +3285,6 @@
 - **Search words:** "facturatie app voor [tire shops, in Dutch]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Tyres, mounting, disposal fees, seasonal changeovers and storage (EU), fleet accounts monthly.
 - **Don't:** The template's content (/templates/tire-service): link it, don't repeat it; features outside BRAND.md §10.
-
-### I173-nl · /industries/window-tint-shops → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for window tint shops](../industries.md#i173--industrieswindow-tint-shops) (planned: write the English page first)
-- **Search words:** "facturatie app voor [window tint shops, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Vehicle and residential film, warranties by film, dealer accounts billed weekly.
-- **Don't:** The template's content (/templates/window-tinting): link it, don't repeat it; features outside BRAND.md §10.
-
-### I174-nl · /industries/pdr-technicians → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for pdr technicians](../industries.md#i174--industriespdr-technicians) (planned: write the English page first)
-- **Search words:** "facturatie app voor [pdr technicians, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hail work for dealers and body shops, per-panel pricing from a dent matrix, travelling hail teams invoicing from the road.
-- **Don't:** The template's content (/templates/paintless-dent-repair): link it, don't repeat it; features outside BRAND.md §10.
-
-### I175-nl · /industries/heavy-equipment-mechanics → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for heavy equipment mechanics](../industries.md#i175--industriesheavy-equipment-mechanics) (planned: write the English page first)
-- **Search words:** "facturatie app voor [heavy equipment mechanics, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Field calls with travel time, machine hours and serials, parts, invoicing on site so the customer signs off the job.
-- **Don't:** The template's content (/templates/heavy-equipment-repair): link it, don't repeat it; features outside BRAND.md §10.
 
 ### I177-nl · /industries/freight-brokers → Dutch
 
@@ -3555,17 +3294,9 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Invoicing shippers per load with accessorials, after the POD. Honest: no TMS, load board or carrier payments.
 - **Don't:** The template's content (/templates/freight-broker): link it, don't repeat it; features outside BRAND.md §10.
 
-### I179-nl · /industries/flight-instructors → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for flight instructors](../industries.md#i179--industriesflight-instructors) (planned: write the English page first)
-- **Search words:** "facturatie app voor [flight instructors, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Independent instructors: flight and ground hours, aircraft time if renting your own plane, invoices after each lesson or weekly.
-- **Don't:** The template's content (/templates/flight-instruction): link it, don't repeat it; features outside BRAND.md §10.
-
 ## I180–I190 in Dutch
 
-[ ] Professional services · 0/8 live in nl
+[ ] Professional services · 0/6 live in nl
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -3601,14 +3332,6 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Weekly invoices from approved timesheets per client. Honest: no timesheets or payroll; small agencies with a few clients.
 - **Don't:** The template's content (/templates/staffing-agency): link it, don't repeat it; features outside BRAND.md §10.
 
-### I184-nl · /industries/mediators → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for mediators](../industries.md#i184--industriesmediators) (planned: write the English page first)
-- **Search words:** "facturatie app voor [mediators, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Sessions split between parties (one invoice each), prep time, agreements.
-- **Don't:** The template's content (/templates/mediation): link it, don't repeat it; features outside BRAND.md §10.
-
 ### I188-nl · /industries/msps → Dutch
 
 - [ ] **Live in nl**
@@ -3625,35 +3348,11 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Small consulting engineers: inspection fees, project phases, stamped drawings, reimbursables.
 - **Don't:** The template's content (/templates/engineering): link it, don't repeat it; features outside BRAND.md §10.
 
-### I190-nl · /industries/environmental-consultants → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for environmental consultants](../industries.md#i190--industriesenvironmental-consultants) (planned: write the English page first)
-- **Search words:** "facturatie app voor [environmental consultants, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Phase I/II reports as fixed fees, lab costs passed through, project numbers for lenders.
-- **Don't:** The template's content (/templates/environmental-consulting): link it, don't repeat it; features outside BRAND.md §10.
-
 ## I191–I200 in Dutch
 
-[ ] Events, food and travel · 0/10 live in nl
+[ ] Events, food and travel · 0/5 live in nl
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
-
-### I191-nl · /industries/balloon-artists → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for balloon artists](../industries.md#i191--industriesballoon-artists) (planned: write the English page first)
-- **Search words:** "facturatie app voor [balloon artists, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposits on booking, garlands per foot, delivery and teardown, invoicing on site.
-- **Don't:** The template's content (/templates/balloon-decor): link it, don't repeat it; features outside BRAND.md §10.
-
-### I192-nl · /industries/entertainers → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for entertainers](../industries.md#i192--industriesentertainers) (planned: write the English page first)
-- **Search words:** "facturatie app voor [entertainers, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Shows per booking, deposits, travel, corporate POs; invoices sent from the venue.
-- **Don't:** The template's content (/templates/entertainer, /templates/face-painting): link it, don't repeat it; features outside BRAND.md §10.
 
 ### I193-nl · /industries/travel-agents → Dutch
 
@@ -3671,14 +3370,6 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Private tours and agency bookings, group tiers, entrance fees passed on. Honest: no booking system.
 - **Don't:** The template's content (/templates/tour-guide): link it, don't repeat it; features outside BRAND.md §10.
 
-### I195-nl · /industries/meal-prep-businesses → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for meal prep businesses](../industries.md#i195--industriesmeal-prep-businesses) (planned: write the English page first)
-- **Search words:** "facturatie app voor [meal prep businesses, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Weekly plans by duplicating the invoice, corporate orders, delivery fees.
-- **Don't:** The template's content (/templates/meal-prep): link it, don't repeat it; features outside BRAND.md §10.
-
 ### I196-nl · /industries/food-trucks → Dutch
 
 - [ ] **Live in nl**
@@ -3687,14 +3378,6 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Private events with minimums and deposits; the POS handles walk-up sales.
 - **Don't:** The template's content (/templates/food-truck): link it, don't repeat it; features outside BRAND.md §10.
 
-### I197-nl · /industries/event-decorators → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for event decorators](../industries.md#i197--industriesevent-decorators) (planned: write the English page first)
-- **Search words:** "facturatie app voor [event decorators, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Design fees, rental items from stock, damage and loss, deposits and balances.
-- **Don't:** The template's content (/templates/event-decor): link it, don't repeat it; features outside BRAND.md §10.
-
 ### I198-nl · /industries/wedding-vendors → Dutch
 
 - [ ] **Live in nl**
@@ -3702,14 +3385,6 @@
 - **Search words:** "facturatie app voor [wedding vendors, in Dutch]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The umbrella page for wedding businesses (planners, florists, DJs, photographers, decorators): deposit at booking, balance before the date, a final invoice that subtracts the deposit. Link each trade's page.
 - **Don't:** The template's content (/templates/deposit-invoice, /templates/final-invoice): link it, don't repeat it; features outside BRAND.md §10.
-
-### I199-nl · /industries/bartenders → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for bartenders](../industries.md#i199--industriesbartenders) (planned: write the English page first)
-- **Search words:** "facturatie app voor [bartenders, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Event packages per guest or per hour, licensing (hedge), gratuity lines.
-- **Don't:** The template's content (/templates/bartending): link it, don't repeat it; features outside BRAND.md §10.
 
 ### I200-nl · /industries/event-venues → Dutch
 
@@ -3721,7 +3396,7 @@
 
 ## I201–I209 in Dutch
 
-[ ] Creative and media · 0/9 live in nl
+[ ] Creative and media · 0/2 live in nl
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -3733,54 +3408,6 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Small production companies: shoot days, crew and kit, post-production milestones, POs and job numbers.
 - **Don't:** The template's content (/templates/film-production): link it, don't repeat it; features outside BRAND.md §10.
 
-### I202-nl · /industries/animators → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for animators](../industries.md#i202--industriesanimators) (planned: write the English page first)
-- **Search words:** "facturatie app voor [animators, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per project or per second, revision rounds, usage rights, international studio clients.
-- **Don't:** The template's content (/templates/animation): link it, don't repeat it; features outside BRAND.md §10.
-
-### I203-nl · /industries/3d-artists → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for 3d artists](../industries.md#i203--industries3d-artists) (planned: write the English page first)
-- **Search words:** "facturatie app voor [3d artists, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per render or per animation second, architects and agencies as clients, rush fees.
-- **Don't:** The template's content (/templates/3d-rendering): link it, don't repeat it; features outside BRAND.md §10.
-
-### I204-nl · /industries/fashion-designers → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for fashion designers](../industries.md#i204--industriesfashion-designers) (planned: write the English page first)
-- **Search words:** "facturatie app voor [fashion designers, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Design fees, samples, production runs with fabric deposits, wholesale orders.
-- **Don't:** The template's content (/templates/fashion-design): link it, don't repeat it; features outside BRAND.md §10.
-
-### I205-nl · /industries/fashion-stylists → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for fashion stylists](../industries.md#i205--industriesfashion-stylists) (planned: write the English page first)
-- **Search words:** "facturatie app voor [fashion stylists, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Shoot days, prep days, wardrobe budgets passed on with receipts.
-- **Don't:** The template's content (/templates/stylist, /templates/personal-shopper): link it, don't repeat it; features outside BRAND.md §10.
-
-### I206-nl · /industries/actors → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for actors](../industries.md#i206--industriesactors) (planned: write the English page first)
-- **Search words:** "facturatie app voor [actors, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Day rates, buyouts, the agent's commission, expenses; invoices in the production's currency.
-- **Don't:** The template's content (/templates/actor): link it, don't repeat it; features outside BRAND.md §10.
-
-### I207-nl · /industries/models → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for models](../industries.md#i207--industriesmodels) (planned: write the English page first)
-- **Search words:** "facturatie app voor [models, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Bookings with usage, overtime and travel, direct clients vs agency bookings.
-- **Don't:** The template's content (/templates/model): link it, don't repeat it; features outside BRAND.md §10.
-
 ### I208-nl · /industries/creative-agencies → Dutch
 
 - [ ] **Live in nl**
@@ -3789,17 +3416,9 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Small branding and design studios: project milestones, retainers, third-party costs. Distinct from marketing agencies (/industries/marketing-agencies: link).
 - **Don't:** The template's content (/templates/milestone-invoice, /templates/retainer-invoice): link it, don't repeat it; features outside BRAND.md §10.
 
-### I209-nl · /industries/game-developers → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for game developers](../industries.md#i209--industriesgame-developers) (planned: write the English page first)
-- **Search words:** "facturatie app voor [game developers, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Contract work for studios, milestones with publishers, asset sales.
-- **Don't:** The template's content (/templates/game-development): link it, don't repeat it; features outside BRAND.md §10.
-
 ## I210–I220 in Dutch
 
-[ ] Health, wellness and beauty · 0/11 live in nl
+[ ] Health, wellness and beauty · 0/2 live in nl
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -3819,81 +3438,9 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Cash-pay practices, packages, superbills for insurance (link /templates/therapy).
 - **Don't:** The template's content (/templates/chiropractic): link it, don't repeat it; features outside BRAND.md §10.
 
-### I212-nl · /industries/acupuncturists → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for acupuncturists](../industries.md#i212--industriesacupuncturists) (planned: write the English page first)
-- **Search words:** "facturatie app voor [acupuncturists, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Sessions and herbs, superbills for clients who claim (link).
-- **Don't:** The template's content (/templates/acupuncture): link it, don't repeat it; features outside BRAND.md §10.
-
-### I213-nl · /industries/speech-therapists → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for speech therapists](../industries.md#i213--industriesspeech-therapists) (planned: write the English page first)
-- **Search words:** "facturatie app voor [speech therapists, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Private clients and school contracts, evaluations, teletherapy sessions.
-- **Don't:** The template's content (/templates/speech-therapy): link it, don't repeat it; features outside BRAND.md §10.
-
-### I214-nl · /industries/occupational-therapists → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for occupational therapists](../industries.md#i214--industriesoccupational-therapists) (planned: write the English page first)
-- **Search words:** "facturatie app voor [occupational therapists, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Assessments, reports for funders, home visits with mileage.
-- **Don't:** The template's content (/templates/occupational-therapy): link it, don't repeat it; features outside BRAND.md §10.
-
-### I215-nl · /industries/locums → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for locums](../industries.md#i215--industrieslocums) (planned: write the English page first)
-- **Search words:** "facturatie app voor [locums, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Sessions across practices, monthly invoices per practice, registration numbers; pension and tax notes hedged.
-- **Don't:** The template's content (/templates/locum): link it, don't repeat it; features outside BRAND.md §10.
-
-### I216-nl · /industries/nurses → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for nurses](../industries.md#i216--industriesnurses) (planned: write the English page first)
-- **Search words:** "facturatie app voor [nurses, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Shifts per facility or private client, mileage, licence numbers.
-- **Don't:** The template's content (/templates/nursing): link it, don't repeat it; features outside BRAND.md §10.
-
-### I217-nl · /industries/midwives → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for midwives](../industries.md#i217--industriesmidwives) (planned: write the English page first)
-- **Search words:** "facturatie app voor [midwives, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Care packages in stages, birth supplies, payment plans; insurance billing differs by country (hedge).
-- **Don't:** The template's content (/templates/midwife, /templates/lactation-consultant): link it, don't repeat it; features outside BRAND.md §10.
-
-### I218-nl · /industries/holistic-practitioners → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for holistic practitioners](../industries.md#i218--industriesholistic-practitioners) (planned: write the English page first)
-- **Search words:** "facturatie app voor [holistic practitioners, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Reiki, hypnotherapy, sound healing and similar: sessions, packages, classes; no health claims.
-- **Don't:** The template's content (/templates/reiki, /templates/hypnotherapy, /templates/sleep-consultant): link it, don't repeat it; features outside BRAND.md §10.
-
-### I219-nl · /industries/spray-tan-artists → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for spray tan artists](../industries.md#i219--industriesspray-tan-artists) (planned: write the English page first)
-- **Search words:** "facturatie app voor [spray tan artists, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Mobile sessions, bridal parties, packages.
-- **Don't:** The template's content (/templates/spray-tanning): link it, don't repeat it; features outside BRAND.md §10.
-
-### I220-nl · /industries/pmu-artists → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for pmu artists](../industries.md#i220--industriespmu-artists) (planned: write the English page first)
-- **Search words:** "facturatie app voor [pmu artists, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposits to book, touch-ups, consent handled separately.
-- **Don't:** The template's content (/templates/microblading): link it, don't repeat it; features outside BRAND.md §10.
-
 ## I221–I230 in Dutch
 
-[ ] Education and childcare · 0/9 live in nl
+[ ] Education and childcare · 0/3 live in nl
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -3913,14 +3460,6 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): UK and EU home-based childminders: hours per child, funded hours vs paid hours (hedge), meals and outings.
 - **Don't:** The template's content (/templates/daycare, /templates/after-school-program): link it, don't repeat it; features outside BRAND.md §10.
 
-### I224-nl · /industries/summer-camps → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for summer camps](../industries.md#i224--industriessummer-camps) (planned: write the English page first)
-- **Search words:** "facturatie app voor [summer camps, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Weekly registrations, deposits, extended care. Honest: no registration forms.
-- **Don't:** The template's content (/templates/summer-camp): link it, don't repeat it; features outside BRAND.md §10.
-
 ### I225-nl · /industries/language-teachers → Dutch
 
 - [ ] **Live in nl**
@@ -3929,49 +3468,9 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Lesson packages, company classes, online students abroad (currencies).
 - **Don't:** The template's content (/templates/language-lessons): link it, don't repeat it; features outside BRAND.md §10.
 
-### I226-nl · /industries/corporate-trainers → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for corporate trainers](../industries.md#i226--industriescorporate-trainers) (planned: write the English page first)
-- **Search words:** "facturatie app voor [corporate trainers, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Day rates, per-participant fees, materials, POs.
-- **Don't:** The template's content (/templates/corporate-training): link it, don't repeat it; features outside BRAND.md §10.
-
-### I227-nl · /industries/speakers → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for speakers](../industries.md#i227--industriesspeakers) (planned: write the English page first)
-- **Search words:** "facturatie app voor [speakers, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposits and balances, travel, bureau commissions.
-- **Don't:** The template's content (/templates/public-speaking): link it, don't repeat it; features outside BRAND.md §10.
-
-### I228-nl · /industries/riding-instructors → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for riding instructors](../industries.md#i228--industriesriding-instructors) (planned: write the English page first)
-- **Search words:** "facturatie app voor [riding instructors, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Lesson packages, horse use, show coaching.
-- **Don't:** The template's content (/templates/horse-riding-lessons): link it, don't repeat it; features outside BRAND.md §10.
-
-### I229-nl · /industries/martial-arts-schools → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for martial arts schools](../industries.md#i229--industriesmartial-arts-schools) (planned: write the English page first)
-- **Search words:** "facturatie app voor [martial arts schools, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Monthly memberships (duplicate), belt tests, gear. Honest: no automatic membership billing.
-- **Don't:** The template's content (/templates/martial-arts): link it, don't repeat it; features outside BRAND.md §10.
-
-### I230-nl · /industries/cpr-instructors → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for cpr instructors](../industries.md#i230--industriescpr-instructors) (planned: write the English page first)
-- **Search words:** "facturatie app voor [cpr instructors, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Workplace classes per participant, certification card fees.
-- **Don't:** The template's content (/templates/cpr-training): link it, don't repeat it; features outside BRAND.md §10.
-
 ## I231–I239 in Dutch
 
-[ ] Animals, farms and outdoors · 0/9 live in nl
+[ ] Animals, farms and outdoors · 0/1 live in nl
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -3983,83 +3482,11 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Takes 'dog grooming invoice' from /industries/pet-care (dog walkers and sitters stay there): per dog by size and coat, add-ons, mobile vans invoicing in the driveway.
 - **Don't:** The template's content (/templates/dog-grooming): link it, don't repeat it; features outside BRAND.md §10.
 
-### I232-nl · /industries/kennels → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for kennels](../industries.md#i232--industrieskennels) (planned: write the English page first)
-- **Search words:** "facturatie app voor [kennels, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Nightly stays, holiday surcharges, daycare days, invoicing at checkout. Honest: no booking calendar.
-- **Don't:** The template's content (/templates/pet-boarding): link it, don't repeat it; features outside BRAND.md §10.
-
-### I233-nl · /industries/farriers → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for farriers](../industries.md#i233--industriesfarriers) (planned: write the English page first)
-- **Search words:** "facturatie app voor [farriers, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Barn visits with several horses (one invoice per owner), shoeing cycles every 6–8 weeks by duplicating the invoice.
-- **Don't:** The template's content (/templates/farrier): link it, don't repeat it; features outside BRAND.md §10.
-
-### I234-nl · /industries/stables → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for stables](../industries.md#i234--industriesstables) (planned: write the English page first)
-- **Search words:** "facturatie app voor [stables, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Monthly board per horse (duplicate), extras, farrier and vet costs passed on.
-- **Don't:** The template's content (/templates/horse-boarding): link it, don't repeat it; features outside BRAND.md §10.
-
-### I235-nl · /industries/horse-trainers → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for horse trainers](../industries.md#i235--industrieshorse-trainers) (planned: write the English page first)
-- **Search words:** "facturatie app voor [horse trainers, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Training board per month, rides per week, shows and hauling.
-- **Don't:** The template's content (/templates/horse-boarding, /templates/horse-riding-lessons): link it, don't repeat it; features outside BRAND.md §10.
-
-### I236-nl · /industries/outfitters → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for outfitters](../industries.md#i236--industriesoutfitters) (planned: write the English page first)
-- **Search words:** "facturatie app voor [outfitters, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposits a season ahead, trophy fees, lodging; invoicing from camp.
-- **Don't:** The template's content (/templates/hunting-guide): link it, don't repeat it; features outside BRAND.md §10.
-
-### I237-nl · /industries/fishing-charters → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for fishing charters](../industries.md#i237--industriesfishing-charters) (planned: write the English page first)
-- **Search words:** "facturatie app voor [fishing charters, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Trip deposits, balances on the dock, fuel surcharges.
-- **Don't:** The template's content (/templates/fishing-charter): link it, don't repeat it; features outside BRAND.md §10.
-
-### I238-nl · /industries/custom-harvesters → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for custom harvesters](../industries.md#i238--industriescustom-harvesters) (planned: write the English page first)
-- **Search words:** "facturatie app voor [custom harvesters, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per acre or hectare, hauling, fuel; invoicing farmers field by field (Lohnunternehmer, loonwerker in the local versions).
-- **Don't:** The template's content (/templates/custom-harvesting): link it, don't repeat it; features outside BRAND.md §10.
-
-### I239-nl · /industries/loggers → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for loggers](../industries.md#i239--industriesloggers) (planned: write the English page first)
-- **Search words:** "facturatie app voor [loggers, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Timber sales settlements, per-tonne hauling, firewood sales.
-- **Don't:** The template's content (/templates/logging, /templates/firewood, /templates/land-clearing): link it, don't repeat it; features outside BRAND.md §10.
-
 ## B1–B20 in Dutch
 
-[ ] Billing types I · 0/20 live in nl
+[ ] Billing types I · 0/17 live in nl
 
 - **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B1-nl · /templates/photography-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [photography deposit invoice](../billing.md#b1--templatesphotography-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "photography deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The deposit (retainer) invoice a photographer sends when a client books a date: what it secures (the date, prep time), usual sizes (25–50%), non-refundable wording and the cancellation and reschedule policy, due before the date is held. Sample: a wedding booking deposit. Show how the balance invoice later lists the deposit as a negative line. FAQs: deposit vs retainer, refundable or not, rescheduling, how it appears on the final invoice.
-- **Don't:** General photography invoice fields, usage rights and licensing (owned by /templates/photography): one sentence and a link.
 
 ### B2-nl · /templates/catering-deposit-invoice → Dutch
 
@@ -4092,14 +3519,6 @@
 - **Search words:** the Dutch term for "painting deposit invoice"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The deposit a painter takes for paint and the booked days: color selection before ordering, change orders after the deposit, interior vs exterior weather terms. Sample: an exterior repaint deposit.
 - **Don't:** Per-room and per-square-foot pricing, prep lines (owned by /templates/painting).
-
-### B6-nl · /templates/dj-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [dj deposit invoice](../billing.md#b6--templatesdj-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "dj deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The date-hold deposit for a DJ booking: deposit size, what it covers, non-refundable terms, balance due before the event, overtime rate agreed in advance. Sample: a wedding DJ deposit.
-- **Don't:** Full DJ invoice lines (hours, equipment, travel; owned by /templates/dj).
 
 ### B7-nl · /templates/construction-progress-invoice → Dutch
 
@@ -4156,14 +3575,6 @@
 - **Search words:** the Dutch term for "bookkeeping hourly invoice"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hourly bookkeeping: catch-up and clean-up work billed by the hour vs the usual monthly fixed fee, what to list per entry, year-end extras. Sample: a catch-up project of 3 months of books.
 - **Don't:** The monthly fixed-fee bookkeeping invoice (owned by /templates/bookkeeping).
-
-### B14-nl · /templates/plumbing-labor-and-materials-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [plumbing labor and materials invoice](../billing.md#b14--templatesplumbing-labor-and-materials-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "plumbing labor and materials invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Separating labor and parts: labor as hours × rate or a flat fee, each part on its own line, markup on parts (be transparent), parts vs workmanship warranty; sales tax on parts vs labor differs by state, and the app applies one tax rate per invoice (say how to handle it). Sample: a water heater replacement.
-- **Don't:** General plumbing invoice fields (owned by /templates/plumbing).
 
 ### B15-nl · /templates/electrical-labor-and-materials-invoice → Dutch
 
@@ -4378,1180 +3789,6 @@
 - **Search words:** the Dutch term for "monthly pool service invoice"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Weekly visits per month, chemicals, repairs extra; duplicate monthly.
 - **Don't:** General fields of the trade (owned by /templates/pool-service): one sentence and a link.
-
-## B41–B60 in Dutch
-
-[ ] Billing types III · 0/19 live in nl
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B41-nl · /templates/monthly-lawn-care-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [monthly lawn care invoice](../billing.md#b41--templatesmonthly-lawn-care-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "monthly lawn care invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Visits per month, seasonal extras; duplicate monthly.
-- **Don't:** General fields of the trade (owned by /templates/landscaping): one sentence and a link.
-
-### B42-nl · /templates/commercial-cleaning-monthly-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [monthly cleaning invoice](../billing.md#b42--templatescommercial-cleaning-monthly-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "monthly cleaning invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The monthly contract price, extra services, supplies.
-- **Don't:** General fields of the trade (owned by /templates/cleaning-services): one sentence and a link.
-
-### B43-nl · /templates/seasonal-snow-removal-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [seasonal snow removal invoice](../billing.md#b43--templatesseasonal-snow-removal-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "seasonal snow removal invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Seasonal contract vs per push, installments.
-- **Don't:** General fields of the trade (owned by /templates/snow-removal): one sentence and a link.
-
-### B44-nl · /templates/quarterly-pest-control-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [quarterly pest control invoice](../billing.md#b44--templatesquarterly-pest-control-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "quarterly pest control invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The plan price per quarter, callbacks included.
-- **Don't:** General fields of the trade (owned by /templates/pest-control): one sentence and a link.
-
-### B45-nl · /templates/personal-training-package-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [personal training package invoice](../billing.md#b45--templatespersonal-training-package-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "personal training package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Prepaid packs, sessions used, expiry.
-- **Don't:** General fields of the trade (owned by /templates/personal-training): one sentence and a link.
-
-### B46-nl · /templates/dog-training-package-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [dog training package invoice](../billing.md#b46--templatesdog-training-package-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "dog training package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Packages and board-and-train.
-- **Don't:** General fields of the trade (owned by /templates/dog-training): one sentence and a link.
-
-### B47-nl · /templates/monthly-music-lesson-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [monthly music lesson invoice](../billing.md#b47--templatesmonthly-music-lesson-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "monthly music lesson invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Lessons per month, missed lessons, recital fees.
-- **Don't:** General fields of the trade (owned by /templates/music-lessons): one sentence and a link.
-
-### B48-nl · /templates/photography-final-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [photography final invoice](../billing.md#b48--templatesphotography-final-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "photography final invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The balance after the deposit, extras, gallery delivery on payment.
-- **Don't:** General fields of the trade (owned by /templates/photography): one sentence and a link.
-
-### B49-nl · /templates/videography-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [videography deposit invoice](../billing.md#b49--templatesvideography-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "videography deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The date-hold deposit, balance before delivery.
-- **Don't:** General fields of the trade (owned by /templates/videography): one sentence and a link.
-
-### B50-nl · /templates/catering-final-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [catering final invoice](../billing.md#b50--templatescatering-final-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "catering final invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The final headcount, extras, the deposit subtracted.
-- **Don't:** General fields of the trade (owned by /templates/catering): one sentence and a link.
-
-### B51-nl · /templates/emergency-plumbing-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [emergency plumbing invoice](../billing.md#b51--templatesemergency-plumbing-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "emergency plumbing invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): After-hours rates, call-out fee, temporary fixes.
-- **Don't:** General fields of the trade (owned by /templates/plumbing): one sentence and a link.
-
-### B52-nl · /templates/hvac-maintenance-plan-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [hvac maintenance plan invoice](../billing.md#b52--templateshvac-maintenance-plan-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "hvac maintenance plan invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The yearly plan, visits included, discounts on repairs.
-- **Don't:** General fields of the trade (owned by /templates/hvac): one sentence and a link.
-
-### B53-nl · /templates/electrician-service-call-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [electrician service call invoice](../billing.md#b53--templateselectrician-service-call-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "electrician service call invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The trip and diagnostic fee, credited if hired.
-- **Don't:** General fields of the trade (owned by /templates/electrician): one sentence and a link.
-
-### B54-nl · /templates/appliance-repair-service-call-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [appliance repair service call invoice](../billing.md#b54--templatesappliance-repair-service-call-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "appliance repair service call invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The diagnostic fee, parts ordered, second visit.
-- **Don't:** General fields of the trade (owned by /templates/appliance-repair): one sentence and a link.
-
-### B55-nl · /templates/emergency-locksmith-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [emergency locksmith invoice](../billing.md#b55--templatesemergency-locksmith-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "emergency locksmith invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): After-hours call-out, lockout vs rekey.
-- **Don't:** General fields of the trade (owned by /templates/locksmith): one sentence and a link.
-
-### B56-nl · /templates/moving-hourly-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [moving hourly invoice](../billing.md#b56--templatesmoving-hourly-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "moving hourly invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Crew size × hours, travel time, minimums.
-- **Don't:** General fields of the trade (owned by /templates/moving): one sentence and a link.
-
-### B58-nl · /templates/graphic-design-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [graphic design deposit invoice](../billing.md#b58--templatesgraphic-design-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "graphic design deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Same fields as the templates, with a sample invoice of this billing type; link the trade's template both ways. 50% upfront, rounds of revisions, files on final payment.
-- **Don't:** General fields of the trade (owned by /templates/freelance-design): one sentence and a link.
-
-### B59-nl · /templates/virtual-assistant-retainer-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [virtual assistant retainer invoice](../billing.md#b59--templatesvirtual-assistant-retainer-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "virtual assistant retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Monthly hours block, rollover, overage.
-- **Don't:** General fields of the trade (owned by /templates/virtual-assistant): one sentence and a link.
-
-### B60-nl · /templates/handyman-labor-and-materials-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [handyman labor and materials invoice](../billing.md#b60--templateshandyman-labor-and-materials-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "handyman labor and materials invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Materials at cost or markup, labor, trip charge.
-- **Don't:** General fields of the trade (owned by /templates/handyman): one sentence and a link.
-
-## B61–B71 in Dutch
-
-[ ] Deposits: events and weddings · 0/11 live in nl
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B61-nl · /templates/photo-booth-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [photo booth deposit invoice](../billing.md#b61--templatesphoto-booth-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "photo booth deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A booking fee to hold the date (often non-refundable), the package and hours, the balance due before the event; the final invoice subtracts it.
-- **Don't:** General fields of the trade (owned by /templates/photo-booth-rental): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B62-nl · /templates/party-rental-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [party rental deposit invoice](../billing.md#b62--templatesparty-rental-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "party rental deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Two kinds on one page: the booking deposit (part of the price) and the refundable damage deposit (returned after inspection) — keep them on separate lines.
-- **Don't:** General fields of the trade (owned by /templates/party-rentals): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B63-nl · /templates/wedding-officiant-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [wedding officiant deposit invoice](../billing.md#b63--templateswedding-officiant-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "wedding officiant deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The retainer that holds the date, rehearsal and travel later, the balance before the ceremony.
-- **Don't:** General fields of the trade (owned by /templates/wedding-officiant): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B64-nl · /templates/venue-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [venue deposit invoice](../billing.md#b64--templatesvenue-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "venue deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Booking deposit plus the separate security deposit, the payment schedule to the event date, cancellation tiers by notice.
-- **Don't:** General fields of the trade (owned by /templates/event-venue): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B65-nl · /templates/balloon-decor-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [balloon decor deposit invoice](../billing.md#b65--templatesballoon-decor-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "balloon decor deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Same fields as the templates, with a sample invoice of this billing type; link the trade's template both ways and the general /templates/deposit-invoice up. 50% to book (balloons are bought for the order), the balance on delivery, rush orders paid in full.
-- **Don't:** General fields of the trade (owned by /templates/balloon-decor): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B66-nl · /templates/bartending-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [bartending deposit invoice](../billing.md#b66--templatesbartending-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "bartending deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit to book staff and stock, the final headcount date, the balance before the event.
-- **Don't:** General fields of the trade (owned by /templates/bartending): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B67-nl · /templates/limo-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [limo deposit invoice](../billing.md#b67--templateslimo-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "limo deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit on the booking, the minimum hours, overtime and gratuity settled on the final invoice.
-- **Don't:** General fields of the trade (owned by /templates/limousine-service): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B68-nl · /templates/entertainer-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [entertainer deposit invoice](../billing.md#b68--templatesentertainer-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "entertainer deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The deposit in the performance agreement, cancellation by notice period, the balance on the day.
-- **Don't:** General fields of the trade (owned by /templates/entertainer): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B69-nl · /templates/food-truck-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [food truck deposit invoice](../billing.md#b69--templatesfood-truck-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "food truck deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit against the guaranteed minimum, the final guest count, the balance after the event if sales fall short.
-- **Don't:** General fields of the trade (owned by /templates/food-truck): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B70-nl · /templates/event-decor-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [event decor deposit invoice](../billing.md#b70--templatesevent-decor-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "event decor deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A design fee plus a deposit for rentals and florals bought in, the balance two weeks before, the damage deposit on its own line.
-- **Don't:** General fields of the trade (owned by /templates/event-decor): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B71-nl · /templates/wedding-invitation-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [wedding invitation deposit invoice](../billing.md#b71--templateswedding-invitation-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "wedding invitation deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The design deposit, approval of proofs, the balance before printing (custom print can't be returned).
-- **Don't:** General fields of the trade (owned by /templates/wedding-invitations): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-## B72–B84 in Dutch
-
-[ ] Deposits: custom and made-to-order work · 0/13 live in nl
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B72-nl · /templates/custom-furniture-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [custom furniture deposit invoice](../billing.md#b72--templatescustom-furniture-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "custom furniture deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Same fields as the templates, with a sample invoice of this billing type; link the trade's template both ways and the general /templates/deposit-invoice up. 50% to start (materials), the balance on delivery, changes after approval as a new line.
-- **Don't:** General fields of the trade (owned by /templates/custom-furniture): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B73-nl · /templates/cabinet-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [cabinet deposit invoice](../billing.md#b73--templatescabinet-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "cabinet deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit when the cabinets are ordered (lead time), the install invoice later, what happens if the client cancels after ordering.
-- **Don't:** General fields of the trade (owned by /templates/cabinet-installation): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B74-nl · /templates/countertop-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [countertop deposit invoice](../billing.md#b74--templatescountertop-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "countertop deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The deposit at templating (the slab is cut to size), the balance at install, sinks and cut-outs on the final invoice.
-- **Don't:** General fields of the trade (owned by /templates/countertop-installation): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B75-nl · /templates/upholstery-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [upholstery deposit invoice](../billing.md#b75--templatesupholstery-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "upholstery deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit for fabric ordered for the piece, the balance on pickup, customer's own material (COM) without a fabric deposit.
-- **Don't:** General fields of the trade (owned by /templates/upholstery): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B76-nl · /templates/custom-jewelry-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [custom jewelry deposit invoice](../billing.md#b76--templatescustom-jewelry-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "custom jewelry deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The deposit covers metal and stones at the day's price, the balance on collection; a resize later as its own invoice.
-- **Don't:** General fields of the trade (owned by /templates/jewelry-making): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B77-nl · /templates/fashion-design-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [fashion design deposit invoice](../billing.md#b77--templatesfashion-design-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "fashion design deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Fabric and pattern deposit, fittings, the balance at the final fitting.
-- **Don't:** General fields of the trade (owned by /templates/fashion-design): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B78-nl · /templates/art-commission-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [art commission deposit invoice](../billing.md#b78--templatesart-commission-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "art commission deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A non-refundable deposit to start the sketch, the balance before delivery of the final file or piece, usage rights stated.
-- **Don't:** General fields of the trade (owned by /templates/art-commission): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B79-nl · /templates/mural-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [mural deposit invoice](../billing.md#b79--templatesmural-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "mural deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The design fee and a deposit for paint and lifts, stage payments on large walls.
-- **Don't:** General fields of the trade (owned by /templates/muralist): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B80-nl · /templates/taxidermy-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [taxidermy deposit invoice](../billing.md#b80--templatestaxidermy-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "taxidermy deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposit at drop-off (often half), the balance at pickup, the unclaimed-mount policy.
-- **Don't:** General fields of the trade (owned by /templates/taxidermy): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B81-nl · /templates/sign-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [sign deposit invoice](../billing.md#b81--templatessign-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "sign deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Same fields as the templates, with a sample invoice of this billing type; link the trade's template both ways and the general /templates/deposit-invoice up. 50% on approval of the proof, the balance on install; permits and install on the final invoice.
-- **Don't:** General fields of the trade (owned by /templates/sign-making): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B82-nl · /templates/window-treatment-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [blinds deposit invoice](../billing.md#b82--templateswindow-treatment-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "blinds deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit when custom blinds or shutters are ordered (made to measure), the balance at install.
-- **Don't:** General fields of the trade (owned by /templates/window-treatments): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B83-nl · /templates/screen-printing-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [screen printing deposit invoice](../billing.md#b83--templatesscreen-printing-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "screen printing deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Same fields as the templates, with a sample invoice of this billing type; link the trade's template both ways and the general /templates/deposit-invoice up. 50% on order (blanks bought), screens and setup in the deposit, the balance on pickup.
-- **Don't:** General fields of the trade (owned by /templates/screen-printing): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B84-nl · /templates/embroidery-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [embroidery deposit invoice](../billing.md#b84--templatesembroidery-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "embroidery deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Digitising fee and a deposit on bulk orders, the balance on delivery.
-- **Don't:** General fields of the trade (owned by /templates/embroidery): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-## B85–B97 in Dutch
-
-[ ] Deposits: contractors and home projects · 0/13 live in nl
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B85-nl · /templates/fence-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [fence deposit invoice](../billing.md#b85--templatesfence-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "fence deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit for materials before the dig, the balance on completion; state limits on contractor deposits (hedge: some states cap them).
-- **Don't:** General fields of the trade (owned by /templates/fence-installation): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B86-nl · /templates/deck-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [deck deposit invoice](../billing.md#b86--templatesdeck-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "deck deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposit for lumber or composite, permit fees on their own line, the balance after inspection; deposit caps by state (hedge).
-- **Don't:** General fields of the trade (owned by /templates/deck-building): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B87-nl · /templates/solar-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [solar deposit invoice](../billing.md#b87--templatessolar-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "solar deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The deposit at signing, equipment ordered, the next payments at install and at interconnection (progress: link /templates/solar-installation-progress-invoice).
-- **Don't:** General fields of the trade (owned by /templates/solar-installation): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B88-nl · /templates/siding-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [siding deposit invoice](../billing.md#b88--templatessiding-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "siding deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit for siding ordered by colour, the balance at completion, rot repairs found on site as a new line.
-- **Don't:** General fields of the trade (owned by /templates/siding): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B89-nl · /templates/window-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [window installation deposit invoice](../billing.md#b89--templateswindow-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "window installation deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Custom windows are made to measure: the deposit at ordering, the balance after install.
-- **Don't:** General fields of the trade (owned by /templates/window-installation): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B90-nl · /templates/remodeling-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [remodeling deposit invoice](../billing.md#b90--templatesremodeling-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "remodeling deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The deposit at signing (and its legal cap, hedge), then progress invoices (link the remodeling progress page).
-- **Don't:** General fields of the trade (owned by /templates/remodeling): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B91-nl · /templates/flooring-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [flooring deposit invoice](../billing.md#b91--templatesflooring-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "flooring deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit for material ordered by the box, the balance after install, leftover boxes returned or left.
-- **Don't:** General fields of the trade (owned by /templates/flooring): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B92-nl · /templates/tile-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [tile deposit invoice](../billing.md#b92--templatestile-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "tile deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit for tile and setting materials, the balance at grout and seal.
-- **Don't:** General fields of the trade (owned by /templates/tile-installation): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B93-nl · /templates/foundation-repair-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [foundation repair deposit invoice](../billing.md#b93--templatesfoundation-repair-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "foundation repair deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposit at signing, engineer's report and permits, the balance after the final inspection.
-- **Don't:** General fields of the trade (owned by /templates/foundation-repair): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B94-nl · /templates/well-drilling-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [well drilling deposit invoice](../billing.md#b94--templateswell-drilling-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "well drilling deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A mobilisation deposit, drilling billed per foot after, what's owed for a dry hole.
-- **Don't:** General fields of the trade (owned by /templates/well-drilling): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B95-nl · /templates/masonry-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [masonry deposit invoice](../billing.md#b95--templatesmasonry-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "masonry deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposit for stone or brick ordered, the balance at completion, weather delays.
-- **Don't:** General fields of the trade (owned by /templates/masonry): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B96-nl · /templates/concrete-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [concrete deposit invoice](../billing.md#b96--templatesconcrete-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "concrete deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposit before the pour (the plant is booked), the balance after finishing, extra yards on the final invoice.
-- **Don't:** General fields of the trade (owned by /templates/concrete): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B97-nl · /templates/paving-deposit-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [paving deposit invoice](../billing.md#b97--templatespaving-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "paving deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposit to book the crew and plant, the balance on completion, tonnage over the estimate.
-- **Don't:** General fields of the trade (owned by /templates/asphalt-paving): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-## B98–B106 in Dutch
-
-[ ] Progress invoices: construction trades · 0/9 live in nl
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B98-nl · /templates/excavation-progress-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [excavation progress invoice](../billing.md#b98--templatesexcavation-progress-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "excavation progress invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Monthly progress by quantities (cubic yards moved, trench feet) against the schedule of values, retainage.
-- **Don't:** General fields of the trade (owned by /templates/excavation): one sentence and a link; the general progress invoice (owned by /templates/construction-progress-invoice); any claim that the app tracks deposits, payments or time.
-
-### B99-nl · /templates/solar-installation-progress-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [solar progress invoice](../billing.md#b99--templatessolar-installation-progress-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "solar progress invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Payments at equipment delivery, install complete and interconnection approval; link the deposit page.
-- **Don't:** General fields of the trade (owned by /templates/solar-installation): one sentence and a link; the general progress invoice (owned by /templates/construction-progress-invoice); any claim that the app tracks deposits, payments or time.
-
-### B100-nl · /templates/drywall-progress-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [drywall progress invoice](../billing.md#b100--templatesdrywall-progress-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "drywall progress invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Billing a GC by stage (hang, tape, finish) or % complete, retainage held, change orders by number.
-- **Don't:** General fields of the trade (owned by /templates/drywall): one sentence and a link; the general progress invoice (owned by /templates/construction-progress-invoice); any claim that the app tracks deposits, payments or time.
-
-### B101-nl · /templates/insulation-progress-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [insulation progress invoice](../billing.md#b101--templatesinsulation-progress-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "insulation progress invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Commercial jobs billed by area completed per floor, retainage.
-- **Don't:** General fields of the trade (owned by /templates/insulation): one sentence and a link; the general progress invoice (owned by /templates/construction-progress-invoice); any claim that the app tracks deposits, payments or time.
-
-### B102-nl · /templates/carpentry-progress-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [carpentry progress invoice](../billing.md#b102--templatescarpentry-progress-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "carpentry progress invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Framing and finish carpentry billed by stage to a GC or owner, retainage, extras by change order.
-- **Don't:** General fields of the trade (owned by /templates/carpentry): one sentence and a link; the general progress invoice (owned by /templates/construction-progress-invoice); any claim that the app tracks deposits, payments or time.
-
-### B103-nl · /templates/window-installation-progress-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [window installation progress invoice](../billing.md#b103--templateswindow-installation-progress-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "window installation progress invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Larger jobs: windows installed per floor or elevation against the contract, retainage.
-- **Don't:** General fields of the trade (owned by /templates/window-installation): one sentence and a link; the general progress invoice (owned by /templates/construction-progress-invoice); any claim that the app tracks deposits, payments or time.
-
-### B104-nl · /templates/architect-progress-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [architect progress invoice](../billing.md#b104--templatesarchitect-progress-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "architect progress invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Fees by phase completed (schematic, design development, documents, construction administration) as % of the fee, reimbursables.
-- **Don't:** General fields of the trade (owned by /templates/architect): one sentence and a link; the general progress invoice (owned by /templates/construction-progress-invoice); any claim that the app tracks deposits, payments or time.
-
-### B105-nl · /templates/demolition-progress-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [demolition progress invoice](../billing.md#b105--templatesdemolition-progress-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "demolition progress invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Progress by area demolished and loads hauled, abatement subcontracted, retainage.
-- **Don't:** General fields of the trade (owned by /templates/demolition): one sentence and a link; the general progress invoice (owned by /templates/construction-progress-invoice); any claim that the app tracks deposits, payments or time.
-
-### B106-nl · /templates/fabrication-progress-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [steel fabrication progress invoice](../billing.md#b106--templatesfabrication-progress-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "steel fabrication progress invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Fabrication jobs billed at drawings approved, material purchased, fabrication and erection complete.
-- **Don't:** General fields of the trade (owned by /templates/welding): one sentence and a link; the general progress invoice (owned by /templates/construction-progress-invoice); any claim that the app tracks deposits, payments or time.
-
-## B107–B119 in Dutch
-
-[ ] Monthly and seasonal service invoices · 0/13 live in nl
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B107-nl · /templates/monthly-window-cleaning-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [monthly window cleaning invoice](../billing.md#b107--templatesmonthly-window-cleaning-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "monthly window cleaning invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Storefront routes: visits that month, inside or outside, skipped visits credited.
-- **Don't:** General fields of the trade (owned by /templates/window-cleaning): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B108-nl · /templates/monthly-dog-walking-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [monthly dog walking invoice](../billing.md#b108--templatesmonthly-dog-walking-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "monthly dog walking invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Walks per week × weeks, holidays at a higher rate, cancellations inside 24 hours charged.
-- **Don't:** General fields of the trade (owned by /templates/pet-sitting): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B109-nl · /templates/monthly-aquarium-maintenance-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [monthly aquarium maintenance invoice](../billing.md#b109--templatesmonthly-aquarium-maintenance-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "monthly aquarium maintenance invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Visits per month, livestock and supplies as extra lines, emergency visits.
-- **Don't:** General fields of the trade (owned by /templates/aquarium-maintenance): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B110-nl · /templates/monthly-bookkeeping-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [monthly bookkeeping invoice](../billing.md#b110--templatesmonthly-bookkeeping-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "monthly bookkeeping invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A fixed monthly fee by transaction volume, catch-up work and payroll as extras.
-- **Don't:** General fields of the trade (owned by /templates/bookkeeping): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B111-nl · /templates/monthly-seo-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [monthly seo invoice](../billing.md#b111--templatesmonthly-seo-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "monthly seo invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A monthly SEO fee, the deliverables that month, tools passed on, minimum terms.
-- **Don't:** General fields of the trade (owned by /templates/seo-services): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B112-nl · /templates/monthly-security-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [monthly security guard invoice](../billing.md#b112--templatesmonthly-security-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "monthly security guard invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hours per post per month at the contract rate, overtime and holiday rates, extra cover.
-- **Don't:** General fields of the trade (owned by /templates/security-guard): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B113-nl · /templates/property-management-fee-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [property management fee invoice](../billing.md#b113--templatesproperty-management-fee-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "property management fee invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The monthly fee (% of rent collected), leasing fees, maintenance coordination; the owner statement vs the invoice.
-- **Don't:** General fields of the trade (owned by /templates/property-management): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B114-nl · /templates/monthly-dance-class-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [monthly dance class invoice](../billing.md#b114--templatesmonthly-dance-class-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "monthly dance class invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Monthly tuition by classes per week, costume and recital fees, sibling discounts.
-- **Don't:** General fields of the trade (owned by /templates/dance-lessons): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B115-nl · /templates/weekly-home-care-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [weekly home care invoice](../billing.md#b115--templatesweekly-home-care-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "weekly home care invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hours per day × days that week, overnight and weekend rates, mileage for errands.
-- **Don't:** General fields of the trade (owned by /templates/caregiving): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B116-nl · /templates/monthly-courier-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [monthly courier invoice](../billing.md#b116--templatesmonthly-courier-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "monthly courier invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Business accounts: every delivery that month by date and job number, waiting time, fuel surcharge.
-- **Don't:** General fields of the trade (owned by /templates/courier): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B117-nl · /templates/pool-opening-closing-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [pool opening and closing invoice](../billing.md#b117--templatespool-opening-closing-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "pool opening and closing invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Seasonal openings and closings with chemicals, cover handling and winterising; the monthly service invoice is separate.
-- **Don't:** General fields of the trade (owned by /templates/pool-service): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B118-nl · /templates/sprinkler-winterization-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [sprinkler winterization invoice](../billing.md#b118--templatessprinkler-winterization-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "sprinkler winterization invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Autumn blowouts and spring start-ups per zone, repairs found during start-up.
-- **Don't:** General fields of the trade (owned by /templates/irrigation): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B119-nl · /templates/seasonal-gutter-cleaning-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [seasonal gutter cleaning invoice](../billing.md#b119--templatesseasonal-gutter-cleaning-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "seasonal gutter cleaning invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Spring and autumn visits on one contract, billed per visit or as a season.
-- **Don't:** General fields of the trade (owned by /templates/gutter-cleaning): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-## B120–B129 in Dutch
-
-[ ] Retainers for professionals · 0/10 live in nl
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B120-nl · /templates/legal-retainer-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [legal retainer invoice](../billing.md#b120--templateslegal-retainer-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "legal retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The advance into the client trust account, hours drawn against it, the remaining balance, replenishment; trust-account rules hedged (no legal advice).
-- **Don't:** General fields of the trade (owned by /templates/attorney): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-### B121-nl · /templates/marketing-retainer-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [marketing agency retainer invoice](../billing.md#b121--templatesmarketing-retainer-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "marketing agency retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A monthly retainer for a scope of work, out-of-scope work billed apart, ad spend not included.
-- **Don't:** General fields of the trade (owned by /templates/marketing-agency): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-### B122-nl · /templates/copywriting-retainer-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [copywriting retainer invoice](../billing.md#b122--templatescopywriting-retainer-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "copywriting retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A monthly number of pieces or words, unused work by the agreement, rush pieces as extras.
-- **Don't:** General fields of the trade (owned by /templates/copywriting): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-### B123-nl · /templates/graphic-design-retainer-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [graphic design retainer invoice](../billing.md#b123--templatesgraphic-design-retainer-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "graphic design retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A monthly block of design hours, the request log as lines, overage at the hourly rate.
-- **Don't:** General fields of the trade (owned by /templates/freelance-design): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-### B124-nl · /templates/ux-retainer-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [ux design retainer invoice](../billing.md#b124--templatesux-retainer-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "ux design retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A monthly product-design retainer by days per month, sprints delivered.
-- **Don't:** General fields of the trade (owned by /templates/ux-design): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-### B125-nl · /templates/private-investigator-retainer-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [private investigator retainer invoice](../billing.md#b125--templatesprivate-investigator-retainer-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "private investigator retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The retainer paid upfront, hours and expenses drawn against it, the refund of what's unused.
-- **Don't:** General fields of the trade (owned by /templates/private-investigator): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-### B126-nl · /templates/financial-advisor-retainer-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [financial advisor retainer invoice](../billing.md#b126--templatesfinancial-advisor-retainer-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "financial advisor retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A flat annual or quarterly retainer for ongoing planning (duplicate each quarter), what's included.
-- **Don't:** General fields of the trade (owned by /templates/financial-advisor): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-### B127-nl · /templates/accounting-retainer-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [accounting retainer invoice](../billing.md#b127--templatesaccounting-retainer-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "accounting retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A fixed monthly fee for a package (bookkeeping review, payroll, quarterly returns), out-of-scope work billed apart.
-- **Don't:** General fields of the trade (owned by /templates/accounting): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-### B128-nl · /templates/expert-witness-retainer-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [expert witness retainer invoice](../billing.md#b128--templatesexpert-witness-retainer-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "expert witness retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The initial retainer, hours drawn against it, deposition and trial days at their own rates.
-- **Don't:** General fields of the trade (owned by /templates/expert-witness): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-### B129-nl · /templates/video-editing-retainer-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [video editing retainer invoice](../billing.md#b129--templatesvideo-editing-retainer-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "video editing retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A monthly number of videos for a creator or brand, extra revisions, rush edits.
-- **Don't:** General fields of the trade (owned by /templates/video-editing): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-## B130–B136 in Dutch
-
-[ ] Hourly billing for professionals and care · 0/7 live in nl
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B130-nl · /templates/legal-hourly-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [legal hourly invoice](../billing.md#b130--templateslegal-hourly-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "legal hourly invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Time entries in tenths of an hour per task, rates per lawyer or paralegal, costs advanced; link the retainer page.
-- **Don't:** General fields of the trade (owned by /templates/attorney): one sentence and a link; the general hourly invoice (owned by /templates/hourly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B131-nl · /templates/it-hourly-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [it services hourly invoice](../billing.md#b131--templatesit-hourly-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "it services hourly invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Ad hoc support by the hour with a minimum, remote vs on-site rates, after-hours.
-- **Don't:** General fields of the trade (owned by /templates/it-services): one sentence and a link; the general hourly invoice (owned by /templates/hourly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B132-nl · /templates/translation-hourly-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [translation hourly invoice](../billing.md#b132--templatestranslation-hourly-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "translation hourly invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Work that isn't per word (editing, review, DTP, project management) by the hour; link the per-word page.
-- **Don't:** General fields of the trade (owned by /templates/translation): one sentence and a link; the general hourly invoice (owned by /templates/hourly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B133-nl · /templates/video-editing-hourly-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [video editing hourly invoice](../billing.md#b133--templatesvideo-editing-hourly-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "video editing hourly invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Edit hours by day, revision rounds included, render and export time.
-- **Don't:** General fields of the trade (owned by /templates/video-editing): one sentence and a link; the general hourly invoice (owned by /templates/hourly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B134-nl · /templates/home-care-hourly-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [home care hourly invoice](../billing.md#b134--templateshome-care-hourly-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "home care hourly invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hours per visit with a minimum, rates by time of day, mileage; link the weekly page.
-- **Don't:** General fields of the trade (owned by /templates/caregiving): one sentence and a link; the general hourly invoice (owned by /templates/hourly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B135-nl · /templates/data-analysis-hourly-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [data analysis hourly invoice](../billing.md#b135--templatesdata-analysis-hourly-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "data analysis hourly invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hours per task (cleaning, modelling, dashboards), meetings, tools passed on.
-- **Don't:** General fields of the trade (owned by /templates/data-analysis): one sentence and a link; the general hourly invoice (owned by /templates/hourly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B136-nl · /templates/ux-design-hourly-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [ux design hourly invoice](../billing.md#b136--templatesux-design-hourly-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "ux design hourly invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hours per phase (research, wireframes, testing), workshops at a day rate.
-- **Don't:** General fields of the trade (owned by /templates/ux-design): one sentence and a link; the general hourly invoice (owned by /templates/hourly-invoice); any claim that the app tracks deposits, payments or time.
-
-## B137–B146 in Dutch
-
-[ ] Packages: lessons, wellness and coaching · 0/10 live in nl
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B137-nl · /templates/swim-lesson-package-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [swim lesson package invoice](../billing.md#b137--templatesswim-lesson-package-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "swim lesson package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A block of lessons paid upfront, make-ups for missed lessons, pool fees.
-- **Don't:** General fields of the trade (owned by /templates/swim-lessons): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B138-nl · /templates/yoga-class-pack-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [yoga class pack invoice](../billing.md#b138--templatesyoga-class-pack-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "yoga class pack invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Class packs and private series, expiry dates, studio vs private.
-- **Don't:** General fields of the trade (owned by /templates/yoga): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B139-nl · /templates/massage-package-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [massage package invoice](../billing.md#b139--templatesmassage-package-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "massage package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Prepaid series (5 or 10 sessions) at a discount, expiry, sessions used so far.
-- **Don't:** General fields of the trade (owned by /templates/massage-therapy): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B140-nl · /templates/driving-lesson-package-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [driving lesson package invoice](../billing.md#b140--templatesdriving-lesson-package-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "driving lesson package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Blocks of lessons, the test-day fee, missed-lesson charges.
-- **Don't:** General fields of the trade (owned by /templates/driving-instructor): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B141-nl · /templates/riding-lesson-package-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [riding lesson package invoice](../billing.md#b141--templatesriding-lesson-package-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "riding lesson package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Lesson blocks, school horse vs own horse, expiry.
-- **Don't:** General fields of the trade (owned by /templates/horse-riding-lessons): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B142-nl · /templates/nutrition-package-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [nutrition package invoice](../billing.md#b142--templatesnutrition-package-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "nutrition package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A programme (assessment + follow-ups + meal plans) in one or more payments.
-- **Don't:** General fields of the trade (owned by /templates/nutrition): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B143-nl · /templates/facial-package-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [facial package invoice](../billing.md#b143--templatesfacial-package-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "facial package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Treatment series (peels, microneedling) paid upfront, products separate.
-- **Don't:** General fields of the trade (owned by /templates/esthetician): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B144-nl · /templates/coaching-package-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [sports coaching package invoice](../billing.md#b144--templatescoaching-package-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "sports coaching package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Private sessions in blocks, team clinics per player.
-- **Don't:** General fields of the trade (owned by /templates/sports-coaching): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B145-nl · /templates/language-lesson-package-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [language lesson package invoice](../billing.md#b145--templateslanguage-lesson-package-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "language lesson package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Lesson blocks, company courses per participant, materials.
-- **Don't:** General fields of the trade (owned by /templates/language-lessons): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B146-nl · /templates/physiotherapy-package-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [physiotherapy package invoice](../billing.md#b146--templatesphysiotherapy-package-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "physiotherapy package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A treatment plan of sessions paid upfront, health-insurance claims per session (hedge).
-- **Don't:** General fields of the trade (owned by /templates/physiotherapy): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-## B147–B157 in Dutch
-
-[ ] Service calls, emergencies and insurance jobs · 0/11 live in nl
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B147-nl · /templates/garage-door-service-call-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [garage door service call invoice](../billing.md#b147--templatesgarage-door-service-call-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "garage door service call invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The service call fee, credited if repaired, parts, after-hours rates.
-- **Don't:** General fields of the trade (owned by /templates/garage-door-repair): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B148-nl · /templates/emergency-towing-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [emergency towing invoice](../billing.md#b148--templatesemergency-towing-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "emergency towing invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hook-up fee, mileage, after-hours and winching, motor club or insurance billing.
-- **Don't:** General fields of the trade (owned by /templates/towing): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B149-nl · /templates/emergency-tree-removal-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [emergency tree removal invoice](../billing.md#b149--templatesemergency-tree-removal-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "emergency tree removal invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Storm call-outs at emergency rates, crane and crew hours, insurance claims (hedge).
-- **Don't:** General fields of the trade (owned by /templates/tree-service): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B150-nl · /templates/emergency-drain-cleaning-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [emergency drain cleaning invoice](../billing.md#b150--templatesemergency-drain-cleaning-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "emergency drain cleaning invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): After-hours call-outs, the trip fee, camera inspection offered after.
-- **Don't:** General fields of the trade (owned by /templates/drain-cleaning): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B151-nl · /templates/emergency-board-up-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [emergency board up invoice](../billing.md#b151--templatesemergency-board-up-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "emergency board up invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Board-up after a break-in or storm, the return visit to glaze, insurance billing.
-- **Don't:** General fields of the trade (owned by /templates/glazier): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B152-nl · /templates/refrigeration-service-call-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [refrigeration service call invoice](../billing.md#b152--templatesrefrigeration-service-call-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "refrigeration service call invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Emergency rates, refrigerant by weight, stock-loss risk noted, the maintenance contract offered.
-- **Don't:** General fields of the trade (owned by /templates/commercial-refrigeration): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B153-nl · /templates/restaurant-equipment-service-call-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [restaurant equipment service call invoice](../billing.md#b153--templatesrestaurant-equipment-service-call-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "restaurant equipment service call invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Trip charge, diagnosis, parts on order and the return visit.
-- **Don't:** General fields of the trade (owned by /templates/restaurant-equipment-repair): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B154-nl · /templates/field-service-call-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [field service call invoice](../billing.md#b154--templatesfield-service-call-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "field service call invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Travel time both ways, the service truck rate, labor on site, parts.
-- **Don't:** General fields of the trade (owned by /templates/heavy-equipment-repair): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B155-nl · /templates/call-out-charge-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [call out charge invoice](../billing.md#b155--templatescall-out-charge-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "call out charge invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The call-out charge (UK), the first hour, parts, out-of-hours rates.
-- **Don't:** General fields of the trade (owned by /templates/gas-engineer): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B156-nl · /templates/water-damage-insurance-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [water damage insurance invoice](../billing.md#b156--templateswater-damage-insurance-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "water damage insurance invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Emergency extraction, drying equipment per day, the claim number, the deductible and the insurer's share on one invoice.
-- **Don't:** General fields of the trade (owned by /templates/water-damage-restoration): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B157-nl · /templates/mold-remediation-insurance-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [mold remediation insurance invoice](../billing.md#b157--templatesmold-remediation-insurance-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "mold remediation insurance invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Containment and removal, testing, the claim number and what the policy covers (hedge).
-- **Don't:** General fields of the trade (owned by /templates/mold-remediation): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-## B158–B166 in Dutch
-
-[ ] Milestones: creative, tech and engineering projects · 0/9 live in nl
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B158-nl · /templates/game-development-milestone-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [game development milestone invoice](../billing.md#b158--templatesgame-development-milestone-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "game development milestone invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Publisher milestones (prototype, alpha, beta, gold), acceptance criteria, advances against royalties (hedge).
-- **Don't:** General fields of the trade (owned by /templates/game-development): one sentence and a link; the general milestone invoice (owned by /templates/milestone-invoice); any claim that the app tracks deposits, payments or time.
-
-### B159-nl · /templates/animation-milestone-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [animation milestone invoice](../billing.md#b159--templatesanimation-milestone-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "animation milestone invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Script and storyboard, animatic, final animation, delivery; revisions per stage.
-- **Don't:** General fields of the trade (owned by /templates/animation): one sentence and a link; the general milestone invoice (owned by /templates/milestone-invoice); any claim that the app tracks deposits, payments or time.
-
-### B160-nl · /templates/film-production-milestone-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [film production milestone invoice](../billing.md#b160--templatesfilm-production-milestone-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "film production milestone invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Pre-production, shoot, rough cut, final delivery; the production's PO.
-- **Don't:** General fields of the trade (owned by /templates/film-production): one sentence and a link; the general milestone invoice (owned by /templates/milestone-invoice); any claim that the app tracks deposits, payments or time.
-
-### B161-nl · /templates/engineering-milestone-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [engineering milestone invoice](../billing.md#b161--templatesengineering-milestone-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "engineering milestone invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Phases (study, design, permitting, construction support) as % of the fee.
-- **Don't:** General fields of the trade (owned by /templates/engineering): one sentence and a link; the general milestone invoice (owned by /templates/milestone-invoice); any claim that the app tracks deposits, payments or time.
-
-### B162-nl · /templates/illustration-milestone-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [illustration milestone invoice](../billing.md#b162--templatesillustration-milestone-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "illustration milestone invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Book projects: sketches, final art, delivery, the advance and kill fee.
-- **Don't:** General fields of the trade (owned by /templates/illustration): one sentence and a link; the general milestone invoice (owned by /templates/milestone-invoice); any claim that the app tracks deposits, payments or time.
-
-### B163-nl · /templates/music-production-milestone-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [music production milestone invoice](../billing.md#b163--templatesmusic-production-milestone-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "music production milestone invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Pre-production, tracking, mixing, mastering per song or album, points or royalties (hedge).
-- **Don't:** General fields of the trade (owned by /templates/music-production): one sentence and a link; the general milestone invoice (owned by /templates/milestone-invoice); any claim that the app tracks deposits, payments or time.
-
-### B164-nl · /templates/marketing-project-milestone-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [marketing project milestone invoice](../billing.md#b164--templatesmarketing-project-milestone-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "marketing project milestone invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Campaign projects: strategy, creative, launch, report; link the retainer page.
-- **Don't:** General fields of the trade (owned by /templates/marketing-agency): one sentence and a link; the general milestone invoice (owned by /templates/milestone-invoice); any claim that the app tracks deposits, payments or time.
-
-### B165-nl · /templates/technical-writing-milestone-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [technical writing milestone invoice](../billing.md#b165--templatestechnical-writing-milestone-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "technical writing milestone invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Outline, first draft, review, final; documentation sets per release.
-- **Don't:** General fields of the trade (owned by /templates/technical-writing): one sentence and a link; the general milestone invoice (owned by /templates/milestone-invoice); any claim that the app tracks deposits, payments or time.
-
-### B166-nl · /templates/environmental-consulting-phase-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [environmental consulting phase invoice](../billing.md#b166--templatesenvironmental-consulting-phase-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "environmental consulting phase invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Phase II sampling and lab results, reporting, remediation oversight by phase.
-- **Don't:** General fields of the trade (owned by /templates/environmental-consulting): one sentence and a link; the general milestone invoice (owned by /templates/milestone-invoice); any claim that the app tracks deposits, payments or time.
-
-## B167–B173 in Dutch
-
-[ ] Final invoices: events and custom work · 0/7 live in nl
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B167-nl · /templates/dj-final-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [dj final invoice](../billing.md#b167--templatesdj-final-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "dj final invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The balance after the deposit, overtime played on the night, the final invoice before or after the event.
-- **Don't:** General fields of the trade (owned by /templates/dj): one sentence and a link; the general final invoice (owned by /templates/final-invoice); any claim that the app tracks deposits, payments or time.
-
-### B168-nl · /templates/event-planner-final-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [event planner final invoice](../billing.md#b168--templatesevent-planner-final-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "event planner final invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The planning fee balance, vendor payments passed on, the deposit subtracted.
-- **Don't:** General fields of the trade (owned by /templates/event-planning): one sentence and a link; the general final invoice (owned by /templates/final-invoice); any claim that the app tracks deposits, payments or time.
-
-### B169-nl · /templates/florist-final-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [florist final invoice](../billing.md#b169--templatesflorist-final-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "florist final invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Final counts two weeks out, the deposit subtracted, rentals and delivery.
-- **Don't:** General fields of the trade (owned by /templates/florist): one sentence and a link; the general final invoice (owned by /templates/final-invoice); any claim that the app tracks deposits, payments or time.
-
-### B170-nl · /templates/band-final-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [band final invoice](../billing.md#b170--templatesband-final-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "band final invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The balance due on the day, overtime sets, travel.
-- **Don't:** General fields of the trade (owned by /templates/musician): one sentence and a link; the general final invoice (owned by /templates/final-invoice); any claim that the app tracks deposits, payments or time.
-
-### B171-nl · /templates/venue-final-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [venue final invoice](../billing.md#b171--templatesvenue-final-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "venue final invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The final bill after the event: F&B over the minimum, overtime, damage from the security deposit.
-- **Don't:** General fields of the trade (owned by /templates/event-venue): one sentence and a link; the general final invoice (owned by /templates/final-invoice); any claim that the app tracks deposits, payments or time.
-
-### B172-nl · /templates/party-rental-final-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [party rental final invoice](../billing.md#b172--templatesparty-rental-final-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "party rental final invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): After pickup: missing or damaged items, late returns, the deposit settled.
-- **Don't:** General fields of the trade (owned by /templates/party-rentals): one sentence and a link; the general final invoice (owned by /templates/final-invoice); any claim that the app tracks deposits, payments or time.
-
-### B173-nl · /templates/custom-furniture-final-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [custom furniture final invoice](../billing.md#b173--templatescustom-furniture-final-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "custom furniture final invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The balance on delivery, approved changes, delivery and install.
-- **Don't:** General fields of the trade (owned by /templates/custom-furniture): one sentence and a link; the general final invoice (owned by /templates/final-invoice); any claim that the app tracks deposits, payments or time.
-
-## B174–B178 in Dutch
-
-[ ] Per-unit billing: per word, mile and minute · 0/5 live in nl
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B174-nl · /templates/proofreading-per-word-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [proofreading per word invoice](../billing.md#b174--templatesproofreading-per-word-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "proofreading per word invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per word or per 1,000 words by level (proofread, copy-edit), turnaround tiers.
-- **Don't:** General fields of the trade (owned by /templates/proofreading): one sentence and a link; the general service invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B175-nl · /templates/voice-over-per-word-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [voice over per word invoice](../billing.md#b175--templatesvoice-over-per-word-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "voice over per word invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per word or per finished minute, usage and buyouts, pickups.
-- **Don't:** General fields of the trade (owned by /templates/voice-over): one sentence and a link; the general service invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B176-nl · /templates/courier-per-mile-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [courier per mile invoice](../billing.md#b176--templatescourier-per-mile-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "courier per mile invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per mile with a base fee, waiting time, weight surcharges; link the monthly account page.
-- **Don't:** General fields of the trade (owned by /templates/courier): one sentence and a link; the general service invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B177-nl · /templates/towing-per-mile-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [towing per mile invoice](../billing.md#b177--templatestowing-per-mile-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "towing per mile invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hook-up fee + per mile loaded, storage per day; link the emergency page.
-- **Don't:** General fields of the trade (owned by /templates/towing): one sentence and a link; the general service invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B178-nl · /templates/trucking-rate-per-mile-invoice → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [trucking rate per mile invoice](../billing.md#b178--templatestrucking-rate-per-mile-invoice) (planned: write the English page first)
-- **Search words:** the Dutch term for "trucking rate per mile invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Loaded miles × rate, deadhead, fuel surcharge, detention; the rate confirmation number.
-- **Don't:** General fields of the trade (owned by /templates/trucking): one sentence and a link; the general service invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
 
 ## D1–D20 in Dutch
 
@@ -5824,16 +4061,9 @@
 
 ## TL16–TL25 in Dutch
 
-[ ] Free tools II · 0/8 live in nl
+[ ] Free tools II · 0/5 live in nl
 
 - **For every tool page:** The local rates and presets (number format, currency, VAT), local units (metric), the local slug in the route table.
-
-### TL17-nl · /tools/hourly-to-salary-calculator → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [hourly to salary calculator](../tools.md#tl17--toolshourly-to-salary-calculator) (planned: write the English page first)
-- **Search words:** "[hourly to salary, in Dutch] berekenen"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hourly rate × hours × weeks = yearly, and back; link the hourly rate calculator (that one is for freelancers setting a rate).
 
 ### TL18-nl · /tools/day-rate-calculator → Dutch
 
@@ -5841,20 +4071,6 @@
 - **English page:** [day rate calculator](../tools.md#tl18--toolsday-rate-calculator) (planned: write the English page first)
 - **Search words:** "[day rate, in Dutch] berekenen"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A day rate from an hourly rate or a yearly target; half days; link the hourly rate calculator.
-
-### TL19-nl · /tools/overtime-calculator → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [overtime calculator](../tools.md#tl19--toolsovertime-calculator) (planned: write the English page first)
-- **Search words:** "[overtime, in Dutch] berekenen"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Regular and overtime hours and the multiplier (1.5×, 2×) = the amount; the rules for employees differ by country (hedge); for invoicing contractors' overtime.
-
-### TL20-nl · /tools/price-per-square-foot-calculator → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [price per square foot calculator](../tools.md#tl20--toolsprice-per-square-foot-calculator) (planned: write the English page first)
-- **Search words:** "[price per square foot, in Dutch] berekenen"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Area (with a rooms helper) × price, or total ÷ area; square meters in metric languages; for trades (flooring, painting).
 
 ### TL21-nl · /tools/break-even-calculator → Dutch
 
@@ -5886,7 +4102,7 @@
 
 ## TL26–TL45 in Dutch
 
-[ ] Pricing calculators for trades · 0/20 live in nl
+[ ] Pricing calculators for trades · 0/14 live in nl
 
 - **For every tool page:** The local rates and presets (number format, currency, VAT), local units (metric), the local slug in the route table.
 
@@ -5978,38 +4194,6 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Sheets from wall and ceiling area + waste, mud, tape and screws per sheet (stated assumptions), hang and finish labor per sheet or square foot, a price step per finish level.
 - **Don't:** The drywall template's content (link it: /templates/drywall); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
 
-### TL37-nl · /tools/flooring-installation-cost-calculator → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [flooring installation cost calculator](../tools.md#tl37--toolsflooring-installation-cost-calculator) (planned: write the English page first)
-- **Search words:** "[flooring installation cost, in Dutch] berekenen"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Area + waste by layout (straight, diagonal, herringbone), material per square foot (pro- or client-supplied), underlayment, removing the old floor, labor per square foot, transitions and stairs.
-- **Don't:** The flooring template's content (link it: /templates/flooring); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
-
-### TL38-nl · /tools/tile-installation-cost-calculator → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [tile installation cost calculator](../tools.md#tl38--toolstile-installation-cost-calculator) (planned: write the English page first)
-- **Search words:** "[tile installation cost, in Dutch] berekenen"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Area + waste by tile size and pattern, tiles per box, thinset and grout bags (assumptions), labor per square foot by surface (floor, wall, shower), prep (backer board, waterproofing).
-- **Don't:** The tile-installation template's content (link it: /templates/tile-installation); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
-
-### TL39-nl · /tools/fence-installation-cost-calculator → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [fence installation cost calculator](../tools.md#tl39--toolsfence-installation-cost-calculator) (planned: write the English page first)
-- **Search words:** "[fence installation cost, in Dutch] berekenen"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Length → posts at a spacing, panels or pickets, concrete bags per post, gates; material per foot at the pro's prices, labor per foot, removing the old fence, a permit line.
-- **Don't:** The fence-installation template's content (link it: /templates/fence-installation); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
-
-### TL40-nl · /tools/deck-building-cost-calculator → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [deck cost calculator](../tools.md#tl40--toolsdeck-building-cost-calculator) (planned: write the English page first)
-- **Search words:** "[deck cost, in Dutch] berekenen"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Deck area, joists at spacing, decking boards, footings, railing per linear foot, stairs per step; material at the pro's prices (pressure-treated or composite), labor per square foot, permit.
-- **Don't:** The deck-building template's content (link it: /templates/deck-building); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
-
 ### TL41-nl · /tools/roofing-estimate-calculator → Dutch
 
 - [ ] **Live in nl**
@@ -6018,14 +4202,6 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Footprint × pitch factor → squares, waste by roof complexity, bundles per square, underlayment, tear-off layers, flashing and ridge, labor per square.
 - **Don't:** The roofing template's content (link it: /templates/roofing); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
 
-### TL42-nl · /tools/concrete-cost-calculator → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [concrete cost calculator](../tools.md#tl42--toolsconcrete-cost-calculator) (planned: write the English page first)
-- **Search words:** "[concrete cost, in Dutch] berekenen"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Slab volume (length × width × thickness → cubic yards or m³, + waste), ready-mix per yard or bags, rebar or mesh, forms, finish, labor per square foot, a short-load fee under the supplier's minimum.
-- **Don't:** The concrete template's content (link it: /templates/concrete); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
-
 ### TL43-nl · /tools/pool-cleaning-pricing-calculator → Dutch
 
 - [ ] **Live in nl**
@@ -6033,14 +4209,6 @@
 - **Search words:** "[pool cleaning pricing, in Dutch] berekenen"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. A monthly route price: visits a month × time per visit × rate, chemicals included or billed, pool size and screen enclosure, travel; a green-to-clean as its own price.
 - **Don't:** The pool-service template's content (link it: /templates/pool-service); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
-
-### TL44-nl · /tools/catering-cost-calculator → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [catering cost calculator](../tools.md#tl44--toolscatering-cost-calculator) (planned: write the English page first)
-- **Search words:** "[catering cost, in Dutch] berekenen"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Per guest: food cost per head ÷ the target food-cost share (e.g. 30%) → menu price, staff hours × rate, rentals, travel, service charge and gratuity as their own lines, the deposit share.
-- **Don't:** The catering template's content (link it: /templates/catering); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
 
 ### TL45-nl · /tools/cake-pricing-calculator → Dutch
 
@@ -6192,7 +4360,7 @@
 
 ## TL76–TL90 in Dutch
 
-[ ] Job costing and materials for contractors · 0/13 live in nl
+[ ] Job costing and materials for contractors · 0/4 live in nl
 
 - **For every tool page:** The local rates and presets (number format, currency, VAT), local units (metric), the local slug in the route table.
 
@@ -6227,78 +4395,6 @@
 - **Search words:** "[equipment cost per hour, in Dutch] berekenen"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Purchase price, life, resale, fuel, maintenance, insurance ÷ hours a year → the hourly rate to charge for a machine.
 - **Don't:** What /templates/equipment-rental already explains (link it); rates without a source and date.
-
-### TL82-nl · /tools/insulation-cost-calculator → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [insulation cost calculator](../tools.md#tl82--toolsinsulation-cost-calculator) (planned: write the English page first)
-- **Search words:** "[insulation cost, in Dutch] berekenen"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Area × the depth for the target R-value (or U-value) by material (batts, blown), bags or rolls needed, labour per square foot.
-- **Don't:** What /templates/insulation already explains (link it); rates without a source and date.
-
-### TL83-nl · /tools/siding-cost-calculator → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [siding cost calculator](../tools.md#tl83--toolssiding-cost-calculator) (planned: write the English page first)
-- **Search words:** "[siding cost, in Dutch] berekenen"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Wall area minus openings → squares + waste, trim and J-channel by linear foot, removal of old siding, labour per square.
-- **Don't:** What /templates/siding already explains (link it); rates without a source and date.
-
-### TL84-nl · /tools/paver-cost-calculator → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [paver cost calculator](../tools.md#tl84--toolspaver-cost-calculator) (planned: write the English page first)
-- **Search words:** "[paver cost, in Dutch] berekenen"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Area → pavers by size + waste, base gravel and sand by depth, edging, labour per square foot.
-- **Don't:** What /templates/masonry already explains (link it); rates without a source and date.
-
-### TL85-nl · /tools/retaining-wall-cost-calculator → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [retaining wall cost calculator](../tools.md#tl85--toolsretaining-wall-cost-calculator) (planned: write the English page first)
-- **Search words:** "[retaining wall cost, in Dutch] berekenen"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Length × height → blocks, caps, base and drainage gravel, labour per face foot; walls over a set height need an engineer (hedge).
-- **Don't:** What /templates/masonry already explains (link it); rates without a source and date.
-
-### TL86-nl · /tools/landscape-material-calculator → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [landscape material calculator](../tools.md#tl86--toolslandscape-material-calculator) (planned: write the English page first)
-- **Search words:** "[landscape material, in Dutch] berekenen"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Area × depth → cubic yards or m³ of mulch, gravel or topsoil, bags vs bulk, delivery, the price to put on the invoice.
-- **Don't:** What /templates/landscaping already explains (link it); rates without a source and date.
-
-### TL87-nl · /tools/sod-cost-calculator → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [sod cost calculator](../tools.md#tl87--toolssod-cost-calculator) (planned: write the English page first)
-- **Search words:** "[sod cost, in Dutch] berekenen"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Area → pallets or rolls of sod, soil prep, labour per square foot, watering in.
-- **Don't:** What /templates/landscaping already explains (link it); rates without a source and date.
-
-### TL88-nl · /tools/gutter-installation-cost-calculator → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [gutter installation cost calculator](../tools.md#tl88--toolsgutter-installation-cost-calculator) (planned: write the English page first)
-- **Search words:** "[gutter installation cost, in Dutch] berekenen"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Linear feet by material, downspouts by count and height, guards, removal of old gutters.
-- **Don't:** What /templates/gutter-installation already explains (link it); rates without a source and date.
-
-### TL89-nl · /tools/epoxy-floor-cost-calculator → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [epoxy floor cost calculator](../tools.md#tl89--toolsepoxy-floor-cost-calculator) (planned: write the English page first)
-- **Search words:** "[epoxy floor cost, in Dutch] berekenen"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Area → kits or gallons by system and coats, grinding and crack repair, flakes, labour per square foot.
-- **Don't:** What /templates/epoxy-flooring already explains (link it); rates without a source and date.
-
-### TL90-nl · /tools/wallpaper-calculator → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [wallpaper calculator](../tools.md#tl90--toolswallpaper-calculator) (planned: write the English page first)
-- **Search words:** "[wallpaper, in Dutch] berekenen"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Wall area, roll size and pattern repeat → rolls needed + waste, removal and hanging labour per roll.
-- **Don't:** What /templates/wallpaper-installation already explains (link it); rates without a source and date.
 
 ## TL91–TL106 in Dutch
 
@@ -6575,6 +4671,84 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Same blueprint as the invoice generator page. The page says plainly that the app itself makes invoices only. A work order for a job: client and site, the work to do, parts and hours used, the technician, a line for the client's signature on paper; then turn it into an invoice in one click (prefill the invoice generator with the lines). For trades: plumbing, HVAC, repairs.
 - **Don't:** The estimate before the job (/free-estimate-generator); labor and materials invoices (/templates/labor-and-materials-invoice: link it).
 
+## GU1–GU10 in Dutch
+
+[ ] Guides I: writing, sending and getting paid for an invoice · 0/9 live in nl
+
+- **For every guide page:** The question as people in that country ask it (their search words), answered under that country's rules and habits (payment terms, reminders, the documents they use), with the local sources and dates; local templates and tools linked.
+
+### GU1-nl · /guides/how-to-write-an-invoice → Dutch
+
+- [ ] **Live in nl**
+- **English page:** [how to write an invoice](../guides.md#gu1--guideshow-to-write-an-invoice) (planned: write the English page first)
+- **Search words:** the Dutch term for "how to write an invoice"; known local terms: rechnung schreiben (de), factuur maken (nl), comment faire une facture (fr), cómo hacer una factura (es)
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Needs task S7 (the guide page type). The parent guide: the things every invoice needs (seller and buyer details, invoice number, issue and due date, line items with qty × rate, subtotal, tax, total, payment details, terms), in order, with a worked example (math checked); the extra fields some clients or countries require (PO number, VAT or tax ID, supply date), hedged, linking the country pages once they exist; three ways to make one (the free generator, a template, the app on iPhone), honest about each. FAQ: can I write an invoice by hand, do I need a business to invoice, what if I make a mistake (credit note, revised invoice).
+- **Don't:** Trade fields (the trade templates: link 3); each invoice type in depth (D pages: link deposit, final, freelance); country rules (CT and LO pages); numbering (/tools/invoice-number-generator).
+
+### GU2-nl · /guides/what-is-an-invoice → Dutch
+
+- [ ] **Live in nl**
+- **English page:** [what is an invoice](../guides.md#gu2--guideswhat-is-an-invoice) (planned: write the English page first)
+- **Search words:** the Dutch term for "what is an invoice"
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Needs task S7 (the guide page type). The definition in two sentences, then: who sends one and when (after the work, before payment), how it differs from a quote, a receipt and a bill (one line each, linking the two comparison guides), the kinds of invoices (a short list linking the D pages: deposit, final, hourly, commercial …), an annotated real sample, and why it matters (the record for tax, getting paid). FAQ: is an invoice a legal document, is an invoice the same as a bill, who keeps the invoice.
+- **Don't:** The step by step (/guides/how-to-write-an-invoice: link it); the comparisons in depth (/guides/invoice-vs-receipt, /guides/quote-vs-invoice); each type in depth (the D pages).
+
+### GU3-nl · /guides/invoice-vs-receipt → Dutch
+
+- [ ] **Live in nl**
+- **English page:** [invoice vs receipt](../guides.md#gu3--guidesinvoice-vs-receipt) (planned: write the English page first)
+- **Search words:** the Dutch term for "invoice vs receipt"; known local terms: Rechnung oder Quittung (de), factuur of kwitantie (nl), facture ou reçu (fr), factura o recibo (es)
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Needs task S7 (the guide page type). A side-by-side table (when it's sent, what it asks for or proves, the fields, who keeps it), the order in a real sale (quote → invoice → payment → receipt), when you need both and when a paid invoice is enough (marking an invoice paid: the app does that), the same job as an invoice and as a receipt. FAQ: can an invoice be a receipt, does a receipt need a number, which one do I need for taxes (hedged).
+- **Don't:** Making a receipt (/free-receipt-generator once it exists: link it); the paid invoice document (/templates/paid-invoice).
+
+### GU4-nl · /guides/quote-vs-invoice → Dutch
+
+- [ ] **Live in nl**
+- **English page:** [quote vs invoice](../guides.md#gu4--guidesquote-vs-invoice) (planned: write the English page first)
+- **Search words:** the Dutch term for "quote vs invoice"; known local terms: Angebot vs Rechnung (de), offerte vs factuur (nl), devis vs facture (fr), presupuesto vs factura (es)
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Needs task S7 (the guide page type). A table (before or after the work, binding or not, what it asks for), quote vs estimate in one paragraph (a fixed price vs a best guess), how a quote turns into an invoice (the same lines, the deposit, changes as change orders), the same job as a quote and as the final invoice. Honest: the app makes invoices, not quotes; the free estimate generator once it exists (G3). FAQ: is a quote binding (hedged), can I invoice more than the quote, does a quote need a number.
+- **Don't:** Making an estimate (/free-estimate-generator: link it); deposits (/templates/deposit-invoice); change orders (/templates/change-order-invoice).
+
+### GU5-nl · /guides/net-30 → Dutch
+
+- [ ] **Live in nl**
+- **English page:** [net 30 payment terms](../guides.md#gu5--guidesnet-30) (planned: write the English page first)
+- **Search words:** the Dutch term for "net 30 payment terms"; known local terms: Zahlungsziel (de), betalingstermijn (nl), délai de paiement (fr: LO60–LO66 has a local page, run the key check), plazo de pago (es)
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Needs task S7 (the guide page type). Net 30 in one sentence (due 30 days after the invoice date), then the other terms (due on receipt, net 7/15/60/90, EOM, 2/10 net 30) in a table with what each means and who uses it; how to write terms on the invoice (the wording plus a real due date); choosing terms for small jobs vs business clients; legal limits where they exist (EU Late Payment Directive, sourced and dated); a worked example with dates. FAQ: does net 30 include weekends, when does it start, can I charge a late fee after it.
+- **Don't:** Due date math (/tools/due-date-calculator), early-payment discounts (/tools/early-payment-discount-calculator), late fees and interest (/tools/late-fee-calculator, /tools/late-payment-interest-calculator): link them, don't compute.
+
+### GU6-nl · /guides/how-to-send-an-invoice → Dutch
+
+- [ ] **Live in nl**
+- **English page:** [how to send an invoice](../guides.md#gu6--guideshow-to-send-an-invoice) (planned: write the English page first)
+- **Search words:** the Dutch term for "how to send an invoice"; known local terms: Rechnung per E-Mail versenden (de), factuur versturen (nl), envoyer une facture (fr), enviar una factura (es)
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Needs task S7 (the guide page type). The ways (email with a PDF, a link, a message app, post) and when each fits; three sample invoice emails with subject lines (a new client, a regular client, a large job with a deposit already paid); naming the PDF; when to send. One hedged paragraph on B2B e-invoicing coming in Europe. Honest app facts: the app shares the PDF by email or any app from the iPhone share sheet (BRAND.md §10). FAQ: should the invoice be in the email body, how do I know they got it, can I send it by WhatsApp.
+- **Don't:** Reminders after the due date (/guides/unpaid-invoice); e-invoicing rules per country (the LO pages).
+
+### GU8-nl · /guides/how-to-invoice-as-a-freelancer → Dutch
+
+- [ ] **Live in nl**
+- **English page:** [how to invoice as a freelancer](../guides.md#gu8--guideshow-to-invoice-as-a-freelancer) (planned: write the English page first)
+- **Search words:** the Dutch term for "how to invoice as a freelancer"; known local terms: als Freiberufler Rechnung schreiben (de), factureren als zzp'er (nl), facturer en freelance (fr), cómo facturar como autónomo (es)
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Needs task S7 (the guide page type). The process from the first client: agree the rate and terms in writing, what to ask the client for (legal name, billing email, PO number, tax ID), how to bill (per project, hourly, day rate, deposit then final: link the D pages), send and track, set money aside for tax (hedged per country), foreign clients (currency, reverse charge: link). A worked first freelance invoice. Only what BRAND.md §10 backs up. FAQ: do I need a business to invoice, a client asks for a W-9 or a tax number, how much to charge (link /tools/hourly-rate-calculator).
+- **Don't:** The freelance invoice document (/templates/freelance-invoice), the app pitch (/industries/freelancers once it exists), the field templates (design, writing, web): link them.
+
+### GU9-nl · /guides/how-to-make-an-invoice-on-iphone → Dutch
+
+- [ ] **Live in nl**
+- **English page:** [how to make an invoice on iphone](../guides.md#gu9--guideshow-to-make-an-invoice-on-iphone) (planned: write the English page first)
+- **Search words:** the Dutch term for "how to make an invoice on iphone"
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Needs task S7 (the guide page type). The honest options on an iPhone: a Pages or Numbers template, a web generator in Safari (ours, free), an invoice app (Invoicor: the steps with real app screens, from a new client to sending the PDF). A comparison table (time, look, saved clients, numbering, paid status). Only what BRAND.md §10 backs up; say what the app doesn't do (no estimates, reminders or recurring invoices). FAQ: is it free, can I add my logo, can I send it by WhatsApp.
+- **Don't:** The feature list (/features once it exists), pricing (/#pricing), the help pages per screen (/help).
+
+### GU10-nl · /guides/how-to-track-invoices → Dutch
+
+- [ ] **Live in nl**
+- **English page:** [how to track invoices](../guides.md#gu10--guideshow-to-track-invoices) (planned: write the English page first)
+- **Search words:** the Dutch term for "how to track invoices"; known local terms: Rechnungen im Blick behalten / offene Posten (de), facturen bijhouden (nl), suivi des factures (fr), control de facturas (es)
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Needs task S7 (the guide page type). Seller's side: the statuses an invoice goes through (draft, sent, paid, overdue, cancelled), three ways to keep track (a spreadsheet with the columns to use, accounting software, an invoice app) with what each costs in time, a weekly 10-minute routine (what's due, what's late, who to chase), numbering so nothing goes missing, what to keep for tax and for how long (hedged, link the country rules). Honest app facts: the app shows each invoice's paid status and keeps the history (BRAND.md §10); it doesn't sync with a bank or send reminders. FAQ: how long to keep invoices, spreadsheet or app, what counts as overdue.
+- **Don't:** Chasing a late payment (/guides/unpaid-invoice); numbering math (/tools/invoice-number-generator); accounts payable (bills you receive): not our angle.
+
 ## CT1–CT7 in Dutch
 
 [ ] Country pages I (English-speaking countries + EU reverse charge) · 0/1 live in nl
@@ -6698,3 +4872,17 @@
 - **Search words:** the Dutch term for "invoicor data security"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Where the data lives (servers in Germany: BRAND.md), that Invoicor never handles payments (you paste your own payment link), how to export or delete your data and account (check the app and the privacy policy), who can see it. Only what's true today; no certificates or audits unless we have them.
 - **Don't:** The privacy policy text (/privacy: link it, don't repeat it).
+
+## P20–P20 in Dutch
+
+[ ] The guides hub · 0/1 live in nl
+
+- **For every hub page:** The same facts (BRAND.md §10), written naturally in that language.
+
+### P20-nl · /guides → Dutch
+
+- [ ] **Live in nl**
+- **English page:** [invoicing guides](../core.md#p20--guides) (planned: write the English page first)
+- **Search words:** the Dutch term for "invoicing guides"
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Needs task S7 (the guide page type). The hub of the GU guides (RULES.md §5 P, hubs): H1, a 2–3 sentence intro, a card per guide (from the data), a short explainer that walks an invoice from quote to payment and links each guide at its step, FAQ (3–5), one CTA. JSON-LD CollectionPage with an ItemList.
+- **Don't:** The templates hub (/templates) and the tools hub (/tools): link them.

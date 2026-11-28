@@ -7,7 +7,7 @@
 > Is a key taken? `npm run pages -- --check "plumbing deposit invoice"` (`--lang de` for German).
 > The site test fails when this file or the CSV is behind the site.
 
-**378 live pages** · last change 2026-11-28 · 1045 more planned in [PLAN.md](PLAN.md)
+**378 live pages** · last change 2026-11-28 · 811 more planned in [PLAN.md](PLAN.md)
 
 ## Counts
 

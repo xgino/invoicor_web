@@ -863,6 +863,8 @@ const TYPE_NOTES = {
     'A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".',
   tool: "The local rates and presets (number format, currency, VAT), local units (metric), the local slug in the route table.",
   generator: "The local document name and its rules there; the local generator presets.",
+  guide:
+    "The question as people in that country ask it (their search words), answered under that country's rules and habits (payment terms, reminders, the documents they use), with the local sources and dates; local templates and tools linked.",
   country:
     "That country's own terms for the rule (the local terms list), with the local official source.",
   trust: "The same facts (BRAND.md §10), written naturally in that language.",

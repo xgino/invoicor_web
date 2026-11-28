@@ -3,7 +3,7 @@
 > **Generated, don't edit by hand.** Rules: [RULES.md](../RULES.md); pages and briefs:
 > `seo/pages/`; then `npm run pages`. Back to the [plan](../PLAN.md).
 
-**11 done · 8 planned**
+**11 done · 9 planned**
 
 ## Direction
 
@@ -13,7 +13,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 
 **P1** `/` invoice app iphone · **P2** `/templates` invoice templates · **P3** `/industries` invoicing software by industry · **P4** `/compare` invoice app alternatives · **P5** `/help` invoicor help · **P6** `/affiliate` invoicor affiliate program · **P7** `/terms` invoicor terms of service · **P8** `/privacy` invoicor privacy policy · **P9** `/android` invoicor for android: coming soon · **P10** `/about` about invoicor · **P11** `/contact` contact invoicor
 
-## Planned (8)
+## Planned (9)
 
 ### P12–P15: Features, security, the countries hub and the German Impressum (4)
 
@@ -44,33 +44,43 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Group:** P12–P15 · **Score:** not scored · **Intent:** legal · **Languages:** local (written in de)
 - **Write about:** Needs your details first (roadmap H7): the legal notice German law requires for business sites aimed at Germany (§5 DDG: name and address of the operator, email, register and VAT ID if any: check). Linked from the footer of every page; noindex is fine.
 
-### Not in a group yet: on hold: file downloads (53) (4)
+### P16–P19: Invoice templates as files: Word, Excel, Google Docs, PDF (4)
 
 #### P16 · /templates/invoice-template-word
 
 - **Key:** invoice template word
-- **Group:** on hold: file downloads (53) · **Score:** not scored · **Intent:** download · **Languages:** en-only
+- **Group:** P16–P19 · **Score:** 4 (search results 2026-11-28: many dedicated pages (freshbooks.com, smartsheet.com, wise.com); people want a real .docx: needs S5) · **Intent:** download · **Languages:** en-only
 - **Write about:** On hold: we don't offer a Word download (S1-n). Only build this when there's a real .docx file to download (chunk 53).
 - **Notes:** Big-volume quick wins
 
 #### P17 · /templates/invoice-template-excel
 
 - **Key:** invoice template excel
-- **Group:** on hold: file downloads (53) · **Score:** not scored · **Intent:** download · **Languages:** en-only
+- **Group:** P16–P19 · **Score:** 4 (search results 2026-11-28: many dedicated pages (vertex42.com, smartsheet.com, create.microsoft.com); Microsoft and Vertex42 rank: needs a real .xlsx (S5)) · **Intent:** download · **Languages:** en-only
 - **Write about:** On hold: we don't offer an Excel download (S1-n). Only with a real .xlsx file (chunk 53).
 - **Notes:** Big-volume quick wins
 
 #### P18 · /templates/invoice-template-google-docs
 
 - **Key:** invoice template google docs
-- **Group:** on hold: file downloads (53) · **Score:** not scored · **Intent:** download · **Languages:** en-only
+- **Group:** P16–P19 · **Score:** 4 (search results 2026-11-28: many dedicated pages (freshbooks.com, waveapps.com, smartsheet.com); Google Docs has no built-in invoice template; vendors fill the gap) · **Intent:** download · **Languages:** en-only
 - **Write about:** On hold: needs a real Google Docs copy link (chunk 53).
 - **Notes:** Big-volume quick wins
 
 #### P19 · /templates/invoice-template-pdf
 
 - **Key:** invoice template pdf
-- **Group:** on hold: file downloads (53) · **Score:** not scored · **Intent:** download · **Languages:** en-only
+- **Group:** P16–P19 · **Score:** 4 (search results 2026-11-28: many dedicated pages (wise.com, xero.com, smartsheet.com); people want a fillable or editable PDF) · **Intent:** download · **Languages:** en-only
 - **Write about:** On hold: the generator already makes PDFs; check for overlap before building (chunk 53).
 - **Don't write about:** The free generator (/free-invoice-generator).
 - **Notes:** Big-volume quick wins
+
+### P20–P20: The guides hub (1)
+
+#### P20 · /guides
+
+- **Key:** invoicing guides · also: how to invoice; invoice guide
+- **Group:** P20–P20 · **Score:** not scored · **Intent:** hub · **Languages:** yes
+- **Write about:** Needs task S7 (the guide page type). The hub of the GU guides (RULES.md §5 P, hubs): H1, a 2–3 sentence intro, a card per guide (from the data), a short explainer that walks an invoice from quote to payment and links each guide at its step, FAQ (3–5), one CTA. JSON-LD CollectionPage with an ItemList.
+- **Don't write about:** The templates hub (/templates) and the tools hub (/tools): link them.
+- **Notes:** a language version once that language has guides

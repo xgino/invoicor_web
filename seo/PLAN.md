@@ -8,7 +8,7 @@
 > exists today: [PAGES.md](PAGES.md). Data: [pages/](pages/) (`id`, `brief`,
 > `avoid`), groups and tasks: `scripts/pages-items.mjs`. After any change: `npm run pages`.
 
-**378 / 4,000 pages live** (9%) · planned: 955 English and local pages + 7,842 language versions · **9,175 when everything is built** (fewer after the demand gate parks the weak ones)
+**378 / 4,000 pages live** (9%) · planned: 725 English and local pages + 5,622 language versions · **6,725 when everything is built** (fewer after the demand gate parks the weak ones)
 
 ## How to run
 
@@ -35,46 +35,47 @@ Say which: "do D4" (one page and its language versions), "do D4-de" (one languag
 | Category | Page IDs | Groups | Pages done | Pages to build | Languages done |
 |---|---|---|---|---|---|
 | [Trade templates](#trade-templates-t) | T1–T313 | 20 | 50 | 263 | 50/2802 |
-| [Billing-type templates](#billing-type-templates-b) | B1–B178 | 15 | 0 | 177 | 0/1770 |
+| [Billing-type templates](#billing-type-templates-b) | B1–B178 | 15 | 0 | 37 | 0/370 |
 | [Invoice types (general documents)](#invoice-types-general-documents-d) | D1–D30 | 2 | 16 | 10 | 65/156 |
-| [Industry pages ("invoice app for …")](#industry-pages-invoice-app-for--i) | I1–I239 | 20 | 43 | 196 | 10/2207 |
+| [Industry pages ("invoice app for …")](#industry-pages-invoice-app-for--i) | I1–I239 | 20 | 43 | 111 | 10/1467 |
 | [Compare pages ("{competitor} alternative")](#compare-pages-competitor-alternative-c) | C1–C97 | 11 | 20 | 77 | none |
-| [Free tools](#free-tools-tl) | TL1–TL113 | 10 | 4 | 109 | 40/910 |
+| [Free tools](#free-tools-tl) | TL1–TL113 | 10 | 4 | 89 | 40/730 |
 | [Country pages (English)](#country-pages-english-ct) | CT1–CT39 | 6 | 0 | 39 | 0/10 |
 | [Local pages (in the country's own language)](#local-pages-in-the-countrys-own-language-lo) | LO1–LO74 | 8 | 0 | 71 | none |
 | [Generators](#generators-g) | G1–G10 | 3 | 1 | 9 | 10/100 |
-| [Core pages, hubs, trust and legal](#core-pages-hubs-trust-and-legal-p) | P1–P19 | 3 | 11 | 4 | 58/120 |
+| [Guides](#guides-gu) | GU1–GU10 | 1 | 0 | 10 | 0/90 |
+| [Core pages, hubs, trust and legal](#core-pages-hubs-trust-and-legal-p) | P1–P20 | 5 | 11 | 9 | 58/130 |
 
 ## Best next (by score)
 
-The groups that can be built now (no task in the way), best first: the average `score` of their planned pages (blank counts as 3; how to score: [RULES.md §3](RULES.md#3-planning-new-items)), ties in the suggested order below. 0 of 955 planned pages are scored.
+The groups that can be built now (no task in the way), best first: the average `score` of their planned pages (blank counts as 3; how to score: [RULES.md §3](RULES.md#3-planning-new-items)), ties in the suggested order below. 238 of 725 planned pages are scored.
 
 | # | Group | Pages to build | Score | Scored |
 |---|---|---|---|---|
-| 1 | [B1–B20](#b1b20-billing-types-i) Billing types I | 20 | 3.0 | 0/20 |
-| 2 | [T51–T60](#t51t60-10-trades-notary-home-inspection-it-services-) 10 trades: notary, home inspection, IT services … | 10 | 3.0 | 0/10 |
-| 3 | [I44–I53](#i44i53-industry-pages-for-t51t60s-trades) Industry pages for T51–T60's trades | 10 | 3.0 | 0/10 |
-| 4 | [TL5–TL15](#tl5tl15-free-tools-i) Free tools I | 11 | 3.0 | 0/11 |
-| 5 | [I138–I143](#i138i143-one-trade-per-page-split-the-combined-industry-pages) One trade per page: split the combined industry pages | 6 | 3.0 | 0/6 |
-| 6 | [I144–I152](#i144i152-who-invoices-self-employed-freelancers-sellers) Who invoices: self-employed, freelancers, sellers | 9 | 3.0 | 0/9 |
-| 7 | [T61–T80](#t61t80-home-and-property-services) Home and property services | 20 | 3.0 | 0/20 |
-| 8 | [I54–I73](#i54i73-industry-pages-for-t61t80s-trades) Industry pages for T61–T80's trades | 20 | 3.0 | 0/20 |
-| 9 | [C21–C40](#c21c40-20-more-compares-english-only) 20 more compares (English only) | 20 | 3.0 | 0/20 |
-| 10 | [B21–B40](#b21b40-billing-types-ii) Billing types II | 20 | 3.0 | 0/20 |
-| 11 | [T81–T100](#t81t100-makers-repair-transport-events) Makers, repair, transport, events | 20 | 3.0 | 0/20 |
-| 12 | [I74–I93](#i74i93-industry-pages-for-t81t100s-trades) Industry pages for T81–T100's trades | 20 | 3.0 | 0/20 |
-| 13 | [LO13–LO32](#lo13lo32-local-rivals-in-their-own-language-hl9) Local rivals, in their own language (HL9) | 20 | 3.0 | 0/20 |
-| 14 | [TL16–TL25](#tl16tl25-free-tools-ii) Free tools II | 10 | 3.0 | 0/10 |
-| 15 | [G2–G5](#g2g5-document-generators-receipt-estimate-proforma-credit-note) Document generators (receipt, estimate, proforma, credit note) | 4 | 3.0 | 0/4 |
+| 1 | [T141–T156](#t141t156-trades-with-demand-of-their-own-auto-repair-auto-body-architect-) Trades with demand of their own: auto repair, auto body, architect … | 16 | 3.3 | 8/16 |
+| 2 | [C21–C40](#c21c40-20-more-compares-english-only) 20 more compares (English only) | 20 | 3.3 | 5/20 |
+| 3 | [T51–T60](#t51t60-10-trades-notary-home-inspection-it-services-) 10 trades: notary, home inspection, IT services … | 10 | 3.2 | 3/10 |
+| 4 | [TL5–TL15](#tl5tl15-free-tools-i) Free tools I | 11 | 3.2 | 6/11 |
+| 5 | [I138–I143](#i138i143-one-trade-per-page-split-the-combined-industry-pages) One trade per page: split the combined industry pages | 6 | 3.2 | 3/6 |
+| 6 | [T101–T120](#t101t120-professional-wellness-care) Professional, wellness, care | 20 | 3.1 | 8/20 |
+| 7 | [B1–B20](#b1b20-billing-types-i) Billing types I | 17 | 3.1 | 6/17 |
+| 8 | [T81–T100](#t81t100-makers-repair-transport-events) Makers, repair, transport, events | 20 | 3.0 | 3/20 |
+| 9 | [T61–T80](#t61t80-home-and-property-services) Home and property services | 20 | 3.0 | 0/20 |
+| 10 | [I153–I162](#i153i162-specialist-contractors) Specialist contractors | 4 | 3.0 | 2/4 |
+| 11 | [LO13–LO32](#lo13lo32-local-rivals-in-their-own-language-hl9) Local rivals, in their own language (HL9) | 20 | 3.0 | 0/20 |
+| 12 | [TL55–TL62](#tl55tl62-tax-tools-for-the-self-employed) Tax tools for the self-employed | 8 | 3.0 | 2/8 |
+| 13 | [TL46–TL54](#tl46tl54-vat-and-gst-calculators-per-country-english) VAT and GST calculators per country (English) | 9 | 3.0 | 0/9 |
+| 14 | [D21–D30](#d21d30-invoice-types-ii-special-cases-self-billing-revised-paid-po-) Invoice types II: special cases (self-billing, revised, paid, PO …) | 10 | 3.0 | 0/10 |
+| 15 | [B21–B40](#b21b40-billing-types-ii) Billing types II | 20 | 3.0 | 0/20 |
 
-And 54 more ready groups. Waiting for a task: **S4** (TL26–TL45, TL76–TL90, TL91–TL106, TL107–TL113) · **S3** (CT1–CT7, CT8–CT13, CT14–CT23, CT24–CT31, CT32–CT35, CT36–CT39, LO1–LO12, LO33–LO40, LO41–LO45, LO46–LO51, LO52–LO59, LO60–LO66, LO67–LO71).
+And 39 more ready groups. Waiting for a task: **S4** (TL26–TL45, TL76–TL90, TL91–TL106, TL107–TL113) · **S6** (G2–G5, G6–G10) · **S7** (GU1–GU10, P20–P20) · **S3** (CT1–CT7, CT8–CT13, CT14–CT23, CT24–CT31, CT32–CT35, CT36–CT39, LO1–LO12, LO33–LO40, LO41–LO45, LO46–LO51, LO52–LO59, LO60–LO66, LO67–LO71) · **S5** (P16–P19).
 
 ## Suggested order
 
 The groups and tasks in the order that pays off most (parents first, bigger searches first, code
 before the pages that need it). A group's language versions follow once its English pages are live.
 
-~~S1~~ → ~~D1–D20~~ → **B1–B20** → **T51–T60** → **I44–I53** → **TL5–TL15** → ~~P10–P11~~ → **I138–I143** → **I144–I152** → **S3** → **CT1–CT7** → **T61–T80** → **I54–I73** → **C21–C40** → **S2** → **CT8–CT13** → **B21–B40** → **T81–T100** → **I74–I93** → **LO1–LO12** → **LO13–LO32** → **TL16–TL25** → **G2–G5** → **T101–T120** → **I94–I113** → **B41–B60** → **T121–T140** → **I114–I133** → **S4** → **TL26–TL45** → **T141–T156** → **I134–I137** → **CT14–CT23** → **T157–T174** → **T175–T192** → **T193–T207** → **T208–T222** → **T223–T237** → **T238–T252** → **T253–T262** → **T263–T274** → **T275–T289** → **T290–T301** → **T302–T313** → **I153–I162** → **I163–I169** → **I170–I179** → **I180–I190** → **I191–I200** → **I201–I209** → **I210–I220** → **I221–I230** → **I231–I239** → **B61–B71** → **B72–B84** → **B85–B97** → **B98–B106** → **B107–B119** → **B120–B129** → **B130–B136** → **B137–B146** → **B147–B157** → **B158–B166** → **B167–B173** → **B174–B178** → **TL46–TL54** → **TL55–TL62** → **TL63–TL75** → **TL76–TL90** → **TL91–TL106** → **TL107–TL113** → **CT24–CT31** → **CT32–CT35** → **CT36–CT39** → **LO33–LO40** → **LO41–LO45** → **LO46–LO51** → **LO52–LO59** → **LO60–LO66** → **LO67–LO71** → **C41–C48** → **C49–C54** → **C55–C59** → **C60–C68** → **C69–C74** → **C75–C81** → **C82–C87** → **C88–C92** → **C93–C97** → **D21–D30** → **G6–G10** → **P12–P15**
+~~S1~~ → ~~D1–D20~~ → ~~P10–P11~~ → **T141–T156** → **I144–I152** → **C21–C40** → **TL5–TL15** → **TL63–TL75** → **S6** → **G2–G5** → **S5** → **P16–P19** → **S7** → **GU1–GU10** → **P20–P20** → **B1–B20** → **I138–I143** → **I134–I137** → **T51–T60** → **S2** → **T61–T80** → **I44–I53** → **I153–I162** → **S3** → **CT1–CT7** → **LO13–LO32** → **LO1–LO12** → **LO33–LO40** → **TL16–TL25** → **TL55–TL62** → **TL46–TL54** → **D21–D30** → **T81–T100** → **I54–I73** → **CT8–CT13** → **LO41–LO45** → **T101–T120** → **I74–I93** → **B21–B40** → **T121–T140** → **I94–I113** → **I114–I133** → **S4** → **TL26–TL45** → **G6–G10** → **P12–P15** → **CT14–CT23** → **C41–C48** → **C49–C54** → **C88–C92** → **T157–T174** → **T175–T192** → **T193–T207** → **T208–T222** → **T223–T237** → **T238–T252** → **T253–T262** → **T263–T274** → **T275–T289** → **T290–T301** → **T302–T313** → **LO46–LO51** → **LO52–LO59** → **LO60–LO66** → **LO67–LO71** → **CT36–CT39** → **C60–C68** → **C69–C74** → **C75–C81** → **C93–C97** → **C55–C59** → **C82–C87** → **TL91–TL106** → **TL107–TL113** → **TL76–TL90** → **CT24–CT31** → **CT32–CT35** → **I163–I169** → **I170–I179** → **I180–I190** → **I191–I200** → **I201–I209** → **I210–I220** → **I221–I230** → **I231–I239**
 
 ## Tasks (S): code, no pages
 
@@ -82,6 +83,9 @@ before the pages that need it). A group's language versions follow once its Engl
 - [ ] **S2** Hubs at scale: With 150+ templates the hubs need groups (home services, trades, creative, professional, invoice types, billing types) with anchors and a short intro each, so every page is at most 2 clicks from its hub. No thin sub-hub URLs: groups are sections of the one hub.
 - [ ] **S3** Country page type (roadmap chunk 43): The page code for country pages (CT) and the local pages (LO): the generator preset per country plus the rules section. The CT and LO groups wait for this (`needs`).
 - [ ] **S4** Calculator engine (for the pricing calculators): One calculator component driven by a config per trade (inputs, units, formula steps, the 'Put on an invoice' link), metric units per language. The pricing calculator groups wait for this (`needs`).
+- [ ] **S5** Downloadable invoice files: Word, Excel, Google Docs, PDF (roadmap chunk 53): Real files to download: a .docx and an .xlsx invoice (formulas for the totals), a Google Docs copy link and a blank PDF, in the brand's invoice design, offered on the file-format pages and the templates hub. The file-format pages P16–P19 wait for this (`needs`): RULES.md §5 P forbids them without the real files. Your decision first: the files are a product (kept up to date, in every language later).
+- [ ] **S6** Document modes in the web generator (roadmap chunk 44): A `document_type` in the free web generator: receipt, estimate (quote), proforma invoice and credit note first (G2–G5), then purchase order, delivery note, statement, debit note and work order (G6–G10). Each its own heading, fields and PDF; the page says plainly that the app itself makes invoices only. The generator groups wait for this (`needs`).
+- [ ] **S7** Guide page type and the /guides hub: Page code for the guides (GU): `content/guides.json`, the /guides/{slug} page (H1, a short answer first, the steps or the comparison, a worked example, FAQ, the related templates and tools, one CTA), the /guides hub (P20), a `guides.xml` sitemap in the index, a footer link, `Article` + `FAQPage` + `BreadcrumbList` JSON-LD. The GU groups wait for this (`needs`).
 
 ## Trade templates (T)
 
@@ -152,11 +156,11 @@ Rules: [RULES.md § T · Trade templates](RULES.md#t--trade-templates) · every 
 ### T51–T60: 10 trades: notary, home inspection, IT services …
 
 - [ ] **T51–T60** · 0/10 live · [languages](#t51t60-in-every-language): 0/90
+  - [ ] **T52** [/templates/home-inspection](plan/templates.md#t52--templateshome-inspection) home inspection invoice template · score 4
+  - [ ] **T53** [/templates/it-services](plan/templates.md#t53--templatesit-services) it services invoice template · score 4
   - [ ] **T51** [/templates/notary](plan/templates.md#t51--templatesnotary) notary invoice template
-  - [ ] **T52** [/templates/home-inspection](plan/templates.md#t52--templateshome-inspection) home inspection invoice template
-  - [ ] **T53** [/templates/it-services](plan/templates.md#t53--templatesit-services) it services invoice template
   - [ ] **T54** [/templates/drone-services](plan/templates.md#t54--templatesdrone-services) drone services invoice template
-  - [ ] **T55** [/templates/tattoo](plan/templates.md#t55--templatestattoo) tattoo invoice template
+  - [ ] **T55** [/templates/tattoo](plan/templates.md#t55--templatestattoo) tattoo invoice template · score 3
   - [ ] **T56** [/templates/personal-chef](plan/templates.md#t56--templatespersonal-chef) personal chef invoice template
   - [ ] **T57** [/templates/bakery](plan/templates.md#t57--templatesbakery) bakery invoice template
   - [ ] **T58** [/templates/dog-training](plan/templates.md#t58--templatesdog-training) dog training invoice template
@@ -190,6 +194,8 @@ Rules: [RULES.md § T · Trade templates](RULES.md#t--trade-templates) · every 
 ### T81–T100: Makers, repair, transport, events
 
 - [ ] **T81–T100** · 0/20 live · [languages](#t81t100-in-every-language): 0/200
+  - [ ] **T91** [/templates/towing](plan/templates.md#t91--templatestowing) towing invoice template · score 4
+  - [ ] **T93** [/templates/trucking](plan/templates.md#t93--templatestrucking) trucking invoice template · score 4
   - [ ] **T81** [/templates/welding](plan/templates.md#t81--templateswelding) welding invoice template
   - [ ] **T82** [/templates/sign-making](plan/templates.md#t82--templatessign-making) sign invoice template
   - [ ] **T83** [/templates/screen-printing](plan/templates.md#t83--templatesscreen-printing) screen printing invoice template
@@ -200,44 +206,43 @@ Rules: [RULES.md § T · Trade templates](RULES.md#t--trade-templates) · every 
   - [ ] **T88** [/templates/small-engine-repair](plan/templates.md#t88--templatessmall-engine-repair) small engine repair invoice template
   - [ ] **T89** [/templates/boat-repair](plan/templates.md#t89--templatesboat-repair) boat repair invoice template
   - [ ] **T90** [/templates/rv-repair](plan/templates.md#t90--templatesrv-repair) rv repair invoice template
-  - [ ] **T91** [/templates/towing](plan/templates.md#t91--templatestowing) towing invoice template
   - [ ] **T92** [/templates/courier](plan/templates.md#t92--templatescourier) courier invoice template
-  - [ ] **T93** [/templates/trucking](plan/templates.md#t93--templatestrucking) trucking invoice template
   - [ ] **T94** [/templates/limousine-service](plan/templates.md#t94--templateslimousine-service) limousine service invoice template
   - [ ] **T95** [/templates/photo-booth-rental](plan/templates.md#t95--templatesphoto-booth-rental) photo booth rental invoice template
   - [ ] **T96** [/templates/party-rentals](plan/templates.md#t96--templatesparty-rentals) party rental invoice template
-  - [ ] **T97** [/templates/wedding-officiant](plan/templates.md#t97--templateswedding-officiant) wedding officiant invoice template
   - [ ] **T98** [/templates/illustration](plan/templates.md#t98--templatesillustration) illustration invoice template
   - [ ] **T99** [/templates/video-editing](plan/templates.md#t99--templatesvideo-editing) video editing invoice template
   - [ ] **T100** [/templates/podcast-production](plan/templates.md#t100--templatespodcast-production) podcast production invoice template
+  - [ ] **T97** [/templates/wedding-officiant](plan/templates.md#t97--templateswedding-officiant) wedding officiant invoice template · score 2
 
 ### T101–T120: Professional, wellness, care
 
 - [ ] **T101–T120** · 0/20 live · [languages](#t101t120-in-every-language): 0/190
+  - [ ] **T107** [/templates/attorney](plan/templates.md#t107--templatesattorney) attorney invoice template · score 4
+  - [ ] **T108** [/templates/property-management](plan/templates.md#t108--templatesproperty-management) property management invoice template · score 4
+  - [ ] **T109** [/templates/rent](plan/templates.md#t109--templatesrent) rent invoice template · score 4
+  - [ ] **T111** [/templates/therapy](plan/templates.md#t111--templatestherapy) therapist invoice template · score 4
   - [ ] **T101** [/templates/seo-services](plan/templates.md#t101--templatesseo-services) seo invoice template
   - [ ] **T102** [/templates/marketing-agency](plan/templates.md#t102--templatesmarketing-agency) marketing agency invoice template
   - [ ] **T103** [/templates/ux-design](plan/templates.md#t103--templatesux-design) ux design invoice template
   - [ ] **T104** [/templates/app-development](plan/templates.md#t104--templatesapp-development) app development invoice template
   - [ ] **T105** [/templates/data-analysis](plan/templates.md#t105--templatesdata-analysis) data analysis invoice template
-  - [ ] **T106** [/templates/tax-preparation](plan/templates.md#t106--templatestax-preparation) tax preparation invoice template
-  - [ ] **T107** [/templates/attorney](plan/templates.md#t107--templatesattorney) attorney invoice template
-  - [ ] **T108** [/templates/property-management](plan/templates.md#t108--templatesproperty-management) property management invoice template
-  - [ ] **T109** [/templates/rent](plan/templates.md#t109--templatesrent) rent invoice template
+  - [ ] **T106** [/templates/tax-preparation](plan/templates.md#t106--templatestax-preparation) tax preparation invoice template · score 3
   - [ ] **T110** [/templates/security-guard](plan/templates.md#t110--templatessecurity-guard) security guard invoice template
-  - [ ] **T111** [/templates/therapy](plan/templates.md#t111--templatestherapy) therapist invoice template
   - [ ] **T112** [/templates/nutrition](plan/templates.md#t112--templatesnutrition) nutritionist invoice template
   - [ ] **T113** [/templates/yoga](plan/templates.md#t113--templatesyoga) yoga instructor invoice template
   - [ ] **T114** [/templates/dance-lessons](plan/templates.md#t114--templatesdance-lessons) dance teacher invoice template
   - [ ] **T115** [/templates/swim-lessons](plan/templates.md#t115--templatesswim-lessons) swim lessons invoice template
   - [ ] **T116** [/templates/sports-coaching](plan/templates.md#t116--templatessports-coaching) sports coach invoice template
-  - [ ] **T117** [/templates/babysitting](plan/templates.md#t117--templatesbabysitting) babysitting invoice template
+  - [ ] **T117** [/templates/babysitting](plan/templates.md#t117--templatesbabysitting) babysitting invoice template · score 3
   - [ ] **T118** [/templates/caregiving](plan/templates.md#t118--templatescaregiving) caregiver invoice template
-  - [ ] **T119** [/templates/doula](plan/templates.md#t119--templatesdoula) doula invoice template
-  - [ ] **T120** [/templates/barber](plan/templates.md#t120--templatesbarber) barber invoice template
+  - [ ] **T120** [/templates/barber](plan/templates.md#t120--templatesbarber) barber invoice template · score 3
+  - [ ] **T119** [/templates/doula](plan/templates.md#t119--templatesdoula) doula invoice template · score 2
 
 ### T121–T140: Beauty, creative, specialist
 
 - [ ] **T121–T140** · 0/20 live · [languages](#t121t140-in-every-language): 0/200
+  - [ ] **T128** [/templates/content-creator](plan/templates.md#t128--templatescontent-creator) content creator invoice template · score 4
   - [ ] **T121** [/templates/nail-technician](plan/templates.md#t121--templatesnail-technician) nail technician invoice template
   - [ ] **T122** [/templates/esthetician](plan/templates.md#t122--templatesesthetician) esthetician invoice template
   - [ ] **T123** [/templates/lash-extensions](plan/templates.md#t123--templateslash-extensions) lash tech invoice template
@@ -245,7 +250,6 @@ Rules: [RULES.md § T · Trade templates](RULES.md#t--trade-templates) · every 
   - [ ] **T125** [/templates/music-production](plan/templates.md#t125--templatesmusic-production) music producer invoice template
   - [ ] **T126** [/templates/recording-studio](plan/templates.md#t126--templatesrecording-studio) recording studio invoice template
   - [ ] **T127** [/templates/sound-engineering](plan/templates.md#t127--templatessound-engineering) sound engineer invoice template
-  - [ ] **T128** [/templates/content-creator](plan/templates.md#t128--templatescontent-creator) content creator invoice template
   - [ ] **T129** [/templates/proofreading](plan/templates.md#t129--templatesproofreading) proofreading invoice template
   - [ ] **T130** [/templates/driving-instructor](plan/templates.md#t130--templatesdriving-instructor) driving instructor invoice template
   - [ ] **T131** [/templates/farm](plan/templates.md#t131--templatesfarm) farm invoice template
@@ -255,20 +259,21 @@ Rules: [RULES.md § T · Trade templates](RULES.md#t--trade-templates) · every 
   - [ ] **T135** [/templates/custom-furniture](plan/templates.md#t135--templatescustom-furniture) custom furniture invoice template
   - [ ] **T136** [/templates/glazier](plan/templates.md#t136--templatesglazier) glass repair invoice template
   - [ ] **T137** [/templates/wildlife-removal](plan/templates.md#t137--templateswildlife-removal) wildlife removal invoice template
-  - [ ] **T138** [/templates/aquarium-maintenance](plan/templates.md#t138--templatesaquarium-maintenance) aquarium maintenance invoice template
   - [ ] **T139** [/templates/land-surveying](plan/templates.md#t139--templatesland-surveying) land surveying invoice template
   - [ ] **T140** [/templates/professional-organizing](plan/templates.md#t140--templatesprofessional-organizing) professional organizer invoice template
+  - [ ] **T138** [/templates/aquarium-maintenance](plan/templates.md#t138--templatesaquarium-maintenance) aquarium maintenance invoice template · score 2
 
 ### T141–T156: Trades with demand of their own: auto repair, auto body, architect …
 
 - [ ] **T141–T156** · 0/16 live · [languages](#t141t156-in-every-language): 0/160
-  - [ ] **T141** [/templates/auto-repair](plan/templates.md#t141--templatesauto-repair) auto repair invoice template
-  - [ ] **T142** [/templates/auto-body](plan/templates.md#t142--templatesauto-body) auto body invoice template
-  - [ ] **T143** [/templates/dog-grooming](plan/templates.md#t143--templatesdog-grooming) dog grooming invoice template
-  - [ ] **T144** [/templates/hair-salon](plan/templates.md#t144--templateshair-salon) hair salon invoice template
-  - [ ] **T145** [/templates/architect](plan/templates.md#t145--templatesarchitect) architect invoice template
-  - [ ] **T146** [/templates/real-estate](plan/templates.md#t146--templatesreal-estate) real estate invoice template
-  - [ ] **T147** [/templates/equipment-rental](plan/templates.md#t147--templatesequipment-rental) equipment rental invoice template
+  - [ ] **T141** [/templates/auto-repair](plan/templates.md#t141--templatesauto-repair) auto repair invoice template · score 4
+  - [ ] **T145** [/templates/architect](plan/templates.md#t145--templatesarchitect) architect invoice template · score 4
+  - [ ] **T146** [/templates/real-estate](plan/templates.md#t146--templatesreal-estate) real estate invoice template · score 4
+  - [ ] **T147** [/templates/equipment-rental](plan/templates.md#t147--templatesequipment-rental) equipment rental invoice template · score 4
+  - [ ] **T155** [/templates/concrete](plan/templates.md#t155--templatesconcrete) concrete invoice template · score 4
+  - [ ] **T142** [/templates/auto-body](plan/templates.md#t142--templatesauto-body) auto body invoice template · score 3
+  - [ ] **T143** [/templates/dog-grooming](plan/templates.md#t143--templatesdog-grooming) dog grooming invoice template · score 3
+  - [ ] **T144** [/templates/hair-salon](plan/templates.md#t144--templateshair-salon) hair salon invoice template · score 3
   - [ ] **T148** [/templates/private-investigator](plan/templates.md#t148--templatesprivate-investigator) private investigator invoice template
   - [ ] **T149** [/templates/phone-repair](plan/templates.md#t149--templatesphone-repair) phone repair invoice template
   - [ ] **T150** [/templates/furniture-assembly](plan/templates.md#t150--templatesfurniture-assembly) furniture assembly invoice template
@@ -276,7 +281,6 @@ Rules: [RULES.md § T · Trade templates](RULES.md#t--trade-templates) · every 
   - [ ] **T152** [/templates/life-coaching](plan/templates.md#t152--templateslife-coaching) life coach invoice template
   - [ ] **T153** [/templates/bartending](plan/templates.md#t153--templatesbartending) bartending invoice template
   - [ ] **T154** [/templates/plastering](plan/templates.md#t154--templatesplastering) plastering invoice template
-  - [ ] **T155** [/templates/concrete](plan/templates.md#t155--templatesconcrete) concrete invoice template
   - [ ] **T156** [/templates/event-venue](plan/templates.md#t156--templatesevent-venue) event venue invoice template
 
 ### T157–T174: Home systems and specialist contractors
@@ -287,48 +291,47 @@ Rules: [RULES.md § T · Trade templates](RULES.md#t--trade-templates) · every 
   - [ ] **T159** [/templates/gas-engineer](plan/templates.md#t159--templatesgas-engineer) gas engineer invoice template
   - [ ] **T160** [/templates/foundation-repair](plan/templates.md#t160--templatesfoundation-repair) foundation repair invoice template
   - [ ] **T161** [/templates/basement-waterproofing](plan/templates.md#t161--templatesbasement-waterproofing) basement waterproofing invoice template
-  - [ ] **T162** [/templates/radon-mitigation](plan/templates.md#t162--templatesradon-mitigation) radon mitigation invoice template
-  - [ ] **T163** [/templates/asbestos-removal](plan/templates.md#t163--templatesasbestos-removal) asbestos removal invoice template
   - [ ] **T164** [/templates/wallpaper-installation](plan/templates.md#t164--templateswallpaper-installation) wallpaper installation invoice template
   - [ ] **T165** [/templates/epoxy-flooring](plan/templates.md#t165--templatesepoxy-flooring) epoxy flooring invoice template
   - [ ] **T166** [/templates/window-treatments](plan/templates.md#t166--templateswindow-treatments) window treatment invoice template
-  - [ ] **T167** [/templates/christmas-light-installation](plan/templates.md#t167--templateschristmas-light-installation) christmas light installation invoice template
   - [ ] **T168** [/templates/fire-protection](plan/templates.md#t168--templatesfire-protection) fire protection invoice template
   - [ ] **T169** [/templates/low-voltage-cabling](plan/templates.md#t169--templateslow-voltage-cabling) low voltage cabling invoice template
   - [ ] **T170** [/templates/gutter-installation](plan/templates.md#t170--templatesgutter-installation) gutter installation invoice template
   - [ ] **T171** [/templates/fireplace-installation](plan/templates.md#t171--templatesfireplace-installation) fireplace installation invoice template
-  - [ ] **T172** [/templates/home-energy-audit](plan/templates.md#t172--templateshome-energy-audit) home energy audit invoice template
   - [ ] **T173** [/templates/sealcoating](plan/templates.md#t173--templatessealcoating) sealcoating invoice template
-  - [ ] **T174** [/templates/parking-lot-striping](plan/templates.md#t174--templatesparking-lot-striping) parking lot striping invoice template
+  - [ ] **T162** [/templates/radon-mitigation](plan/templates.md#t162--templatesradon-mitigation) radon mitigation invoice template · score 2
+  - [ ] **T163** [/templates/asbestos-removal](plan/templates.md#t163--templatesasbestos-removal) asbestos removal invoice template · score 2
+  - [ ] **T167** [/templates/christmas-light-installation](plan/templates.md#t167--templateschristmas-light-installation) christmas light installation invoice template · score 2
+  - [ ] **T172** [/templates/home-energy-audit](plan/templates.md#t172--templateshome-energy-audit) home energy audit invoice template · score 2
+  - [ ] **T174** [/templates/parking-lot-striping](plan/templates.md#t174--templatesparking-lot-striping) parking lot striping invoice template · score 2
 
 ### T175–T192: Property, waste and household services
 
 - [ ] **T175–T192** · 0/18 live · [languages](#t175t192-in-every-language): 0/140
-  - [ ] **T175** [/templates/janitorial](plan/templates.md#t175--templatesjanitorial) janitorial invoice template
+  - [ ] **T175** [/templates/janitorial](plan/templates.md#t175--templatesjanitorial) janitorial invoice template · score 4
   - [ ] **T176** [/templates/hood-cleaning](plan/templates.md#t176--templateshood-cleaning) hood cleaning invoice template
   - [ ] **T177** [/templates/biohazard-cleanup](plan/templates.md#t177--templatesbiohazard-cleanup) biohazard cleanup invoice template
   - [ ] **T178** [/templates/laundry-service](plan/templates.md#t178--templateslaundry-service) laundry service invoice template
   - [ ] **T179** [/templates/dumpster-rental](plan/templates.md#t179--templatesdumpster-rental) dumpster rental invoice template
   - [ ] **T180** [/templates/portable-toilet-rental](plan/templates.md#t180--templatesportable-toilet-rental) portable toilet rental invoice template
-  - [ ] **T181** [/templates/home-watch](plan/templates.md#t181--templateshome-watch) home watch invoice template
   - [ ] **T182** [/templates/estate-sale](plan/templates.md#t182--templatesestate-sale) estate sale invoice template
   - [ ] **T183** [/templates/self-storage](plan/templates.md#t183--templatesself-storage) self storage invoice template
   - [ ] **T184** [/templates/vacation-rental](plan/templates.md#t184--templatesvacation-rental) vacation rental invoice template
-  - [ ] **T185** [/templates/graffiti-removal](plan/templates.md#t185--templatesgraffiti-removal) graffiti removal invoice template
-  - [ ] **T186** [/templates/property-preservation](plan/templates.md#t186--templatesproperty-preservation) property preservation invoice template
-  - [ ] **T187** [/templates/auctioneer](plan/templates.md#t187--templatesauctioneer) auctioneer invoice template
   - [ ] **T188** [/templates/appraisal](plan/templates.md#t188--templatesappraisal) appraisal invoice template
-  - [ ] **T189** [/templates/concierge](plan/templates.md#t189--templatesconcierge) concierge invoice template
-  - [ ] **T190** [/templates/personal-shopper](plan/templates.md#t190--templatespersonal-shopper) personal shopper invoice template
   - [ ] **T191** [/templates/house-sitting](plan/templates.md#t191--templateshouse-sitting) house sitting invoice template
-  - [ ] **T192** [/templates/senior-move-management](plan/templates.md#t192--templatessenior-move-management) senior move management invoice template
+  - [ ] **T181** [/templates/home-watch](plan/templates.md#t181--templateshome-watch) home watch invoice template · score 2
+  - [ ] **T185** [/templates/graffiti-removal](plan/templates.md#t185--templatesgraffiti-removal) graffiti removal invoice template · score 2
+  - [ ] **T186** [/templates/property-preservation](plan/templates.md#t186--templatesproperty-preservation) property preservation invoice template · score 2
+  - [ ] **T187** [/templates/auctioneer](plan/templates.md#t187--templatesauctioneer) auctioneer invoice template · score 2
+  - [ ] **T189** [/templates/concierge](plan/templates.md#t189--templatesconcierge) concierge invoice template · score 2
+  - [ ] **T190** [/templates/personal-shopper](plan/templates.md#t190--templatespersonal-shopper) personal shopper invoice template · score 2
+  - [ ] **T192** [/templates/senior-move-management](plan/templates.md#t192--templatessenior-move-management) senior move management invoice template · score 2
 
 ### T193–T207: Auto, transport and heavy equipment
 
 - [ ] **T193–T207** · 0/15 live · [languages](#t193t207-in-every-language): 0/140
   - [ ] **T193** [/templates/window-tinting](plan/templates.md#t193--templateswindow-tinting) window tinting invoice template
   - [ ] **T194** [/templates/auto-glass](plan/templates.md#t194--templatesauto-glass) auto glass invoice template
-  - [ ] **T195** [/templates/paintless-dent-repair](plan/templates.md#t195--templatespaintless-dent-repair) paintless dent repair invoice template
   - [ ] **T196** [/templates/tire-service](plan/templates.md#t196--templatestire-service) tire shop invoice template
   - [ ] **T197** [/templates/car-hauling](plan/templates.md#t197--templatescar-hauling) car hauling invoice template
   - [ ] **T198** [/templates/motorcycle-repair](plan/templates.md#t198--templatesmotorcycle-repair) motorcycle repair invoice template
@@ -336,11 +339,12 @@ Rules: [RULES.md § T · Trade templates](RULES.md#t--trade-templates) · every 
   - [ ] **T200** [/templates/freight-broker](plan/templates.md#t200--templatesfreight-broker) freight broker invoice template
   - [ ] **T201** [/templates/truck-dispatch](plan/templates.md#t201--templatestruck-dispatch) truck dispatch invoice template
   - [ ] **T202** [/templates/flight-instruction](plan/templates.md#t202--templatesflight-instruction) flight instruction invoice template
-  - [ ] **T203** [/templates/valet-parking](plan/templates.md#t203--templatesvalet-parking) valet parking invoice template
   - [ ] **T204** [/templates/bus-charter](plan/templates.md#t204--templatesbus-charter) bus charter invoice template
-  - [ ] **T205** [/templates/car-audio-installation](plan/templates.md#t205--templatescar-audio-installation) car audio installation invoice template
-  - [ ] **T206** [/templates/aircraft-maintenance](plan/templates.md#t206--templatesaircraft-maintenance) aircraft maintenance invoice template
   - [ ] **T207** [/templates/crane-services](plan/templates.md#t207--templatescrane-services) crane service invoice template
+  - [ ] **T195** [/templates/paintless-dent-repair](plan/templates.md#t195--templatespaintless-dent-repair) paintless dent repair invoice template · score 2
+  - [ ] **T203** [/templates/valet-parking](plan/templates.md#t203--templatesvalet-parking) valet parking invoice template · score 2
+  - [ ] **T205** [/templates/car-audio-installation](plan/templates.md#t205--templatescar-audio-installation) car audio installation invoice template · score 2
+  - [ ] **T206** [/templates/aircraft-maintenance](plan/templates.md#t206--templatesaircraft-maintenance) aircraft maintenance invoice template · score 2
 
 ### T208–T222: Workshops, repair and industrial trades
 
@@ -349,36 +353,36 @@ Rules: [RULES.md § T · Trade templates](RULES.md#t--trade-templates) · every 
   - [ ] **T209** [/templates/sandblasting](plan/templates.md#t209--templatessandblasting) sandblasting invoice template
   - [ ] **T210** [/templates/powder-coating](plan/templates.md#t210--templatespowder-coating) powder coating invoice template
   - [ ] **T211** [/templates/scaffolding](plan/templates.md#t211--templatesscaffolding) scaffolding invoice template
-  - [ ] **T212** [/templates/millwright](plan/templates.md#t212--templatesmillwright) millwright invoice template
-  - [ ] **T213** [/templates/concrete-cutting](plan/templates.md#t213--templatesconcrete-cutting) concrete cutting invoice template
   - [ ] **T214** [/templates/environmental-consulting](plan/templates.md#t214--templatesenvironmental-consulting) environmental consulting invoice template
   - [ ] **T215** [/templates/commercial-refrigeration](plan/templates.md#t215--templatescommercial-refrigeration) commercial refrigeration invoice template
   - [ ] **T216** [/templates/restaurant-equipment-repair](plan/templates.md#t216--templatesrestaurant-equipment-repair) restaurant equipment repair invoice template
-  - [ ] **T217** [/templates/shoe-repair](plan/templates.md#t217--templatesshoe-repair) shoe repair invoice template
-  - [ ] **T218** [/templates/piano-tuning](plan/templates.md#t218--templatespiano-tuning) piano tuning invoice template
-  - [ ] **T219** [/templates/instrument-repair](plan/templates.md#t219--templatesinstrument-repair) instrument repair invoice template
   - [ ] **T220** [/templates/furniture-refinishing](plan/templates.md#t220--templatesfurniture-refinishing) furniture refinishing invoice template
-  - [ ] **T221** [/templates/gunsmith](plan/templates.md#t221--templatesgunsmith) gunsmith invoice template
-  - [ ] **T222** [/templates/knife-sharpening](plan/templates.md#t222--templatesknife-sharpening) knife sharpening invoice template
+  - [ ] **T212** [/templates/millwright](plan/templates.md#t212--templatesmillwright) millwright invoice template · score 2
+  - [ ] **T213** [/templates/concrete-cutting](plan/templates.md#t213--templatesconcrete-cutting) concrete cutting invoice template · score 2
+  - [ ] **T217** [/templates/shoe-repair](plan/templates.md#t217--templatesshoe-repair) shoe repair invoice template · score 2
+  - [ ] **T218** [/templates/piano-tuning](plan/templates.md#t218--templatespiano-tuning) piano tuning invoice template · score 2
+  - [ ] **T219** [/templates/instrument-repair](plan/templates.md#t219--templatesinstrument-repair) instrument repair invoice template · score 2
+  - [ ] **T221** [/templates/gunsmith](plan/templates.md#t221--templatesgunsmith) gunsmith invoice template · score 2
+  - [ ] **T222** [/templates/knife-sharpening](plan/templates.md#t222--templatesknife-sharpening) knife sharpening invoice template · score 2
 
 ### T223–T237: Events, food, travel and entertainment
 
 - [ ] **T223–T237** · 0/15 live · [languages](#t223t237-in-every-language): 0/150
-  - [ ] **T223** [/templates/balloon-decor](plan/templates.md#t223--templatesballoon-decor) balloon decor invoice template
-  - [ ] **T224** [/templates/face-painting](plan/templates.md#t224--templatesface-painting) face painting invoice template
   - [ ] **T225** [/templates/entertainer](plan/templates.md#t225--templatesentertainer) entertainer invoice template
   - [ ] **T226** [/templates/audio-visual](plan/templates.md#t226--templatesaudio-visual) audio visual invoice template
-  - [ ] **T227** [/templates/calligraphy](plan/templates.md#t227--templatescalligraphy) calligraphy invoice template
-  - [ ] **T228** [/templates/wedding-invitations](plan/templates.md#t228--templateswedding-invitations) wedding invitation invoice template
-  - [ ] **T229** [/templates/henna](plan/templates.md#t229--templateshenna) henna invoice template
   - [ ] **T230** [/templates/event-decor](plan/templates.md#t230--templatesevent-decor) event decor invoice template
   - [ ] **T231** [/templates/food-truck](plan/templates.md#t231--templatesfood-truck) food truck invoice template
   - [ ] **T232** [/templates/cooking-classes](plan/templates.md#t232--templatescooking-classes) cooking class invoice template
   - [ ] **T233** [/templates/meal-prep](plan/templates.md#t233--templatesmeal-prep) meal prep invoice template
-  - [ ] **T234** [/templates/meat-processing](plan/templates.md#t234--templatesmeat-processing) meat processing invoice template
-  - [ ] **T235** [/templates/referee](plan/templates.md#t235--templatesreferee) referee invoice template
   - [ ] **T236** [/templates/tour-guide](plan/templates.md#t236--templatestour-guide) tour guide invoice template
   - [ ] **T237** [/templates/travel-agent](plan/templates.md#t237--templatestravel-agent) travel agent invoice template
+  - [ ] **T223** [/templates/balloon-decor](plan/templates.md#t223--templatesballoon-decor) balloon decor invoice template · score 2
+  - [ ] **T224** [/templates/face-painting](plan/templates.md#t224--templatesface-painting) face painting invoice template · score 2
+  - [ ] **T227** [/templates/calligraphy](plan/templates.md#t227--templatescalligraphy) calligraphy invoice template · score 2
+  - [ ] **T228** [/templates/wedding-invitations](plan/templates.md#t228--templateswedding-invitations) wedding invitation invoice template · score 2
+  - [ ] **T229** [/templates/henna](plan/templates.md#t229--templateshenna) henna invoice template · score 2
+  - [ ] **T234** [/templates/meat-processing](plan/templates.md#t234--templatesmeat-processing) meat processing invoice template · score 2
+  - [ ] **T235** [/templates/referee](plan/templates.md#t235--templatesreferee) referee invoice template · score 2
 
 ### T238–T252: Professional services II
 
@@ -391,13 +395,13 @@ Rules: [RULES.md § T · Trade templates](RULES.md#t--trade-templates) · every 
   - [ ] **T243** [/templates/resume-writing](plan/templates.md#t243--templatesresume-writing) resume writing invoice template
   - [ ] **T244** [/templates/technical-writing](plan/templates.md#t244--templatestechnical-writing) technical writing invoice template
   - [ ] **T245** [/templates/transcription](plan/templates.md#t245--templatestranscription) transcription invoice template
-  - [ ] **T246** [/templates/court-reporter](plan/templates.md#t246--templatescourt-reporter) court reporter invoice template
   - [ ] **T247** [/templates/interpreter](plan/templates.md#t247--templatesinterpreter) interpreter invoice template
   - [ ] **T248** [/templates/paralegal](plan/templates.md#t248--templatesparalegal) paralegal invoice template
   - [ ] **T249** [/templates/mediation](plan/templates.md#t249--templatesmediation) mediation invoice template
-  - [ ] **T250** [/templates/expert-witness](plan/templates.md#t250--templatesexpert-witness) expert witness invoice template
-  - [ ] **T251** [/templates/process-server](plan/templates.md#t251--templatesprocess-server) process server invoice template
   - [ ] **T252** [/templates/engineering](plan/templates.md#t252--templatesengineering) engineering invoice template
+  - [ ] **T246** [/templates/court-reporter](plan/templates.md#t246--templatescourt-reporter) court reporter invoice template · score 2
+  - [ ] **T250** [/templates/expert-witness](plan/templates.md#t250--templatesexpert-witness) expert witness invoice template · score 2
+  - [ ] **T251** [/templates/process-server](plan/templates.md#t251--templatesprocess-server) process server invoice template · score 2
 
 ### T253–T262: Digital and tech services
 
@@ -411,7 +415,7 @@ Rules: [RULES.md § T · Trade templates](RULES.md#t--trade-templates) · every 
   - [ ] **T259** [/templates/3d-rendering](plan/templates.md#t259--templates3d-rendering) 3d rendering invoice template
   - [ ] **T260** [/templates/photo-retouching](plan/templates.md#t260--templatesphoto-retouching) photo retouching invoice template
   - [ ] **T261** [/templates/livestream-production](plan/templates.md#t261--templateslivestream-production) livestream production invoice template
-  - [ ] **T262** [/templates/virtual-tours](plan/templates.md#t262--templatesvirtual-tours) virtual tour invoice template
+  - [ ] **T262** [/templates/virtual-tours](plan/templates.md#t262--templatesvirtual-tours) virtual tour invoice template · score 2
 
 ### T263–T274: Creative, fashion and crafts
 
@@ -421,13 +425,13 @@ Rules: [RULES.md § T · Trade templates](RULES.md#t--trade-templates) · every 
   - [ ] **T265** [/templates/model](plan/templates.md#t265--templatesmodel) model invoice template
   - [ ] **T266** [/templates/fashion-design](plan/templates.md#t266--templatesfashion-design) fashion design invoice template
   - [ ] **T267** [/templates/stylist](plan/templates.md#t267--templatesstylist) stylist invoice template
-  - [ ] **T268** [/templates/muralist](plan/templates.md#t268--templatesmuralist) muralist invoice template
-  - [ ] **T269** [/templates/pottery](plan/templates.md#t269--templatespottery) pottery invoice template
   - [ ] **T270** [/templates/jewelry-making](plan/templates.md#t270--templatesjewelry-making) jewelry making invoice template
-  - [ ] **T271** [/templates/picture-framing](plan/templates.md#t271--templatespicture-framing) picture framing invoice template
   - [ ] **T272** [/templates/crafts](plan/templates.md#t272--templatescrafts) craft invoice template
   - [ ] **T273** [/templates/studio-rental](plan/templates.md#t273--templatesstudio-rental) studio rental invoice template
-  - [ ] **T274** [/templates/stained-glass](plan/templates.md#t274--templatesstained-glass) stained glass invoice template
+  - [ ] **T268** [/templates/muralist](plan/templates.md#t268--templatesmuralist) muralist invoice template · score 2
+  - [ ] **T269** [/templates/pottery](plan/templates.md#t269--templatespottery) pottery invoice template · score 2
+  - [ ] **T271** [/templates/picture-framing](plan/templates.md#t271--templatespicture-framing) picture framing invoice template · score 2
+  - [ ] **T274** [/templates/stained-glass](plan/templates.md#t274--templatesstained-glass) stained glass invoice template · score 2
 
 ### T275–T289: Health and wellness II
 
@@ -437,16 +441,16 @@ Rules: [RULES.md § T · Trade templates](RULES.md#t--trade-templates) · every 
   - [ ] **T277** [/templates/physiotherapy](plan/templates.md#t277--templatesphysiotherapy) physical therapy invoice template
   - [ ] **T278** [/templates/speech-therapy](plan/templates.md#t278--templatesspeech-therapy) speech therapy invoice template
   - [ ] **T279** [/templates/occupational-therapy](plan/templates.md#t279--templatesoccupational-therapy) occupational therapy invoice template
-  - [ ] **T280** [/templates/reiki](plan/templates.md#t280--templatesreiki) reiki invoice template
-  - [ ] **T281** [/templates/spray-tanning](plan/templates.md#t281--templatesspray-tanning) spray tan invoice template
-  - [ ] **T282** [/templates/microblading](plan/templates.md#t282--templatesmicroblading) microblading invoice template
-  - [ ] **T283** [/templates/hair-braiding](plan/templates.md#t283--templateshair-braiding) hair braiding invoice template
-  - [ ] **T284** [/templates/locum](plan/templates.md#t284--templateslocum) locum invoice template
   - [ ] **T285** [/templates/nursing](plan/templates.md#t285--templatesnursing) nursing invoice template
   - [ ] **T286** [/templates/midwife](plan/templates.md#t286--templatesmidwife) midwife invoice template
-  - [ ] **T287** [/templates/lactation-consultant](plan/templates.md#t287--templateslactation-consultant) lactation consultant invoice template
-  - [ ] **T288** [/templates/sleep-consultant](plan/templates.md#t288--templatessleep-consultant) sleep consultant invoice template
-  - [ ] **T289** [/templates/hypnotherapy](plan/templates.md#t289--templateshypnotherapy) hypnotherapy invoice template
+  - [ ] **T280** [/templates/reiki](plan/templates.md#t280--templatesreiki) reiki invoice template · score 2
+  - [ ] **T281** [/templates/spray-tanning](plan/templates.md#t281--templatesspray-tanning) spray tan invoice template · score 2
+  - [ ] **T282** [/templates/microblading](plan/templates.md#t282--templatesmicroblading) microblading invoice template · score 2
+  - [ ] **T283** [/templates/hair-braiding](plan/templates.md#t283--templateshair-braiding) hair braiding invoice template · score 2
+  - [ ] **T284** [/templates/locum](plan/templates.md#t284--templateslocum) locum invoice template · score 2
+  - [ ] **T287** [/templates/lactation-consultant](plan/templates.md#t287--templateslactation-consultant) lactation consultant invoice template · score 2
+  - [ ] **T288** [/templates/sleep-consultant](plan/templates.md#t288--templatessleep-consultant) sleep consultant invoice template · score 2
+  - [ ] **T289** [/templates/hypnotherapy](plan/templates.md#t289--templateshypnotherapy) hypnotherapy invoice template · score 2
 
 ### T290–T301: Education and childcare
 
@@ -458,27 +462,27 @@ Rules: [RULES.md § T · Trade templates](RULES.md#t--trade-templates) · every 
   - [ ] **T294** [/templates/art-lessons](plan/templates.md#t294--templatesart-lessons) art lessons invoice template
   - [ ] **T295** [/templates/corporate-training](plan/templates.md#t295--templatescorporate-training) corporate training invoice template
   - [ ] **T296** [/templates/public-speaking](plan/templates.md#t296--templatespublic-speaking) speaker invoice template
-  - [ ] **T297** [/templates/horse-riding-lessons](plan/templates.md#t297--templateshorse-riding-lessons) riding lessons invoice template
   - [ ] **T298** [/templates/martial-arts](plan/templates.md#t298--templatesmartial-arts) martial arts invoice template
   - [ ] **T299** [/templates/college-admissions-consulting](plan/templates.md#t299--templatescollege-admissions-consulting) college admissions consulting invoice template
-  - [ ] **T300** [/templates/cpr-training](plan/templates.md#t300--templatescpr-training) cpr training invoice template
-  - [ ] **T301** [/templates/music-therapy](plan/templates.md#t301--templatesmusic-therapy) music therapy invoice template
+  - [ ] **T297** [/templates/horse-riding-lessons](plan/templates.md#t297--templateshorse-riding-lessons) riding lessons invoice template · score 2
+  - [ ] **T300** [/templates/cpr-training](plan/templates.md#t300--templatescpr-training) cpr training invoice template · score 2
+  - [ ] **T301** [/templates/music-therapy](plan/templates.md#t301--templatesmusic-therapy) music therapy invoice template · score 2
 
 ### T302–T313: Animals, farms and outdoors
 
 - [ ] **T302–T313** · 0/12 live · [languages](#t302t313-in-every-language): 0/120
   - [ ] **T302** [/templates/pet-boarding](plan/templates.md#t302--templatespet-boarding) pet boarding invoice template
-  - [ ] **T303** [/templates/horse-boarding](plan/templates.md#t303--templateshorse-boarding) horse boarding invoice template
-  - [ ] **T304** [/templates/farrier](plan/templates.md#t304--templatesfarrier) farrier invoice template
   - [ ] **T305** [/templates/pet-waste-removal](plan/templates.md#t305--templatespet-waste-removal) pet waste removal invoice template
-  - [ ] **T306** [/templates/hunting-guide](plan/templates.md#t306--templateshunting-guide) hunting guide invoice template
   - [ ] **T307** [/templates/fishing-charter](plan/templates.md#t307--templatesfishing-charter) fishing charter invoice template
-  - [ ] **T308** [/templates/custom-harvesting](plan/templates.md#t308--templatescustom-harvesting) custom harvesting invoice template
   - [ ] **T309** [/templates/land-clearing](plan/templates.md#t309--templatesland-clearing) land clearing invoice template
-  - [ ] **T310** [/templates/logging](plan/templates.md#t310--templateslogging) logging invoice template
-  - [ ] **T311** [/templates/firewood](plan/templates.md#t311--templatesfirewood) firewood invoice template
-  - [ ] **T312** [/templates/pond-maintenance](plan/templates.md#t312--templatespond-maintenance) pond maintenance invoice template
-  - [ ] **T313** [/templates/taxidermy](plan/templates.md#t313--templatestaxidermy) taxidermy invoice template
+  - [ ] **T303** [/templates/horse-boarding](plan/templates.md#t303--templateshorse-boarding) horse boarding invoice template · score 2
+  - [ ] **T304** [/templates/farrier](plan/templates.md#t304--templatesfarrier) farrier invoice template · score 2
+  - [ ] **T306** [/templates/hunting-guide](plan/templates.md#t306--templateshunting-guide) hunting guide invoice template · score 2
+  - [ ] **T308** [/templates/custom-harvesting](plan/templates.md#t308--templatescustom-harvesting) custom harvesting invoice template · score 2
+  - [ ] **T310** [/templates/logging](plan/templates.md#t310--templateslogging) logging invoice template · score 2
+  - [ ] **T311** [/templates/firewood](plan/templates.md#t311--templatesfirewood) firewood invoice template · score 2
+  - [ ] **T312** [/templates/pond-maintenance](plan/templates.md#t312--templatespond-maintenance) pond maintenance invoice template · score 2
+  - [ ] **T313** [/templates/taxidermy](plan/templates.md#t313--templatestaxidermy) taxidermy invoice template · score 2
 
 ## Billing-type templates (B)
 
@@ -486,27 +490,27 @@ Rules: [RULES.md § B · Billing-type templates](RULES.md#b--billing-type-templa
 
 ### B1–B20: Billing types I
 
-- [ ] **B1–B20** · 0/20 live · build with or after D1–D20 (the parents) · [languages](#b1b20-in-every-language): 0/200
-  - [ ] **B1** [/templates/photography-deposit-invoice](plan/billing.md#b1--templatesphotography-deposit-invoice) photography deposit invoice
-  - [ ] **B2** [/templates/catering-deposit-invoice](plan/billing.md#b2--templatescatering-deposit-invoice) catering deposit invoice
-  - [ ] **B3** [/templates/contractor-deposit-invoice](plan/billing.md#b3--templatescontractor-deposit-invoice) contractor deposit invoice
+- [ ] **B1–B20** · 0/17 live · 3 parked · a new page type: build the 10 best-scored first (RULES.md §2, proven types first), then wait for them to index before the other 10 · [languages](#b1b20-in-every-language): 0/170
+  - [ ] **B7** [/templates/construction-progress-invoice](plan/billing.md#b7--templatesconstruction-progress-invoice) construction progress invoice · score 4
+  - [ ] **B18** [/templates/consulting-retainer-invoice](plan/billing.md#b18--templatesconsulting-retainer-invoice) consulting retainer invoice · score 4
+  - [ ] **B2** [/templates/catering-deposit-invoice](plan/billing.md#b2--templatescatering-deposit-invoice) catering deposit invoice · score 3
+  - [ ] **B3** [/templates/contractor-deposit-invoice](plan/billing.md#b3--templatescontractor-deposit-invoice) contractor deposit invoice · score 3
   - [ ] **B4** [/templates/roofing-deposit-invoice](plan/billing.md#b4--templatesroofing-deposit-invoice) roofing deposit invoice
   - [ ] **B5** [/templates/painting-deposit-invoice](plan/billing.md#b5--templatespainting-deposit-invoice) painting deposit invoice
-  - [ ] **B6** [/templates/dj-deposit-invoice](plan/billing.md#b6--templatesdj-deposit-invoice) dj deposit invoice
-  - [ ] **B7** [/templates/construction-progress-invoice](plan/billing.md#b7--templatesconstruction-progress-invoice) construction progress invoice
-  - [ ] **B8** [/templates/web-development-milestone-invoice](plan/billing.md#b8--templatesweb-development-milestone-invoice) web development milestone invoice
+  - [ ] **B8** [/templates/web-development-milestone-invoice](plan/billing.md#b8--templatesweb-development-milestone-invoice) web development milestone invoice · score 3
   - [ ] **B9** [/templates/video-production-milestone-invoice](plan/billing.md#b9--templatesvideo-production-milestone-invoice) video production milestone invoice
-  - [ ] **B10** [/templates/consulting-hourly-invoice](plan/billing.md#b10--templatesconsulting-hourly-invoice) consulting hourly invoice
+  - [ ] **B10** [/templates/consulting-hourly-invoice](plan/billing.md#b10--templatesconsulting-hourly-invoice) consulting hourly invoice · score 3
   - [ ] **B11** [/templates/virtual-assistant-hourly-invoice](plan/billing.md#b11--templatesvirtual-assistant-hourly-invoice) virtual assistant hourly invoice
   - [ ] **B12** [/templates/handyman-hourly-invoice](plan/billing.md#b12--templateshandyman-hourly-invoice) handyman hourly invoice
   - [ ] **B13** [/templates/bookkeeping-hourly-invoice](plan/billing.md#b13--templatesbookkeeping-hourly-invoice) bookkeeping hourly invoice
-  - [ ] **B14** [/templates/plumbing-labor-and-materials-invoice](plan/billing.md#b14--templatesplumbing-labor-and-materials-invoice) plumbing labor and materials invoice
   - [ ] **B15** [/templates/electrical-labor-and-materials-invoice](plan/billing.md#b15--templateselectrical-labor-and-materials-invoice) electrical labor and materials invoice
   - [ ] **B16** [/templates/hvac-labor-and-materials-invoice](plan/billing.md#b16--templateshvac-labor-and-materials-invoice) hvac labor and materials invoice
   - [ ] **B17** [/templates/landscaping-labor-and-materials-invoice](plan/billing.md#b17--templateslandscaping-labor-and-materials-invoice) landscaping labor and materials invoice
-  - [ ] **B18** [/templates/consulting-retainer-invoice](plan/billing.md#b18--templatesconsulting-retainer-invoice) consulting retainer invoice
   - [ ] **B19** [/templates/social-media-retainer-invoice](plan/billing.md#b19--templatessocial-media-retainer-invoice) social media retainer invoice
   - [ ] **B20** [/templates/web-development-retainer-invoice](plan/billing.md#b20--templatesweb-development-retainer-invoice) website maintenance retainer invoice
+  - ~~**B1** /templates/photography-deposit-invoice~~ parked: demand gate 2026-11-28: no page dedicated to 'photography deposit invoice'; the results drift to photography invoice templates (/templates/photography owns it) and the deposit invoice (/templates/deposit-invoice)
+  - ~~**B6** /templates/dj-deposit-invoice~~ parked: demand gate 2026-11-28: no page dedicated to 'dj deposit invoice'; the results drift to DJ invoice templates (/templates/dj) and deposit help docs (/templates/deposit-invoice)
+  - ~~**B14** /templates/plumbing-labor-and-materials-invoice~~ parked: demand gate 2026-11-28: no page dedicated to 'plumbing labor and materials invoice'; the results drift to plumbing invoice templates (/templates/plumbing owns it, with /templates/labor-and-materials-invoice)
 
 ### B21–B40: Billing types II
 
@@ -534,193 +538,193 @@ Rules: [RULES.md § B · Billing-type templates](RULES.md#b--billing-type-templa
 
 ### B41–B60: Billing types III
 
-- [ ] **B41–B60** · 0/19 live · 1 parked · [languages](#b41b60-in-every-language): 0/190
-  - [ ] **B41** [/templates/monthly-lawn-care-invoice](plan/billing.md#b41--templatesmonthly-lawn-care-invoice) monthly lawn care invoice
-  - [ ] **B42** [/templates/commercial-cleaning-monthly-invoice](plan/billing.md#b42--templatescommercial-cleaning-monthly-invoice) monthly cleaning invoice
-  - [ ] **B43** [/templates/seasonal-snow-removal-invoice](plan/billing.md#b43--templatesseasonal-snow-removal-invoice) seasonal snow removal invoice
-  - [ ] **B44** [/templates/quarterly-pest-control-invoice](plan/billing.md#b44--templatesquarterly-pest-control-invoice) quarterly pest control invoice
-  - [ ] **B45** [/templates/personal-training-package-invoice](plan/billing.md#b45--templatespersonal-training-package-invoice) personal training package invoice
-  - [ ] **B46** [/templates/dog-training-package-invoice](plan/billing.md#b46--templatesdog-training-package-invoice) dog training package invoice
-  - [ ] **B47** [/templates/monthly-music-lesson-invoice](plan/billing.md#b47--templatesmonthly-music-lesson-invoice) monthly music lesson invoice
-  - [ ] **B48** [/templates/photography-final-invoice](plan/billing.md#b48--templatesphotography-final-invoice) photography final invoice
-  - [ ] **B49** [/templates/videography-deposit-invoice](plan/billing.md#b49--templatesvideography-deposit-invoice) videography deposit invoice
-  - [ ] **B50** [/templates/catering-final-invoice](plan/billing.md#b50--templatescatering-final-invoice) catering final invoice
-  - [ ] **B51** [/templates/emergency-plumbing-invoice](plan/billing.md#b51--templatesemergency-plumbing-invoice) emergency plumbing invoice
-  - [ ] **B52** [/templates/hvac-maintenance-plan-invoice](plan/billing.md#b52--templateshvac-maintenance-plan-invoice) hvac maintenance plan invoice
-  - [ ] **B53** [/templates/electrician-service-call-invoice](plan/billing.md#b53--templateselectrician-service-call-invoice) electrician service call invoice
-  - [ ] **B54** [/templates/appliance-repair-service-call-invoice](plan/billing.md#b54--templatesappliance-repair-service-call-invoice) appliance repair service call invoice
-  - [ ] **B55** [/templates/emergency-locksmith-invoice](plan/billing.md#b55--templatesemergency-locksmith-invoice) emergency locksmith invoice
-  - [ ] **B56** [/templates/moving-hourly-invoice](plan/billing.md#b56--templatesmoving-hourly-invoice) moving hourly invoice
-  - [ ] **B58** [/templates/graphic-design-deposit-invoice](plan/billing.md#b58--templatesgraphic-design-deposit-invoice) graphic design deposit invoice
-  - [ ] **B59** [/templates/virtual-assistant-retainer-invoice](plan/billing.md#b59--templatesvirtual-assistant-retainer-invoice) virtual assistant retainer invoice
-  - [ ] **B60** [/templates/handyman-labor-and-materials-invoice](plan/billing.md#b60--templateshandyman-labor-and-materials-invoice) handyman labor and materials invoice
+- [ ] **B41–B60** · 0/0 live · 20 parked
+  - ~~**B41** /templates/monthly-lawn-care-invoice~~ parked: parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B42** /templates/commercial-cleaning-monthly-invoice~~ parked: parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B43** /templates/seasonal-snow-removal-invoice~~ parked: parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B44** /templates/quarterly-pest-control-invoice~~ parked: parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B45** /templates/personal-training-package-invoice~~ parked: parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B46** /templates/dog-training-package-invoice~~ parked: parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B47** /templates/monthly-music-lesson-invoice~~ parked: parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B48** /templates/photography-final-invoice~~ parked: parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B49** /templates/videography-deposit-invoice~~ parked: parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B50** /templates/catering-final-invoice~~ parked: parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B51** /templates/emergency-plumbing-invoice~~ parked: parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B52** /templates/hvac-maintenance-plan-invoice~~ parked: parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B53** /templates/electrician-service-call-invoice~~ parked: parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B54** /templates/appliance-repair-service-call-invoice~~ parked: parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B55** /templates/emergency-locksmith-invoice~~ parked: parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B56** /templates/moving-hourly-invoice~~ parked: parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
   - ~~**B57** /templates/consulting-project-invoice~~ parked: a 3rd billing type for consulting (the rule is at most 2); a fixed-fee project is the consulting template's default case: cover it there
+  - ~~**B58** /templates/graphic-design-deposit-invoice~~ parked: parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B59** /templates/virtual-assistant-retainer-invoice~~ parked: parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B60** /templates/handyman-labor-and-materials-invoice~~ parked: parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
 
 ### B61–B71: Deposits: events and weddings
 
-- [ ] **B61–B71** · 0/11 live · [languages](#b61b71-in-every-language): 0/110
-  - [ ] **B61** [/templates/photo-booth-deposit-invoice](plan/billing.md#b61--templatesphoto-booth-deposit-invoice) photo booth deposit invoice
-  - [ ] **B62** [/templates/party-rental-deposit-invoice](plan/billing.md#b62--templatesparty-rental-deposit-invoice) party rental deposit invoice
-  - [ ] **B63** [/templates/wedding-officiant-deposit-invoice](plan/billing.md#b63--templateswedding-officiant-deposit-invoice) wedding officiant deposit invoice
-  - [ ] **B64** [/templates/venue-deposit-invoice](plan/billing.md#b64--templatesvenue-deposit-invoice) venue deposit invoice
-  - [ ] **B65** [/templates/balloon-decor-deposit-invoice](plan/billing.md#b65--templatesballoon-decor-deposit-invoice) balloon decor deposit invoice
-  - [ ] **B66** [/templates/bartending-deposit-invoice](plan/billing.md#b66--templatesbartending-deposit-invoice) bartending deposit invoice
-  - [ ] **B67** [/templates/limo-deposit-invoice](plan/billing.md#b67--templateslimo-deposit-invoice) limo deposit invoice
-  - [ ] **B68** [/templates/entertainer-deposit-invoice](plan/billing.md#b68--templatesentertainer-deposit-invoice) entertainer deposit invoice
-  - [ ] **B69** [/templates/food-truck-deposit-invoice](plan/billing.md#b69--templatesfood-truck-deposit-invoice) food truck deposit invoice
-  - [ ] **B70** [/templates/event-decor-deposit-invoice](plan/billing.md#b70--templatesevent-decor-deposit-invoice) event decor deposit invoice
-  - [ ] **B71** [/templates/wedding-invitation-deposit-invoice](plan/billing.md#b71--templateswedding-invitation-deposit-invoice) wedding invitation deposit invoice
+- [ ] **B61–B71** · 0/0 live · 11 parked
+  - ~~**B61** /templates/photo-booth-deposit-invoice~~ parked: trade: /templates/photo-booth-rental; parent: /templates/deposit-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B62** /templates/party-rental-deposit-invoice~~ parked: trade: /templates/party-rentals; parent: /templates/deposit-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B63** /templates/wedding-officiant-deposit-invoice~~ parked: trade: /templates/wedding-officiant; parent: /templates/deposit-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B64** /templates/venue-deposit-invoice~~ parked: trade: /templates/event-venue; parent: /templates/deposit-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B65** /templates/balloon-decor-deposit-invoice~~ parked: trade: /templates/balloon-decor; parent: /templates/deposit-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B66** /templates/bartending-deposit-invoice~~ parked: trade: /templates/bartending; parent: /templates/deposit-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B67** /templates/limo-deposit-invoice~~ parked: trade: /templates/limousine-service; parent: /templates/deposit-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B68** /templates/entertainer-deposit-invoice~~ parked: trade: /templates/entertainer; parent: /templates/deposit-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B69** /templates/food-truck-deposit-invoice~~ parked: trade: /templates/food-truck; parent: /templates/deposit-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B70** /templates/event-decor-deposit-invoice~~ parked: trade: /templates/event-decor; parent: /templates/deposit-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B71** /templates/wedding-invitation-deposit-invoice~~ parked: trade: /templates/wedding-invitations; parent: /templates/deposit-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
 
 ### B72–B84: Deposits: custom and made-to-order work
 
-- [ ] **B72–B84** · 0/13 live · [languages](#b72b84-in-every-language): 0/130
-  - [ ] **B72** [/templates/custom-furniture-deposit-invoice](plan/billing.md#b72--templatescustom-furniture-deposit-invoice) custom furniture deposit invoice
-  - [ ] **B73** [/templates/cabinet-deposit-invoice](plan/billing.md#b73--templatescabinet-deposit-invoice) cabinet deposit invoice
-  - [ ] **B74** [/templates/countertop-deposit-invoice](plan/billing.md#b74--templatescountertop-deposit-invoice) countertop deposit invoice
-  - [ ] **B75** [/templates/upholstery-deposit-invoice](plan/billing.md#b75--templatesupholstery-deposit-invoice) upholstery deposit invoice
-  - [ ] **B76** [/templates/custom-jewelry-deposit-invoice](plan/billing.md#b76--templatescustom-jewelry-deposit-invoice) custom jewelry deposit invoice
-  - [ ] **B77** [/templates/fashion-design-deposit-invoice](plan/billing.md#b77--templatesfashion-design-deposit-invoice) fashion design deposit invoice
-  - [ ] **B78** [/templates/art-commission-deposit-invoice](plan/billing.md#b78--templatesart-commission-deposit-invoice) art commission deposit invoice
-  - [ ] **B79** [/templates/mural-deposit-invoice](plan/billing.md#b79--templatesmural-deposit-invoice) mural deposit invoice
-  - [ ] **B80** [/templates/taxidermy-deposit-invoice](plan/billing.md#b80--templatestaxidermy-deposit-invoice) taxidermy deposit invoice
-  - [ ] **B81** [/templates/sign-deposit-invoice](plan/billing.md#b81--templatessign-deposit-invoice) sign deposit invoice
-  - [ ] **B82** [/templates/window-treatment-deposit-invoice](plan/billing.md#b82--templateswindow-treatment-deposit-invoice) blinds deposit invoice
-  - [ ] **B83** [/templates/screen-printing-deposit-invoice](plan/billing.md#b83--templatesscreen-printing-deposit-invoice) screen printing deposit invoice
-  - [ ] **B84** [/templates/embroidery-deposit-invoice](plan/billing.md#b84--templatesembroidery-deposit-invoice) embroidery deposit invoice
+- [ ] **B72–B84** · 0/0 live · 13 parked
+  - ~~**B72** /templates/custom-furniture-deposit-invoice~~ parked: trade: /templates/custom-furniture; parent: /templates/deposit-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B73** /templates/cabinet-deposit-invoice~~ parked: trade: /templates/cabinet-installation; parent: /templates/deposit-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B74** /templates/countertop-deposit-invoice~~ parked: trade: /templates/countertop-installation; parent: /templates/deposit-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B75** /templates/upholstery-deposit-invoice~~ parked: trade: /templates/upholstery; parent: /templates/deposit-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B76** /templates/custom-jewelry-deposit-invoice~~ parked: trade: /templates/jewelry-making; parent: /templates/deposit-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B77** /templates/fashion-design-deposit-invoice~~ parked: trade: /templates/fashion-design; parent: /templates/deposit-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B78** /templates/art-commission-deposit-invoice~~ parked: trade: /templates/art-commission; parent: /templates/deposit-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B79** /templates/mural-deposit-invoice~~ parked: trade: /templates/muralist; parent: /templates/deposit-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B80** /templates/taxidermy-deposit-invoice~~ parked: trade: /templates/taxidermy; parent: /templates/deposit-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B81** /templates/sign-deposit-invoice~~ parked: trade: /templates/sign-making; parent: /templates/deposit-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B82** /templates/window-treatment-deposit-invoice~~ parked: trade: /templates/window-treatments; parent: /templates/deposit-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B83** /templates/screen-printing-deposit-invoice~~ parked: trade: /templates/screen-printing; parent: /templates/deposit-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B84** /templates/embroidery-deposit-invoice~~ parked: trade: /templates/embroidery; parent: /templates/deposit-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
 
 ### B85–B97: Deposits: contractors and home projects
 
-- [ ] **B85–B97** · 0/13 live · [languages](#b85b97-in-every-language): 0/130
-  - [ ] **B85** [/templates/fence-deposit-invoice](plan/billing.md#b85--templatesfence-deposit-invoice) fence deposit invoice
-  - [ ] **B86** [/templates/deck-deposit-invoice](plan/billing.md#b86--templatesdeck-deposit-invoice) deck deposit invoice
-  - [ ] **B87** [/templates/solar-deposit-invoice](plan/billing.md#b87--templatessolar-deposit-invoice) solar deposit invoice
-  - [ ] **B88** [/templates/siding-deposit-invoice](plan/billing.md#b88--templatessiding-deposit-invoice) siding deposit invoice
-  - [ ] **B89** [/templates/window-deposit-invoice](plan/billing.md#b89--templateswindow-deposit-invoice) window installation deposit invoice
-  - [ ] **B90** [/templates/remodeling-deposit-invoice](plan/billing.md#b90--templatesremodeling-deposit-invoice) remodeling deposit invoice
-  - [ ] **B91** [/templates/flooring-deposit-invoice](plan/billing.md#b91--templatesflooring-deposit-invoice) flooring deposit invoice
-  - [ ] **B92** [/templates/tile-deposit-invoice](plan/billing.md#b92--templatestile-deposit-invoice) tile deposit invoice
-  - [ ] **B93** [/templates/foundation-repair-deposit-invoice](plan/billing.md#b93--templatesfoundation-repair-deposit-invoice) foundation repair deposit invoice
-  - [ ] **B94** [/templates/well-drilling-deposit-invoice](plan/billing.md#b94--templateswell-drilling-deposit-invoice) well drilling deposit invoice
-  - [ ] **B95** [/templates/masonry-deposit-invoice](plan/billing.md#b95--templatesmasonry-deposit-invoice) masonry deposit invoice
-  - [ ] **B96** [/templates/concrete-deposit-invoice](plan/billing.md#b96--templatesconcrete-deposit-invoice) concrete deposit invoice
-  - [ ] **B97** [/templates/paving-deposit-invoice](plan/billing.md#b97--templatespaving-deposit-invoice) paving deposit invoice
+- [ ] **B85–B97** · 0/0 live · 13 parked
+  - ~~**B85** /templates/fence-deposit-invoice~~ parked: trade: /templates/fence-installation; parent: /templates/deposit-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B86** /templates/deck-deposit-invoice~~ parked: trade: /templates/deck-building; parent: /templates/deposit-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B87** /templates/solar-deposit-invoice~~ parked: trade: /templates/solar-installation; parent: /templates/deposit-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B88** /templates/siding-deposit-invoice~~ parked: trade: /templates/siding; parent: /templates/deposit-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B89** /templates/window-deposit-invoice~~ parked: trade: /templates/window-installation; parent: /templates/deposit-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B90** /templates/remodeling-deposit-invoice~~ parked: trade: /templates/remodeling; parent: /templates/deposit-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B91** /templates/flooring-deposit-invoice~~ parked: trade: /templates/flooring; parent: /templates/deposit-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B92** /templates/tile-deposit-invoice~~ parked: trade: /templates/tile-installation; parent: /templates/deposit-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B93** /templates/foundation-repair-deposit-invoice~~ parked: trade: /templates/foundation-repair; parent: /templates/deposit-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B94** /templates/well-drilling-deposit-invoice~~ parked: trade: /templates/well-drilling; parent: /templates/deposit-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B95** /templates/masonry-deposit-invoice~~ parked: trade: /templates/masonry; parent: /templates/deposit-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B96** /templates/concrete-deposit-invoice~~ parked: trade: /templates/concrete; parent: /templates/deposit-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B97** /templates/paving-deposit-invoice~~ parked: trade: /templates/asphalt-paving; parent: /templates/deposit-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
 
 ### B98–B106: Progress invoices: construction trades
 
-- [ ] **B98–B106** · 0/9 live · [languages](#b98b106-in-every-language): 0/90
-  - [ ] **B98** [/templates/excavation-progress-invoice](plan/billing.md#b98--templatesexcavation-progress-invoice) excavation progress invoice
-  - [ ] **B99** [/templates/solar-installation-progress-invoice](plan/billing.md#b99--templatessolar-installation-progress-invoice) solar progress invoice
-  - [ ] **B100** [/templates/drywall-progress-invoice](plan/billing.md#b100--templatesdrywall-progress-invoice) drywall progress invoice
-  - [ ] **B101** [/templates/insulation-progress-invoice](plan/billing.md#b101--templatesinsulation-progress-invoice) insulation progress invoice
-  - [ ] **B102** [/templates/carpentry-progress-invoice](plan/billing.md#b102--templatescarpentry-progress-invoice) carpentry progress invoice
-  - [ ] **B103** [/templates/window-installation-progress-invoice](plan/billing.md#b103--templateswindow-installation-progress-invoice) window installation progress invoice
-  - [ ] **B104** [/templates/architect-progress-invoice](plan/billing.md#b104--templatesarchitect-progress-invoice) architect progress invoice
-  - [ ] **B105** [/templates/demolition-progress-invoice](plan/billing.md#b105--templatesdemolition-progress-invoice) demolition progress invoice
-  - [ ] **B106** [/templates/fabrication-progress-invoice](plan/billing.md#b106--templatesfabrication-progress-invoice) steel fabrication progress invoice
+- [ ] **B98–B106** · 0/0 live · 9 parked
+  - ~~**B98** /templates/excavation-progress-invoice~~ parked: trade: /templates/excavation; parent: /templates/construction-progress-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B99** /templates/solar-installation-progress-invoice~~ parked: trade: /templates/solar-installation; parent: /templates/construction-progress-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B100** /templates/drywall-progress-invoice~~ parked: trade: /templates/drywall; parent: /templates/construction-progress-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B101** /templates/insulation-progress-invoice~~ parked: trade: /templates/insulation; parent: /templates/construction-progress-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B102** /templates/carpentry-progress-invoice~~ parked: trade: /templates/carpentry; parent: /templates/construction-progress-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B103** /templates/window-installation-progress-invoice~~ parked: trade: /templates/window-installation; parent: /templates/construction-progress-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B104** /templates/architect-progress-invoice~~ parked: trade: /templates/architect; parent: /templates/construction-progress-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B105** /templates/demolition-progress-invoice~~ parked: trade: /templates/demolition; parent: /templates/construction-progress-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B106** /templates/fabrication-progress-invoice~~ parked: trade: /templates/welding; parent: /templates/construction-progress-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
 
 ### B107–B119: Monthly and seasonal service invoices
 
-- [ ] **B107–B119** · 0/13 live · [languages](#b107b119-in-every-language): 0/130
-  - [ ] **B107** [/templates/monthly-window-cleaning-invoice](plan/billing.md#b107--templatesmonthly-window-cleaning-invoice) monthly window cleaning invoice
-  - [ ] **B108** [/templates/monthly-dog-walking-invoice](plan/billing.md#b108--templatesmonthly-dog-walking-invoice) monthly dog walking invoice
-  - [ ] **B109** [/templates/monthly-aquarium-maintenance-invoice](plan/billing.md#b109--templatesmonthly-aquarium-maintenance-invoice) monthly aquarium maintenance invoice
-  - [ ] **B110** [/templates/monthly-bookkeeping-invoice](plan/billing.md#b110--templatesmonthly-bookkeeping-invoice) monthly bookkeeping invoice
-  - [ ] **B111** [/templates/monthly-seo-invoice](plan/billing.md#b111--templatesmonthly-seo-invoice) monthly seo invoice
-  - [ ] **B112** [/templates/monthly-security-invoice](plan/billing.md#b112--templatesmonthly-security-invoice) monthly security guard invoice
-  - [ ] **B113** [/templates/property-management-fee-invoice](plan/billing.md#b113--templatesproperty-management-fee-invoice) property management fee invoice
-  - [ ] **B114** [/templates/monthly-dance-class-invoice](plan/billing.md#b114--templatesmonthly-dance-class-invoice) monthly dance class invoice
-  - [ ] **B115** [/templates/weekly-home-care-invoice](plan/billing.md#b115--templatesweekly-home-care-invoice) weekly home care invoice
-  - [ ] **B116** [/templates/monthly-courier-invoice](plan/billing.md#b116--templatesmonthly-courier-invoice) monthly courier invoice
-  - [ ] **B117** [/templates/pool-opening-closing-invoice](plan/billing.md#b117--templatespool-opening-closing-invoice) pool opening and closing invoice
-  - [ ] **B118** [/templates/sprinkler-winterization-invoice](plan/billing.md#b118--templatessprinkler-winterization-invoice) sprinkler winterization invoice
-  - [ ] **B119** [/templates/seasonal-gutter-cleaning-invoice](plan/billing.md#b119--templatesseasonal-gutter-cleaning-invoice) seasonal gutter cleaning invoice
+- [ ] **B107–B119** · 0/0 live · 13 parked
+  - ~~**B107** /templates/monthly-window-cleaning-invoice~~ parked: trade: /templates/window-cleaning; parent: /templates/monthly-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B108** /templates/monthly-dog-walking-invoice~~ parked: trade: /templates/pet-sitting; parent: /templates/monthly-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B109** /templates/monthly-aquarium-maintenance-invoice~~ parked: trade: /templates/aquarium-maintenance; parent: /templates/monthly-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B110** /templates/monthly-bookkeeping-invoice~~ parked: trade: /templates/bookkeeping; parent: /templates/monthly-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B111** /templates/monthly-seo-invoice~~ parked: trade: /templates/seo-services; parent: /templates/monthly-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B112** /templates/monthly-security-invoice~~ parked: trade: /templates/security-guard; parent: /templates/monthly-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B113** /templates/property-management-fee-invoice~~ parked: trade: /templates/property-management; parent: /templates/monthly-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B114** /templates/monthly-dance-class-invoice~~ parked: trade: /templates/dance-lessons; parent: /templates/monthly-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B115** /templates/weekly-home-care-invoice~~ parked: trade: /templates/caregiving; parent: /templates/monthly-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B116** /templates/monthly-courier-invoice~~ parked: trade: /templates/courier; parent: /templates/monthly-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B117** /templates/pool-opening-closing-invoice~~ parked: trade: /templates/pool-service; parent: /templates/monthly-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B118** /templates/sprinkler-winterization-invoice~~ parked: trade: /templates/irrigation; parent: /templates/monthly-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B119** /templates/seasonal-gutter-cleaning-invoice~~ parked: trade: /templates/gutter-cleaning; parent: /templates/monthly-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
 
 ### B120–B129: Retainers for professionals
 
-- [ ] **B120–B129** · 0/10 live · [languages](#b120b129-in-every-language): 0/100
-  - [ ] **B120** [/templates/legal-retainer-invoice](plan/billing.md#b120--templateslegal-retainer-invoice) legal retainer invoice
-  - [ ] **B121** [/templates/marketing-retainer-invoice](plan/billing.md#b121--templatesmarketing-retainer-invoice) marketing agency retainer invoice
-  - [ ] **B122** [/templates/copywriting-retainer-invoice](plan/billing.md#b122--templatescopywriting-retainer-invoice) copywriting retainer invoice
-  - [ ] **B123** [/templates/graphic-design-retainer-invoice](plan/billing.md#b123--templatesgraphic-design-retainer-invoice) graphic design retainer invoice
-  - [ ] **B124** [/templates/ux-retainer-invoice](plan/billing.md#b124--templatesux-retainer-invoice) ux design retainer invoice
-  - [ ] **B125** [/templates/private-investigator-retainer-invoice](plan/billing.md#b125--templatesprivate-investigator-retainer-invoice) private investigator retainer invoice
-  - [ ] **B126** [/templates/financial-advisor-retainer-invoice](plan/billing.md#b126--templatesfinancial-advisor-retainer-invoice) financial advisor retainer invoice
-  - [ ] **B127** [/templates/accounting-retainer-invoice](plan/billing.md#b127--templatesaccounting-retainer-invoice) accounting retainer invoice
-  - [ ] **B128** [/templates/expert-witness-retainer-invoice](plan/billing.md#b128--templatesexpert-witness-retainer-invoice) expert witness retainer invoice
-  - [ ] **B129** [/templates/video-editing-retainer-invoice](plan/billing.md#b129--templatesvideo-editing-retainer-invoice) video editing retainer invoice
+- [ ] **B120–B129** · 0/0 live · 10 parked
+  - ~~**B120** /templates/legal-retainer-invoice~~ parked: trade: /templates/attorney; parent: /templates/retainer-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B121** /templates/marketing-retainer-invoice~~ parked: trade: /templates/marketing-agency; parent: /templates/retainer-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B122** /templates/copywriting-retainer-invoice~~ parked: trade: /templates/copywriting; parent: /templates/retainer-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B123** /templates/graphic-design-retainer-invoice~~ parked: trade: /templates/freelance-design; parent: /templates/retainer-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B124** /templates/ux-retainer-invoice~~ parked: trade: /templates/ux-design; parent: /templates/retainer-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B125** /templates/private-investigator-retainer-invoice~~ parked: trade: /templates/private-investigator; parent: /templates/retainer-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B126** /templates/financial-advisor-retainer-invoice~~ parked: trade: /templates/financial-advisor; parent: /templates/retainer-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B127** /templates/accounting-retainer-invoice~~ parked: trade: /templates/accounting; parent: /templates/retainer-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B128** /templates/expert-witness-retainer-invoice~~ parked: trade: /templates/expert-witness; parent: /templates/retainer-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B129** /templates/video-editing-retainer-invoice~~ parked: trade: /templates/video-editing; parent: /templates/retainer-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
 
 ### B130–B136: Hourly billing for professionals and care
 
-- [ ] **B130–B136** · 0/7 live · [languages](#b130b136-in-every-language): 0/70
-  - [ ] **B130** [/templates/legal-hourly-invoice](plan/billing.md#b130--templateslegal-hourly-invoice) legal hourly invoice
-  - [ ] **B131** [/templates/it-hourly-invoice](plan/billing.md#b131--templatesit-hourly-invoice) it services hourly invoice
-  - [ ] **B132** [/templates/translation-hourly-invoice](plan/billing.md#b132--templatestranslation-hourly-invoice) translation hourly invoice
-  - [ ] **B133** [/templates/video-editing-hourly-invoice](plan/billing.md#b133--templatesvideo-editing-hourly-invoice) video editing hourly invoice
-  - [ ] **B134** [/templates/home-care-hourly-invoice](plan/billing.md#b134--templateshome-care-hourly-invoice) home care hourly invoice
-  - [ ] **B135** [/templates/data-analysis-hourly-invoice](plan/billing.md#b135--templatesdata-analysis-hourly-invoice) data analysis hourly invoice
-  - [ ] **B136** [/templates/ux-design-hourly-invoice](plan/billing.md#b136--templatesux-design-hourly-invoice) ux design hourly invoice
+- [ ] **B130–B136** · 0/0 live · 7 parked
+  - ~~**B130** /templates/legal-hourly-invoice~~ parked: trade: /templates/attorney; parent: /templates/hourly-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B131** /templates/it-hourly-invoice~~ parked: trade: /templates/it-services; parent: /templates/hourly-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B132** /templates/translation-hourly-invoice~~ parked: trade: /templates/translation; parent: /templates/hourly-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B133** /templates/video-editing-hourly-invoice~~ parked: trade: /templates/video-editing; parent: /templates/hourly-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B134** /templates/home-care-hourly-invoice~~ parked: trade: /templates/caregiving; parent: /templates/hourly-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B135** /templates/data-analysis-hourly-invoice~~ parked: trade: /templates/data-analysis; parent: /templates/hourly-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B136** /templates/ux-design-hourly-invoice~~ parked: trade: /templates/ux-design; parent: /templates/hourly-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
 
 ### B137–B146: Packages: lessons, wellness and coaching
 
-- [ ] **B137–B146** · 0/10 live · [languages](#b137b146-in-every-language): 0/100
-  - [ ] **B137** [/templates/swim-lesson-package-invoice](plan/billing.md#b137--templatesswim-lesson-package-invoice) swim lesson package invoice
-  - [ ] **B138** [/templates/yoga-class-pack-invoice](plan/billing.md#b138--templatesyoga-class-pack-invoice) yoga class pack invoice
-  - [ ] **B139** [/templates/massage-package-invoice](plan/billing.md#b139--templatesmassage-package-invoice) massage package invoice
-  - [ ] **B140** [/templates/driving-lesson-package-invoice](plan/billing.md#b140--templatesdriving-lesson-package-invoice) driving lesson package invoice
-  - [ ] **B141** [/templates/riding-lesson-package-invoice](plan/billing.md#b141--templatesriding-lesson-package-invoice) riding lesson package invoice
-  - [ ] **B142** [/templates/nutrition-package-invoice](plan/billing.md#b142--templatesnutrition-package-invoice) nutrition package invoice
-  - [ ] **B143** [/templates/facial-package-invoice](plan/billing.md#b143--templatesfacial-package-invoice) facial package invoice
-  - [ ] **B144** [/templates/coaching-package-invoice](plan/billing.md#b144--templatescoaching-package-invoice) sports coaching package invoice
-  - [ ] **B145** [/templates/language-lesson-package-invoice](plan/billing.md#b145--templateslanguage-lesson-package-invoice) language lesson package invoice
-  - [ ] **B146** [/templates/physiotherapy-package-invoice](plan/billing.md#b146--templatesphysiotherapy-package-invoice) physiotherapy package invoice
+- [ ] **B137–B146** · 0/0 live · 10 parked
+  - ~~**B137** /templates/swim-lesson-package-invoice~~ parked: trade: /templates/swim-lessons; parent: /templates/service-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B138** /templates/yoga-class-pack-invoice~~ parked: trade: /templates/yoga; parent: /templates/service-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B139** /templates/massage-package-invoice~~ parked: trade: /templates/massage-therapy; parent: /templates/service-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B140** /templates/driving-lesson-package-invoice~~ parked: trade: /templates/driving-instructor; parent: /templates/service-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B141** /templates/riding-lesson-package-invoice~~ parked: trade: /templates/horse-riding-lessons; parent: /templates/service-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B142** /templates/nutrition-package-invoice~~ parked: trade: /templates/nutrition; parent: /templates/service-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B143** /templates/facial-package-invoice~~ parked: trade: /templates/esthetician; parent: /templates/service-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B144** /templates/coaching-package-invoice~~ parked: trade: /templates/sports-coaching; parent: /templates/service-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B145** /templates/language-lesson-package-invoice~~ parked: trade: /templates/language-lessons; parent: /templates/service-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B146** /templates/physiotherapy-package-invoice~~ parked: trade: /templates/physiotherapy; parent: /templates/service-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
 
 ### B147–B157: Service calls, emergencies and insurance jobs
 
-- [ ] **B147–B157** · 0/11 live · [languages](#b147b157-in-every-language): 0/110
-  - [ ] **B147** [/templates/garage-door-service-call-invoice](plan/billing.md#b147--templatesgarage-door-service-call-invoice) garage door service call invoice
-  - [ ] **B148** [/templates/emergency-towing-invoice](plan/billing.md#b148--templatesemergency-towing-invoice) emergency towing invoice
-  - [ ] **B149** [/templates/emergency-tree-removal-invoice](plan/billing.md#b149--templatesemergency-tree-removal-invoice) emergency tree removal invoice
-  - [ ] **B150** [/templates/emergency-drain-cleaning-invoice](plan/billing.md#b150--templatesemergency-drain-cleaning-invoice) emergency drain cleaning invoice
-  - [ ] **B151** [/templates/emergency-board-up-invoice](plan/billing.md#b151--templatesemergency-board-up-invoice) emergency board up invoice
-  - [ ] **B152** [/templates/refrigeration-service-call-invoice](plan/billing.md#b152--templatesrefrigeration-service-call-invoice) refrigeration service call invoice
-  - [ ] **B153** [/templates/restaurant-equipment-service-call-invoice](plan/billing.md#b153--templatesrestaurant-equipment-service-call-invoice) restaurant equipment service call invoice
-  - [ ] **B154** [/templates/field-service-call-invoice](plan/billing.md#b154--templatesfield-service-call-invoice) field service call invoice
-  - [ ] **B155** [/templates/call-out-charge-invoice](plan/billing.md#b155--templatescall-out-charge-invoice) call out charge invoice
-  - [ ] **B156** [/templates/water-damage-insurance-invoice](plan/billing.md#b156--templateswater-damage-insurance-invoice) water damage insurance invoice
-  - [ ] **B157** [/templates/mold-remediation-insurance-invoice](plan/billing.md#b157--templatesmold-remediation-insurance-invoice) mold remediation insurance invoice
+- [ ] **B147–B157** · 0/0 live · 11 parked
+  - ~~**B147** /templates/garage-door-service-call-invoice~~ parked: trade: /templates/garage-door-repair; parent: /templates/service-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B148** /templates/emergency-towing-invoice~~ parked: trade: /templates/towing; parent: /templates/service-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B149** /templates/emergency-tree-removal-invoice~~ parked: trade: /templates/tree-service; parent: /templates/service-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B150** /templates/emergency-drain-cleaning-invoice~~ parked: trade: /templates/drain-cleaning; parent: /templates/service-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B151** /templates/emergency-board-up-invoice~~ parked: trade: /templates/glazier; parent: /templates/service-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B152** /templates/refrigeration-service-call-invoice~~ parked: trade: /templates/commercial-refrigeration; parent: /templates/service-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B153** /templates/restaurant-equipment-service-call-invoice~~ parked: trade: /templates/restaurant-equipment-repair; parent: /templates/service-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B154** /templates/field-service-call-invoice~~ parked: trade: /templates/heavy-equipment-repair; parent: /templates/service-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B155** /templates/call-out-charge-invoice~~ parked: trade: /templates/gas-engineer; parent: /templates/service-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B156** /templates/water-damage-insurance-invoice~~ parked: trade: /templates/water-damage-restoration; parent: /templates/service-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B157** /templates/mold-remediation-insurance-invoice~~ parked: trade: /templates/mold-remediation; parent: /templates/service-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
 
 ### B158–B166: Milestones: creative, tech and engineering projects
 
-- [ ] **B158–B166** · 0/9 live · [languages](#b158b166-in-every-language): 0/90
-  - [ ] **B158** [/templates/game-development-milestone-invoice](plan/billing.md#b158--templatesgame-development-milestone-invoice) game development milestone invoice
-  - [ ] **B159** [/templates/animation-milestone-invoice](plan/billing.md#b159--templatesanimation-milestone-invoice) animation milestone invoice
-  - [ ] **B160** [/templates/film-production-milestone-invoice](plan/billing.md#b160--templatesfilm-production-milestone-invoice) film production milestone invoice
-  - [ ] **B161** [/templates/engineering-milestone-invoice](plan/billing.md#b161--templatesengineering-milestone-invoice) engineering milestone invoice
-  - [ ] **B162** [/templates/illustration-milestone-invoice](plan/billing.md#b162--templatesillustration-milestone-invoice) illustration milestone invoice
-  - [ ] **B163** [/templates/music-production-milestone-invoice](plan/billing.md#b163--templatesmusic-production-milestone-invoice) music production milestone invoice
-  - [ ] **B164** [/templates/marketing-project-milestone-invoice](plan/billing.md#b164--templatesmarketing-project-milestone-invoice) marketing project milestone invoice
-  - [ ] **B165** [/templates/technical-writing-milestone-invoice](plan/billing.md#b165--templatestechnical-writing-milestone-invoice) technical writing milestone invoice
-  - [ ] **B166** [/templates/environmental-consulting-phase-invoice](plan/billing.md#b166--templatesenvironmental-consulting-phase-invoice) environmental consulting phase invoice
+- [ ] **B158–B166** · 0/0 live · 9 parked
+  - ~~**B158** /templates/game-development-milestone-invoice~~ parked: trade: /templates/game-development; parent: /templates/milestone-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B159** /templates/animation-milestone-invoice~~ parked: trade: /templates/animation; parent: /templates/milestone-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B160** /templates/film-production-milestone-invoice~~ parked: trade: /templates/film-production; parent: /templates/milestone-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B161** /templates/engineering-milestone-invoice~~ parked: trade: /templates/engineering; parent: /templates/milestone-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B162** /templates/illustration-milestone-invoice~~ parked: trade: /templates/illustration; parent: /templates/milestone-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B163** /templates/music-production-milestone-invoice~~ parked: trade: /templates/music-production; parent: /templates/milestone-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B164** /templates/marketing-project-milestone-invoice~~ parked: trade: /templates/marketing-agency; parent: /templates/milestone-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B165** /templates/technical-writing-milestone-invoice~~ parked: trade: /templates/technical-writing; parent: /templates/milestone-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B166** /templates/environmental-consulting-phase-invoice~~ parked: trade: /templates/environmental-consulting; parent: /templates/milestone-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
 
 ### B167–B173: Final invoices: events and custom work
 
-- [ ] **B167–B173** · 0/7 live · [languages](#b167b173-in-every-language): 0/70
-  - [ ] **B167** [/templates/dj-final-invoice](plan/billing.md#b167--templatesdj-final-invoice) dj final invoice
-  - [ ] **B168** [/templates/event-planner-final-invoice](plan/billing.md#b168--templatesevent-planner-final-invoice) event planner final invoice
-  - [ ] **B169** [/templates/florist-final-invoice](plan/billing.md#b169--templatesflorist-final-invoice) florist final invoice
-  - [ ] **B170** [/templates/band-final-invoice](plan/billing.md#b170--templatesband-final-invoice) band final invoice
-  - [ ] **B171** [/templates/venue-final-invoice](plan/billing.md#b171--templatesvenue-final-invoice) venue final invoice
-  - [ ] **B172** [/templates/party-rental-final-invoice](plan/billing.md#b172--templatesparty-rental-final-invoice) party rental final invoice
-  - [ ] **B173** [/templates/custom-furniture-final-invoice](plan/billing.md#b173--templatescustom-furniture-final-invoice) custom furniture final invoice
+- [ ] **B167–B173** · 0/0 live · 7 parked
+  - ~~**B167** /templates/dj-final-invoice~~ parked: trade: /templates/dj; parent: /templates/final-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B168** /templates/event-planner-final-invoice~~ parked: trade: /templates/event-planning; parent: /templates/final-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B169** /templates/florist-final-invoice~~ parked: trade: /templates/florist; parent: /templates/final-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B170** /templates/band-final-invoice~~ parked: trade: /templates/musician; parent: /templates/final-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B171** /templates/venue-final-invoice~~ parked: trade: /templates/event-venue; parent: /templates/final-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B172** /templates/party-rental-final-invoice~~ parked: trade: /templates/party-rentals; parent: /templates/final-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B173** /templates/custom-furniture-final-invoice~~ parked: trade: /templates/custom-furniture; parent: /templates/final-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
 
 ### B174–B178: Per-unit billing: per word, mile and minute
 
-- [ ] **B174–B178** · 0/5 live · [languages](#b174b178-in-every-language): 0/50
-  - [ ] **B174** [/templates/proofreading-per-word-invoice](plan/billing.md#b174--templatesproofreading-per-word-invoice) proofreading per word invoice
-  - [ ] **B175** [/templates/voice-over-per-word-invoice](plan/billing.md#b175--templatesvoice-over-per-word-invoice) voice over per word invoice
-  - [ ] **B176** [/templates/courier-per-mile-invoice](plan/billing.md#b176--templatescourier-per-mile-invoice) courier per mile invoice
-  - [ ] **B177** [/templates/towing-per-mile-invoice](plan/billing.md#b177--templatestowing-per-mile-invoice) towing per mile invoice
-  - [ ] **B178** [/templates/trucking-rate-per-mile-invoice](plan/billing.md#b178--templatestrucking-rate-per-mile-invoice) trucking rate per mile invoice
+- [ ] **B174–B178** · 0/0 live · 5 parked
+  - ~~**B174** /templates/proofreading-per-word-invoice~~ parked: trade: /templates/proofreading; parent: /templates/service-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B175** /templates/voice-over-per-word-invoice~~ parked: trade: /templates/voice-over; parent: /templates/service-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B176** /templates/courier-per-mile-invoice~~ parked: trade: /templates/courier; parent: /templates/service-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B177** /templates/towing-per-mile-invoice~~ parked: trade: /templates/towing; parent: /templates/service-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
+  - ~~**B178** /templates/trucking-rate-per-mile-invoice~~ parked: trade: /templates/trucking; parent: /templates/service-invoice; parked in the plan review 2026-11-28: trade × billing type is a sub-search of the trade's template and the general invoice type; 3 of the 10 combinations checked had no dedicated pages at all (B1, B6, B14). Unpark when B1–B40 index and Search Console shows this combination (RULES.md §2, proven types first)
 
 ## Invoice types (general documents) (D)
 
@@ -826,266 +830,266 @@ Rules: [RULES.md § I · Industry pages ("invoice app for …")](RULES.md#i--ind
 ### I44–I53: Industry pages for T51–T60's trades
 
 - [ ] **I44–I53** · 0/10 live · [languages](#i44i53-in-every-language): 0/90
-  - [ ] **I44** [/industries/notaries](plan/industries.md#i44--industriesnotaries) invoice app for notaries
   - [ ] **I45** [/industries/home-inspectors](plan/industries.md#i45--industrieshome-inspectors) invoice app for home inspectors
   - [ ] **I46** [/industries/it-technicians](plan/industries.md#i46--industriesit-technicians) invoice app for it technicians
-  - [ ] **I47** [/industries/drone-pilots](plan/industries.md#i47--industriesdrone-pilots) invoice app for drone pilots
   - [ ] **I48** [/industries/tattoo-artists](plan/industries.md#i48--industriestattoo-artists) invoice app for tattoo artists
-  - [ ] **I49** [/industries/personal-chefs](plan/industries.md#i49--industriespersonal-chefs) invoice app for personal chefs
-  - [ ] **I50** [/industries/bakers](plan/industries.md#i50--industriesbakers) invoice app for bakers
-  - [ ] **I51** [/industries/dog-trainers](plan/industries.md#i51--industriesdog-trainers) invoice app for dog trainers
-  - [ ] **I52** [/industries/musicians](plan/industries.md#i52--industriesmusicians) invoice app for musicians
-  - [ ] **I53** [/industries/voice-actors](plan/industries.md#i53--industriesvoice-actors) invoice app for voice actors
+  - [ ] **I44** [/industries/notaries](plan/industries.md#i44--industriesnotaries) invoice app for notaries · score 2
+  - [ ] **I47** [/industries/drone-pilots](plan/industries.md#i47--industriesdrone-pilots) invoice app for drone pilots · score 2
+  - [ ] **I49** [/industries/personal-chefs](plan/industries.md#i49--industriespersonal-chefs) invoice app for personal chefs · score 2
+  - [ ] **I50** [/industries/bakers](plan/industries.md#i50--industriesbakers) invoice app for bakers · score 2
+  - [ ] **I51** [/industries/dog-trainers](plan/industries.md#i51--industriesdog-trainers) invoice app for dog trainers · score 2
+  - [ ] **I52** [/industries/musicians](plan/industries.md#i52--industriesmusicians) invoice app for musicians · score 2
+  - [ ] **I53** [/industries/voice-actors](plan/industries.md#i53--industriesvoice-actors) invoice app for voice actors · score 2
 
 ### I54–I73: Industry pages for T61–T80's trades
 
-- [ ] **I54–I73** · 0/20 live · [languages](#i54i73-in-every-language): 0/200
-  - [ ] **I54** [/industries/chimney-sweeps](plan/industries.md#i54--industrieschimney-sweeps) invoice app for chimney sweeps
-  - [ ] **I55** [/industries/gutter-cleaners](plan/industries.md#i55--industriesgutter-cleaners) invoice app for gutter cleaners
-  - [ ] **I56** [/industries/septic-companies](plan/industries.md#i56--industriesseptic-companies) invoice app for septic companies
-  - [ ] **I57** [/industries/irrigation-contractors](plan/industries.md#i57--industriesirrigation-contractors) invoice app for irrigation contractors
-  - [ ] **I58** [/industries/deck-builders](plan/industries.md#i58--industriesdeck-builders) invoice app for deck builders
-  - [ ] **I59** [/industries/cabinet-installers](plan/industries.md#i59--industriescabinet-installers) invoice app for cabinet installers
-  - [ ] **I60** [/industries/countertop-installers](plan/industries.md#i60--industriescountertop-installers) invoice app for countertop installers
-  - [ ] **I61** [/industries/insulation-contractors](plan/industries.md#i61--industriesinsulation-contractors) invoice app for insulation contractors
-  - [ ] **I62** [/industries/siding-contractors](plan/industries.md#i62--industriessiding-contractors) invoice app for siding contractors
-  - [ ] **I63** [/industries/window-installers](plan/industries.md#i63--industrieswindow-installers) invoice app for window installers
-  - [ ] **I64** [/industries/paving-contractors](plan/industries.md#i64--industriespaving-contractors) invoice app for paving contractors
-  - [ ] **I65** [/industries/excavation-contractors](plan/industries.md#i65--industriesexcavation-contractors) invoice app for excavation contractors
-  - [ ] **I66** [/industries/demolition-contractors](plan/industries.md#i66--industriesdemolition-contractors) invoice app for demolition contractors
-  - [ ] **I67** [/industries/solar-installers](plan/industries.md#i67--industriessolar-installers) invoice app for solar installers
-  - [ ] **I68** [/industries/home-stagers](plan/industries.md#i68--industrieshome-stagers) invoice app for home stagers
-  - [ ] **I69** [/industries/security-system-installers](plan/industries.md#i69--industriessecurity-system-installers) invoice app for security system installers
-  - [ ] **I70** [/industries/av-installers](plan/industries.md#i70--industriesav-installers) invoice app for av installers
-  - [ ] **I71** [/industries/mold-remediation-companies](plan/industries.md#i71--industriesmold-remediation-companies) invoice app for mold remediation companies
-  - [ ] **I72** [/industries/restoration-companies](plan/industries.md#i72--industriesrestoration-companies) invoice app for restoration companies
-  - [ ] **I73** [/industries/duct-cleaners](plan/industries.md#i73--industriesduct-cleaners) invoice app for duct cleaners
+- [ ] **I54–I73** · 0/17 live · 3 parked · [languages](#i54i73-in-every-language): 0/170
+  - [ ] **I54** [/industries/chimney-sweeps](plan/industries.md#i54--industrieschimney-sweeps) invoice app for chimney sweeps · score 2
+  - [ ] **I55** [/industries/gutter-cleaners](plan/industries.md#i55--industriesgutter-cleaners) invoice app for gutter cleaners · score 2
+  - [ ] **I56** [/industries/septic-companies](plan/industries.md#i56--industriesseptic-companies) invoice app for septic companies · score 2
+  - [ ] **I57** [/industries/irrigation-contractors](plan/industries.md#i57--industriesirrigation-contractors) invoice app for irrigation contractors · score 2
+  - [ ] **I58** [/industries/deck-builders](plan/industries.md#i58--industriesdeck-builders) invoice app for deck builders · score 2
+  - [ ] **I59** [/industries/cabinet-installers](plan/industries.md#i59--industriescabinet-installers) invoice app for cabinet installers · score 2
+  - [ ] **I60** [/industries/countertop-installers](plan/industries.md#i60--industriescountertop-installers) invoice app for countertop installers · score 2
+  - [ ] **I61** [/industries/insulation-contractors](plan/industries.md#i61--industriesinsulation-contractors) invoice app for insulation contractors · score 2
+  - [ ] **I62** [/industries/siding-contractors](plan/industries.md#i62--industriessiding-contractors) invoice app for siding contractors · score 2
+  - [ ] **I63** [/industries/window-installers](plan/industries.md#i63--industrieswindow-installers) invoice app for window installers · score 2
+  - [ ] **I64** [/industries/paving-contractors](plan/industries.md#i64--industriespaving-contractors) invoice app for paving contractors · score 2
+  - [ ] **I65** [/industries/excavation-contractors](plan/industries.md#i65--industriesexcavation-contractors) invoice app for excavation contractors · score 2
+  - [ ] **I66** [/industries/demolition-contractors](plan/industries.md#i66--industriesdemolition-contractors) invoice app for demolition contractors · score 2
+  - [ ] **I67** [/industries/solar-installers](plan/industries.md#i67--industriessolar-installers) invoice app for solar installers · score 2
+  - [ ] **I69** [/industries/security-system-installers](plan/industries.md#i69--industriessecurity-system-installers) invoice app for security system installers · score 2
+  - [ ] **I71** [/industries/mold-remediation-companies](plan/industries.md#i71--industriesmold-remediation-companies) invoice app for mold remediation companies · score 2
+  - [ ] **I72** [/industries/restoration-companies](plan/industries.md#i72--industriesrestoration-companies) invoice app for restoration companies · score 2
+  - ~~**I68** /industries/home-stagers~~ parked: template: home-staging; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I70** /industries/av-installers~~ parked: template: home-theater-installation; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I73** /industries/duct-cleaners~~ parked: template: air-duct-cleaning; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
 
 ### I74–I93: Industry pages for T81–T100's trades
 
-- [ ] **I74–I93** · 0/20 live · [languages](#i74i93-in-every-language): 0/200
-  - [ ] **I74** [/industries/welders](plan/industries.md#i74--industrieswelders) invoice app for welders
-  - [ ] **I75** [/industries/sign-makers](plan/industries.md#i75--industriessign-makers) invoice app for sign makers
-  - [ ] **I76** [/industries/screen-printers](plan/industries.md#i76--industriesscreen-printers) invoice app for screen printers
-  - [ ] **I77** [/industries/embroidery-businesses](plan/industries.md#i77--industriesembroidery-businesses) invoice app for embroidery businesses
-  - [ ] **I78** [/industries/tailors](plan/industries.md#i78--industriestailors) invoice app for tailors
-  - [ ] **I79** [/industries/jewelers](plan/industries.md#i79--industriesjewelers) invoice app for jewelers
-  - [ ] **I80** [/industries/bike-mechanics](plan/industries.md#i80--industriesbike-mechanics) invoice app for bike mechanics
-  - [ ] **I81** [/industries/small-engine-mechanics](plan/industries.md#i81--industriessmall-engine-mechanics) invoice app for small engine mechanics
-  - [ ] **I82** [/industries/marine-mechanics](plan/industries.md#i82--industriesmarine-mechanics) invoice app for marine mechanics
-  - [ ] **I83** [/industries/rv-technicians](plan/industries.md#i83--industriesrv-technicians) invoice app for rv technicians
+- [ ] **I74–I93** · 0/10 live · 10 parked · [languages](#i74i93-in-every-language): 0/100
   - [ ] **I84** [/industries/towing-companies](plan/industries.md#i84--industriestowing-companies) invoice app for towing companies
   - [ ] **I85** [/industries/couriers](plan/industries.md#i85--industriescouriers) invoice app for couriers
   - [ ] **I86** [/industries/owner-operators](plan/industries.md#i86--industriesowner-operators) invoice app for owner operators
-  - [ ] **I87** [/industries/limo-services](plan/industries.md#i87--industrieslimo-services) invoice app for limo services
-  - [ ] **I88** [/industries/photo-booth-rentals](plan/industries.md#i88--industriesphoto-booth-rentals) invoice app for photo booth rentals
-  - [ ] **I89** [/industries/party-rental-companies](plan/industries.md#i89--industriesparty-rental-companies) invoice app for party rental companies
-  - [ ] **I90** [/industries/officiants](plan/industries.md#i90--industriesofficiants) invoice app for wedding officiants
-  - [ ] **I91** [/industries/illustrators](plan/industries.md#i91--industriesillustrators) invoice app for illustrators
-  - [ ] **I92** [/industries/video-editors](plan/industries.md#i92--industriesvideo-editors) invoice app for video editors
-  - [ ] **I93** [/industries/podcast-producers](plan/industries.md#i93--industriespodcast-producers) invoice app for podcast producers
+  - [ ] **I74** [/industries/welders](plan/industries.md#i74--industrieswelders) invoice app for welders · score 2
+  - [ ] **I75** [/industries/sign-makers](plan/industries.md#i75--industriessign-makers) invoice app for sign makers · score 2
+  - [ ] **I76** [/industries/screen-printers](plan/industries.md#i76--industriesscreen-printers) invoice app for screen printers · score 2
+  - [ ] **I78** [/industries/tailors](plan/industries.md#i78--industriestailors) invoice app for tailors · score 2
+  - [ ] **I89** [/industries/party-rental-companies](plan/industries.md#i89--industriesparty-rental-companies) invoice app for party rental companies · score 2
+  - [ ] **I91** [/industries/illustrators](plan/industries.md#i91--industriesillustrators) invoice app for illustrators · score 2
+  - [ ] **I92** [/industries/video-editors](plan/industries.md#i92--industriesvideo-editors) invoice app for video editors · score 2
+  - ~~**I77** /industries/embroidery-businesses~~ parked: template: embroidery; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I79** /industries/jewelers~~ parked: template: jewelry-repair; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I80** /industries/bike-mechanics~~ parked: template: bike-repair; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I81** /industries/small-engine-mechanics~~ parked: template: small-engine-repair; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I82** /industries/marine-mechanics~~ parked: template: boat-repair; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I83** /industries/rv-technicians~~ parked: template: rv-repair; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I87** /industries/limo-services~~ parked: template: limousine-service; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I88** /industries/photo-booth-rentals~~ parked: template: photo-booth-rental; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I90** /industries/officiants~~ parked: template: wedding-officiant; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I93** /industries/podcast-producers~~ parked: template: podcast-production; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
 
 ### I94–I113: Industry pages for T101–T120's trades
 
-- [ ] **I94–I113** · 0/20 live · [languages](#i94i113-in-every-language): 0/190
+- [ ] **I94–I113** · 0/16 live · 4 parked · [languages](#i94i113-in-every-language): 0/150
   - [ ] **I94** [/industries/seo-consultants](plan/industries.md#i94--industriesseo-consultants) invoice app for seo consultants
   - [ ] **I95** [/industries/marketing-agencies](plan/industries.md#i95--industriesmarketing-agencies) invoice app for marketing agencies
-  - [ ] **I96** [/industries/ux-designers](plan/industries.md#i96--industriesux-designers) invoice app for ux designers
   - [ ] **I97** [/industries/app-developers](plan/industries.md#i97--industriesapp-developers) invoice app for app developers
-  - [ ] **I98** [/industries/data-analysts](plan/industries.md#i98--industriesdata-analysts) invoice app for data analysts
   - [ ] **I99** [/industries/tax-preparers](plan/industries.md#i99--industriestax-preparers) invoice app for tax preparers
   - [ ] **I100** [/industries/lawyers](plan/industries.md#i100--industrieslawyers) invoice app for lawyers
   - [ ] **I101** [/industries/property-managers](plan/industries.md#i101--industriesproperty-managers) invoice app for property managers
   - [ ] **I102** [/industries/landlords](plan/industries.md#i102--industrieslandlords) invoice app for landlords
-  - [ ] **I103** [/industries/security-companies](plan/industries.md#i103--industriessecurity-companies) invoice app for security companies
   - [ ] **I104** [/industries/therapists](plan/industries.md#i104--industriestherapists) invoice app for therapists
-  - [ ] **I105** [/industries/nutritionists](plan/industries.md#i105--industriesnutritionists) invoice app for nutritionists
-  - [ ] **I106** [/industries/yoga-teachers](plan/industries.md#i106--industriesyoga-teachers) invoice app for yoga teachers
-  - [ ] **I107** [/industries/dance-teachers](plan/industries.md#i107--industriesdance-teachers) invoice app for dance teachers
-  - [ ] **I108** [/industries/swim-instructors](plan/industries.md#i108--industriesswim-instructors) invoice app for swim instructors
-  - [ ] **I109** [/industries/sports-coaches](plan/industries.md#i109--industriessports-coaches) invoice app for sports coaches
-  - [ ] **I110** [/industries/babysitters](plan/industries.md#i110--industriesbabysitters) invoice app for babysitters
-  - [ ] **I111** [/industries/caregivers](plan/industries.md#i111--industriescaregivers) invoice app for caregivers
-  - [ ] **I112** [/industries/doulas](plan/industries.md#i112--industriesdoulas) invoice app for doulas
   - [ ] **I113** [/industries/barbers](plan/industries.md#i113--industriesbarbers) invoice app for barbers
+  - [ ] **I103** [/industries/security-companies](plan/industries.md#i103--industriessecurity-companies) invoice app for security companies · score 2
+  - [ ] **I105** [/industries/nutritionists](plan/industries.md#i105--industriesnutritionists) invoice app for nutritionists · score 2
+  - [ ] **I106** [/industries/yoga-teachers](plan/industries.md#i106--industriesyoga-teachers) invoice app for yoga teachers · score 2
+  - [ ] **I107** [/industries/dance-teachers](plan/industries.md#i107--industriesdance-teachers) invoice app for dance teachers · score 2
+  - [ ] **I109** [/industries/sports-coaches](plan/industries.md#i109--industriessports-coaches) invoice app for sports coaches · score 2
+  - [ ] **I110** [/industries/babysitters](plan/industries.md#i110--industriesbabysitters) invoice app for babysitters · score 2
+  - [ ] **I111** [/industries/caregivers](plan/industries.md#i111--industriescaregivers) invoice app for caregivers · score 2
+  - ~~**I96** /industries/ux-designers~~ parked: template: ux-design; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I98** /industries/data-analysts~~ parked: template: data-analysis; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I108** /industries/swim-instructors~~ parked: template: swim-lessons; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I112** /industries/doulas~~ parked: template: doula; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
 
 ### I114–I133: Industry pages for T121–T140's trades
 
-- [ ] **I114–I133** · 0/20 live · [languages](#i114i133-in-every-language): 0/200
+- [ ] **I114–I133** · 0/10 live · 10 parked · [languages](#i114i133-in-every-language): 0/100
   - [ ] **I114** [/industries/nail-technicians](plan/industries.md#i114--industriesnail-technicians) invoice app for nail technicians
   - [ ] **I115** [/industries/estheticians](plan/industries.md#i115--industriesestheticians) invoice app for estheticians
-  - [ ] **I116** [/industries/lash-technicians](plan/industries.md#i116--industrieslash-technicians) invoice app for lash technicians
-  - [ ] **I117** [/industries/artists](plan/industries.md#i117--industriesartists) invoice app for visual artists
-  - [ ] **I118** [/industries/music-producers](plan/industries.md#i118--industriesmusic-producers) invoice app for music producers
-  - [ ] **I119** [/industries/recording-studios](plan/industries.md#i119--industriesrecording-studios) invoice app for recording studios
-  - [ ] **I120** [/industries/sound-engineers](plan/industries.md#i120--industriessound-engineers) invoice app for sound engineers
   - [ ] **I121** [/industries/content-creators](plan/industries.md#i121--industriescontent-creators) invoice app for content creators
-  - [ ] **I122** [/industries/proofreaders](plan/industries.md#i122--industriesproofreaders) invoice app for proofreaders
-  - [ ] **I123** [/industries/driving-instructors](plan/industries.md#i123--industriesdriving-instructors) invoice app for driving instructors
-  - [ ] **I124** [/industries/farmers](plan/industries.md#i124--industriesfarmers) invoice app for farmers
-  - [ ] **I125** [/industries/print-shops](plan/industries.md#i125--industriesprint-shops) invoice app for print shops
-  - [ ] **I126** [/industries/3d-printing-services](plan/industries.md#i126--industries3d-printing-services) invoice app for 3d printing services
-  - [ ] **I127** [/industries/engravers](plan/industries.md#i127--industriesengravers) invoice app for engravers
-  - [ ] **I128** [/industries/furniture-makers](plan/industries.md#i128--industriesfurniture-makers) invoice app for furniture makers
-  - [ ] **I129** [/industries/glaziers](plan/industries.md#i129--industriesglaziers) invoice app for glaziers
-  - [ ] **I130** [/industries/wildlife-removal-companies](plan/industries.md#i130--industrieswildlife-removal-companies) invoice app for wildlife removal companies
-  - [ ] **I131** [/industries/aquarium-services](plan/industries.md#i131--industriesaquarium-services) invoice app for aquarium services
-  - [ ] **I132** [/industries/surveyors](plan/industries.md#i132--industriessurveyors) invoice app for surveyors
-  - [ ] **I133** [/industries/professional-organizers](plan/industries.md#i133--industriesprofessional-organizers) invoice app for professional organizers
+  - [ ] **I117** [/industries/artists](plan/industries.md#i117--industriesartists) invoice app for visual artists · score 2
+  - [ ] **I118** [/industries/music-producers](plan/industries.md#i118--industriesmusic-producers) invoice app for music producers · score 2
+  - [ ] **I123** [/industries/driving-instructors](plan/industries.md#i123--industriesdriving-instructors) invoice app for driving instructors · score 2
+  - [ ] **I124** [/industries/farmers](plan/industries.md#i124--industriesfarmers) invoice app for farmers · score 2
+  - [ ] **I125** [/industries/print-shops](plan/industries.md#i125--industriesprint-shops) invoice app for print shops · score 2
+  - [ ] **I128** [/industries/furniture-makers](plan/industries.md#i128--industriesfurniture-makers) invoice app for furniture makers · score 2
+  - [ ] **I132** [/industries/surveyors](plan/industries.md#i132--industriessurveyors) invoice app for surveyors · score 2
+  - ~~**I116** /industries/lash-technicians~~ parked: template: lash-extensions; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I119** /industries/recording-studios~~ parked: template: recording-studio; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I120** /industries/sound-engineers~~ parked: template: sound-engineering; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I122** /industries/proofreaders~~ parked: template: proofreading; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I126** /industries/3d-printing-services~~ parked: template: 3d-printing; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I127** /industries/engravers~~ parked: template: laser-engraving; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I129** /industries/glaziers~~ parked: template: glazier; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I130** /industries/wildlife-removal-companies~~ parked: template: wildlife-removal; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I131** /industries/aquarium-services~~ parked: template: aquarium-maintenance; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I133** /industries/professional-organizers~~ parked: template: professional-organizing; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
 
 ### I134–I137: Architects, real estate agents, private investigators, equipment rental
 
 - [ ] **I134–I137** · 0/4 live · [languages](#i134i137-in-every-language): 0/40
   - [ ] **I134** [/industries/architects](plan/industries.md#i134--industriesarchitects) invoice app for architects
   - [ ] **I135** [/industries/real-estate-agents](plan/industries.md#i135--industriesreal-estate-agents) invoice app for real estate agents
-  - [ ] **I136** [/industries/private-investigators](plan/industries.md#i136--industriesprivate-investigators) invoice app for private investigators
   - [ ] **I137** [/industries/equipment-rental-companies](plan/industries.md#i137--industriesequipment-rental-companies) invoice app for equipment rental companies
+  - [ ] **I136** [/industries/private-investigators](plan/industries.md#i136--industriesprivate-investigators) invoice app for private investigators · score 2
 
 ### I138–I143: One trade per page: split the combined industry pages
 
 - [ ] **I138–I143** · 0/6 live · each split narrows its old combined page when it goes live (see the briefs) · [languages](#i138i143-in-every-language): 0/60
-  - [ ] **I138** [/industries/hvac-companies](plan/industries.md#i138--industrieshvac-companies) invoice app for hvac companies
+  - [ ] **I138** [/industries/hvac-companies](plan/industries.md#i138--industrieshvac-companies) invoice app for hvac companies · score 4
+  - [ ] **I141** [/industries/lawn-care-companies](plan/industries.md#i141--industrieslawn-care-companies) invoice app for lawn care companies · score 4
   - [ ] **I139** [/industries/auto-detailers](plan/industries.md#i139--industriesauto-detailers) invoice app for auto detailers
-  - [ ] **I140** [/industries/videographers](plan/industries.md#i140--industriesvideographers) invoice app for videographers
-  - [ ] **I141** [/industries/lawn-care-companies](plan/industries.md#i141--industrieslawn-care-companies) invoice app for lawn care companies
   - [ ] **I142** [/industries/life-coaches](plan/industries.md#i142--industrieslife-coaches) invoice app for life coaches
   - [ ] **I143** [/industries/hair-stylists](plan/industries.md#i143--industrieshair-stylists) invoice app for hair stylists
+  - [ ] **I140** [/industries/videographers](plan/industries.md#i140--industriesvideographers) invoice app for videographers · score 2
 
 ### I144–I152: Who invoices: self-employed, freelancers, sellers
 
 - [ ] **I144–I152** · 0/9 live · [languages](#i144i152-in-every-language): 0/70
-  - [ ] **I144** [/industries/self-employed](plan/industries.md#i144--industriesself-employed) invoice app for self employed
-  - [ ] **I145** [/industries/freelancers](plan/industries.md#i145--industriesfreelancers) invoice app for freelancers
-  - [ ] **I146** [/industries/independent-contractors](plan/industries.md#i146--industriesindependent-contractors) invoice app for independent contractors
-  - [ ] **I147** [/industries/tradespeople](plan/industries.md#i147--industriestradespeople) invoice app for tradespeople
+  - [ ] **I144** [/industries/self-employed](plan/industries.md#i144--industriesself-employed) invoice app for self employed · score 3
+  - [ ] **I145** [/industries/freelancers](plan/industries.md#i145--industriesfreelancers) invoice app for freelancers · score 3
+  - [ ] **I147** [/industries/tradespeople](plan/industries.md#i147--industriestradespeople) invoice app for tradespeople · score 3
   - [ ] **I148** [/industries/home-service-businesses](plan/industries.md#i148--industrieshome-service-businesses) invoice app for home service businesses
   - [ ] **I149** [/industries/gig-workers](plan/industries.md#i149--industriesgig-workers) invoice app for gig workers
-  - [ ] **I150** [/industries/crafters](plan/industries.md#i150--industriescrafters) invoice app for crafters
   - [ ] **I151** [/industries/online-sellers](plan/industries.md#i151--industriesonline-sellers) invoice app for online sellers
-  - [ ] **I152** [/industries/wholesalers](plan/industries.md#i152--industrieswholesalers) invoice app for wholesalers
+  - [ ] **I146** [/industries/independent-contractors](plan/industries.md#i146--industriesindependent-contractors) invoice app for independent contractors · score 2
+  - [ ] **I150** [/industries/crafters](plan/industries.md#i150--industriescrafters) invoice app for crafters · score 2
+  - [ ] **I152** [/industries/wholesalers](plan/industries.md#i152--industrieswholesalers) invoice app for wholesalers · score 2
 
 ### I153–I162: Specialist contractors
 
-- [ ] **I153–I162** · 0/10 live · [languages](#i153i162-in-every-language): 0/80
-  - [ ] **I153** [/industries/handymen](plan/industries.md#i153--industrieshandymen) invoice app for handymen
+- [ ] **I153–I162** · 0/4 live · 6 parked · [languages](#i153i162-in-every-language): 0/40
+  - [ ] **I153** [/industries/handymen](plan/industries.md#i153--industrieshandymen) invoice app for handymen · score 4
   - [ ] **I154** [/industries/garage-door-companies](plan/industries.md#i154--industriesgarage-door-companies) invoice app for garage door companies
-  - [ ] **I155** [/industries/gas-engineers](plan/industries.md#i155--industriesgas-engineers) invoice app for gas engineers
-  - [ ] **I156** [/industries/plasterers](plan/industries.md#i156--industriesplasterers) invoice app for plasterers
   - [ ] **I157** [/industries/concrete-contractors](plan/industries.md#i157--industriesconcrete-contractors) invoice app for concrete contractors
-  - [ ] **I158** [/industries/low-voltage-contractors](plan/industries.md#i158--industrieslow-voltage-contractors) invoice app for low voltage contractors
-  - [ ] **I159** [/industries/fire-protection-companies](plan/industries.md#i159--industriesfire-protection-companies) invoice app for fire protection companies
-  - [ ] **I160** [/industries/scaffolding-companies](plan/industries.md#i160--industriesscaffolding-companies) invoice app for scaffolding companies
-  - [ ] **I161** [/industries/foundation-repair-companies](plan/industries.md#i161--industriesfoundation-repair-companies) invoice app for foundation repair companies
-  - [ ] **I162** [/industries/christmas-light-installers](plan/industries.md#i162--industrieschristmas-light-installers) invoice app for christmas light installers
+  - [ ] **I155** [/industries/gas-engineers](plan/industries.md#i155--industriesgas-engineers) invoice app for gas engineers · score 2
+  - ~~**I156** /industries/plasterers~~ parked: template: plastering; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I158** /industries/low-voltage-contractors~~ parked: template: low-voltage-cabling; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I159** /industries/fire-protection-companies~~ parked: template: fire-protection, hood-cleaning; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I160** /industries/scaffolding-companies~~ parked: template: scaffolding; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I161** /industries/foundation-repair-companies~~ parked: template: foundation-repair, basement-waterproofing; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I162** /industries/christmas-light-installers~~ parked: template: christmas-light-installation; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
 
 ### I163–I169: Cleaning, waste and property services
 
-- [ ] **I163–I169** · 0/7 live · [languages](#i163i169-in-every-language): 0/30
+- [ ] **I163–I169** · 0/2 live · 5 parked · [languages](#i163i169-in-every-language): 0/20
   - [ ] **I163** [/industries/janitorial-companies](plan/industries.md#i163--industriesjanitorial-companies) invoice app for janitorial companies
-  - [ ] **I164** [/industries/dumpster-rental-companies](plan/industries.md#i164--industriesdumpster-rental-companies) invoice app for dumpster rental companies
-  - [ ] **I165** [/industries/portable-toilet-companies](plan/industries.md#i165--industriesportable-toilet-companies) invoice app for portable toilet companies
-  - [ ] **I166** [/industries/pooper-scooper-businesses](plan/industries.md#i166--industriespooper-scooper-businesses) invoice app for pooper scooper businesses
-  - [ ] **I167** [/industries/hood-cleaning-companies](plan/industries.md#i167--industrieshood-cleaning-companies) invoice app for hood cleaning companies
-  - [ ] **I168** [/industries/property-preservation-companies](plan/industries.md#i168--industriesproperty-preservation-companies) invoice app for property preservation companies
-  - [ ] **I169** [/industries/appraisers](plan/industries.md#i169--industriesappraisers) invoice app for appraisers
+  - [ ] **I164** [/industries/dumpster-rental-companies](plan/industries.md#i164--industriesdumpster-rental-companies) invoice app for dumpster rental companies · score 2
+  - ~~**I165** /industries/portable-toilet-companies~~ parked: template: portable-toilet-rental; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I166** /industries/pooper-scooper-businesses~~ parked: template: pet-waste-removal; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I167** /industries/hood-cleaning-companies~~ parked: template: hood-cleaning; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I168** /industries/property-preservation-companies~~ parked: template: property-preservation; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I169** /industries/appraisers~~ parked: template: appraisal; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
 
 ### I170–I179: Auto shops and transport
 
-- [ ] **I170–I179** · 0/10 live · [languages](#i170i179-in-every-language): 0/80
+- [ ] **I170–I179** · 0/4 live · 6 parked · [languages](#i170i179-in-every-language): 0/30
   - [ ] **I170** [/industries/auto-body-shops](plan/industries.md#i170--industriesauto-body-shops) invoice app for auto body shops
-  - [ ] **I171** [/industries/auto-glass-shops](plan/industries.md#i171--industriesauto-glass-shops) invoice app for auto glass shops
   - [ ] **I172** [/industries/tire-shops](plan/industries.md#i172--industriestire-shops) invoice app for tire shops
-  - [ ] **I173** [/industries/window-tint-shops](plan/industries.md#i173--industrieswindow-tint-shops) invoice app for window tint shops
-  - [ ] **I174** [/industries/pdr-technicians](plan/industries.md#i174--industriespdr-technicians) invoice app for pdr technicians
-  - [ ] **I175** [/industries/heavy-equipment-mechanics](plan/industries.md#i175--industriesheavy-equipment-mechanics) invoice app for heavy equipment mechanics
-  - [ ] **I176** [/industries/car-haulers](plan/industries.md#i176--industriescar-haulers) invoice app for car haulers
   - [ ] **I177** [/industries/freight-brokers](plan/industries.md#i177--industriesfreight-brokers) invoice app for freight brokers
   - [ ] **I178** [/industries/truck-dispatchers](plan/industries.md#i178--industriestruck-dispatchers) invoice app for truck dispatchers
-  - [ ] **I179** [/industries/flight-instructors](plan/industries.md#i179--industriesflight-instructors) invoice app for flight instructors
+  - ~~**I171** /industries/auto-glass-shops~~ parked: template: auto-glass; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I173** /industries/window-tint-shops~~ parked: template: window-tinting; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I174** /industries/pdr-technicians~~ parked: template: paintless-dent-repair; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I175** /industries/heavy-equipment-mechanics~~ parked: template: heavy-equipment-repair; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I176** /industries/car-haulers~~ parked: template: car-hauling; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I179** /industries/flight-instructors~~ parked: template: flight-instruction; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
 
 ### I180–I190: Professional services
 
-- [ ] **I180–I190** · 0/11 live · [languages](#i180i190-in-every-language): 0/80
+- [ ] **I180–I190** · 0/6 live · 5 parked · [languages](#i180i190-in-every-language): 0/60
   - [ ] **I180** [/industries/accountants](plan/industries.md#i180--industriesaccountants) invoice app for accountants
   - [ ] **I181** [/industries/financial-advisors](plan/industries.md#i181--industriesfinancial-advisors) invoice app for financial advisors
   - [ ] **I182** [/industries/recruiters](plan/industries.md#i182--industriesrecruiters) invoice app for recruiters
   - [ ] **I183** [/industries/staffing-agencies](plan/industries.md#i183--industriesstaffing-agencies) invoice app for staffing agencies
-  - [ ] **I184** [/industries/mediators](plan/industries.md#i184--industriesmediators) invoice app for mediators
-  - [ ] **I185** [/industries/process-servers](plan/industries.md#i185--industriesprocess-servers) invoice app for process servers
-  - [ ] **I186** [/industries/court-reporters](plan/industries.md#i186--industriescourt-reporters) invoice app for court reporters
-  - [ ] **I187** [/industries/insurance-adjusters](plan/industries.md#i187--industriesinsurance-adjusters) invoice app for insurance adjusters
   - [ ] **I188** [/industries/msps](plan/industries.md#i188--industriesmsps) invoice app for msps
   - [ ] **I189** [/industries/engineering-firms](plan/industries.md#i189--industriesengineering-firms) invoice app for engineering firms
-  - [ ] **I190** [/industries/environmental-consultants](plan/industries.md#i190--industriesenvironmental-consultants) invoice app for environmental consultants
+  - ~~**I184** /industries/mediators~~ parked: template: mediation; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I185** /industries/process-servers~~ parked: template: process-server; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I186** /industries/court-reporters~~ parked: template: court-reporter; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I187** /industries/insurance-adjusters~~ parked: template: none yet; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I190** /industries/environmental-consultants~~ parked: template: environmental-consulting; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
 
 ### I191–I200: Events, food and travel
 
-- [ ] **I191–I200** · 0/10 live · [languages](#i191i200-in-every-language): 0/100
-  - [ ] **I191** [/industries/balloon-artists](plan/industries.md#i191--industriesballoon-artists) invoice app for balloon artists
-  - [ ] **I192** [/industries/entertainers](plan/industries.md#i192--industriesentertainers) invoice app for entertainers
+- [ ] **I191–I200** · 0/5 live · 5 parked · [languages](#i191i200-in-every-language): 0/50
   - [ ] **I193** [/industries/travel-agents](plan/industries.md#i193--industriestravel-agents) invoice app for travel agents
-  - [ ] **I194** [/industries/tour-operators](plan/industries.md#i194--industriestour-operators) invoice app for tour operators
-  - [ ] **I195** [/industries/meal-prep-businesses](plan/industries.md#i195--industriesmeal-prep-businesses) invoice app for meal prep businesses
   - [ ] **I196** [/industries/food-trucks](plan/industries.md#i196--industriesfood-trucks) invoice app for food trucks
-  - [ ] **I197** [/industries/event-decorators](plan/industries.md#i197--industriesevent-decorators) invoice app for event decorators
   - [ ] **I198** [/industries/wedding-vendors](plan/industries.md#i198--industrieswedding-vendors) invoice app for wedding vendors
-  - [ ] **I199** [/industries/bartenders](plan/industries.md#i199--industriesbartenders) invoice app for bartenders
   - [ ] **I200** [/industries/event-venues](plan/industries.md#i200--industriesevent-venues) invoice app for event venues
+  - [ ] **I194** [/industries/tour-operators](plan/industries.md#i194--industriestour-operators) invoice app for tour operators · score 2
+  - ~~**I191** /industries/balloon-artists~~ parked: template: balloon-decor; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I192** /industries/entertainers~~ parked: template: entertainer, face-painting; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I195** /industries/meal-prep-businesses~~ parked: template: meal-prep; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I197** /industries/event-decorators~~ parked: template: event-decor; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I199** /industries/bartenders~~ parked: template: bartending; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
 
 ### I201–I209: Creative and media
 
-- [ ] **I201–I209** · 0/9 live · [languages](#i201i209-in-every-language): 0/90
+- [ ] **I201–I209** · 0/2 live · 7 parked · [languages](#i201i209-in-every-language): 0/20
   - [ ] **I201** [/industries/production-companies](plan/industries.md#i201--industriesproduction-companies) invoice app for production companies
-  - [ ] **I202** [/industries/animators](plan/industries.md#i202--industriesanimators) invoice app for animators
-  - [ ] **I203** [/industries/3d-artists](plan/industries.md#i203--industries3d-artists) invoice app for 3d artists
-  - [ ] **I204** [/industries/fashion-designers](plan/industries.md#i204--industriesfashion-designers) invoice app for fashion designers
-  - [ ] **I205** [/industries/fashion-stylists](plan/industries.md#i205--industriesfashion-stylists) invoice app for fashion stylists
-  - [ ] **I206** [/industries/actors](plan/industries.md#i206--industriesactors) invoice app for actors
-  - [ ] **I207** [/industries/models](plan/industries.md#i207--industriesmodels) invoice app for models
   - [ ] **I208** [/industries/creative-agencies](plan/industries.md#i208--industriescreative-agencies) invoice app for creative agencies
-  - [ ] **I209** [/industries/game-developers](plan/industries.md#i209--industriesgame-developers) invoice app for game developers
+  - ~~**I202** /industries/animators~~ parked: template: animation; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I203** /industries/3d-artists~~ parked: template: 3d-rendering; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I204** /industries/fashion-designers~~ parked: template: fashion-design; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I205** /industries/fashion-stylists~~ parked: template: stylist, personal-shopper; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I206** /industries/actors~~ parked: template: actor; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I207** /industries/models~~ parked: template: model; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I209** /industries/game-developers~~ parked: template: game-development; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
 
 ### I210–I220: Health, wellness and beauty
 
-- [ ] **I210–I220** · 0/11 live · [languages](#i210i220-in-every-language): 0/110
-  - [ ] **I210** [/industries/physiotherapists](plan/industries.md#i210--industriesphysiotherapists) invoice app for physiotherapists
-  - [ ] **I211** [/industries/chiropractors](plan/industries.md#i211--industrieschiropractors) invoice app for chiropractors
-  - [ ] **I212** [/industries/acupuncturists](plan/industries.md#i212--industriesacupuncturists) invoice app for acupuncturists
-  - [ ] **I213** [/industries/speech-therapists](plan/industries.md#i213--industriesspeech-therapists) invoice app for speech therapists
-  - [ ] **I214** [/industries/occupational-therapists](plan/industries.md#i214--industriesoccupational-therapists) invoice app for occupational therapists
-  - [ ] **I215** [/industries/locums](plan/industries.md#i215--industrieslocums) invoice app for locums
-  - [ ] **I216** [/industries/nurses](plan/industries.md#i216--industriesnurses) invoice app for nurses
-  - [ ] **I217** [/industries/midwives](plan/industries.md#i217--industriesmidwives) invoice app for midwives
-  - [ ] **I218** [/industries/holistic-practitioners](plan/industries.md#i218--industriesholistic-practitioners) invoice app for holistic practitioners
-  - [ ] **I219** [/industries/spray-tan-artists](plan/industries.md#i219--industriesspray-tan-artists) invoice app for spray tan artists
-  - [ ] **I220** [/industries/pmu-artists](plan/industries.md#i220--industriespmu-artists) invoice app for pmu artists
+- [ ] **I210–I220** · 0/2 live · 9 parked · [languages](#i210i220-in-every-language): 0/20
+  - [ ] **I210** [/industries/physiotherapists](plan/industries.md#i210--industriesphysiotherapists) invoice app for physiotherapists · score 2
+  - [ ] **I211** [/industries/chiropractors](plan/industries.md#i211--industrieschiropractors) invoice app for chiropractors · score 2
+  - ~~**I212** /industries/acupuncturists~~ parked: template: acupuncture; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I213** /industries/speech-therapists~~ parked: template: speech-therapy; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I214** /industries/occupational-therapists~~ parked: template: occupational-therapy; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I215** /industries/locums~~ parked: template: locum; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I216** /industries/nurses~~ parked: template: nursing; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I217** /industries/midwives~~ parked: template: midwife, lactation-consultant; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I218** /industries/holistic-practitioners~~ parked: template: reiki, hypnotherapy, sleep-consultant; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I219** /industries/spray-tan-artists~~ parked: template: spray-tanning; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I220** /industries/pmu-artists~~ parked: template: microblading; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
 
 ### I221–I230: Education and childcare
 
-- [ ] **I221–I230** · 0/10 live · [languages](#i221i230-in-every-language): 0/90
+- [ ] **I221–I230** · 0/3 live · 7 parked · [languages](#i221i230-in-every-language): 0/30
   - [ ] **I221** [/industries/daycare-providers](plan/industries.md#i221--industriesdaycare-providers) invoice app for daycare providers
-  - [ ] **I222** [/industries/childminders](plan/industries.md#i222--industrieschildminders) invoice app for childminders
-  - [ ] **I223** [/industries/after-school-programs](plan/industries.md#i223--industriesafter-school-programs) invoice app for after school programs
-  - [ ] **I224** [/industries/summer-camps](plan/industries.md#i224--industriessummer-camps) invoice app for summer camps
-  - [ ] **I225** [/industries/language-teachers](plan/industries.md#i225--industrieslanguage-teachers) invoice app for language teachers
-  - [ ] **I226** [/industries/corporate-trainers](plan/industries.md#i226--industriescorporate-trainers) invoice app for corporate trainers
-  - [ ] **I227** [/industries/speakers](plan/industries.md#i227--industriesspeakers) invoice app for speakers
-  - [ ] **I228** [/industries/riding-instructors](plan/industries.md#i228--industriesriding-instructors) invoice app for riding instructors
-  - [ ] **I229** [/industries/martial-arts-schools](plan/industries.md#i229--industriesmartial-arts-schools) invoice app for martial arts schools
-  - [ ] **I230** [/industries/cpr-instructors](plan/industries.md#i230--industriescpr-instructors) invoice app for cpr instructors
+  - [ ] **I222** [/industries/childminders](plan/industries.md#i222--industrieschildminders) invoice app for childminders · score 2
+  - [ ] **I225** [/industries/language-teachers](plan/industries.md#i225--industrieslanguage-teachers) invoice app for language teachers · score 2
+  - ~~**I223** /industries/after-school-programs~~ parked: template: after-school-program; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I224** /industries/summer-camps~~ parked: template: summer-camp; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I226** /industries/corporate-trainers~~ parked: template: corporate-training; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I227** /industries/speakers~~ parked: template: public-speaking; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I228** /industries/riding-instructors~~ parked: template: horse-riding-lessons; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I229** /industries/martial-arts-schools~~ parked: template: martial-arts; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I230** /industries/cpr-instructors~~ parked: template: cpr-training; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
 
 ### I231–I239: Animals, farms and outdoors
 
-- [ ] **I231–I239** · 0/9 live · [languages](#i231i239-in-every-language): 0/90
+- [ ] **I231–I239** · 0/1 live · 8 parked · [languages](#i231i239-in-every-language): 0/10
   - [ ] **I231** [/industries/dog-groomers](plan/industries.md#i231--industriesdog-groomers) invoice app for dog groomers
-  - [ ] **I232** [/industries/kennels](plan/industries.md#i232--industrieskennels) invoice app for kennels
-  - [ ] **I233** [/industries/farriers](plan/industries.md#i233--industriesfarriers) invoice app for farriers
-  - [ ] **I234** [/industries/stables](plan/industries.md#i234--industriesstables) invoice app for stables
-  - [ ] **I235** [/industries/horse-trainers](plan/industries.md#i235--industrieshorse-trainers) invoice app for horse trainers
-  - [ ] **I236** [/industries/outfitters](plan/industries.md#i236--industriesoutfitters) invoice app for outfitters
-  - [ ] **I237** [/industries/fishing-charters](plan/industries.md#i237--industriesfishing-charters) invoice app for fishing charters
-  - [ ] **I238** [/industries/custom-harvesters](plan/industries.md#i238--industriescustom-harvesters) invoice app for custom harvesters
-  - [ ] **I239** [/industries/loggers](plan/industries.md#i239--industriesloggers) invoice app for loggers
+  - ~~**I232** /industries/kennels~~ parked: template: pet-boarding; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I233** /industries/farriers~~ parked: template: farrier; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I234** /industries/stables~~ parked: template: horse-boarding; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I235** /industries/horse-trainers~~ parked: template: horse-boarding, horse-riding-lessons; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I236** /industries/outfitters~~ parked: template: hunting-guide; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I237** /industries/fishing-charters~~ parked: template: fishing-charter; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I238** /industries/custom-harvesters~~ parked: template: custom-harvesting; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+  - ~~**I239** /industries/loggers~~ parked: template: logging, firewood, land-clearing; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
 
 ## Compare pages ("{competitor} alternative") (C)
 
@@ -1118,11 +1122,11 @@ Rules: [RULES.md § C · Compare pages ("{competitor} alternative")](RULES.md#c-
 ### C21–C40: 20 more compares (English only)
 
 - [ ] **C21–C40** · 0/20 live
-  - [ ] **C21** [/compare/invoice-simple](plan/compare.md#c21--compareinvoice-simple) invoice simple alternative
-  - [ ] **C22** [/compare/invoice-home](plan/compare.md#c22--compareinvoice-home) invoice home alternative
-  - [ ] **C23** [/compare/moon-invoice](plan/compare.md#c23--comparemoon-invoice) moon invoice alternative
-  - [ ] **C24** [/compare/invoicely](plan/compare.md#c24--compareinvoicely) invoicely alternative
-  - [ ] **C25** [/compare/paypal-invoicing](plan/compare.md#c25--comparepaypal-invoicing) paypal invoicing alternative
+  - [ ] **C21** [/compare/invoice-simple](plan/compare.md#c21--compareinvoice-simple) invoice simple alternative · score 4
+  - [ ] **C22** [/compare/invoice-home](plan/compare.md#c22--compareinvoice-home) invoice home alternative · score 4
+  - [ ] **C23** [/compare/moon-invoice](plan/compare.md#c23--comparemoon-invoice) moon invoice alternative · score 4
+  - [ ] **C24** [/compare/invoicely](plan/compare.md#c24--compareinvoicely) invoicely alternative · score 4
+  - [ ] **C25** [/compare/paypal-invoicing](plan/compare.md#c25--comparepaypal-invoicing) paypal invoicing alternative · score 4
   - [ ] **C26** [/compare/tradify](plan/compare.md#c26--comparetradify) tradify alternative
   - [ ] **C27** [/compare/fieldpulse](plan/compare.md#c27--comparefieldpulse) fieldpulse alternative
   - [ ] **C28** [/compare/hiveage](plan/compare.md#c28--comparehiveage) hiveage alternative
@@ -1164,34 +1168,34 @@ Rules: [RULES.md § C · Compare pages ("{competitor} alternative")](RULES.md#c-
 ### C55–C59: India (GST billing apps)
 
 - [ ] **C55–C59** · 0/5 live
-  - [ ] **C55** [/compare/vyapar](plan/compare.md#c55--comparevyapar) vyapar alternative
-  - [ ] **C56** [/compare/refrens](plan/compare.md#c56--comparerefrens) refrens alternative
-  - [ ] **C57** [/compare/mybillbook](plan/compare.md#c57--comparemybillbook) mybillbook alternative
-  - [ ] **C58** [/compare/swipe](plan/compare.md#c58--compareswipe) swipe billing alternative
-  - [ ] **C59** [/compare/tallyprime](plan/compare.md#c59--comparetallyprime) tallyprime alternative
+  - [ ] **C55** [/compare/vyapar](plan/compare.md#c55--comparevyapar) vyapar alternative · score 2
+  - [ ] **C56** [/compare/refrens](plan/compare.md#c56--comparerefrens) refrens alternative · score 2
+  - [ ] **C57** [/compare/mybillbook](plan/compare.md#c57--comparemybillbook) mybillbook alternative · score 2
+  - [ ] **C58** [/compare/swipe](plan/compare.md#c58--compareswipe) swipe billing alternative · score 2
+  - [ ] **C59** [/compare/tallyprime](plan/compare.md#c59--comparetallyprime) tallyprime alternative · score 2
 
 ### C60–C68: Field service, lawn and pest
 
 - [ ] **C60–C68** · 0/9 live
-  - [ ] **C60** [/compare/servicetitan](plan/compare.md#c60--compareservicetitan) servicetitan alternative
-  - [ ] **C61** [/compare/workiz](plan/compare.md#c61--compareworkiz) workiz alternative
-  - [ ] **C62** [/compare/kickserv](plan/compare.md#c62--comparekickserv) kickserv alternative
-  - [ ] **C63** [/compare/gorilladesk](plan/compare.md#c63--comparegorilladesk) gorilladesk alternative
-  - [ ] **C64** [/compare/service-fusion](plan/compare.md#c64--compareservice-fusion) service fusion alternative
-  - [ ] **C65** [/compare/fieldedge](plan/compare.md#c65--comparefieldedge) fieldedge alternative
-  - [ ] **C66** [/compare/yardbook](plan/compare.md#c66--compareyardbook) yardbook alternative
-  - [ ] **C67** [/compare/lawnpro](plan/compare.md#c67--comparelawnpro) lawnpro alternative
-  - [ ] **C68** [/compare/service-autopilot](plan/compare.md#c68--compareservice-autopilot) service autopilot alternative
+  - [ ] **C60** [/compare/servicetitan](plan/compare.md#c60--compareservicetitan) servicetitan alternative · score 2
+  - [ ] **C61** [/compare/workiz](plan/compare.md#c61--compareworkiz) workiz alternative · score 2
+  - [ ] **C62** [/compare/kickserv](plan/compare.md#c62--comparekickserv) kickserv alternative · score 2
+  - [ ] **C63** [/compare/gorilladesk](plan/compare.md#c63--comparegorilladesk) gorilladesk alternative · score 2
+  - [ ] **C64** [/compare/service-fusion](plan/compare.md#c64--compareservice-fusion) service fusion alternative · score 2
+  - [ ] **C65** [/compare/fieldedge](plan/compare.md#c65--comparefieldedge) fieldedge alternative · score 2
+  - [ ] **C66** [/compare/yardbook](plan/compare.md#c66--compareyardbook) yardbook alternative · score 2
+  - [ ] **C67** [/compare/lawnpro](plan/compare.md#c67--comparelawnpro) lawnpro alternative · score 2
+  - [ ] **C68** [/compare/service-autopilot](plan/compare.md#c68--compareservice-autopilot) service autopilot alternative · score 2
 
 ### C69–C74: Construction and roofing
 
 - [ ] **C69–C74** · 0/6 live
-  - [ ] **C69** [/compare/buildertrend](plan/compare.md#c69--comparebuildertrend) buildertrend alternative
-  - [ ] **C70** [/compare/jobnimbus](plan/compare.md#c70--comparejobnimbus) jobnimbus alternative
-  - [ ] **C71** [/compare/acculynx](plan/compare.md#c71--compareacculynx) acculynx alternative
-  - [ ] **C72** [/compare/contractor-foreman](plan/compare.md#c72--comparecontractor-foreman) contractor foreman alternative
-  - [ ] **C73** [/compare/knowify](plan/compare.md#c73--compareknowify) knowify alternative
-  - [ ] **C74** [/compare/houzz-pro](plan/compare.md#c74--comparehouzz-pro) houzz pro alternative
+  - [ ] **C69** [/compare/buildertrend](plan/compare.md#c69--comparebuildertrend) buildertrend alternative · score 2
+  - [ ] **C70** [/compare/jobnimbus](plan/compare.md#c70--comparejobnimbus) jobnimbus alternative · score 2
+  - [ ] **C71** [/compare/acculynx](plan/compare.md#c71--compareacculynx) acculynx alternative · score 2
+  - [ ] **C72** [/compare/contractor-foreman](plan/compare.md#c72--comparecontractor-foreman) contractor foreman alternative · score 2
+  - [ ] **C73** [/compare/knowify](plan/compare.md#c73--compareknowify) knowify alternative · score 2
+  - [ ] **C74** [/compare/houzz-pro](plan/compare.md#c74--comparehouzz-pro) houzz pro alternative · score 2
 
 ### C75–C81: Photographers and creative studios
 
@@ -1207,12 +1211,12 @@ Rules: [RULES.md § C · Compare pages ("{competitor} alternative")](RULES.md#c-
 ### C82–C87: Payments and banks
 
 - [ ] **C82–C87** · 0/6 live
-  - [ ] **C82** [/compare/wise-invoices](plan/compare.md#c82--comparewise-invoices) wise invoice alternative
-  - [ ] **C83** [/compare/payoneer](plan/compare.md#c83--comparepayoneer) payoneer alternative
-  - [ ] **C84** [/compare/gocardless](plan/compare.md#c84--comparegocardless) gocardless alternative
-  - [ ] **C85** [/compare/melio](plan/compare.md#c85--comparemelio) melio alternative
-  - [ ] **C86** [/compare/bill-com](plan/compare.md#c86--comparebill-com) bill.com alternative
-  - [ ] **C87** [/compare/helcim](plan/compare.md#c87--comparehelcim) helcim alternative
+  - [ ] **C82** [/compare/wise-invoices](plan/compare.md#c82--comparewise-invoices) wise invoice alternative · score 2
+  - [ ] **C83** [/compare/payoneer](plan/compare.md#c83--comparepayoneer) payoneer alternative · score 2
+  - [ ] **C84** [/compare/gocardless](plan/compare.md#c84--comparegocardless) gocardless alternative · score 2
+  - [ ] **C85** [/compare/melio](plan/compare.md#c85--comparemelio) melio alternative · score 2
+  - [ ] **C86** [/compare/bill-com](plan/compare.md#c86--comparebill-com) bill.com alternative · score 2
+  - [ ] **C87** [/compare/helcim](plan/compare.md#c87--comparehelcim) helcim alternative · score 2
 
 ### C88–C92: Invoice apps and design tools
 
@@ -1220,8 +1224,8 @@ Rules: [RULES.md § C · Compare pages ("{competitor} alternative")](RULES.md#c-
   - [ ] **C88** [/compare/saldo-invoice](plan/compare.md#c88--comparesaldo-invoice) saldo invoice alternative
   - [ ] **C89** [/compare/invoice-asap](plan/compare.md#c89--compareinvoice-asap) invoice asap alternative
   - [ ] **C90** [/compare/invoice-owl](plan/compare.md#c90--compareinvoice-owl) invoice owl alternative
-  - [ ] **C91** [/compare/canva-invoice](plan/compare.md#c91--comparecanva-invoice) canva invoice alternative
   - [ ] **C92** [/compare/adobe-express-invoice](plan/compare.md#c92--compareadobe-express-invoice) adobe express invoice alternative
+  - [ ] **C91** [/compare/canva-invoice](plan/compare.md#c91--comparecanva-invoice) canva invoice alternative · score 2
 
 ### C93–C97: Small-business accounting
 
@@ -1247,55 +1251,55 @@ Rules: [RULES.md § TL · Free tools](RULES.md#tl--free-tools) · every brief: [
 ### TL5–TL15: Free tools I
 
 - [ ] **TL5–TL15** · 0/11 live · [languages](#tl5tl15-in-every-language): 0/90
+  - [ ] **TL6** [/tools/late-payment-interest-calculator](plan/tools.md#tl6--toolslate-payment-interest-calculator) late payment interest calculator · score 4
+  - [ ] **TL10** [/tools/markup-calculator](plan/tools.md#tl10--toolsmarkup-calculator) markup calculator · score 4
+  - [ ] **TL11** [/tools/profit-margin-calculator](plan/tools.md#tl11--toolsprofit-margin-calculator) profit margin calculator · score 4
   - [ ] **TL5** [/tools/iban-checker](plan/tools.md#tl5--toolsiban-checker) iban checker
-  - [ ] **TL6** [/tools/late-payment-interest-calculator](plan/tools.md#tl6--toolslate-payment-interest-calculator) late payment interest calculator
-  - [ ] **TL7** [/tools/due-date-calculator](plan/tools.md#tl7--toolsdue-date-calculator) invoice due date calculator
-  - [ ] **TL8** [/tools/invoice-number-generator](plan/tools.md#tl8--toolsinvoice-number-generator) invoice number generator
+  - [ ] **TL7** [/tools/due-date-calculator](plan/tools.md#tl7--toolsdue-date-calculator) invoice due date calculator · score 3
+  - [ ] **TL8** [/tools/invoice-number-generator](plan/tools.md#tl8--toolsinvoice-number-generator) invoice number generator · score 3
   - [ ] **TL9** [/tools/discount-calculator](plan/tools.md#tl9--toolsdiscount-calculator) discount calculator
-  - [ ] **TL10** [/tools/markup-calculator](plan/tools.md#tl10--toolsmarkup-calculator) markup calculator
-  - [ ] **TL11** [/tools/profit-margin-calculator](plan/tools.md#tl11--toolsprofit-margin-calculator) profit margin calculator
   - [ ] **TL12** [/tools/deposit-calculator](plan/tools.md#tl12--toolsdeposit-calculator) deposit calculator
   - [ ] **TL13** [/tools/retainage-calculator](plan/tools.md#tl13--toolsretainage-calculator) retainage calculator
-  - [ ] **TL14** [/tools/sales-tax-calculator](plan/tools.md#tl14--toolssales-tax-calculator) sales tax calculator
   - [ ] **TL15** [/tools/vat-number-checker](plan/tools.md#tl15--toolsvat-number-checker) eu vat number checker
+  - [ ] **TL14** [/tools/sales-tax-calculator](plan/tools.md#tl14--toolssales-tax-calculator) sales tax calculator · score 2
 
 ### TL16–TL25: Free tools II
 
-- [ ] **TL16–TL25** · 0/10 live · [languages](#tl16tl25-in-every-language): 0/80
+- [ ] **TL16–TL25** · 0/7 live · 3 parked · [languages](#tl16tl25-in-every-language): 0/50
+  - [ ] **TL22** [/tools/late-fee-calculator](plan/tools.md#tl22--toolslate-fee-calculator) late fee calculator · score 4
   - [ ] **TL16** [/tools/mileage-reimbursement-calculator](plan/tools.md#tl16--toolsmileage-reimbursement-calculator) mileage reimbursement calculator
-  - [ ] **TL17** [/tools/hourly-to-salary-calculator](plan/tools.md#tl17--toolshourly-to-salary-calculator) hourly to salary calculator
   - [ ] **TL18** [/tools/day-rate-calculator](plan/tools.md#tl18--toolsday-rate-calculator) day rate calculator
-  - [ ] **TL19** [/tools/overtime-calculator](plan/tools.md#tl19--toolsovertime-calculator) overtime calculator
-  - [ ] **TL20** [/tools/price-per-square-foot-calculator](plan/tools.md#tl20--toolsprice-per-square-foot-calculator) price per square foot calculator
-  - [ ] **TL21** [/tools/break-even-calculator](plan/tools.md#tl21--toolsbreak-even-calculator) break even calculator
-  - [ ] **TL22** [/tools/late-fee-calculator](plan/tools.md#tl22--toolslate-fee-calculator) late fee calculator
   - [ ] **TL23** [/tools/price-increase-calculator](plan/tools.md#tl23--toolsprice-increase-calculator) price increase calculator
-  - [ ] **TL24** [/tools/commission-calculator](plan/tools.md#tl24--toolscommission-calculator) commission calculator
   - [ ] **TL25** [/tools/utilization-rate-calculator](plan/tools.md#tl25--toolsutilization-rate-calculator) utilization rate calculator
+  - [ ] **TL21** [/tools/break-even-calculator](plan/tools.md#tl21--toolsbreak-even-calculator) break even calculator · score 2
+  - [ ] **TL24** [/tools/commission-calculator](plan/tools.md#tl24--toolscommission-calculator) commission calculator · score 2
+  - ~~**TL17** /tools/hourly-to-salary-calculator~~ parked: parked in the plan review 2026-11-28: employees converting pay, not businesses invoicing; fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
+  - ~~**TL19** /tools/overtime-calculator~~ parked: parked in the plan review 2026-11-28: employees checking their overtime pay, not businesses invoicing; fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
+  - ~~**TL20** /tools/price-per-square-foot-calculator~~ parked: parked in the plan review 2026-11-28: homeowners and real estate buyers, not businesses invoicing; fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
 
 ### TL26–TL45: Pricing calculators for trades
 
-- [ ] **TL26–TL45** · 0/20 live · needs task S4 · [languages](#tl26tl45-in-every-language): 0/200
+- [ ] **TL26–TL45** · 0/14 live · 6 parked · needs task S4 · [languages](#tl26tl45-in-every-language): 0/140
   - [ ] **TL26** [/tools/house-cleaning-pricing-calculator](plan/tools.md#tl26--toolshouse-cleaning-pricing-calculator) house cleaning pricing calculator
   - [ ] **TL27** [/tools/lawn-mowing-pricing-calculator](plan/tools.md#tl27--toolslawn-mowing-pricing-calculator) lawn mowing pricing calculator
   - [ ] **TL28** [/tools/pressure-washing-pricing-calculator](plan/tools.md#tl28--toolspressure-washing-pricing-calculator) pressure washing pricing calculator
-  - [ ] **TL29** [/tools/painting-cost-calculator](plan/tools.md#tl29--toolspainting-cost-calculator) painting cost calculator
   - [ ] **TL30** [/tools/window-cleaning-pricing-calculator](plan/tools.md#tl30--toolswindow-cleaning-pricing-calculator) window cleaning pricing calculator
   - [ ] **TL31** [/tools/snow-removal-pricing-calculator](plan/tools.md#tl31--toolssnow-removal-pricing-calculator) snow plowing pricing calculator
   - [ ] **TL32** [/tools/carpet-cleaning-pricing-calculator](plan/tools.md#tl32--toolscarpet-cleaning-pricing-calculator) carpet cleaning pricing calculator
   - [ ] **TL33** [/tools/moving-company-pricing-calculator](plan/tools.md#tl33--toolsmoving-company-pricing-calculator) moving company pricing calculator
   - [ ] **TL34** [/tools/junk-removal-pricing-calculator](plan/tools.md#tl34--toolsjunk-removal-pricing-calculator) junk removal pricing calculator
   - [ ] **TL35** [/tools/photography-pricing-calculator](plan/tools.md#tl35--toolsphotography-pricing-calculator) photography pricing calculator
-  - [ ] **TL36** [/tools/drywall-estimate-calculator](plan/tools.md#tl36--toolsdrywall-estimate-calculator) drywall estimate calculator
-  - [ ] **TL37** [/tools/flooring-installation-cost-calculator](plan/tools.md#tl37--toolsflooring-installation-cost-calculator) flooring installation cost calculator
-  - [ ] **TL38** [/tools/tile-installation-cost-calculator](plan/tools.md#tl38--toolstile-installation-cost-calculator) tile installation cost calculator
-  - [ ] **TL39** [/tools/fence-installation-cost-calculator](plan/tools.md#tl39--toolsfence-installation-cost-calculator) fence installation cost calculator
-  - [ ] **TL40** [/tools/deck-building-cost-calculator](plan/tools.md#tl40--toolsdeck-building-cost-calculator) deck cost calculator
-  - [ ] **TL41** [/tools/roofing-estimate-calculator](plan/tools.md#tl41--toolsroofing-estimate-calculator) roofing estimate calculator
-  - [ ] **TL42** [/tools/concrete-cost-calculator](plan/tools.md#tl42--toolsconcrete-cost-calculator) concrete cost calculator
   - [ ] **TL43** [/tools/pool-cleaning-pricing-calculator](plan/tools.md#tl43--toolspool-cleaning-pricing-calculator) pool cleaning pricing calculator
-  - [ ] **TL44** [/tools/catering-cost-calculator](plan/tools.md#tl44--toolscatering-cost-calculator) catering cost calculator
   - [ ] **TL45** [/tools/cake-pricing-calculator](plan/tools.md#tl45--toolscake-pricing-calculator) cake pricing calculator
+  - [ ] **TL29** [/tools/painting-cost-calculator](plan/tools.md#tl29--toolspainting-cost-calculator) painting cost calculator · score 2
+  - [ ] **TL36** [/tools/drywall-estimate-calculator](plan/tools.md#tl36--toolsdrywall-estimate-calculator) drywall estimate calculator · score 2
+  - [ ] **TL41** [/tools/roofing-estimate-calculator](plan/tools.md#tl41--toolsroofing-estimate-calculator) roofing estimate calculator · score 2
+  - ~~**TL37** /tools/flooring-installation-cost-calculator~~ parked: template: flooring; language versions in metric units with local currency; parked in the plan review 2026-11-28: the key is a homeowner search (what will it cost me); fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
+  - ~~**TL38** /tools/tile-installation-cost-calculator~~ parked: template: tile-installation; language versions in metric units with local currency; parked in the plan review 2026-11-28: the key is a homeowner search (what will it cost me); fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
+  - ~~**TL39** /tools/fence-installation-cost-calculator~~ parked: template: fence-installation; language versions in metric units with local currency; parked in the plan review 2026-11-28: the key is a homeowner search (what will it cost me); fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
+  - ~~**TL40** /tools/deck-building-cost-calculator~~ parked: template: deck-building; language versions in metric units with local currency; parked in the plan review 2026-11-28: the key is a homeowner search (what will it cost me); fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
+  - ~~**TL42** /tools/concrete-cost-calculator~~ parked: template: concrete; language versions in metric units with local currency; parked in the plan review 2026-11-28: the key is a homeowner search (what will it cost me); fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
+  - ~~**TL44** /tools/catering-cost-calculator~~ parked: template: catering; language versions in metric units with local currency; parked in the plan review 2026-11-28: customers budgeting an event, not caterers invoicing; fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
 
 ### TL46–TL54: VAT and GST calculators per country (English)
 
@@ -1313,50 +1317,50 @@ Rules: [RULES.md § TL · Free tools](RULES.md#tl--free-tools) · every brief: [
 ### TL55–TL62: Tax tools for the self-employed
 
 - [ ] **TL55–TL62** · 0/8 live · [languages](#tl55tl62-in-every-language): 0/30
-  - [ ] **TL55** [/tools/self-employment-tax-calculator](plan/tools.md#tl55--toolsself-employment-tax-calculator) self employment tax calculator
+  - [ ] **TL55** [/tools/self-employment-tax-calculator](plan/tools.md#tl55--toolsself-employment-tax-calculator) self employment tax calculator · score 4
   - [ ] **TL56** [/tools/quarterly-estimated-tax-calculator](plan/tools.md#tl56--toolsquarterly-estimated-tax-calculator) quarterly estimated tax calculator
-  - [ ] **TL57** [/tools/1099-vs-w2-calculator](plan/tools.md#tl57--tools1099-vs-w2-calculator) 1099 vs w2 calculator
   - [ ] **TL58** [/tools/vat-threshold-checker](plan/tools.md#tl58--toolsvat-threshold-checker) vat threshold calculator
   - [ ] **TL59** [/tools/flat-rate-vat-calculator](plan/tools.md#tl59--toolsflat-rate-vat-calculator) flat rate vat calculator
   - [ ] **TL60** [/tools/cis-deduction-calculator](plan/tools.md#tl60--toolscis-deduction-calculator) cis deduction calculator
   - [ ] **TL61** [/tools/reverse-charge-checker](plan/tools.md#tl61--toolsreverse-charge-checker) reverse charge checker
   - [ ] **TL62** [/tools/invoice-requirements-checker](plan/tools.md#tl62--toolsinvoice-requirements-checker) invoice requirements checker
+  - [ ] **TL57** [/tools/1099-vs-w2-calculator](plan/tools.md#tl57--tools1099-vs-w2-calculator) 1099 vs w2 calculator · score 2
 
 ### TL63–TL75: Payment fees, terms and payment details
 
 - [ ] **TL63–TL75** · 0/13 live · [languages](#tl63tl75-in-every-language): 0/130
-  - [ ] **TL63** [/tools/paypal-fee-calculator](plan/tools.md#tl63--toolspaypal-fee-calculator) paypal fee calculator
-  - [ ] **TL64** [/tools/stripe-fee-calculator](plan/tools.md#tl64--toolsstripe-fee-calculator) stripe fee calculator
-  - [ ] **TL65** [/tools/square-fee-calculator](plan/tools.md#tl65--toolssquare-fee-calculator) square fee calculator
+  - [ ] **TL63** [/tools/paypal-fee-calculator](plan/tools.md#tl63--toolspaypal-fee-calculator) paypal fee calculator · score 4
+  - [ ] **TL64** [/tools/stripe-fee-calculator](plan/tools.md#tl64--toolsstripe-fee-calculator) stripe fee calculator · score 4
+  - [ ] **TL65** [/tools/square-fee-calculator](plan/tools.md#tl65--toolssquare-fee-calculator) square fee calculator · score 4
   - [ ] **TL66** [/tools/credit-card-surcharge-calculator](plan/tools.md#tl66--toolscredit-card-surcharge-calculator) credit card surcharge calculator
   - [ ] **TL67** [/tools/early-payment-discount-calculator](plan/tools.md#tl67--toolsearly-payment-discount-calculator) early payment discount calculator
-  - [ ] **TL68** [/tools/invoice-factoring-calculator](plan/tools.md#tl68--toolsinvoice-factoring-calculator) invoice factoring calculator
   - [ ] **TL69** [/tools/prorated-invoice-calculator](plan/tools.md#tl69--toolsprorated-invoice-calculator) prorated invoice calculator
-  - [ ] **TL70** [/tools/business-days-calculator](plan/tools.md#tl70--toolsbusiness-days-calculator) business days calculator
-  - [ ] **TL71** [/tools/dso-calculator](plan/tools.md#tl71--toolsdso-calculator) days sales outstanding calculator
   - [ ] **TL72** [/tools/sepa-qr-code-generator](plan/tools.md#tl72--toolssepa-qr-code-generator) sepa qr code generator
   - [ ] **TL73** [/tools/swiss-qr-bill-generator](plan/tools.md#tl73--toolsswiss-qr-bill-generator) swiss qr bill generator
-  - [ ] **TL74** [/tools/amount-in-words-converter](plan/tools.md#tl74--toolsamount-in-words-converter) amount in words converter
-  - [ ] **TL75** [/tools/invoice-currency-converter](plan/tools.md#tl75--toolsinvoice-currency-converter) invoice currency converter
+  - [ ] **TL68** [/tools/invoice-factoring-calculator](plan/tools.md#tl68--toolsinvoice-factoring-calculator) invoice factoring calculator · score 2
+  - [ ] **TL70** [/tools/business-days-calculator](plan/tools.md#tl70--toolsbusiness-days-calculator) business days calculator · score 2
+  - [ ] **TL71** [/tools/dso-calculator](plan/tools.md#tl71--toolsdso-calculator) days sales outstanding calculator · score 2
+  - [ ] **TL74** [/tools/amount-in-words-converter](plan/tools.md#tl74--toolsamount-in-words-converter) amount in words converter · score 2
+  - [ ] **TL75** [/tools/invoice-currency-converter](plan/tools.md#tl75--toolsinvoice-currency-converter) invoice currency converter · score 2
 
 ### TL76–TL90: Job costing and materials for contractors
 
-- [ ] **TL76–TL90** · 0/15 live · needs task S4 · [languages](#tl76tl90-in-every-language): 0/130
+- [ ] **TL76–TL90** · 0/4 live · 11 parked · needs task S4 · [languages](#tl76tl90-in-every-language): 0/40
   - [ ] **TL76** [/tools/job-costing-calculator](plan/tools.md#tl76--toolsjob-costing-calculator) job costing calculator
   - [ ] **TL77** [/tools/overhead-rate-calculator](plan/tools.md#tl77--toolsoverhead-rate-calculator) overhead rate calculator
   - [ ] **TL78** [/tools/labor-burden-calculator](plan/tools.md#tl78--toolslabor-burden-calculator) labor burden calculator
   - [ ] **TL79** [/tools/equipment-cost-per-hour-calculator](plan/tools.md#tl79--toolsequipment-cost-per-hour-calculator) equipment cost per hour calculator
-  - [ ] **TL80** [/tools/board-feet-calculator](plan/tools.md#tl80--toolsboard-feet-calculator) board feet calculator
-  - [ ] **TL81** [/tools/cubic-yard-calculator](plan/tools.md#tl81--toolscubic-yard-calculator) cubic yard calculator
-  - [ ] **TL82** [/tools/insulation-cost-calculator](plan/tools.md#tl82--toolsinsulation-cost-calculator) insulation cost calculator
-  - [ ] **TL83** [/tools/siding-cost-calculator](plan/tools.md#tl83--toolssiding-cost-calculator) siding cost calculator
-  - [ ] **TL84** [/tools/paver-cost-calculator](plan/tools.md#tl84--toolspaver-cost-calculator) paver cost calculator
-  - [ ] **TL85** [/tools/retaining-wall-cost-calculator](plan/tools.md#tl85--toolsretaining-wall-cost-calculator) retaining wall cost calculator
-  - [ ] **TL86** [/tools/landscape-material-calculator](plan/tools.md#tl86--toolslandscape-material-calculator) landscape material calculator
-  - [ ] **TL87** [/tools/sod-cost-calculator](plan/tools.md#tl87--toolssod-cost-calculator) sod cost calculator
-  - [ ] **TL88** [/tools/gutter-installation-cost-calculator](plan/tools.md#tl88--toolsgutter-installation-cost-calculator) gutter installation cost calculator
-  - [ ] **TL89** [/tools/epoxy-floor-cost-calculator](plan/tools.md#tl89--toolsepoxy-floor-cost-calculator) epoxy floor cost calculator
-  - [ ] **TL90** [/tools/wallpaper-calculator](plan/tools.md#tl90--toolswallpaper-calculator) wallpaper calculator
+  - ~~**TL80** /tools/board-feet-calculator~~ parked: links: /templates/carpentry, the tools hub; parked in the plan review 2026-11-28: a materials or homeowner cost search, far from invoicing; fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
+  - ~~**TL81** /tools/cubic-yard-calculator~~ parked: links: /tools/concrete-cost-calculator, the tools hub; parked in the plan review 2026-11-28: a materials or homeowner cost search, far from invoicing; fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
+  - ~~**TL82** /tools/insulation-cost-calculator~~ parked: links: /templates/insulation, the tools hub; parked in the plan review 2026-11-28: a materials or homeowner cost search, far from invoicing; fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
+  - ~~**TL83** /tools/siding-cost-calculator~~ parked: links: /templates/siding, the tools hub; parked in the plan review 2026-11-28: a materials or homeowner cost search, far from invoicing; fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
+  - ~~**TL84** /tools/paver-cost-calculator~~ parked: links: /templates/masonry, the tools hub; parked in the plan review 2026-11-28: a materials or homeowner cost search, far from invoicing; fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
+  - ~~**TL85** /tools/retaining-wall-cost-calculator~~ parked: links: /templates/masonry, the tools hub; parked in the plan review 2026-11-28: a materials or homeowner cost search, far from invoicing; fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
+  - ~~**TL86** /tools/landscape-material-calculator~~ parked: links: /templates/landscaping, the tools hub; parked in the plan review 2026-11-28: a materials or homeowner cost search, far from invoicing; fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
+  - ~~**TL87** /tools/sod-cost-calculator~~ parked: links: /templates/landscaping, the tools hub; parked in the plan review 2026-11-28: a materials or homeowner cost search, far from invoicing; fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
+  - ~~**TL88** /tools/gutter-installation-cost-calculator~~ parked: links: /templates/gutter-installation, the tools hub; parked in the plan review 2026-11-28: a materials or homeowner cost search, far from invoicing; fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
+  - ~~**TL89** /tools/epoxy-floor-cost-calculator~~ parked: links: /templates/epoxy-flooring, the tools hub; parked in the plan review 2026-11-28: a materials or homeowner cost search, far from invoicing; fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
+  - ~~**TL90** /tools/wallpaper-calculator~~ parked: links: /templates/wallpaper-installation, the tools hub; parked in the plan review 2026-11-28: a materials or homeowner cost search, far from invoicing; fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
 
 ### TL91–TL106: Pricing calculators II: services and transport
 
@@ -1381,13 +1385,13 @@ Rules: [RULES.md § TL · Free tools](RULES.md#tl--free-tools) · every brief: [
 ### TL107–TL113: Pricing calculators III: makers and production
 
 - [ ] **TL107–TL113** · 0/7 live · needs task S4 · [languages](#tl107tl113-in-every-language): 0/70
-  - [ ] **TL107** [/tools/3d-printing-cost-calculator](plan/tools.md#tl107--tools3d-printing-cost-calculator) 3d printing cost calculator
   - [ ] **TL108** [/tools/screen-printing-pricing-calculator](plan/tools.md#tl108--toolsscreen-printing-pricing-calculator) screen printing pricing calculator
   - [ ] **TL109** [/tools/embroidery-pricing-calculator](plan/tools.md#tl109--toolsembroidery-pricing-calculator) embroidery pricing calculator
   - [ ] **TL110** [/tools/wholesale-price-calculator](plan/tools.md#tl110--toolswholesale-price-calculator) wholesale price calculator
   - [ ] **TL111** [/tools/etsy-fee-calculator](plan/tools.md#tl111--toolsetsy-fee-calculator) etsy fee calculator
-  - [ ] **TL112** [/tools/upholstery-fabric-calculator](plan/tools.md#tl112--toolsupholstery-fabric-calculator) upholstery fabric calculator
-  - [ ] **TL113** [/tools/laser-engraving-pricing-calculator](plan/tools.md#tl113--toolslaser-engraving-pricing-calculator) laser engraving pricing calculator
+  - [ ] **TL107** [/tools/3d-printing-cost-calculator](plan/tools.md#tl107--tools3d-printing-cost-calculator) 3d printing cost calculator · score 2
+  - [ ] **TL112** [/tools/upholstery-fabric-calculator](plan/tools.md#tl112--toolsupholstery-fabric-calculator) upholstery fabric calculator · score 2
+  - [ ] **TL113** [/tools/laser-engraving-pricing-calculator](plan/tools.md#tl113--toolslaser-engraving-pricing-calculator) laser engraving pricing calculator · score 2
 
 ## Country pages (English) (CT)
 
@@ -1431,22 +1435,22 @@ Rules: [RULES.md § CT · Country pages (English)](RULES.md#ct--country-pages-en
 ### CT24–CT31: More EU countries in English (none of our languages)
 
 - [ ] **CT24–CT31** · 0/8 live · needs task S3
-  - [ ] **CT24** [/invoice-generator-luxembourg](plan/country.md#ct24--invoice-generator-luxembourg) invoice requirements luxembourg
-  - [ ] **CT25** [/invoice-generator-estonia](plan/country.md#ct25--invoice-generator-estonia) invoice requirements estonia
-  - [ ] **CT26** [/invoice-generator-lithuania](plan/country.md#ct26--invoice-generator-lithuania) invoice requirements lithuania
-  - [ ] **CT27** [/invoice-generator-latvia](plan/country.md#ct27--invoice-generator-latvia) invoice requirements latvia
-  - [ ] **CT28** [/invoice-generator-slovakia](plan/country.md#ct28--invoice-generator-slovakia) invoice requirements slovakia
-  - [ ] **CT29** [/invoice-generator-slovenia](plan/country.md#ct29--invoice-generator-slovenia) invoice requirements slovenia
-  - [ ] **CT30** [/invoice-generator-bulgaria](plan/country.md#ct30--invoice-generator-bulgaria) invoice requirements bulgaria
-  - [ ] **CT31** [/invoice-generator-czech-republic](plan/country.md#ct31--invoice-generator-czech-republic) invoice requirements czech republic
+  - [ ] **CT24** [/invoice-generator-luxembourg](plan/country.md#ct24--invoice-generator-luxembourg) invoice requirements luxembourg · score 2
+  - [ ] **CT25** [/invoice-generator-estonia](plan/country.md#ct25--invoice-generator-estonia) invoice requirements estonia · score 2
+  - [ ] **CT26** [/invoice-generator-lithuania](plan/country.md#ct26--invoice-generator-lithuania) invoice requirements lithuania · score 2
+  - [ ] **CT27** [/invoice-generator-latvia](plan/country.md#ct27--invoice-generator-latvia) invoice requirements latvia · score 2
+  - [ ] **CT28** [/invoice-generator-slovakia](plan/country.md#ct28--invoice-generator-slovakia) invoice requirements slovakia · score 2
+  - [ ] **CT29** [/invoice-generator-slovenia](plan/country.md#ct29--invoice-generator-slovenia) invoice requirements slovenia · score 2
+  - [ ] **CT30** [/invoice-generator-bulgaria](plan/country.md#ct30--invoice-generator-bulgaria) invoice requirements bulgaria · score 2
+  - [ ] **CT31** [/invoice-generator-czech-republic](plan/country.md#ct31--invoice-generator-czech-republic) invoice requirements czech republic · score 2
 
 ### CT32–CT35: India, Japan, Thailand and Quebec
 
 - [ ] **CT32–CT35** · 0/4 live · needs task S3
-  - [ ] **CT32** [/invoice-generator-india](plan/country.md#ct32--invoice-generator-india) gst invoice format india
-  - [ ] **CT33** [/invoice-generator-japan](plan/country.md#ct33--invoice-generator-japan) qualified invoice japan
-  - [ ] **CT34** [/invoice-generator-thailand](plan/country.md#ct34--invoice-generator-thailand) tax invoice thailand
-  - [ ] **CT35** [/invoice-generator-quebec](plan/country.md#ct35--invoice-generator-quebec) quebec invoice requirements
+  - [ ] **CT32** [/invoice-generator-india](plan/country.md#ct32--invoice-generator-india) gst invoice format india · score 2
+  - [ ] **CT33** [/invoice-generator-japan](plan/country.md#ct33--invoice-generator-japan) qualified invoice japan · score 2
+  - [ ] **CT34** [/invoice-generator-thailand](plan/country.md#ct34--invoice-generator-thailand) tax invoice thailand · score 2
+  - [ ] **CT35** [/invoice-generator-quebec](plan/country.md#ct35--invoice-generator-quebec) quebec invoice requirements · score 2
 
 ### CT36–CT39: Cross-border invoicing (UK, EU, US)
 
@@ -1574,20 +1578,38 @@ Rules: [RULES.md § G · Generators](RULES.md#g--generators) · every brief: [pl
 
 ### G2–G5: Document generators (receipt, estimate, proforma, credit note)
 
-- [ ] **G2–G5** · 0/4 live · [languages](#g2g5-in-every-language): 0/40
-  - [ ] **G2** [/free-receipt-generator](plan/generators.md#g2--free-receipt-generator) free receipt generator
-  - [ ] **G3** [/free-estimate-generator](plan/generators.md#g3--free-estimate-generator) free estimate generator
-  - [ ] **G4** [/free-proforma-invoice-generator](plan/generators.md#g4--free-proforma-invoice-generator) proforma invoice generator
-  - [ ] **G5** [/free-credit-note-generator](plan/generators.md#g5--free-credit-note-generator) credit note generator
+- [ ] **G2–G5** · 0/4 live · needs task S6 · [languages](#g2g5-in-every-language): 0/40
+  - [ ] **G2** [/free-receipt-generator](plan/generators.md#g2--free-receipt-generator) free receipt generator · score 4
+  - [ ] **G3** [/free-estimate-generator](plan/generators.md#g3--free-estimate-generator) free estimate generator · score 4
+  - [ ] **G4** [/free-proforma-invoice-generator](plan/generators.md#g4--free-proforma-invoice-generator) proforma invoice generator · score 4
+  - [ ] **G5** [/free-credit-note-generator](plan/generators.md#g5--free-credit-note-generator) credit note generator · score 3
 
 ### G6–G10: Document generators II (purchase order, delivery note, statement, debit note, work order)
 
-- [ ] **G6–G10** · 0/5 live · [languages](#g6g10-in-every-language): 0/50
+- [ ] **G6–G10** · 0/5 live · needs task S6 · [languages](#g6g10-in-every-language): 0/50
   - [ ] **G6** [/free-purchase-order-generator](plan/generators.md#g6--free-purchase-order-generator) purchase order generator
   - [ ] **G7** [/free-delivery-note-generator](plan/generators.md#g7--free-delivery-note-generator) delivery note generator
   - [ ] **G8** [/free-statement-of-account-generator](plan/generators.md#g8--free-statement-of-account-generator) statement of account generator
   - [ ] **G9** [/free-debit-note-generator](plan/generators.md#g9--free-debit-note-generator) debit note generator
   - [ ] **G10** [/free-work-order-generator](plan/generators.md#g10--free-work-order-generator) work order generator
+
+## Guides (GU)
+
+Rules: [RULES.md § GU · Guides](RULES.md#gu--guides) · every brief: [plan/guides.md](plan/guides.md)
+
+### GU1–GU10: Guides I: writing, sending and getting paid for an invoice
+
+- [ ] **GU1–GU10** · 0/10 live · needs task S7 · a new page type: one group, then wait for it to index (RULES.md §2) · [languages](#gu1gu10-in-every-language): 0/90
+  - [ ] **GU1** [/guides/how-to-write-an-invoice](plan/guides.md#gu1--guideshow-to-write-an-invoice) how to write an invoice · score 4
+  - [ ] **GU2** [/guides/what-is-an-invoice](plan/guides.md#gu2--guideswhat-is-an-invoice) what is an invoice · score 4
+  - [ ] **GU3** [/guides/invoice-vs-receipt](plan/guides.md#gu3--guidesinvoice-vs-receipt) invoice vs receipt · score 4
+  - [ ] **GU4** [/guides/quote-vs-invoice](plan/guides.md#gu4--guidesquote-vs-invoice) quote vs invoice · score 4
+  - [ ] **GU5** [/guides/net-30](plan/guides.md#gu5--guidesnet-30) net 30 payment terms · score 4
+  - [ ] **GU6** [/guides/how-to-send-an-invoice](plan/guides.md#gu6--guideshow-to-send-an-invoice) how to send an invoice · score 4
+  - [ ] **GU7** [/guides/unpaid-invoice](plan/guides.md#gu7--guidesunpaid-invoice) how to follow up on an unpaid invoice · score 4
+  - [ ] **GU8** [/guides/how-to-invoice-as-a-freelancer](plan/guides.md#gu8--guideshow-to-invoice-as-a-freelancer) how to invoice as a freelancer · score 4
+  - [ ] **GU10** [/guides/how-to-track-invoices](plan/guides.md#gu10--guideshow-to-track-invoices) how to track invoices · score 4
+  - [ ] **GU9** [/guides/how-to-make-an-invoice-on-iphone](plan/guides.md#gu9--guideshow-to-make-an-invoice-on-iphone) how to make an invoice on iphone · score 3
 
 ## Core pages, hubs, trust and legal (P)
 
@@ -1619,6 +1641,19 @@ Rules: [RULES.md § P · Core pages, hubs, trust and legal](RULES.md#p--core-pag
   - [ ] **P13** [/security](plan/core.md#p13--security) invoicor data security
   - [ ] **P14** [/countries](plan/core.md#p14--countries) invoice requirements by country
   - [ ] **P15** [/de/impressum](plan/core.md#p15--deimpressum) impressum
+
+### P16–P19: Invoice templates as files: Word, Excel, Google Docs, PDF
+
+- [ ] **P16–P19** · 0/4 live · needs task S5
+  - [ ] **P16** [/templates/invoice-template-word](plan/core.md#p16--templatesinvoice-template-word) invoice template word · score 4
+  - [ ] **P17** [/templates/invoice-template-excel](plan/core.md#p17--templatesinvoice-template-excel) invoice template excel · score 4
+  - [ ] **P18** [/templates/invoice-template-google-docs](plan/core.md#p18--templatesinvoice-template-google-docs) invoice template google docs · score 4
+  - [ ] **P19** [/templates/invoice-template-pdf](plan/core.md#p19--templatesinvoice-template-pdf) invoice template pdf · score 4
+
+### P20–P20: The guides hub
+
+- [ ] **P20–P20** · 0/1 live · needs task S7 · [languages](#p20p20-in-every-language): 0/10
+  - [ ] **P20** [/guides](plan/core.md#p20--guides) invoicing guides
 
 ## Languages
 
@@ -1988,63 +2023,63 @@ Industry pages for T51–T60's trades · 9 pages
 
 ### I54–I73 in every language
 
-Industry pages for T61–T80's trades · 20 pages
+Industry pages for T61–T80's trades · 17 pages
 
-- [ ] [**I54–I73 in German**](plan/languages/de.md#i54i73-in-german) · 0/20
-- [ ] [**I54–I73 in Spanish**](plan/languages/es.md#i54i73-in-spanish) · 0/20
-- [ ] [**I54–I73 in French**](plan/languages/fr.md#i54i73-in-french) · 0/20
-- [ ] [**I54–I73 in Dutch**](plan/languages/nl.md#i54i73-in-dutch) · 0/20
-- [ ] [**I54–I73 in Swedish**](plan/languages/sv.md#i54i73-in-swedish) · 0/20
-- [ ] [**I54–I73 in Danish**](plan/languages/da.md#i54i73-in-danish) · 0/20
-- [ ] [**I54–I73 in Norwegian (Bokmål)**](plan/languages/nb.md#i54i73-in-norwegian-bokmål) · 0/20
-- [ ] [**I54–I73 in Italian**](plan/languages/it.md#i54i73-in-italian) · 0/20
-- [ ] [**I54–I73 in Portuguese**](plan/languages/pt.md#i54i73-in-portuguese) · 0/20
-- [ ] [**I54–I73 in Polish**](plan/languages/pl.md#i54i73-in-polish) · 0/20
+- [ ] [**I54–I73 in German**](plan/languages/de.md#i54i73-in-german) · 0/17
+- [ ] [**I54–I73 in Spanish**](plan/languages/es.md#i54i73-in-spanish) · 0/17
+- [ ] [**I54–I73 in French**](plan/languages/fr.md#i54i73-in-french) · 0/17
+- [ ] [**I54–I73 in Dutch**](plan/languages/nl.md#i54i73-in-dutch) · 0/17
+- [ ] [**I54–I73 in Swedish**](plan/languages/sv.md#i54i73-in-swedish) · 0/17
+- [ ] [**I54–I73 in Danish**](plan/languages/da.md#i54i73-in-danish) · 0/17
+- [ ] [**I54–I73 in Norwegian (Bokmål)**](plan/languages/nb.md#i54i73-in-norwegian-bokmål) · 0/17
+- [ ] [**I54–I73 in Italian**](plan/languages/it.md#i54i73-in-italian) · 0/17
+- [ ] [**I54–I73 in Portuguese**](plan/languages/pt.md#i54i73-in-portuguese) · 0/17
+- [ ] [**I54–I73 in Polish**](plan/languages/pl.md#i54i73-in-polish) · 0/17
 
 ### I74–I93 in every language
 
-Industry pages for T81–T100's trades · 20 pages
+Industry pages for T81–T100's trades · 10 pages
 
-- [ ] [**I74–I93 in German**](plan/languages/de.md#i74i93-in-german) · 0/20
-- [ ] [**I74–I93 in Spanish**](plan/languages/es.md#i74i93-in-spanish) · 0/20
-- [ ] [**I74–I93 in French**](plan/languages/fr.md#i74i93-in-french) · 0/20
-- [ ] [**I74–I93 in Dutch**](plan/languages/nl.md#i74i93-in-dutch) · 0/20
-- [ ] [**I74–I93 in Swedish**](plan/languages/sv.md#i74i93-in-swedish) · 0/20
-- [ ] [**I74–I93 in Danish**](plan/languages/da.md#i74i93-in-danish) · 0/20
-- [ ] [**I74–I93 in Norwegian (Bokmål)**](plan/languages/nb.md#i74i93-in-norwegian-bokmål) · 0/20
-- [ ] [**I74–I93 in Italian**](plan/languages/it.md#i74i93-in-italian) · 0/20
-- [ ] [**I74–I93 in Portuguese**](plan/languages/pt.md#i74i93-in-portuguese) · 0/20
-- [ ] [**I74–I93 in Polish**](plan/languages/pl.md#i74i93-in-polish) · 0/20
+- [ ] [**I74–I93 in German**](plan/languages/de.md#i74i93-in-german) · 0/10
+- [ ] [**I74–I93 in Spanish**](plan/languages/es.md#i74i93-in-spanish) · 0/10
+- [ ] [**I74–I93 in French**](plan/languages/fr.md#i74i93-in-french) · 0/10
+- [ ] [**I74–I93 in Dutch**](plan/languages/nl.md#i74i93-in-dutch) · 0/10
+- [ ] [**I74–I93 in Swedish**](plan/languages/sv.md#i74i93-in-swedish) · 0/10
+- [ ] [**I74–I93 in Danish**](plan/languages/da.md#i74i93-in-danish) · 0/10
+- [ ] [**I74–I93 in Norwegian (Bokmål)**](plan/languages/nb.md#i74i93-in-norwegian-bokmål) · 0/10
+- [ ] [**I74–I93 in Italian**](plan/languages/it.md#i74i93-in-italian) · 0/10
+- [ ] [**I74–I93 in Portuguese**](plan/languages/pt.md#i74i93-in-portuguese) · 0/10
+- [ ] [**I74–I93 in Polish**](plan/languages/pl.md#i74i93-in-polish) · 0/10
 
 ### I94–I113 in every language
 
-Industry pages for T101–T120's trades · 19 pages
+Industry pages for T101–T120's trades · 15 pages
 
-- [ ] [**I94–I113 in German**](plan/languages/de.md#i94i113-in-german) · 0/19
-- [ ] [**I94–I113 in Spanish**](plan/languages/es.md#i94i113-in-spanish) · 0/19
-- [ ] [**I94–I113 in French**](plan/languages/fr.md#i94i113-in-french) · 0/19
-- [ ] [**I94–I113 in Dutch**](plan/languages/nl.md#i94i113-in-dutch) · 0/19
-- [ ] [**I94–I113 in Swedish**](plan/languages/sv.md#i94i113-in-swedish) · 0/19
-- [ ] [**I94–I113 in Danish**](plan/languages/da.md#i94i113-in-danish) · 0/19
-- [ ] [**I94–I113 in Norwegian (Bokmål)**](plan/languages/nb.md#i94i113-in-norwegian-bokmål) · 0/19
-- [ ] [**I94–I113 in Italian**](plan/languages/it.md#i94i113-in-italian) · 0/19
-- [ ] [**I94–I113 in Portuguese**](plan/languages/pt.md#i94i113-in-portuguese) · 0/19
-- [ ] [**I94–I113 in Polish**](plan/languages/pl.md#i94i113-in-polish) · 0/19
+- [ ] [**I94–I113 in German**](plan/languages/de.md#i94i113-in-german) · 0/15
+- [ ] [**I94–I113 in Spanish**](plan/languages/es.md#i94i113-in-spanish) · 0/15
+- [ ] [**I94–I113 in French**](plan/languages/fr.md#i94i113-in-french) · 0/15
+- [ ] [**I94–I113 in Dutch**](plan/languages/nl.md#i94i113-in-dutch) · 0/15
+- [ ] [**I94–I113 in Swedish**](plan/languages/sv.md#i94i113-in-swedish) · 0/15
+- [ ] [**I94–I113 in Danish**](plan/languages/da.md#i94i113-in-danish) · 0/15
+- [ ] [**I94–I113 in Norwegian (Bokmål)**](plan/languages/nb.md#i94i113-in-norwegian-bokmål) · 0/15
+- [ ] [**I94–I113 in Italian**](plan/languages/it.md#i94i113-in-italian) · 0/15
+- [ ] [**I94–I113 in Portuguese**](plan/languages/pt.md#i94i113-in-portuguese) · 0/15
+- [ ] [**I94–I113 in Polish**](plan/languages/pl.md#i94i113-in-polish) · 0/15
 
 ### I114–I133 in every language
 
-Industry pages for T121–T140's trades · 20 pages
+Industry pages for T121–T140's trades · 10 pages
 
-- [ ] [**I114–I133 in German**](plan/languages/de.md#i114i133-in-german) · 0/20
-- [ ] [**I114–I133 in Spanish**](plan/languages/es.md#i114i133-in-spanish) · 0/20
-- [ ] [**I114–I133 in French**](plan/languages/fr.md#i114i133-in-french) · 0/20
-- [ ] [**I114–I133 in Dutch**](plan/languages/nl.md#i114i133-in-dutch) · 0/20
-- [ ] [**I114–I133 in Swedish**](plan/languages/sv.md#i114i133-in-swedish) · 0/20
-- [ ] [**I114–I133 in Danish**](plan/languages/da.md#i114i133-in-danish) · 0/20
-- [ ] [**I114–I133 in Norwegian (Bokmål)**](plan/languages/nb.md#i114i133-in-norwegian-bokmål) · 0/20
-- [ ] [**I114–I133 in Italian**](plan/languages/it.md#i114i133-in-italian) · 0/20
-- [ ] [**I114–I133 in Portuguese**](plan/languages/pt.md#i114i133-in-portuguese) · 0/20
-- [ ] [**I114–I133 in Polish**](plan/languages/pl.md#i114i133-in-polish) · 0/20
+- [ ] [**I114–I133 in German**](plan/languages/de.md#i114i133-in-german) · 0/10
+- [ ] [**I114–I133 in Spanish**](plan/languages/es.md#i114i133-in-spanish) · 0/10
+- [ ] [**I114–I133 in French**](plan/languages/fr.md#i114i133-in-french) · 0/10
+- [ ] [**I114–I133 in Dutch**](plan/languages/nl.md#i114i133-in-dutch) · 0/10
+- [ ] [**I114–I133 in Swedish**](plan/languages/sv.md#i114i133-in-swedish) · 0/10
+- [ ] [**I114–I133 in Danish**](plan/languages/da.md#i114i133-in-danish) · 0/10
+- [ ] [**I114–I133 in Norwegian (Bokmål)**](plan/languages/nb.md#i114i133-in-norwegian-bokmål) · 0/10
+- [ ] [**I114–I133 in Italian**](plan/languages/it.md#i114i133-in-italian) · 0/10
+- [ ] [**I114–I133 in Portuguese**](plan/languages/pt.md#i114i133-in-portuguese) · 0/10
+- [ ] [**I114–I133 in Polish**](plan/languages/pl.md#i114i133-in-polish) · 0/10
 
 ### I134–I137 in every language
 
@@ -2093,153 +2128,153 @@ Who invoices: self-employed, freelancers, sellers · 7 pages
 
 ### I153–I162 in every language
 
-Specialist contractors · 8 pages
+Specialist contractors · 4 pages
 
-- [ ] [**I153–I162 in German**](plan/languages/de.md#i153i162-in-german) · 0/8
-- [ ] [**I153–I162 in Spanish**](plan/languages/es.md#i153i162-in-spanish) · 0/8
-- [ ] [**I153–I162 in French**](plan/languages/fr.md#i153i162-in-french) · 0/8
-- [ ] [**I153–I162 in Dutch**](plan/languages/nl.md#i153i162-in-dutch) · 0/8
-- [ ] [**I153–I162 in Swedish**](plan/languages/sv.md#i153i162-in-swedish) · 0/8
-- [ ] [**I153–I162 in Danish**](plan/languages/da.md#i153i162-in-danish) · 0/8
-- [ ] [**I153–I162 in Norwegian (Bokmål)**](plan/languages/nb.md#i153i162-in-norwegian-bokmål) · 0/8
-- [ ] [**I153–I162 in Italian**](plan/languages/it.md#i153i162-in-italian) · 0/8
-- [ ] [**I153–I162 in Portuguese**](plan/languages/pt.md#i153i162-in-portuguese) · 0/8
-- [ ] [**I153–I162 in Polish**](plan/languages/pl.md#i153i162-in-polish) · 0/8
+- [ ] [**I153–I162 in German**](plan/languages/de.md#i153i162-in-german) · 0/4
+- [ ] [**I153–I162 in Spanish**](plan/languages/es.md#i153i162-in-spanish) · 0/4
+- [ ] [**I153–I162 in French**](plan/languages/fr.md#i153i162-in-french) · 0/4
+- [ ] [**I153–I162 in Dutch**](plan/languages/nl.md#i153i162-in-dutch) · 0/4
+- [ ] [**I153–I162 in Swedish**](plan/languages/sv.md#i153i162-in-swedish) · 0/4
+- [ ] [**I153–I162 in Danish**](plan/languages/da.md#i153i162-in-danish) · 0/4
+- [ ] [**I153–I162 in Norwegian (Bokmål)**](plan/languages/nb.md#i153i162-in-norwegian-bokmål) · 0/4
+- [ ] [**I153–I162 in Italian**](plan/languages/it.md#i153i162-in-italian) · 0/4
+- [ ] [**I153–I162 in Portuguese**](plan/languages/pt.md#i153i162-in-portuguese) · 0/4
+- [ ] [**I153–I162 in Polish**](plan/languages/pl.md#i153i162-in-polish) · 0/4
 
 ### I163–I169 in every language
 
-Cleaning, waste and property services · 3 pages
+Cleaning, waste and property services · 2 pages
 
-- [ ] [**I163–I169 in German**](plan/languages/de.md#i163i169-in-german) · 0/3
-- [ ] [**I163–I169 in Spanish**](plan/languages/es.md#i163i169-in-spanish) · 0/3
-- [ ] [**I163–I169 in French**](plan/languages/fr.md#i163i169-in-french) · 0/3
-- [ ] [**I163–I169 in Dutch**](plan/languages/nl.md#i163i169-in-dutch) · 0/3
-- [ ] [**I163–I169 in Swedish**](plan/languages/sv.md#i163i169-in-swedish) · 0/3
-- [ ] [**I163–I169 in Danish**](plan/languages/da.md#i163i169-in-danish) · 0/3
-- [ ] [**I163–I169 in Norwegian (Bokmål)**](plan/languages/nb.md#i163i169-in-norwegian-bokmål) · 0/3
-- [ ] [**I163–I169 in Italian**](plan/languages/it.md#i163i169-in-italian) · 0/3
-- [ ] [**I163–I169 in Portuguese**](plan/languages/pt.md#i163i169-in-portuguese) · 0/3
-- [ ] [**I163–I169 in Polish**](plan/languages/pl.md#i163i169-in-polish) · 0/3
+- [ ] [**I163–I169 in German**](plan/languages/de.md#i163i169-in-german) · 0/2
+- [ ] [**I163–I169 in Spanish**](plan/languages/es.md#i163i169-in-spanish) · 0/2
+- [ ] [**I163–I169 in French**](plan/languages/fr.md#i163i169-in-french) · 0/2
+- [ ] [**I163–I169 in Dutch**](plan/languages/nl.md#i163i169-in-dutch) · 0/2
+- [ ] [**I163–I169 in Swedish**](plan/languages/sv.md#i163i169-in-swedish) · 0/2
+- [ ] [**I163–I169 in Danish**](plan/languages/da.md#i163i169-in-danish) · 0/2
+- [ ] [**I163–I169 in Norwegian (Bokmål)**](plan/languages/nb.md#i163i169-in-norwegian-bokmål) · 0/2
+- [ ] [**I163–I169 in Italian**](plan/languages/it.md#i163i169-in-italian) · 0/2
+- [ ] [**I163–I169 in Portuguese**](plan/languages/pt.md#i163i169-in-portuguese) · 0/2
+- [ ] [**I163–I169 in Polish**](plan/languages/pl.md#i163i169-in-polish) · 0/2
 
 ### I170–I179 in every language
 
-Auto shops and transport · 8 pages
+Auto shops and transport · 3 pages
 
-- [ ] [**I170–I179 in German**](plan/languages/de.md#i170i179-in-german) · 0/8
-- [ ] [**I170–I179 in Spanish**](plan/languages/es.md#i170i179-in-spanish) · 0/8
-- [ ] [**I170–I179 in French**](plan/languages/fr.md#i170i179-in-french) · 0/8
-- [ ] [**I170–I179 in Dutch**](plan/languages/nl.md#i170i179-in-dutch) · 0/8
-- [ ] [**I170–I179 in Swedish**](plan/languages/sv.md#i170i179-in-swedish) · 0/8
-- [ ] [**I170–I179 in Danish**](plan/languages/da.md#i170i179-in-danish) · 0/8
-- [ ] [**I170–I179 in Norwegian (Bokmål)**](plan/languages/nb.md#i170i179-in-norwegian-bokmål) · 0/8
-- [ ] [**I170–I179 in Italian**](plan/languages/it.md#i170i179-in-italian) · 0/8
-- [ ] [**I170–I179 in Portuguese**](plan/languages/pt.md#i170i179-in-portuguese) · 0/8
-- [ ] [**I170–I179 in Polish**](plan/languages/pl.md#i170i179-in-polish) · 0/8
+- [ ] [**I170–I179 in German**](plan/languages/de.md#i170i179-in-german) · 0/3
+- [ ] [**I170–I179 in Spanish**](plan/languages/es.md#i170i179-in-spanish) · 0/3
+- [ ] [**I170–I179 in French**](plan/languages/fr.md#i170i179-in-french) · 0/3
+- [ ] [**I170–I179 in Dutch**](plan/languages/nl.md#i170i179-in-dutch) · 0/3
+- [ ] [**I170–I179 in Swedish**](plan/languages/sv.md#i170i179-in-swedish) · 0/3
+- [ ] [**I170–I179 in Danish**](plan/languages/da.md#i170i179-in-danish) · 0/3
+- [ ] [**I170–I179 in Norwegian (Bokmål)**](plan/languages/nb.md#i170i179-in-norwegian-bokmål) · 0/3
+- [ ] [**I170–I179 in Italian**](plan/languages/it.md#i170i179-in-italian) · 0/3
+- [ ] [**I170–I179 in Portuguese**](plan/languages/pt.md#i170i179-in-portuguese) · 0/3
+- [ ] [**I170–I179 in Polish**](plan/languages/pl.md#i170i179-in-polish) · 0/3
 
 ### I180–I190 in every language
 
-Professional services · 8 pages
+Professional services · 6 pages
 
-- [ ] [**I180–I190 in German**](plan/languages/de.md#i180i190-in-german) · 0/8
-- [ ] [**I180–I190 in Spanish**](plan/languages/es.md#i180i190-in-spanish) · 0/8
-- [ ] [**I180–I190 in French**](plan/languages/fr.md#i180i190-in-french) · 0/8
-- [ ] [**I180–I190 in Dutch**](plan/languages/nl.md#i180i190-in-dutch) · 0/8
-- [ ] [**I180–I190 in Swedish**](plan/languages/sv.md#i180i190-in-swedish) · 0/8
-- [ ] [**I180–I190 in Danish**](plan/languages/da.md#i180i190-in-danish) · 0/8
-- [ ] [**I180–I190 in Norwegian (Bokmål)**](plan/languages/nb.md#i180i190-in-norwegian-bokmål) · 0/8
-- [ ] [**I180–I190 in Italian**](plan/languages/it.md#i180i190-in-italian) · 0/8
-- [ ] [**I180–I190 in Portuguese**](plan/languages/pt.md#i180i190-in-portuguese) · 0/8
-- [ ] [**I180–I190 in Polish**](plan/languages/pl.md#i180i190-in-polish) · 0/8
+- [ ] [**I180–I190 in German**](plan/languages/de.md#i180i190-in-german) · 0/6
+- [ ] [**I180–I190 in Spanish**](plan/languages/es.md#i180i190-in-spanish) · 0/6
+- [ ] [**I180–I190 in French**](plan/languages/fr.md#i180i190-in-french) · 0/6
+- [ ] [**I180–I190 in Dutch**](plan/languages/nl.md#i180i190-in-dutch) · 0/6
+- [ ] [**I180–I190 in Swedish**](plan/languages/sv.md#i180i190-in-swedish) · 0/6
+- [ ] [**I180–I190 in Danish**](plan/languages/da.md#i180i190-in-danish) · 0/6
+- [ ] [**I180–I190 in Norwegian (Bokmål)**](plan/languages/nb.md#i180i190-in-norwegian-bokmål) · 0/6
+- [ ] [**I180–I190 in Italian**](plan/languages/it.md#i180i190-in-italian) · 0/6
+- [ ] [**I180–I190 in Portuguese**](plan/languages/pt.md#i180i190-in-portuguese) · 0/6
+- [ ] [**I180–I190 in Polish**](plan/languages/pl.md#i180i190-in-polish) · 0/6
 
 ### I191–I200 in every language
 
-Events, food and travel · 10 pages
+Events, food and travel · 5 pages
 
-- [ ] [**I191–I200 in German**](plan/languages/de.md#i191i200-in-german) · 0/10
-- [ ] [**I191–I200 in Spanish**](plan/languages/es.md#i191i200-in-spanish) · 0/10
-- [ ] [**I191–I200 in French**](plan/languages/fr.md#i191i200-in-french) · 0/10
-- [ ] [**I191–I200 in Dutch**](plan/languages/nl.md#i191i200-in-dutch) · 0/10
-- [ ] [**I191–I200 in Swedish**](plan/languages/sv.md#i191i200-in-swedish) · 0/10
-- [ ] [**I191–I200 in Danish**](plan/languages/da.md#i191i200-in-danish) · 0/10
-- [ ] [**I191–I200 in Norwegian (Bokmål)**](plan/languages/nb.md#i191i200-in-norwegian-bokmål) · 0/10
-- [ ] [**I191–I200 in Italian**](plan/languages/it.md#i191i200-in-italian) · 0/10
-- [ ] [**I191–I200 in Portuguese**](plan/languages/pt.md#i191i200-in-portuguese) · 0/10
-- [ ] [**I191–I200 in Polish**](plan/languages/pl.md#i191i200-in-polish) · 0/10
+- [ ] [**I191–I200 in German**](plan/languages/de.md#i191i200-in-german) · 0/5
+- [ ] [**I191–I200 in Spanish**](plan/languages/es.md#i191i200-in-spanish) · 0/5
+- [ ] [**I191–I200 in French**](plan/languages/fr.md#i191i200-in-french) · 0/5
+- [ ] [**I191–I200 in Dutch**](plan/languages/nl.md#i191i200-in-dutch) · 0/5
+- [ ] [**I191–I200 in Swedish**](plan/languages/sv.md#i191i200-in-swedish) · 0/5
+- [ ] [**I191–I200 in Danish**](plan/languages/da.md#i191i200-in-danish) · 0/5
+- [ ] [**I191–I200 in Norwegian (Bokmål)**](plan/languages/nb.md#i191i200-in-norwegian-bokmål) · 0/5
+- [ ] [**I191–I200 in Italian**](plan/languages/it.md#i191i200-in-italian) · 0/5
+- [ ] [**I191–I200 in Portuguese**](plan/languages/pt.md#i191i200-in-portuguese) · 0/5
+- [ ] [**I191–I200 in Polish**](plan/languages/pl.md#i191i200-in-polish) · 0/5
 
 ### I201–I209 in every language
 
-Creative and media · 9 pages
+Creative and media · 2 pages
 
-- [ ] [**I201–I209 in German**](plan/languages/de.md#i201i209-in-german) · 0/9
-- [ ] [**I201–I209 in Spanish**](plan/languages/es.md#i201i209-in-spanish) · 0/9
-- [ ] [**I201–I209 in French**](plan/languages/fr.md#i201i209-in-french) · 0/9
-- [ ] [**I201–I209 in Dutch**](plan/languages/nl.md#i201i209-in-dutch) · 0/9
-- [ ] [**I201–I209 in Swedish**](plan/languages/sv.md#i201i209-in-swedish) · 0/9
-- [ ] [**I201–I209 in Danish**](plan/languages/da.md#i201i209-in-danish) · 0/9
-- [ ] [**I201–I209 in Norwegian (Bokmål)**](plan/languages/nb.md#i201i209-in-norwegian-bokmål) · 0/9
-- [ ] [**I201–I209 in Italian**](plan/languages/it.md#i201i209-in-italian) · 0/9
-- [ ] [**I201–I209 in Portuguese**](plan/languages/pt.md#i201i209-in-portuguese) · 0/9
-- [ ] [**I201–I209 in Polish**](plan/languages/pl.md#i201i209-in-polish) · 0/9
+- [ ] [**I201–I209 in German**](plan/languages/de.md#i201i209-in-german) · 0/2
+- [ ] [**I201–I209 in Spanish**](plan/languages/es.md#i201i209-in-spanish) · 0/2
+- [ ] [**I201–I209 in French**](plan/languages/fr.md#i201i209-in-french) · 0/2
+- [ ] [**I201–I209 in Dutch**](plan/languages/nl.md#i201i209-in-dutch) · 0/2
+- [ ] [**I201–I209 in Swedish**](plan/languages/sv.md#i201i209-in-swedish) · 0/2
+- [ ] [**I201–I209 in Danish**](plan/languages/da.md#i201i209-in-danish) · 0/2
+- [ ] [**I201–I209 in Norwegian (Bokmål)**](plan/languages/nb.md#i201i209-in-norwegian-bokmål) · 0/2
+- [ ] [**I201–I209 in Italian**](plan/languages/it.md#i201i209-in-italian) · 0/2
+- [ ] [**I201–I209 in Portuguese**](plan/languages/pt.md#i201i209-in-portuguese) · 0/2
+- [ ] [**I201–I209 in Polish**](plan/languages/pl.md#i201i209-in-polish) · 0/2
 
 ### I210–I220 in every language
 
-Health, wellness and beauty · 11 pages
+Health, wellness and beauty · 2 pages
 
-- [ ] [**I210–I220 in German**](plan/languages/de.md#i210i220-in-german) · 0/11
-- [ ] [**I210–I220 in Spanish**](plan/languages/es.md#i210i220-in-spanish) · 0/11
-- [ ] [**I210–I220 in French**](plan/languages/fr.md#i210i220-in-french) · 0/11
-- [ ] [**I210–I220 in Dutch**](plan/languages/nl.md#i210i220-in-dutch) · 0/11
-- [ ] [**I210–I220 in Swedish**](plan/languages/sv.md#i210i220-in-swedish) · 0/11
-- [ ] [**I210–I220 in Danish**](plan/languages/da.md#i210i220-in-danish) · 0/11
-- [ ] [**I210–I220 in Norwegian (Bokmål)**](plan/languages/nb.md#i210i220-in-norwegian-bokmål) · 0/11
-- [ ] [**I210–I220 in Italian**](plan/languages/it.md#i210i220-in-italian) · 0/11
-- [ ] [**I210–I220 in Portuguese**](plan/languages/pt.md#i210i220-in-portuguese) · 0/11
-- [ ] [**I210–I220 in Polish**](plan/languages/pl.md#i210i220-in-polish) · 0/11
+- [ ] [**I210–I220 in German**](plan/languages/de.md#i210i220-in-german) · 0/2
+- [ ] [**I210–I220 in Spanish**](plan/languages/es.md#i210i220-in-spanish) · 0/2
+- [ ] [**I210–I220 in French**](plan/languages/fr.md#i210i220-in-french) · 0/2
+- [ ] [**I210–I220 in Dutch**](plan/languages/nl.md#i210i220-in-dutch) · 0/2
+- [ ] [**I210–I220 in Swedish**](plan/languages/sv.md#i210i220-in-swedish) · 0/2
+- [ ] [**I210–I220 in Danish**](plan/languages/da.md#i210i220-in-danish) · 0/2
+- [ ] [**I210–I220 in Norwegian (Bokmål)**](plan/languages/nb.md#i210i220-in-norwegian-bokmål) · 0/2
+- [ ] [**I210–I220 in Italian**](plan/languages/it.md#i210i220-in-italian) · 0/2
+- [ ] [**I210–I220 in Portuguese**](plan/languages/pt.md#i210i220-in-portuguese) · 0/2
+- [ ] [**I210–I220 in Polish**](plan/languages/pl.md#i210i220-in-polish) · 0/2
 
 ### I221–I230 in every language
 
-Education and childcare · 9 pages
+Education and childcare · 3 pages
 
-- [ ] [**I221–I230 in German**](plan/languages/de.md#i221i230-in-german) · 0/9
-- [ ] [**I221–I230 in Spanish**](plan/languages/es.md#i221i230-in-spanish) · 0/9
-- [ ] [**I221–I230 in French**](plan/languages/fr.md#i221i230-in-french) · 0/9
-- [ ] [**I221–I230 in Dutch**](plan/languages/nl.md#i221i230-in-dutch) · 0/9
-- [ ] [**I221–I230 in Swedish**](plan/languages/sv.md#i221i230-in-swedish) · 0/9
-- [ ] [**I221–I230 in Danish**](plan/languages/da.md#i221i230-in-danish) · 0/9
-- [ ] [**I221–I230 in Norwegian (Bokmål)**](plan/languages/nb.md#i221i230-in-norwegian-bokmål) · 0/9
-- [ ] [**I221–I230 in Italian**](plan/languages/it.md#i221i230-in-italian) · 0/9
-- [ ] [**I221–I230 in Portuguese**](plan/languages/pt.md#i221i230-in-portuguese) · 0/9
-- [ ] [**I221–I230 in Polish**](plan/languages/pl.md#i221i230-in-polish) · 0/9
+- [ ] [**I221–I230 in German**](plan/languages/de.md#i221i230-in-german) · 0/3
+- [ ] [**I221–I230 in Spanish**](plan/languages/es.md#i221i230-in-spanish) · 0/3
+- [ ] [**I221–I230 in French**](plan/languages/fr.md#i221i230-in-french) · 0/3
+- [ ] [**I221–I230 in Dutch**](plan/languages/nl.md#i221i230-in-dutch) · 0/3
+- [ ] [**I221–I230 in Swedish**](plan/languages/sv.md#i221i230-in-swedish) · 0/3
+- [ ] [**I221–I230 in Danish**](plan/languages/da.md#i221i230-in-danish) · 0/3
+- [ ] [**I221–I230 in Norwegian (Bokmål)**](plan/languages/nb.md#i221i230-in-norwegian-bokmål) · 0/3
+- [ ] [**I221–I230 in Italian**](plan/languages/it.md#i221i230-in-italian) · 0/3
+- [ ] [**I221–I230 in Portuguese**](plan/languages/pt.md#i221i230-in-portuguese) · 0/3
+- [ ] [**I221–I230 in Polish**](plan/languages/pl.md#i221i230-in-polish) · 0/3
 
 ### I231–I239 in every language
 
-Animals, farms and outdoors · 9 pages
+Animals, farms and outdoors · 1 pages
 
-- [ ] [**I231–I239 in German**](plan/languages/de.md#i231i239-in-german) · 0/9
-- [ ] [**I231–I239 in Spanish**](plan/languages/es.md#i231i239-in-spanish) · 0/9
-- [ ] [**I231–I239 in French**](plan/languages/fr.md#i231i239-in-french) · 0/9
-- [ ] [**I231–I239 in Dutch**](plan/languages/nl.md#i231i239-in-dutch) · 0/9
-- [ ] [**I231–I239 in Swedish**](plan/languages/sv.md#i231i239-in-swedish) · 0/9
-- [ ] [**I231–I239 in Danish**](plan/languages/da.md#i231i239-in-danish) · 0/9
-- [ ] [**I231–I239 in Norwegian (Bokmål)**](plan/languages/nb.md#i231i239-in-norwegian-bokmål) · 0/9
-- [ ] [**I231–I239 in Italian**](plan/languages/it.md#i231i239-in-italian) · 0/9
-- [ ] [**I231–I239 in Portuguese**](plan/languages/pt.md#i231i239-in-portuguese) · 0/9
-- [ ] [**I231–I239 in Polish**](plan/languages/pl.md#i231i239-in-polish) · 0/9
+- [ ] [**I231–I239 in German**](plan/languages/de.md#i231i239-in-german) · 0/1
+- [ ] [**I231–I239 in Spanish**](plan/languages/es.md#i231i239-in-spanish) · 0/1
+- [ ] [**I231–I239 in French**](plan/languages/fr.md#i231i239-in-french) · 0/1
+- [ ] [**I231–I239 in Dutch**](plan/languages/nl.md#i231i239-in-dutch) · 0/1
+- [ ] [**I231–I239 in Swedish**](plan/languages/sv.md#i231i239-in-swedish) · 0/1
+- [ ] [**I231–I239 in Danish**](plan/languages/da.md#i231i239-in-danish) · 0/1
+- [ ] [**I231–I239 in Norwegian (Bokmål)**](plan/languages/nb.md#i231i239-in-norwegian-bokmål) · 0/1
+- [ ] [**I231–I239 in Italian**](plan/languages/it.md#i231i239-in-italian) · 0/1
+- [ ] [**I231–I239 in Portuguese**](plan/languages/pt.md#i231i239-in-portuguese) · 0/1
+- [ ] [**I231–I239 in Polish**](plan/languages/pl.md#i231i239-in-polish) · 0/1
 
 ### B1–B20 in every language
 
-Billing types I · 20 pages
+Billing types I · 17 pages
 
-- [ ] [**B1–B20 in German**](plan/languages/de.md#b1b20-in-german) · 0/20
-- [ ] [**B1–B20 in Spanish**](plan/languages/es.md#b1b20-in-spanish) · 0/20
-- [ ] [**B1–B20 in French**](plan/languages/fr.md#b1b20-in-french) · 0/20
-- [ ] [**B1–B20 in Dutch**](plan/languages/nl.md#b1b20-in-dutch) · 0/20
-- [ ] [**B1–B20 in Swedish**](plan/languages/sv.md#b1b20-in-swedish) · 0/20
-- [ ] [**B1–B20 in Danish**](plan/languages/da.md#b1b20-in-danish) · 0/20
-- [ ] [**B1–B20 in Norwegian (Bokmål)**](plan/languages/nb.md#b1b20-in-norwegian-bokmål) · 0/20
-- [ ] [**B1–B20 in Italian**](plan/languages/it.md#b1b20-in-italian) · 0/20
-- [ ] [**B1–B20 in Portuguese**](plan/languages/pt.md#b1b20-in-portuguese) · 0/20
-- [ ] [**B1–B20 in Polish**](plan/languages/pl.md#b1b20-in-polish) · 0/20
+- [ ] [**B1–B20 in German**](plan/languages/de.md#b1b20-in-german) · 0/17
+- [ ] [**B1–B20 in Spanish**](plan/languages/es.md#b1b20-in-spanish) · 0/17
+- [ ] [**B1–B20 in French**](plan/languages/fr.md#b1b20-in-french) · 0/17
+- [ ] [**B1–B20 in Dutch**](plan/languages/nl.md#b1b20-in-dutch) · 0/17
+- [ ] [**B1–B20 in Swedish**](plan/languages/sv.md#b1b20-in-swedish) · 0/17
+- [ ] [**B1–B20 in Danish**](plan/languages/da.md#b1b20-in-danish) · 0/17
+- [ ] [**B1–B20 in Norwegian (Bokmål)**](plan/languages/nb.md#b1b20-in-norwegian-bokmål) · 0/17
+- [ ] [**B1–B20 in Italian**](plan/languages/it.md#b1b20-in-italian) · 0/17
+- [ ] [**B1–B20 in Portuguese**](plan/languages/pt.md#b1b20-in-portuguese) · 0/17
+- [ ] [**B1–B20 in Polish**](plan/languages/pl.md#b1b20-in-polish) · 0/17
 
 ### B21–B40 in every language
 
@@ -2255,201 +2290,6 @@ Billing types II · 20 pages
 - [ ] [**B21–B40 in Italian**](plan/languages/it.md#b21b40-in-italian) · 0/20
 - [ ] [**B21–B40 in Portuguese**](plan/languages/pt.md#b21b40-in-portuguese) · 0/20
 - [ ] [**B21–B40 in Polish**](plan/languages/pl.md#b21b40-in-polish) · 0/20
-
-### B41–B60 in every language
-
-Billing types III · 19 pages
-
-- [ ] [**B41–B60 in German**](plan/languages/de.md#b41b60-in-german) · 0/19
-- [ ] [**B41–B60 in Spanish**](plan/languages/es.md#b41b60-in-spanish) · 0/19
-- [ ] [**B41–B60 in French**](plan/languages/fr.md#b41b60-in-french) · 0/19
-- [ ] [**B41–B60 in Dutch**](plan/languages/nl.md#b41b60-in-dutch) · 0/19
-- [ ] [**B41–B60 in Swedish**](plan/languages/sv.md#b41b60-in-swedish) · 0/19
-- [ ] [**B41–B60 in Danish**](plan/languages/da.md#b41b60-in-danish) · 0/19
-- [ ] [**B41–B60 in Norwegian (Bokmål)**](plan/languages/nb.md#b41b60-in-norwegian-bokmål) · 0/19
-- [ ] [**B41–B60 in Italian**](plan/languages/it.md#b41b60-in-italian) · 0/19
-- [ ] [**B41–B60 in Portuguese**](plan/languages/pt.md#b41b60-in-portuguese) · 0/19
-- [ ] [**B41–B60 in Polish**](plan/languages/pl.md#b41b60-in-polish) · 0/19
-
-### B61–B71 in every language
-
-Deposits: events and weddings · 11 pages
-
-- [ ] [**B61–B71 in German**](plan/languages/de.md#b61b71-in-german) · 0/11
-- [ ] [**B61–B71 in Spanish**](plan/languages/es.md#b61b71-in-spanish) · 0/11
-- [ ] [**B61–B71 in French**](plan/languages/fr.md#b61b71-in-french) · 0/11
-- [ ] [**B61–B71 in Dutch**](plan/languages/nl.md#b61b71-in-dutch) · 0/11
-- [ ] [**B61–B71 in Swedish**](plan/languages/sv.md#b61b71-in-swedish) · 0/11
-- [ ] [**B61–B71 in Danish**](plan/languages/da.md#b61b71-in-danish) · 0/11
-- [ ] [**B61–B71 in Norwegian (Bokmål)**](plan/languages/nb.md#b61b71-in-norwegian-bokmål) · 0/11
-- [ ] [**B61–B71 in Italian**](plan/languages/it.md#b61b71-in-italian) · 0/11
-- [ ] [**B61–B71 in Portuguese**](plan/languages/pt.md#b61b71-in-portuguese) · 0/11
-- [ ] [**B61–B71 in Polish**](plan/languages/pl.md#b61b71-in-polish) · 0/11
-
-### B72–B84 in every language
-
-Deposits: custom and made-to-order work · 13 pages
-
-- [ ] [**B72–B84 in German**](plan/languages/de.md#b72b84-in-german) · 0/13
-- [ ] [**B72–B84 in Spanish**](plan/languages/es.md#b72b84-in-spanish) · 0/13
-- [ ] [**B72–B84 in French**](plan/languages/fr.md#b72b84-in-french) · 0/13
-- [ ] [**B72–B84 in Dutch**](plan/languages/nl.md#b72b84-in-dutch) · 0/13
-- [ ] [**B72–B84 in Swedish**](plan/languages/sv.md#b72b84-in-swedish) · 0/13
-- [ ] [**B72–B84 in Danish**](plan/languages/da.md#b72b84-in-danish) · 0/13
-- [ ] [**B72–B84 in Norwegian (Bokmål)**](plan/languages/nb.md#b72b84-in-norwegian-bokmål) · 0/13
-- [ ] [**B72–B84 in Italian**](plan/languages/it.md#b72b84-in-italian) · 0/13
-- [ ] [**B72–B84 in Portuguese**](plan/languages/pt.md#b72b84-in-portuguese) · 0/13
-- [ ] [**B72–B84 in Polish**](plan/languages/pl.md#b72b84-in-polish) · 0/13
-
-### B85–B97 in every language
-
-Deposits: contractors and home projects · 13 pages
-
-- [ ] [**B85–B97 in German**](plan/languages/de.md#b85b97-in-german) · 0/13
-- [ ] [**B85–B97 in Spanish**](plan/languages/es.md#b85b97-in-spanish) · 0/13
-- [ ] [**B85–B97 in French**](plan/languages/fr.md#b85b97-in-french) · 0/13
-- [ ] [**B85–B97 in Dutch**](plan/languages/nl.md#b85b97-in-dutch) · 0/13
-- [ ] [**B85–B97 in Swedish**](plan/languages/sv.md#b85b97-in-swedish) · 0/13
-- [ ] [**B85–B97 in Danish**](plan/languages/da.md#b85b97-in-danish) · 0/13
-- [ ] [**B85–B97 in Norwegian (Bokmål)**](plan/languages/nb.md#b85b97-in-norwegian-bokmål) · 0/13
-- [ ] [**B85–B97 in Italian**](plan/languages/it.md#b85b97-in-italian) · 0/13
-- [ ] [**B85–B97 in Portuguese**](plan/languages/pt.md#b85b97-in-portuguese) · 0/13
-- [ ] [**B85–B97 in Polish**](plan/languages/pl.md#b85b97-in-polish) · 0/13
-
-### B98–B106 in every language
-
-Progress invoices: construction trades · 9 pages
-
-- [ ] [**B98–B106 in German**](plan/languages/de.md#b98b106-in-german) · 0/9
-- [ ] [**B98–B106 in Spanish**](plan/languages/es.md#b98b106-in-spanish) · 0/9
-- [ ] [**B98–B106 in French**](plan/languages/fr.md#b98b106-in-french) · 0/9
-- [ ] [**B98–B106 in Dutch**](plan/languages/nl.md#b98b106-in-dutch) · 0/9
-- [ ] [**B98–B106 in Swedish**](plan/languages/sv.md#b98b106-in-swedish) · 0/9
-- [ ] [**B98–B106 in Danish**](plan/languages/da.md#b98b106-in-danish) · 0/9
-- [ ] [**B98–B106 in Norwegian (Bokmål)**](plan/languages/nb.md#b98b106-in-norwegian-bokmål) · 0/9
-- [ ] [**B98–B106 in Italian**](plan/languages/it.md#b98b106-in-italian) · 0/9
-- [ ] [**B98–B106 in Portuguese**](plan/languages/pt.md#b98b106-in-portuguese) · 0/9
-- [ ] [**B98–B106 in Polish**](plan/languages/pl.md#b98b106-in-polish) · 0/9
-
-### B107–B119 in every language
-
-Monthly and seasonal service invoices · 13 pages
-
-- [ ] [**B107–B119 in German**](plan/languages/de.md#b107b119-in-german) · 0/13
-- [ ] [**B107–B119 in Spanish**](plan/languages/es.md#b107b119-in-spanish) · 0/13
-- [ ] [**B107–B119 in French**](plan/languages/fr.md#b107b119-in-french) · 0/13
-- [ ] [**B107–B119 in Dutch**](plan/languages/nl.md#b107b119-in-dutch) · 0/13
-- [ ] [**B107–B119 in Swedish**](plan/languages/sv.md#b107b119-in-swedish) · 0/13
-- [ ] [**B107–B119 in Danish**](plan/languages/da.md#b107b119-in-danish) · 0/13
-- [ ] [**B107–B119 in Norwegian (Bokmål)**](plan/languages/nb.md#b107b119-in-norwegian-bokmål) · 0/13
-- [ ] [**B107–B119 in Italian**](plan/languages/it.md#b107b119-in-italian) · 0/13
-- [ ] [**B107–B119 in Portuguese**](plan/languages/pt.md#b107b119-in-portuguese) · 0/13
-- [ ] [**B107–B119 in Polish**](plan/languages/pl.md#b107b119-in-polish) · 0/13
-
-### B120–B129 in every language
-
-Retainers for professionals · 10 pages
-
-- [ ] [**B120–B129 in German**](plan/languages/de.md#b120b129-in-german) · 0/10
-- [ ] [**B120–B129 in Spanish**](plan/languages/es.md#b120b129-in-spanish) · 0/10
-- [ ] [**B120–B129 in French**](plan/languages/fr.md#b120b129-in-french) · 0/10
-- [ ] [**B120–B129 in Dutch**](plan/languages/nl.md#b120b129-in-dutch) · 0/10
-- [ ] [**B120–B129 in Swedish**](plan/languages/sv.md#b120b129-in-swedish) · 0/10
-- [ ] [**B120–B129 in Danish**](plan/languages/da.md#b120b129-in-danish) · 0/10
-- [ ] [**B120–B129 in Norwegian (Bokmål)**](plan/languages/nb.md#b120b129-in-norwegian-bokmål) · 0/10
-- [ ] [**B120–B129 in Italian**](plan/languages/it.md#b120b129-in-italian) · 0/10
-- [ ] [**B120–B129 in Portuguese**](plan/languages/pt.md#b120b129-in-portuguese) · 0/10
-- [ ] [**B120–B129 in Polish**](plan/languages/pl.md#b120b129-in-polish) · 0/10
-
-### B130–B136 in every language
-
-Hourly billing for professionals and care · 7 pages
-
-- [ ] [**B130–B136 in German**](plan/languages/de.md#b130b136-in-german) · 0/7
-- [ ] [**B130–B136 in Spanish**](plan/languages/es.md#b130b136-in-spanish) · 0/7
-- [ ] [**B130–B136 in French**](plan/languages/fr.md#b130b136-in-french) · 0/7
-- [ ] [**B130–B136 in Dutch**](plan/languages/nl.md#b130b136-in-dutch) · 0/7
-- [ ] [**B130–B136 in Swedish**](plan/languages/sv.md#b130b136-in-swedish) · 0/7
-- [ ] [**B130–B136 in Danish**](plan/languages/da.md#b130b136-in-danish) · 0/7
-- [ ] [**B130–B136 in Norwegian (Bokmål)**](plan/languages/nb.md#b130b136-in-norwegian-bokmål) · 0/7
-- [ ] [**B130–B136 in Italian**](plan/languages/it.md#b130b136-in-italian) · 0/7
-- [ ] [**B130–B136 in Portuguese**](plan/languages/pt.md#b130b136-in-portuguese) · 0/7
-- [ ] [**B130–B136 in Polish**](plan/languages/pl.md#b130b136-in-polish) · 0/7
-
-### B137–B146 in every language
-
-Packages: lessons, wellness and coaching · 10 pages
-
-- [ ] [**B137–B146 in German**](plan/languages/de.md#b137b146-in-german) · 0/10
-- [ ] [**B137–B146 in Spanish**](plan/languages/es.md#b137b146-in-spanish) · 0/10
-- [ ] [**B137–B146 in French**](plan/languages/fr.md#b137b146-in-french) · 0/10
-- [ ] [**B137–B146 in Dutch**](plan/languages/nl.md#b137b146-in-dutch) · 0/10
-- [ ] [**B137–B146 in Swedish**](plan/languages/sv.md#b137b146-in-swedish) · 0/10
-- [ ] [**B137–B146 in Danish**](plan/languages/da.md#b137b146-in-danish) · 0/10
-- [ ] [**B137–B146 in Norwegian (Bokmål)**](plan/languages/nb.md#b137b146-in-norwegian-bokmål) · 0/10
-- [ ] [**B137–B146 in Italian**](plan/languages/it.md#b137b146-in-italian) · 0/10
-- [ ] [**B137–B146 in Portuguese**](plan/languages/pt.md#b137b146-in-portuguese) · 0/10
-- [ ] [**B137–B146 in Polish**](plan/languages/pl.md#b137b146-in-polish) · 0/10
-
-### B147–B157 in every language
-
-Service calls, emergencies and insurance jobs · 11 pages
-
-- [ ] [**B147–B157 in German**](plan/languages/de.md#b147b157-in-german) · 0/11
-- [ ] [**B147–B157 in Spanish**](plan/languages/es.md#b147b157-in-spanish) · 0/11
-- [ ] [**B147–B157 in French**](plan/languages/fr.md#b147b157-in-french) · 0/11
-- [ ] [**B147–B157 in Dutch**](plan/languages/nl.md#b147b157-in-dutch) · 0/11
-- [ ] [**B147–B157 in Swedish**](plan/languages/sv.md#b147b157-in-swedish) · 0/11
-- [ ] [**B147–B157 in Danish**](plan/languages/da.md#b147b157-in-danish) · 0/11
-- [ ] [**B147–B157 in Norwegian (Bokmål)**](plan/languages/nb.md#b147b157-in-norwegian-bokmål) · 0/11
-- [ ] [**B147–B157 in Italian**](plan/languages/it.md#b147b157-in-italian) · 0/11
-- [ ] [**B147–B157 in Portuguese**](plan/languages/pt.md#b147b157-in-portuguese) · 0/11
-- [ ] [**B147–B157 in Polish**](plan/languages/pl.md#b147b157-in-polish) · 0/11
-
-### B158–B166 in every language
-
-Milestones: creative, tech and engineering projects · 9 pages
-
-- [ ] [**B158–B166 in German**](plan/languages/de.md#b158b166-in-german) · 0/9
-- [ ] [**B158–B166 in Spanish**](plan/languages/es.md#b158b166-in-spanish) · 0/9
-- [ ] [**B158–B166 in French**](plan/languages/fr.md#b158b166-in-french) · 0/9
-- [ ] [**B158–B166 in Dutch**](plan/languages/nl.md#b158b166-in-dutch) · 0/9
-- [ ] [**B158–B166 in Swedish**](plan/languages/sv.md#b158b166-in-swedish) · 0/9
-- [ ] [**B158–B166 in Danish**](plan/languages/da.md#b158b166-in-danish) · 0/9
-- [ ] [**B158–B166 in Norwegian (Bokmål)**](plan/languages/nb.md#b158b166-in-norwegian-bokmål) · 0/9
-- [ ] [**B158–B166 in Italian**](plan/languages/it.md#b158b166-in-italian) · 0/9
-- [ ] [**B158–B166 in Portuguese**](plan/languages/pt.md#b158b166-in-portuguese) · 0/9
-- [ ] [**B158–B166 in Polish**](plan/languages/pl.md#b158b166-in-polish) · 0/9
-
-### B167–B173 in every language
-
-Final invoices: events and custom work · 7 pages
-
-- [ ] [**B167–B173 in German**](plan/languages/de.md#b167b173-in-german) · 0/7
-- [ ] [**B167–B173 in Spanish**](plan/languages/es.md#b167b173-in-spanish) · 0/7
-- [ ] [**B167–B173 in French**](plan/languages/fr.md#b167b173-in-french) · 0/7
-- [ ] [**B167–B173 in Dutch**](plan/languages/nl.md#b167b173-in-dutch) · 0/7
-- [ ] [**B167–B173 in Swedish**](plan/languages/sv.md#b167b173-in-swedish) · 0/7
-- [ ] [**B167–B173 in Danish**](plan/languages/da.md#b167b173-in-danish) · 0/7
-- [ ] [**B167–B173 in Norwegian (Bokmål)**](plan/languages/nb.md#b167b173-in-norwegian-bokmål) · 0/7
-- [ ] [**B167–B173 in Italian**](plan/languages/it.md#b167b173-in-italian) · 0/7
-- [ ] [**B167–B173 in Portuguese**](plan/languages/pt.md#b167b173-in-portuguese) · 0/7
-- [ ] [**B167–B173 in Polish**](plan/languages/pl.md#b167b173-in-polish) · 0/7
-
-### B174–B178 in every language
-
-Per-unit billing: per word, mile and minute · 5 pages
-
-- [ ] [**B174–B178 in German**](plan/languages/de.md#b174b178-in-german) · 0/5
-- [ ] [**B174–B178 in Spanish**](plan/languages/es.md#b174b178-in-spanish) · 0/5
-- [ ] [**B174–B178 in French**](plan/languages/fr.md#b174b178-in-french) · 0/5
-- [ ] [**B174–B178 in Dutch**](plan/languages/nl.md#b174b178-in-dutch) · 0/5
-- [ ] [**B174–B178 in Swedish**](plan/languages/sv.md#b174b178-in-swedish) · 0/5
-- [ ] [**B174–B178 in Danish**](plan/languages/da.md#b174b178-in-danish) · 0/5
-- [ ] [**B174–B178 in Norwegian (Bokmål)**](plan/languages/nb.md#b174b178-in-norwegian-bokmål) · 0/5
-- [ ] [**B174–B178 in Italian**](plan/languages/it.md#b174b178-in-italian) · 0/5
-- [ ] [**B174–B178 in Portuguese**](plan/languages/pt.md#b174b178-in-portuguese) · 0/5
-- [ ] [**B174–B178 in Polish**](plan/languages/pl.md#b174b178-in-polish) · 0/5
 
 ### D1–D20 in every language
 
@@ -2513,33 +2353,33 @@ Free tools I · 9 pages
 
 ### TL16–TL25 in every language
 
-Free tools II · 8 pages
+Free tools II · 5 pages
 
-- [ ] [**TL16–TL25 in German**](plan/languages/de.md#tl16tl25-in-german) · 0/8
-- [ ] [**TL16–TL25 in Spanish**](plan/languages/es.md#tl16tl25-in-spanish) · 0/8
-- [ ] [**TL16–TL25 in French**](plan/languages/fr.md#tl16tl25-in-french) · 0/8
-- [ ] [**TL16–TL25 in Dutch**](plan/languages/nl.md#tl16tl25-in-dutch) · 0/8
-- [ ] [**TL16–TL25 in Swedish**](plan/languages/sv.md#tl16tl25-in-swedish) · 0/8
-- [ ] [**TL16–TL25 in Danish**](plan/languages/da.md#tl16tl25-in-danish) · 0/8
-- [ ] [**TL16–TL25 in Norwegian (Bokmål)**](plan/languages/nb.md#tl16tl25-in-norwegian-bokmål) · 0/8
-- [ ] [**TL16–TL25 in Italian**](plan/languages/it.md#tl16tl25-in-italian) · 0/8
-- [ ] [**TL16–TL25 in Portuguese**](plan/languages/pt.md#tl16tl25-in-portuguese) · 0/8
-- [ ] [**TL16–TL25 in Polish**](plan/languages/pl.md#tl16tl25-in-polish) · 0/8
+- [ ] [**TL16–TL25 in German**](plan/languages/de.md#tl16tl25-in-german) · 0/5
+- [ ] [**TL16–TL25 in Spanish**](plan/languages/es.md#tl16tl25-in-spanish) · 0/5
+- [ ] [**TL16–TL25 in French**](plan/languages/fr.md#tl16tl25-in-french) · 0/5
+- [ ] [**TL16–TL25 in Dutch**](plan/languages/nl.md#tl16tl25-in-dutch) · 0/5
+- [ ] [**TL16–TL25 in Swedish**](plan/languages/sv.md#tl16tl25-in-swedish) · 0/5
+- [ ] [**TL16–TL25 in Danish**](plan/languages/da.md#tl16tl25-in-danish) · 0/5
+- [ ] [**TL16–TL25 in Norwegian (Bokmål)**](plan/languages/nb.md#tl16tl25-in-norwegian-bokmål) · 0/5
+- [ ] [**TL16–TL25 in Italian**](plan/languages/it.md#tl16tl25-in-italian) · 0/5
+- [ ] [**TL16–TL25 in Portuguese**](plan/languages/pt.md#tl16tl25-in-portuguese) · 0/5
+- [ ] [**TL16–TL25 in Polish**](plan/languages/pl.md#tl16tl25-in-polish) · 0/5
 
 ### TL26–TL45 in every language
 
-Pricing calculators for trades · 20 pages
+Pricing calculators for trades · 14 pages
 
-- [ ] [**TL26–TL45 in German**](plan/languages/de.md#tl26tl45-in-german) · 0/20
-- [ ] [**TL26–TL45 in Spanish**](plan/languages/es.md#tl26tl45-in-spanish) · 0/20
-- [ ] [**TL26–TL45 in French**](plan/languages/fr.md#tl26tl45-in-french) · 0/20
-- [ ] [**TL26–TL45 in Dutch**](plan/languages/nl.md#tl26tl45-in-dutch) · 0/20
-- [ ] [**TL26–TL45 in Swedish**](plan/languages/sv.md#tl26tl45-in-swedish) · 0/20
-- [ ] [**TL26–TL45 in Danish**](plan/languages/da.md#tl26tl45-in-danish) · 0/20
-- [ ] [**TL26–TL45 in Norwegian (Bokmål)**](plan/languages/nb.md#tl26tl45-in-norwegian-bokmål) · 0/20
-- [ ] [**TL26–TL45 in Italian**](plan/languages/it.md#tl26tl45-in-italian) · 0/20
-- [ ] [**TL26–TL45 in Portuguese**](plan/languages/pt.md#tl26tl45-in-portuguese) · 0/20
-- [ ] [**TL26–TL45 in Polish**](plan/languages/pl.md#tl26tl45-in-polish) · 0/20
+- [ ] [**TL26–TL45 in German**](plan/languages/de.md#tl26tl45-in-german) · 0/14
+- [ ] [**TL26–TL45 in Spanish**](plan/languages/es.md#tl26tl45-in-spanish) · 0/14
+- [ ] [**TL26–TL45 in French**](plan/languages/fr.md#tl26tl45-in-french) · 0/14
+- [ ] [**TL26–TL45 in Dutch**](plan/languages/nl.md#tl26tl45-in-dutch) · 0/14
+- [ ] [**TL26–TL45 in Swedish**](plan/languages/sv.md#tl26tl45-in-swedish) · 0/14
+- [ ] [**TL26–TL45 in Danish**](plan/languages/da.md#tl26tl45-in-danish) · 0/14
+- [ ] [**TL26–TL45 in Norwegian (Bokmål)**](plan/languages/nb.md#tl26tl45-in-norwegian-bokmål) · 0/14
+- [ ] [**TL26–TL45 in Italian**](plan/languages/it.md#tl26tl45-in-italian) · 0/14
+- [ ] [**TL26–TL45 in Portuguese**](plan/languages/pt.md#tl26tl45-in-portuguese) · 0/14
+- [ ] [**TL26–TL45 in Polish**](plan/languages/pl.md#tl26tl45-in-polish) · 0/14
 
 ### TL55–TL62 in every language
 
@@ -2573,18 +2413,18 @@ Payment fees, terms and payment details · 13 pages
 
 ### TL76–TL90 in every language
 
-Job costing and materials for contractors · 13 pages
+Job costing and materials for contractors · 4 pages
 
-- [ ] [**TL76–TL90 in German**](plan/languages/de.md#tl76tl90-in-german) · 0/13
-- [ ] [**TL76–TL90 in Spanish**](plan/languages/es.md#tl76tl90-in-spanish) · 0/13
-- [ ] [**TL76–TL90 in French**](plan/languages/fr.md#tl76tl90-in-french) · 0/13
-- [ ] [**TL76–TL90 in Dutch**](plan/languages/nl.md#tl76tl90-in-dutch) · 0/13
-- [ ] [**TL76–TL90 in Swedish**](plan/languages/sv.md#tl76tl90-in-swedish) · 0/13
-- [ ] [**TL76–TL90 in Danish**](plan/languages/da.md#tl76tl90-in-danish) · 0/13
-- [ ] [**TL76–TL90 in Norwegian (Bokmål)**](plan/languages/nb.md#tl76tl90-in-norwegian-bokmål) · 0/13
-- [ ] [**TL76–TL90 in Italian**](plan/languages/it.md#tl76tl90-in-italian) · 0/13
-- [ ] [**TL76–TL90 in Portuguese**](plan/languages/pt.md#tl76tl90-in-portuguese) · 0/13
-- [ ] [**TL76–TL90 in Polish**](plan/languages/pl.md#tl76tl90-in-polish) · 0/13
+- [ ] [**TL76–TL90 in German**](plan/languages/de.md#tl76tl90-in-german) · 0/4
+- [ ] [**TL76–TL90 in Spanish**](plan/languages/es.md#tl76tl90-in-spanish) · 0/4
+- [ ] [**TL76–TL90 in French**](plan/languages/fr.md#tl76tl90-in-french) · 0/4
+- [ ] [**TL76–TL90 in Dutch**](plan/languages/nl.md#tl76tl90-in-dutch) · 0/4
+- [ ] [**TL76–TL90 in Swedish**](plan/languages/sv.md#tl76tl90-in-swedish) · 0/4
+- [ ] [**TL76–TL90 in Danish**](plan/languages/da.md#tl76tl90-in-danish) · 0/4
+- [ ] [**TL76–TL90 in Norwegian (Bokmål)**](plan/languages/nb.md#tl76tl90-in-norwegian-bokmål) · 0/4
+- [ ] [**TL76–TL90 in Italian**](plan/languages/it.md#tl76tl90-in-italian) · 0/4
+- [ ] [**TL76–TL90 in Portuguese**](plan/languages/pt.md#tl76tl90-in-portuguese) · 0/4
+- [ ] [**TL76–TL90 in Polish**](plan/languages/pl.md#tl76tl90-in-polish) · 0/4
 
 ### TL91–TL106 in every language
 
@@ -2661,6 +2501,21 @@ Document generators II (purchase order, delivery note, statement, debit note, wo
 - [ ] [**G6–G10 in Portuguese**](plan/languages/pt.md#g6g10-in-portuguese) · 0/5
 - [ ] [**G6–G10 in Polish**](plan/languages/pl.md#g6g10-in-polish) · 0/5
 
+### GU1–GU10 in every language
+
+Guides I: writing, sending and getting paid for an invoice · 9 pages
+
+- [ ] [**GU1–GU10 in German**](plan/languages/de.md#gu1gu10-in-german) · 0/9
+- [ ] [**GU1–GU10 in Spanish**](plan/languages/es.md#gu1gu10-in-spanish) · 0/9
+- [ ] [**GU1–GU10 in French**](plan/languages/fr.md#gu1gu10-in-french) · 0/9
+- [ ] [**GU1–GU10 in Dutch**](plan/languages/nl.md#gu1gu10-in-dutch) · 0/9
+- [ ] [**GU1–GU10 in Swedish**](plan/languages/sv.md#gu1gu10-in-swedish) · 0/9
+- [ ] [**GU1–GU10 in Danish**](plan/languages/da.md#gu1gu10-in-danish) · 0/9
+- [ ] [**GU1–GU10 in Norwegian (Bokmål)**](plan/languages/nb.md#gu1gu10-in-norwegian-bokmål) · 0/9
+- [ ] [**GU1–GU10 in Italian**](plan/languages/it.md#gu1gu10-in-italian) · 0/9
+- [ ] [**GU1–GU10 in Portuguese**](plan/languages/pt.md#gu1gu10-in-portuguese) · 0/9
+- [ ] [**GU1–GU10 in Polish**](plan/languages/pl.md#gu1gu10-in-polish) · 0/9
+
 ### CT1–CT7 in every language
 
 Country pages I (English-speaking countries + EU reverse charge) · 1 pages
@@ -2721,9 +2576,23 @@ Features, security, the countries hub and the German Impressum · 2 pages
 - [ ] [**P12–P15 in Portuguese**](plan/languages/pt.md#p12p15-in-portuguese) · 0/2
 - [ ] [**P12–P15 in Polish**](plan/languages/pl.md#p12p15-in-polish) · 0/2
 
+### P20–P20 in every language
+
+The guides hub · 1 pages
+
+- [ ] [**P20–P20 in German**](plan/languages/de.md#p20p20-in-german) · 0/1
+- [ ] [**P20–P20 in Spanish**](plan/languages/es.md#p20p20-in-spanish) · 0/1
+- [ ] [**P20–P20 in French**](plan/languages/fr.md#p20p20-in-french) · 0/1
+- [ ] [**P20–P20 in Dutch**](plan/languages/nl.md#p20p20-in-dutch) · 0/1
+- [ ] [**P20–P20 in Swedish**](plan/languages/sv.md#p20p20-in-swedish) · 0/1
+- [ ] [**P20–P20 in Danish**](plan/languages/da.md#p20p20-in-danish) · 0/1
+- [ ] [**P20–P20 in Norwegian (Bokmål)**](plan/languages/nb.md#p20p20-in-norwegian-bokmål) · 0/1
+- [ ] [**P20–P20 in Italian**](plan/languages/it.md#p20p20-in-italian) · 0/1
+- [ ] [**P20–P20 in Portuguese**](plan/languages/pt.md#p20p20-in-portuguese) · 0/1
+- [ ] [**P20–P20 in Polish**](plan/languages/pl.md#p20p20-in-polish) · 0/1
+
 ## Not in a group yet
 
 Pages that need a decision or code first, and pages on hold, with the reason in their brief.
 
 - **on hold: e-invoicing** (3): [LO72 /it/fattura-elementi-obbligatori](plan/local.md#lo72--itfattura-elementi-obbligatori) · [LO73 /pt/requisitos-fatura](plan/local.md#lo73--ptrequisitos-fatura) · [LO74 /pl/elementy-faktury](plan/local.md#lo74--plelementy-faktury)
-- **on hold: file downloads (53)** (4): [P16 /templates/invoice-template-word](plan/core.md#p16--templatesinvoice-template-word) · [P17 /templates/invoice-template-excel](plan/core.md#p17--templatesinvoice-template-excel) · [P18 /templates/invoice-template-google-docs](plan/core.md#p18--templatesinvoice-template-google-docs) · [P19 /templates/invoice-template-pdf](plan/core.md#p19--templatesinvoice-template-pdf)

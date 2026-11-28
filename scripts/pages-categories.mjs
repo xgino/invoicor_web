@@ -54,6 +54,11 @@ export const CATEGORIES = [
     match: (r) => r.page_type === "generator" && r.lang === "en",
   },
   {
+    id: "guides",
+    title: "Guides",
+    match: (r) => r.page_type === "guide" && r.lang === "en",
+  },
+  {
     id: "core",
     title: "Core pages, hubs, trust and legal",
     match: (r) =>

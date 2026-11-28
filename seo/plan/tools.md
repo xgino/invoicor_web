@@ -3,7 +3,7 @@
 > **Generated, don't edit by hand.** Rules: [RULES.md](../RULES.md); pages and briefs:
 > `seo/pages/`; then `npm run pages`. Back to the [plan](../PLAN.md).
 
-**4 done · 109 planned**
+**4 done · 89 planned**
 
 ## Direction
 
@@ -13,9 +13,30 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 
 **TL1** `/tools` free invoicing tools · **TL2** `vat-calculator` vat calculator · **TL3** `hours-calculator` hours calculator · **TL4** `hourly-rate-calculator` freelance hourly rate calculator
 
-## Planned (109)
+## Planned (89)
 
 ### TL5–TL15: Free tools I (11)
+
+#### TL6 · /tools/late-payment-interest-calculator
+
+- **Key:** late payment interest calculator · also: late payment fee calculator; statutory interest calculator
+- **Group:** TL5–TL15 · **Score:** 4 (search results 2026-11-28: many dedicated pages (fiscal.treasury.gov, smallbusinesscommissioner.gov.uk, holded.com); odds: government tools dominate) · **Intent:** tool (do) · **Languages:** yes
+- **Write about:** Needs page code (components/tools, lib/tools/registry.ts) and its texts in 11 languages (lib/i18n/pages/tools). Roadmap T7. Business-to-business late payment interest per country: EU statutory interest (the ECB reference rate + 8 points; + 9 in Germany) and the fixed €40 compensation per invoice; the UK's Late Payment Act (base rate + 8%, fixed sums by debt size); consumer rules differ (e.g. the Dutch WIK scale). Every rate with its source and date; re-check every half year. The result goes onto a reminder invoice in the generator.
+- **Notes:** T7
+
+#### TL10 · /tools/markup-calculator
+
+- **Key:** markup calculator · also: markup percentage calculator; price from cost
+- **Group:** TL5–TL15 · **Score:** 4 (search results 2026-11-28: many dedicated pages (omnicalculator.com, freshbooks.com, xero.com); odds: calculator giants and accounting brands) · **Intent:** tool (do) · **Languages:** yes
+- **Write about:** Needs page code (components/tools, lib/tools/registry.ts) and its texts in 11 languages (lib/i18n/pages/tools). Roadmap T8. Cost + markup % = price, and the margin that gives; the difference between markup and margin in plain words (link the margin calculator). Useful for parts and materials on trade invoices.
+- **Notes:** T8
+
+#### TL11 · /tools/profit-margin-calculator
+
+- **Key:** profit margin calculator · also: gross margin calculator
+- **Group:** TL5–TL15 · **Score:** 4 (search results 2026-11-28: many dedicated pages (shopify.com, quickbooks.intuit.com, gusto.com); odds: very crowded) · **Intent:** tool (do) · **Languages:** yes
+- **Write about:** Needs page code (components/tools, lib/tools/registry.ts) and its texts in 11 languages (lib/i18n/pages/tools). Roadmap T8. Price and cost = margin % and profit; or cost and target margin = price. Link the markup calculator both ways.
+- **Notes:** T8
 
 #### TL5 · /tools/iban-checker
 
@@ -24,17 +45,10 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Write about:** Needs page code (components/tools, lib/tools/registry.ts) and its texts in 11 languages (lib/i18n/pages/tools). Roadmap T3. Check an IBAN in the browser: length per country and the ISO 13616 mod-97 check digits; show the country and the bank code. Say plainly: it catches typos, it doesn't prove who owns the account (since October 2025 EU banks check the name for SEPA transfers: Verification of Payee).
 - **Notes:** T3
 
-#### TL6 · /tools/late-payment-interest-calculator
-
-- **Key:** late payment interest calculator · also: late payment fee calculator; statutory interest calculator
-- **Group:** TL5–TL15 · **Score:** not scored · **Intent:** tool (do) · **Languages:** yes
-- **Write about:** Needs page code (components/tools, lib/tools/registry.ts) and its texts in 11 languages (lib/i18n/pages/tools). Roadmap T7. Business-to-business late payment interest per country: EU statutory interest (the ECB reference rate + 8 points; + 9 in Germany) and the fixed €40 compensation per invoice; the UK's Late Payment Act (base rate + 8%, fixed sums by debt size); consumer rules differ (e.g. the Dutch WIK scale). Every rate with its source and date; re-check every half year. The result goes onto a reminder invoice in the generator.
-- **Notes:** T7
-
 #### TL7 · /tools/due-date-calculator
 
 - **Key:** invoice due date calculator · also: net 30 calculator; payment terms calculator
-- **Group:** TL5–TL15 · **Score:** not scored · **Intent:** tool (do) · **Languages:** yes
+- **Group:** TL5–TL15 · **Score:** 3 (search results 2026-11-28: some dedicated pages (nanonets.com, altline.sobanco.com); mostly ERP documentation; few real tools: good odds) · **Intent:** tool (do) · **Languages:** yes
 - **Write about:** Needs page code (components/tools, lib/tools/registry.ts) and its texts in 11 languages (lib/i18n/pages/tools). Roadmap T8. Invoice date + terms (due on receipt, Net 7/15/30/60, end of month, end of month + 30) = the due date, with the weekday; explain each term in one line.
 - **Don't write about:** What payment terms mean in depth (not this page's topic).
 - **Notes:** T8
@@ -42,7 +56,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 #### TL8 · /tools/invoice-number-generator
 
 - **Key:** invoice number generator · also: invoice numbering format
-- **Group:** TL5–TL15 · **Score:** not scored · **Intent:** tool (do) · **Languages:** yes
+- **Group:** TL5–TL15 · **Score:** 3 (search results 2026-11-28: some dedicated pages (getonecart.com, codeitbro.com, formester.com); mostly 'how to number invoices' guides; only small tools: good odds) · **Intent:** tool (do) · **Languages:** yes
 - **Write about:** Needs page code (components/tools, lib/tools/registry.ts) and its texts in 11 languages (lib/i18n/pages/tools). Roadmap T8. Build an invoice number format (prefix, year, client code, sequence) and show the next 5 numbers; the rules in one paragraph (unique, sequential; in the EU no gaps). Copy to the generator.
 - **Don't write about:** How to number invoices in general (/tools/invoice-number-generator: link it).
 - **Already covered (link, don't repeat):** /free-invoice-generator (“free invoice generator”)
@@ -53,20 +67,6 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Key:** discount calculator · also: invoice discount calculator; percentage off calculator
 - **Group:** TL5–TL15 · **Score:** not scored · **Intent:** tool (do) · **Languages:** yes
 - **Write about:** Needs page code (components/tools, lib/tools/registry.ts) and its texts in 11 languages (lib/i18n/pages/tools). Roadmap T8. A discount as a percentage or an amount, before or after tax, with the new total; explain early-payment discounts (e.g. 2/10 net 30).
-- **Notes:** T8
-
-#### TL10 · /tools/markup-calculator
-
-- **Key:** markup calculator · also: markup percentage calculator; price from cost
-- **Group:** TL5–TL15 · **Score:** not scored · **Intent:** tool (do) · **Languages:** yes
-- **Write about:** Needs page code (components/tools, lib/tools/registry.ts) and its texts in 11 languages (lib/i18n/pages/tools). Roadmap T8. Cost + markup % = price, and the margin that gives; the difference between markup and margin in plain words (link the margin calculator). Useful for parts and materials on trade invoices.
-- **Notes:** T8
-
-#### TL11 · /tools/profit-margin-calculator
-
-- **Key:** profit margin calculator · also: gross margin calculator
-- **Group:** TL5–TL15 · **Score:** not scored · **Intent:** tool (do) · **Languages:** yes
-- **Write about:** Needs page code (components/tools, lib/tools/registry.ts) and its texts in 11 languages (lib/i18n/pages/tools). Roadmap T8. Price and cost = margin % and profit; or cost and target margin = price. Link the markup calculator both ways.
 - **Notes:** T8
 
 #### TL12 · /tools/deposit-calculator
@@ -84,14 +84,6 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Write about:** Needs page code (components/tools, lib/tools/registry.ts) and its texts in 11 languages (lib/i18n/pages/tools). Progress billing: contract value, % complete, previous payments and the retainage % = this invoice's amount and the retainage held. US construction term; English only. Link /templates/construction-progress-invoice.
 - **Notes:** new
 
-#### TL14 · /tools/sales-tax-calculator
-
-- **Key:** sales tax calculator · also: us sales tax calculator
-- **Group:** TL5–TL15 · **Score:** not scored · **Intent:** tool (do) · **Languages:** en-only
-- **Write about:** Needs page code (components/tools, lib/tools/registry.ts) and its texts in 11 languages (lib/i18n/pages/tools). US sales tax: amount + rate = tax and total; state base rates as presets (sourced, dated; local rates add on top, say so). English only (US topic). Link the VAT calculator for other countries.
-- **Don't write about:** The VAT calculator (owned by /tools/vat-calculator).
-- **Notes:** new
-
 #### TL15 · /tools/vat-number-checker
 
 - **Key:** eu vat number checker · also: vies vat check; validate vat number
@@ -99,7 +91,21 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Write about:** Needs page code (components/tools, lib/tools/registry.ts) and its texts in 11 languages (lib/i18n/pages/tools). Roadmap T5. Checks an EU VAT number with the European Commission's VIES service (and often returns the company name). Needs a small server proxy in invoicor_api with caching and rate limits (browsers can't call VIES directly): a decision first.
 - **Notes:** T5, needs the API
 
-### TL16–TL25: Free tools II (10)
+#### TL14 · /tools/sales-tax-calculator
+
+- **Key:** sales tax calculator · also: us sales tax calculator
+- **Group:** TL5–TL15 · **Score:** 2 (search results 2026-11-28: many dedicated pages (stripe.com, quickbooks.intuit.com, omnicalculator.com), but mostly shoppers and calculator giants: fit and odds low (RULES.md §3)) · **Intent:** tool (do) · **Languages:** en-only
+- **Write about:** Needs page code (components/tools, lib/tools/registry.ts) and its texts in 11 languages (lib/i18n/pages/tools). US sales tax: amount + rate = tax and total; state base rates as presets (sourced, dated; local rates add on top, say so). English only (US topic). Link the VAT calculator for other countries.
+- **Don't write about:** The VAT calculator (owned by /tools/vat-calculator).
+- **Notes:** new
+
+### TL16–TL25: Free tools II (7)
+
+#### TL22 · /tools/late-fee-calculator
+
+- **Key:** late fee calculator · also: invoice late fee
+- **Group:** TL16–TL25 · **Score:** 4 (search results 2026-11-28: many dedicated pages (plutio.com, landlordstudio.com, miniwebtool.com); split between invoice late fees and late rent) · **Intent:** tool (do) · **Languages:** en-only
+- **Write about:** Needs page code (components/tools, lib/tools/registry.ts) and its texts per language (lib/i18n/pages/tools). A US-style late fee (a flat fee or % per month) on an overdue invoice; caps vary by state (hedge). English only; the EU statutory interest is its own tool (late-payment-interest-calculator).
 
 #### TL16 · /tools/mileage-reimbursement-calculator
 
@@ -107,41 +113,11 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Group:** TL16–TL25 · **Score:** not scored · **Intent:** tool (do) · **Languages:** en-only
 - **Write about:** Needs page code (components/tools, lib/tools/registry.ts) and its texts per language (lib/i18n/pages/tools). Miles × the IRS standard mileage rate (sourced and dated, updated each January); the result as an invoice line. US topic: English only.
 
-#### TL17 · /tools/hourly-to-salary-calculator
-
-- **Key:** hourly to salary calculator · also: hourly rate to annual salary
-- **Group:** TL16–TL25 · **Score:** not scored · **Intent:** tool (do) · **Languages:** yes
-- **Write about:** Needs page code (components/tools, lib/tools/registry.ts) and its texts per language (lib/i18n/pages/tools). Hourly rate × hours × weeks = yearly, and back; link the hourly rate calculator (that one is for freelancers setting a rate).
-
 #### TL18 · /tools/day-rate-calculator
 
 - **Key:** day rate calculator · also: freelance day rate
 - **Group:** TL16–TL25 · **Score:** not scored · **Intent:** tool (do) · **Languages:** yes
 - **Write about:** Needs page code (components/tools, lib/tools/registry.ts) and its texts per language (lib/i18n/pages/tools). A day rate from an hourly rate or a yearly target; half days; link the hourly rate calculator.
-
-#### TL19 · /tools/overtime-calculator
-
-- **Key:** overtime calculator · also: overtime pay calculator
-- **Group:** TL16–TL25 · **Score:** not scored · **Intent:** tool (do) · **Languages:** yes
-- **Write about:** Needs page code (components/tools, lib/tools/registry.ts) and its texts per language (lib/i18n/pages/tools). Regular and overtime hours and the multiplier (1.5×, 2×) = the amount; the rules for employees differ by country (hedge); for invoicing contractors' overtime.
-
-#### TL20 · /tools/price-per-square-foot-calculator
-
-- **Key:** price per square foot calculator · also: cost per square foot
-- **Group:** TL16–TL25 · **Score:** not scored · **Intent:** tool (do) · **Languages:** yes
-- **Write about:** Needs page code (components/tools, lib/tools/registry.ts) and its texts per language (lib/i18n/pages/tools). Area (with a rooms helper) × price, or total ÷ area; square meters in metric languages; for trades (flooring, painting).
-
-#### TL21 · /tools/break-even-calculator
-
-- **Key:** break even calculator · also: break even point
-- **Group:** TL16–TL25 · **Score:** not scored · **Intent:** tool (do) · **Languages:** yes
-- **Write about:** Needs page code (components/tools, lib/tools/registry.ts) and its texts per language (lib/i18n/pages/tools). Fixed costs, price and variable cost = the break-even units and revenue, in plain words.
-
-#### TL22 · /tools/late-fee-calculator
-
-- **Key:** late fee calculator · also: invoice late fee
-- **Group:** TL16–TL25 · **Score:** not scored · **Intent:** tool (do) · **Languages:** en-only
-- **Write about:** Needs page code (components/tools, lib/tools/registry.ts) and its texts per language (lib/i18n/pages/tools). A US-style late fee (a flat fee or % per month) on an overdue invoice; caps vary by state (hedge). English only; the EU statutory interest is its own tool (late-payment-interest-calculator).
 
 #### TL23 · /tools/price-increase-calculator
 
@@ -149,19 +125,25 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Group:** TL16–TL25 · **Score:** not scored · **Intent:** tool (do) · **Languages:** yes
 - **Write about:** Needs page code (components/tools, lib/tools/registry.ts) and its texts per language (lib/i18n/pages/tools). Old and new price = the % change, or a % raise = the new price; a short template line to tell clients.
 
-#### TL24 · /tools/commission-calculator
-
-- **Key:** commission calculator · also: sales commission calculator
-- **Group:** TL16–TL25 · **Score:** not scored · **Intent:** tool (do) · **Languages:** yes
-- **Write about:** Needs page code (components/tools, lib/tools/registry.ts) and its texts per language (lib/i18n/pages/tools). Sales × rate (flat or tiered) = the commission to invoice.
-
 #### TL25 · /tools/utilization-rate-calculator
 
 - **Key:** utilization rate calculator · also: billable hours calculator
 - **Group:** TL16–TL25 · **Score:** not scored · **Intent:** tool (do) · **Languages:** yes
 - **Write about:** Needs page code (components/tools, lib/tools/registry.ts) and its texts per language (lib/i18n/pages/tools). Billable vs total hours = utilization, and the income at a rate; link the hours calculator.
 
-### TL26–TL45: Pricing calculators for trades (20)
+#### TL21 · /tools/break-even-calculator
+
+- **Key:** break even calculator · also: break even point
+- **Group:** TL16–TL25 · **Score:** 2 (fit or odds low: the searchers are mostly not invoicing (homeowners, employees, finance teams) or the results belong to calculator giants (plan review 2026-11-28)) · **Intent:** tool (do) · **Languages:** yes
+- **Write about:** Needs page code (components/tools, lib/tools/registry.ts) and its texts per language (lib/i18n/pages/tools). Fixed costs, price and variable cost = the break-even units and revenue, in plain words.
+
+#### TL24 · /tools/commission-calculator
+
+- **Key:** commission calculator · also: sales commission calculator
+- **Group:** TL16–TL25 · **Score:** 2 (fit or odds low: the searchers are mostly not invoicing (homeowners, employees, finance teams) or the results belong to calculator giants (plan review 2026-11-28)) · **Intent:** tool (do) · **Languages:** yes
+- **Write about:** Needs page code (components/tools, lib/tools/registry.ts) and its texts per language (lib/i18n/pages/tools). Sales × rate (flat or tiered) = the commission to invoice.
+
+### TL26–TL45: Pricing calculators for trades (14)
 
 #### TL26 · /tools/house-cleaning-pricing-calculator
 
@@ -187,15 +169,6 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Don't write about:** The pressure-washing template's content (link it: /templates/pressure-washing); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
 - **Already covered (link, don't repeat):** /templates/pressure-washing (“pressure washing invoice template”) · /industries/pressure-washing (“invoice app for pressure washing businesses”)
 - **Notes:** template: pressure-washing; language versions in metric units with local currency
-
-#### TL29 · /tools/painting-cost-calculator
-
-- **Key:** painting cost calculator · also: house painting price calculator; interior painting estimate calculator
-- **Group:** TL26–TL45 · **Score:** not scored · **Intent:** tool · **Languages:** yes
-- **Write about:** Needs code: one calculator engine with a config per trade (task S4). The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Wall area from room sizes minus doors and windows, coats, coverage per gallon (or litre) → paint needed and its cost, labor per square foot or hour, prep and trim, markup on paint.
-- **Don't write about:** The painting template's content (link it: /templates/painting); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
-- **Already covered (link, don't repeat):** /templates/painting (“painting invoice template”)
-- **Notes:** template: painting; language versions in metric units with local currency
 
 #### TL30 · /tools/window-cleaning-pricing-calculator
 
@@ -250,67 +223,6 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Already covered (link, don't repeat):** /templates/photography (“photography invoice template”)
 - **Notes:** template: photography; language versions in metric units with local currency
 
-#### TL36 · /tools/drywall-estimate-calculator
-
-- **Key:** drywall estimate calculator · also: drywall cost calculator; drywall price per square foot
-- **Group:** TL26–TL45 · **Score:** not scored · **Intent:** tool · **Languages:** yes
-- **Write about:** Needs code: one calculator engine with a config per trade (task S4). The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Sheets from wall and ceiling area + waste, mud, tape and screws per sheet (stated assumptions), hang and finish labor per sheet or square foot, a price step per finish level.
-- **Don't write about:** The drywall template's content (link it: /templates/drywall); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
-- **Already covered (link, don't repeat):** /templates/drywall (“drywall invoice template”)
-- **Notes:** template: drywall; language versions in metric units with local currency
-
-#### TL37 · /tools/flooring-installation-cost-calculator
-
-- **Key:** flooring installation cost calculator · also: flooring labor cost calculator
-- **Group:** TL26–TL45 · **Score:** not scored · **Intent:** tool · **Languages:** yes
-- **Write about:** Needs code: one calculator engine with a config per trade (task S4). The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Area + waste by layout (straight, diagonal, herringbone), material per square foot (pro- or client-supplied), underlayment, removing the old floor, labor per square foot, transitions and stairs.
-- **Don't write about:** The flooring template's content (link it: /templates/flooring); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
-- **Already covered (link, don't repeat):** /templates/flooring (“flooring invoice template”)
-- **Notes:** template: flooring; language versions in metric units with local currency
-
-#### TL38 · /tools/tile-installation-cost-calculator
-
-- **Key:** tile installation cost calculator · also: tile labor cost calculator
-- **Group:** TL26–TL45 · **Score:** not scored · **Intent:** tool · **Languages:** yes
-- **Write about:** Needs code: one calculator engine with a config per trade (task S4). The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Area + waste by tile size and pattern, tiles per box, thinset and grout bags (assumptions), labor per square foot by surface (floor, wall, shower), prep (backer board, waterproofing).
-- **Don't write about:** The tile-installation template's content (link it: /templates/tile-installation); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
-- **Already covered (link, don't repeat):** /templates/tile-installation (“tile installation invoice template”)
-- **Notes:** template: tile-installation; language versions in metric units with local currency
-
-#### TL39 · /tools/fence-installation-cost-calculator
-
-- **Key:** fence installation cost calculator · also: fence cost per foot calculator
-- **Group:** TL26–TL45 · **Score:** not scored · **Intent:** tool · **Languages:** yes
-- **Write about:** Needs code: one calculator engine with a config per trade (task S4). The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Length → posts at a spacing, panels or pickets, concrete bags per post, gates; material per foot at the pro's prices, labor per foot, removing the old fence, a permit line.
-- **Don't write about:** The fence-installation template's content (link it: /templates/fence-installation); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
-- **Already covered (link, don't repeat):** /templates/fence-installation (“fence installation invoice template”)
-- **Notes:** template: fence-installation; language versions in metric units with local currency
-
-#### TL40 · /tools/deck-building-cost-calculator
-
-- **Key:** deck cost calculator · also: deck building cost calculator
-- **Group:** TL26–TL45 · **Score:** not scored · **Intent:** tool · **Languages:** yes
-- **Write about:** Needs code: one calculator engine with a config per trade (task S4). The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Deck area, joists at spacing, decking boards, footings, railing per linear foot, stairs per step; material at the pro's prices (pressure-treated or composite), labor per square foot, permit.
-- **Don't write about:** The deck-building template's content (link it: /templates/deck-building); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
-- **Notes:** template: deck-building; language versions in metric units with local currency
-
-#### TL41 · /tools/roofing-estimate-calculator
-
-- **Key:** roofing estimate calculator · also: roof replacement cost calculator; roofing squares calculator
-- **Group:** TL26–TL45 · **Score:** not scored · **Intent:** tool · **Languages:** yes
-- **Write about:** Needs code: one calculator engine with a config per trade (task S4). The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Footprint × pitch factor → squares, waste by roof complexity, bundles per square, underlayment, tear-off layers, flashing and ridge, labor per square.
-- **Don't write about:** The roofing template's content (link it: /templates/roofing); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
-- **Already covered (link, don't repeat):** /templates/roofing (“roofing invoice template”) · /industries/roofers (“roofing invoice app”)
-- **Notes:** template: roofing; language versions in metric units with local currency
-
-#### TL42 · /tools/concrete-cost-calculator
-
-- **Key:** concrete cost calculator · also: concrete slab cost calculator; cubic yards of concrete calculator
-- **Group:** TL26–TL45 · **Score:** not scored · **Intent:** tool · **Languages:** yes
-- **Write about:** Needs code: one calculator engine with a config per trade (task S4). The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Slab volume (length × width × thickness → cubic yards or m³, + waste), ready-mix per yard or bags, rebar or mesh, forms, finish, labor per square foot, a short-load fee under the supplier's minimum.
-- **Don't write about:** The concrete template's content (link it: /templates/concrete); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
-- **Notes:** template: concrete; language versions in metric units with local currency
-
 #### TL43 · /tools/pool-cleaning-pricing-calculator
 
 - **Key:** pool cleaning pricing calculator · also: how much to charge for pool cleaning
@@ -319,15 +231,6 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Don't write about:** The pool-service template's content (link it: /templates/pool-service); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
 - **Notes:** template: pool-service; language versions in metric units with local currency
 
-#### TL44 · /tools/catering-cost-calculator
-
-- **Key:** catering cost calculator · also: catering price per person calculator
-- **Group:** TL26–TL45 · **Score:** not scored · **Intent:** tool · **Languages:** yes
-- **Write about:** Needs code: one calculator engine with a config per trade (task S4). The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Per guest: food cost per head ÷ the target food-cost share (e.g. 30%) → menu price, staff hours × rate, rentals, travel, service charge and gratuity as their own lines, the deposit share.
-- **Don't write about:** The catering template's content (link it: /templates/catering); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
-- **Already covered (link, don't repeat):** /templates/catering (“catering invoice template”)
-- **Notes:** template: catering; language versions in metric units with local currency
-
 #### TL45 · /tools/cake-pricing-calculator
 
 - **Key:** cake pricing calculator · also: how much to charge for a cake
@@ -335,6 +238,33 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Write about:** Needs code: one calculator engine with a config per trade (task S4). The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Ingredients per recipe (the baker's costs), boxes and boards, decorating hours × hourly rate, overhead per order, margin → price per cake and per serving; cottage-food rules vary (hedge).
 - **Don't write about:** The bakery template's content (link it: /templates/bakery); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
 - **Notes:** template: bakery; language versions in metric units with local currency
+
+#### TL29 · /tools/painting-cost-calculator
+
+- **Key:** painting cost calculator · also: house painting price calculator; interior painting estimate calculator
+- **Group:** TL26–TL45 · **Score:** 2 (fit or odds low: the searchers are mostly not invoicing (homeowners, employees, finance teams) or the results belong to calculator giants (plan review 2026-11-28)) · **Intent:** tool · **Languages:** yes
+- **Write about:** Needs code: one calculator engine with a config per trade (task S4). The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Wall area from room sizes minus doors and windows, coats, coverage per gallon (or litre) → paint needed and its cost, labor per square foot or hour, prep and trim, markup on paint.
+- **Don't write about:** The painting template's content (link it: /templates/painting); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
+- **Already covered (link, don't repeat):** /templates/painting (“painting invoice template”)
+- **Notes:** template: painting; language versions in metric units with local currency
+
+#### TL36 · /tools/drywall-estimate-calculator
+
+- **Key:** drywall estimate calculator · also: drywall cost calculator; drywall price per square foot
+- **Group:** TL26–TL45 · **Score:** 2 (fit or odds low: the searchers are mostly not invoicing (homeowners, employees, finance teams) or the results belong to calculator giants (plan review 2026-11-28)) · **Intent:** tool · **Languages:** yes
+- **Write about:** Needs code: one calculator engine with a config per trade (task S4). The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Sheets from wall and ceiling area + waste, mud, tape and screws per sheet (stated assumptions), hang and finish labor per sheet or square foot, a price step per finish level.
+- **Don't write about:** The drywall template's content (link it: /templates/drywall); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
+- **Already covered (link, don't repeat):** /templates/drywall (“drywall invoice template”)
+- **Notes:** template: drywall; language versions in metric units with local currency
+
+#### TL41 · /tools/roofing-estimate-calculator
+
+- **Key:** roofing estimate calculator · also: roof replacement cost calculator; roofing squares calculator
+- **Group:** TL26–TL45 · **Score:** 2 (fit or odds low: the searchers are mostly not invoicing (homeowners, employees, finance teams) or the results belong to calculator giants (plan review 2026-11-28)) · **Intent:** tool · **Languages:** yes
+- **Write about:** Needs code: one calculator engine with a config per trade (task S4). The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Footprint × pitch factor → squares, waste by roof complexity, bundles per square, underlayment, tear-off layers, flashing and ridge, labor per square.
+- **Don't write about:** The roofing template's content (link it: /templates/roofing); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
+- **Already covered (link, don't repeat):** /templates/roofing (“roofing invoice template”) · /industries/roofers (“roofing invoice app”)
+- **Notes:** template: roofing; language versions in metric units with local currency
 
 ### TL46–TL54: VAT and GST calculators per country (English) (9)
 
@@ -418,7 +348,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 #### TL55 · /tools/self-employment-tax-calculator
 
 - **Key:** self employment tax calculator · also: 1099 tax calculator; se tax calculator
-- **Group:** TL55–TL62 · **Score:** not scored · **Intent:** tool · **Languages:** en-only
+- **Group:** TL55–TL62 · **Score:** 4 (search results 2026-11-28: many dedicated pages (quickbooks.intuit.com, nerdwallet.com, bench.co); freelancers estimating tax; odds: finance giants) · **Intent:** tool · **Languages:** en-only
 - **Write about:** Needs code. Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. US: net earnings × 92.35% × 15.3% up to the Social Security wage base, plus 2.9% Medicare above it, half deductible (all figures for the year: check IRS). An estimate, not tax advice.
 - **Don't write about:** What /templates/independent-contractor-invoice already explains (link it); rates without a source and date.
 - **Notes:** links: /templates/independent-contractor-invoice, the tools hub
@@ -430,14 +360,6 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Write about:** Needs code. Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. US: expected self-employment income → SE tax + an income tax estimate by bracket, split into the 4 due dates, the safe-harbour rule as a note. An estimate (hedge).
 - **Don't write about:** What /tools/self-employment-tax-calculator already explains (link it); rates without a source and date.
 - **Notes:** links: /tools/self-employment-tax-calculator, the tools hub
-
-#### TL57 · /tools/1099-vs-w2-calculator
-
-- **Key:** 1099 vs w2 calculator · also: contractor vs employee pay calculator
-- **Group:** TL55–TL62 · **Score:** not scored · **Intent:** tool · **Languages:** en-only
-- **Write about:** Needs code. Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. The contractor rate that matches a salary: SE tax, benefits, unpaid time off, expenses. Link the hourly rate calculator.
-- **Don't write about:** What /tools/hourly-rate-calculator already explains (link it); rates without a source and date.
-- **Notes:** links: /tools/hourly-rate-calculator, the tools hub
 
 #### TL58 · /tools/vat-threshold-checker
 
@@ -480,12 +402,20 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Don't write about:** What /templates/no-vat-invoice already explains (link it); rates without a source and date.
 - **Notes:** links: /templates/no-vat-invoice, the tools hub
 
+#### TL57 · /tools/1099-vs-w2-calculator
+
+- **Key:** 1099 vs w2 calculator · also: contractor vs employee pay calculator
+- **Group:** TL55–TL62 · **Score:** 2 (fit or odds low: the searchers are mostly not invoicing (homeowners, employees, finance teams) or the results belong to calculator giants (plan review 2026-11-28)) · **Intent:** tool · **Languages:** en-only
+- **Write about:** Needs code. Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. The contractor rate that matches a salary: SE tax, benefits, unpaid time off, expenses. Link the hourly rate calculator.
+- **Don't write about:** What /tools/hourly-rate-calculator already explains (link it); rates without a source and date.
+- **Notes:** links: /tools/hourly-rate-calculator, the tools hub
+
 ### TL63–TL75: Payment fees, terms and payment details (13)
 
 #### TL63 · /tools/paypal-fee-calculator
 
 - **Key:** paypal fee calculator · also: paypal invoice fee calculator; how much to invoice to receive
-- **Group:** TL63–TL75 · **Score:** not scored · **Intent:** tool · **Languages:** yes
+- **Group:** TL63–TL75 · **Score:** 4 (search results 2026-11-28: many dedicated pages (wise.com, airwallex.com, omnicalculator.com); odds: very crowded) · **Intent:** tool · **Languages:** yes
 - **Write about:** Needs code. Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. PayPal's fees by country and payment type (invoices, goods and services, international, currency conversion), and the reverse: how much to invoice to receive X. Fees from PayPal's own fee page with the date.
 - **Don't write about:** Rates without a source and date; claims the tool can't back up.
 - **Notes:** links: the tools hub, the free generator
@@ -493,7 +423,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 #### TL64 · /tools/stripe-fee-calculator
 
 - **Key:** stripe fee calculator · also: stripe processing fee calculator
-- **Group:** TL63–TL75 · **Score:** not scored · **Intent:** tool · **Languages:** yes
+- **Group:** TL63–TL75 · **Score:** 4 (search results 2026-11-28: many dedicated pages (airwallex.com, nerdwallet.com, tipalti.com); odds: very crowded) · **Intent:** tool · **Languages:** yes
 - **Write about:** Needs code. Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Stripe's card fees by country, international and currency surcharges, invoicing fees, the gross-up. From Stripe's pricing page, dated.
 - **Don't write about:** What /compare/stripe-invoices already explains (link it); rates without a source and date.
 - **Notes:** links: /compare/stripe-invoices, the tools hub
@@ -501,7 +431,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 #### TL65 · /tools/square-fee-calculator
 
 - **Key:** square fee calculator · also: square invoice fee calculator
-- **Group:** TL63–TL75 · **Score:** not scored · **Intent:** tool · **Languages:** yes
+- **Group:** TL63–TL75 · **Score:** 4 (search results 2026-11-28: many dedicated pages (squareup.com, nerdwallet.com, novo.co); odds: Square's own calculator ranks) · **Intent:** tool · **Languages:** yes
 - **Write about:** Needs code. Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Square's fees for invoices, card-present and online, by country, the gross-up. From Square's pricing page, dated.
 - **Don't write about:** What /compare/square-invoices already explains (link it); rates without a source and date.
 - **Notes:** links: /compare/square-invoices, the tools hub
@@ -522,14 +452,6 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Don't write about:** What /tools/due-date-calculator already explains (link it); rates without a source and date.
 - **Notes:** links: /tools/due-date-calculator, the tools hub
 
-#### TL68 · /tools/invoice-factoring-calculator
-
-- **Key:** invoice factoring calculator · also: factoring cost calculator
-- **Group:** TL63–TL75 · **Score:** not scored · **Intent:** tool · **Languages:** yes
-- **Write about:** Needs code. Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Advance rate, factoring fee per 30 days, reserve released on payment → what you receive and the effective cost. Not advice; terms vary.
-- **Don't write about:** What /templates/trucking already explains (link it); rates without a source and date.
-- **Notes:** links: /templates/trucking, the tools hub
-
 #### TL69 · /tools/prorated-invoice-calculator
 
 - **Key:** prorated invoice calculator · also: proration calculator; prorated rent calculator
@@ -537,22 +459,6 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Write about:** Needs code. Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. A monthly or yearly price for part of a period: by days in the month or a 30-day month, start and end dates, the amount to invoice.
 - **Don't write about:** What /templates/monthly-invoice already explains (link it); rates without a source and date.
 - **Notes:** links: /templates/monthly-invoice, the tools hub
-
-#### TL70 · /tools/business-days-calculator
-
-- **Key:** business days calculator · also: working days calculator
-- **Group:** TL63–TL75 · **Score:** not scored · **Intent:** tool · **Languages:** yes
-- **Write about:** Needs code. Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Business days between two dates or N business days from a date, without weekends and the public holidays of the chosen country (holiday lists sourced, per year).
-- **Don't write about:** What /tools/due-date-calculator already explains (link it); rates without a source and date.
-- **Notes:** links: /tools/due-date-calculator, the tools hub
-
-#### TL71 · /tools/dso-calculator
-
-- **Key:** days sales outstanding calculator · also: dso calculator
-- **Group:** TL63–TL75 · **Score:** not scored · **Intent:** tool · **Languages:** yes
-- **Write about:** Needs code. Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Receivables ÷ credit sales × days, what it means for a small business, a target by payment terms.
-- **Don't write about:** What /tools/late-payment-interest-calculator already explains (link it); rates without a source and date.
-- **Notes:** links: /tools/late-payment-interest-calculator, the tools hub
 
 #### TL72 · /tools/sepa-qr-code-generator
 
@@ -570,10 +476,34 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Don't write about:** What /invoice-generator-switzerland already explains (link it); rates without a source and date.
 - **Notes:** links: /invoice-generator-switzerland, the tools hub
 
+#### TL68 · /tools/invoice-factoring-calculator
+
+- **Key:** invoice factoring calculator · also: factoring cost calculator
+- **Group:** TL63–TL75 · **Score:** 2 (fit or odds low: the searchers are mostly not invoicing (homeowners, employees, finance teams) or the results belong to calculator giants (plan review 2026-11-28)) · **Intent:** tool · **Languages:** yes
+- **Write about:** Needs code. Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Advance rate, factoring fee per 30 days, reserve released on payment → what you receive and the effective cost. Not advice; terms vary.
+- **Don't write about:** What /templates/trucking already explains (link it); rates without a source and date.
+- **Notes:** links: /templates/trucking, the tools hub
+
+#### TL70 · /tools/business-days-calculator
+
+- **Key:** business days calculator · also: working days calculator
+- **Group:** TL63–TL75 · **Score:** 2 (fit or odds low: the searchers are mostly not invoicing (homeowners, employees, finance teams) or the results belong to calculator giants (plan review 2026-11-28)) · **Intent:** tool · **Languages:** yes
+- **Write about:** Needs code. Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Business days between two dates or N business days from a date, without weekends and the public holidays of the chosen country (holiday lists sourced, per year).
+- **Don't write about:** What /tools/due-date-calculator already explains (link it); rates without a source and date.
+- **Notes:** links: /tools/due-date-calculator, the tools hub
+
+#### TL71 · /tools/dso-calculator
+
+- **Key:** days sales outstanding calculator · also: dso calculator
+- **Group:** TL63–TL75 · **Score:** 2 (fit or odds low: the searchers are mostly not invoicing (homeowners, employees, finance teams) or the results belong to calculator giants (plan review 2026-11-28)) · **Intent:** tool · **Languages:** yes
+- **Write about:** Needs code. Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Receivables ÷ credit sales × days, what it means for a small business, a target by payment terms.
+- **Don't write about:** What /tools/late-payment-interest-calculator already explains (link it); rates without a source and date.
+- **Notes:** links: /tools/late-payment-interest-calculator, the tools hub
+
 #### TL74 · /tools/amount-in-words-converter
 
 - **Key:** amount in words converter · also: number to words for invoices; write amount in words
-- **Group:** TL63–TL75 · **Score:** not scored · **Intent:** tool · **Languages:** yes
+- **Group:** TL63–TL75 · **Score:** 2 (fit or odds low: the searchers are mostly not invoicing (homeowners, employees, finance teams) or the results belong to calculator giants (plan review 2026-11-28)) · **Intent:** tool · **Languages:** yes
 - **Write about:** Needs code. Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. An amount → words with the currency ('one thousand two hundred euros and 50 cents'), in the page's language, for invoices and cheques where the words are expected.
 - **Don't write about:** Rates without a source and date; claims the tool can't back up.
 - **Notes:** links: the tools hub, the free generator
@@ -581,12 +511,12 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 #### TL75 · /tools/invoice-currency-converter
 
 - **Key:** invoice currency converter · also: convert invoice currency; exchange rate for invoices
-- **Group:** TL63–TL75 · **Score:** not scored · **Intent:** tool · **Languages:** yes
+- **Group:** TL63–TL75 · **Score:** 2 (fit or odds low: the searchers are mostly not invoicing (homeowners, employees, finance teams) or the results belong to calculator giants (plan review 2026-11-28)) · **Intent:** tool · **Languages:** yes
 - **Write about:** Needs code. Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Needs a decision first: the rate source (ECB daily reference rates are free). An amount at the day's reference rate with the date and source, for the 'converted at' note on an invoice.
 - **Don't write about:** What /templates/international-invoice already explains (link it); rates without a source and date.
 - **Notes:** links: /templates/international-invoice, the tools hub
 
-### TL76–TL90: Job costing and materials for contractors (15)
+### TL76–TL90: Job costing and materials for contractors (4)
 
 #### TL76 · /tools/job-costing-calculator
 
@@ -619,94 +549,6 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Write about:** Needs code: the calculator engine (task S4) with a config. The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Purchase price, life, resale, fuel, maintenance, insurance ÷ hours a year → the hourly rate to charge for a machine.
 - **Don't write about:** What /templates/equipment-rental already explains (link it); rates without a source and date.
 - **Notes:** links: /templates/equipment-rental, the tools hub
-
-#### TL80 · /tools/board-feet-calculator
-
-- **Key:** board feet calculator · also: board foot calculator; lumber calculator
-- **Group:** TL76–TL90 · **Score:** not scored · **Intent:** tool · **Languages:** en-only
-- **Write about:** Needs code: the calculator engine (task S4) with a config. The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Thickness × width × length ÷ 144 per board, × pieces, × price per board foot, waste.
-- **Don't write about:** What /templates/carpentry already explains (link it); rates without a source and date.
-- **Notes:** links: /templates/carpentry, the tools hub
-
-#### TL81 · /tools/cubic-yard-calculator
-
-- **Key:** cubic yard calculator · also: cubic yards calculator; yardage calculator
-- **Group:** TL76–TL90 · **Score:** not scored · **Intent:** tool · **Languages:** en-only
-- **Write about:** Needs code: the calculator engine (task S4) with a config. The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Length × width × depth → cubic yards for concrete, gravel, soil or mulch, + waste, × price per yard (metric: m³ in the language versions of the material calculator).
-- **Don't write about:** What /tools/concrete-cost-calculator already explains (link it); rates without a source and date.
-- **Notes:** links: /tools/concrete-cost-calculator, the tools hub
-
-#### TL82 · /tools/insulation-cost-calculator
-
-- **Key:** insulation cost calculator · also: attic insulation calculator
-- **Group:** TL76–TL90 · **Score:** not scored · **Intent:** tool · **Languages:** yes
-- **Write about:** Needs code: the calculator engine (task S4) with a config. The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Area × the depth for the target R-value (or U-value) by material (batts, blown), bags or rolls needed, labour per square foot.
-- **Don't write about:** What /templates/insulation already explains (link it); rates without a source and date.
-- **Notes:** links: /templates/insulation, the tools hub
-
-#### TL83 · /tools/siding-cost-calculator
-
-- **Key:** siding cost calculator · also: siding squares calculator
-- **Group:** TL76–TL90 · **Score:** not scored · **Intent:** tool · **Languages:** yes
-- **Write about:** Needs code: the calculator engine (task S4) with a config. The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Wall area minus openings → squares + waste, trim and J-channel by linear foot, removal of old siding, labour per square.
-- **Don't write about:** What /templates/siding already explains (link it); rates without a source and date.
-- **Notes:** links: /templates/siding, the tools hub
-
-#### TL84 · /tools/paver-cost-calculator
-
-- **Key:** paver cost calculator · also: patio paver calculator
-- **Group:** TL76–TL90 · **Score:** not scored · **Intent:** tool · **Languages:** yes
-- **Write about:** Needs code: the calculator engine (task S4) with a config. The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Area → pavers by size + waste, base gravel and sand by depth, edging, labour per square foot.
-- **Don't write about:** What /templates/masonry already explains (link it); rates without a source and date.
-- **Notes:** links: /templates/masonry, the tools hub
-
-#### TL85 · /tools/retaining-wall-cost-calculator
-
-- **Key:** retaining wall cost calculator · also: retaining wall block calculator
-- **Group:** TL76–TL90 · **Score:** not scored · **Intent:** tool · **Languages:** yes
-- **Write about:** Needs code: the calculator engine (task S4) with a config. The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Length × height → blocks, caps, base and drainage gravel, labour per face foot; walls over a set height need an engineer (hedge).
-- **Don't write about:** What /templates/masonry already explains (link it); rates without a source and date.
-- **Notes:** links: /templates/masonry, the tools hub
-
-#### TL86 · /tools/landscape-material-calculator
-
-- **Key:** landscape material calculator · also: mulch calculator; gravel calculator; topsoil calculator
-- **Group:** TL76–TL90 · **Score:** not scored · **Intent:** tool · **Languages:** yes
-- **Write about:** Needs code: the calculator engine (task S4) with a config. The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Area × depth → cubic yards or m³ of mulch, gravel or topsoil, bags vs bulk, delivery, the price to put on the invoice.
-- **Don't write about:** What /templates/landscaping already explains (link it); rates without a source and date.
-- **Notes:** links: /templates/landscaping, the tools hub
-
-#### TL87 · /tools/sod-cost-calculator
-
-- **Key:** sod cost calculator · also: sod calculator; turf calculator
-- **Group:** TL76–TL90 · **Score:** not scored · **Intent:** tool · **Languages:** yes
-- **Write about:** Needs code: the calculator engine (task S4) with a config. The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Area → pallets or rolls of sod, soil prep, labour per square foot, watering in.
-- **Don't write about:** What /templates/landscaping already explains (link it); rates without a source and date.
-- **Notes:** links: /templates/landscaping, the tools hub
-
-#### TL88 · /tools/gutter-installation-cost-calculator
-
-- **Key:** gutter installation cost calculator · also: seamless gutter calculator
-- **Group:** TL76–TL90 · **Score:** not scored · **Intent:** tool · **Languages:** yes
-- **Write about:** Needs code: the calculator engine (task S4) with a config. The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Linear feet by material, downspouts by count and height, guards, removal of old gutters.
-- **Don't write about:** What /templates/gutter-installation already explains (link it); rates without a source and date.
-- **Notes:** links: /templates/gutter-installation, the tools hub
-
-#### TL89 · /tools/epoxy-floor-cost-calculator
-
-- **Key:** epoxy floor cost calculator · also: garage floor coating calculator
-- **Group:** TL76–TL90 · **Score:** not scored · **Intent:** tool · **Languages:** yes
-- **Write about:** Needs code: the calculator engine (task S4) with a config. The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Area → kits or gallons by system and coats, grinding and crack repair, flakes, labour per square foot.
-- **Don't write about:** What /templates/epoxy-flooring already explains (link it); rates without a source and date.
-- **Notes:** links: /templates/epoxy-flooring, the tools hub
-
-#### TL90 · /tools/wallpaper-calculator
-
-- **Key:** wallpaper calculator · also: how many rolls of wallpaper; wallpaper cost calculator
-- **Group:** TL76–TL90 · **Score:** not scored · **Intent:** tool · **Languages:** yes
-- **Write about:** Needs code: the calculator engine (task S4) with a config. The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Wall area, roll size and pattern repeat → rolls needed + waste, removal and hanging labour per roll.
-- **Don't write about:** What /templates/wallpaper-installation already explains (link it); rates without a source and date.
-- **Notes:** links: /templates/wallpaper-installation, the tools hub
 
 ### TL91–TL106: Pricing calculators II: services and transport (16)
 
@@ -846,14 +688,6 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 
 ### TL107–TL113: Pricing calculators III: makers and production (7)
 
-#### TL107 · /tools/3d-printing-cost-calculator
-
-- **Key:** 3d printing cost calculator · also: 3d print price calculator
-- **Group:** TL107–TL113 · **Score:** not scored · **Intent:** tool · **Languages:** yes
-- **Write about:** Needs code: the calculator engine (task S4) with a config. The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Filament or resin grams × price, machine hours × rate, electricity, failure rate, post-processing, margin.
-- **Don't write about:** What /templates/3d-printing already explains (link it); rates without a source and date.
-- **Notes:** links: /templates/3d-printing, the tools hub
-
 #### TL108 · /tools/screen-printing-pricing-calculator
 
 - **Key:** screen printing pricing calculator · also: t-shirt printing price calculator
@@ -886,10 +720,18 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Don't write about:** What /templates/crafts already explains (link it); rates without a source and date.
 - **Notes:** links: /templates/crafts, the tools hub
 
+#### TL107 · /tools/3d-printing-cost-calculator
+
+- **Key:** 3d printing cost calculator · also: 3d print price calculator
+- **Group:** TL107–TL113 · **Score:** 2 (fit or odds low: the searchers are mostly not invoicing (homeowners, employees, finance teams) or the results belong to calculator giants (plan review 2026-11-28)) · **Intent:** tool · **Languages:** yes
+- **Write about:** Needs code: the calculator engine (task S4) with a config. The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Filament or resin grams × price, machine hours × rate, electricity, failure rate, post-processing, margin.
+- **Don't write about:** What /templates/3d-printing already explains (link it); rates without a source and date.
+- **Notes:** links: /templates/3d-printing, the tools hub
+
 #### TL112 · /tools/upholstery-fabric-calculator
 
 - **Key:** upholstery fabric calculator · also: how much fabric to reupholster
-- **Group:** TL107–TL113 · **Score:** not scored · **Intent:** tool · **Languages:** yes
+- **Group:** TL107–TL113 · **Score:** 2 (fit or odds low: the searchers are mostly not invoicing (homeowners, employees, finance teams) or the results belong to calculator giants (plan review 2026-11-28)) · **Intent:** tool · **Languages:** yes
 - **Write about:** Needs code: the calculator engine (task S4) with a config. The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Yards (metres) by piece type, pattern repeat, cushions → fabric needed and its cost.
 - **Don't write about:** What /templates/upholstery already explains (link it); rates without a source and date.
 - **Notes:** links: /templates/upholstery, the tools hub
@@ -897,7 +739,32 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 #### TL113 · /tools/laser-engraving-pricing-calculator
 
 - **Key:** laser engraving pricing calculator · also: laser cutting price calculator
-- **Group:** TL107–TL113 · **Score:** not scored · **Intent:** tool · **Languages:** yes
+- **Group:** TL107–TL113 · **Score:** 2 (fit or odds low: the searchers are mostly not invoicing (homeowners, employees, finance teams) or the results belong to calculator giants (plan review 2026-11-28)) · **Intent:** tool · **Languages:** yes
 - **Write about:** Needs code: the calculator engine (task S4) with a config. The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Machine minutes × rate, material, setup, quantity breaks.
 - **Don't write about:** What /templates/laser-engraving already explains (link it); rates without a source and date.
 - **Notes:** links: /templates/laser-engraving, the tools hub
+
+## Parked (20): not built, key reserved
+
+No proven demand, or the parent page covers it. Unpark (`status: planned`) only with new evidence.
+
+- **TL17** `/tools/hourly-to-salary-calculator` hourly to salary calculator: parked in the plan review 2026-11-28: employees converting pay, not businesses invoicing; fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
+- **TL19** `/tools/overtime-calculator` overtime calculator: parked in the plan review 2026-11-28: employees checking their overtime pay, not businesses invoicing; fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
+- **TL20** `/tools/price-per-square-foot-calculator` price per square foot calculator: parked in the plan review 2026-11-28: homeowners and real estate buyers, not businesses invoicing; fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
+- **TL37** `/tools/flooring-installation-cost-calculator` flooring installation cost calculator: template: flooring; language versions in metric units with local currency; parked in the plan review 2026-11-28: the key is a homeowner search (what will it cost me); fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
+- **TL38** `/tools/tile-installation-cost-calculator` tile installation cost calculator: template: tile-installation; language versions in metric units with local currency; parked in the plan review 2026-11-28: the key is a homeowner search (what will it cost me); fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
+- **TL39** `/tools/fence-installation-cost-calculator` fence installation cost calculator: template: fence-installation; language versions in metric units with local currency; parked in the plan review 2026-11-28: the key is a homeowner search (what will it cost me); fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
+- **TL40** `/tools/deck-building-cost-calculator` deck cost calculator: template: deck-building; language versions in metric units with local currency; parked in the plan review 2026-11-28: the key is a homeowner search (what will it cost me); fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
+- **TL42** `/tools/concrete-cost-calculator` concrete cost calculator: template: concrete; language versions in metric units with local currency; parked in the plan review 2026-11-28: the key is a homeowner search (what will it cost me); fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
+- **TL44** `/tools/catering-cost-calculator` catering cost calculator: template: catering; language versions in metric units with local currency; parked in the plan review 2026-11-28: customers budgeting an event, not caterers invoicing; fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
+- **TL80** `/tools/board-feet-calculator` board feet calculator: links: /templates/carpentry, the tools hub; parked in the plan review 2026-11-28: a materials or homeowner cost search, far from invoicing; fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
+- **TL81** `/tools/cubic-yard-calculator` cubic yard calculator: links: /tools/concrete-cost-calculator, the tools hub; parked in the plan review 2026-11-28: a materials or homeowner cost search, far from invoicing; fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
+- **TL82** `/tools/insulation-cost-calculator` insulation cost calculator: links: /templates/insulation, the tools hub; parked in the plan review 2026-11-28: a materials or homeowner cost search, far from invoicing; fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
+- **TL83** `/tools/siding-cost-calculator` siding cost calculator: links: /templates/siding, the tools hub; parked in the plan review 2026-11-28: a materials or homeowner cost search, far from invoicing; fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
+- **TL84** `/tools/paver-cost-calculator` paver cost calculator: links: /templates/masonry, the tools hub; parked in the plan review 2026-11-28: a materials or homeowner cost search, far from invoicing; fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
+- **TL85** `/tools/retaining-wall-cost-calculator` retaining wall cost calculator: links: /templates/masonry, the tools hub; parked in the plan review 2026-11-28: a materials or homeowner cost search, far from invoicing; fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
+- **TL86** `/tools/landscape-material-calculator` landscape material calculator: links: /templates/landscaping, the tools hub; parked in the plan review 2026-11-28: a materials or homeowner cost search, far from invoicing; fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
+- **TL87** `/tools/sod-cost-calculator` sod cost calculator: links: /templates/landscaping, the tools hub; parked in the plan review 2026-11-28: a materials or homeowner cost search, far from invoicing; fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
+- **TL88** `/tools/gutter-installation-cost-calculator` gutter installation cost calculator: links: /templates/gutter-installation, the tools hub; parked in the plan review 2026-11-28: a materials or homeowner cost search, far from invoicing; fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
+- **TL89** `/tools/epoxy-floor-cost-calculator` epoxy floor cost calculator: links: /templates/epoxy-flooring, the tools hub; parked in the plan review 2026-11-28: a materials or homeowner cost search, far from invoicing; fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
+- **TL90** `/tools/wallpaper-calculator` wallpaper calculator: links: /templates/wallpaper-installation, the tools hub; parked in the plan review 2026-11-28: a materials or homeowner cost search, far from invoicing; fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
