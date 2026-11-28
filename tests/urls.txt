@@ -112,6 +112,17 @@
 /compare/invoicera
 /compare/akaunting
 /compare/invoiceberry
+/guides
+/guides/how-to-write-an-invoice
+/guides/what-is-an-invoice
+/guides/invoice-vs-receipt
+/guides/quote-vs-invoice
+/guides/net-30
+/guides/how-to-send-an-invoice
+/guides/unpaid-invoice
+/guides/how-to-invoice-as-a-freelancer
+/guides/how-to-make-an-invoice-on-iphone
+/guides/how-to-track-invoices
 /nl/android
 /de/android
 /fr/android

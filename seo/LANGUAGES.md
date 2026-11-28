@@ -7,7 +7,7 @@
 > `npm run pages:gaps -- de` (a language), `-- de D` (and a letter). Data: [pages/](pages/);
 > then `npm run pages`.
 
-**849 language versions missing** for 129 of 144 live pages · 849 can be written now, 0 wait for a task (the **Needs** column).
+**949 language versions missing** for 139 of 154 live pages · 949 can be written now, 0 wait for a task (the **Needs** column).
 
 Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet), **–** parked on purpose (no local demand; the reason is in its row).
 
@@ -20,7 +20,8 @@ Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet
 | [I · Industry pages ("invoice app for …")](#i-industry-pages-invoice-app-for-) | 46 | 0 | 427 | none | 13 | 46 | 46 | 46 | 46 | 46 | 46 | 46 | 46 | 46 |
 | [TL · Free tools](#tl-free-tools) | 4 | 4 | 0 | none |  |  |  |  |  |  |  |  |  |  |
 | [G · Generators](#g-generators) | 5 | 1 | 40 | none | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
-| [P · Core pages, hubs, trust and legal](#p-core-pages-hubs-trust-and-legal) | 10 | 5 | 42 | none | 3 | 4 | 4 | 4 | 4 | 4 | 4 | 5 | 5 | 5 |
+| [GU · Guides](#gu-guides) | 9 | 0 | 90 | none | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 |
+| [P · Core pages, hubs, trust and legal](#p-core-pages-hubs-trust-and-legal) | 11 | 5 | 52 | none | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 6 | 6 | 6 |
 
 ## T Trade templates
 
@@ -181,6 +182,20 @@ Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet
 | G4 | /free-proforma-invoice-generator |  | · | · | · | · | · | · | · | · | · | · |
 | G5 | /free-credit-note-generator |  | · | · | · | · | · | · | · | · | · | · |
 
+## GU Guides
+
+| ID | Page | Needs | de | es | fr | nl | sv | da | nb | it | pt | pl |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| GU1 | /guides/how-to-write-an-invoice |  | · | · | · | · | · | · | · | · | · | · |
+| GU2 | /guides/what-is-an-invoice |  | · | · | · | · | · | · | · | · | · | · |
+| GU3 | /guides/invoice-vs-receipt |  | · | · | · | · | · | · | · | · | · | · |
+| GU4 | /guides/quote-vs-invoice |  | · | · | · | · | · | · | · | · | · | · |
+| GU5 | /guides/net-30 |  | · | · | · | · | · | · | · | · | · | · |
+| GU6 | /guides/how-to-send-an-invoice |  | · | · | · | · | · | · | · | · | · | · |
+| GU8 | /guides/how-to-invoice-as-a-freelancer |  | · | · | · | · | · | · | · | · | · | · |
+| GU9 | /guides/how-to-make-an-invoice-on-iphone |  | · | · | · | · | · | · | · | · | · | · |
+| GU10 | /guides/how-to-track-invoices |  | · | · | · | · | · | · | · | · | · | · |
+
 ## P Core pages, hubs, trust and legal
 
 | ID | Page | Needs | de | es | fr | nl | sv | da | nb | it | pt | pl |
@@ -195,3 +210,4 @@ Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet
 | P9 | /android | complete | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | P10 | /about | complete | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | P11 | /contact | complete | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| P20 | /guides |  | · | · | · | · | · | · | · | · | · | · |

@@ -125,6 +125,7 @@ export function GuideView({ d, updated }: { d: GuideEntry; updated: string }) {
         )}
         <FaqBlock title="Frequently asked questions" faqs={d.faqs} />
         <div className="space-y-10 py-10">
+          <RelatedLinks title="Make one now" links={d.links} />
           <RelatedLinks title="Templates for this" links={templateLinks} />
           <RelatedLinks title="Free tools" links={toolLinks} />
           <RelatedLinks

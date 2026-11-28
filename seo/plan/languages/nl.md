@@ -4640,7 +4640,7 @@
 ### GU1-nl · /guides/how-to-write-an-invoice → Dutch
 
 - [ ] **Live in nl**
-- **English page:** [how to write an invoice](../guides.md#gu1--guideshow-to-write-an-invoice) (planned: write the English page first)
+- **English page:** [how to write an invoice](https://invoicor.com/guides/how-to-write-an-invoice) (live: use it as the source)
 - **Search words:** the Dutch term for "how to write an invoice"; known local terms: rechnung schreiben (de), factuur maken (nl), comment faire une facture (fr), cómo hacer una factura (es)
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). The parent guide: the things every invoice needs (seller and buyer details, invoice number, issue and due date, line items with qty × rate, subtotal, tax, total, payment details, terms), in order, with a worked example (math checked); the extra fields some clients or countries require (PO number, VAT or tax ID, supply date), hedged, linking the country pages once they exist; three ways to make one (the free generator, a template, the app on iPhone), honest about each. FAQ: can I write an invoice by hand, do I need a business to invoice, what if I make a mistake (credit note, revised invoice).
 - **Don't:** Trade fields (the trade templates: link 3); each invoice type in depth (D pages: link deposit, final, freelance); country rules (CT and LO pages); numbering (/tools/invoice-number-generator).
@@ -4648,7 +4648,7 @@
 ### GU2-nl · /guides/what-is-an-invoice → Dutch
 
 - [ ] **Live in nl**
-- **English page:** [what is an invoice](../guides.md#gu2--guideswhat-is-an-invoice) (planned: write the English page first)
+- **English page:** [what is an invoice](https://invoicor.com/guides/what-is-an-invoice) (live: use it as the source)
 - **Search words:** the Dutch term for "what is an invoice"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). The definition in two sentences, then: who sends one and when (after the work, before payment), how it differs from a quote, a receipt and a bill (one line each, linking the two comparison guides), the kinds of invoices (a short list linking the D pages: deposit, final, hourly, commercial …), an annotated real sample, and why it matters (the record for tax, getting paid). FAQ: is an invoice a legal document, is an invoice the same as a bill, who keeps the invoice.
 - **Don't:** The step by step (/guides/how-to-write-an-invoice: link it); the comparisons in depth (/guides/invoice-vs-receipt, /guides/quote-vs-invoice); each type in depth (the D pages).
@@ -4656,7 +4656,7 @@
 ### GU3-nl · /guides/invoice-vs-receipt → Dutch
 
 - [ ] **Live in nl**
-- **English page:** [invoice vs receipt](../guides.md#gu3--guidesinvoice-vs-receipt) (planned: write the English page first)
+- **English page:** [invoice vs receipt](https://invoicor.com/guides/invoice-vs-receipt) (live: use it as the source)
 - **Search words:** the Dutch term for "invoice vs receipt"; known local terms: Rechnung oder Quittung (de), factuur of kwitantie (nl), facture ou reçu (fr), factura o recibo (es)
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). A side-by-side table (when it's sent, what it asks for or proves, the fields, who keeps it), the order in a real sale (quote → invoice → payment → receipt), when you need both and when a paid invoice is enough (marking an invoice paid: the app does that), the same job as an invoice and as a receipt. FAQ: can an invoice be a receipt, does a receipt need a number, which one do I need for taxes (hedged).
 - **Don't:** Making a receipt (/free-receipt-generator once it exists: link it); the paid invoice document (/templates/paid-invoice).
@@ -4664,7 +4664,7 @@
 ### GU4-nl · /guides/quote-vs-invoice → Dutch
 
 - [ ] **Live in nl**
-- **English page:** [quote vs invoice](../guides.md#gu4--guidesquote-vs-invoice) (planned: write the English page first)
+- **English page:** [quote vs invoice](https://invoicor.com/guides/quote-vs-invoice) (live: use it as the source)
 - **Search words:** the Dutch term for "quote vs invoice"; known local terms: Angebot vs Rechnung (de), offerte vs factuur (nl), devis vs facture (fr), presupuesto vs factura (es)
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). A table (before or after the work, binding or not, what it asks for), quote vs estimate in one paragraph (a fixed price vs a best guess), how a quote turns into an invoice (the same lines, the deposit, changes as change orders), the same job as a quote and as the final invoice. Honest: the app makes invoices, not quotes; the free estimate generator once it exists (G3). FAQ: is a quote binding (hedged), can I invoice more than the quote, does a quote need a number.
 - **Don't:** Making an estimate (/free-estimate-generator: link it); deposits (/templates/deposit-invoice); change orders (/templates/change-order-invoice).
@@ -4672,7 +4672,7 @@
 ### GU5-nl · /guides/net-30 → Dutch
 
 - [ ] **Live in nl**
-- **English page:** [net 30 payment terms](../guides.md#gu5--guidesnet-30) (planned: write the English page first)
+- **English page:** [net 30 payment terms](https://invoicor.com/guides/net-30) (live: use it as the source)
 - **Search words:** the Dutch term for "net 30 payment terms"; known local terms: Zahlungsziel (de), betalingstermijn (nl), délai de paiement (fr: LO60–LO66 has a local page, run the key check), plazo de pago (es)
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). Net 30 in one sentence (due 30 days after the invoice date), then the other terms (due on receipt, net 7/15/60/90, EOM, 2/10 net 30) in a table with what each means and who uses it; how to write terms on the invoice (the wording plus a real due date); choosing terms for small jobs vs business clients; legal limits where they exist (EU Late Payment Directive, sourced and dated); a worked example with dates. FAQ: does net 30 include weekends, when does it start, can I charge a late fee after it.
 - **Don't:** Due date math (/tools/due-date-calculator), early-payment discounts (/tools/early-payment-discount-calculator), late fees and interest (/tools/late-fee-calculator, /tools/late-payment-interest-calculator): link them, don't compute.
@@ -4680,7 +4680,7 @@
 ### GU6-nl · /guides/how-to-send-an-invoice → Dutch
 
 - [ ] **Live in nl**
-- **English page:** [how to send an invoice](../guides.md#gu6--guideshow-to-send-an-invoice) (planned: write the English page first)
+- **English page:** [how to send an invoice](https://invoicor.com/guides/how-to-send-an-invoice) (live: use it as the source)
 - **Search words:** the Dutch term for "how to send an invoice"; known local terms: Rechnung per E-Mail versenden (de), factuur versturen (nl), envoyer une facture (fr), enviar una factura (es)
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). The ways (email with a PDF, a link, a message app, post) and when each fits; three sample invoice emails with subject lines (a new client, a regular client, a large job with a deposit already paid); naming the PDF; when to send. One hedged paragraph on B2B e-invoicing coming in Europe. Honest app facts: the app shares the PDF by email or any app from the iPhone share sheet (BRAND.md §10). FAQ: should the invoice be in the email body, how do I know they got it, can I send it by WhatsApp.
 - **Don't:** Reminders after the due date (/guides/unpaid-invoice); e-invoicing rules per country (the LO pages).
@@ -4688,7 +4688,7 @@
 ### GU8-nl · /guides/how-to-invoice-as-a-freelancer → Dutch
 
 - [ ] **Live in nl**
-- **English page:** [how to invoice as a freelancer](../guides.md#gu8--guideshow-to-invoice-as-a-freelancer) (planned: write the English page first)
+- **English page:** [how to invoice as a freelancer](https://invoicor.com/guides/how-to-invoice-as-a-freelancer) (live: use it as the source)
 - **Search words:** the Dutch term for "how to invoice as a freelancer"; known local terms: als Freiberufler Rechnung schreiben (de), factureren als zzp'er (nl), facturer en freelance (fr), cómo facturar como autónomo (es)
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). The process from the first client: agree the rate and terms in writing, what to ask the client for (legal name, billing email, PO number, tax ID), how to bill (per project, hourly, day rate, deposit then final: link the D pages), send and track, set money aside for tax (hedged per country), foreign clients (currency, reverse charge: link). A worked first freelance invoice. Only what BRAND.md §10 backs up. FAQ: do I need a business to invoice, a client asks for a W-9 or a tax number, how much to charge (link /tools/hourly-rate-calculator).
 - **Don't:** The freelance invoice document (/templates/freelance-invoice), the app pitch (/industries/freelancers once it exists), the field templates (design, writing, web): link them.
@@ -4696,7 +4696,7 @@
 ### GU9-nl · /guides/how-to-make-an-invoice-on-iphone → Dutch
 
 - [ ] **Live in nl**
-- **English page:** [how to make an invoice on iphone](../guides.md#gu9--guideshow-to-make-an-invoice-on-iphone) (planned: write the English page first)
+- **English page:** [how to make an invoice on iphone](https://invoicor.com/guides/how-to-make-an-invoice-on-iphone) (live: use it as the source)
 - **Search words:** the Dutch term for "how to make an invoice on iphone"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). The honest options on an iPhone: a Pages or Numbers template, a web generator in Safari (ours, free), an invoice app (Invoicor: the steps with real app screens, from a new client to sending the PDF). A comparison table (time, look, saved clients, numbering, paid status). Only what BRAND.md §10 backs up; say what the app doesn't do (no estimates, reminders or recurring invoices). FAQ: is it free, can I add my logo, can I send it by WhatsApp.
 - **Don't:** The feature list (/features once it exists), pricing (/#pricing), the help pages per screen (/help).
@@ -4704,7 +4704,7 @@
 ### GU10-nl · /guides/how-to-track-invoices → Dutch
 
 - [ ] **Live in nl**
-- **English page:** [how to track invoices](../guides.md#gu10--guideshow-to-track-invoices) (planned: write the English page first)
+- **English page:** [how to track invoices](https://invoicor.com/guides/how-to-track-invoices) (live: use it as the source)
 - **Search words:** the Dutch term for "how to track invoices"; known local terms: Rechnungen im Blick behalten / offene Posten (de), facturen bijhouden (nl), suivi des factures (fr), control de facturas (es)
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). Seller's side: the statuses an invoice goes through (draft, sent, paid, overdue, cancelled), three ways to keep track (a spreadsheet with the columns to use, accounting software, an invoice app) with what each costs in time, a weekly 10-minute routine (what's due, what's late, who to chase), numbering so nothing goes missing, what to keep for tax and for how long (hedged, link the country rules). Honest app facts: the app shows each invoice's paid status and keeps the history (BRAND.md §10); it doesn't sync with a bank or send reminders. FAQ: how long to keep invoices, spreadsheet or app, what counts as overdue.
 - **Don't:** Chasing a late payment (/guides/unpaid-invoice); numbering math (/tools/invoice-number-generator); accounts payable (bills you receive): not our angle.
@@ -4842,7 +4842,7 @@
 ### P20-nl · /guides → Dutch
 
 - [ ] **Live in nl**
-- **English page:** [invoicing guides](../core.md#p20--guides) (planned: write the English page first)
+- **English page:** [invoicing guides](https://invoicor.com/guides) (live: use it as the source)
 - **Search words:** the Dutch term for "invoicing guides"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). The hub of the GU guides (RULES.md §5 P, hubs): H1, a 2–3 sentence intro, a card per guide (from the data), a short explainer that walks an invoice from quote to payment and links each guide at its step, FAQ (3–5), one CTA. JSON-LD CollectionPage with an ItemList.
 - **Don't:** The templates hub (/templates) and the tools hub (/tools): link them.

@@ -3,17 +3,17 @@
 > **Generated, don't edit by hand.** Rules: [RULES.md](../RULES.md); pages and briefs:
 > `seo/pages/`; then `npm run pages`. Back to the [plan](../PLAN.md).
 
-**11 done · 9 planned**
+**12 done · 8 planned**
 
 ## Direction
 
 URL, key, sections, what these pages can and can't do, links and languages: [RULES.md § P · Core pages, hubs, trust and legal](../RULES.md#p--core-pages-hubs-trust-and-legal).
 
-## Done (11): don't build these again
+## Done (12): don't build these again
 
-**P1** `/` invoice app iphone · **P2** `/templates` invoice templates · **P3** `/industries` invoicing software by industry · **P4** `/compare` invoice app alternatives · **P5** `/help` invoicor help · **P6** `/affiliate` invoicor affiliate program · **P7** `/terms` invoicor terms of service · **P8** `/privacy` invoicor privacy policy · **P9** `/android` invoicor for android: coming soon · **P10** `/about` about invoicor · **P11** `/contact` contact invoicor
+**P1** `/` invoice app iphone · **P2** `/templates` invoice templates · **P3** `/industries` invoicing software by industry · **P4** `/compare` invoice app alternatives · **P5** `/help` invoicor help · **P6** `/affiliate` invoicor affiliate program · **P7** `/terms` invoicor terms of service · **P8** `/privacy` invoicor privacy policy · **P9** `/android` invoicor for android: coming soon · **P10** `/about` about invoicor · **P11** `/contact` contact invoicor · **P20** `/guides` invoicing guides
 
-## Planned (9)
+## Planned (8)
 
 ### P12–P15: Features, security, the countries hub and the German Impressum (4)
 
@@ -74,13 +74,3 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Write about:** On hold: the generator already makes PDFs; check for overlap before building (chunk 53).
 - **Don't write about:** The free generator (/free-invoice-generator).
 - **Notes:** Big-volume quick wins
-
-### P20–P20: The guides hub (1)
-
-#### P20 · /guides
-
-- **Key:** invoicing guides · also: how to invoice; invoice guide
-- **Group:** P20–P20 · **Score:** not scored · **Intent:** hub · **Languages:** yes
-- **Write about:** Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). The hub of the GU guides (RULES.md §5 P, hubs): H1, a 2–3 sentence intro, a card per guide (from the data), a short explainer that walks an invoice from quote to payment and links each guide at its step, FAQ (3–5), one CTA. JSON-LD CollectionPage with an ItemList.
-- **Don't write about:** The templates hub (/templates) and the tools hub (/tools): link them.
-- **Notes:** a language version once that language has guides

@@ -87,6 +87,10 @@ export const guideSchema = z.looseObject({
   tools: z.array(z.string()).default([]),
   /** Other guides (slugs in this file). */
   related: z.array(link).default([]),
+  /** Other pages on this site to act on the guide (the free generators): internal paths only. */
+  links: z
+    .array(z.object({ title: z.string().min(1), href: z.string().regex(/^\/[a-z0-9/-]*$/) }))
+    .default([]),
 });
 
 const comparisonSchema = z.looseObject({

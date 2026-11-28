@@ -7,7 +7,7 @@
 > Is a key taken? `npm run pages -- --check "plumbing deposit invoice"` (`--lang de` for German).
 > The site test fails when this file or the CSV is behind the site.
 
-**427 live pages** · last change 2026-11-28 · 787 more planned in [PLAN.md](PLAN.md)
+**438 live pages** · last change 2026-11-28 · 776 more planned in [PLAN.md](PLAN.md)
 
 ## Counts
 
@@ -15,6 +15,7 @@
 |---|---|---|
 | other English pages | 13 | generator 5, legal 2, trust 2, home 1, support 1, program 1, android 1 |
 | /compare | 37 | compare 36, hub 1 |
+| /guides | 11 | guide 10, hub 1 |
 | /industries | 48 | industry 47, hub 1 |
 | /templates | 82 | template 65, template (invoice type) 16, hub 1 |
 | /tools | 4 | tool 4 |
@@ -44,15 +45,16 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | compare | en-only | 36 | 0 |  |
 | tool | yes | 4 | 4 |  |
 | generator | yes | 5 | 1 | 40 |
+| guide | yes, en-only | 10 | 0 | 90 |
 | home | yes | 1 | 1 |  |
-| hub | yes, en-only | 3 | 0–2 | 12 |
+| hub | yes, en-only | 4 | 0–2 | 22 |
 | support | yes | 1 | 1 |  |
 | program | yes | 1 | 0 | 10 |
 | legal | yes | 2 | 0 | 20 |
 | android | yes | 1 | 1 |  |
 | trust | yes | 2 | 2 |  |
 
-**1247 language versions still to write** for live pages.
+**1347 language versions still to write** for live pages.
 
 ### invoicor.com: page type × language
 
@@ -65,8 +67,9 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | compare | 36 | · | · | · | · | · | · | · | · | · | · |
 | tool | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
 | generator | 5 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| guide | 10 | · | · | · | · | · | · | · | · | · | · |
 | home | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
-| hub | 3 | 1 | 2 | 1 | 1 | · | · | · | 1 | 1 | 1 |
+| hub | 4 | 1 | 2 | 1 | 1 | · | · | · | 1 | 1 | 1 |
 | support | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 | program | 1 | · | · | · | · | · | · | · | · | · | · |
 | legal | 2 | · | · | · | · | · | · | · | · | · | · |
@@ -77,7 +80,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 
 | Date | Pages | What |
 |---|---|---|
-| 2026-11-28 | 172 | compare 16, template 15, industry 4, generator 4, translations 133 (10 languages: template (invoice type) 53, template (trade) 50, trust 20, industry 10) |
+| 2026-11-28 | 183 | compare 16, template 15, guide 10, industry 4, generator 4, hub 1, translations 133 (10 languages: template (invoice type) 53, template (trade) 50, trust 20, industry 10) |
 | 2026-11-27 | 48 | template (invoice type) 16, trust 2, translations 30 (7 languages: template (invoice type) 12, template 10, hub 8) |
 | 2026-11-26 | 53 | template 30, industry 23 |
 | 2026-11-18 | 124 | template 10, industry 10, compare 10, tool 4, hub 3, legal 2, generator 1, home 1, support 1, program 1, android 1, translations 80 (10 languages: tool 40, generator 10, home 10, support 10, android 10) |
@@ -155,6 +158,22 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /compare/xero | xero alternative | compare | en-only | 2026-11-17 |
 | /compare/zervant | zervant alternative | compare | en-only | 2026-11-18 |
 | /compare/zoho-invoice | zoho invoice alternative | compare | en-only | 2026-11-17 |
+
+### /guides (11)
+
+| URL | Key | Type | Languages | Made |
+|---|---|---|---|---|
+| /guides | invoicing guides | hub | yes | 2026-11-28 |
+| /guides/how-to-invoice-as-a-freelancer | how to invoice as a freelancer | guide | yes | 2026-11-28 |
+| /guides/how-to-make-an-invoice-on-iphone | how to make an invoice on iphone | guide | yes | 2026-11-28 |
+| /guides/how-to-send-an-invoice | how to send an invoice | guide | yes | 2026-11-28 |
+| /guides/how-to-track-invoices | how to track invoices | guide | yes | 2026-11-28 |
+| /guides/how-to-write-an-invoice | how to write an invoice | guide | yes | 2026-11-28 |
+| /guides/invoice-vs-receipt | invoice vs receipt | guide | yes | 2026-11-28 |
+| /guides/net-30 | net 30 payment terms | guide | yes | 2026-11-28 |
+| /guides/quote-vs-invoice | quote vs invoice | guide | yes | 2026-11-28 |
+| /guides/unpaid-invoice | how to follow up on an unpaid invoice | guide | en-only | 2026-11-28 |
+| /guides/what-is-an-invoice | what is an invoice | guide | yes | 2026-11-28 |
 
 ### /industries (48)
 

@@ -8,7 +8,7 @@
 > exists today: [PAGES.md](PAGES.md). Data: [pages/](pages/) (`id`, `brief`,
 > `avoid`), groups and tasks: `scripts/pages-items.mjs`. After any change: `npm run pages`.
 
-**427 / 4,000 pages live** (11%) · planned: 676 English and local pages + 5,488 language versions · **6,591 when everything is built** (fewer after the demand gate parks the weak ones)
+**438 / 4,000 pages live** (11%) · planned: 665 English and local pages + 5,488 language versions · **6,591 when everything is built** (fewer after the demand gate parks the weak ones)
 
 ## How to run
 
@@ -43,39 +43,39 @@ Say which: "do D4" (one page and its language versions), "do D4-de" (one languag
 | [Country pages (English)](#country-pages-english-ct) | CT1–CT39 | 6 | 0 | 39 | 0/10 |
 | [Local pages (in the country's own language)](#local-pages-in-the-countrys-own-language-lo) | LO1–LO74 | 8 | 0 | 71 | none |
 | [Generators](#generators-g) | G1–G10 | 3 | 5 | 5 | 10/100 |
-| [Guides](#guides-gu) | GU1–GU10 | 1 | 0 | 10 | 0/90 |
-| [Core pages, hubs, trust and legal](#core-pages-hubs-trust-and-legal-p) | P1–P20 | 5 | 11 | 9 | 58/130 |
+| [Guides](#guides-gu) | GU1–GU10 | 1 | 10 | 0 | 0/90 |
+| [Core pages, hubs, trust and legal](#core-pages-hubs-trust-and-legal-p) | P1–P20 | 5 | 12 | 8 | 58/130 |
 
 ## Best next (by score)
 
-The groups that can be built now (no task in the way), best first: the average `score` of their planned pages (blank counts as 3; how to score: [RULES.md §3](RULES.md#3-planning-new-items)), ties in the suggested order below. 215 of 676 planned pages are scored.
+The groups that can be built now (no task in the way), best first: the average `score` of their planned pages (blank counts as 3; how to score: [RULES.md §3](RULES.md#3-planning-new-items)), ties in the suggested order below. 205 of 665 planned pages are scored.
 
 | # | Group | Pages to build | Score | Scored |
 |---|---|---|---|---|
-| 1 | [GU1–GU10](#gu1gu10-guides-i-writing-sending-and-getting-paid-for-an-invoice) Guides I: writing, sending and getting paid for an invoice | 10 | 3.9 | 10/10 |
-| 2 | [T51–T60](#t51t60-10-trades-notary-home-inspection-it-services-) 10 trades: notary, home inspection, IT services … | 10 | 3.2 | 3/10 |
-| 3 | [TL5–TL15](#tl5tl15-free-tools-i) Free tools I | 11 | 3.2 | 6/11 |
-| 4 | [I138–I143](#i138i143-one-trade-per-page-split-the-combined-industry-pages) One trade per page: split the combined industry pages | 6 | 3.2 | 3/6 |
-| 5 | [T101–T120](#t101t120-professional-wellness-care) Professional, wellness, care | 20 | 3.1 | 8/20 |
-| 6 | [B1–B20](#b1b20-billing-types-i) Billing types I | 17 | 3.1 | 6/17 |
-| 7 | [T81–T100](#t81t100-makers-repair-transport-events) Makers, repair, transport, events | 20 | 3.0 | 3/20 |
-| 8 | [P20–P20](#p20p20-the-guides-hub) The guides hub | 1 | 3.0 | 0/1 |
-| 9 | [T61–T80](#t61t80-home-and-property-services) Home and property services | 20 | 3.0 | 0/20 |
-| 10 | [I153–I162](#i153i162-specialist-contractors) Specialist contractors | 4 | 3.0 | 2/4 |
-| 11 | [LO13–LO32](#lo13lo32-local-rivals-in-their-own-language-hl9) Local rivals, in their own language (HL9) | 20 | 3.0 | 0/20 |
-| 12 | [TL55–TL62](#tl55tl62-tax-tools-for-the-self-employed) Tax tools for the self-employed | 8 | 3.0 | 2/8 |
-| 13 | [TL46–TL54](#tl46tl54-vat-and-gst-calculators-per-country-english) VAT and GST calculators per country (English) | 9 | 3.0 | 0/9 |
-| 14 | [D21–D30](#d21d30-invoice-types-ii-special-cases-self-billing-revised-paid-po-) Invoice types II: special cases (self-billing, revised, paid, PO …) | 10 | 3.0 | 0/10 |
-| 15 | [B21–B40](#b21b40-billing-types-ii) Billing types II | 20 | 3.0 | 0/20 |
+| 1 | [T51–T60](#t51t60-10-trades-notary-home-inspection-it-services-) 10 trades: notary, home inspection, IT services … | 10 | 3.2 | 3/10 |
+| 2 | [TL5–TL15](#tl5tl15-free-tools-i) Free tools I | 11 | 3.2 | 6/11 |
+| 3 | [I138–I143](#i138i143-one-trade-per-page-split-the-combined-industry-pages) One trade per page: split the combined industry pages | 6 | 3.2 | 3/6 |
+| 4 | [T101–T120](#t101t120-professional-wellness-care) Professional, wellness, care | 20 | 3.1 | 8/20 |
+| 5 | [B1–B20](#b1b20-billing-types-i) Billing types I | 17 | 3.1 | 6/17 |
+| 6 | [T81–T100](#t81t100-makers-repair-transport-events) Makers, repair, transport, events | 20 | 3.0 | 3/20 |
+| 7 | [T61–T80](#t61t80-home-and-property-services) Home and property services | 20 | 3.0 | 0/20 |
+| 8 | [I153–I162](#i153i162-specialist-contractors) Specialist contractors | 4 | 3.0 | 2/4 |
+| 9 | [LO13–LO32](#lo13lo32-local-rivals-in-their-own-language-hl9) Local rivals, in their own language (HL9) | 20 | 3.0 | 0/20 |
+| 10 | [TL55–TL62](#tl55tl62-tax-tools-for-the-self-employed) Tax tools for the self-employed | 8 | 3.0 | 2/8 |
+| 11 | [TL46–TL54](#tl46tl54-vat-and-gst-calculators-per-country-english) VAT and GST calculators per country (English) | 9 | 3.0 | 0/9 |
+| 12 | [D21–D30](#d21d30-invoice-types-ii-special-cases-self-billing-revised-paid-po-) Invoice types II: special cases (self-billing, revised, paid, PO …) | 10 | 3.0 | 0/10 |
+| 13 | [B21–B40](#b21b40-billing-types-ii) Billing types II | 20 | 3.0 | 0/20 |
+| 14 | [T121–T140](#t121t140-beauty-creative-specialist) Beauty, creative, specialist | 20 | 3.0 | 2/20 |
+| 15 | [P12–P15](#p12p15-features-security-the-countries-hub-and-the-german-impressum) Features, security, the countries hub and the German Impressum | 4 | 3.0 | 0/4 |
 
-And 38 more ready groups. Waiting for a task: **S4** (TL26–TL45, TL76–TL90, TL91–TL106, TL107–TL113) · **S8** (G6–G10) · **S3** (CT1–CT7, CT8–CT13, CT14–CT23, CT24–CT31, CT32–CT35, CT36–CT39, LO1–LO12, LO33–LO40, LO41–LO45, LO46–LO51, LO52–LO59, LO60–LO66, LO67–LO71) · **S5** (P16–P19).
+And 36 more ready groups. Waiting for a task: **S4** (TL26–TL45, TL76–TL90, TL91–TL106, TL107–TL113) · **S8** (G6–G10) · **S3** (CT1–CT7, CT8–CT13, CT14–CT23, CT24–CT31, CT32–CT35, CT36–CT39, LO1–LO12, LO33–LO40, LO41–LO45, LO46–LO51, LO52–LO59, LO60–LO66, LO67–LO71) · **S5** (P16–P19).
 
 ## Suggested order
 
 The groups and tasks in the order that pays off most (parents first, bigger searches first, code
 before the pages that need it). A group's language versions follow once its English pages are live.
 
-~~S1~~ → ~~D1–D20~~ → ~~P10–P11~~ → ~~T141–T156~~ → ~~I144–I152~~ → ~~C21–C40~~ → **TL5–TL15** → **TL63–TL75** → ~~S6~~ → ~~G2–G5~~ → **S5** → **P16–P19** → ~~S7~~ → **GU1–GU10** → **P20–P20** → **B1–B20** → **I138–I143** → **I134–I137** → **T51–T60** → **S2** → **T61–T80** → **I44–I53** → **I153–I162** → **S3** → **CT1–CT7** → **LO13–LO32** → **LO1–LO12** → **LO33–LO40** → **TL16–TL25** → **TL55–TL62** → **TL46–TL54** → **D21–D30** → **T81–T100** → **I54–I73** → **CT8–CT13** → **LO41–LO45** → **T101–T120** → **I74–I93** → **B21–B40** → **T121–T140** → **I94–I113** → **I114–I133** → **S4** → **TL26–TL45** → **S8** → **G6–G10** → **P12–P15** → **CT14–CT23** → **C41–C48** → **C49–C54** → **C88–C92** → **T157–T174** → **T175–T192** → **T193–T207** → **T208–T222** → **T223–T237** → **T238–T252** → **T253–T262** → **T263–T274** → **T275–T289** → **T290–T301** → **T302–T313** → **LO46–LO51** → **LO52–LO59** → **LO60–LO66** → **LO67–LO71** → **CT36–CT39** → **C60–C68** → **C69–C74** → **C75–C81** → **C93–C97** → **C55–C59** → **C82–C87** → **TL91–TL106** → **TL107–TL113** → **TL76–TL90** → **CT24–CT31** → **CT32–CT35** → **I163–I169** → **I170–I179** → **I180–I190** → **I191–I200** → **I201–I209** → **I210–I220** → **I221–I230** → **I231–I239**
+~~S1~~ → ~~D1–D20~~ → ~~P10–P11~~ → ~~T141–T156~~ → ~~I144–I152~~ → ~~C21–C40~~ → **TL5–TL15** → **TL63–TL75** → ~~S6~~ → ~~G2–G5~~ → **S5** → **P16–P19** → ~~S7~~ → ~~GU1–GU10~~ → ~~P20–P20~~ → **B1–B20** → **I138–I143** → **I134–I137** → **T51–T60** → **S2** → **T61–T80** → **I44–I53** → **I153–I162** → **S3** → **CT1–CT7** → **LO13–LO32** → **LO1–LO12** → **LO33–LO40** → **TL16–TL25** → **TL55–TL62** → **TL46–TL54** → **D21–D30** → **T81–T100** → **I54–I73** → **CT8–CT13** → **LO41–LO45** → **T101–T120** → **I74–I93** → **B21–B40** → **T121–T140** → **I94–I113** → **I114–I133** → **S4** → **TL26–TL45** → **S8** → **G6–G10** → **P12–P15** → **CT14–CT23** → **C41–C48** → **C49–C54** → **C88–C92** → **T157–T174** → **T175–T192** → **T193–T207** → **T208–T222** → **T223–T237** → **T238–T252** → **T253–T262** → **T263–T274** → **T275–T289** → **T290–T301** → **T302–T313** → **LO46–LO51** → **LO52–LO59** → **LO60–LO66** → **LO67–LO71** → **CT36–CT39** → **C60–C68** → **C69–C74** → **C75–C81** → **C93–C97** → **C55–C59** → **C82–C87** → **TL91–TL106** → **TL107–TL113** → **TL76–TL90** → **CT24–CT31** → **CT32–CT35** → **I163–I169** → **I170–I179** → **I180–I190** → **I191–I200** → **I201–I209** → **I210–I220** → **I221–I230** → **I231–I239**
 
 ## Tasks (S): code, no pages
 
@@ -1600,17 +1600,17 @@ Rules: [RULES.md § GU · Guides](RULES.md#gu--guides) · every brief: [plan/gui
 
 ### GU1–GU10: Guides I: writing, sending and getting paid for an invoice
 
-- [ ] **GU1–GU10** · 0/10 live · needs task S7 · a new page type: one group, then wait for it to index (RULES.md §2) · [languages](#gu1gu10-in-every-language): 0/90
-  - [ ] **GU1** [/guides/how-to-write-an-invoice](plan/guides.md#gu1--guideshow-to-write-an-invoice) how to write an invoice · score 4
-  - [ ] **GU2** [/guides/what-is-an-invoice](plan/guides.md#gu2--guideswhat-is-an-invoice) what is an invoice · score 4
-  - [ ] **GU3** [/guides/invoice-vs-receipt](plan/guides.md#gu3--guidesinvoice-vs-receipt) invoice vs receipt · score 4
-  - [ ] **GU4** [/guides/quote-vs-invoice](plan/guides.md#gu4--guidesquote-vs-invoice) quote vs invoice · score 4
-  - [ ] **GU5** [/guides/net-30](plan/guides.md#gu5--guidesnet-30) net 30 payment terms · score 4
-  - [ ] **GU6** [/guides/how-to-send-an-invoice](plan/guides.md#gu6--guideshow-to-send-an-invoice) how to send an invoice · score 4
-  - [ ] **GU7** [/guides/unpaid-invoice](plan/guides.md#gu7--guidesunpaid-invoice) how to follow up on an unpaid invoice · score 4
-  - [ ] **GU8** [/guides/how-to-invoice-as-a-freelancer](plan/guides.md#gu8--guideshow-to-invoice-as-a-freelancer) how to invoice as a freelancer · score 4
-  - [ ] **GU10** [/guides/how-to-track-invoices](plan/guides.md#gu10--guideshow-to-track-invoices) how to track invoices · score 4
-  - [ ] **GU9** [/guides/how-to-make-an-invoice-on-iphone](plan/guides.md#gu9--guideshow-to-make-an-invoice-on-iphone) how to make an invoice on iphone · score 3
+- [x] **GU1–GU10** · 10/10 live · needs task S7 · a new page type: one group, then wait for it to index (RULES.md §2) · [languages](#gu1gu10-in-every-language): 0/90
+  - [x] **GU1** [/guides/how-to-write-an-invoice](https://invoicor.com/guides/how-to-write-an-invoice) how to write an invoice
+  - [x] **GU2** [/guides/what-is-an-invoice](https://invoicor.com/guides/what-is-an-invoice) what is an invoice
+  - [x] **GU3** [/guides/invoice-vs-receipt](https://invoicor.com/guides/invoice-vs-receipt) invoice vs receipt
+  - [x] **GU4** [/guides/quote-vs-invoice](https://invoicor.com/guides/quote-vs-invoice) quote vs invoice
+  - [x] **GU5** [/guides/net-30](https://invoicor.com/guides/net-30) net 30 payment terms
+  - [x] **GU6** [/guides/how-to-send-an-invoice](https://invoicor.com/guides/how-to-send-an-invoice) how to send an invoice
+  - [x] **GU7** [/guides/unpaid-invoice](https://invoicor.com/guides/unpaid-invoice) how to follow up on an unpaid invoice
+  - [x] **GU8** [/guides/how-to-invoice-as-a-freelancer](https://invoicor.com/guides/how-to-invoice-as-a-freelancer) how to invoice as a freelancer
+  - [x] **GU10** [/guides/how-to-track-invoices](https://invoicor.com/guides/how-to-track-invoices) how to track invoices
+  - [x] **GU9** [/guides/how-to-make-an-invoice-on-iphone](https://invoicor.com/guides/how-to-make-an-invoice-on-iphone) how to make an invoice on iphone
 
 ## Core pages, hubs, trust and legal (P)
 
@@ -1653,8 +1653,8 @@ Rules: [RULES.md § P · Core pages, hubs, trust and legal](RULES.md#p--core-pag
 
 ### P20–P20: The guides hub
 
-- [ ] **P20–P20** · 0/1 live · needs task S7 · [languages](#p20p20-in-every-language): 0/10
-  - [ ] **P20** [/guides](plan/core.md#p20--guides) invoicing guides
+- [x] **P20–P20** · 1/1 live · needs task S7 · [languages](#p20p20-in-every-language): 0/10
+  - [x] **P20** [/guides](https://invoicor.com/guides) invoicing guides
 
 ## Languages
 

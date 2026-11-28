@@ -1,1 +1,1697 @@
-[]
+[
+  {
+    "slug": "how-to-write-an-invoice",
+    "title": "How to Write an Invoice: Step by Step (+ Example) | Invoicor",
+    "meta_description": "How to write an invoice that gets paid: the details it must show, in order, with a worked example and the mistakes that delay payment.",
+    "h1": "How to write an invoice",
+    "subtitle": "The details every invoice needs, in the order clients expect them, with a worked example you can copy.",
+    "answer": "Put your business details and your client's at the top, give the invoice a unique number and a date, list what you did or sold with quantities and prices, add tax if you charge it, and finish with the total, the due date and how to pay. That's an invoice most clients will pay without a question.",
+    "sections": [
+      {
+        "id": "the-details",
+        "heading": "The details every invoice needs",
+        "paragraphs": [
+          "An invoice is a request for payment, but it's also a record your client files and your accountant reads. Each detail answers a question one of them would otherwise ask you. Most countries add a few rules of their own, but these appear on almost every invoice in the world."
+        ],
+        "points": [
+          {
+            "title": "The word “Invoice” and a unique number",
+            "text": "Number invoices in one running sequence (INV-0001, INV-0002) and never reuse a number. Many tax offices expect sequential numbers without gaps."
+          },
+          {
+            "title": "The invoice date and the due date",
+            "text": "The date you issue it and the date payment is due. A real date (“due 12 December”) works better than “net 30” on its own."
+          },
+          {
+            "title": "Your business details",
+            "text": "Your name or business name, address, email and phone, and your tax or VAT number where your country requires one."
+          },
+          {
+            "title": "Your client's details",
+            "text": "Their name or company, address and, for business clients, their purchase order number or reference if they gave you one."
+          },
+          {
+            "title": "What you're charging for",
+            "text": "One line per item or service, with a clear description, the quantity, the price per unit and the line total."
+          },
+          {
+            "title": "Totals and tax",
+            "text": "The subtotal, any discount, the tax rate and amount, and the total due."
+          },
+          {
+            "title": "How to pay",
+            "text": "Your bank details or a payment link, and your payment terms."
+          }
+        ]
+      },
+      {
+        "id": "step-by-step",
+        "heading": "Step by step",
+        "paragraphs": [
+          "Start with the header: your logo if you have one, then your business details on one side and your client's on the other. Add the invoice number, the issue date and the due date where they stand out.",
+          "Next, the line items. Describe the work the way your client would recognise it: “Kitchen tap replaced, including new cartridge” beats “Plumbing”. Use a quantity and unit price even for a fixed job (1 × $450), so the maths is visible.",
+          "Then the totals: subtotal, discount if any, tax at your rate, and the total due. Check the maths once more, since a wrong total is the fastest way to a delayed payment.",
+          "Finish with the payment section and a short note: how to pay, when, and a thank you. Save it as a PDF, so it looks the same on every screen, and send it the day the work is done."
+        ],
+        "points": []
+      },
+      {
+        "id": "extra-fields",
+        "heading": "Details some clients and countries require",
+        "paragraphs": [
+          "Business clients often need their purchase order (PO) number on the invoice before their accounts team can pay it; ask for it when you start the job. In the EU, an invoice to a VAT-registered business in another member state usually shows both VAT numbers and a reverse-charge note instead of VAT. Some countries require the date the service was delivered as well as the invoice date.",
+          "These rules vary, so check your tax office's guidance for your country. If you're below the VAT or GST registration threshold, many countries expect a short note saying why no tax is charged."
+        ],
+        "points": []
+      },
+      {
+        "id": "ways-to-make-one",
+        "heading": "Three ways to make one",
+        "paragraphs": [
+          "You can make an invoice in a word processor or spreadsheet, in a free online generator, or in an invoice app. A word document is fine for one invoice but slow for the tenth, and easy to get wrong when you copy last month's. A generator fills in the layout and the maths for you and gives you a PDF. An app also keeps your clients, items and numbering, so the next invoice takes a minute."
+        ],
+        "points": [],
+        "table": [
+          [
+            "Way",
+            "Good for",
+            "Watch out for"
+          ],
+          [
+            "Word or spreadsheet",
+            "One-off invoices",
+            "Copy errors, numbering by hand"
+          ],
+          [
+            "Free online generator",
+            "Occasional invoices",
+            "Keep your own copy of each PDF"
+          ],
+          [
+            "Invoice app",
+            "Regular invoicing",
+            "A subscription once you outgrow the free plan"
+          ]
+        ]
+      }
+    ],
+    "example": {
+      "title": "A worked example",
+      "intro": "A small plumbing job, invoiced the same afternoon.",
+      "body": "INVOICE INV-0042\nIssued: 28 November 2026 · Due: 12 December 2026\n\nFrom: Rivera Plumbing, 14 Mill Road, Springfield · billing@riveraplumbing.com\nTo: Dana Kim, 22 Elm Court, Springfield\n\nKitchen tap replaced, new cartridge fitted   1 × $185.00 = $185.00\nCall-out and first hour of labour            1 × $95.00  = $95.00\nAdditional labour                          0.5 × $80.00  = $40.00\n\nSubtotal $320.00 · Sales tax (0%) $0.00 · Total due $320.00\n\nPay by bank transfer to Rivera Plumbing, account 12345678, or online at pay.riveraplumbing.com. Thank you!"
+    },
+    "mistakes": [
+      {
+        "title": "No due date",
+        "text": "Without a date, the invoice drifts to the bottom of the pile. Put the actual due date on it, not just the terms."
+      },
+      {
+        "title": "Vague descriptions",
+        "text": "“Work done: $320” invites questions. Describe each line so the client recognises it."
+      },
+      {
+        "title": "Reusing or skipping numbers",
+        "text": "A repeated number confuses everyone's records and can raise questions in a tax inspection. Keep one running sequence."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I write an invoice by hand?",
+        "answer": "Yes, a handwritten invoice is valid in most places if it has the required details. A PDF is easier to send, read and keep, and it's harder to misread a total."
+      },
+      {
+        "question": "Do I need a business to send an invoice?",
+        "answer": "No. In most countries a self-employed person can invoice under their own name. Add a business name if you have one, and any tax number you're required to show."
+      },
+      {
+        "question": "What if I make a mistake on an invoice I already sent?",
+        "answer": "Don't edit the sent invoice. Send a credit note for the wrong part and, if needed, a new corrected invoice with a new number."
+      },
+      {
+        "question": "Should I send an invoice as a PDF?",
+        "answer": "Usually, yes: a PDF looks the same on every device and can't be changed by accident. Some countries are moving business invoices to structured e-invoices; check yours if you invoice businesses in Europe."
+      },
+      {
+        "question": "How soon should I send an invoice?",
+        "answer": "The day the work is done or the goods are delivered. Invoices sent quickly get paid sooner."
+      }
+    ],
+    "templates": [
+      "freelance-invoice",
+      "service-invoice",
+      "deposit-invoice",
+      "plumbing"
+    ],
+    "tools": [
+      "/tools/vat-calculator"
+    ],
+    "related": [
+      {
+        "name": "What is an invoice?",
+        "slug": "what-is-an-invoice"
+      },
+      {
+        "name": "How to send an invoice",
+        "slug": "how-to-send-an-invoice"
+      },
+      {
+        "name": "Net 30 payment terms",
+        "slug": "net-30"
+      }
+    ],
+    "links": [
+      {
+        "title": "Free invoice generator",
+        "href": "/free-invoice-generator"
+      }
+    ]
+  },
+  {
+    "slug": "what-is-an-invoice",
+    "title": "What Is an Invoice? Meaning, Example and Types | Invoicor",
+    "meta_description": "What an invoice is, who sends one and when, how it differs from a quote, receipt and bill, and an annotated example of a real invoice.",
+    "h1": "What is an invoice?",
+    "subtitle": "The definition in plain words, what an invoice does for you and your client, and what a real one looks like.",
+    "answer": "An invoice is a document a seller sends a buyer to request payment for goods or services delivered. It lists what was supplied, the price, any tax and when payment is due, and it becomes the record of the sale for both sides' books and taxes.",
+    "sections": [
+      {
+        "id": "what-it-does",
+        "heading": "What an invoice does",
+        "paragraphs": [
+          "An invoice does three jobs at once. It asks for payment: it tells the client how much they owe, by when and how to pay. It records the sale: your client's accounts team files it to justify the payment, and you keep it as proof of income. And it supports tax: where you charge VAT, GST or sales tax, the invoice is the document that shows it, and in many countries a business client needs a proper invoice to reclaim VAT.",
+          "That's why invoices have a fairly fixed set of details. Each one serves one of those jobs: the number and date for the records, the line items and totals for the payment, and the tax numbers and rates for the tax office."
+        ],
+        "points": []
+      },
+      {
+        "id": "who-and-when",
+        "heading": "Who sends an invoice, and when",
+        "paragraphs": [
+          "Anyone who sells to a client who pays later: freelancers, tradespeople, consultants, shops selling to businesses, wholesalers. Most invoices are sent after the work is done or the goods are delivered. Some come before: a deposit invoice asks for part of the price up front, and a proforma invoice gives the buyer the price before delivery.",
+          "Shops and restaurants usually don't invoice private customers who pay on the spot; a till receipt does that job. Invoices are for sales where payment follows the document, or where the buyer needs a formal record."
+        ],
+        "points": []
+      },
+      {
+        "id": "compared",
+        "heading": "Invoice, quote, receipt and bill",
+        "paragraphs": [
+          "These documents follow a sale from start to finish, and people mix them up. The difference is when they're sent and what they ask for."
+        ],
+        "points": [],
+        "table": [
+          [
+            "Document",
+            "When",
+            "What it does"
+          ],
+          [
+            "Quote or estimate",
+            "Before the work",
+            "Offers a price; asks for nothing yet"
+          ],
+          [
+            "Invoice",
+            "After the work (or before, for a deposit)",
+            "Requests payment by a due date"
+          ],
+          [
+            "Receipt",
+            "After payment",
+            "Confirms the money arrived"
+          ],
+          [
+            "Bill",
+            "Same as an invoice",
+            "The word buyers often use for an invoice they've received"
+          ]
+        ]
+      },
+      {
+        "id": "kinds",
+        "heading": "Kinds of invoices",
+        "paragraphs": [
+          "The basic invoice adapts to how you charge. A deposit invoice asks for part of the price before you start, and a final invoice bills the rest and subtracts what's been paid. Hourly invoices list time worked; labour and materials invoices split the two. Recurring work is often billed on a monthly invoice, and goods shipped abroad travel with a commercial invoice for customs. Each one is still an invoice; it just puts different details first."
+        ],
+        "points": [
+          {
+            "title": "Deposit invoice",
+            "text": "Part of the price, before the work starts."
+          },
+          {
+            "title": "Final invoice",
+            "text": "The balance, after earlier payments are subtracted."
+          },
+          {
+            "title": "Hourly invoice",
+            "text": "Time worked at an hourly rate."
+          },
+          {
+            "title": "Commercial invoice",
+            "text": "The invoice that travels with goods across a border."
+          }
+        ]
+      }
+    ],
+    "example": {
+      "title": "An annotated example",
+      "intro": "The same parts appear on almost every invoice; here's what each line is for.",
+      "body": "INVOICE INV-0108                       ← the document and its unique number\nDate 28 Nov 2026 · Due 28 Dec 2026     ← issue date and due date\n\nFrom: Ana Ruiz Design, VAT GB123456789  ← the seller, with tax number\nTo: Northwind Ltd, PO 4471              ← the buyer and their order reference\n\nLogo design, 3 concepts   1 × £900.00   ← what was supplied, quantity × price\nBrand guide, 12 pages     1 × £600.00\n\nSubtotal £1,500.00 · VAT 20% £300.00    ← tax shown separately\nTotal due £1,800.00                    ← what to pay\nPay to: sort code 12-34-56, acc 12345678 ← how to pay"
+    },
+    "mistakes": [
+      {
+        "title": "Treating a quote as an invoice",
+        "text": "A quote offers a price; it doesn't ask for payment. Send a proper invoice once the work is agreed or done."
+      },
+      {
+        "title": "Calling a receipt an invoice",
+        "text": "After the client has paid, what they need is a receipt or an invoice marked paid, not a second request for the same money."
+      },
+      {
+        "title": "Leaving out the tax details",
+        "text": "If you charge VAT or GST, the rate, the amount and your registration number usually must appear. Business clients can't reclaim tax without them."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is an invoice a legal document?",
+        "answer": "An invoice is a commercial record and evidence of what was agreed and delivered. In many countries it's also a tax document with required contents. It isn't a contract by itself, but it supports one."
+      },
+      {
+        "question": "Is an invoice the same as a bill?",
+        "answer": "Mostly, yes. Sellers send invoices; buyers often call the invoices they receive bills. Some industries use “bill” for consumer statements like utilities."
+      },
+      {
+        "question": "Who keeps the invoice?",
+        "answer": "Both sides. The buyer keeps it to justify the payment and, where allowed, reclaim tax; the seller keeps a copy as proof of income. Tax offices set how long to keep them."
+      },
+      {
+        "question": "Does an invoice need a number?",
+        "answer": "Yes, almost everywhere. A unique, sequential number lets both sides find and refer to it, and many tax offices require it."
+      },
+      {
+        "question": "Can an invoice be sent before the work is done?",
+        "answer": "Yes, for a deposit or advance payment, or as a proforma invoice. The final invoice follows once the work is complete."
+      }
+    ],
+    "templates": [
+      "deposit-invoice",
+      "final-invoice",
+      "hourly-invoice",
+      "commercial-invoice"
+    ],
+    "tools": [
+      "/tools/vat-calculator"
+    ],
+    "related": [
+      {
+        "name": "How to write an invoice",
+        "slug": "how-to-write-an-invoice"
+      },
+      {
+        "name": "Invoice vs receipt",
+        "slug": "invoice-vs-receipt"
+      },
+      {
+        "name": "Quote vs invoice",
+        "slug": "quote-vs-invoice"
+      }
+    ],
+    "links": [
+      {
+        "title": "Free invoice generator",
+        "href": "/free-invoice-generator"
+      }
+    ]
+  },
+  {
+    "slug": "invoice-vs-receipt",
+    "title": "Invoice vs Receipt: The Difference, Explained | Invoicor",
+    "meta_description": "Invoice vs receipt: when each is sent, what each must show, when you need both, and when a paid invoice is enough. With a side-by-side example.",
+    "h1": "Invoice vs receipt: what's the difference?",
+    "subtitle": "One asks for money, the other confirms it arrived. When to send each, what each shows, and when one document can do both jobs.",
+    "answer": "An invoice is sent before payment and asks the customer to pay by a due date. A receipt is sent after payment and confirms the money was received. Many businesses send an invoice first and, once paid, either a receipt or the same invoice marked “Paid”.",
+    "sections": [
+      {
+        "id": "side-by-side",
+        "heading": "Side by side",
+        "paragraphs": [
+          "Both documents describe the same sale, so they share most details: who sold what to whom, for how much. What differs is their timing, their purpose and a few fields."
+        ],
+        "points": [],
+        "table": [
+          [
+            "",
+            "Invoice",
+            "Receipt"
+          ],
+          [
+            "Sent",
+            "Before payment (or for a deposit)",
+            "After payment"
+          ],
+          [
+            "Purpose",
+            "Requests payment",
+            "Confirms payment"
+          ],
+          [
+            "Key date",
+            "Due date",
+            "Date paid"
+          ],
+          [
+            "Payment details",
+            "Bank details or a payment link",
+            "How it was paid (cash, card, transfer)"
+          ],
+          [
+            "Number",
+            "Invoice number",
+            "Receipt number, often its own series"
+          ],
+          [
+            "Who keeps it",
+            "Both sides, for the books",
+            "The customer, as proof; the seller, as a copy"
+          ]
+        ]
+      },
+      {
+        "id": "in-a-sale",
+        "heading": "Where each fits in a sale",
+        "paragraphs": [
+          "A typical sale runs: quote, then invoice, then payment, then receipt. A customer who pays on the spot, in a shop or at the end of a job, often skips the invoice entirely and just gets a receipt. A business client who pays on terms gets the invoice first and may never ask for a receipt, because their bank statement and your invoice already prove the payment.",
+          "So whether you need both depends on how the customer pays. Pay later: invoice, and a receipt if they ask. Pay now: a receipt is enough. Pay part now, part later: an invoice for each part, and receipts if wanted."
+        ],
+        "points": []
+      },
+      {
+        "id": "paid-invoice",
+        "heading": "When a paid invoice is enough",
+        "paragraphs": [
+          "Many small businesses don't keep a separate receipt series at all. Once the money arrives, they mark the invoice as paid, add the payment date, and send it again. For most private and business customers, that's all the proof they need. In the Invoicor app, you set an invoice's status to paid, which keeps your records in line with what you sent.",
+          "A separate receipt is useful when a customer pays without an invoice (cash at the door, a deposit taken in person) or explicitly asks for one, for example to claim an expense from their employer."
+        ],
+        "points": []
+      },
+      {
+        "id": "what-a-receipt-shows",
+        "heading": "What a receipt should show",
+        "paragraphs": [],
+        "points": [
+          {
+            "title": "The word “Receipt” and a number",
+            "text": "A prefix like REC- keeps receipts apart from invoices."
+          },
+          {
+            "title": "The date paid",
+            "text": "The day the money arrived, not the date of the work."
+          },
+          {
+            "title": "What was paid for",
+            "text": "The items or services, matching the invoice if there was one."
+          },
+          {
+            "title": "The amount and how it was paid",
+            "text": "Including any tax, and “paid by card”, “cash” or “bank transfer”."
+          }
+        ]
+      },
+      {
+        "id": "deposits",
+        "heading": "Receipts for deposits and part payments",
+        "paragraphs": [
+          "When a customer pays in parts, each payment can get its own receipt, and each receipt should say what it covers: “Deposit for bathroom repaint, invoice INV-0046” or “Second of three payments for invoice INV-0051”. The final invoice then lists the payments already made and shows the balance. This keeps both sides' records matching, which matters most when a job runs over weeks and the customer pays by different methods."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "The same job as an invoice and a receipt",
+      "intro": "A $320 plumbing repair, invoiced on the 28th and paid on 5 December.",
+      "body": "INVOICE INV-0042 · 28 Nov 2026 · Due 12 Dec 2026\nKitchen tap replaced ............ $320.00\nTotal due $320.00 · Pay to account 12345678\n\nRECEIPT REC-0042 · Paid 5 Dec 2026\nKitchen tap replaced ............ $320.00\nAmount paid $320.00 by bank transfer\nPayment for invoice INV-0042. Thank you!"
+    },
+    "mistakes": [
+      {
+        "title": "Sending a second invoice instead of a receipt",
+        "text": "A customer who already paid and gets another “invoice” worries they're being billed twice. Send a receipt or mark the invoice paid."
+      },
+      {
+        "title": "No link between the two",
+        "text": "Put the invoice number on the receipt (“Payment for INV-0042”). It ties both documents together for everyone's records."
+      },
+      {
+        "title": "Receipts without the payment date",
+        "text": "The date the money arrived is the point of a receipt. Without it, the document proves very little."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can an invoice be a receipt?",
+        "answer": "An invoice marked “Paid” with the payment date works as proof of payment for most customers. Some countries require a separate receipt for certain cash sales; check yours."
+      },
+      {
+        "question": "Does a receipt need a number?",
+        "answer": "It's good practice and many tax offices expect it. Use its own series, like REC-0001, so it never clashes with invoice numbers."
+      },
+      {
+        "question": "Which one do I need for taxes?",
+        "answer": "As a seller, keep your invoices (and receipts where you issue them) as records of income. As a buyer reclaiming VAT, you usually need a proper invoice showing the tax. Ask your accountant for your situation."
+      },
+      {
+        "question": "Do I have to give a receipt if asked?",
+        "answer": "Rules differ by country and by type of sale. Giving one when asked is good practice and costs you nothing."
+      },
+      {
+        "question": "Can I make a receipt for free?",
+        "answer": "Yes. The free receipt generator makes a PDF receipt in your browser, with your logo, the items, the amount paid and the payment date."
+      }
+    ],
+    "templates": [
+      "sales-invoice",
+      "service-invoice",
+      "deposit-invoice"
+    ],
+    "tools": [
+      "/tools/vat-calculator"
+    ],
+    "related": [
+      {
+        "name": "What is an invoice?",
+        "slug": "what-is-an-invoice"
+      },
+      {
+        "name": "Quote vs invoice",
+        "slug": "quote-vs-invoice"
+      },
+      {
+        "name": "How to track invoices",
+        "slug": "how-to-track-invoices"
+      }
+    ],
+    "links": [
+      {
+        "title": "Free receipt generator",
+        "href": "/free-receipt-generator"
+      },
+      {
+        "title": "Free invoice generator",
+        "href": "/free-invoice-generator"
+      }
+    ]
+  },
+  {
+    "slug": "quote-vs-invoice",
+    "title": "Quote vs Invoice (and Estimate): The Difference | Invoicor",
+    "meta_description": "Quote vs invoice vs estimate: when each is sent, which are binding, and how a quote becomes an invoice, with the same job shown both ways.",
+    "h1": "Quote vs invoice: what's the difference?",
+    "subtitle": "A quote offers a price before the work; an invoice asks for payment after it. Where estimates fit in, and how one turns into the other.",
+    "answer": "A quote (or estimate) is sent before the work to tell the customer what it will cost; it asks for nothing yet. An invoice is sent after the work, or for a deposit, and asks the customer to pay by a due date. When the customer accepts a quote, the same lines usually become the invoice.",
+    "sections": [
+      {
+        "id": "side-by-side",
+        "heading": "Quote, estimate and invoice side by side",
+        "paragraphs": [
+          "All three can list the same work and prices. What sets them apart is when they're sent, how firm the price is, and whether they ask for payment."
+        ],
+        "points": [],
+        "table": [
+          [
+            "",
+            "Quote",
+            "Estimate",
+            "Invoice"
+          ],
+          [
+            "Sent",
+            "Before the work",
+            "Before the work",
+            "After the work, or for a deposit"
+          ],
+          [
+            "Price",
+            "Usually fixed for the defined job",
+            "A best calculation that can change",
+            "The amount owed"
+          ],
+          [
+            "Asks for payment",
+            "No",
+            "No",
+            "Yes, by a due date"
+          ],
+          [
+            "Key date",
+            "Valid until",
+            "Valid until",
+            "Due date"
+          ]
+        ]
+      },
+      {
+        "id": "quote-or-estimate",
+        "heading": "Quote or estimate?",
+        "paragraphs": [
+          "In everyday use the words overlap, and many tradespeople use them for the same document. Where a distinction is made, a quote is a fixed price for a clearly defined job, while an estimate is your best calculation, which can change if the job turns out different. Whatever you call yours, say on it how firm the price is and what would change it: hidden damage, extra work the customer asks for, or material prices moving.",
+          "Whether a quote or estimate is legally binding depends on its wording and the law where you work. Some places limit how far a final bill for consumer work may exceed a written estimate. Check your local rules before you rely on either."
+        ],
+        "points": []
+      },
+      {
+        "id": "quote-to-invoice",
+        "heading": "How a quote becomes an invoice",
+        "paragraphs": [
+          "When the customer accepts, note when and how (an email, a signature). If you take a deposit, send a deposit invoice for that part and start the work once it's paid. If the job changes, agree the change in writing before doing the extra work; contractors call it a change order. When the job is finished, the final invoice lists the agreed price and any approved changes, and subtracts the deposit.",
+          "Keeping the same line descriptions from quote to invoice makes the invoice easy to approve: the customer recognises every line."
+        ],
+        "points": [
+          {
+            "title": "Accepted quote",
+            "text": "Your agreed price and scope."
+          },
+          {
+            "title": "Deposit invoice",
+            "text": "Optional: part of the price before you start."
+          },
+          {
+            "title": "Change in writing",
+            "text": "Any extra work, approved before it's done."
+          },
+          {
+            "title": "Final invoice",
+            "text": "The agreed price plus changes, minus the deposit."
+          }
+        ]
+      },
+      {
+        "id": "what-to-put-on-a-quote",
+        "heading": "What to put on a quote",
+        "paragraphs": [
+          "A quote does its job when the customer can say yes without calling you, and when it protects you if the job turns out bigger than it looked. Include these, and keep the same line descriptions when you turn it into an invoice."
+        ],
+        "points": [
+          {
+            "title": "Scope",
+            "text": "What's included, in the customer's words, and what isn't (“excludes making good the plaster”)."
+          },
+          {
+            "title": "Prices",
+            "text": "Labour, materials and fees on separate lines, with tax shown."
+          },
+          {
+            "title": "Validity",
+            "text": "How long the price holds, as a date."
+          },
+          {
+            "title": "Assumptions",
+            "text": "What the price depends on: access, the state of what's behind the wall, the customer supplying materials."
+          },
+          {
+            "title": "Deposit and payment terms",
+            "text": "How much you'll ask up front and when the rest is due."
+          }
+        ]
+      }
+    ],
+    "example": {
+      "title": "The same job as a quote and an invoice",
+      "intro": "A bathroom repaint, quoted at $1,200 with a $300 deposit.",
+      "body": "QUOTE EST-0017 · 2 Nov 2026 · Valid until 2 Dec 2026\nPrepare and paint bathroom walls and ceiling ... $950.00\nPaint and materials ........................... $250.00\nTotal $1,200.00 · 25% deposit to book\n\nINVOICE INV-0051 · 20 Nov 2026 · Due 4 Dec 2026\nPrepare and paint bathroom walls and ceiling ... $950.00\nPaint and materials ........................... $250.00\nChange 1: paint door frame (approved 14 Nov) ... $60.00\nLess deposit, invoice INV-0046 ................ -$300.00\nBalance due $960.00"
+    },
+    "mistakes": [
+      {
+        "title": "No validity date on the quote",
+        "text": "Material prices move. Without “valid until”, a customer can accept a six-month-old price."
+      },
+      {
+        "title": "Extra work without written approval",
+        "text": "It's the most argued line on any final invoice. Get the change approved before you do it."
+      },
+      {
+        "title": "Forgetting to subtract the deposit",
+        "text": "The final invoice must show what was already paid, or the customer thinks they're paying twice."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is a quote legally binding?",
+        "answer": "It can be, depending on its wording and local law, especially once the customer accepts it. Say on the quote how firm the price is and what would change it."
+      },
+      {
+        "question": "Can I invoice more than the quote?",
+        "answer": "Only for changes the customer agreed to, or where your quote said the price could change and why. Document every change before doing the work."
+      },
+      {
+        "question": "Does a quote need a number?",
+        "answer": "It's good practice: a number like EST-0017 makes it easy to refer to when the customer accepts and when you invoice."
+      },
+      {
+        "question": "Does the Invoicor app make quotes?",
+        "answer": "No, the app makes invoices only. You can make estimates and quotes in the free estimate generator, then switch the same draft to an invoice."
+      },
+      {
+        "question": "Should a quote include tax?",
+        "answer": "Yes, show the tax so the customer knows the full price. For business clients, show it separately; for consumers, many places expect prices to include tax."
+      }
+    ],
+    "templates": [
+      "deposit-invoice",
+      "final-invoice",
+      "construction",
+      "painting"
+    ],
+    "tools": [
+      "/tools/hourly-rate-calculator"
+    ],
+    "related": [
+      {
+        "name": "Invoice vs receipt",
+        "slug": "invoice-vs-receipt"
+      },
+      {
+        "name": "How to write an invoice",
+        "slug": "how-to-write-an-invoice"
+      },
+      {
+        "name": "Net 30 payment terms",
+        "slug": "net-30"
+      }
+    ],
+    "links": [
+      {
+        "title": "Free estimate generator",
+        "href": "/free-estimate-generator"
+      },
+      {
+        "title": "Free invoice generator",
+        "href": "/free-invoice-generator"
+      }
+    ]
+  },
+  {
+    "slug": "net-30",
+    "title": "Net 30 Payment Terms: Meaning and Examples | Invoicor",
+    "meta_description": "What net 30 means, how to write it on an invoice, the other payment terms (net 15, due on receipt, 2/10 net 30) and the legal limits in the EU and UK.",
+    "h1": "Net 30 payment terms: what they mean",
+    "subtitle": "Net 30 and the other payment terms in plain words, how to put them on an invoice, and the rules that limit them in Europe.",
+    "answer": "Net 30 means the full invoice amount is due 30 days after the invoice date. Put the actual due date on the invoice next to the terms (“Net 30, due 28 December”), because clients pay dates, not formulas.",
+    "sections": [
+      {
+        "id": "the-terms",
+        "heading": "The common payment terms",
+        "paragraphs": [
+          "Payment terms tell the client when to pay. “Net” means the full amount, with no discount; the number is the days allowed. Here are the terms you'll see most."
+        ],
+        "points": [],
+        "table": [
+          [
+            "Term",
+            "Meaning",
+            "Common for"
+          ],
+          [
+            "Due on receipt",
+            "Pay when you get the invoice",
+            "Small jobs, private customers"
+          ],
+          [
+            "Net 7 / Net 14",
+            "Pay within 7 or 14 days",
+            "Freelancers, small businesses"
+          ],
+          [
+            "Net 30",
+            "Pay within 30 days of the invoice date",
+            "Business clients"
+          ],
+          [
+            "Net 60 / Net 90",
+            "Pay within 60 or 90 days",
+            "Large companies, some industries"
+          ],
+          [
+            "EOM",
+            "Pay by the end of the month",
+            "Monthly billing"
+          ],
+          [
+            "2/10 net 30",
+            "2% off if paid within 10 days, otherwise full amount in 30",
+            "Encouraging early payment"
+          ]
+        ]
+      },
+      {
+        "id": "when-it-starts",
+        "heading": "When the 30 days start",
+        "paragraphs": [
+          "Normally from the invoice date. That's one reason to send invoices promptly: an invoice dated today but sent next week gives the client less time than they think, and an invoice you sit on delays your money by the same amount. Some contracts count from the date the invoice is received or the work is accepted; if yours does, say so on the invoice.",
+          "Thirty days means calendar days, weekends and holidays included, unless your contract says otherwise. If the due date lands on a weekend, many businesses pay on the next working day; to avoid the question, pick a due date yourself and print it."
+        ],
+        "points": []
+      },
+      {
+        "id": "choosing",
+        "heading": "Choosing your terms",
+        "paragraphs": [
+          "Shorter terms get you paid sooner but can put off large clients whose accounts teams pay in monthly runs. For private customers and small jobs, due on receipt or 7 days is common. For business clients, 14 or 30 days is normal, and some large companies insist on their own longer terms in their supplier agreements. Agree the terms before you start, put them in your quote or contract, and repeat them on every invoice.",
+          "If you offer an early-payment discount like 2/10 net 30, make sure you can afford it: 2% for paying 20 days early is a generous rate for the client."
+        ],
+        "points": []
+      },
+      {
+        "id": "legal-limits",
+        "heading": "Legal limits in Europe and the UK",
+        "paragraphs": [
+          "In the EU, the Late Payment Directive (2011/7/EU) sets business-to-business payment terms at no more than 60 days unless expressly agreed in the contract and not grossly unfair to the supplier, and public authorities generally must pay within 30 days. Member states can set stricter limits, and an EU revision is being discussed. Source: EUR-Lex and the European Commission's late payment pages, checked 28 November 2026.",
+          "In the UK, if a business client pays late and your contract sets no other rate, you can usually claim statutory interest at the Bank of England base rate plus 8%, plus a fixed sum of £40, £70 or £100 depending on the debt (GOV.UK, late commercial payments, checked 28 November 2026). In the US there's no general federal rule for private business payments; late fees apply only if your terms or state law allow them."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "Payment terms on an invoice",
+      "intro": "How the terms read on a real invoice dated 28 November 2026.",
+      "body": "Invoice date: 28 November 2026\nPayment terms: Net 30\nDue date: 28 December 2026\n\nPlease pay by bank transfer to Rivera Plumbing, account 12345678,\nquoting invoice INV-0042. Thank you!"
+    },
+    "mistakes": [
+      {
+        "title": "Terms without a date",
+        "text": "“Net 30” alone makes the client do the maths, and many won't. Always print the due date."
+      },
+      {
+        "title": "Different terms on the quote and the invoice",
+        "text": "If you agreed 14 days, don't send an invoice saying 30. Keep the terms consistent from contract to invoice."
+      },
+      {
+        "title": "Late fees nobody agreed to",
+        "text": "Adding a late fee that wasn't in your terms rarely gets paid and can sour the relationship. Agree late-payment terms up front where the law allows them."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What does net 30 mean?",
+        "answer": "That the full invoice amount is due 30 days after the invoice date."
+      },
+      {
+        "question": "Does net 30 include weekends?",
+        "answer": "Yes, it counts calendar days unless your contract says business days. Print the due date to avoid any doubt."
+      },
+      {
+        "question": "When does net 30 start?",
+        "answer": "Usually on the invoice date. Some contracts count from receipt of the invoice or acceptance of the work; if yours does, say so on the invoice."
+      },
+      {
+        "question": "Can I charge a late fee after net 30?",
+        "answer": "Only if your terms or the law allow it. In the UK, statutory interest and fixed compensation apply to late business payments unless the contract sets its own terms; elsewhere, agree late fees in advance."
+      },
+      {
+        "question": "Is net 30 the same as 30 days end of month?",
+        "answer": "No. “30 days EOM” means 30 days after the end of the month the invoice is dated, which can give the client up to two months."
+      }
+    ],
+    "templates": [
+      "freelance-invoice",
+      "monthly-invoice",
+      "past-due-invoice"
+    ],
+    "tools": [
+      "/tools/hours-calculator"
+    ],
+    "related": [
+      {
+        "name": "How to follow up on an unpaid invoice",
+        "slug": "unpaid-invoice"
+      },
+      {
+        "name": "How to write an invoice",
+        "slug": "how-to-write-an-invoice"
+      },
+      {
+        "name": "How to send an invoice",
+        "slug": "how-to-send-an-invoice"
+      }
+    ],
+    "links": [
+      {
+        "title": "Free invoice generator",
+        "href": "/free-invoice-generator"
+      }
+    ]
+  },
+  {
+    "slug": "how-to-send-an-invoice",
+    "title": "How to Send an Invoice (+ 3 Email Templates) | Invoicor",
+    "meta_description": "How to send an invoice by email, link or message, what to write in the email, how to name the PDF, and three invoice email templates to copy.",
+    "h1": "How to send an invoice",
+    "subtitle": "The ways to send it, what to write in the email, and three invoice emails you can copy and adapt.",
+    "answer": "Save the invoice as a PDF, attach it to a short email with the invoice number in the subject, and mention the total and the due date in the message itself. Send it the day the work is done, to the person or address who pays the bills.",
+    "sections": [
+      {
+        "id": "ways",
+        "heading": "The ways to send an invoice",
+        "paragraphs": [
+          "Email with a PDF attached is the standard for most businesses: it's easy to forward to an accounts team, easy to file and looks the same everywhere. A message app (WhatsApp, iMessage, text) works well for private customers and small jobs, especially when you're still on site. A payment link in the invoice or the message lets the customer pay in a couple of taps. Post still matters for a few clients and some public bodies."
+        ],
+        "points": [],
+        "table": [
+          [
+            "Way",
+            "Best for",
+            "Tip"
+          ],
+          [
+            "Email + PDF",
+            "Business clients, anything filed",
+            "Invoice number and total in the subject"
+          ],
+          [
+            "Message app",
+            "Private customers, on-site jobs",
+            "Send the PDF, not a photo of it"
+          ],
+          [
+            "Payment link",
+            "Anyone paying by card",
+            "Put it on the PDF and in the message"
+          ],
+          [
+            "Post",
+            "Clients who ask for paper",
+            "Email a copy as well"
+          ]
+        ]
+      },
+      {
+        "id": "the-email",
+        "heading": "What to write in the email",
+        "paragraphs": [
+          "Keep it short: who it's from, which invoice, how much, when it's due and how to pay. Put the invoice number and the total in the subject line so the email is easy to find later, and repeat the total and the due date in the first lines, because many people decide whether to pay without opening the attachment.",
+          "Name the PDF so it makes sense in someone else's folder: “Rivera-Plumbing-INV-0042.pdf” beats “invoice.pdf”. Send it to the address that pays bills, which for companies is often an accounts email, and copy your contact if they want to see it."
+        ],
+        "points": [
+          {
+            "title": "Subject line",
+            "text": "Invoice INV-0042 from Rivera Plumbing: $320, due 12 December"
+          },
+          {
+            "title": "First lines",
+            "text": "The total, the due date and one line on what it's for."
+          },
+          {
+            "title": "Payment",
+            "text": "Bank details or the payment link, even though they're on the PDF too."
+          },
+          {
+            "title": "Sign-off",
+            "text": "A thank you and how to reach you with questions."
+          }
+        ]
+      },
+      {
+        "id": "when",
+        "heading": "When to send it",
+        "paragraphs": [
+          "The same day the work is done or the goods are delivered, while the client still remembers the job and is happy with it. For deposits, send the deposit invoice as soon as the client accepts the quote. For monthly work, send on the same day every month so clients can plan for it."
+        ],
+        "points": []
+      },
+      {
+        "id": "e-invoicing",
+        "heading": "When a PDF by email isn't enough",
+        "paragraphs": [
+          "Some clients, especially public bodies and large companies, want invoices through their own supplier portal or as structured e-invoices. In Europe, business-to-business e-invoicing is being phased in country by country: Germany requires businesses to be able to receive e-invoices since 2025 with sending phased in from 2027, Belgium moved business invoices to Peppol in 2026, and France and Poland are rolling out their own systems. A PDF by email often remains fine for private customers and smaller businesses, but check the rules and dates for your country and your client."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "Three invoice emails to copy",
+      "intro": "A new client, a regular client, and a large job with a deposit already paid.",
+      "body": "1. NEW CLIENT\nSubject: Invoice INV-0042 from Rivera Plumbing: $320, due 12 December\nHi Dana, thanks for having us today. Attached is invoice INV-0042 for the kitchen tap repair: $320, due 12 December. You can pay by bank transfer (details on the invoice) or online at pay.riveraplumbing.com. Any questions, just reply. Thanks, Luis\n\n2. REGULAR CLIENT\nSubject: November invoice INV-0047: £1,200\nHi Sam, here's November's invoice for the retainer, £1,200, due 15 December as usual. Thanks! Ana\n\n3. LARGE JOB, DEPOSIT PAID\nSubject: Final invoice INV-0051: balance $960 due 4 December\nHi Priya, the bathroom is finished. Attached is the final invoice: $1,260 for the job and the approved door frame, less your $300 deposit (INV-0046), so $960 is due by 4 December. Thank you for choosing us! Mark"
+    },
+    "mistakes": [
+      {
+        "title": "Sending it to the wrong person",
+        "text": "Your contact may not pay invoices. Ask who does, and send it there."
+      },
+      {
+        "title": "A photo instead of a PDF",
+        "text": "A photo of a paper invoice is hard to read and file. Send the PDF."
+      },
+      {
+        "title": "The total only in the attachment",
+        "text": "Put the amount and due date in the email itself; many people never open the file until they're chased."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should the invoice be in the email body or attached?",
+        "answer": "Attach it as a PDF and summarise it in the email: the number, the total, the due date and how to pay."
+      },
+      {
+        "question": "How do I know they received it?",
+        "answer": "Ask them to confirm, or check in a few days later if it's a new client. Invoicor doesn't track whether an email was opened."
+      },
+      {
+        "question": "Can I send an invoice by WhatsApp?",
+        "answer": "Yes, for customers who are happy with it. Send the PDF, and for business clients follow up by email so their accounts team has it."
+      },
+      {
+        "question": "Can I send an invoice from my phone?",
+        "answer": "Yes. The Invoicor app makes the invoice on your iPhone and shares the PDF through the share sheet: email, Messages, WhatsApp or any other app."
+      },
+      {
+        "question": "What if a client wants invoices through a portal?",
+        "answer": "Then use their portal: many large companies only pay invoices submitted that way. Keep your own copy of each invoice you upload."
+      }
+    ],
+    "templates": [
+      "freelance-invoice",
+      "deposit-invoice",
+      "final-invoice"
+    ],
+    "tools": [
+      "/tools/vat-calculator"
+    ],
+    "related": [
+      {
+        "name": "How to follow up on an unpaid invoice",
+        "slug": "unpaid-invoice"
+      },
+      {
+        "name": "How to write an invoice",
+        "slug": "how-to-write-an-invoice"
+      },
+      {
+        "name": "How to make an invoice on iPhone",
+        "slug": "how-to-make-an-invoice-on-iphone"
+      }
+    ],
+    "links": [
+      {
+        "title": "Free invoice generator",
+        "href": "/free-invoice-generator"
+      }
+    ]
+  },
+  {
+    "slug": "unpaid-invoice",
+    "title": "How to Follow Up on an Unpaid Invoice (+ Emails) | Invoicor",
+    "meta_description": "What to do when a client doesn't pay: a reminder timeline with three emails to copy, late fees and interest rules (UK, US) and your last options.",
+    "h1": "How to follow up on an unpaid invoice",
+    "subtitle": "A calm timeline from the first reminder to the last resort, with emails you can copy and the rules on interest and late fees.",
+    "answer": "Send a friendly reminder the day after the due date, a firmer one a week later and a final notice after two to four weeks, each with the invoice attached. Most late invoices are simply forgotten. If nothing works, call, offer a payment plan, and only then consider a collection agency or small claims court.",
+    "sections": [
+      {
+        "id": "timeline",
+        "heading": "A reminder timeline",
+        "paragraphs": [
+          "Most late payments aren't refusals; the invoice got lost or is waiting in someone's queue. A steady, polite sequence fixes most of them without damaging the relationship. Adjust the timing to your terms and the size of the debt."
+        ],
+        "points": [],
+        "table": [
+          [
+            "When",
+            "What to send",
+            "Tone"
+          ],
+          [
+            "A few days before the due date",
+            "Optional heads-up for large invoices",
+            "Helpful"
+          ],
+          [
+            "1 day after",
+            "Friendly reminder, invoice attached",
+            "Assume they forgot"
+          ],
+          [
+            "7 days after",
+            "Second reminder, ask when they'll pay",
+            "Firm, still polite"
+          ],
+          [
+            "14–30 days after",
+            "Final notice: next steps and a date",
+            "Clear and factual"
+          ],
+          [
+            "After that",
+            "Call; offer a plan; then collections or court",
+            "Formal"
+          ]
+        ]
+      },
+      {
+        "id": "before-chasing",
+        "heading": "Before you chase: check your side",
+        "paragraphs": [
+          "Make sure the invoice reached the right person, shows the right amount and has everything their accounts team needs: their purchase order number, your bank details, your tax number. A surprising number of “late” invoices are stuck because a detail is missing. A quick call to ask whether anything's needed to process it often gets the money moving."
+        ],
+        "points": []
+      },
+      {
+        "id": "interest-and-fees",
+        "heading": "Late fees and interest",
+        "paragraphs": [
+          "You can add a late fee or interest only if your terms allowed it or the law gives you the right. In the UK, for late payments between businesses, you can usually claim statutory interest at the Bank of England base rate plus 8%, plus a fixed sum of £40 for debts under £1,000, £70 up to £9,999.99 and £100 from £10,000, unless your contract sets other terms (GOV.UK, late commercial payments, checked 28 November 2026). In the US there's no general federal rule for private business payments: late fees need to be in your agreed terms and must respect state limits. For consumer customers, rules are stricter almost everywhere.",
+          "Adding a fee nobody agreed to rarely gets paid. If you want late fees, put them in your quote and on every invoice from the start."
+        ],
+        "points": []
+      },
+      {
+        "id": "last-steps",
+        "heading": "When reminders don't work",
+        "paragraphs": [],
+        "points": [
+          {
+            "title": "Call",
+            "text": "A phone call gets an answer that emails don't. Ask when they can pay, and write down what they promise."
+          },
+          {
+            "title": "Offer a payment plan",
+            "text": "If they're struggling, two or three instalments beat nothing. Confirm the plan in writing."
+          },
+          {
+            "title": "Pause further work",
+            "text": "Stopping new work until the account is settled is reasonable; say so politely, and check your contract first."
+          },
+          {
+            "title": "Collection agency or court",
+            "text": "Agencies take a share of what they recover. Small claims courts handle smaller debts (in England and Wales, claims up to £10,000; in the US the limit varies by state). Check the rules where you are."
+          }
+        ]
+      },
+      {
+        "id": "prevent",
+        "heading": "Preventing it next time",
+        "paragraphs": [
+          "Take a deposit on larger jobs, agree payment terms in writing before you start, put a clear due date on every invoice, and make paying easy with your bank details and a payment link. For regular clients who drift, shorten the terms. In the Invoicor app, each invoice shows its status, so overdue invoices stand out; the app doesn't send reminders by itself, so put the due dates in your calendar and re-send the PDF when needed."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "Three reminder emails to copy",
+      "intro": "For an invoice of $320 due on 12 December.",
+      "body": "1. FRIENDLY (13 December)\nSubject: Reminder: invoice INV-0042, $320, due yesterday\nHi Dana, just a quick reminder that invoice INV-0042 for $320 was due yesterday. I've attached it again in case it got lost. You can pay by bank transfer or at pay.riveraplumbing.com. Thanks! Luis\n\n2. FIRM (19 December)\nSubject: Second reminder: invoice INV-0042 now 7 days overdue\nHi Dana, invoice INV-0042 ($320) is now a week overdue. Could you let me know when you expect to pay it? It's attached again. Thanks, Luis\n\n3. FINAL (9 January)\nSubject: Final notice: invoice INV-0042, $320\nHi Dana, invoice INV-0042 for $320 is now four weeks overdue and I haven't heard back. Please pay by 16 January. If I don't receive payment or hear from you by then, I'll need to pass this to a collection service. I'd much rather sort it out with you directly. Luis"
+    },
+    "mistakes": [
+      {
+        "title": "Waiting weeks to send the first reminder",
+        "text": "The longer an invoice is overdue, the less likely it gets paid. Remind the day after the due date."
+      },
+      {
+        "title": "Angry emails",
+        "text": "They make the client defensive. Stay factual and polite; it works better and reads better if it ever reaches a court."
+      },
+      {
+        "title": "No record of what was promised",
+        "text": "Keep every reminder and note every phone promise with the date. You'll need them if it escalates."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How long should I wait before chasing an unpaid invoice?",
+        "answer": "Send a friendly reminder the day after the due date. There's no benefit in waiting longer."
+      },
+      {
+        "question": "Can I charge interest on a late invoice?",
+        "answer": "If your terms allow it or the law gives you the right. UK businesses can usually claim statutory interest on late business payments; in the US you need it in your agreed terms. Check your local rules."
+      },
+      {
+        "question": "Can I stop working for a client who hasn't paid?",
+        "answer": "Usually you can pause new work until they pay, but check your contract, and say so politely in writing."
+      },
+      {
+        "question": "Should I re-send the invoice or make a new one?",
+        "answer": "Re-send the same invoice with the same number, marked overdue if you like. Don't issue a new invoice for the same work."
+      },
+      {
+        "question": "Does Invoicor send automatic reminders?",
+        "answer": "No. Invoicor shows each invoice's status, including overdue, and you re-send the PDF yourself."
+      }
+    ],
+    "templates": [
+      "past-due-invoice",
+      "deposit-invoice",
+      "final-invoice"
+    ],
+    "tools": [
+      "/tools/hours-calculator"
+    ],
+    "related": [
+      {
+        "name": "Net 30 payment terms",
+        "slug": "net-30"
+      },
+      {
+        "name": "How to send an invoice",
+        "slug": "how-to-send-an-invoice"
+      },
+      {
+        "name": "How to track invoices",
+        "slug": "how-to-track-invoices"
+      }
+    ],
+    "links": []
+  },
+  {
+    "slug": "how-to-invoice-as-a-freelancer",
+    "title": "How to Invoice as a Freelancer (Step by Step) | Invoicor",
+    "meta_description": "How to invoice clients as a freelancer: agree terms, what to ask the client for, project, hourly and day-rate invoices, tax and foreign clients.",
+    "h1": "How to invoice as a freelancer",
+    "subtitle": "From your first client to a routine that gets you paid on time: what to agree, what to ask for, and how to bill each kind of work.",
+    "answer": "Agree your rate, payment terms and how you'll bill before you start. Ask the client for their billing details and any purchase order number. Then send a numbered invoice with clear line items, your tax details and a due date as soon as the work is delivered.",
+    "sections": [
+      {
+        "id": "before",
+        "heading": "Before you start: agree the basics",
+        "paragraphs": [
+          "Most invoicing problems start before the invoice. Put in writing, even in an email: what you'll deliver, the price or rate, whether you'll ask for a deposit, how often you'll invoice (at the end, monthly, per milestone) and the payment terms. If the client is a company, ask how they pay suppliers; some pay only on set days or only invoices with a purchase order number."
+        ],
+        "points": []
+      },
+      {
+        "id": "ask-client",
+        "heading": "What to ask your client for",
+        "paragraphs": [],
+        "points": [
+          {
+            "title": "Legal name and billing address",
+            "text": "The company that pays, which can differ from the brand you work with."
+          },
+          {
+            "title": "Billing email",
+            "text": "Often an accounts address, not your contact."
+          },
+          {
+            "title": "Purchase order or reference number",
+            "text": "Without it, many accounts teams can't pay."
+          },
+          {
+            "title": "Their tax number",
+            "text": "For EU business clients, their VAT number; you'll need it for the reverse charge."
+          }
+        ]
+      },
+      {
+        "id": "billing-models",
+        "heading": "Project, hourly, day rate or retainer",
+        "paragraphs": [
+          "How you bill shapes the invoice. Pick the one that fits the work and say it in your agreement."
+        ],
+        "points": [],
+        "table": [
+          [
+            "Model",
+            "Invoice shows",
+            "Good for"
+          ],
+          [
+            "Per project",
+            "The agreed price, or a deposit and a final invoice",
+            "Defined deliverables"
+          ],
+          [
+            "Hourly",
+            "Dates, hours and rate",
+            "Open-ended work"
+          ],
+          [
+            "Day rate",
+            "Days worked and rate",
+            "On-site or full-day work"
+          ],
+          [
+            "Retainer",
+            "A monthly amount for agreed work or availability",
+            "Ongoing clients"
+          ]
+        ]
+      },
+      {
+        "id": "tax",
+        "heading": "Tax: what goes on your invoice",
+        "paragraphs": [
+          "Whether you charge VAT, GST or sales tax depends on where you are, how much you earn and who your client is. Below your country's registration threshold you usually charge none, and many countries expect a short note saying so. For EU business clients in another member state, services usually fall under the reverse charge: no VAT, both VAT numbers and a note. In the US, a client may ask you for a W-9 so they can report what they paid you. Set money aside from each payment for your own income tax, and ask an accountant what applies to you."
+        ],
+        "points": []
+      },
+      {
+        "id": "foreign-clients",
+        "heading": "Clients in other countries",
+        "paragraphs": [
+          "Agree the currency before you start and invoice in it, so the client doesn't lose money on conversion. Put your bank details in a form that works internationally (IBAN and SWIFT/BIC), or add a payment link that accepts cards. If the client prefers it, invoice in their language. Your invoice still follows your own country's rules on what it must show."
+        ],
+        "points": []
+      },
+      {
+        "id": "paid-on-time",
+        "heading": "Getting paid on time",
+        "paragraphs": [
+          "Send the invoice the day you deliver, not at the end of the month. Use a short, clear due date (14 days is common for freelancers) and put it on the invoice as a date. Make paying easy: your bank details in the format the client's country uses, and a payment link if you take cards. Keep a list of what you've sent and check it weekly, and send a friendly reminder the day after anything falls due. For new clients or large projects, a deposit before you start is the simplest protection there is."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "A first freelance invoice",
+      "intro": "A designer invoicing a UK company for a logo project with a deposit already paid.",
+      "body": "INVOICE INV-0001 · 28 Nov 2026 · Due 12 Dec 2026 (14 days)\nFrom: Ana Ruiz Design, Valencia · VAT ES12345678A\nTo: Northwind Ltd, London · VAT GB123456789 · PO 4471\n\nLogo design: 3 concepts, 2 revision rounds ... 1 × €1,200.00\nBrand guide (12 pages) ....................... 1 × €600.00\nLess deposit, invoice INV-0000 (paid 3 Nov) .. -€540.00\nTotal due €1,260.00\n\nVAT: reverse charge, customer to account for VAT.\nPay to IBAN ES91 2100 0418 4502 0005 1332 · BIC CAIXESBBXXX"
+    },
+    "mistakes": [
+      {
+        "title": "Invoicing the wrong company",
+        "text": "Your contact's brand may be invoiced by a different legal entity. Ask for the exact billing name."
+      },
+      {
+        "title": "No purchase order number",
+        "text": "Big clients often can't pay without one. Ask for it before you send the invoice."
+      },
+      {
+        "title": "Waiting until the end of a long project",
+        "text": "On longer work, agree a deposit or milestone invoices so you're not financing the client."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do I need a business to invoice as a freelancer?",
+        "answer": "No. In most countries you can invoice under your own name as a sole trader or self-employed person. Register for tax as your country requires."
+      },
+      {
+        "question": "What if a client asks for a W-9 or a tax number?",
+        "answer": "US clients ask for a W-9 to report payments; elsewhere, clients may need your tax or VAT number on the invoice. Provide what your country requires."
+      },
+      {
+        "question": "How much should I charge?",
+        "answer": "Work back from the income you need, your costs and the hours you can bill. The free hourly rate calculator helps you find a starting rate."
+      },
+      {
+        "question": "How often should I invoice?",
+        "answer": "For projects, at the end or per milestone; for ongoing work, monthly on the same day. Agree it with the client up front."
+      },
+      {
+        "question": "Can I invoice from my phone?",
+        "answer": "Yes. The Invoicor app makes invoices on your iPhone in 38 currencies and 11 languages and shares the PDF from your phone."
+      }
+    ],
+    "templates": [
+      "freelance-invoice",
+      "hourly-invoice",
+      "retainer-invoice",
+      "freelance-design"
+    ],
+    "tools": [
+      "/tools/hourly-rate-calculator",
+      "/tools/hours-calculator"
+    ],
+    "related": [
+      {
+        "name": "How to write an invoice",
+        "slug": "how-to-write-an-invoice"
+      },
+      {
+        "name": "Net 30 payment terms",
+        "slug": "net-30"
+      },
+      {
+        "name": "How to follow up on an unpaid invoice",
+        "slug": "unpaid-invoice"
+      }
+    ],
+    "links": [
+      {
+        "title": "Free invoice generator",
+        "href": "/free-invoice-generator"
+      }
+    ]
+  },
+  {
+    "slug": "how-to-make-an-invoice-on-iphone",
+    "title": "How to Make an Invoice on iPhone: 3 Ways | Invoicor",
+    "meta_description": "How to make an invoice on your iPhone: a Numbers template, a free web generator in Safari, or an invoice app. Steps, pros and cons of each.",
+    "h1": "How to make an invoice on iPhone",
+    "subtitle": "Three honest options, from free to an app, with the steps for each and what they're good and bad at.",
+    "answer": "You can fill in an invoice template in Apple's Numbers app, use a free invoice generator in Safari, or use an invoice app like Invoicor. For the odd invoice, a template or generator is enough; if you invoice every week, an app that saves your clients and numbering is faster.",
+    "sections": [
+      {
+        "id": "numbers",
+        "heading": "Option 1: a template in Numbers",
+        "paragraphs": [
+          "Apple's Numbers app, free on iPhone, has invoice templates you can fill in. Open Numbers, create a new spreadsheet from the invoice template, replace the sample business and client details, type your line items, and export it as a PDF from the share menu. It costs nothing and works offline, but you number invoices yourself, retype client details each time, and a spreadsheet on a phone screen is fiddly."
+        ],
+        "points": []
+      },
+      {
+        "id": "generator",
+        "heading": "Option 2: a free generator in Safari",
+        "paragraphs": [
+          "A web invoice generator works in any browser, including Safari on iPhone. Invoicor's free generator lets you fill in your details, pick one of 21 templates, see a live preview and download a PDF, with no account. Your draft stays in the browser on that device. It's quick for occasional invoices; each PDF carries a small “Created with invoicor.com” line, and you keep your own copies."
+        ],
+        "points": []
+      },
+      {
+        "id": "app",
+        "heading": "Option 3: an invoice app",
+        "paragraphs": [
+          "An invoice app keeps your clients, items and logo, so the next invoice takes a minute. In Invoicor, you add your business details and logo once. To invoice, you pick or add the client, add items (saved items fill in their price), check the tax, preview the PDF and share it through the iPhone share sheet: email, Messages, WhatsApp or any app. Each invoice keeps its status (draft, sent, paid, overdue, cancelled), and you can duplicate last month's invoice for a repeat job. The first 3 invoices are free.",
+          "Be clear on what it doesn't do: Invoicor makes invoices only, with no estimates, no automatic reminders and no recurring invoices, and it isn't a payment processor. You add your own payment link, and clients pay you directly."
+        ],
+        "points": []
+      },
+      {
+        "id": "compare",
+        "heading": "Which one to choose",
+        "paragraphs": [
+          "Choose by how often you invoice and how much you want to type."
+        ],
+        "points": [],
+        "table": [
+          [
+            "",
+            "Numbers template",
+            "Free web generator",
+            "Invoicor app"
+          ],
+          [
+            "Price",
+            "Free",
+            "Free",
+            "3 invoices free, then a plan"
+          ],
+          [
+            "Saved clients and items",
+            "No",
+            "This browser only",
+            "Yes"
+          ],
+          [
+            "Repeat invoices",
+            "Copy the file",
+            "Edit the saved draft",
+            "Duplicate (gives the next number)"
+          ],
+          [
+            "Status (sent, paid)",
+            "No",
+            "No",
+            "Yes"
+          ],
+          [
+            "Your logo",
+            "Yes",
+            "Yes",
+            "Yes"
+          ],
+          [
+            "Watermark",
+            "None",
+            "Small line",
+            "None"
+          ]
+        ]
+      },
+      {
+        "id": "set-up-first",
+        "heading": "What to set up first",
+        "paragraphs": [
+          "Whichever option you pick, a few minutes of setup makes every later invoice faster and more professional. Do these once, then forget about them."
+        ],
+        "points": [
+          {
+            "title": "Your business details",
+            "text": "Name, address, email, phone, and your tax or VAT number if you have one."
+          },
+          {
+            "title": "Your logo",
+            "text": "A PNG or JPG; it goes at the top of every invoice."
+          },
+          {
+            "title": "Your tax rate",
+            "text": "The rate you usually charge, or 0% with a note if you're not registered."
+          },
+          {
+            "title": "Payment details",
+            "text": "Bank details and, if you use one, your own PayPal, Stripe or other payment link."
+          },
+          {
+            "title": "Your common items",
+            "text": "The services and products you sell most, with their prices."
+          },
+          {
+            "title": "Your terms",
+            "text": "A default note with your payment terms and a thank you."
+          }
+        ]
+      }
+    ],
+    "example": {
+      "title": "Invoicing from the job, step by step",
+      "intro": "A typical two-minute invoice in the app, at the end of a job.",
+      "body": "1. Open Invoicor and start a new invoice, or duplicate the client's last one (it gets the next number).\n2. Pick the client from your saved clients, or add them once.\n3. Add the items: “Call-out and first hour” and “Kitchen tap cartridge” from your saved items.\n4. Check the total, the tax rate and the due date.\n5. Preview the PDF and share it by email or message.\n6. When the money arrives, mark the invoice as paid."
+    },
+    "mistakes": [
+      {
+        "title": "Retyping every invoice",
+        "text": "Copying details by hand is where wrong totals and repeated numbers come from. Save clients and items once, and duplicate repeat invoices."
+      },
+      {
+        "title": "Sending a screenshot",
+        "text": "A screenshot isn't an invoice your client can file. Share the PDF."
+      },
+      {
+        "title": "Losing track of what's paid",
+        "text": "With templates you track payments yourself; keep a simple list, or use an app that keeps each invoice's status."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I make an invoice on my iPhone for free?",
+        "answer": "Yes: with a template in Apple's Numbers app, the free Invoicor web generator in Safari, or Invoicor's free plan (3 invoices)."
+      },
+      {
+        "question": "Can I add my logo?",
+        "answer": "Yes, in all three. In the Invoicor app and generator, you upload it once and it appears at the top of every invoice."
+      },
+      {
+        "question": "Can I send the invoice by WhatsApp from my iPhone?",
+        "answer": "Yes. Share the PDF from the share sheet to WhatsApp, Messages, email or any other app."
+      },
+      {
+        "question": "Does Invoicor work offline?",
+        "answer": "No. Invoicor needs an internet connection; your data is stored on servers in Germany."
+      },
+      {
+        "question": "Is there an Android version?",
+        "answer": "Not yet. Android users can use the free online invoice generator in any browser."
+      }
+    ],
+    "templates": [
+      "freelance-invoice",
+      "plumbing",
+      "handyman"
+    ],
+    "tools": [
+      "/tools/vat-calculator"
+    ],
+    "related": [
+      {
+        "name": "How to send an invoice",
+        "slug": "how-to-send-an-invoice"
+      },
+      {
+        "name": "How to write an invoice",
+        "slug": "how-to-write-an-invoice"
+      },
+      {
+        "name": "How to track invoices",
+        "slug": "how-to-track-invoices"
+      }
+    ],
+    "links": [
+      {
+        "title": "Free invoice generator",
+        "href": "/free-invoice-generator"
+      }
+    ]
+  },
+  {
+    "slug": "how-to-track-invoices",
+    "title": "How to Track Invoices and Who's Paid You | Invoicor",
+    "meta_description": "How to keep track of invoices as a small business: the statuses that matter, a spreadsheet layout, a 10-minute weekly routine and what to keep for tax.",
+    "h1": "How to track invoices (and who's paid you)",
+    "subtitle": "A simple system for knowing what you've sent, what's paid and what's late, whether you use a spreadsheet or an app.",
+    "answer": "Give every invoice a status (draft, sent, paid, overdue, cancelled), keep them all in one list with the due date and amount, and check that list once a week. Chase what's overdue, mark what's paid, and keep every invoice for as long as your tax office requires.",
+    "sections": [
+      {
+        "id": "statuses",
+        "heading": "The statuses that matter",
+        "paragraphs": [
+          "An invoice goes through a few states. Tracking them is what tells you who to chase and how much money is still coming."
+        ],
+        "points": [
+          {
+            "title": "Draft",
+            "text": "Being prepared, not sent yet."
+          },
+          {
+            "title": "Sent",
+            "text": "With the client, not yet due."
+          },
+          {
+            "title": "Paid",
+            "text": "Money received: note the date and how."
+          },
+          {
+            "title": "Overdue",
+            "text": "Past the due date and unpaid: chase it."
+          },
+          {
+            "title": "Cancelled",
+            "text": "Withdrawn or replaced; keep it for the record, don't delete it."
+          }
+        ]
+      },
+      {
+        "id": "three-ways",
+        "heading": "Three ways to keep track",
+        "paragraphs": [
+          "Choose the lightest system you'll actually keep up. A spreadsheet works for a handful of invoices a month: one row per invoice with the columns below. Accounting software tracks invoices and matches payments to your bank, at a monthly price and with a learning curve. An invoice app keeps the status on each invoice as part of making it, so there's nothing to copy."
+        ],
+        "points": [],
+        "table": [
+          [
+            "Column",
+            "Example"
+          ],
+          [
+            "Invoice number",
+            "INV-0042"
+          ],
+          [
+            "Client",
+            "Dana Kim"
+          ],
+          [
+            "Issue date / due date",
+            "28 Nov / 12 Dec"
+          ],
+          [
+            "Amount",
+            "$320.00"
+          ],
+          [
+            "Status",
+            "Sent"
+          ],
+          [
+            "Paid on / method",
+            "5 Dec / bank transfer"
+          ]
+        ]
+      },
+      {
+        "id": "weekly-routine",
+        "heading": "A 10-minute weekly routine",
+        "paragraphs": [
+          "Pick a fixed time each week. Check your bank for payments and mark those invoices paid. Look at anything due this week and anything already overdue. Send reminders for overdue invoices (a friendly one first) and note what you sent. Make sure every finished job has been invoiced. Ten minutes a week keeps cash flowing and stops invoices from quietly disappearing."
+        ],
+        "points": []
+      },
+      {
+        "id": "numbering-and-records",
+        "heading": "Numbering and records",
+        "paragraphs": [
+          "Use one running number sequence, so a gap stands out and nothing goes missing. Never delete a sent invoice; cancel it and issue a credit note or a new invoice instead. Keep every invoice, and the payment records, for as long as your tax office requires, often between five and ten years depending on the country. Store PDFs somewhere backed up, not only on one phone.",
+          "In the Invoicor app, each invoice shows its status and the list of invoices is your record; it doesn't connect to your bank, so you mark invoices paid when the money arrives, and it doesn't send reminders by itself."
+        ],
+        "points": []
+      },
+      {
+        "id": "slow-payers",
+        "heading": "Using your list to spot slow payers",
+        "paragraphs": [
+          "Once every invoice is in one list with its dates, patterns appear. You'll see which clients always pay on day 40 when the terms say 30, which ones pay the same day, and how much money is out at any moment. Use that. Shorten terms or ask for a deposit from clients who drift; thank the ones who pay fast. Before a slow month, look at what's due in the next few weeks so you know what's coming in.",
+          "If one client makes up most of your open invoices, that's a risk worth noticing: a single late payment can stall your month. Spreading work across clients, and invoicing large jobs in stages, keeps any one delay from hurting too much."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "A week's invoice check",
+      "intro": "What the Monday check looks like for a one-person business.",
+      "body": "Monday 7 December\n• Bank: $320 received from Dana Kim → INV-0042 marked paid (5 Dec, transfer)\n• Due this week: INV-0045 Northwind £1,200 (due 10 Dec)\n• Overdue: INV-0039 Park Events $750 (due 30 Nov) → friendly reminder sent\n• Not yet invoiced: Friday's boiler service → invoice INV-0048 created and sent\nOpen: 3 invoices, $2,470 expected"
+    },
+    "mistakes": [
+      {
+        "title": "Tracking in your head",
+        "text": "It works until a busy month. Write every invoice down or keep them in one app."
+      },
+      {
+        "title": "Deleting invoices",
+        "text": "A deleted invoice leaves a gap in your numbering and your records. Cancel instead."
+      },
+      {
+        "title": "Never checking",
+        "text": "A tracking system you don't look at is just a list. Put the weekly check in your calendar."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How long should I keep invoices?",
+        "answer": "As long as your tax office requires, often five to ten years depending on the country. Check your local rules."
+      },
+      {
+        "question": "Spreadsheet or app?",
+        "answer": "A spreadsheet is fine for a few invoices a month. If you invoice weekly, an app that tracks status as you invoice saves the copying."
+      },
+      {
+        "question": "What counts as overdue?",
+        "answer": "Any unpaid invoice past its due date. That's why every invoice needs a real due date."
+      },
+      {
+        "question": "Can Invoicor match payments from my bank?",
+        "answer": "No. Invoicor doesn't connect to banks; you mark an invoice as paid when the money arrives. Accounting software does bank matching."
+      },
+      {
+        "question": "Should I track cancelled invoices?",
+        "answer": "Yes. Keep them with the status cancelled, so your numbering has no unexplained gaps."
+      },
+      {
+        "question": "What if a client says they never got the invoice?",
+        "answer": "Re-send the same invoice with the same number straight away, and confirm the right billing address. Your tracking list shows when you first sent it, which helps if the due date is in question."
+      }
+    ],
+    "templates": [
+      "past-due-invoice",
+      "monthly-invoice",
+      "freelance-invoice"
+    ],
+    "tools": [
+      "/tools/hours-calculator"
+    ],
+    "related": [
+      {
+        "name": "How to follow up on an unpaid invoice",
+        "slug": "unpaid-invoice"
+      },
+      {
+        "name": "Invoice vs receipt",
+        "slug": "invoice-vs-receipt"
+      },
+      {
+        "name": "How to make an invoice on iPhone",
+        "slug": "how-to-make-an-invoice-on-iphone"
+      }
+    ],
+    "links": [
+      {
+        "title": "Free invoice generator",
+        "href": "/free-invoice-generator"
+      }
+    ]
+  }
+]

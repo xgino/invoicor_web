@@ -1,7 +1,7 @@
 import { createHash } from "node:crypto";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { getComparisons, getIndustries, getTemplates } from "@/lib/content";
+import { getComparisons, getGuides, getIndustries, getTemplates } from "@/lib/content";
 import {
   contentPath,
   getLocalIndustries,
@@ -12,6 +12,7 @@ import { LOCALES, type Locale } from "@/lib/i18n/config";
 import { ANDROID } from "@/lib/i18n/pages/android";
 import { CONTENT_TEXT } from "@/lib/i18n/pages/content";
 import { GENERATOR } from "@/lib/i18n/pages/generator";
+import { DOC_PAGES } from "@/lib/i18n/pages/generator/documents-en";
 import { HELP } from "@/lib/i18n/pages/help";
 import { HOME } from "@/lib/i18n/pages/home";
 import { TOOLS_TEXT } from "@/lib/i18n/pages/tools";
@@ -62,6 +63,13 @@ export function pageSources(root = process.cwd()): Record<string, unknown> {
   for (const i of getIndustries()) sources[`/industries/${i.slug}`] = i;
   for (const c of getComparisons()) sources[`/compare/${c.slug}`] = c;
   sources["/compare"] = getComparisons().map((c) => [c.slug, c.h1, c.subtitle]);
+  // Guides (task S7) and the document generator pages (G2–G5): their own text, not the route file.
+  for (const g of getGuides()) sources[`/guides/${g.slug}`] = g;
+  if (getGuides().length) sources["/guides"] = getGuides().map(card);
+  sources["/free-receipt-generator"] = DOC_PAGES.receipt;
+  sources["/free-estimate-generator"] = DOC_PAGES.estimate;
+  sources["/free-proforma-invoice-generator"] = DOC_PAGES.proforma;
+  sources["/free-credit-note-generator"] = DOC_PAGES.credit_note;
   for (const l of LOCALES) {
     for (const e of getLocalTemplates(l)) sources[contentPath("templates", l, e.slug)] = e;
     for (const e of getLocalIndustries(l)) sources[contentPath("industries", l, e.slug)] = e;

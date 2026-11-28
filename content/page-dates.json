@@ -717,11 +717,11 @@
   },
   "/free-credit-note-generator": {
     "updated": "2026-11-28",
-    "hash": "fbff4256eb766a82"
+    "hash": "49c842ac1eb195e5"
   },
   "/free-estimate-generator": {
     "updated": "2026-11-28",
-    "hash": "a01c58f94140b9bf"
+    "hash": "2eff9c39184ba38c"
   },
   "/free-invoice-generator": {
     "updated": "2026-11-28",
@@ -729,11 +729,55 @@
   },
   "/free-proforma-invoice-generator": {
     "updated": "2026-11-28",
-    "hash": "811c90dad5f8e642"
+    "hash": "f5e43b2041f39fdc"
   },
   "/free-receipt-generator": {
     "updated": "2026-11-28",
-    "hash": "7a4feb0e8a365766"
+    "hash": "c1737b2e566dcbb7"
+  },
+  "/guides": {
+    "updated": "2026-11-28",
+    "hash": "31b3028301181e1e"
+  },
+  "/guides/how-to-invoice-as-a-freelancer": {
+    "updated": "2026-11-28",
+    "hash": "b6b45cc694019f2d"
+  },
+  "/guides/how-to-make-an-invoice-on-iphone": {
+    "updated": "2026-11-28",
+    "hash": "ab8f1e6cdadb8437"
+  },
+  "/guides/how-to-send-an-invoice": {
+    "updated": "2026-11-28",
+    "hash": "3b65eef8d291c98a"
+  },
+  "/guides/how-to-track-invoices": {
+    "updated": "2026-11-28",
+    "hash": "b0760e611c37ec9b"
+  },
+  "/guides/how-to-write-an-invoice": {
+    "updated": "2026-11-28",
+    "hash": "38de981b3a298212"
+  },
+  "/guides/invoice-vs-receipt": {
+    "updated": "2026-11-28",
+    "hash": "a5f407fc5adfb431"
+  },
+  "/guides/net-30": {
+    "updated": "2026-11-28",
+    "hash": "0bec76ae5d57fba0"
+  },
+  "/guides/quote-vs-invoice": {
+    "updated": "2026-11-28",
+    "hash": "8971b2757d5f295a"
+  },
+  "/guides/unpaid-invoice": {
+    "updated": "2026-11-28",
+    "hash": "c478272607e9dd7a"
+  },
+  "/guides/what-is-an-invoice": {
+    "updated": "2026-11-28",
+    "hash": "77a732ce01929318"
   },
   "/help": {
     "updated": "2026-11-18",
