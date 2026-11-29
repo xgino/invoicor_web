@@ -1,1 +1,687 @@
-[]
+[
+  {
+    "slug": "rechnung-pflichtangaben",
+    "kind": "country",
+    "country": "Deutschland",
+    "title": "Pflichtangaben Rechnung: § 14 UStG und E-Rechnung | Invoicor",
+    "meta_description": "Pflichtangaben einer Rechnung nach § 14 Abs. 4 UStG, Kleinbetragsrechnung, Kleinunternehmer seit 2025 und bis wann ein PDF an Firmen noch erlaubt ist.",
+    "h1": "Pflichtangaben auf der Rechnung in Deutschland",
+    "subtitle": "Was nach § 14 Abs. 4 UStG auf jede Rechnung gehört, welche Erleichterungen für Kleinbeträge und Kleinunternehmer gelten und bis wann eine PDF-Rechnung an Unternehmen noch erlaubt ist.",
+    "answer": "Eine Rechnung muss nach § 14 Abs. 4 UStG unter anderem Name und Anschrift beider Seiten, Ihre Steuernummer oder USt-IdNr., eine fortlaufende Rechnungsnummer, das Ausstellungsdatum, die Leistung, den Leistungszeitpunkt, den Nettobetrag, den Steuersatz und den Steuerbetrag enthalten. Bis 250 € brutto reicht eine Kleinbetragsrechnung, Kleinunternehmer weisen keine Steuer aus und nennen die Befreiung. An Unternehmen im Inland bleibt eine PDF-Rechnung mit Zustimmung des Empfängers bis Ende 2026 erlaubt, bei höchstens 800.000 € Vorjahresumsatz bis Ende 2027.",
+    "preset": {
+      "currency": "EUR",
+      "tax_rate": 19,
+      "label": "Regelsteuersatz: 19 %"
+    },
+    "checklist": [
+      {
+        "title": "Vollständiger Name und Anschrift beider Seiten",
+        "text": "Von Ihnen als leistendem Unternehmer und von Ihrem Kunden, bei Firmen mit Rechtsform."
+      },
+      {
+        "title": "Steuernummer oder USt-IdNr.",
+        "text": "Die Steuernummer vom Finanzamt oder die USt-IdNr. vom Bundeszentralamt für Steuern. Eine von beiden genügt."
+      },
+      {
+        "title": "Ausstellungsdatum",
+        "text": "Der Tag, an dem Sie die Rechnung ausstellen."
+      },
+      {
+        "title": "Fortlaufende Rechnungsnummer",
+        "text": "Einmalig vergeben, aus einer oder mehreren Zahlenreihen. Mehrere Nummernkreise sind also erlaubt."
+      },
+      {
+        "title": "Menge und Art der Lieferung oder Umfang und Art der Leistung",
+        "text": "Mit der handelsüblichen Bezeichnung, so genau, dass man erkennt, was Sie geliefert oder geleistet haben."
+      },
+      {
+        "title": "Zeitpunkt der Lieferung oder Leistung",
+        "text": "Datum oder Zeitraum der Leistung. Bei Anzahlungen der Tag der Zahlung, wenn er feststeht und vom Rechnungsdatum abweicht."
+      },
+      {
+        "title": "Nettobetrag nach Steuersätzen aufgeschlüsselt",
+        "text": "Getrennt nach Steuersätzen und Steuerbefreiungen, dazu jede im Voraus vereinbarte Minderung wie Skonto, wenn sie nicht schon eingerechnet ist."
+      },
+      {
+        "title": "Steuersatz und Steuerbetrag",
+        "text": "Oder bei einer steuerfreien Leistung ein Hinweis auf die Steuerbefreiung."
+      },
+      {
+        "title": "Hinweis auf die Aufbewahrungspflicht (nur in einem Fall)",
+        "text": "Bei Werklieferungen und Leistungen im Zusammenhang mit einem Grundstück an Privatkunden: Der Kunde muss die Rechnung zwei Jahre aufbewahren."
+      },
+      {
+        "title": "Das Wort „Gutschrift“ (nur in einem Fall)",
+        "text": "Wenn Ihr Kunde die Rechnung nach Vereinbarung für Sie ausstellt."
+      }
+    ],
+    "sections": [
+      {
+        "id": "rechnungspflicht",
+        "heading": "Wann Sie eine Rechnung ausstellen müssen",
+        "paragraphs": [
+          "Jeder Unternehmer darf für seine Leistungen eine Rechnung ausstellen. Pflicht ist sie nach § 14 Abs. 2 UStG, und zwar innerhalb von sechs Monaten nach der Leistung, in drei Fällen: wenn Sie an ein anderes Unternehmen für dessen Unternehmen leisten, wenn Sie an eine juristische Person leisten, die kein Unternehmer ist, und wenn Sie eine steuerpflichtige Werklieferung oder eine Leistung im Zusammenhang mit einem Grundstück an andere Kunden erbringen. Der dritte Fall betrifft vor allem Handwerker: Wer bei Privatkunden renoviert oder repariert, muss eine Rechnung schreiben und darauf hinweisen, dass der Kunde sie zwei Jahre aufbewahren muss (§ 14b Abs. 1 Satz 5 UStG).",
+          "Wie das Dokument heißt, ist egal: Nach § 14 Abs. 1 UStG ist jedes Dokument eine Rechnung, mit dem über eine Lieferung oder Leistung abgerechnet wird. Entscheidend sind die Angaben. Fehlt eine, berichtigen Sie die Rechnung: Nach § 31 Abs. 5 UStDV reicht ein Dokument, das sich eindeutig auf die ursprüngliche Rechnung bezieht und die fehlende oder falsche Angabe nachliefert."
+        ]
+      },
+      {
+        "id": "kleinbetragsrechnung",
+        "heading": "Bis 250 €: die Kleinbetragsrechnung",
+        "paragraphs": [
+          "Für Rechnungen, deren Gesamtbetrag 250 € nicht übersteigt (also brutto, inklusive Steuer), verlangt § 33 UStDV nur vier Angaben: Ihren vollständigen Namen und Ihre Anschrift, das Ausstellungsdatum, Menge und Art der Lieferung oder Umfang und Art der Leistung sowie den Betrag inklusive Steuer in einer Summe mit dem Steuersatz. Kundendaten, Steuernummer, Rechnungsnummer und Leistungszeitpunkt dürfen fehlen.",
+          "Das gilt nicht für Fernverkäufe (§ 3c UStG), innergemeinschaftliche Lieferungen (§ 6a UStG) und Leistungen, bei denen der Kunde die Steuer schuldet (§ 13b UStG). Mehr dazu, mit Muster, auf unserer Seite zur Kleinbetragsrechnung."
+        ]
+      },
+      {
+        "id": "kleinunternehmer",
+        "heading": "Kleinunternehmer nach § 19 UStG: die Regeln seit 2025",
+        "paragraphs": [
+          "Seit 1. Januar 2025 sind Ihre Umsätze nach § 19 Abs. 1 UStG steuerfrei, wenn Ihr Gesamtumsatz im vorangegangenen Kalenderjahr 25.000 € nicht überschritten hat und im laufenden Kalenderjahr 100.000 € nicht überschreitet. Die Grenze von 100.000 € wirkt sofort: Laut BMF-Schreiben vom 18. März 2025 ist schon der Umsatz, mit dem Sie sie überschreiten, nicht mehr steuerfrei. Ab dieser Rechnung weisen Sie Umsatzsteuer aus.",
+          "Für Kleinunternehmer gilt die kürzere Liste aus § 34a UStDV. Pflicht ist dort ein Hinweis, dass die Steuerbefreiung für Kleinunternehmer gilt. Laut BMF reicht eine umgangssprachliche Formulierung, wenn sie die Befreiung eindeutig bezeichnet, zum Beispiel „Gemäß § 19 UStG wird keine Umsatzsteuer berechnet“ oder „steuerfreier Kleinunternehmer“.",
+          "Weisen Sie als Kleinunternehmer keine Umsatzsteuer aus. Das BMF behandelt einen Steuerausweis in einer Kleinunternehmer-Rechnung als unrichtigen Steuerausweis nach § 14c UStG, und Sie schulden den Betrag dann. In Invoicor stellen Sie den Steuersatz auf 0 %. Das PDF druckt die Steuerzeile trotzdem, mit 0,00 €; den Hinweis auf § 19 UStG schreiben Sie ins Hinweisfeld. Das Steuer-ID-Feld druckt „USt-IdNr.“: Haben Sie nur eine Steuernummer, setzen Sie sie ebenfalls in die Hinweise."
+        ]
+      },
+      {
+        "id": "e-rechnung",
+        "heading": "E-Rechnung an Unternehmen: was gilt und bis wann ein PDF reicht",
+        "paragraphs": [
+          "Seit 1. Januar 2025 unterscheidet § 14 Abs. 1 UStG zwei Arten von Rechnungen: die elektronische Rechnung in einem strukturierten Format, das eine elektronische Verarbeitung ermöglicht, und die sonstige Rechnung auf Papier oder in einem anderen elektronischen Format. Ein PDF ist laut BMF keine E-Rechnung, weil es kein strukturiertes Format hat. Als E-Rechnung nennt das BMF zum Beispiel XRechnung und ZUGFeRD ab Version 2.0.1, außer den Profilen MINIMUM und BASIC-WL.",
+          "Empfangen können müssen alle Unternehmen E-Rechnungen schon seit 1. Januar 2025; dafür reicht laut BMF ein E-Mail-Postfach. Ausstellen müssen Sie eine E-Rechnung, wenn Sie und Ihr Geschäftskunde im Inland ansässig sind (§ 14 Abs. 2 Satz 2 Nr. 1 UStG). Für diese Pflicht gibt es Übergangsregeln in § 27 Abs. 38 UStG. Papier ist in der Übergangszeit immer erlaubt, ein PDF per E-Mail nur, wenn der Empfänger zustimmt.",
+          "Achten Sie dabei auf das Leistungsdatum. Die erste Übergangsregel deckt Leistungen aus 2025 und 2026, für die die Rechnung bis 31. Dezember 2026 übermittelt wird. Rechnen Sie eine Leistung aus Dezember 2026 erst im Januar 2027 ab, greift nach dem Wortlaut keine der beiden Regeln: Die erste endet am 31. Dezember 2026, die 800.000-€-Regel gilt nur für Leistungen ab 2027. Klären Sie solche Grenzfälle zum Jahreswechsel mit Ihrem Steuerberater, oder stellen Sie Dezember-Rechnungen noch im Dezember aus.",
+          "Von der Pflicht ausgenommen sind laut BMF unter anderem Rechnungen an Privatkunden, Kleinbetragsrechnungen bis 250 € brutto, Rechnungen von Kleinunternehmern, Fahrausweise, viele steuerfreie Leistungen nach § 4 Nr. 8 bis 29 UStG und Leistungen an juristische Personen, die keine Unternehmer sind. Für diese Rechnungen bleibt ein PDF auch nach 2027 erlaubt."
+        ],
+        "table": [
+          ["Leistung ausgeführt", "Papier oder PDF erlaubt bis", "Voraussetzung"],
+          [
+            "1.1.2025 bis 31.12.2026",
+            "31.12.2026",
+            "Gilt für alle; PDF nur mit Zustimmung des Empfängers"
+          ],
+          [
+            "1.1.2027 bis 31.12.2027",
+            "31.12.2027",
+            "Ihr Gesamtumsatz im Vorjahr höchstens 800.000 €; PDF nur mit Zustimmung"
+          ],
+          [
+            "ab 1.1.2027, Vorjahresumsatz über 800.000 €",
+            "nicht mehr",
+            "E-Rechnung Pflicht (Sonderregel nur für bestehende EDI-Verfahren bis Ende 2027)"
+          ],
+          [
+            "ab 1.1.2028",
+            "nicht mehr",
+            "E-Rechnung Pflicht für alle Rechnungen an inländische Unternehmen, außer den Ausnahmen"
+          ]
+        ]
+      },
+      {
+        "id": "invoicor",
+        "heading": "Was Invoicor dafür kann und was nicht",
+        "paragraphs": [
+          "Invoicor erstellt PDF-Rechnungen mit den Angaben aus § 14 Abs. 4 UStG: Ihre Daten und die Ihres Kunden, Steuer-ID, fortlaufende Nummer, Datum, Positionen mit Menge und Preis, Nettobetrag, Steuersatz und Steuerbetrag. Den Leistungszeitraum schreiben Sie in die Beschreibung oder die Hinweise. XRechnung oder ZUGFeRD erstellt Invoicor nicht.",
+          "Ein PDF aus Invoicor bleibt damit erlaubt: an Privatkunden ohne Frist, als Kleinunternehmer und für Kleinbetragsrechnungen auch an Unternehmen, und für alle übrigen Rechnungen an inländische Unternehmen während der Übergangszeit, wenn der Empfänger zustimmt. Für Leistungen ab 2027 (bei mehr als 800.000 € Vorjahresumsatz) beziehungsweise ab 2028 brauchen Sie für Rechnungen an inländische Firmen ein Programm, das E-Rechnungen erzeugt.",
+          "Pro Rechnung gilt in Invoicor ein Steuersatz. Liefern Sie Waren zu 19 % und zu 7 % (§ 12 UStG) zusammen, schreiben Sie zwei Rechnungen. Diese Seite sagt, was auf die Rechnung muss; schreiben können Sie sie im kostenlosen Rechnungsgenerator, der über den Button mit Euro und 19 % startet."
+        ]
+      }
+    ],
+    "sample": {
+      "title": "Muster: Rechnung an ein Unternehmen mit allen Pflichtangaben",
+      "intro": "Eine Webdesign-Rechnung im November 2026 an eine GmbH. Weil Leistung und Rechnung in 2026 liegen, ist das PDF mit Zustimmung des Kunden noch erlaubt.",
+      "body": "Mustermann Webdesign, Inh. Max Mustermann\nHauptstraße 12, 10115 Berlin\nUSt-IdNr.: DE123456789\n\nAn: Beispiel GmbH, Lindenallee 5, 50667 Köln\n\nRechnung Nr. 2026-041\nRechnungsdatum: 30.11.2026\nLeistungszeitraum: 02.11.2026 bis 27.11.2026\n\n1. Konzeption und Gestaltung Startseite: 12 Std. × 85,00 € = 1.020,00 €\n2. Umsetzung von 4 Unterseiten: 8 Std. × 85,00 € = 680,00 €\n\nNettobetrag: 1.700,00 €\nUmsatzsteuer 19 %: 323,00 €\nGesamtbetrag: 2.023,00 €\n\nZahlbar bis 14.12.2026 ohne Abzug.\nVersand als PDF per E-Mail mit Ihrer Zustimmung (Übergangsregel § 27 Abs. 38 UStG)."
+    },
+    "sources": [
+      {
+        "title": "§ 14 UStG: Ausstellung von Rechnungen",
+        "url": "https://www.gesetze-im-internet.de/ustg_1980/__14.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "§ 14b UStG: Aufbewahrung von Rechnungen",
+        "url": "https://www.gesetze-im-internet.de/ustg_1980/__14b.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "§ 19 UStG: Besteuerung der Kleinunternehmer",
+        "url": "https://www.gesetze-im-internet.de/ustg_1980/__19.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "§ 27 UStG: Allgemeine Übergangsvorschriften (Abs. 38)",
+        "url": "https://www.gesetze-im-internet.de/ustg_1980/__27.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "§ 33 UStDV: Rechnungen über Kleinbeträge",
+        "url": "https://www.gesetze-im-internet.de/ustdv_1980/__33.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "§ 34a UStDV: Rechnungen von Kleinunternehmern",
+        "url": "https://www.gesetze-im-internet.de/ustdv_1980/__34a.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "§ 31 UStDV: Angaben in der Rechnung (Berichtigung, Abs. 5)",
+        "url": "https://www.gesetze-im-internet.de/ustdv_1980/__31.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "BMF: Fragen und Antworten zur E-Rechnung",
+        "url": "https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "BMF-Schreiben vom 18. März 2025: Sonderregelung für Kleinunternehmer",
+        "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Umsatzsteuer/Umsatzsteuer-Anwendungserlass/2025-03-18-sonderregelung-kleinunternehmer.pdf?__blob=publicationFile&v=1",
+        "checked": "2026-11-29"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Darf ich einem Unternehmen noch eine PDF-Rechnung schicken?",
+        "answer": "Für Leistungen aus 2025 und 2026 ja, bis 31. Dezember 2026 und nur mit Zustimmung des Empfängers. Für Leistungen in 2027 nur, wenn Ihr Gesamtumsatz 2026 höchstens 800.000 € betrug. Ab 2028 brauchen Rechnungen an inländische Unternehmen eine E-Rechnung, außer bei Kleinbetragsrechnungen und als Kleinunternehmer."
+      },
+      {
+        "question": "Muss ich als Kleinunternehmer E-Rechnungen ausstellen?",
+        "answer": "Nein. Nach § 34a UStDV dürfen Kleinunternehmer immer eine sonstige Rechnung ausstellen, also Papier oder PDF. E-Rechnungen empfangen können müssen Sie seit 1. Januar 2025 aber trotzdem; ein E-Mail-Postfach genügt."
+      },
+      {
+        "question": "Was mache ich, wenn auf einer Rechnung eine Angabe fehlt?",
+        "answer": "Sie berichtigen sie. Nach § 31 Abs. 5 UStDV müssen Sie nur die fehlende oder falsche Angabe mit einem Dokument übermitteln, das sich eindeutig auf die ursprüngliche Rechnung bezieht, etwa über deren Rechnungsnummer."
+      },
+      {
+        "question": "Wie lange muss ich Rechnungen aufbewahren?",
+        "answer": "Ausgestellte und erhaltene Rechnungen acht Jahre, gerechnet ab Ende des Jahres, in dem die Rechnung ausgestellt wurde (§ 14b Abs. 1 UStG). Privatkunden müssen Handwerker- und Grundstücksrechnungen zwei Jahre aufbewahren."
+      }
+    ],
+    "links": [
+      {
+        "title": "Rechnung kostenlos erstellen",
+        "href": "/de/rechnung-erstellen"
+      },
+      {
+        "title": "Kleinbetragsrechnung: was bis 250 € auf die Rechnung muss",
+        "href": "/de/kleinbetragsrechnung"
+      },
+      {
+        "title": "Handwerkerrechnung, die Ihr Kunde von der Steuer absetzen kann",
+        "href": "/de/handwerkerrechnung"
+      },
+      {
+        "title": "Kleinunternehmer-Rechnung: Vorlage nach § 19 UStG",
+        "href": "/de/vorlagen/kleinunternehmer-rechnung"
+      },
+      {
+        "title": "Rechnung für Dienstleistungen",
+        "href": "/de/vorlagen/rechnung-dienstleistung"
+      },
+      {
+        "title": "Mehrwertsteuer-Rechner",
+        "href": "/de/tools/mehrwertsteuer-rechner"
+      },
+      {
+        "title": "Alle Rechnungsvorlagen",
+        "href": "/de/vorlagen"
+      }
+    ],
+    "labels": {
+      "eyebrow": "Rechnungsregeln",
+      "short": "Kurz gesagt",
+      "checklist": "Was auf der Rechnung stehen muss",
+      "sample": "Beispielrechnung",
+      "faq": "Häufige Fragen",
+      "sources": "Quellen",
+      "checked": "geprüft am",
+      "links": "Passend dazu",
+      "cta": "Rechnung erstellen",
+      "hub": "Rechnungsregeln"
+    }
+  },
+  {
+    "slug": "kleinbetragsrechnung",
+    "kind": "topic",
+    "country": "Deutschland",
+    "title": "Kleinbetragsrechnung bis 250 €: Angaben, Muster | Invoicor",
+    "meta_description": "Kleinbetragsrechnung bis 250 € brutto: die vier Angaben nach § 33 UStDV, was fehlen darf, keine E-Rechnungspflicht, Österreichs 400-€-Regel und ein Muster.",
+    "h1": "Kleinbetragsrechnung: was bis 250 € auf die Rechnung muss",
+    "subtitle": "Die vier Pflichtangaben nach § 33 UStDV, was Sie weglassen dürfen, warum keine E-Rechnung nötig ist, und ein durchgerechnetes Muster.",
+    "answer": "Bei einer Rechnung bis 250 € brutto genügen nach § 33 UStDV vier Angaben: Ihr vollständiger Name und Ihre Anschrift, das Ausstellungsdatum, Menge und Art der Lieferung oder Umfang und Art der Leistung sowie der Bruttobetrag mit dem Steuersatz. Kundendaten, Steuernummer, Rechnungsnummer und ein getrennt ausgewiesener Steuerbetrag dürfen fehlen. Eine E-Rechnung ist für Kleinbetragsrechnungen nie Pflicht.",
+    "preset": {
+      "currency": "EUR",
+      "tax_rate": 19,
+      "label": "Regelsteuersatz: 19 %"
+    },
+    "checklist": [
+      {
+        "title": "Ihr vollständiger Name und Ihre Anschrift",
+        "text": "Als leistender Unternehmer. Die Daten des Kunden dürfen fehlen."
+      },
+      {
+        "title": "Das Ausstellungsdatum",
+        "text": "Der Tag, an dem Sie die Rechnung ausstellen."
+      },
+      {
+        "title": "Menge und Art der Lieferung oder Umfang und Art der Leistung",
+        "text": "Was Sie verkauft oder geleistet haben, verständlich bezeichnet."
+      },
+      {
+        "title": "Der Betrag inklusive Steuer in einer Summe",
+        "text": "Entgelt und Steuerbetrag dürfen zusammen als ein Bruttobetrag stehen."
+      },
+      {
+        "title": "Der Steuersatz",
+        "text": "Zum Beispiel 19 % oder 7 %, bei steuerfreien Leistungen ein Hinweis auf die Befreiung."
+      },
+      {
+        "title": "Höchstens 250 € Gesamtbetrag",
+        "text": "Die Grenze gilt für den Bruttobetrag, also inklusive Umsatzsteuer."
+      },
+      {
+        "title": "Kein Fernverkauf, keine innergemeinschaftliche Lieferung, kein Reverse Charge",
+        "text": "Für Leistungen nach §§ 3c, 6a und 13b UStG brauchen Sie auch unter 250 € eine vollständige Rechnung."
+      }
+    ],
+    "sections": [
+      {
+        "id": "pflichtangaben-33-ustdv",
+        "heading": "Die vier Angaben nach § 33 UStDV",
+        "paragraphs": [
+          "§ 33 UStDV regelt Rechnungen, deren Gesamtbetrag 250 € nicht übersteigt. Gesamtbetrag heißt: inklusive Umsatzsteuer. Eine solche Rechnung muss mindestens vier Dinge enthalten: den vollständigen Namen und die vollständige Anschrift des leistenden Unternehmers, das Ausstellungsdatum, Menge und Art der gelieferten Gegenstände oder Umfang und Art der sonstigen Leistung, und das Entgelt mit dem darauf entfallenden Steuerbetrag in einer Summe sowie den anzuwendenden Steuersatz. Bei einer steuerfreien Leistung steht statt des Steuersatzes ein Hinweis auf die Steuerbefreiung.",
+          "Alles andere aus § 14 Abs. 4 UStG ist freiwillig. Die Tabelle zeigt, was im Vergleich zur normalen Rechnung wegfallen darf.",
+          "Die Erleichterung gilt nach § 33 Satz 3 UStDV nicht für Fernverkäufe (§ 3c UStG), innergemeinschaftliche Lieferungen (§ 6a UStG) und Leistungen, bei denen der Kunde die Steuer schuldet (§ 13b UStG). Verkaufen Sie also für 80 € Ware an eine Firma in Frankreich, brauchen Sie eine vollständige Rechnung mit allen Angaben."
+        ],
+        "table": [
+          ["Angabe", "Normale Rechnung (§ 14 Abs. 4 UStG)", "Kleinbetragsrechnung (§ 33 UStDV)"],
+          ["Name und Anschrift des leistenden Unternehmers", "Pflicht", "Pflicht"],
+          ["Name und Anschrift des Kunden", "Pflicht", "darf fehlen"],
+          ["Steuernummer oder USt-IdNr.", "Pflicht", "darf fehlen"],
+          ["Rechnungsnummer", "Pflicht", "darf fehlen"],
+          ["Ausstellungsdatum", "Pflicht", "Pflicht"],
+          ["Menge und Art beziehungsweise Umfang und Art der Leistung", "Pflicht", "Pflicht"],
+          ["Zeitpunkt der Leistung", "Pflicht", "darf fehlen"],
+          [
+            "Nettobetrag und Steuerbetrag",
+            "getrennt ausweisen",
+            "Bruttobetrag in einer Summe genügt"
+          ],
+          ["Steuersatz", "Pflicht", "Pflicht"]
+        ]
+      },
+      {
+        "id": "vorsteuer",
+        "heading": "Vorsteuer und warum der Steuersatz stimmen muss",
+        "paragraphs": [
+          "Ihr Geschäftskunde kann aus einer Kleinbetragsrechnung Vorsteuer ziehen. Dafür teilt er nach § 35 Abs. 1 UStDV den Rechnungsbetrag selbst in Entgelt und Steuerbetrag auf. Bei 19 % rechnet er Bruttobetrag geteilt durch 1,19: Aus 119,00 € werden 100,00 € netto und 19,00 € Umsatzsteuer. Bei 7 % teilt er durch 1,07.",
+          "Deshalb ist der Steuersatz die wichtigste Zahl auf dieser Rechnung. Steht ein zu hoher Satz darauf, wertet das BMF das als zu hohen Steuerausweis nach § 14c UStG. Sie schulden dann den Mehrbetrag, auch wenn Sie ihn nie hätten berechnen müssen."
+        ]
+      },
+      {
+        "id": "e-rechnung",
+        "heading": "Keine E-Rechnungspflicht bei Kleinbeträgen",
+        "paragraphs": [
+          "Seit 2025 gilt für Rechnungen zwischen inländischen Unternehmen schrittweise die Pflicht zur E-Rechnung. Kleinbetragsrechnungen sind davon dauerhaft ausgenommen: Nach § 33 Satz 4 UStDV dürfen Sie sie immer als sonstige Rechnung übermitteln, also auf Papier oder als PDF, abweichend von § 14 Abs. 2 Satz 2 UStG. Das BMF nennt Kleinbetragsrechnungen bis 250 € brutto ausdrücklich in seiner Liste der Ausnahmen.",
+          "Die Ausnahme endet nicht mit den Übergangsfristen 2026 und 2027. Auch ab 2028 bleibt ein PDF für eine Rechnung bis 250 € erlaubt. Eine E-Rechnung dürfen Sie trotzdem schicken, wenn Ihr Kunde zustimmt (§ 14 Abs. 1 Satz 5 UStG)."
+        ]
+      },
+      {
+        "id": "kleinunternehmer",
+        "heading": "Kleinbetragsrechnung als Kleinunternehmer",
+        "paragraphs": [
+          "Auch Kleinunternehmer nach § 19 UStG dürfen Kleinbetragsrechnungen ausstellen (§ 34a Satz 2 UStDV). Statt eines Steuersatzes gehört dann ein Hinweis auf die Steuerbefreiung für Kleinunternehmer auf die Rechnung; das BMF verlangt ihn ausdrücklich auch bei Kleinbeträgen. Eine Formulierung wie „Gemäß § 19 UStG wird keine Umsatzsteuer berechnet“ reicht. Einen Steuerbetrag oder einen Steuersatz wie 19 % dürfen Sie als Kleinunternehmer nicht angeben."
+        ]
+      },
+      {
+        "id": "oesterreich",
+        "heading": "Zum Vergleich: Österreich erlaubt 400 €",
+        "paragraphs": [
+          "In Österreich liegt die Grenze für Kleinbetragsrechnungen bei 400 € brutto. Laut Unternehmensserviceportal des österreichischen Finanzministeriums dürfen dann Name und Anschrift des Leistungsempfängers, die fortlaufende Rechnungsnummer und die UID-Nummer fehlen. Der konkrete Steuerbetrag muss nicht auf der Rechnung stehen; es genügen der Bruttobetrag und der Steuersatz. Die Erleichterung gilt nur für Umsätze im Inland und nicht im Versandhandel. Für Rechnungen nach deutschem Umsatzsteuerrecht bleibt es bei 250 €."
+        ]
+      },
+      {
+        "id": "invoicor",
+        "heading": "Kleinbetragsrechnung mit Invoicor",
+        "paragraphs": [
+          "Invoicor erstellt immer eine vollständige Rechnung: mit Rechnungsnummer, Datum und einer Steuerzeile. Mehr Angaben als nötig schaden nicht, eine solche Rechnung erfüllt § 33 UStDV ebenso. Wenn Sie in Bruttopreisen denken, etwa am Tresen oder in der Werkstatt, stellen Sie die Steuer auf inklusive: Sie tippen die Endpreise ein, das PDF zeigt Nettobetrag, Umsatzsteuer und Gesamtbetrag.",
+          "Kennen Sie den Kunden, tragen Sie ihn ein. Für eigene Zwecke lohnt die fortlaufende Nummer trotzdem: Sie finden jede Rechnung wieder und sehen, dass keine fehlt. Als PDF ist die Rechnung an Privatkunden wie an Firmen erlaubt, solange der Gesamtbetrag 250 € nicht übersteigt."
+        ]
+      }
+    ],
+    "sample": {
+      "title": "Muster: Kleinbetragsrechnung einer Fahrradwerkstatt",
+      "intro": "Eine Reparatur für 89,25 € inklusive 19 % Umsatzsteuer. Die ersten Zeilen reichen für § 33 UStDV; darunter sehen Sie, was das PDF aus Invoicor mit Preisen inklusive Steuer zusätzlich ausweist.",
+      "body": "Radwerk Schulz, Inh. Anna Schulz\nBergstraße 7, 69115 Heidelberg\n\nDatum: 27.11.2026\n\n1 × Reparatur Hinterrad (Schlauch und Mantel gewechselt, Bremse eingestellt): 47,60 €\n1 × Ersatzteile (Schlauch 28 Zoll, Mantel 28 Zoll): 41,65 €\n\nGesamtbetrag: 89,25 € inkl. 19 % USt\n\nZusätzlich im Invoicor-PDF:\nNettobetrag: 75,00 €\nUmsatzsteuer 19 %: 14,25 €\nGesamtbetrag: 89,25 €\n\nRechenweg: 89,25 € ÷ 1,19 = 75,00 € netto; 89,25 € − 75,00 € = 14,25 € Umsatzsteuer."
+    },
+    "sources": [
+      {
+        "title": "§ 33 UStDV: Rechnungen über Kleinbeträge",
+        "url": "https://www.gesetze-im-internet.de/ustdv_1980/__33.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "§ 35 UStDV: Vorsteuerabzug bei Rechnungen über Kleinbeträge",
+        "url": "https://www.gesetze-im-internet.de/ustdv_1980/__35.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "§ 34a UStDV: Rechnungen von Kleinunternehmern",
+        "url": "https://www.gesetze-im-internet.de/ustdv_1980/__34a.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "§ 14 UStG: Ausstellung von Rechnungen",
+        "url": "https://www.gesetze-im-internet.de/ustg_1980/__14.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "BMF: Fragen und Antworten zur E-Rechnung",
+        "url": "https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "BMF-Schreiben vom 18. März 2025: Sonderregelung für Kleinunternehmer",
+        "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Umsatzsteuer/Umsatzsteuer-Anwendungserlass/2025-03-18-sonderregelung-kleinunternehmer.pdf?__blob=publicationFile&v=1",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "USP Österreich (BMF): Kleinbetragsrechnungen",
+        "url": "https://www.usp.gv.at/themen/steuern-finanzen/umsatzsteuer-ueberblick/weitere-informationen-zur-umsatzsteuer/vorsteuerabzug-und-rechnung/kleinbetragsrechnungen.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "USP Österreich (BMF): Rechnung",
+        "url": "https://www.usp.gv.at/themen/steuern-finanzen/umsatzsteuer-ueberblick/rechnung.html",
+        "checked": "2026-11-29"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Gilt die 250-€-Grenze brutto oder netto?",
+        "answer": "Brutto. § 33 UStDV spricht vom Gesamtbetrag der Rechnung, also inklusive Umsatzsteuer. Eine Rechnung über 220 € netto plus 19 % (41,80 €) liegt mit 261,80 € darüber und braucht alle Angaben aus § 14 Abs. 4 UStG."
+      },
+      {
+        "question": "Muss auf eine Kleinbetragsrechnung eine Rechnungsnummer?",
+        "answer": "Nein, § 33 UStDV verlangt keine. Für Ihre eigene Buchhaltung ist eine fortlaufende Nummer trotzdem sinnvoll, und eine Rechnung mit Nummer ist genauso gültig."
+      },
+      {
+        "question": "Ist ein Kassenbon eine Kleinbetragsrechnung?",
+        "answer": "Er kann es sein. Nach § 14 Abs. 1 UStG ist jedes Dokument eine Rechnung, mit dem über eine Leistung abgerechnet wird, egal wie es heißt. Enthält der Bon bis 250 € brutto die vier Angaben aus § 33 UStDV, ist er eine Kleinbetragsrechnung."
+      },
+      {
+        "question": "Brauche ich für eine Kleinbetragsrechnung an eine Firma eine E-Rechnung?",
+        "answer": "Nein, auch nicht nach Ende der Übergangsfristen. § 33 Satz 4 UStDV erlaubt immer eine sonstige Rechnung, also Papier oder PDF."
+      },
+      {
+        "question": "Darf ich als Kleinunternehmer eine Kleinbetragsrechnung schreiben?",
+        "answer": "Ja. Statt des Steuersatzes gehört dann der Hinweis auf die Steuerbefreiung für Kleinunternehmer auf die Rechnung, zum Beispiel „Gemäß § 19 UStG wird keine Umsatzsteuer berechnet“."
+      },
+      {
+        "question": "Was gilt in Österreich?",
+        "answer": "Dort liegt die Grenze bei 400 € brutto. Kundendaten, Rechnungsnummer und UID-Nummer dürfen fehlen, Bruttobetrag und Steuersatz genügen. Die Erleichterung gilt nur im Inland und nicht im Versandhandel."
+      }
+    ],
+    "links": [
+      {
+        "title": "Rechnung kostenlos erstellen",
+        "href": "/de/rechnung-erstellen"
+      },
+      {
+        "title": "Pflichtangaben auf der Rechnung in Deutschland",
+        "href": "/de/rechnung-pflichtangaben"
+      },
+      {
+        "title": "Handwerkerrechnung, die Ihr Kunde von der Steuer absetzen kann",
+        "href": "/de/handwerkerrechnung"
+      },
+      {
+        "title": "Mehrwertsteuer-Rechner: brutto und netto umrechnen",
+        "href": "/de/tools/mehrwertsteuer-rechner"
+      },
+      {
+        "title": "Kleinunternehmer-Rechnung: Vorlage nach § 19 UStG",
+        "href": "/de/vorlagen/kleinunternehmer-rechnung"
+      },
+      {
+        "title": "Rechnung für Dienstleistungen",
+        "href": "/de/vorlagen/rechnung-dienstleistung"
+      },
+      {
+        "title": "Alle Rechnungsvorlagen",
+        "href": "/de/vorlagen"
+      }
+    ],
+    "labels": {
+      "eyebrow": "Rechnungsregeln",
+      "short": "Kurz gesagt",
+      "checklist": "Was auf der Rechnung stehen muss",
+      "sample": "Beispielrechnung",
+      "faq": "Häufige Fragen",
+      "sources": "Quellen",
+      "checked": "geprüft am",
+      "links": "Passend dazu",
+      "cta": "Rechnung erstellen",
+      "hub": "Rechnungsregeln"
+    }
+  },
+  {
+    "slug": "handwerkerrechnung",
+    "kind": "topic",
+    "country": "Deutschland",
+    "title": "Handwerkerrechnung: Steuer absetzen nach § 35a | Invoicor",
+    "meta_description": "So schreiben Sie eine Handwerkerrechnung, die Kunden nach § 35a EStG absetzen können: Arbeitskosten getrennt, Zahlung aufs Konto, mit Muster.",
+    "h1": "Handwerkerrechnung, die Ihr Kunde von der Steuer absetzen kann",
+    "subtitle": "Was nach § 35a EStG auf die Rechnung gehört, damit Privatkunden 20 % der Arbeitskosten absetzen können, wie Sie Lohn und Material in Invoicor trennen, und ein durchgerechnetes Muster.",
+    "answer": "Privatkunden können nach § 35a EStG 20 % der Arbeitskosten einer Handwerkerleistung von ihrer Einkommensteuer abziehen, höchstens 1.200 € im Jahr. Dafür braucht der Kunde eine Rechnung, aus der sich die Arbeitskosten einschließlich Fahrt- und Maschinenkosten getrennt vom Material ermitteln lassen, und er muss auf Ihr Konto zahlen. Barzahlung wird nicht anerkannt.",
+    "preset": {
+      "currency": "EUR",
+      "tax_rate": 19,
+      "label": "Regelsteuersatz: 19 %"
+    },
+    "checklist": [
+      {
+        "title": "Arbeitskosten getrennt vom Material",
+        "text": "Der Anteil der Arbeitskosten muss sich aus der Rechnung ermitteln lassen. Schätzen darf der Kunde ihn nicht."
+      },
+      {
+        "title": "Fahrt- und Maschinenkosten zu den Arbeitskosten",
+        "text": "Anfahrt und Maschineneinsatz zählen laut BMF zu den begünstigten Arbeitskosten, Material nicht."
+      },
+      {
+        "title": "Arbeiten außerhalb des Haushalts kennzeichnen",
+        "text": "Begünstigt ist nur, was im Haushalt des Kunden geleistet wurde. Werkstattarbeit markieren Sie in der Rechnung."
+      },
+      {
+        "title": "Zahlung auf Ihr Konto",
+        "text": "Per Überweisung, Lastschrift oder EC-Karte. Bar bezahlte Beträge erkennt das Finanzamt nicht an."
+      },
+      {
+        "title": "Hinweis auf zwei Jahre Aufbewahrung",
+        "text": "Bei Leistungen im Zusammenhang mit einem Grundstück an Privatkunden Pflicht nach § 14 Abs. 4 Nr. 9 UStG."
+      },
+      {
+        "title": "Rechnung innerhalb von sechs Monaten",
+        "text": "Für Leistungen im Zusammenhang mit einem Grundstück müssen Sie auch Privatkunden eine Rechnung ausstellen (§ 14 Abs. 2 UStG)."
+      },
+      {
+        "title": "Alle Pflichtangaben nach § 14 Abs. 4 UStG",
+        "text": "Name und Anschrift, Steuernummer oder USt-IdNr., Rechnungsnummer, Datum, Leistung, Leistungszeitraum, Beträge und Steuer."
+      }
+    ],
+    "sections": [
+      {
+        "id": "paragraf-35a",
+        "heading": "Was § 35a EStG Ihrem Kunden bringt",
+        "paragraphs": [
+          "Für Handwerkerleistungen bei Renovierung, Erhaltung und Modernisierung ermäßigt sich die Einkommensteuer Ihres Kunden nach § 35a Abs. 3 EStG auf Antrag um 20 % der Aufwendungen, höchstens um 1.200 € im Jahr. Den Höchstbetrag erreicht er bei 6.000 € Arbeitskosten. Für haushaltsnahe Dienstleistungen, die keine Handwerkerleistungen sind, gibt es nach § 35a Abs. 2 EStG einen eigenen Topf: ebenfalls 20 %, höchstens 4.000 € im Jahr.",
+          "Beides gilt nur für Arbeitskosten (§ 35a Abs. 5 Satz 2 EStG) und nur für Arbeiten in einem Haushalt in der EU oder im EWR. Ausgeschlossen sind Kosten, die schon Betriebsausgaben oder Werbungskosten sind, öffentlich geförderte Maßnahmen mit zinsverbilligten Darlehen oder steuerfreien Zuschüssen und laut BMF handwerkliche Arbeiten im Rahmen eines Neubaus. Maßgeblich ist das Jahr der Zahlung: Eine Rechnung vom Dezember, die der Kunde im Januar überweist, zählt für das neue Jahr.",
+          "Ihr Betrieb muss dafür nicht in die Handwerksrolle eingetragen sein. Auch Kleinunternehmer nach § 19 UStG können laut BMF begünstigte Handwerkerleistungen erbringen."
+        ],
+        "table": [
+          ["Art der Leistung", "Steuerermäßigung", "Höchstens pro Jahr", "Erreicht bei Kosten von"],
+          [
+            "Handwerkerleistungen (§ 35a Abs. 3 EStG)",
+            "20 % der Arbeitskosten",
+            "1.200 €",
+            "6.000 €"
+          ],
+          [
+            "Haushaltsnahe Dienstleistungen (§ 35a Abs. 2 EStG)",
+            "20 % der Arbeitskosten",
+            "4.000 €",
+            "20.000 €"
+          ]
+        ]
+      },
+      {
+        "id": "anforderungen-rechnung",
+        "heading": "Was die Rechnung zeigen muss",
+        "paragraphs": [
+          "§ 35a Abs. 5 Satz 3 EStG setzt voraus, dass Ihr Kunde für die Aufwendungen eine Rechnung erhalten hat und auf das Konto des Leistenden gezahlt hat. Wie die Rechnung aussehen muss, erklärt das BMF-Schreiben zu § 35a EStG (vom 9. November 2016, geändert am 1. September 2021) in den Randnummern 39 und 40."
+        ],
+        "points": [
+          {
+            "title": "Arbeitskosten mit Fahrt und Maschine",
+            "text": "Arbeitskosten sind die Kosten der Handwerkerleistung selbst, einschließlich der in Rechnung gestellten Maschinen- und Fahrtkosten. Material und gelieferte Waren bleiben außer Ansatz, mit Ausnahme von Verbrauchsmitteln."
+          },
+          {
+            "title": "Anteil aus der Rechnung ablesbar",
+            "text": "Der Anteil der Arbeitskosten muss sich anhand der Rechnung ermitteln lassen. Sie dürfen den Rechnungsbetrag auch prozentual in Arbeits- und Materialkosten aufteilen. Der Kunde selbst darf nicht schätzen."
+          },
+          {
+            "title": "Umsatzsteuer muss nicht extra stehen",
+            "text": "Die auf die Arbeitskosten entfallende Umsatzsteuer müssen Sie nicht gesondert ausweisen. Ein Satz wie „enthaltene Arbeitskosten 1.184,05 € brutto“ macht es dem Kunden trotzdem leicht."
+          },
+          {
+            "title": "Leistungen außerhalb des Haushalts",
+            "text": "Arbeitskosten für Arbeiten außerhalb des Haushalts, etwa in Ihrer Werkstatt, kennzeichnen Sie in der Rechnung, weil sie nicht begünstigt sind."
+          },
+          {
+            "title": "Abschlagsrechnungen",
+            "text": "Auch Abschläge zählen nur, wenn sie aufgeteilt sind und eine Rechnung vorliegt, die die Voraussetzungen erfüllt."
+          }
+        ]
+      },
+      {
+        "id": "zahlung",
+        "heading": "Zahlung nur aufs Konto",
+        "paragraphs": [
+          "Laut BMF erfolgt die Zahlung in der Regel per Überweisung; anerkannt werden auch Lastschrift, Dauerauftrag, Verrechnungsscheck und EC-Kartenzahlung, jeweils mit dem Kontoauszug als Nachweis. Barzahlungen, Baranzahlungen und Barteilzahlungen werden nicht anerkannt, auch dann nicht, wenn Sie die Barzahlung ordentlich verbucht haben oder sie später durch eine Überweisung ersetzt wird.",
+          "Schreiben Sie Ihre IBAN deshalb auf jede Rechnung an Privatkunden und sagen Sie es dem Kunden vor Ort: Wer bar zahlt, verliert den Steuervorteil."
+        ]
+      },
+      {
+        "id": "invoicor",
+        "heading": "So legen Sie die Positionen in Invoicor an",
+        "paragraphs": [
+          "Legen Sie Arbeit und Material als getrennte Positionen an. Die Arbeitszeit steht als Stunden mal Stundensatz, Anfahrt und Maschineneinsatz bekommen eigene Zeilen. Darunter folgt das Material mit Menge und Einzelpreis. Wer die Positionen einmal als Produkte speichert, hat sie beim nächsten Auftrag gleich wieder zur Hand.",
+          "In Invoicor gilt ein Steuersatz für alle Positionen einer Rechnung. Für Handwerker ist das kein Problem: Arbeit und Material tragen beide den Regelsatz von 19 %. Die Summe der Arbeitskosten, Ihre IBAN, den Hinweis auf die Überweisung und den Aufbewahrungshinweis schreiben Sie ins Hinweisfeld, so wie im Muster unten.",
+          "Geben Sie einen Rabatt, mindert er in Invoicor alle Positionen. Nennen Sie im Hinweis dann die Arbeitskosten nach Abzug des Rabatts. Als Kleinunternehmer stellen Sie den Steuersatz auf 0 % und nennen die Arbeitskosten als Endbetrag. Eine PDF-Rechnung an Privatkunden ist unabhängig von der E-Rechnungspflicht weiter erlaubt, denn die gilt nur zwischen Unternehmen.",
+          "Im Muster kann Ihre Kundin 20 % von 1.184,05 € geltend machen, also 236,81 € weniger Einkommensteuer, sofern ihr Höchstbetrag von 1.200 € im Jahr noch nicht ausgeschöpft ist. Ob und in welcher Höhe sich das bei ihr auswirkt, klärt sie mit ihrer Steuerberatung."
+        ]
+      }
+    ],
+    "sample": {
+      "title": "Muster: Malerrechnung an eine Privatkundin",
+      "intro": "Positionen 1 bis 3 sind Arbeitskosten (Lohn, Anfahrt, Maschine), 4 und 5 Material. Alle Positionen tragen 19 % Umsatzsteuer.",
+      "body": "Malerbetrieb Krämer, Inh. Thomas Krämer\nGartenstraße 18, 80335 München\nUSt-IdNr.: DE987654321\n\nAn: Julia Weber, Ahornweg 3, 80331 München\n\nRechnung Nr. 2026-118\nRechnungsdatum: 16.11.2026\nLeistungszeitraum: 09.11.2026 bis 11.11.2026, ausgeführt in Ihrer Wohnung Ahornweg 3\n\n1. Malerarbeiten Wohnzimmer und Flur, Wände und Decken: 16 Std. × 55,00 € = 880,00 €\n2. Anfahrt: 2 × 35,00 € = 70,00 €\n3. Maschinenkosten Farbspritzgerät: 1 Tag × 45,00 € = 45,00 €\n4. Wandfarbe weiß, 12,5 l: 4 Eimer × 48,00 € = 192,00 €\n5. Abdeck- und Kleinmaterial: 1 × 38,00 € = 38,00 €\n\nNettobetrag: 1.225,00 €\nUmsatzsteuer 19 %: 232,75 €\nGesamtbetrag: 1.457,75 €\n\nHinweise:\nEnthaltene Arbeitskosten (Positionen 1 bis 3): 995,00 € netto + 189,05 € USt = 1.184,05 €\nMaterialkosten (Positionen 4 und 5): 230,00 € netto + 43,70 € USt = 273,70 €\nBitte überweisen Sie den Betrag bis 30.11.2026 auf IBAN DE00 0000 0000 0000 0000 00. Bar gezahlte Beträge sind nach § 35a EStG nicht begünstigt.\nSie sind verpflichtet, diese Rechnung zwei Jahre aufzubewahren (§ 14b Abs. 1 Satz 5 UStG)."
+    },
+    "sources": [
+      {
+        "title": "§ 35a EStG: Steuerermäßigung bei haushaltsnahen Dienstleistungen und Handwerkerleistungen",
+        "url": "https://www.gesetze-im-internet.de/estg/__35a.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "BMF-Schreiben zu § 35a EStG (9.11.2016, geändert 1.9.2021), Amtliches Einkommensteuer-Handbuch 2025, Anhang 27b II",
+        "url": "https://esth.bundesfinanzministerium.de/esth/2025/B-Anhaenge/Anhang-27b/II/anhang-27b-II.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "§ 14 UStG: Ausstellung von Rechnungen",
+        "url": "https://www.gesetze-im-internet.de/ustg_1980/__14.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "§ 14b UStG: Aufbewahrung von Rechnungen",
+        "url": "https://www.gesetze-im-internet.de/ustg_1980/__14b.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "§ 12 UStG: Steuersätze",
+        "url": "https://www.gesetze-im-internet.de/ustg_1980/__12.html",
+        "checked": "2026-11-29"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Zählt die Anfahrt zu den absetzbaren Arbeitskosten?",
+        "answer": "Ja. Laut BMF-Schreiben zu § 35a EStG gehören in Rechnung gestellte Fahrt- und Maschinenkosten zu den Arbeitskosten. Führen Sie sie deshalb als eigene Position auf, nicht zusammen mit dem Material."
+      },
+      {
+        "question": "Reicht eine prozentuale Aufteilung in Lohn und Material?",
+        "answer": "Ja, wenn Sie als Rechnungsaussteller sie vornehmen. Das BMF lässt eine prozentuale Aufteilung des Rechnungsbetrags durch den Aussteller zu. Eine Schätzung durch den Kunden erkennt das Finanzamt nicht an."
+      },
+      {
+        "question": "Mein Kunde will bar zahlen. Was sage ich ihm?",
+        "answer": "Dass er den Steuervorteil dann verliert. § 35a Abs. 5 EStG verlangt die Zahlung auf Ihr Konto, und laut BMF zählen Barzahlungen auch dann nicht, wenn sie später durch eine Überweisung ersetzt werden."
+      },
+      {
+        "question": "Muss ich die Umsatzsteuer auf die Arbeitskosten getrennt ausweisen?",
+        "answer": "Nein, das BMF verlangt keinen gesonderten Ausweis. Die normale Steuerzeile der Rechnung genügt. Ein Hinweis mit den Arbeitskosten netto und brutto hilft dem Kunden aber beim Ausfüllen der Steuererklärung."
+      },
+      {
+        "question": "Gilt das auch für einen Neubau?",
+        "answer": "Nein. Laut BMF sind handwerkliche Tätigkeiten im Rahmen einer Neubaumaßnahme nicht begünstigt, also alles bis zur Fertigstellung des Haushalts. Renovierung, Erhaltung und Modernisierung eines bestehenden Haushalts sind begünstigt."
+      },
+      {
+        "question": "Kann ich als Kleinunternehmer eine absetzbare Handwerkerrechnung schreiben?",
+        "answer": "Ja. Laut BMF können auch Kleinunternehmer nach § 19 UStG begünstigte Handwerkerleistungen erbringen. Ihre Rechnung enthält dann keine Umsatzsteuer, sondern den Hinweis auf die Kleinunternehmerregelung; die Arbeitskosten weisen Sie genauso getrennt aus."
+      }
+    ],
+    "links": [
+      {
+        "title": "Rechnung Lohn und Material: Vorlage",
+        "href": "/de/vorlagen/rechnung-lohn-und-material"
+      },
+      {
+        "title": "Pflichtangaben auf der Rechnung in Deutschland",
+        "href": "/de/rechnung-pflichtangaben"
+      },
+      {
+        "title": "Kleinbetragsrechnung: was bis 250 € auf die Rechnung muss",
+        "href": "/de/kleinbetragsrechnung"
+      },
+      {
+        "title": "Rechnung kostenlos erstellen",
+        "href": "/de/rechnung-erstellen"
+      },
+      {
+        "title": "Malerrechnung: Vorlage",
+        "href": "/de/vorlagen/rechnung-maler"
+      },
+      {
+        "title": "Rechnung Heizung und Sanitär",
+        "href": "/de/vorlagen/rechnung-heizung-sanitaer"
+      },
+      {
+        "title": "Rechnungsprogramm für Elektriker",
+        "href": "/de/branchen/rechnungsprogramm-elektriker"
+      },
+      {
+        "title": "Stundenrechner",
+        "href": "/de/tools/stundenrechner"
+      }
+    ],
+    "labels": {
+      "eyebrow": "Rechnungsregeln",
+      "short": "Kurz gesagt",
+      "checklist": "Was auf der Rechnung stehen muss",
+      "sample": "Beispielrechnung",
+      "faq": "Häufige Fragen",
+      "sources": "Quellen",
+      "checked": "geprüft am",
+      "links": "Passend dazu",
+      "cta": "Rechnung erstellen",
+      "hub": "Rechnungsregeln"
+    }
+  }
+]

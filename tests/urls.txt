@@ -18,6 +18,17 @@
 /invoice-generator-canada
 /invoice-generator-south-africa
 /reverse-charge-invoice
+/sv/vad-ska-sta-pa-en-faktura
+/da/krav-til-faktura
+/da/haandvaerkerfradrag-faktura
+/nb/krav-til-faktura
+/de/rechnung-pflichtangaben
+/de/kleinbetragsrechnung
+/de/handwerkerrechnung
+/nl/factuureisen
+/fr/mentions-obligatoires-facture
+/es/requisitos-factura
+/es/factura-simplificada
 /templates
 /templates/photography
 /templates/plumbing

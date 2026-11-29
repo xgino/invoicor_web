@@ -1,1 +1,244 @@
-[]
+[
+  {
+    "slug": "mentions-obligatoires-facture",
+    "kind": "country",
+    "country": "France",
+    "title": "Mentions obligatoires sur une facture (2026) | Invoicor",
+    "meta_description": "Mentions obligatoires d'une facture en France : numéro, dates, SIREN, TVA, pénalités, indemnité de 40 €, art. 293 B et facture électronique 2026-2027.",
+    "h1": "Les mentions obligatoires sur une facture",
+    "subtitle": "Ce que doit indiquer une facture en France, les quatre nouvelles mentions de la réforme, et jusqu'à quand le PDF reste possible.",
+    "answer": "Une facture indique sa date d'émission, un numéro unique en séquence continue, la date de la vente ou de la prestation, votre identité et votre SIREN, celle du client, les numéros de TVA, les prix HT, le taux et le montant de TVA, l'échéance, les pénalités de retard et, entre professionnels, l'indemnité de 40 €. En franchise en base : « TVA non applicable, article 293 B du CGI ». Une PME ou micro-entreprise peut envoyer des factures PDF à ses clients professionnels jusqu'au 31 août 2027.",
+    "preset": {
+      "currency": "EUR",
+      "tax_rate": 20,
+      "label": "Taux normal de TVA : 20 %"
+    },
+    "checklist": [
+      {
+        "title": "La date d'émission",
+        "text": "Le jour où la facture est établie."
+      },
+      {
+        "title": "Un numéro unique",
+        "text": "Basé sur une séquence chronologique et continue, sans trou ni doublon."
+      },
+      {
+        "title": "La date de la vente ou de la prestation",
+        "text": "Livraison, fin de prestation ou versement d'un acompte."
+      },
+      {
+        "title": "Votre identité et votre SIREN",
+        "text": "EI : nom, prénom, mention « Entrepreneur individuel » ou « EI », adresse, SIREN. Société : dénomination, SIREN, siège, forme juridique, capital."
+      },
+      {
+        "title": "L'identité du client",
+        "text": "Nom ou dénomination et adresse (pour un particulier, sauf opposition de sa part)."
+      },
+      {
+        "title": "Les numéros de TVA",
+        "text": "Le vôtre et celui du client professionnel assujetti, sauf si le total HT ne dépasse pas 150 €."
+      },
+      {
+        "title": "Le détail de chaque ligne",
+        "text": "Désignation précise, quantité, prix unitaire HT et taux de TVA (ou la mention d'exonération)."
+      },
+      {
+        "title": "Les totaux",
+        "text": "HT, TVA et TTC, avec les réductions et frais annexes éventuels."
+      },
+      {
+        "title": "La date d'échéance et l'escompte",
+        "text": "S'il n'y a pas d'escompte, écrivez « Escompte pour paiement anticipé : néant »."
+      },
+      {
+        "title": "Les pénalités de retard et l'indemnité de 40 €",
+        "text": "Le taux des pénalités, et l'indemnité forfaitaire de recouvrement de 40 € pour les clients professionnels."
+      },
+      {
+        "title": "Le numéro de bon de commande",
+        "text": "Seulement si le client en a émis un."
+      }
+    ],
+    "sections": [
+      {
+        "id": "nouvelles-mentions",
+        "heading": "Les quatre nouvelles mentions",
+        "paragraphs": [
+          "Le décret du 7 octobre 2022 ajoute quatre mentions à compter du 1er septembre 2026 ; selon Service-public, elles s'appliquent d'abord aux grandes entreprises et ETI, puis aux PME et micro-entreprises au 1er septembre 2027. Rien n'empêche de les ajouter dès maintenant."
+        ],
+        "table": [
+          ["Mention", "Quand l'indiquer"],
+          ["Le SIREN du client", "Quand le client est une entreprise"],
+          ["La nature de l'opération", "Livraison de biens, prestation de services, ou les deux"],
+          ["L'adresse de livraison", "Si elle diffère de l'adresse du client"],
+          [
+            "« Option pour le paiement de la taxe d'après les débits »",
+            "Si vous avez choisi cette option"
+          ]
+        ]
+      },
+      {
+        "id": "franchise-et-autoliquidation",
+        "heading": "Franchise en base et autoliquidation",
+        "paragraphs": [
+          "En franchise en base, vous ne facturez pas de TVA et la facture porte « TVA non applicable, article 293 B du CGI », sans quoi vous risquez un redressement. Selon Service-public, les seuils de base restent pour 2026 de 85 000 € (commerce, hébergement) et 37 500 € (prestations de services), avec des seuils particuliers pour certaines professions. Quand le client professionnel paie la TVA, la facture porte « Auto-liquidation ».",
+          "Avec Invoicor, choisissez 0 % et écrivez la mention dans les notes. Le PDF affiche toujours une ligne de TVA, même à 0 %."
+        ]
+      },
+      {
+        "id": "delais-et-penalites",
+        "heading": "Délais de paiement, pénalités et indemnité de 40 €",
+        "paragraphs": [
+          "Entre professionnels, le délai de paiement est de 30 jours après la réception de la marchandise ou l'exécution de la prestation, sauf accord sur 60 jours à compter de l'émission de la facture ou 45 jours fin de mois.",
+          "Le taux des pénalités ne peut pas être inférieur à trois fois le taux d'intérêt légal ; le Code de commerce recommande le taux de la BCE majoré de 10 points (12,40 % au second semestre 2026 selon Service-public, à vérifier). Les pénalités s'appliquent sans rappel. L'indemnité de 40 € est due une fois par facture payée en retard, uniquement par un client professionnel."
+        ]
+      },
+      {
+        "id": "facture-electronique",
+        "heading": "La facture électronique : le calendrier et la place du PDF",
+        "paragraphs": [
+          "Depuis le 1er septembre 2026, toutes les entreprises assujetties à la TVA, micro-entrepreneurs en franchise compris, doivent pouvoir recevoir des factures électroniques via une plateforme agréée. Un simple PDF envoyé par e-mail n'est pas une facture électronique au sens de la réforme.",
+          "Les ventes à des particuliers et à des clients étrangers ne donnent pas lieu à une facture électronique : vous transmettez des données à l'administration (e-reporting) via une plateforme agréée, et vous envoyez la facture au client par le canal de votre choix."
+        ],
+        "table": [
+          ["Obligation", "Grandes entreprises et ETI", "PME et micro-entreprises"],
+          [
+            "Recevoir des factures électroniques",
+            "Depuis le 1er septembre 2026",
+            "Depuis le 1er septembre 2026"
+          ],
+          [
+            "Émettre des factures électroniques (clients pros en France)",
+            "Depuis le 1er septembre 2026",
+            "Au plus tard le 1er septembre 2027"
+          ],
+          [
+            "E-reporting (particuliers, international)",
+            "Depuis le 1er septembre 2026",
+            "À partir du 1er septembre 2027"
+          ]
+        ],
+        "points": [
+          {
+            "title": "Invoicor n'est pas une plateforme agréée",
+            "text": "Invoicor crée des factures PDF. Il n'émet pas de factures électroniques (ni Factur-X ni autre format) et ne transmet rien à l'administration."
+          },
+          {
+            "title": "PME et micro-entreprises : PDF possible jusqu'au 31 août 2027",
+            "text": "Avant votre obligation d'émission, vous choisissez le format, et un client ne peut pas vous imposer la facture électronique. Dès le 1er septembre 2027, vos factures à des clients professionnels en France passent par une plateforme agréée. Pour les grandes entreprises et ETI, c'est déjà le cas."
+          }
+        ]
+      },
+      {
+        "id": "conservation-et-amendes",
+        "heading": "Conservation, amendes et taux de TVA",
+        "paragraphs": [
+          "Les factures émises et reçues se conservent 10 ans. Chaque mention manquante ou inexacte coûte 15 € d'amende, dans la limite de 25 % du montant de la facture.",
+          "Les taux de TVA en métropole sont de 20 %, 10 %, 5,5 % et 2,1 %. Invoicor applique un seul taux par facture : si une vente mélange plusieurs taux, faites une facture par taux."
+        ]
+      }
+    ],
+    "sample": {
+      "title": "Exemple de facture avec TVA à 20 %",
+      "intro": "Une prestation d'une entrepreneuse individuelle pour une société cliente, avec toutes les mentions obligatoires.",
+      "body": "FACTURE n° 2026-087\nDate d'émission : 29 novembre 2026\nDate de la prestation : du 24 au 26 novembre 2026\n\nÉmetteur : Camille Martin, Entrepreneur individuel (EI)\n8 rue des Lilas, 69003 Lyon\nSIREN : 123 456 789\nN° TVA : FR00 123456789\n\nClient : Atelier Dupont SAS\n15 avenue Foch, 75016 Paris\nSIREN : 987 654 321\nN° TVA : FR00 987654321\n\nNature de l'opération : prestation de services\n\nConception graphique : 3 jours x 450,00 € HT = 1 350,00 € HT\n\nTotal HT : 1 350,00 €\nTVA 20 % : 270,00 €\nTotal TTC : 1 620,00 €\n\nÉchéance : 29 décembre 2026\nEscompte pour paiement anticipé : néant\nPénalités de retard : trois fois le taux d'intérêt légal\nIndemnité forfaitaire pour frais de recouvrement : 40 €"
+    },
+    "sources": [
+      {
+        "title": "Service-public : mentions obligatoires sur une facture",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31808",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Service-public : tout savoir sur la facturation",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F23208",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Service-public : délais de paiement entre professionnels et pénalités de retard",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F23211",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Service-public : franchise en base de TVA",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F21746",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Service-public : taux de TVA",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F23567",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "impots.gouv.fr : foire aux questions, je découvre la facturation électronique (version du 01/09/2026)",
+        "url": "https://www.impots.gouv.fr/sites/default/files/media/1_metier/2_professionnel/EV/2_gestion/290_facturation_electronique/faq---fe_je-decouvre-la-facturation-electronique.pdf",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "impots.gouv.fr : franchisé en base, micro-entrepreneur ou auto-entrepreneur, suis-je concerné ?",
+        "url": "https://www.impots.gouv.fr/professionnel/questions/franchise-en-base-micro-entrepreneur-ou-auto-entrepreneur-suis-je-concerne",
+        "checked": "2026-11-29"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Puis-je encore envoyer mes factures en PDF ?",
+        "answer": "Oui pour une PME ou une micro-entreprise, jusqu'au 31 août 2027. Ensuite, vos factures à des clients professionnels établis en France doivent passer par une plateforme agréée. Les grandes entreprises et ETI y sont tenues depuis le 1er septembre 2026."
+      },
+      {
+        "question": "Mes factures à des particuliers deviennent-elles électroniques ?",
+        "answer": "Non. Elles relèvent de l'e-reporting (données transmises via une plateforme agréée) ; la facture au client peut rester en PDF ou sur papier."
+      },
+      {
+        "question": "Que dois-je écrire en franchise en base de TVA ?",
+        "answer": "« TVA non applicable, article 293 B du CGI ». La réforme vous concerne quand même : réception depuis le 1er septembre 2026, émission au plus tard le 1er septembre 2027."
+      },
+      {
+        "question": "L'indemnité de 40 € s'applique-t-elle aux particuliers ?",
+        "answer": "Non, seulement aux clients professionnels, une fois par facture payée en retard, en plus des pénalités."
+      },
+      {
+        "question": "Combien de temps conserver mes factures ?",
+        "answer": "10 ans pour les factures émises et reçues ; certains documents fiscaux ont un délai de 6 ans."
+      },
+      {
+        "question": "Invoicor est-il une plateforme agréée ?",
+        "answer": "Non. Invoicor crée des factures PDF complètes, sans facture électronique ni e-reporting. Pour cela, il faut une plateforme agréée (liste sur impots.gouv.fr)."
+      }
+    ],
+    "links": [
+      {
+        "title": "Créer une facture gratuitement",
+        "href": "/fr/creer-une-facture"
+      },
+      {
+        "title": "Facture sans TVA (franchise en base)",
+        "href": "/fr/modeles/facture-sans-tva"
+      },
+      {
+        "title": "Facture freelance",
+        "href": "/fr/modeles/facture-freelance"
+      },
+      {
+        "title": "Facture de prestation de services",
+        "href": "/fr/modeles/facture-prestation-de-services"
+      },
+      {
+        "title": "Calcul de la TVA",
+        "href": "/fr/outils/calcul-tva"
+      }
+    ],
+    "labels": {
+      "eyebrow": "Règles de facturation",
+      "short": "En bref",
+      "checklist": "Ce que doit contenir votre facture",
+      "sample": "Exemple de facture",
+      "faq": "Questions fréquentes",
+      "sources": "Sources",
+      "checked": "vérifié le",
+      "links": "À lire aussi",
+      "cta": "Créer une facture",
+      "hub": "Règles de facturation"
+    }
+  }
+]

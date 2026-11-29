@@ -8,6 +8,7 @@ import { AndroidButton } from "@/components/ui/AndroidButton";
 import { AppStoreBadge } from "@/components/ui/content";
 import { CONTACT_EMAIL } from "@/lib/config";
 import { getGuides, getTemplates } from "@/lib/content";
+import { getCountries } from "@/lib/content-countries";
 import { hubPath } from "@/lib/content-i18n";
 import { CHROME } from "@/lib/i18n/chrome";
 import { DEFAULT_LOCALE, type Locale } from "@/lib/i18n/config";
@@ -146,6 +147,11 @@ export function Footer({ locale = DEFAULT_LOCALE }: { locale?: Locale }) {
               {getGuides().length > 0 && (
                 <Item href="/guides" track="guides">
                   Invoicing guides
+                </Item>
+              )}
+              {getCountries().length > 0 && (
+                <Item href="/countries" track="countries">
+                  Invoicing by country
                 </Item>
               )}
             </Column>

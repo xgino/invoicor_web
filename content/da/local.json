@@ -1,1 +1,435 @@
-[]
+[
+  {
+    "slug": "krav-til-faktura",
+    "kind": "country",
+    "country": "Danmark",
+    "title": "Krav til faktura i Danmark (momsbekendtgørelsen) | Invoicor",
+    "meta_description": "Krav til en dansk faktura: fuld og forenklet faktura, CVR-nr., nummerering og moms, digital bogføring og e-faktura til det offentlige.",
+    "h1": "Krav til faktura i Danmark",
+    "subtitle": "Hvad momsbekendtgørelsen kræver af en faktura, hvornår en forenklet faktura er nok, og hvad reglerne om digital bogføring betyder for dine fakturaer.",
+    "answer": "En fuld faktura skal have fakturadato, et fortløbende nummer, dit CVR- eller SE-nummer, dit og kundens navn og adresse, hvad der er leveret, pris pr. enhed uden moms, momssatsen og momsbeløbet. Under 3.000 kr. kan en forenklet faktura være nok. Fakturaer til offentlige myndigheder skal sendes som e-faktura via Nemhandel.",
+    "preset": {
+      "currency": "DKK",
+      "tax_rate": 25,
+      "label": "Moms: 25 %"
+    },
+    "checklist": [
+      {
+        "title": "Fakturadato",
+        "text": "Udstedelsesdatoen, skrevet entydigt."
+      },
+      {
+        "title": "Et fortløbende nummer",
+        "text": "Baseret på en eller flere serier, så fakturaen kan identificeres."
+      },
+      {
+        "title": "Dit CVR- eller SE-nummer",
+        "text": "For eksempel \"CVR-nr. DK 12345678\"."
+      },
+      {
+        "title": "Dit navn og din adresse",
+        "text": "Sælgers fulde navn og adresse."
+      },
+      {
+        "title": "Kundens navn og adresse",
+        "text": "Køberens fulde navn og adresse."
+      },
+      {
+        "title": "Mængde og art",
+        "text": "Mængde og art af varerne, eller omfang og art af ydelserne."
+      },
+      {
+        "title": "Leveringsdato",
+        "text": "Kun hvis den er en anden end fakturadatoen."
+      },
+      {
+        "title": "Momsgrundlag og enhedspris uden moms",
+        "text": "Plus eventuelle rabatter, der ikke allerede indgår i enhedsprisen."
+      },
+      {
+        "title": "Momssats og momsbeløb",
+        "text": "Begge skal stå selvstændigt på fakturaen."
+      }
+    ],
+    "sections": [
+      {
+        "id": "fuld-og-forenklet",
+        "heading": "Fuld eller forenklet faktura",
+        "paragraphs": [
+          "Kravene i tjeklisten gælder en fuld faktura efter momsbekendtgørelsens § 58. De gælder også kreditnotaer og elektroniske fakturaer. Momsbeløbet og momssatsen skal altid stå hver for sig: på en fuld faktura er det ikke nok at skrive, at momsen udgør 20 % af totalen.",
+          "Hvis salgsbeløbet er under 3.000 kr., kan du udstede en forenklet faktura i stedet. Den skal indeholde dit navn og din adresse, dit CVR- eller SE-nummer, fakturanummer, fakturadato, mængde og art af varer eller ydelser samt det samlede beløb og momsbeløbet. Her må momsen gerne oplyses som 20 % af prisen inklusive moms (svarende til 25 % af prisen uden moms)."
+        ],
+        "table": [
+          ["Situation", "Faktura"],
+          ["Salg under 3.000 kr.", "Forenklet faktura er nok"],
+          ["En registreret virksomhed beder om en fuld faktura", "Fuld faktura"],
+          ["Ydelser til private på 5.000 kr. inkl. moms eller mere", "Fuld faktura"],
+          ["Arbejde, der giver kunden håndværker- eller servicefradrag", "Fuld faktura"]
+        ]
+      },
+      {
+        "id": "moms-og-saerlige-tilfaelde",
+        "heading": "Moms, valuta og omvendt betalingspligt",
+        "paragraphs": [
+          "Den danske momssats er 25 %. Invoicor bruger én momssats pr. faktura og skriver altid momslinjen ud, også ved 0 %. Indeholder en faktura både momspligtige og momsfritagne leverancer, skal det fremgå, hvilke der er momspligtige, med hver sin subtotal. Lav i så fald to fakturaer i Invoicor."
+        ],
+        "points": [
+          {
+            "title": "Fakturering i fremmed valuta",
+            "text": "Fakturerer du i euro, skal momsbeløbet stå i euro. I andre fremmede valutaer skal enten momsbeløbet i danske kroner eller omregningskursen til danske kroner fremgå."
+          },
+          {
+            "title": "Ydelser til en virksomhed i et andet EU-land",
+            "text": "Fuld faktura med køberens momsnummer og en tydelig note som \"omvendt betalingspligt\" eller \"reverse charge\". Fakturaen skal udstedes senest den 15. i måneden efter leveringen."
+          },
+          {
+            "title": "Varer til en virksomhed i et andet EU-land",
+            "text": "Fuld faktura med køberens momsnummer og en note som \"momsfritaget\" eller \"0-sats\", også senest den 15. i måneden efter."
+          },
+          {
+            "title": "Indenlandsk omvendt betalingspligt",
+            "text": "Ved for eksempel metalskrot, mobiltelefoner og bærbare computere mellem danske virksomheder må momssats og momsbeløb udelades, men det skal stå, at køberen betaler momsen, for eksempel \"omvendt betalingspligt, køber afregner momsen\"."
+          }
+        ]
+      },
+      {
+        "id": "digital-bogfoering",
+        "heading": "Digital bogføring: hvad betyder bogføringsloven for dine fakturaer?",
+        "paragraphs": [
+          "Efter bogføringsloven skal virksomheder bogføre i et digitalt bogføringssystem. Selskaber som ApS og A/S er omfattet fra regnskabsår, der begynder 1. juli 2024 eller senere, hvis de bruger et registreret system, og fra 1. januar 2025 med et ikke-registreret system. Personligt ejede virksomheder og foreninger er omfattet fra 1. januar 2026, hvis nettoomsætningen har været over 300.000 kr. to indkomstår i træk. Nye virksomheder er ikke omfattet fra stiftelsen, men først når de har nået grænsen to år i træk.",
+          "Reglerne handler om bogføringen, ikke om hvilket program fakturaen laves i. Momsbekendtgørelsens krav til fakturaens indhold er de samme. Men er du omfattet, skal dine købs- og salgsfakturaer opbevares digitalt i bogføringssystemet. Laver du fakturaer i Invoicor, skal du altså selv lægge PDF'en ind som bilag i dit bogføringssystem. Invoicor er ikke et registreret bogføringssystem og sender ikke OIOUBL- eller Peppol-fakturaer. Er du i tvivl om, hvordan reglerne rammer netop din virksomhed, så spørg din revisor eller bogholder.",
+          "E-faktura mellem danske virksomheder er ikke et lovkrav. Erhvervsstyrelsen oplyser dog, at udbydere af registrerede bogføringssystemer skal tilmelde deres kunder til e-fakturering, medmindre kunden fravælger det, så virksomheder kan sende og modtage e-fakturaer fra foråret 2027. Efter EU's momsregler skal e-faktura være obligatorisk ved handel mellem virksomheder på tværs af EU's grænser senest 1. juli 2030."
+        ]
+      },
+      {
+        "id": "offentlige-kunder",
+        "heading": "Fakturaer til det offentlige",
+        "paragraphs": [
+          "Siden 2005 har det været lovpligtigt at bruge Nemhandel til e-fakturaer til myndigheder i Danmark. Fakturaerne sendes i standarderne OIOUBL eller Peppol BIS til myndighedens EAN-nummer. En PDF fra Invoicor kan altså ikke bruges over for en kommune, en region eller en statslig institution. Her skal du bruge et system, der kan sende e-faktura via Nemhandel, for eksempel et registreret bogføringssystem. Til private kunder og virksomheder er en PDF-faktura fra Invoicor fint, så længe indholdet opfylder kravene ovenfor."
+        ]
+      },
+      {
+        "id": "opbevaring",
+        "heading": "Opbevaring",
+        "paragraphs": [
+          "Fakturaer og andet regnskabsmateriale skal opbevares i 5 år fra udgangen af det regnskabsår, materialet vedrører. En faktura fra regnskabsåret 2026 skal altså gemmes til udgangen af 2031. Kravet gælder også, hvis du skifter bogføringssystem."
+        ]
+      }
+    ],
+    "sample": {
+      "title": "Eksempel: fuld faktura fra en konsulent, 25 % moms",
+      "intro": "En fuld faktura fra en enkeltmandsvirksomhed til et ApS.",
+      "body": "FAKTURA nr. 2026-118\nFakturadato: 30. november 2026\nLeveringsdato: november 2026\nBetalingsfrist: 14. december 2026\n\nFra: Holm Rådgivning, Vestergade 8, 8000 Aarhus C\nCVR-nr. DK 12345678\n\nTil: Nordlys Design ApS, Havnegade 21, 5000 Odense C\n\nRådgivning, 10 timer x 750 kr. = 7.500 kr.\nWorkshop-materiale, 1 stk. x 500 kr. = 500 kr.\n\nI alt uden moms: 8.000 kr.\nMoms 25 %: 2.000 kr.\nI alt at betale: 10.000 kr.\n\nBetal til reg.nr. 1234, konto 0001234567. Angiv fakturanummer."
+    },
+    "sources": [
+      {
+        "title": "Skattestyrelsen, Den juridiske vejledning: A.B.3.3.1.4 Fakturaens indhold, fuld faktura",
+        "url": "https://info.skat.dk/data.aspx?oid=2068789",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Skattestyrelsen, Den juridiske vejledning: A.B.3.3.1.6 Forenklede fakturaer og kasseboner",
+        "url": "https://info.skat.dk/data.aspx?oid=2068791",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Skattestyrelsen, Den juridiske vejledning: A.B.3.3.1.5 Leverancer til andre EU-lande og omvendt betalingspligt",
+        "url": "https://info.skat.dk/data.aspx?oid=2068790",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Virksomhedsguiden: Hvad betyder krav om digital bogføring for din virksomhed?",
+        "url": "https://virksomhedsguiden.dk/content/temaer/optimer-din-forretning/ydelser/hvad-betyder-krav-om-digital-bogfoering-for-din-virksomhed/6188ca93-f0f6-4456-abc2-b7a16c7fa833/",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Erhvervsstyrelsen: E-fakturering",
+        "url": "https://erhvervsstyrelsen.dk/e-fakturering",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Erhvervsstyrelsen: Nemhandel",
+        "url": "https://erhvervsstyrelsen.dk/nemhandel-faelles-digital-infrastruktur",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Erhvervsstyrelsen: Vejledning om bogføringsloven",
+        "url": "https://erhvervsstyrelsen.dk/vejledning-bogfoeringsloven",
+        "checked": "2026-11-29"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Skal fakturanumrene være fortløbende?",
+        "answer": "Ja. Nummeret skal være fortløbende og bygge på en eller flere serier, så hver faktura kan identificeres. Du må gerne have flere serier, for eksempel én pr. år. Invoicor foreslår automatisk det næste nummer, også når du kopierer en faktura."
+      },
+      {
+        "question": "Hvornår må jeg bruge en forenklet faktura?",
+        "answer": "Når salgsbeløbet er under 3.000 kr. Du skal dog altid lave en fuld faktura, hvis en registreret virksomhed beder om det, ved ydelser til private på 5.000 kr. inkl. moms eller mere, og ved arbejde omfattet af håndværker- og servicefradraget."
+      },
+      {
+        "question": "Skal jeg bruge et registreret bogføringssystem for at sende fakturaer?",
+        "answer": "Bogføringsloven stiller krav til, hvordan du bogfører, ikke til hvilket program du laver fakturaen i. Er du omfattet af kravet om digital bogføring, skal salgsfakturaerne dog opbevares digitalt i dit bogføringssystem. En PDF fra Invoicor skal derfor lægges ind som bilag. Spørg din revisor, hvis du er i tvivl."
+      },
+      {
+        "question": "Er e-faktura et krav, når jeg fakturerer andre virksomheder?",
+        "answer": "Nej, ikke i dag. Erhvervsstyrelsen skriver, at det ikke er et lovkrav at bruge e-fakturering mellem danske virksomheder. Over for offentlige myndigheder er e-faktura via Nemhandel derimod et krav."
+      },
+      {
+        "question": "Kan jeg sende en PDF-faktura til en kommune?",
+        "answer": "Nej. Myndigheder modtager e-fakturaer via Nemhandel i OIOUBL eller Peppol BIS. Invoicor sender ikke e-fakturaer, så her skal du bruge et andet system."
+      },
+      {
+        "question": "Hvor længe skal jeg gemme mine fakturaer?",
+        "answer": "I 5 år fra udgangen af det regnskabsår, fakturaen vedrører."
+      }
+    ],
+    "links": [
+      {
+        "title": "Lav faktura gratis",
+        "href": "/da/lav-faktura"
+      },
+      {
+        "title": "Håndværkerfradrag: det skal stå på fakturaen",
+        "href": "/da/haandvaerkerfradrag-faktura"
+      },
+      {
+        "title": "Faktura uden moms",
+        "href": "/da/skabeloner/faktura-uden-moms"
+      },
+      {
+        "title": "Freelance-faktura",
+        "href": "/da/skabeloner/freelance-faktura"
+      },
+      {
+        "title": "Momsberegner",
+        "href": "/da/vaerktoejer/momsberegner"
+      },
+      {
+        "title": "Alle fakturaskabeloner",
+        "href": "/da/skabeloner"
+      }
+    ],
+    "labels": {
+      "eyebrow": "Fakturaregler",
+      "short": "Kort sagt",
+      "checklist": "Det skal stå på fakturaen",
+      "sample": "Eksempel på faktura",
+      "faq": "Ofte stillede spørgsmål",
+      "sources": "Kilder",
+      "checked": "tjekket",
+      "links": "Se også",
+      "cta": "Lav faktura",
+      "hub": "Fakturaregler"
+    }
+  },
+  {
+    "slug": "haandvaerkerfradrag-faktura",
+    "kind": "topic",
+    "country": "Danmark",
+    "title": "Håndværkerfradrag: krav til fakturaen i 2026 | Invoicor",
+    "meta_description": "Det skal fakturaen vise, så kunden kan få håndværker- eller servicefradrag i 2026: arbejdsløn for sig, adresse, CVR-nr. og betaling. Med eksempel.",
+    "h1": "Håndværkerfradrag: det skal stå på fakturaen",
+    "subtitle": "Sådan laver du en faktura, som din kunde kan bruge til håndværkerfradrag eller servicefradrag i 2026, med fradragsgrænser og et regneeksempel.",
+    "answer": "Fakturaen skal vise dit CVR-nummer, hvad arbejdet var, hvor og hvornår det blev udført, og arbejdslønnen specificeret for sig, adskilt fra materialer og kørsel. Kunden skal betale elektronisk og trækker selv fradraget på skat.dk. I 2026 er grænsen 9.000 kr. pr. person for håndværkerfradrag og 18.300 kr. for servicefradrag.",
+    "preset": {
+      "currency": "DKK",
+      "tax_rate": 25,
+      "label": "Moms: 25 %"
+    },
+    "checklist": [
+      {
+        "title": "Dit CVR- eller SE-nummer",
+        "text": "Virksomhedens momsregistreringsnummer skal stå på fakturaen."
+      },
+      {
+        "title": "Kundens navn",
+        "text": "Den eller de personer, der betaler og trækker fradraget."
+      },
+      {
+        "title": "Adressen, hvor arbejdet blev udført",
+        "text": "Helårsboligen eller sommerhuset."
+      },
+      {
+        "title": "Hvornår arbejdet blev udført",
+        "text": "Datoen eller perioden for arbejdet."
+      },
+      {
+        "title": "En beskrivelse af arbejdet",
+        "text": "Og en opdeling pr. opgave, hvis du har udført flere slags arbejde."
+      },
+      {
+        "title": "Arbejdslønnen for sig",
+        "text": "Skattestyrelsen anbefaler at angive arbejdslønnen uden moms."
+      },
+      {
+        "title": "Materialer og kørsel på egne linjer",
+        "text": "Så arbejdslønnen kan aflæses direkte."
+      },
+      {
+        "title": "Betalingsoplysninger til elektronisk betaling",
+        "text": "Kontonummer, MobilePay eller kortbetaling. Kontant betaling giver ikke fradrag."
+      }
+    ],
+    "sections": [
+      {
+        "id": "hvem-gor-hvad",
+        "heading": "Hvem gør hvad?",
+        "paragraphs": [
+          "Som virksomhed skal du altid udstede en faktura, når du udfører arbejde, der kan give ret til håndværkerfradrag eller servicefradrag. Fakturaen skal opfylde de almindelige fakturaregler, og en forenklet faktura er ikke nok: ved arbejde omfattet af ordningen skal du lave en fuld faktura. Du skal være momsregistreret i Danmark; udenlandske virksomheder skal også være registreret i RUT-registret.",
+          "Det er kunden, der trækker fradraget. Kunden skal ikke sende fakturaen ind, men skal kunne vise den, hvis Skattestyrelsen beder om dokumentation. Kunden indtaster beløbet i TastSelv på skat.dk: håndværkerfradrag i felt 460 og servicefradrag i felt 461. Én faktura kan dække flere personer i samme husstand, som hver betaler og trækker en del af udgiften."
+        ]
+      },
+      {
+        "id": "arbejdslon",
+        "heading": "Arbejdslønnen skal stå for sig",
+        "paragraphs": [
+          "Der gives kun fradrag for arbejdsløn, ikke for materialer. Derfor skal fakturaen opdeles, så arbejdslønnen for det fradragsberettigede arbejde tydeligt fremgår. Skattestyrelsen anbefaler, at arbejdslønnen specificeres uden moms. Kunden kan trække arbejdslønnen inklusive moms, så kunden ganger selv lønnen uden moms med 1,25.",
+          "Invoicor bruger én momssats pr. faktura, hvilket passer her, fordi både løn og materialer har 25 % moms. Skriv arbejdsløn, materialer og kørsel som hver sin linje, og skriv adressen, hvor arbejdet er udført, i noter. Har du udført både fradragsberettiget og ikke-fradragsberettiget arbejde, så del det op i hver sin beskrevne linje."
+        ]
+      },
+      {
+        "id": "graenser-2026",
+        "heading": "Fradragsgrænser i 2026",
+        "paragraphs": [
+          "Grænserne gælder pr. person. Alle i husstanden, der er fyldt 18 år og skattepligtige i Danmark, kan trække fradraget. To voksne i samme hjem kan altså tilsammen trække op til 18.000 kr. i håndværkerfradrag. Har kunden både helårsbolig og sommerhus, gælder grænsen for de to tilsammen. Kunden skal bo i helårsboligen, mens arbejdet udføres."
+        ],
+        "table": [
+          ["Fradrag", "2026 pr. person", "2027 pr. person"],
+          ["Håndværkerfradrag (grøn istandsættelse)", "9.000 kr.", "9.200 kr."],
+          ["Servicefradrag", "18.300 kr.", "18.800 kr."]
+        ]
+      },
+      {
+        "id": "hvilket-arbejde",
+        "heading": "Hvilket arbejde giver fradrag?",
+        "paragraphs": [
+          "Skattestyrelsens liste for 2026 er længere end her, så tjek skat.dk, hvis du er i tvivl om en bestemt opgave."
+        ],
+        "points": [
+          {
+            "title": "Håndværkerfradrag: isolering, vinduer og døre",
+            "text": "Isolering af tag, loft, ydervægge og gulve. Udskiftning af vinduer, ruder, terrassedøre og yderdøre."
+          },
+          {
+            "title": "Håndværkerfradrag: varme og energi",
+            "text": "Varmepumper (luft-til-luft, luft-til-vand og jord-til-vand), fjernvarmeunits, radiatorer og gulvvarme, termostatventiler, el-vandvarmere, solceller og ventilation med varmegenvinding."
+          },
+          {
+            "title": "Håndværkerfradrag: skorsten, kloak og radon",
+            "text": "Forbedring af skorsten, fjernelse af brændeovne, kloakarbejde på egen grund, faskiner, højvandslukkere og radonsikring."
+          },
+          {
+            "title": "Servicefradrag",
+            "text": "Rengøring og vinduespudsning i hjemmet, børnepasning i hjemmet, havearbejde som græsslåning, hækklipning og træfældning, snerydning, rensning af tagrender og fliselægning. Abonnementer på snerydning eller havearbejde giver ikke fradrag."
+          }
+        ]
+      }
+    ],
+    "sample": {
+      "title": "Eksempel: installation af varmepumpe",
+      "intro": "En VVS-virksomhed installerer en luft-til-vand-varmepumpe hos to ejere af et hus. Arbejdslønnen står for sig, så kunderne kan trække den.",
+      "body": "FAKTURA nr. 2026-207\nFakturadato: 27. november 2026\nArbejdet udført: 17.-19. november 2026\nAdresse for arbejdet: Kirkevej 14, 4000 Roskilde\nBetalingsfrist: 11. december 2026\n\nFra: Sørensen VVS, Industrivej 3, 4000 Roskilde\nCVR-nr. DK 12345678\n\nTil: Anne og Peter Lund, Kirkevej 14, 4000 Roskilde\n\nArbejdsløn, installation af luft-til-vand-varmepumpe, 16 timer x 520 kr. = 8.320 kr.\nMaterialer: varmepumpe med tilbehør, 1 stk. x 52.000 kr. = 52.000 kr.\nKørsel, 1 x 400 kr. = 400 kr.\n\nI alt uden moms: 60.720 kr.\nMoms 25 %: 15.180 kr.\nI alt at betale: 75.900 kr.\n\nBetal til reg.nr. 1234, konto 0001234567. Kontant betaling giver ikke fradrag.\n\nTil kunderne: arbejdsløn inkl. moms er 8.320 x 1,25 = 10.400 kr. Hver af jer kan fx trække 5.200 kr. som håndværkerfradrag (under grænsen på 9.000 kr. pr. person)."
+    },
+    "sources": [
+      {
+        "title": "Skattestyrelsen: Salg af ydelser med servicefradrag (virksomhed)",
+        "url": "https://skat.dk/borger/fradrag/servicefradrag/salg-af-ydelser-med-servicefradrag-virksomhed",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Skattestyrelsen: Betingelser for håndværkerfradrag og servicefradrag",
+        "url": "https://skat.dk/en-us/individuals/deductions-and-allowances/home-improvement-and-household-services/general-terms",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Skattestyrelsen: Tjek, om du kan få håndværkerfradrag",
+        "url": "https://skat.dk/en-us/individuals/deductions-and-allowances/home-improvement-and-household-services/home-improvement-services",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Skattestyrelsen: Se, om du kan få servicefradrag",
+        "url": "https://skat.dk/en-us/individuals/deductions-and-allowances/home-improvement-and-household-services/household-services",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Skattestyrelsen: BoligJobordningen (arbejdsløn inkl. moms, dokumentation)",
+        "url": "https://info.skat.dk/data.aspx?oid=2459195",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Skattestyrelsen, Den juridiske vejledning: A.B.3.3.1.6 Forenklede fakturaer og kasseboner",
+        "url": "https://info.skat.dk/data.aspx?oid=2068791",
+        "checked": "2026-11-29"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Skal arbejdslønnen stå med eller uden moms?",
+        "answer": "Skattestyrelsen anbefaler, at arbejdslønnen specificeres uden moms. Kunden trækker arbejdslønnen inklusive moms, så kunden lægger selv 25 % til."
+      },
+      {
+        "question": "Kan kunden få fradrag, hvis de betaler kontant?",
+        "answer": "Nej. Betalingen skal ske elektronisk, for eksempel med bankoverførsel, kort eller MobilePay. Skriv derfor dine betalingsoplysninger på fakturaen."
+      },
+      {
+        "question": "Er det mig eller kunden, der indberetter fradraget?",
+        "answer": "Kunden. Kunden indtaster beløbet i TastSelv på skat.dk, felt 460 for håndværkerfradrag og felt 461 for servicefradrag. Du skal blot udstede en korrekt faktura."
+      },
+      {
+        "question": "Kan jeg give en forenklet faktura til arbejde med fradrag?",
+        "answer": "Nej. Arbejde omfattet af ordningen kræver en fuld faktura, også selvom beløbet er under 3.000 kr."
+      },
+      {
+        "question": "Hvor meget kan kunden trække i 2026?",
+        "answer": "Op til 9.000 kr. pr. person i håndværkerfradrag og op til 18.300 kr. pr. person i servicefradrag. I 2027 stiger grænserne til 9.200 kr. og 18.800 kr."
+      },
+      {
+        "question": "Skal jeg være momsregistreret?",
+        "answer": "Ja. Arbejdet skal udføres af en virksomhed, der er momsregistreret i Danmark, og dit CVR- eller SE-nummer skal stå på fakturaen."
+      }
+    ],
+    "links": [
+      {
+        "title": "Lav faktura gratis",
+        "href": "/da/lav-faktura"
+      },
+      {
+        "title": "Krav til faktura i Danmark",
+        "href": "/da/krav-til-faktura"
+      },
+      {
+        "title": "Faktura med arbejdsløn og materialer",
+        "href": "/da/skabeloner/faktura-arbejdsloen-og-materialer"
+      },
+      {
+        "title": "Faktura for VVS",
+        "href": "/da/skabeloner/faktura-vvs"
+      },
+      {
+        "title": "Faktura for tømrer",
+        "href": "/da/skabeloner/faktura-toemrer"
+      },
+      {
+        "title": "Faktura for rengøring",
+        "href": "/da/skabeloner/faktura-rengoering"
+      },
+      {
+        "title": "Faktura for anlægsgartner",
+        "href": "/da/skabeloner/faktura-anlaegsgartner"
+      }
+    ],
+    "labels": {
+      "eyebrow": "Fakturaregler",
+      "short": "Kort sagt",
+      "checklist": "Det skal stå på fakturaen",
+      "sample": "Eksempel på faktura",
+      "faq": "Ofte stillede spørgsmål",
+      "sources": "Kilder",
+      "checked": "tjekket",
+      "links": "Se også",
+      "cta": "Lav faktura",
+      "hub": "Fakturaregler"
+    }
+  }
+]

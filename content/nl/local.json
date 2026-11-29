@@ -1,1 +1,276 @@
-[]
+[
+  {
+    "slug": "factuureisen",
+    "kind": "country",
+    "country": "Nederland",
+    "title": "Factuureisen: wat moet er op je factuur? | Invoicor",
+    "meta_description": "De factuureisen van de Belastingdienst: btw-id, KvK-nummer, factuurnummer, de vereenvoudigde factuur tot € 100, de KOR, btw verlegd en 7 jaar bewaren.",
+    "h1": "Factuureisen in Nederland",
+    "subtitle": "Wat de Belastingdienst op een factuur verwacht, welk btw-nummer erop hoort, wat je vermeldt met de KOR of bij btw verlegd, en hoe lang je facturen bewaart.",
+    "answer": "Een factuur aan een andere ondernemer bevat je naam en adres en die van je klant, je btw-identificatienummer (met NL ervoor), je KvK-nummer, de factuurdatum, een uniek opeenvolgend factuurnummer, een omschrijving met hoeveelheid, de leverdatum, het bedrag exclusief btw, het btw-tarief en het btw-bedrag. Tot € 100 inclusief btw mag een vereenvoudigde factuur. Je verstuurt de factuur uiterlijk op de 15e van de maand na de levering en bewaart hem 7 jaar.",
+    "preset": {
+      "currency": "EUR",
+      "tax_rate": 21,
+      "label": "Algemeen btw-tarief: 21%"
+    },
+    "checklist": [
+      {
+        "title": "Jouw naam en die van je klant",
+        "text": "De juridische naam. Een handelsnaam mag als die met adres en plaats bij de KvK is ingeschreven."
+      },
+      {
+        "title": "Jouw adres en dat van je klant",
+        "text": "Het adres waar de onderneming echt gevestigd is. Alleen een postbusnummer is niet genoeg."
+      },
+      {
+        "title": "Je btw-identificatienummer",
+        "text": "Het nummer met NL ervoor, bijvoorbeeld NL123456789B01. Niet je omzetbelastingnummer."
+      },
+      {
+        "title": "Je KvK-nummer",
+        "text": "Als je bij de KvK staat ingeschreven: het nummer van acht cijfers."
+      },
+      {
+        "title": "De factuurdatum",
+        "text": "De datum waarop je de factuur uitreikt."
+      },
+      {
+        "title": "Een uniek factuurnummer",
+        "text": "Opeenvolgend, in één of meer reeksen. Elk nummer mag maar één keer voorkomen."
+      },
+      {
+        "title": "Wat je hebt geleverd",
+        "text": "Bij goederen de hoeveelheid, bij diensten de omvang."
+      },
+      {
+        "title": "De leverdatum",
+        "text": "Of de datum van een vooruitbetaling."
+      },
+      {
+        "title": "Het bedrag exclusief btw",
+        "text": "Per btw-tarief apart als er meer tarieven gelden, met de prijs per eenheid waar dat past."
+      },
+      {
+        "title": "Het btw-tarief en het btw-bedrag",
+        "text": "Zonder btw-bedrag op de factuur kan je klant de btw niet als voorbelasting aftrekken."
+      }
+    ],
+    "sections": [
+      {
+        "id": "btw-id-en-kvk",
+        "heading": "Btw-id of omzetbelastingnummer, en het KvK-nummer",
+        "paragraphs": [
+          "Je hebt twee nummers van de Belastingdienst. Het btw-identificatienummer (btw-id) begint met NL, bijvoorbeeld NL123456789B01, en is voor klanten en leveranciers: dat zet je op je facturen. Het omzetbelastingnummer, zonder NL, gebruik je alleen tegenover de Belastingdienst. Bij een eenmanszaak zit je BSN erin, dus geef het nooit aan klanten.",
+          "Sta je in het Handelsregister, dan hoort je KvK-nummer op de factuur. Volgens de KvK geldt dat voor brieven, offertes, facturen, je website en zakelijke e-mails, met uitzonderingen zoals verenigingen en stichtingen zonder onderneming. Je vestigingsnummer hoeft er niet op."
+        ]
+      },
+      {
+        "id": "vereenvoudigde-factuur",
+        "heading": "De vereenvoudigde factuur",
+        "paragraphs": [
+          "Is het factuurbedrag maximaal € 100 inclusief btw, of pas je een eerdere factuur aan, dan mag je een vereenvoudigde factuur uitreiken. Die bevat minder gegevens. Voor leveringen binnen de EU, afstandsverkopen en bepaalde verlegde leveringen naar andere EU-landen mag het niet."
+        ],
+        "table": [
+          ["Factuur", "Wanneer", "Wat erop moet"],
+          ["Volledige factuur", "Altijd toegestaan", "Alles uit de lijst hierboven"],
+          [
+            "Vereenvoudigde factuur",
+            "Tot € 100 inclusief btw, of bij een wijziging van een eerdere factuur",
+            "Factuurdatum, je naam en adres, wat je hebt geleverd, de btw (of de gegevens om die te berekenen) en bij een wijziging een verwijzing naar de oorspronkelijke factuur"
+          ]
+        ]
+      },
+      {
+        "id": "kor",
+        "heading": "Factureren met de kleineondernemersregeling (KOR)",
+        "paragraphs": [
+          "Met de KOR reken je geen btw zolang je omzet in een kalenderjaar niet boven € 20.000 komt; ga je erover, dan meld je je meteen af en reken je weer btw. Je bent dan niet verplicht te factureren. Doe je het toch, dan zet je er geen btw op en vermeld je dat je de kleineondernemersregeling gebruikt. Een vaste tekst is er niet; bijvoorbeeld: 'Vrijgesteld van btw op grond van de kleineondernemersregeling (KOR).'",
+          "Eerlijk over Invoicor: de pdf toont altijd een btw-regel, ook bij 0%, terwijl de KvK adviseert bij de KOR geen btw-percentage te vermelden. Zet de KOR-zin in de notities en vraag je boekhouder of een regel 'btw 0%' voor jou bezwaar is."
+        ]
+      },
+      {
+        "id": "btw-verlegd",
+        "heading": "Btw verlegd",
+        "paragraphs": [
+          "Bij de verleggingsregeling betaalt je zakelijke klant de btw in plaats van jij. Dat speelt bijvoorbeeld bij diensten aan een ondernemer in een ander EU-land. Op de factuur zet je dan:"
+        ],
+        "points": [
+          {
+            "title": "De tekst 'btw verlegd'",
+            "text": "Zodat duidelijk is dat de klant de btw afdraagt."
+          },
+          {
+            "title": "Geen btw-bedrag",
+            "text": "Je rekent zelf geen btw."
+          },
+          {
+            "title": "Het btw-id van je klant",
+            "text": "Het nummer met de landcode ervoor, zoals NL of DE. Ook je eigen btw-id moet erop."
+          },
+          {
+            "title": "Het bedrag per tarief",
+            "text": "Zoals het zou zijn als de btw niet verlegd was."
+          }
+        ]
+      },
+      {
+        "id": "pdf-en-e-factuur",
+        "heading": "Pdf of e-factuur?",
+        "paragraphs": [
+          "Je kiest zelf of je op papier of digitaal factureert, als je klant akkoord is met digitaal. Een pdf per e-mail is dus prima. Er is nu geen Nederlandse plicht om e-facturen aan bedrijven te sturen, behalve aan de Rijksoverheid: die eist een e-factuur en accepteert geen pdf.",
+          "Het kabinet wil e-facturatie tussen bedrijven verplicht maken vanaf 1 juli 2030, met rapportage vanaf 1 juli 2031. Dat wetsvoorstel moet nog door de Tweede Kamer; KOR-ondernemers worden vrijgesteld. Invoicor maakt pdf-facturen en verstuurt geen e-facturen (zoals Peppol), dus voor de Rijksoverheid heb je andere software nodig."
+        ]
+      },
+      {
+        "id": "versturen-en-bewaren",
+        "heading": "Op tijd versturen en bewaren",
+        "paragraphs": [
+          "Verstuur je factuur uiterlijk op de 15e van de maand na de levering: lever je op 10 januari, dan uiterlijk 15 februari. Aan particulieren hoef je meestal geen factuur te sturen.",
+          "Bewaar een kopie van elke factuur 7 jaar; voor gegevens over onroerende zaken, zoals een bedrijfspand, 10 jaar. Het algemene btw-tarief is 21%, daarnaast bestaan 9% en 0%. Invoicor gebruikt één btw-tarief per factuur, dus maak aparte facturen als je tarieven mengt."
+        ]
+      }
+    ],
+    "sample": {
+      "title": "Voorbeeldfactuur met 21% btw",
+      "intro": "Een eenvoudige factuur van een zzp'er aan een zakelijke klant, met alle verplichte gegevens.",
+      "body": "Factuur 2026-041\nFactuurdatum: 29 november 2026\nLeverdatum: 24 november 2026\n\nVan: Studio Voorbeeld, Kerkstraat 12, 3511 AB Utrecht\nKvK-nummer: 12345678\nBtw-id: NL123456789B01\n\nAan: Bakkerij De Molen B.V., Dorpsweg 5, 3811 CD Amersfoort\n\nOnderhoud website november: 8 uur x € 75,00 = € 600,00\nHosting november: 1 x € 25,00 = € 25,00\n\nSubtotaal excl. btw: € 625,00\nBtw 21%: € 131,25\nTotaal: € 756,25\n\nBetalen binnen 30 dagen onder vermelding van het factuurnummer."
+    },
+    "sources": [
+      {
+        "title": "Belastingdienst: aan welke eisen moeten facturen voldoen?",
+        "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/btw/administratie_bijhouden/facturen_maken/factuureisen/factuureisen",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Belastingdienst: vereenvoudigde factuur",
+        "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/btw/administratie_bijhouden/facturen_maken/factuureisen/aangepaste_regels_facturen/vereenvoudigde_factuur",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Belastingdienst: facturen maken (15e dag, digitaal factureren)",
+        "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/btw/administratie_bijhouden/facturen_maken/",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Belastingdienst: wie zijn verplicht te factureren?",
+        "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/btw/administratie_bijhouden/facturen_maken/wie_zijn_verplicht_te_factureren",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Belastingdienst: btw-identificatienummer en omzetbelastingnummer",
+        "url": "https://www.belastingdienst.nl/wps/wcm/connect/nl/btw/content/gebruik-vanaf-1-januari-2020-uw-nieuwe-btw-identificatienummer",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Belastingdienst: facturen als u de kleineondernemersregeling gebruikt",
+        "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/btw/administratie_bijhouden/facturen_maken/factuureisen/aangepaste_regels_facturen/u_maakt_gebruik_van_de_kleineondernemersregeling",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Belastingdienst: wat betekent meedoen met de KOR?",
+        "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/btw/hoe_werkt_de_btw/kleineondernemersregeling/wat-betekent-meedoen-met-de-kleineondernemersregeling/wat-betekent-meedoen-met-de-kleineondernemersregeling",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Belastingdienst: hoe werkt btw verleggen?",
+        "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/btw/btw_berekenen_aan_uw_klanten/waarover_btw_berekenen/verleggingsregeling/hoe_werkt_btw_verleggen",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Belastingdienst: administratie bewaren, 7 of 10 jaar",
+        "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/btw/administratie_bijhouden/administratie_bewaren/administratie_bewaren",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Belastingdienst: btw-tarieven en vrijstellingen",
+        "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/btw/tarieven_en_vrijstellingen/",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "KvK: KVK-nummer, goed om te weten",
+        "url": "https://www.kvk.nl/starten/kvk-nummer-alles-wat-je-moet-weten/",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "KvK: een factuur maken in 4 stappen",
+        "url": "https://www.kvk.nl/starten/een-factuur-maken-in-4-stappen/",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "KvK: het btw-nummer (btw-id)",
+        "url": "https://www.kvk.nl/starten/alles-wat-je-moet-weten-over-het-btw-nummer/",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Ondernemersplein: facturen maken en versturen",
+        "url": "https://ondernemersplein.overheid.nl/wetten-en-regels/facturen-maken-en-versturen/",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Rijksoverheid: kabinet kiest voor invoering e-facturatie en rapportage voor bedrijven",
+        "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/09/11/kabinet-kiest-voor-invoering-e-facturatie-en-rapportage-voor-bedrijven",
+        "checked": "2026-11-29"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Moet mijn KvK-nummer op de factuur?",
+        "answer": "Ja, als je bij de KvK staat ingeschreven. De Belastingdienst noemt het in de factuureisen en de KvK zegt dat het nummer op brieven, offertes, facturen, je website en zakelijke e-mails hoort. Verenigingen en stichtingen zonder onderneming zijn uitgezonderd."
+      },
+      {
+        "question": "Zet ik mijn btw-id of mijn omzetbelastingnummer op de factuur?",
+        "answer": "Je btw-id, het nummer dat met NL begint. Het omzetbelastingnummer is alleen voor contact met de Belastingdienst en bevat bij een eenmanszaak je BSN."
+      },
+      {
+        "question": "Wat zet ik op de factuur als ik de KOR gebruik?",
+        "answer": "Geen btw, en een vermelding dat je de kleineondernemersregeling gebruikt, bijvoorbeeld 'Vrijgesteld van btw op grond van de kleineondernemersregeling (KOR)'. Je bent met de KOR niet verplicht om te factureren, maar als je het doet, is die vermelding nodig."
+      },
+      {
+        "question": "Mag ik mijn factuur als pdf mailen?",
+        "answer": "Ja, als je klant akkoord is met digitale facturen. Een Nederlandse e-factuurplicht tussen bedrijven is er nog niet; het kabinet wil die per 1 juli 2030 invoeren. Alleen de Rijksoverheid eist nu al een e-factuur."
+      },
+      {
+        "question": "Hoe lang moet ik facturen bewaren?",
+        "answer": "7 jaar. Voor gegevens over onroerende zaken, zoals een bedrijfspand, geldt 10 jaar. De termijn begint pas als de gegevens niet meer actueel zijn."
+      },
+      {
+        "question": "Wanneer mag ik een vereenvoudigde factuur gebruiken?",
+        "answer": "Als het bedrag maximaal € 100 inclusief btw is, of als je een eerdere factuur wijzigt. Niet bij leveringen binnen de EU, afstandsverkopen en bepaalde verlegde leveringen naar andere EU-landen."
+      }
+    ],
+    "links": [
+      {
+        "title": "Gratis factuur maken",
+        "href": "/nl/gratis-factuur-maken"
+      },
+      {
+        "title": "Factuur zonder btw (KOR)",
+        "href": "/nl/templates/factuur-zonder-btw"
+      },
+      {
+        "title": "Zzp-factuur",
+        "href": "/nl/templates/zzp-factuur"
+      },
+      {
+        "title": "Btw berekenen",
+        "href": "/nl/tools/btw-berekenen"
+      },
+      {
+        "title": "Alle factuurtemplates",
+        "href": "/nl/templates"
+      }
+    ],
+    "labels": {
+      "eyebrow": "Factuurregels",
+      "short": "Kort antwoord",
+      "checklist": "Wat er op je factuur moet staan",
+      "sample": "Voorbeeldfactuur",
+      "faq": "Veelgestelde vragen",
+      "sources": "Bronnen",
+      "checked": "gecontroleerd op",
+      "links": "Verder lezen",
+      "cta": "Factuur maken",
+      "hub": "Factuurregels"
+    }
+  }
+]

@@ -3,93 +3,19 @@
 > **Generated, don't edit by hand.** Rules: [RULES.md](../RULES.md); pages and briefs:
 > `seo/pages/`; then `npm run pages`. Back to the [plan](../PLAN.md).
 
-**0 done · 74 planned**
+**11 done · 63 planned**
 
 ## Direction
 
 URL, key, sections, what these pages can and can't do, links and languages: [RULES.md § LO · Local pages (in the country's own language)](../RULES.md#lo--local-pages-in-the-countrys-own-language).
 
-## Done (0): don't build these again
+## Done (11): don't build these again
 
-_None yet._
+**LO1** `/de/rechnung-pflichtangaben` pflichtangaben rechnung · **LO2** `/nl/factuureisen` factuureisen · **LO3** `/fr/mentions-obligatoires-facture` mentions obligatoires facture · **LO4** `/es/requisitos-factura` requisitos de una factura · **LO5** `/sv/vad-ska-sta-pa-en-faktura` vad ska stå på en faktura · **LO6** `/da/krav-til-faktura` krav til faktura · **LO7** `/nb/krav-til-faktura` krav til faktura · **LO8** `/de/kleinbetragsrechnung` kleinbetragsrechnung · **LO9** `/de/handwerkerrechnung` handwerkerrechnung steuer absetzen · **LO10** `/es/factura-simplificada` factura simplificada · **LO12** `/da/haandvaerkerfradrag-faktura` håndværkerfradrag faktura
 
-## Planned (74)
+## Planned (63)
 
-### LO1–LO12: Invoice rules per country, in its own language (12)
-
-#### LO1 · /de/rechnung-pflichtangaben
-
-- **Key:** pflichtangaben rechnung · also: rechnung pflichtangaben; was muss auf eine rechnung
-- **Group:** LO1–LO12 · **Score:** not scored · **Intent:** country rules + generator preset · **Languages:** local (written in de)
-- **Write about:** Written in German for German businesses (content/de/local.json, task S3): the mandatory invoice details (§14 Abs. 4 UStG), small invoices up to €250 (§33 UStDV), Kleinunternehmer (§19 UStG) and the note to use, the e-invoicing obligation from 2025 and its transition rules (be honest: Invoicor makes PDF invoices; say when a PDF is still allowed for B2B, check and date). Sources: Gesetze im Internet, BMF, dated.
-- **Don't write about:** How to make an invoice in the free generator (owned by /de/rechnung-erstellen): one sentence and a link. That page is 'make one', this page is 'what must be on it'.
-- **Notes:** §14 UStG, Kleinunternehmer §19; replaces /guides/invoice-requirements-germany; next to /de/rechnung-erstellen, must not compete with it
-
-#### LO2 · /nl/factuureisen
-
-- **Key:** factuureisen · also: wat moet er op een factuur; factuur eisen belastingdienst
-- **Group:** LO1–LO12 · **Score:** not scored · **Intent:** country rules + generator preset · **Languages:** local (written in nl)
-- **Write about:** Written in Dutch for Dutch businesses (content/nl/local.json, task S3): the Belastingdienst invoice requirements (factuureisen), the KvK number and btw-id, the KOR (small business scheme) and what to put on the invoice, 'btw verlegd', the 5-year/7-year retention rule. Sources: belastingdienst.nl, kvk.nl, dated.
-- **Don't write about:** How to make an invoice in the free generator (owned by /nl/gratis-factuur-maken).
-- **Notes:** btw-nummer, KvK, KOR; replaces /guides/invoice-requirements-netherlands
-
-#### LO3 · /fr/mentions-obligatoires-facture
-
-- **Key:** mentions obligatoires facture · also: facture mentions légales; mentions facture auto-entrepreneur
-- **Group:** LO1–LO12 · **Score:** not scored · **Intent:** country rules + generator preset · **Languages:** local (written in fr)
-- **Write about:** Written in French for French businesses (content/fr/local.json, task S3): the mandatory mentions (SIRET, TVA intracommunautaire, numbering, due date), 'TVA non applicable, art. 293 B du CGI' for micro-entrepreneurs, late-payment penalties and the €40 fixed compensation, the e-invoicing reform timetable (check and date). Sources: service-public.fr, economie.gouv.fr, dated.
-- **Don't write about:** How to make an invoice in the free generator (owned by /fr/creer-une-facture).
-- **Notes:** SIRET, TVA non applicable art. 293 B
-
-#### LO4 · /es/requisitos-factura
-
-- **Key:** requisitos de una factura · also: datos obligatorios factura; que debe llevar una factura
-- **Group:** LO1–LO12 · **Score:** not scored · **Intent:** country rules + generator preset · **Languages:** local (written in es)
-- **Write about:** Written in Spanish for Spain (content/es/local.json, task S3): the mandatory data (NIF, numbering, IVA, the Reglamento de facturación), simplified invoices, and the coming Verifactu and B2B e-invoice rules (check dates; say plainly when a PDF from a non-certified tool stops being enough). Sources: agenciatributaria.gob.es, BOE, dated.
-- **Don't write about:** How to make an invoice (owned by /es/crear-factura).
-
-#### LO5 · /sv/vad-ska-sta-pa-en-faktura
-
-- **Key:** vad ska stå på en faktura · also: fakturakrav; krav på faktura
-- **Group:** LO1–LO12 · **Score:** not scored · **Intent:** country rules + generator preset · **Languages:** local (written in sv)
-- **Write about:** Written in Swedish (content/sv/local.json, task S3): Skatteverket's invoice requirements (momsregistreringsnummer, F-skatt, numbering, moms), simplified invoices, 'omvänd betalningsskyldighet'. Sources: skatteverket.se, dated.
-- **Don't write about:** How to make an invoice (owned by /sv/skapa-faktura).
-
-#### LO6 · /da/krav-til-faktura
-
-- **Key:** krav til faktura · also: hvad skal en faktura indeholde
-- **Group:** LO1–LO12 · **Score:** not scored · **Intent:** country rules + generator preset · **Languages:** local (written in da)
-- **Write about:** Written in Danish (content/da/local.json, task S3): the invoice requirements (CVR number, numbering, moms), simplified invoices, and the bookkeeping law's rules on digital systems (check what applies to issuing invoices; hedge). Sources: skat.dk, erhvervsstyrelsen.dk, dated.
-- **Don't write about:** How to make an invoice (owned by /da/lav-faktura).
-- **Already covered (link, don't repeat):** /da (“faktura-app til iphone”)
-
-#### LO7 · /nb/krav-til-faktura
-
-- **Key:** krav til faktura · also: hva skal stå på en faktura
-- **Group:** LO1–LO12 · **Score:** not scored · **Intent:** country rules + generator preset · **Languages:** local (written in nb)
-- **Write about:** Written in Norwegian Bokmål (content/nb/local.json, task S3): bokføringsforskriften's requirements (organisasjonsnummer, 'MVA' after the number when registered, numbering, due date), EHF for the public sector (Invoicor doesn't send EHF: say so). Sources: skatteetaten.no, lovdata.no, dated.
-- **Don't write about:** How to make an invoice (owned by /nb/lag-faktura).
-
-#### LO8 · /de/kleinbetragsrechnung
-
-- **Key:** kleinbetragsrechnung · also: kleinbetragsrechnung vorlage; rechnung unter 250 euro
-- **Group:** LO1–LO12 · **Score:** not scored · **Intent:** local rules · **Languages:** local (written in de)
-- **Write about:** Page type ready (task S3): write it in content/de/local.json (countrySchema in lib/content-countries.ts, with the labels in the language and a dated source for every rule). Written in the language from the start (R4). In German, for Germany: what a small invoice up to €250 gross must show and what it may leave out (§33 UStDV: cite and date), with Austria's €400 rule as a box. A generator example.
-- **Don't write about:** The full list of invoice requirements (that language's country page); the small-business scheme (that language's version of /templates/no-vat-invoice).
-
-#### LO9 · /de/handwerkerrechnung
-
-- **Key:** handwerkerrechnung steuer absetzen · also: handwerkerleistungen rechnung; lohnkosten auf rechnung ausweisen
-- **Group:** LO1–LO12 · **Score:** not scored · **Intent:** local rules · **Languages:** local (written in de)
-- **Write about:** Page type ready (task S3): write it in content/de/local.json (countrySchema in lib/content-countries.ts, with the labels in the language and a dated source for every rule). Written in the language from the start (R4). In German: the client can deduct part of the labor cost (§35a EStG: check the share and the yearly cap) only when the invoice shows labor, travel and machine costs apart from materials and the client pays by bank transfer. How to lay out the lines; a sample. The same for household services.
-- **Don't write about:** The full list of invoice requirements (that language's country page); the small-business scheme (that language's version of /templates/no-vat-invoice).
-
-#### LO10 · /es/factura-simplificada
-
-- **Key:** factura simplificada · also: factura simplificada requisitos; ticket o factura
-- **Group:** LO1–LO12 · **Score:** not scored · **Intent:** local rules · **Languages:** local (written in es)
-- **Write about:** Page type ready (task S3): write it in content/es/local.json (countrySchema in lib/content-countries.ts, with the labels in the language and a dated source for every rule). Written in the language from the start (R4). In Spanish, for Spain: when a simplified invoice is allowed (the €400 limit and the €3,000 sectors in Real Decreto 1619/2012: check), what it must show, when the customer can ask for a full invoice; Verifactu (check if and when it applies).
-- **Don't write about:** The full list of invoice requirements (that language's country page); the small-business scheme (that language's version of /templates/no-vat-invoice).
+### LO1–LO12: Invoice rules per country, in its own language (1)
 
 #### LO11 · /sv/rot-och-rut-avdrag-faktura
 
@@ -97,13 +23,7 @@ _None yet._
 - **Group:** LO1–LO12 · **Score:** not scored · **Intent:** local rules · **Languages:** local (written in sv)
 - **Write about:** Page type ready (task S3): write it in content/sv/local.json (countrySchema in lib/content-countries.ts, with the labels in the language and a dated source for every rule). Written in the language from the start (R4). In Swedish: with ROT and RUT the business invoices the customer only their share and claims the rest from Skatteverket; the invoice shows labor apart, the deduction, the customer's personal number (and property for ROT); the current shares and caps (check, they changed in 2025). Paid electronically. Cite Skatteverket and date it.
 - **Don't write about:** The full list of invoice requirements (that language's country page); the small-business scheme (that language's version of /templates/no-vat-invoice).
-
-#### LO12 · /da/haandvaerkerfradrag-faktura
-
-- **Key:** håndværkerfradrag faktura · also: servicefradrag faktura; krav til faktura håndværkerfradrag
-- **Group:** LO1–LO12 · **Score:** not scored · **Intent:** local rules · **Languages:** local (written in da)
-- **Write about:** Page type ready (task S3): write it in content/da/local.json (countrySchema in lib/content-countries.ts, with the labels in the language and a dated source for every rule). Written in the language from the start (R4). In Danish: what the invoice must show so the customer can claim the deduction (labor apart, the address of the work, the CVR number, paid electronically) and which work qualifies now (it has changed several times: check skat.dk and date it).
-- **Don't write about:** The full list of invoice requirements (that language's country page); the small-business scheme (that language's version of /templates/no-vat-invoice).
+- **Notes:** held 2026-11-29: a ROT/RUT invoice must show the deduction and the amount left to pay, which the Invoicor PDF can't (ROADMAP R36); build once the app has a ROT/RUT deduction line. 
 
 ### LO13–LO32: Local rivals, in their own language (HL9) (20)
 
@@ -395,6 +315,7 @@ _None yet._
 - **Group:** LO52–LO59 · **Score:** not scored · **Intent:** country rules · **Languages:** local (written in fr)
 - **Write about:** Page type ready (task S3): write it in content/fr/local.json (countrySchema in lib/content-countries.ts, with the labels in the language and a dated source for every rule). Written in the language from the start (R4). In French, for French-speaking Switzerland: the same rules as the German Swiss page (Art. 26 LTVA, the CHF 100,000 threshold, the rates, the QR-bill: check), French terms (TVA, IDE). CHF. Link /invoice-generator-switzerland (hreflang). Sources from the official site, each dated.
 - **Don't write about:** The rules of the language's main country (its LO1 page: link it); how to make an invoice (the generator page).
+- **Already covered (link, don't repeat):** /fr/mentions-obligatoires-facture (“mentions obligatoires facture”)
 
 #### LO56 · /it/fattura-svizzera
 
@@ -423,6 +344,7 @@ _None yet._
 - **Group:** LO52–LO59 · **Score:** not scored · **Intent:** country rules · **Languages:** local (written in fr)
 - **Write about:** Page type ready (task S3): write it in content/fr/local.json (countrySchema in lib/content-countries.ts, with the labels in the language and a dated source for every rule). Written in the language from the start (R4). In French, for Luxembourg: the same rules as /invoice-generator-luxembourg (required fields per the AED, 17% and the reduced rates, the franchise for small businesses: check), French terms. EUR. Link the English page (hreflang). Sources from the official site, each dated.
 - **Don't write about:** The rules of the language's main country (its LO1 page: link it); how to make an invoice (the generator page).
+- **Already covered (link, don't repeat):** /fr/mentions-obligatoires-facture (“mentions obligatoires facture”)
 
 ### LO60–LO66: More local rules (Germany, France, Spain) (7)
 

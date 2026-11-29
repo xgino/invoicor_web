@@ -1,1 +1,230 @@
-[]
+[
+  {
+    "slug": "krav-til-faktura",
+    "kind": "country",
+    "country": "Norge",
+    "title": "Krav til faktura i Norge (bokføringsforskriften) | Invoicor",
+    "meta_description": "Hva en faktura må inneholde etter bokføringsforskriften: org.nr. med MVA, nummer, forfall og mva-satser, EHF og e-faktura fra 2027.",
+    "h1": "Krav til faktura i Norge",
+    "subtitle": "Hva bokføringsforskriften krever av en faktura, hvilke mva-satser som gjelder, og hva den nye e-fakturaplikten fra 1. januar 2027 betyr for deg.",
+    "answer": "En faktura må ha nummer og dato, selgers navn og organisasjonsnummer (med MVA etter hvis du er mva-registrert), kjøpers navn og adresse eller organisasjonsnummer, hva som er levert, når og hvor, beløp og forfallsdato, og merverdiavgiften spesifisert i norske kroner. Fra 1. januar 2027 må bokføringspliktige som hovedregel sende e-faktura (EHF/Peppol) til bokføringspliktige kjøpere som er registrert i ELMA. PDF er fortsatt lov til forbrukere og til kjøpere som ikke er registrert i ELMA.",
+    "preset": {
+      "currency": "NOK",
+      "tax_rate": 25,
+      "label": "Alminnelig mva-sats: 25 %"
+    },
+    "checklist": [
+      {
+        "title": "Nummer og dokumentasjonsdato",
+        "text": "Hver faktura skal ha sitt eget nummer og en dato."
+      },
+      {
+        "title": "Selgers navn og organisasjonsnummer",
+        "text": "Er du registrert i Merverdiavgiftsregisteret, skal bokstavene MVA stå etter organisasjonsnummeret."
+      },
+      {
+        "title": "Kjøpers navn, og adresse eller organisasjonsnummer",
+        "text": "Er kjøper mva-registrert, skal MVA også stå etter kjøpers organisasjonsnummer."
+      },
+      {
+        "title": "Ytelsens art og omfang",
+        "text": "Hva som er solgt, og hvor mye."
+      },
+      {
+        "title": "Tidspunkt og sted for levering",
+        "text": "Når og hvor varen eller tjenesten ble levert."
+      },
+      {
+        "title": "Vederlag og betalingsforfall",
+        "text": "Beløpet som skal betales, og forfallsdatoen."
+      },
+      {
+        "title": "Merverdiavgift i norske kroner",
+        "text": "Og andre avgifter som lov eller forskrift krever spesifisert."
+      },
+      {
+        "title": "Merking ved omvendt avgiftsplikt",
+        "text": "\"Omvendt avgiftsplikt – Merverdiavgift ikke beregnet\" når kjøper skal beregne avgiften."
+      }
+    ],
+    "sections": [
+      {
+        "id": "innhold-og-frister",
+        "heading": "Innhold, nummerering og frister",
+        "paragraphs": [
+          "Kravene står i bokføringsforskriften § 5-1-1 og § 5-1-2 og gjelder alle salgsdokumenter, enten de sendes på papir, som PDF eller som e-faktura. Selger skal oppgi navn og organisasjonsnummer. For blant annet aksjeselskaper stiller § 5-1-2 også krav om at ordet Foretaksregisteret står på dokumentet.",
+          "Fakturaen skal utstedes snarest mulig og senest en måned etter levering. Fakturaer som utstedes de første femten virkedagene i en måned, kan dateres siste dag i forrige måned, så lenge leveransen skjedde før det. Fakturaer som utstedes elektronisk, også som PDF, skal være i et filformat som ikke enkelt lar seg redigere. Invoicor lager PDF-filer og foreslår neste nummer i serien automatisk, også når du dupliserer en faktura."
+        ]
+      },
+      {
+        "id": "mva-satser",
+        "heading": "Mva-satser og registrering",
+        "paragraphs": [
+          "Den alminnelige satsen er 25 %. Du må registrere deg i Merverdiavgiftsregisteret når avgiftspliktig omsetning går over 50 000 kroner i løpet av en periode på 12 måneder. Før det skal du ikke beregne mva og ikke skrive MVA etter organisasjonsnummeret.",
+          "Invoicor bruker én mva-sats per faktura og skriver alltid ut mva-linjen, også ved 0 %. Selger du for eksempel både mat og tjenester, lager du én faktura per sats."
+        ],
+        "table": [
+          ["Sats", "Gjelder blant annet"],
+          [
+            "25 %",
+            "De fleste varer og tjenester, også mat servert som del av en restauranttjeneste"
+          ],
+          ["15 %", "Næringsmidler (mat og drikke) og vann- og avløpstjenester"],
+          ["12 %", "Persontransport, kinoforestillinger og NRKs allmennkringkasting, med flere"],
+          ["11,11 %", "Viltlevende marine ressurser (fisk) etter merverdiavgiftsloven § 5-8"]
+        ]
+      },
+      {
+        "id": "ehf-offentlig",
+        "heading": "EHF til det offentlige",
+        "paragraphs": [
+          "Etter forskrift om elektronisk faktura i offentlige anskaffelser skal offentlige oppdragsgivere kreve elektronisk faktura i godkjent standardformat i kontraktene sine. I praksis betyr det EHF Fakturering. DFØ anbefaler statlige virksomheter å kreve EHF for alle anskaffelser, uansett verdi. Invoicor sender ikke EHF, så til offentlige kunder trenger du et faktura- eller regnskapsprogram som kan sende EHF."
+        ]
+      },
+      {
+        "id": "e-faktura-2027",
+        "heading": "Plikt til e-faktura fra 1. januar 2027",
+        "paragraphs": [
+          "Fra 1. januar 2027 skal bokføringspliktige som selger varer og tjenester til andre bokføringspliktige, sende e-faktura. Skatteetaten er tydelig på at en PDF-faktura ikke oppfyller kravene til et elektronisk fakturaformat. Godkjente formater er EHF Fakturering, Peppol BIS Billing, EHF Selvfakturering og Peppol BIS Self-Billing, versjon 3.0 eller nyere. Fra 2027 til og med 2029 kan partene avtale et annet elektronisk format, men krever kjøper EHF, må du bruke det. Plikten til å kunne motta e-faktura og bokføre digitalt gjelder fra 1. januar 2030.",
+          "Invoicor sender ikke EHF. Her er når en PDF fra Invoicor fortsatt er lov, og når den ikke er det. Er du usikker på hvordan reglene treffer deg, snakk med regnskapsføreren din eller Skatteetaten."
+        ],
+        "points": [
+          {
+            "title": "PDF er lov: salg til privatpersoner",
+            "text": "Plikten gjelder bare salg til bokføringspliktige kjøpere. Forbrukere kan fortsatt få PDF eller papirfaktura."
+          },
+          {
+            "title": "PDF er lov: kjøper er ikke registrert i ELMA",
+            "text": "Skatteetaten skriver at PDF kan brukes når kjøperen ikke er registrert i ELMA-registeret eller et tilsvarende SMP-register i Peppol-nettverket."
+          },
+          {
+            "title": "PDF er lov: omsetning på høyst 50 000 kroner",
+            "text": "Bokføringspliktige med omsetning som ikke overstiger 50 000 kroner i et kalenderår, må bare sende e-faktura hvis de bruker et faktureringssystem som kan sende e-faktura. Dette gjelder i hovedsak enkeltpersonforetak. Unntaket faller bort fra det tidspunktet grensen overskrides, og gjelder blant annet ikke for regnskapspliktige eller mva-registrerte, se bokføringsforskriften § 1-2."
+          },
+          {
+            "title": "Uavklart: utenlandske kjøpere",
+            "text": "Skatteetaten sier ikke noe uttrykkelig om utenlandske kjøpere. Plikten knyttes til bokføringspliktige kjøpere som er registrert i ELMA eller et annet godkjent SMP-register, så avklar med regnskapsfører før du sender PDF til en utenlandsk kunde som er registrert i Peppol."
+          },
+          {
+            "title": "PDF er ikke lov: norsk bedrift registrert i ELMA",
+            "text": "Selger du til et norsk selskap eller en annen bokføringspliktig kjøper som er registrert i ELMA, må du fra 2027 sende e-faktura. Da trenger du et annet program enn Invoicor."
+          }
+        ]
+      },
+      {
+        "id": "oppbevaring",
+        "heading": "Oppbevaring",
+        "paragraphs": [
+          "Salgsdokumenter er dokumentasjon av bokførte opplysninger og skal etter bokføringsloven § 13 oppbevares i Norge i fem år etter regnskapsårets slutt. Paragrafen er endret med virkning fra 1. januar 2027, så sjekk gjeldende tekst på Lovdata eller med regnskapsføreren din."
+        ]
+      }
+    ],
+    "sample": {
+      "title": "Eksempelfaktura: snekker, 25 % mva",
+      "intro": "En faktura fra et mva-registrert enkeltpersonforetak til en privatperson, der PDF fortsatt er lov etter 2027.",
+      "body": "FAKTURA nr. 2026-064\nFakturadato: 30.11.2026\nLevert: 23.-25.11.2026, Bjerkeveien 7, 1450 Nesoddtangen\nForfallsdato: 14.12.2026\n\nFra: Hansen Snekkerservice, Storgata 12, 1440 Drøbak\nOrg.nr. 912 345 678 MVA\n\nTil: Kari Nordmann, Bjerkeveien 7, 1450 Nesoddtangen\n\nArbeid, montering av kjøkken, 10 timer x 750 kr = 7 500 kr\nMaterialer, 1 stk. x 2 500 kr = 2 500 kr\n\nSum eks. mva: 10 000 kr\nMva 25 %: 2 500 kr\nÅ betale: 12 500 kr\n\nBetal til konto 1234 56 78901. Merk betalingen med fakturanummer."
+    },
+    "sources": [
+      {
+        "title": "Lovdata: Bokføringsforskriften, delkapittel 5-1 (§ 5-1-1 til § 5-1-4)",
+        "url": "https://lovdata.no/dokument/SF/forskrift/2004-12-01-1558/KAPITTEL_5-1",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Lovdata: Bokføringsforskriften, delkapittel 5-2 (utstedelse av salgsdokument)",
+        "url": "https://lovdata.no/dokument/SF/forskrift/2004-12-01-1558/KAPITTEL_5-2",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Lovdata: Forskrift 29. september 2026 nr. 1933 om endring i bokføringsforskriften",
+        "url": "https://lovdata.no/dokument/LTI/forskrift/2026-09-29-1933",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Skatteetaten: Plikt til å sende e-faktura fra 1. januar 2027",
+        "url": "https://www.skatteetaten.no/bedrift-og-organisasjon/starte-og-drive/rutiner-regnskap-og-kassasystem/pliktig-efaktura/",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Skatteetaten: Merverdiavgiftshåndboken, satser",
+        "url": "https://oppslag.rettskilder.skatteetaten.no/rettskilder2/type/handboker/merverdiavgiftshandboken/gjeldende/MVA2025_M-1/MVA2025_M-1-3/MVA2025_M-1-3.2",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Skatteetaten: Registrering i Merverdiavgiftsregisteret",
+        "url": "https://www.skatteetaten.no/en/business-and-organisation/vat-and-duties/vat/register-change-delete/",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "DFØ: Faktura i staten",
+        "url": "https://www.dfo.no/fagomrader/okonomiregelverket/faktura-i-staten",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Lovdata: Bokføringsloven, kapittel 4 (§ 13 oppbevaring)",
+        "url": "https://lovdata.no/dokument/NL/lov/2004-11-19-73/KAPITTEL_4",
+        "checked": "2026-11-29"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Må det stå MVA etter organisasjonsnummeret?",
+        "answer": "Ja, hvis du er registrert i Merverdiavgiftsregisteret. Er du ikke registrert, skal MVA ikke stå der, og du skal ikke beregne merverdiavgift."
+      },
+      {
+        "question": "Må fakturaen ha forfallsdato?",
+        "answer": "Ja. Bokføringsforskriften § 5-1-1 krever at vederlag og betalingsforfall står på salgsdokumentet."
+      },
+      {
+        "question": "Kan jeg fortsatt sende PDF-faktura etter 1. januar 2027?",
+        "answer": "Ja, til privatpersoner og til kjøpere som ikke er registrert i ELMA eller et tilsvarende Peppol-register. Har du omsetning på høyst 50 000 kroner i kalenderåret, må du bare sende e-faktura hvis faktureringssystemet ditt kan det. Til bokføringspliktige kjøpere i ELMA må du sende e-faktura, og det gjør ikke Invoicor."
+      },
+      {
+        "question": "Hvor lang tid har jeg på å sende fakturaen?",
+        "answer": "Salgsdokumentet skal utstedes snarest mulig og senest en måned etter levering."
+      },
+      {
+        "question": "Hvilken mva-sats gjelder for mat?",
+        "answer": "15 % for næringsmidler. Mat som serveres som del av en restauranttjeneste, har den alminnelige satsen på 25 %."
+      },
+      {
+        "question": "Kan jeg sende faktura til en kommune fra Invoicor?",
+        "answer": "Nei. Offentlige oppdragsgivere krever elektronisk faktura i godkjent format, i praksis EHF. Invoicor sender ikke EHF."
+      }
+    ],
+    "links": [
+      {
+        "title": "Lag faktura gratis",
+        "href": "/nb/lag-faktura"
+      },
+      {
+        "title": "Faktura uten mva",
+        "href": "/nb/maler/faktura-uten-mva"
+      },
+      {
+        "title": "Faktura for arbeid og materialer",
+        "href": "/nb/maler/faktura-arbeid-og-materialer"
+      },
+      {
+        "title": "Mva-kalkulator",
+        "href": "/nb/verktoy/mva-kalkulator"
+      },
+      {
+        "title": "Alle fakturamaler",
+        "href": "/nb/maler"
+      }
+    ],
+    "labels": {
+      "eyebrow": "Fakturaregler",
+      "short": "Kort sagt",
+      "checklist": "Dette må stå på fakturaen",
+      "sample": "Eksempelfaktura",
+      "faq": "Vanlige spørsmål",
+      "sources": "Kilder",
+      "checked": "sjekket",
+      "links": "Se også",
+      "cta": "Lag faktura",
+      "hub": "Fakturaregler"
+    }
+  }
+]

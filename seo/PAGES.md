@@ -7,7 +7,7 @@
 > Is a key taken? `npm run pages -- --check "plumbing deposit invoice"` (`--lang de` for German).
 > The site test fails when this file or the CSV is behind the site.
 
-**450 live pages** · last change 2026-11-28 · 763 more planned in [PLAN.md](PLAN.md)
+**461 live pages** · last change 2026-11-29 · 752 more planned in [PLAN.md](PLAN.md)
 
 ## Counts
 
@@ -19,16 +19,16 @@
 | /industries | 48 | industry 47, hub 1 |
 | /templates | 82 | template 65, template (invoice type) 16, hub 1 |
 | /tools | 4 | tool 4 |
-| /da | 31 | template (trade) 10, template (invoice type) 10, tool 4, trust 2, generator 1, home 1, hub 1, support 1, android 1 |
-| /de | 44 | template (invoice type) 12, template 10, industry 10, tool 4, hub 2, trust 2, generator 1, home 1, support 1, android 1 |
-| /es | 29 | template (trade) 10, template (invoice type) 8, tool 4, trust 2, generator 1, home 1, hub 1, support 1, android 1 |
-| /fr | 33 | template (invoice type) 12, template (trade) 10, tool 4, trust 2, generator 1, home 1, hub 1, support 1, android 1 |
+| /da | 33 | template (trade) 10, template (invoice type) 10, tool 4, trust 2, country 1, local topic 1, generator 1, home 1, hub 1, support 1, android 1 |
+| /de | 47 | template (invoice type) 12, template 10, industry 10, tool 4, local topic 2, hub 2, trust 2, country 1, generator 1, home 1, support 1, android 1 |
+| /es | 31 | template (trade) 10, template (invoice type) 8, tool 4, trust 2, country 1, local topic 1, generator 1, home 1, hub 1, support 1, android 1 |
+| /fr | 34 | template (invoice type) 12, template (trade) 10, tool 4, trust 2, country 1, generator 1, home 1, hub 1, support 1, android 1 |
 | /it | 10 | tool 4, trust 2, generator 1, home 1, support 1, android 1 |
-| /nb | 24 | template (trade) 10, tool 4, template (invoice type) 3, trust 2, generator 1, home 1, hub 1, support 1, android 1 |
-| /nl | 31 | template (trade) 10, template (invoice type) 10, tool 4, trust 2, generator 1, home 1, hub 1, support 1, android 1 |
+| /nb | 25 | template (trade) 10, tool 4, template (invoice type) 3, trust 2, country 1, generator 1, home 1, hub 1, support 1, android 1 |
+| /nl | 32 | template (trade) 10, template (invoice type) 10, tool 4, trust 2, country 1, generator 1, home 1, hub 1, support 1, android 1 |
 | /pl | 10 | tool 4, trust 2, generator 1, home 1, support 1, android 1 |
 | /pt | 10 | tool 4, trust 2, generator 1, home 1, support 1, android 1 |
-| /sv | 21 | template (invoice type) 10, tool 4, trust 2, generator 1, home 1, hub 1, support 1, android 1 |
+| /sv | 22 | template (invoice type) 10, tool 4, trust 2, country 1, generator 1, home 1, hub 1, support 1, android 1 |
 
 ## Languages
 
@@ -44,7 +44,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | industry | yes, en-only | 47 | 0–10 | 450 |
 | compare | en-only | 36 | 0 |  |
 | tool | yes | 4 | 4 |  |
-| country | en-only, yes | 7 | 0 | 10 |
+| country | en-only, yes | 7 | 0–1 | 3 |
 | generator | yes | 9 | 1 | 80 |
 | guide | yes, en-only | 10 | 0 | 90 |
 | home | yes | 1 | 1 |  |
@@ -55,7 +55,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | android | yes | 1 | 1 |  |
 | trust | yes | 2 | 2 |  |
 
-**1397 language versions still to write** for live pages.
+**1390 language versions still to write** for live pages.
 
 ### invoicor.com: page type × language
 
@@ -67,7 +67,8 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | industry | 47 | · | 10 | · | · | · | · | · | · | · | · |
 | compare | 36 | · | · | · | · | · | · | · | · | · | · |
 | tool | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
-| country | 7 | · | · | · | · | · | · | · | · | · | · |
+| country | 7 | 1 | 1 | 1 | 1 | · | · | · | 1 | 1 | 1 |
+| local topic | · | · | 2 | · | 1 | · | · | · | · | 1 | · |
 | generator | 9 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 | guide | 10 | · | · | · | · | · | · | · | · | · | · |
 | home | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
@@ -82,6 +83,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 
 | Date | Pages | What |
 |---|---|---|
+| 2026-11-29 | 11 | translations 11 (7 languages: country 7, local topic 4) |
 | 2026-11-28 | 195 | compare 16, template 15, guide 10, generator 8, country 7, industry 4, hub 2, translations 133 (10 languages: template (invoice type) 53, template (trade) 50, trust 20, industry 10) |
 | 2026-11-27 | 48 | template (invoice type) 16, trust 2, translations 30 (7 languages: template (invoice type) 12, template 10, hub 8) |
 | 2026-11-26 | 53 | template 30, industry 23 |
@@ -338,14 +340,16 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /tools/hours-calculator | hours calculator | tool | yes | 2026-11-18 |
 | /tools/vat-calculator | vat calculator | tool | yes | 2026-11-18 |
 
-### /da (31)
+### /da (33)
 
 | URL | Key | Type | Languages | Made |
 |---|---|---|---|---|
 | /da | faktura-app til iphone | home | yes | 2026-11-18 |
 | /da/android | invoicor til android: kommer snart | android | yes | 2026-11-18 |
+| /da/haandvaerkerfradrag-faktura | håndværkerfradrag faktura | local topic | local | 2026-11-29 |
 | /da/hjaelp | hjælp og ofte stillede spørgsmål | support | yes | 2026-11-18 |
 | /da/kontakt | kontakt invoicor | trust | yes | 2026-11-28 |
+| /da/krav-til-faktura | krav til faktura | country | local | 2026-11-29 |
 | /da/lav-faktura | lav faktura | generator | yes | 2026-11-18 |
 | /da/om-os | om invoicor | trust | yes | 2026-11-28 |
 | /da/skabeloner | fakturaskabelon | hub | yes | 2026-11-27 |
@@ -374,7 +378,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /da/vaerktoejer/momsberegner | momsberegner: beregn moms online (gratis) | tool | yes | 2026-11-18 |
 | /da/vaerktoejer/timeberegner | timeberegner: beregn timer til fakturaen | tool | yes | 2026-11-18 |
 
-### /de (44)
+### /de (47)
 
 | URL | Key | Type | Languages | Made |
 |---|---|---|---|---|
@@ -391,9 +395,12 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /de/branchen/rechnungsprogramm-personal-trainer | rechnungsprogramm personal trainer | industry | yes | 2026-11-28 |
 | /de/branchen/rechnungsprogramm-reinigungsfirma | rechnungsprogramm reinigungsfirma | industry | yes | 2026-11-28 |
 | /de/branchen/rechnungsprogramm-shk | rechnungsprogramm shk | industry | yes | 2026-11-28 |
+| /de/handwerkerrechnung | handwerkerrechnung steuer absetzen | local topic | local | 2026-11-29 |
 | /de/hilfe | hilfe und häufige fragen | support | yes | 2026-11-18 |
+| /de/kleinbetragsrechnung | kleinbetragsrechnung | local topic | local | 2026-11-29 |
 | /de/kontakt | invoicor kontakt | trust | yes | 2026-11-28 |
 | /de/rechnung-erstellen | rechnung erstellen | generator | yes | 2026-11-18 |
+| /de/rechnung-pflichtangaben | pflichtangaben rechnung | country | local | 2026-11-29 |
 | /de/tools | kostenlose tools: rechnung, mwst-rechner & mehr | tool | yes | 2026-11-18 |
 | /de/tools/mehrwertsteuer-rechner | mehrwertsteuer rechner | tool | yes | 2026-11-18 |
 | /de/tools/stundenrechner | stundenrechner: arbeitsstunden für die rechnung | tool | yes | 2026-11-18 |
@@ -423,7 +430,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /de/vorlagen/subunternehmer-rechnung | subunternehmer rechnung | template (invoice type) | yes | 2026-11-27 |
 | /de/vorlagen/teilrechnung | teilrechnung | template (invoice type) | yes | 2026-11-27 |
 
-### /es (29)
+### /es (31)
 
 | URL | Key | Type | Languages | Made |
 |---|---|---|---|---|
@@ -432,6 +439,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /es/ayuda | ayuda y preguntas frecuentes | support | yes | 2026-11-18 |
 | /es/contacto | contacto invoicor | trust | yes | 2026-11-28 |
 | /es/crear-factura | crear factura | generator | yes | 2026-11-18 |
+| /es/factura-simplificada | factura simplificada | local topic | local | 2026-11-29 |
 | /es/herramientas | herramientas gratis para facturar | tool | yes | 2026-11-18 |
 | /es/herramientas/calculadora-horas | calculadora horas | tool | yes | 2026-11-18 |
 | /es/herramientas/calculadora-iva | calculadora iva | tool | yes | 2026-11-18 |
@@ -455,9 +463,10 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /es/plantillas/factura-sin-iva | factura sin iva | template (invoice type) | yes | 2026-11-28 |
 | /es/plantillas/factura-subcontratista | factura inversión del sujeto pasivo | template (invoice type) | yes | 2026-11-28 |
 | /es/plantillas/factura-taller-mecanico | factura taller mecánico | template (trade) | yes | 2026-11-28 |
+| /es/requisitos-factura | requisitos de una factura | country | local | 2026-11-29 |
 | /es/sobre-nosotros | quiénes somos invoicor | trust | yes | 2026-11-28 |
 
-### /fr (33)
+### /fr (34)
 
 | URL | Key | Type | Languages | Made |
 |---|---|---|---|---|
@@ -467,6 +476,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /fr/android | invoicor pour android : bientôt disponible | android | yes | 2026-11-18 |
 | /fr/contact | contacter invoicor | trust | yes | 2026-11-28 |
 | /fr/creer-une-facture | creer une facture | generator | yes | 2026-11-18 |
+| /fr/mentions-obligatoires-facture | mentions obligatoires facture | country | local | 2026-11-29 |
 | /fr/modeles | modèles de facture | hub | yes | 2026-11-27 |
 | /fr/modeles/facture-acompte | facture d'acompte | template (invoice type) | yes | 2026-11-28 |
 | /fr/modeles/facture-carreleur | facture carreleur | template (trade) | yes | 2026-11-28 |
@@ -510,7 +520,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /it/strumenti/calcolo-ore | calcolo ore | tool | yes | 2026-11-18 |
 | /it/strumenti/calcolo-tariffa-oraria | calcolo tariffa oraria | tool | yes | 2026-11-18 |
 
-### /nb (24)
+### /nb (25)
 
 | URL | Key | Type | Languages | Made |
 |---|---|---|---|---|
@@ -518,6 +528,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /nb/android | invoicor for android: kommer snart | android | yes | 2026-11-18 |
 | /nb/hjelp | hjelp og vanlige spørsmål | support | yes | 2026-11-18 |
 | /nb/kontakt | kontakt invoicor | trust | yes | 2026-11-28 |
+| /nb/krav-til-faktura | krav til faktura | country | local | 2026-11-29 |
 | /nb/lag-faktura | lag faktura | generator | yes | 2026-11-18 |
 | /nb/maler | fakturamal | hub | yes | 2026-11-27 |
 | /nb/maler/faktura-arbeid-og-materialer | faktura arbeid og materialer | template (invoice type) | yes | 2026-11-28 |
@@ -539,13 +550,14 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /nb/verktoy/mva-kalkulator | mva kalkulator | tool | yes | 2026-11-18 |
 | /nb/verktoy/timekalkulator | timekalkulator: regne ut timer til fakturaen | tool | yes | 2026-11-18 |
 
-### /nl (31)
+### /nl (32)
 
 | URL | Key | Type | Languages | Made |
 |---|---|---|---|---|
 | /nl | factuur app voor iphone | home | yes | 2026-11-18 |
 | /nl/android | invoicor voor android: binnenkort | android | yes | 2026-11-18 |
 | /nl/contact | invoicor contact | trust | yes | 2026-11-28 |
+| /nl/factuureisen | factuureisen | country | local | 2026-11-29 |
 | /nl/gratis-factuur-maken | gratis factuur maken | generator | yes | 2026-11-18 |
 | /nl/help | help en veelgestelde vragen | support | yes | 2026-11-18 |
 | /nl/over-ons | over invoicor | trust | yes | 2026-11-28 |
@@ -605,7 +617,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /pt/ferramentas/calcular-preco-hora | calcular preco hora | tool | yes | 2026-11-18 |
 | /pt/sobre-nos | sobre o invoicor | trust | yes | 2026-11-28 |
 
-### /sv (21)
+### /sv (22)
 
 | URL | Key | Type | Languages | Made |
 |---|---|---|---|---|
@@ -626,6 +638,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /sv/mallar/vidarefakturering-utlagg | utlägg och vidarefakturering | template (invoice type) | yes | 2026-11-28 |
 | /sv/om-oss | om invoicor | trust | yes | 2026-11-28 |
 | /sv/skapa-faktura | skapa faktura | generator | yes | 2026-11-18 |
+| /sv/vad-ska-sta-pa-en-faktura | vad ska stå på en faktura | country | local | 2026-11-29 |
 | /sv/verktyg | gratis verktyg: faktura, momsräknare, timpris | tool | yes | 2026-11-18 |
 | /sv/verktyg/momsraknare | momsräknare: räkna ut moms online gratis | tool | yes | 2026-11-18 |
 | /sv/verktyg/rakna-ut-timpris | rakna ut timpris | tool | yes | 2026-11-18 |

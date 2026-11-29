@@ -6,6 +6,7 @@ import { Container } from "@/components/ui/layout";
 import { QrDownload } from "@/components/ui/QrDownload";
 import { getApiCurrencies, getApiLanguages, getApiTemplates } from "@/lib/api";
 import { getTemplates } from "@/lib/content";
+import { getCountries, getLocalPages } from "@/lib/content-countries";
 import { getLocalTemplates } from "@/lib/content-i18n";
 import { examplesBySlug } from "@/lib/generator/examples";
 import { CHROME } from "@/lib/i18n/chrome";
@@ -67,6 +68,15 @@ export async function GeneratorPage({ locale, doc }: { locale: Locale; doc?: Doc
             label: DOC_LABELS[k],
           }))
       : [];
+  // The invoice rules pages of this language (task S3, LO1–LO12), linked under "what an invoice
+  // must show"; the English invoice generator links the country hub instead.
+  const ruleLinks = doc
+    ? []
+    : locale === "en"
+      ? getCountries().length > 0
+        ? [{ href: "/countries", label: "Invoice rules by country" }]
+        : []
+      : getLocalPages(locale).map((p) => ({ href: `/${locale}/${p.slug}`, label: p.h1 }));
   const [templates, apiCurrencies, apiLanguages] = await Promise.all([
     getApiTemplates(),
     getApiCurrencies(),
@@ -125,7 +135,7 @@ export async function GeneratorPage({ locale, doc }: { locale: Locale; doc?: Doc
           />
         </Container>
       </section>
-      <GeneratorGuide t={t.page} docLinks={docLinks} />
+      <GeneratorGuide t={t.page} docLinks={docLinks} ruleLinks={ruleLinks} />
     </>
   );
 }

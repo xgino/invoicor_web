@@ -8,7 +8,7 @@
 > exists today: [PAGES.md](PAGES.md). Data: [pages/](pages/) (`id`, `brief`,
 > `avoid`), groups and tasks: `scripts/pages-items.mjs`. After any change: `npm run pages`.
 
-**450 / 4,000 pages live** (11%) · planned: 652 English and local pages + 5,478 language versions · **6,580 when everything is built** (fewer after the demand gate parks the weak ones)
+**461 / 4,000 pages live** (12%) · planned: 641 English and local pages + 5,478 language versions · **6,580 when everything is built** (fewer after the demand gate parks the weak ones)
 
 ## How to run
 
@@ -41,14 +41,14 @@ Say which: "do D4" (one page and its language versions), "do D4-de" (one languag
 | [Compare pages ("{competitor} alternative")](#compare-pages-competitor-alternative-c) | C1–C97 | 11 | 36 | 57 | none |
 | [Free tools](#free-tools-tl) | TL1–TL113 | 10 | 4 | 89 | 40/730 |
 | [Country pages (English)](#country-pages-english-ct) | CT1–CT39 | 6 | 7 | 32 | 0/10 |
-| [Local pages (in the country's own language)](#local-pages-in-the-countrys-own-language-lo) | LO1–LO74 | 8 | 0 | 71 | none |
+| [Local pages (in the country's own language)](#local-pages-in-the-countrys-own-language-lo) | LO1–LO74 | 8 | 11 | 60 | none |
 | [Generators](#generators-g) | G1–G10 | 3 | 9 | 0 | 10/90 |
 | [Guides](#guides-gu) | GU1–GU10 | 1 | 10 | 0 | 0/90 |
 | [Core pages, hubs, trust and legal](#core-pages-hubs-trust-and-legal-p) | P1–P20 | 5 | 13 | 7 | 58/130 |
 
 ## Best next (by score)
 
-The groups that can be built now (no task in the way), best first: the average `score` of their planned pages (blank counts as 3; how to score: [RULES.md §3](RULES.md#3-planning-new-items)), ties in the suggested order below. 205 of 652 planned pages are scored.
+The groups that can be built now (no task in the way), best first: the average `score` of their planned pages (blank counts as 3; how to score: [RULES.md §3](RULES.md#3-planning-new-items)), ties in the suggested order below. 205 of 641 planned pages are scored.
 
 | # | Group | Pages to build | Score | Scored |
 |---|---|---|---|---|
@@ -61,7 +61,7 @@ The groups that can be built now (no task in the way), best first: the average `
 | 7 | [T61–T80](#t61t80-home-and-property-services) Home and property services | 20 | 3.0 | 0/20 |
 | 8 | [I153–I162](#i153i162-specialist-contractors) Specialist contractors | 4 | 3.0 | 2/4 |
 | 9 | [LO13–LO32](#lo13lo32-local-rivals-in-their-own-language-hl9) Local rivals, in their own language (HL9) | 20 | 3.0 | 0/20 |
-| 10 | [LO1–LO12](#lo1lo12-invoice-rules-per-country-in-its-own-language) Invoice rules per country, in its own language | 12 | 3.0 | 0/12 |
+| 10 | [LO1–LO12](#lo1lo12-invoice-rules-per-country-in-its-own-language) Invoice rules per country, in its own language | 1 | 3.0 | 0/1 |
 | 11 | [LO33–LO40](#lo33lo40-payment-reminders-and-the-fees-the-law-allows) Payment reminders and the fees the law allows | 8 | 3.0 | 0/8 |
 | 12 | [TL55–TL62](#tl55tl62-tax-tools-for-the-self-employed) Tax tools for the self-employed | 8 | 3.0 | 2/8 |
 | 13 | [TL46–TL54](#tl46tl54-vat-and-gst-calculators-per-country-english) VAT and GST calculators per country (English) | 9 | 3.0 | 0/9 |
@@ -1467,19 +1467,19 @@ Rules: [RULES.md § LO · Local pages (in the country's own language)](RULES.md#
 
 ### LO1–LO12: Invoice rules per country, in its own language
 
-- [ ] **LO1–LO12** · 0/12 live · needs task S3 · it, pt, pl stay on hold (e-invoicing)
-  - [ ] **LO1** [/de/rechnung-pflichtangaben](plan/local.md#lo1--derechnung-pflichtangaben) pflichtangaben rechnung
-  - [ ] **LO2** [/nl/factuureisen](plan/local.md#lo2--nlfactuureisen) factuureisen
-  - [ ] **LO3** [/fr/mentions-obligatoires-facture](plan/local.md#lo3--frmentions-obligatoires-facture) mentions obligatoires facture
-  - [ ] **LO4** [/es/requisitos-factura](plan/local.md#lo4--esrequisitos-factura) requisitos de una factura
-  - [ ] **LO5** [/sv/vad-ska-sta-pa-en-faktura](plan/local.md#lo5--svvad-ska-sta-pa-en-faktura) vad ska stå på en faktura
-  - [ ] **LO6** [/da/krav-til-faktura](plan/local.md#lo6--dakrav-til-faktura) krav til faktura
-  - [ ] **LO7** [/nb/krav-til-faktura](plan/local.md#lo7--nbkrav-til-faktura) krav til faktura
-  - [ ] **LO8** [/de/kleinbetragsrechnung](plan/local.md#lo8--dekleinbetragsrechnung) kleinbetragsrechnung
-  - [ ] **LO9** [/de/handwerkerrechnung](plan/local.md#lo9--dehandwerkerrechnung) handwerkerrechnung steuer absetzen
-  - [ ] **LO10** [/es/factura-simplificada](plan/local.md#lo10--esfactura-simplificada) factura simplificada
+- [ ] **LO1–LO12** · 11/12 live · needs task S3 · it, pt, pl stay on hold (e-invoicing)
+  - [x] **LO1** [/de/rechnung-pflichtangaben](https://invoicor.com/de/rechnung-pflichtangaben) pflichtangaben rechnung
+  - [x] **LO2** [/nl/factuureisen](https://invoicor.com/nl/factuureisen) factuureisen
+  - [x] **LO3** [/fr/mentions-obligatoires-facture](https://invoicor.com/fr/mentions-obligatoires-facture) mentions obligatoires facture
+  - [x] **LO4** [/es/requisitos-factura](https://invoicor.com/es/requisitos-factura) requisitos de una factura
+  - [x] **LO5** [/sv/vad-ska-sta-pa-en-faktura](https://invoicor.com/sv/vad-ska-sta-pa-en-faktura) vad ska stå på en faktura
+  - [x] **LO6** [/da/krav-til-faktura](https://invoicor.com/da/krav-til-faktura) krav til faktura
+  - [x] **LO8** [/de/kleinbetragsrechnung](https://invoicor.com/de/kleinbetragsrechnung) kleinbetragsrechnung
+  - [x] **LO9** [/de/handwerkerrechnung](https://invoicor.com/de/handwerkerrechnung) handwerkerrechnung steuer absetzen
+  - [x] **LO10** [/es/factura-simplificada](https://invoicor.com/es/factura-simplificada) factura simplificada
+  - [x] **LO12** [/da/haandvaerkerfradrag-faktura](https://invoicor.com/da/haandvaerkerfradrag-faktura) håndværkerfradrag faktura
+  - [x] **LO7** [/nb/krav-til-faktura](https://invoicor.com/nb/krav-til-faktura) krav til faktura
   - [ ] **LO11** [/sv/rot-och-rut-avdrag-faktura](plan/local.md#lo11--svrot-och-rut-avdrag-faktura) rot avdrag faktura
-  - [ ] **LO12** [/da/haandvaerkerfradrag-faktura](plan/local.md#lo12--dahaandvaerkerfradrag-faktura) håndværkerfradrag faktura
 
 ### LO13–LO32: Local rivals, in their own language (HL9)
 

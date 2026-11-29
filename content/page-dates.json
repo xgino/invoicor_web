@@ -179,6 +179,10 @@
     "updated": "2026-11-18",
     "hash": "fc0f2ed51d886e35"
   },
+  "/da/haandvaerkerfradrag-faktura": {
+    "updated": "2026-11-29",
+    "hash": "b76e44015dbd36c9"
+  },
   "/da/hjaelp": {
     "updated": "2026-11-18",
     "hash": "7812039cd9af67ea"
@@ -186,6 +190,10 @@
   "/da/kontakt": {
     "updated": "2026-11-28",
     "hash": "ed512db37f2a758c"
+  },
+  "/da/krav-til-faktura": {
+    "updated": "2026-11-29",
+    "hash": "587e6d51b06e21a3"
   },
   "/da/lav-faktura": {
     "updated": "2026-11-28",
@@ -347,9 +355,17 @@
     "updated": "2026-11-28",
     "hash": "1e88dadd4e6deb03"
   },
+  "/de/handwerkerrechnung": {
+    "updated": "2026-11-29",
+    "hash": "312ddc3d79f5dad6"
+  },
   "/de/hilfe": {
     "updated": "2026-11-18",
     "hash": "27fe3582f77669b6"
+  },
+  "/de/kleinbetragsrechnung": {
+    "updated": "2026-11-29",
+    "hash": "e881084e635b62e0"
   },
   "/de/kontakt": {
     "updated": "2026-11-28",
@@ -358,6 +374,10 @@
   "/de/rechnung-erstellen": {
     "updated": "2026-11-28",
     "hash": "016f49f2c942b33e"
+  },
+  "/de/rechnung-pflichtangaben": {
+    "updated": "2026-11-29",
+    "hash": "83b38d03e21809f9"
   },
   "/de/tools": {
     "updated": "2026-11-18",
@@ -491,6 +511,10 @@
     "updated": "2026-11-28",
     "hash": "36ae51c9e401f469"
   },
+  "/es/factura-simplificada": {
+    "updated": "2026-11-29",
+    "hash": "6b51b09d5b070917"
+  },
   "/es/herramientas": {
     "updated": "2026-11-18",
     "hash": "75a2498636dc32a4"
@@ -583,6 +607,10 @@
     "updated": "2026-11-28",
     "hash": "40bbf49257e81922"
   },
+  "/es/requisitos-factura": {
+    "updated": "2026-11-29",
+    "hash": "5620d2d4557c3499"
+  },
   "/es/sobre-nosotros": {
     "updated": "2026-11-28",
     "hash": "b7903d09b30b201d"
@@ -610,6 +638,10 @@
   "/fr/creer-une-facture": {
     "updated": "2026-11-28",
     "hash": "a6308c14323abe93"
+  },
+  "/fr/mentions-obligatoires-facture": {
+    "updated": "2026-11-29",
+    "hash": "b8c8a0611ed1c683"
   },
   "/fr/modeles": {
     "updated": "2026-11-28",
@@ -1075,6 +1107,10 @@
     "updated": "2026-11-28",
     "hash": "2ef04dfe0c867214"
   },
+  "/nb/krav-til-faktura": {
+    "updated": "2026-11-29",
+    "hash": "4d9ead2a35898ada"
+  },
   "/nb/lag-faktura": {
     "updated": "2026-11-28",
     "hash": "34f041cc13c75e2b"
@@ -1166,6 +1202,10 @@
   "/nl/contact": {
     "updated": "2026-11-28",
     "hash": "d624c8ef9e757fee"
+  },
+  "/nl/factuureisen": {
+    "updated": "2026-11-29",
+    "hash": "75995f1ba37919db"
   },
   "/nl/gratis-factuur-maken": {
     "updated": "2026-11-28",
@@ -1434,6 +1474,10 @@
   "/sv/skapa-faktura": {
     "updated": "2026-11-28",
     "hash": "f61e7c4368849d92"
+  },
+  "/sv/vad-ska-sta-pa-en-faktura": {
+    "updated": "2026-11-29",
+    "hash": "86f490f8d43a1e11"
   },
   "/sv/verktyg": {
     "updated": "2026-11-18",

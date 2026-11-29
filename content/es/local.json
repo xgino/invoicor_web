@@ -1,1 +1,468 @@
-[]
+[
+  {
+    "slug": "requisitos-factura",
+    "kind": "country",
+    "country": "España",
+    "title": "Requisitos de una factura en España (2026) | Invoicor",
+    "meta_description": "Qué datos debe llevar una factura completa en España: numeración, NIF, IVA, retención de IRPF, y qué cambia con Verifactu y la factura electrónica.",
+    "h1": "Requisitos de una factura en España",
+    "subtitle": "Los datos obligatorios de una factura completa, cómo numerarla, el IVA y la retención de IRPF, y qué cambia con Verifactu y la factura electrónica entre empresas.",
+    "answer": "Una factura completa debe llevar número y serie correlativos, fecha de expedición, nombre o razón social, NIF y domicilio de quien la emite y del cliente, la descripción de la operación con la base imponible, el tipo de IVA y la cuota de IVA por separado. Hoy una factura en PDF que cumpla esos datos es válida. Con las normas actuales, a partir del 6 de octubre de 2028 las empresas y autónomos que facturen con un programa deberán usar un sistema adaptado a Verifactu y, entre empresas, emitir factura electrónica estructurada: un PDF hecho con una herramienta no adaptada ya no bastará.",
+    "preset": {
+      "currency": "EUR",
+      "tax_rate": 21,
+      "label": "Tipo general de IVA: 21 %"
+    },
+    "checklist": [
+      {
+        "title": "Número y, en su caso, serie",
+        "text": "La numeración dentro de cada serie debe ser correlativa, sin saltos."
+      },
+      {
+        "title": "Fecha de expedición",
+        "text": "Y la fecha de la operación o del cobro anticipado, si es distinta."
+      },
+      {
+        "title": "Nombre y apellidos o razón social de ambas partes",
+        "text": "Tuyos y de tu cliente."
+      },
+      {
+        "title": "Tu NIF",
+        "text": "Y el NIF del cliente: en una operación en España de un empresario establecido aquí, también es obligatorio."
+      },
+      {
+        "title": "Domicilio de ambas partes",
+        "text": "El del cliente no hace falta si es un particular que no actúa como empresario."
+      },
+      {
+        "title": "Descripción de la operación",
+        "text": "Con lo necesario para calcular la base imponible: precio unitario sin IVA y cualquier descuento no incluido en él."
+      },
+      {
+        "title": "Tipo de IVA aplicado",
+        "text": "21 %, 10 % o 4 %, según la operación."
+      },
+      {
+        "title": "Cuota de IVA, por separado",
+        "text": "El importe del impuesto debe aparecer diferenciado y expresado en euros."
+      },
+      {
+        "title": "Menciones especiales, si proceden",
+        "text": "Por ejemplo la referencia a la exención, \"inversión del sujeto pasivo\" o \"régimen especial del criterio de caja\"."
+      }
+    ],
+    "sections": [
+      {
+        "id": "datos-obligatorios",
+        "heading": "Qué exige el Reglamento de facturación",
+        "paragraphs": [
+          "El contenido de una factura completa (también llamada ordinaria) está en el artículo 6 del Reglamento por el que se regulan las obligaciones de facturación, aprobado por el Real Decreto 1619/2012. Los datos de la lista de arriba son el mínimo: si falta alguno o es incorrecto, debes emitir una factura rectificativa. La factura no necesita firma.",
+          "El NIF del cliente es obligatorio, entre otros casos, en las operaciones realizadas en España cuando quien factura está establecido en España. Eso cubre casi todas las facturas de un autónomo o una empresa española a clientes españoles: en la práctica, ponlo siempre."
+        ]
+      },
+      {
+        "id": "numeracion-y-series",
+        "heading": "Numeración y series",
+        "paragraphs": [
+          "La numeración dentro de cada serie es correlativa, sin huecos ni números repetidos. Puedes usar varias series si hay motivos, por ejemplo varios establecimientos o tipos de operación (2026-001, R-2026-001). Las facturas rectificativas van siempre en una serie propia."
+        ]
+      },
+      {
+        "id": "iva-y-retencion",
+        "heading": "IVA y retención de IRPF",
+        "paragraphs": [
+          "El tipo general de IVA es el 21 %; los tipos reducidos son el 10 % y el 4 % y solo se aplican en los casos que fija la ley. La base imponible, el tipo y la cuota deben aparecer en la factura. Si una factura mezcla operaciones a tipos distintos, la base de cada tipo va por separado.",
+          "Si eres profesional (por ejemplo diseñador, abogado o consultor) y facturas a una empresa o a otro autónomo por su actividad, tu cliente debe retenerte un porcentaje a cuenta del IRPF. El tipo general es el 15 %. Si inicias actividad profesional, es el 7 % en el año de inicio y los dos siguientes, siempre que no hayas ejercido ninguna actividad profesional el año anterior y se lo comuniques por escrito al cliente. Si facturas a un particular, no hay retención.",
+          "La retención no figura entre los datos obligatorios del artículo 6 del Reglamento de facturación, pero se suele indicar en la factura para que el cliente sepa cuánto retener y cuánto pagar: base, más IVA, menos retención, igual a líquido a percibir."
+        ],
+        "table": [
+          ["Concepto", "Tipo", "Cuándo"],
+          ["IVA general", "21 %", "La mayoría de bienes y servicios"],
+          ["IVA reducido", "10 %", "Solo en los casos que fija la ley"],
+          ["IVA superreducido", "4 %", "Solo en los casos que fija la ley"],
+          ["Retención IRPF profesional", "15 %", "Profesional que factura a empresa o autónomo"],
+          [
+            "Retención IRPF inicio de actividad",
+            "7 %",
+            "Año de inicio y los dos siguientes, comunicándolo al cliente"
+          ]
+        ]
+      },
+      {
+        "id": "invoicor-y-retencion",
+        "heading": "La retención de IRPF en Invoicor",
+        "paragraphs": [
+          "Invoicor aplica un solo tipo de impuesto por factura, así que no puede calcular la retención como una segunda línea de impuesto. Una línea en negativo tampoco es una solución correcta: en la app los precios no pueden ser negativos, y en el generador web gratuito una línea negativa sí se admite, pero reduce la base sobre la que se calcula el IVA, y el IVA debe calcularse sobre la base completa.",
+          "Si facturas a particulares o a empresas que no te retienen, Invoicor cubre todos los datos del artículo 6. Si emites muchas facturas con retención, puedes indicarla en el campo de notas (por ejemplo \"Retención IRPF 15 %: -180,00 €. Líquido a percibir: 1.272,00 €\"), pero el total del PDF no la descontará. En ese caso, valora una herramienta que calcule la retención."
+        ]
+      },
+      {
+        "id": "plazos-moneda-idioma",
+        "heading": "Cuándo emitirla, moneda e idioma",
+        "paragraphs": [
+          "La factura se emite en el momento de la operación. Si el cliente es empresario o profesional, tienes de plazo hasta el día 16 del mes siguiente a aquel en que se devengó el IVA.",
+          "Puedes facturar en cualquier moneda, pero la cuota de IVA debe expresarse en euros. Y puedes facturar en cualquier idioma, aunque Hacienda puede pedirte una traducción al castellano u otra lengua oficial para operaciones en España. Si envías la factura en PDF por correo, es una factura electrónica a efectos del reglamento y, mientras no sea obligatoria, necesita que el cliente acepte recibirla así."
+        ]
+      },
+      {
+        "id": "factura-simplificada",
+        "heading": "Cuándo basta una factura simplificada",
+        "paragraphs": [
+          "Hasta 400 € con IVA incluido, o hasta 3.000 € en sectores como el comercio minorista o la hostelería, basta una factura simplificada (el antiguo tique), sin datos del cliente salvo que sea empresa y te los pida. Lo explicamos en nuestra guía de la factura simplificada. Una factura completa siempre es válida."
+        ]
+      },
+      {
+        "id": "verifactu-y-factura-electronica",
+        "heading": "Verifactu y factura electrónica: qué cambia y cuándo",
+        "paragraphs": [
+          "El Reglamento de sistemas informáticos de facturación (Real Decreto 1007/2023), conocido por su modalidad VERI*FACTU, exige que los programas con los que empresas y autónomos emiten facturas generen registros encadenados e inalterables y un código QR en cada factura. Las fechas se han aplazado varias veces. Tras el Real Decreto-ley 43/2026, la Agencia Tributaria indica que los sistemas deben estar adaptados antes del 6 de octubre de 2028; hasta entonces es un periodo de pruebas.",
+          "Afecta a sociedades y autónomos de territorio común que facturan con un programa. Quedan fuera quienes facturan solo a mano, quienes están en el SII y quienes tienen su domicilio fiscal en el País Vasco o Navarra (con sistemas propios como TicketBAI). Desde esa fecha, tener un programa no adaptado capaz de emitir facturas puede sancionarse con 50.000 € por ejercicio.",
+          "Además, la Ley 18/2022 (Ley Crea y Crece) hace obligatoria la factura electrónica entre empresarios y profesionales. Su reglamento, el Real Decreto 238/2026, ya está aprobado y los plazos cuentan desde el 6 de octubre de 2026. No afecta a las facturas a particulares.",
+          "Invoicor no es un sistema adaptado a Verifactu ni emite factura electrónica estructurada: genera facturas en PDF. Hasta entonces, un PDF de Invoicor con todos los datos obligatorios es una factura válida. Con las normas actuales, a partir del 6 de octubre de 2028 una empresa o un autónomo de territorio común que factura con un programa necesita un sistema adaptado, y en las facturas a otras empresas, factura electrónica estructurada (desde el 6 de octubre de 2027 si su volumen de operaciones supera los 8 millones de €). Desde esas fechas, un PDF hecho con una herramienta no adaptada ya no basta. Las fechas pueden volver a cambiar: compruébalas en la web de la Agencia Tributaria o con tu gestor."
+        ],
+        "table": [
+          ["Obligación", "Quién", "Desde (normas actuales)"],
+          [
+            "Factura electrónica entre empresas",
+            "Volumen de operaciones de más de 8 millones de €",
+            "6 de octubre de 2027"
+          ],
+          [
+            "Factura electrónica entre empresas",
+            "Resto de empresarios y profesionales",
+            "6 de octubre de 2028"
+          ],
+          [
+            "Sistema de facturación adaptado (Verifactu)",
+            "Sociedades y autónomos que facturan con programa",
+            "Antes del 6 de octubre de 2028"
+          ]
+        ]
+      }
+    ],
+    "sample": {
+      "title": "Factura de un profesional con retención",
+      "intro": "Una diseñadora autónoma factura a una empresa. Invoicor genera todo excepto la línea de retención, que iría en notas.",
+      "body": "FACTURA\nNúmero: 2026-014\nFecha de expedición: 27/11/2026\n\nEmisora: Laura Martín Gómez, NIF 12345678Z\nCalle Mayor 10, 28013 Madrid\n\nCliente: Estudio Norte S.L., NIF B12345678\nAvenida de la Constitución 5, 41001 Sevilla\n\nDiseño de identidad corporativa: 1 x 900,00 € = 900,00 €\nAdaptación para redes sociales: 4 h x 75,00 € = 300,00 €\n\nBase imponible: 1.200,00 €\nIVA 21 %: 252,00 €\nTotal factura: 1.452,00 €\nRetención IRPF 15 %: -180,00 €\nLíquido a percibir: 1.272,00 €"
+    },
+    "sources": [
+      {
+        "title": "Real Decreto 1619/2012, Reglamento por el que se regulan las obligaciones de facturación (BOE, texto consolidado)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-14696",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Agencia Tributaria: contenido general de las facturas ordinarias (Manual de IVA 2025)",
+        "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/manual-iva-2025/capitulo-10-obligac-formales-suj-registro/obligaciones-materia-facturacion/contenido-general-facturas-ordinarias.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Agencia Tributaria: tipos impositivos de IVA",
+        "url": "https://sede.agenciatributaria.gob.es/Sede/iva/calculo-iva-repercutido-clientes/tipos-impositivos-iva.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Agencia Tributaria: retenciones en actividades económicas",
+        "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/folleto-actividades-economicas/7-otras-obligaciones-fiscales-retenciones.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Real Decreto 439/2007, Reglamento del IRPF, artículo 95 (BOE)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Agencia Tributaria: nota informativa sobre la ampliación del plazo de adaptación de los sistemas informáticos de facturación",
+        "url": "https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu/nota-informativa-ampliacion-plazo-adaptacion-facturacion.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Agencia Tributaria: Verifactu, preguntas frecuentes sobre ámbitos de aplicación",
+        "url": "https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu/preguntas-frecuentes/cuestiones-generales-ambitos-aplicacion.html?faqId=1087ce7ebcc06910VgnVCM100000dc381e0aRCRD",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Real Decreto-ley 43/2026, de 24 de noviembre (BOE)",
+        "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24701",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Real Decreto 1007/2023, Reglamento de sistemas informáticos de facturación (BOE)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-24840",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Real Decreto 238/2026, factura electrónica obligatoria entre empresarios y profesionales (BOE)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-7295",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Agencia Tributaria: factura electrónica, calendario de implantación",
+        "url": "https://sede.agenciatributaria.gob.es/Sede/iva/factura-electronica/calendario-implantacion.html",
+        "checked": "2026-11-29"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Es obligatorio poner el NIF del cliente en la factura?",
+        "answer": "En una factura completa, sí en la práctica: el reglamento lo exige, entre otros casos, en las operaciones realizadas en España cuando quien factura está establecido en España. En una factura simplificada solo hace falta si el cliente es empresa o profesional y te lo pide."
+      },
+      {
+        "question": "¿Qué retención de IRPF pongo en mis facturas?",
+        "answer": "Si eres profesional y facturas a una empresa o a otro autónomo, el 15 % con carácter general, o el 7 % en el año de inicio de actividad y los dos siguientes si no ejerciste actividad profesional el año anterior y se lo comunicas al cliente. A particulares no se aplica retención. Ante la duda, consulta con tu gestor."
+      },
+      {
+        "question": "¿Puedo seguir enviando facturas en PDF?",
+        "answer": "Sí, hoy un PDF con todos los datos obligatorios es válido si tu cliente acepta recibir facturas electrónicas. Con las normas actuales, a partir del 6 de octubre de 2028 (6 de octubre de 2027 para quien supere los 8 millones de volumen de operaciones) las facturas entre empresas deberán ser electrónicas estructuradas, y quien facture con un programa deberá usar uno adaptado a Verifactu."
+      },
+      {
+        "question": "¿Invoicor cumple con Verifactu?",
+        "answer": "No. Invoicor genera facturas en PDF, no es un sistema adaptado al Reglamento de sistemas informáticos de facturación ni envía registros a la Agencia Tributaria. Puedes usarlo mientras ese reglamento no te sea exigible; a partir de entonces necesitarás un sistema adaptado si facturas desde territorio común."
+      },
+      {
+        "question": "¿Puedo facturar en otra moneda o en otro idioma?",
+        "answer": "Sí. La factura puede estar en cualquier moneda, pero la cuota de IVA debe expresarse en euros. Puede estar en cualquier idioma, aunque Hacienda puede pedir una traducción al castellano u otra lengua oficial."
+      }
+    ],
+    "links": [
+      {
+        "title": "Crear una factura gratis",
+        "href": "/es/crear-factura"
+      },
+      {
+        "title": "Factura simplificada: cuándo se puede usar y qué debe incluir",
+        "href": "/es/factura-simplificada"
+      },
+      {
+        "title": "Calculadora de IVA",
+        "href": "/es/herramientas/calculadora-iva"
+      },
+      {
+        "title": "Plantilla de factura sin IVA",
+        "href": "/es/plantillas/factura-sin-iva"
+      },
+      {
+        "title": "Plantilla de factura de venta",
+        "href": "/es/plantillas/factura-de-venta"
+      },
+      {
+        "title": "Plantilla de factura de anticipo",
+        "href": "/es/plantillas/factura-de-anticipo"
+      }
+    ],
+    "labels": {
+      "eyebrow": "Normas de facturación",
+      "short": "En resumen",
+      "checklist": "Qué debe incluir la factura",
+      "sample": "Factura de ejemplo",
+      "faq": "Preguntas frecuentes",
+      "sources": "Fuentes",
+      "checked": "comprobado el",
+      "links": "Relacionado",
+      "cta": "Crear factura",
+      "hub": "Normas de facturación"
+    }
+  },
+  {
+    "slug": "factura-simplificada",
+    "kind": "topic",
+    "country": "España",
+    "title": "Factura simplificada: requisitos y límites | Invoicor",
+    "meta_description": "Cuándo puedes emitir una factura simplificada en España (400 € o 3.000 € según el sector), qué datos debe llevar y cuándo el cliente puede pedir sus datos.",
+    "h1": "Factura simplificada: cuándo se puede usar y qué debe incluir",
+    "subtitle": "El límite general de 400 €, los sectores con límite de 3.000 €, los datos mínimos, qué pasa si el cliente es una empresa y qué cambia con Verifactu.",
+    "answer": "Puedes emitir una factura simplificada (el antiguo tique) cuando el importe no supera los 400 € con IVA incluido, o los 3.000 € en sectores como el comercio minorista, la hostelería o el transporte de viajeros. Debe llevar número, fecha, tu nombre y NIF, qué vendes, el tipo de IVA y el total. Si el cliente es empresa o profesional y lo pide, debes añadir su NIF, su domicilio y la cuota de IVA por separado.",
+    "preset": {
+      "currency": "EUR",
+      "tax_rate": 21,
+      "label": "Tipo general de IVA: 21 %"
+    },
+    "checklist": [
+      {
+        "title": "Número y, en su caso, serie",
+        "text": "Correlativo dentro de cada serie."
+      },
+      {
+        "title": "Fecha de expedición",
+        "text": "Y la fecha de la operación, si es distinta."
+      },
+      {
+        "title": "Tu NIF y tu nombre o razón social",
+        "text": "Los datos del cliente no son obligatorios, salvo que te los pida."
+      },
+      {
+        "title": "Qué vendes o qué servicio prestas",
+        "text": "Una identificación de los bienes o servicios."
+      },
+      {
+        "title": "El tipo de IVA",
+        "text": "Puedes añadir \"IVA incluido\". Si hay varios tipos, la base de cada uno va por separado."
+      },
+      {
+        "title": "El importe total",
+        "text": "La contraprestación total de la operación."
+      },
+      {
+        "title": "Si es rectificativa, la referencia a la factura original",
+        "text": "Indicando de forma clara qué se corrige."
+      }
+    ],
+    "sections": [
+      {
+        "id": "cuando-se-puede",
+        "heading": "Cuándo puedes emitir una factura simplificada",
+        "paragraphs": [
+          "El artículo 4 del Reglamento de facturación (Real Decreto 1619/2012) permite sustituir la factura completa por una simplificada en dos casos generales: cuando el importe no supera los 400 € con IVA incluido, y cuando se trata de una factura rectificativa.",
+          "El límite sube a 3.000 € con IVA incluido para una lista cerrada de operaciones. Además, la Agencia Tributaria puede autorizar la factura simplificada en otros sectores cuando cumplir con la factura completa sea especialmente difícil. En las ventas al por menor no cuentan los bienes que, por sus características, se destinan principalmente a empresas o profesionales.",
+          "Es una opción, no una obligación: una factura completa siempre es válida, también donde bastaría una simplificada."
+        ],
+        "table": [
+          ["Límite (IVA incluido)", "Operaciones"],
+          ["400 €", "Cualquier operación, salvo las excluidas"],
+          ["Sin límite de importe", "Facturas rectificativas"],
+          [
+            "3.000 €",
+            "Ventas al por menor (también de fabricantes o productores), ventas o servicios ambulantes, ventas o servicios a domicilio del consumidor, transporte de viajeros y sus equipajes"
+          ],
+          [
+            "3.000 €",
+            "Hostelería y restauración (también bebidas o comidas para consumir en el local), salas de baile y discotecas, teléfonos públicos o tarjetas que no identifican al titular"
+          ],
+          [
+            "3.000 €",
+            "Peluquerías e institutos de belleza, instalaciones deportivas, revelado fotográfico y estudios de fotografía, aparcamientos, alquiler de películas, tintorerías y lavanderías, autopistas de peaje"
+          ]
+        ]
+      },
+      {
+        "id": "cuando-no",
+        "heading": "Cuándo no se puede usar",
+        "paragraphs": [
+          "Aunque el importe sea pequeño, el reglamento excluye la factura simplificada en algunas operaciones: las entregas de bienes enviadas a otro Estado de la Unión Europea exentas de IVA, ciertas ventas a distancia a consumidores de otros países de la UE (salvo que se acojan al régimen especial correspondiente) y algunos supuestos técnicos en los que la factura la emite el propio cliente porque el proveedor no está establecido en España. En esos casos, factura completa."
+        ]
+      },
+      {
+        "id": "cliente-empresa",
+        "heading": "Si el cliente es una empresa o necesita sus datos",
+        "paragraphs": [
+          "Cuando el cliente es empresario o profesional y lo pide, debes añadir a la factura simplificada su NIF (español o de otro país de la UE) y su domicilio, y mostrar la cuota de IVA por separado. Así puede deducirse el IVA. Lo mismo ocurre si el cliente es un particular que necesita esos datos para ejercer algún derecho de naturaleza tributaria.",
+          "A esta factura simplificada con los datos del cliente la normativa de factura electrónica la llama factura simplificada cualificada. La diferencia importa: el Real Decreto 238/2026 excluye las facturas simplificadas de la factura electrónica obligatoria entre empresas, pero no las cualificadas. Cuando esa obligación te sea exigible (6 de octubre de 2028 para la mayoría de autónomos y pymes, 6 de octubre de 2027 si superas los 8 millones de volumen de operaciones), esas facturas también tendrán que ser electrónicas estructuradas."
+        ]
+      },
+      {
+        "id": "verifactu",
+        "heading": "Factura simplificada y Verifactu",
+        "paragraphs": [
+          "El Reglamento de sistemas informáticos de facturación (Real Decreto 1007/2023, modalidad VERI*FACTU) se aplica también a las facturas simplificadas: si las emites con un programa, una caja registradora informatizada o un TPV, ese sistema deberá estar adaptado. Tras el Real Decreto-ley 43/2026, la Agencia Tributaria indica que los sistemas deben estar adaptados antes del 6 de octubre de 2028; hasta esa fecha es un periodo de pruebas.",
+          "Afecta a sociedades y autónomos de territorio común. No afecta a quien factura solo a mano, a quien está en el SII ni a quien tiene su domicilio fiscal en el País Vasco o Navarra, que tienen sus propios sistemas. Las fechas se han aplazado varias veces, así que compruébalas en la Agencia Tributaria o con tu gestor."
+        ]
+      },
+      {
+        "id": "invoicor",
+        "heading": "Qué puedes hacer con Invoicor",
+        "paragraphs": [
+          "Invoicor genera facturas en PDF con el encabezado \"Factura\" y muestra siempre la base, el tipo y la cuota de IVA por separado. Si añades los datos del cliente, el resultado es una factura completa, que vale en cualquier caso. No es un TPV ni una caja registradora, así que para vender en mostrador con muchos tiques al día no es la herramienta adecuada.",
+          "Invoicor no es un sistema adaptado a Verifactu. Hasta el 6 de octubre de 2028 un PDF de Invoicor con los datos obligatorios es una factura válida. A partir de esa fecha, una empresa o un autónomo de territorio común no podrá seguir facturando con una herramienta no adaptada: un PDF así ya no basta."
+        ]
+      }
+    ],
+    "sample": {
+      "title": "Factura simplificada de una tienda",
+      "intro": "Una venta al por menor de 36,30 € con IVA incluido al 21 %. El desglose de base y cuota es opcional, salvo que el cliente sea empresa y lo pida.",
+      "body": "Informática Ruiz S.L., NIF B87654321\nFactura simplificada n.º T-2026-0412\nFecha: 27/11/2026\n\nCable USB-C: 1 x 12,10 € = 12,10 €\nRatón inalámbrico: 1 x 24,20 € = 24,20 €\n\nTotal (IVA incluido): 36,30 €\nTipo de IVA: 21 %\nBase imponible: 30,00 €\nCuota de IVA: 6,30 €"
+    },
+    "sources": [
+      {
+        "title": "Real Decreto 1619/2012, Reglamento por el que se regulan las obligaciones de facturación, artículos 4 y 7 (BOE, texto consolidado)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-14696",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Agencia Tributaria: facturas simplificadas (Manual de IVA 2025)",
+        "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/manual-iva-2025/capitulo-10-obligac-formales-suj-registro/obligaciones-materia-facturacion/facturas-simplificadas.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Real Decreto 238/2026, factura electrónica obligatoria entre empresarios y profesionales (BOE)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-7295",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Agencia Tributaria: factura electrónica, calendario de implantación",
+        "url": "https://sede.agenciatributaria.gob.es/Sede/iva/factura-electronica/calendario-implantacion.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Agencia Tributaria: nota informativa sobre la ampliación del plazo de adaptación de los sistemas informáticos de facturación",
+        "url": "https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu/nota-informativa-ampliacion-plazo-adaptacion-facturacion.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Agencia Tributaria: Verifactu, preguntas frecuentes sobre ámbitos de aplicación",
+        "url": "https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu/preguntas-frecuentes/cuestiones-generales-ambitos-aplicacion.html?faqId=1087ce7ebcc06910VgnVCM100000dc381e0aRCRD",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Agencia Tributaria: tipos impositivos de IVA",
+        "url": "https://sede.agenciatributaria.gob.es/Sede/iva/calculo-iva-repercutido-clientes/tipos-impositivos-iva.html",
+        "checked": "2026-11-29"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Cuál es el importe máximo de una factura simplificada?",
+        "answer": "400 € con IVA incluido con carácter general, y 3.000 € con IVA incluido en las operaciones de la lista del artículo 4.2 del Reglamento de facturación, como las ventas al por menor, la hostelería, el transporte de viajeros o las peluquerías. Las rectificativas pueden ser simplificadas sin límite de importe."
+      },
+      {
+        "question": "¿Una factura simplificada es lo mismo que un tique?",
+        "answer": "Sí, en la práctica la factura simplificada sustituyó a los antiguos tiques. Es una factura con todos sus efectos, pero con menos datos obligatorios."
+      },
+      {
+        "question": "¿Me puedo deducir el IVA de una factura simplificada?",
+        "answer": "Si eres empresa o profesional, pide al vendedor que incluya tu NIF y tu domicilio y la cuota de IVA por separado: está obligado a hacerlo si se lo pides. Consulta con tu gestor si la factura sirve para tu caso concreto."
+      },
+      {
+        "question": "¿Tengo que poner los datos del cliente?",
+        "answer": "No, salvo que el cliente sea empresario o profesional y te los pida, o sea un particular que los necesite para ejercer un derecho tributario. En ese caso añades su NIF y domicilio y la cuota de IVA por separado."
+      },
+      {
+        "question": "¿Las facturas simplificadas tendrán que ser electrónicas?",
+        "answer": "La obligación de factura electrónica entre empresas excluye las facturas simplificadas, pero no las cualificadas (las que llevan los datos del cliente empresa). Aparte, si las emites con un programa o un TPV, ese sistema deberá estar adaptado a Verifactu antes del 6 de octubre de 2028, según las normas actuales."
+      }
+    ],
+    "links": [
+      {
+        "title": "Crear una factura gratis",
+        "href": "/es/crear-factura"
+      },
+      {
+        "title": "Requisitos de una factura en España",
+        "href": "/es/requisitos-factura"
+      },
+      {
+        "title": "Calculadora de IVA",
+        "href": "/es/herramientas/calculadora-iva"
+      },
+      {
+        "title": "Plantilla de factura de venta",
+        "href": "/es/plantillas/factura-de-venta"
+      },
+      {
+        "title": "Plantilla de factura sin IVA",
+        "href": "/es/plantillas/factura-sin-iva"
+      }
+    ],
+    "labels": {
+      "eyebrow": "Normas de facturación",
+      "short": "En resumen",
+      "checklist": "Qué debe incluir",
+      "sample": "Ejemplo de factura simplificada",
+      "faq": "Preguntas frecuentes",
+      "sources": "Fuentes",
+      "checked": "comprobado el",
+      "links": "Relacionado",
+      "cta": "Crear factura",
+      "hub": "Normas de facturación"
+    }
+  }
+]
