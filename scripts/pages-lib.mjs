@@ -397,6 +397,88 @@ export function languageGapsByPage(rows) {
     });
 }
 
+/**
+ * The language worklist (seo/LANGUAGE-WORKLIST.csv, generated): every missing or planned version of
+ * a live page, one row each, in the order to work through them. Page by page, so a page is
+ * finished in every language before the next one starts (no page in 5 of 10 languages and its
+ * neighbour in 3). A version leaves the list when it goes live or is parked with its reason.
+ * `suggested` is a first call per row: "write" (demand likely, nothing blocks it) or "park?" with
+ * the rule that would block an honest page; the decision is made when the row is worked.
+ */
+const WORK_ORDER = ["G", "TL", "CT", "D", "GU", "I", "T", "P"];
+const BLOCKED = {
+  it: "SdI: every Italian invoice is an e-invoice through the SdI",
+  pt: "certified invoicing software (ATCUD, QR code) required in Portugal",
+  pl: "KSeF: Polish B2B invoices go through the KSeF",
+};
+/** Pages whose subject is the invoice itself, so a blocked country can't get an honest version. */
+const INVOICE_SUBJECT = (page) =>
+  ["GU", "CT", "D", "I", "T"].includes(parseId(page.id)?.prefix) ||
+  page.url === "/free-credit-note-generator";
+const LEGAL = new Set(["/terms", "/privacy"]);
+
+function suggestFor(page, lang) {
+  if (BLOCKED[lang] && INVOICE_SUBJECT(page)) return `park? ${BLOCKED[lang]}`;
+  if (LEGAL.has(page.url))
+    return "decide: a legal text needs a translation you trust, or stays English";
+  return "write";
+}
+
+function renderLanguageWorklist(rows) {
+  const versions = new Map();
+  for (const r of rows)
+    if (r.translation_of && r.status !== "removed")
+      versions.set(`${r.translation_of}|${r.lang}`, r);
+  const rank = (p) => {
+    const i = WORK_ORDER.indexOf(parseId(p.id)?.prefix ?? "");
+    return i < 0 ? WORK_ORDER.length : i;
+  };
+  const pages = languageGapsByPage(rows)
+    .filter((x) => x.gaps.length)
+    .sort(
+      (a, b) =>
+        rank(a.page) - rank(b.page) || (parseId(a.page.id)?.n ?? 0) - (parseId(b.page.id)?.n ?? 0),
+    );
+  const head = [
+    "order",
+    "version_id",
+    "page_id",
+    "english_url",
+    "lang",
+    "state",
+    "suggested",
+    "local_url",
+    "local_keyword",
+    "page_languages_done",
+  ];
+  const esc = (v) => (/[",\n]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : String(v));
+  const out = [head.join(",")];
+  let n = 0;
+  for (const { page, state, gaps } of pages) {
+    const done = LANGUAGE_ORDER.filter((l) => state[l] === "live" || state[l] === "parked").length;
+    for (const l of gaps) {
+      const v = versions.get(`${page.url}|${l}`);
+      out.push(
+        [
+          ++n,
+          `${page.id}-${l}`,
+          page.id,
+          page.url,
+          l,
+          state[l],
+          suggestFor(page, l),
+          v?.url ?? "",
+          v?.primary_keyword ?? "",
+          `${done}/${LANGUAGE_ORDER.length}`,
+        ]
+          .map(esc)
+          .join(","),
+      );
+    }
+  }
+  return `${out.join("\n")}\n`;
+}
+
 const MARK = { live: "✓", parked: "–", planned: "◦", missing: "·" };
 
 function renderLanguagesMd(rows) {
@@ -503,7 +585,11 @@ export function rulesSection(text, c) {
 /** All plan files: seo/PLAN.md (the items), seo/plan/{category}.md (the briefs) and
  * seo/plan/languages/{lang}.md (every language item with its pages). */
 export function renderPlanFiles(rows) {
-  const files = { "seo/PLAN.md": renderPlan(rows), "seo/LANGUAGES.md": renderLanguagesMd(rows) };
+  const files = {
+    "seo/PLAN.md": renderPlan(rows),
+    "seo/LANGUAGES.md": renderLanguagesMd(rows),
+    "seo/LANGUAGE-WORKLIST.csv": renderLanguageWorklist(rows),
+  };
   for (const c of CATEGORIES) files[`seo/plan/${c.id}.md`] = renderCategory(rows, c);
   for (const l of LANGUAGE_ORDER) files[`seo/plan/languages/${l}.md`] = renderLanguage(rows, l);
   return files;
