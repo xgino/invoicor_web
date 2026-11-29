@@ -401,6 +401,49 @@ export const FEES: Record<FeeProvider, FeeMarket[]> = {
       },
     },
     {
+      code: "NO",
+      name: "Norway",
+      currency: "NOK",
+      rates: [
+        {
+          id: "other_commercial",
+          label: "Commercial payment (goods and services)",
+          percent: 3.4,
+          fixed: 2.8,
+        },
+        {
+          id: "guest_card",
+          label: "Card payment by a payer without a PayPal account",
+          percent: 1.9,
+          fixed: 2.8,
+        },
+      ],
+      origins: [
+        {
+          id: "domestic",
+          label: "Same country or the EEA",
+          percent: 0,
+        },
+        {
+          id: "UK",
+          label: "The United Kingdom",
+          percent: 1.29,
+        },
+        {
+          id: "all_other_markets",
+          label: "Anywhere else",
+          percent: 1.99,
+        },
+      ],
+      extras: [],
+      note: "Standard rates. The fixed fee shown is for payments received in NOK; it differs per currency received, and converting a foreign-currency payment costs a further spread. PayPal's fee table for this country lists no separate invoicing rate, so the commercial rate is used.",
+      source: {
+        title: "PayPal Norge: Gebyrer for forhandlere (PDF, 4. november 2026)",
+        url: "https://www.paypalobjects.com/marketing/ua/pdf/NO/no/no-no-merchant-fees-04-nov-2026.pdf",
+        checked: "2026-11-29",
+      },
+    },
+    {
       code: "AU",
       name: "Australia",
       currency: "AUD",
@@ -861,6 +904,45 @@ export const FEES: Record<FeeProvider, FeeMarket[]> = {
       source: {
         title: "Stripe priser (Danmark)",
         url: "https://stripe.com/dk/pricing",
+        checked: "2026-11-29",
+      },
+    },
+    {
+      code: "NO",
+      name: "Norway",
+      currency: "NOK",
+      rates: [
+        {
+          id: "domestic",
+          label: "Norwegian and EEA cards",
+          percent: 2.4,
+          fixed: 2.0,
+        },
+        {
+          id: "international",
+          label: "International cards",
+          percent: 3.25,
+          fixed: 2.0,
+        },
+      ],
+      origins: [],
+      extras: [
+        {
+          id: "conversion",
+          label: "Currency conversion (+2.0%)",
+          percent: 2.0,
+        },
+        {
+          id: "invoicing",
+          label: "Stripe Invoicing Starter (+0.4%)",
+          percent: 0.4,
+          group: "invoicing",
+        },
+      ],
+      note: "Standard pay-as-you-go rates in NOK; Stripe offers custom pricing for large volumes. Stripe Invoicing's fee comes on top of the card fee.",
+      source: {
+        title: "Stripe pricing (Norway)",
+        url: "https://stripe.com/no/pricing",
         checked: "2026-11-29",
       },
     },
@@ -1465,6 +1547,33 @@ export const FEE_LOCAL: Partial<Record<Locale, Partial<Record<FeeProvider, FeeLo
       },
       notes: {
         DK: "Standardpriser uden aftale, i danske kroner; ved store volumener tilbyder Stripe individuelle priser. Gebyret for Stripe Invoicing lægges oven i kortgebyret.",
+      },
+    },
+  },
+  nb: {
+    paypal: {
+      markets: ["NO"],
+      labels: {
+        other_commercial: "Kommersiell betaling (varer og tjenester)",
+        guest_card: "Kortbetaling fra en uten PayPal-konto",
+        domestic: "Norge eller EØS",
+        UK: "Storbritannia",
+        all_other_markets: "Andre land",
+      },
+      notes: {
+        NO: "Standardgebyrer for en norsk PayPal-konto. Det faste gebyret gjelder betalinger i norske kroner; i andre valutaer er det et annet, og ved valutaveksling kommer et påslag på vekslingskursen. PayPals norske gebyrtabell har ikke et eget gebyr for fakturaer, så det kommersielle gebyret gjelder.",
+      },
+    },
+    stripe: {
+      markets: ["NO"],
+      labels: {
+        domestic: "Norske kort og kort fra EØS",
+        international: "Internasjonale kort",
+        conversion: "Valutaveksling (+2 %)",
+        invoicing: "Stripe Invoicing Starter (+0,4 %)",
+      },
+      notes: {
+        NO: "Standardpriser uten avtale, i norske kroner; for store volumer tilbyr Stripe egne priser. Gebyret for Stripe Invoicing kommer i tillegg til kortgebyret.",
       },
     },
   },

@@ -176,4 +176,10 @@ export const extraUiEn = {
   },
 };
 
-export type ExtraUi = typeof extraUiEn;
+/**
+ * Every language has the English shape. The optional deposit texts are for countries where a
+ * deposit can't be invoiced with VAT before delivery (Norway, `CalcLocale.noVatBeforeDelivery`).
+ */
+export type ExtraUi = typeof extraUiEn & {
+  deposit: { proformaButton?: string; finalFullItem?: string; finalNote?: string };
+};

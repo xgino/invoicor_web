@@ -73,6 +73,7 @@ export function ExtraCalculator({ tool, locale = "en" }: { tool: string; locale?
     currency: locale === "en" ? "USD" : LOCALE_INFO[locale].currency,
     currencyLabel: TOOLS_TEXT[locale].common.currency,
     generatorHref: ROUTES.generator[locale] ?? "/free-invoice-generator",
+    noVatBeforeDelivery: locale === "nb",
   };
   return <C l={l} locale={locale} />;
 }

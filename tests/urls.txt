@@ -353,6 +353,16 @@
 /da/vaerktoejer/paypal-gebyrer
 /da/vaerktoejer/stripe-gebyrer
 /nb/verktoy/beregn-timepris
+/nb/verktoy/beregn-forfallsdato
+/nb/verktoy/fakturanummer-generator
+/nb/verktoy/beregn-forholdsmessig-belop
+/nb/verktoy/beregn-rabatt
+/nb/verktoy/beregn-paslag
+/nb/verktoy/beregn-dekningsgrad
+/nb/verktoy/beregn-forskudd
+/nb/verktoy/beregn-kontantrabatt
+/nb/verktoy/paypal-gebyrer
+/nb/verktoy/stripe-gebyrer
 /nl/help
 /nl/templates
 /nl/templates/aanbetalingsfactuur

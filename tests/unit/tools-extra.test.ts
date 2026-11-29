@@ -68,3 +68,48 @@ describe("TL tools", () => {
     }
   });
 });
+
+describe("Norway: a forskudd without VAT (bokføringsforskriften § 5-2-6)", () => {
+  it("links the deposit to a proforma without VAT and notes the paid forskudd on the final invoice", async () => {
+    const { prefill } = await import("@/components/tools/kit");
+    const l = {
+      intl: "nb-NO",
+      currency: "NOK",
+      currencyLabel: "Valuta",
+      generatorHref: "/nb/fakturagenerator",
+    };
+    const proforma = new URL(
+      prefill(l, {
+        item: "Forskudd",
+        qty: 1,
+        price: 24000,
+        from: "deposit",
+        doc: "proforma",
+        tax: 0,
+      }),
+      "https://invoicor.com",
+    );
+    expect(proforma.searchParams.get("doc")).toBe("proforma");
+    expect(proforma.searchParams.get("tax")).toBe("0");
+    const final = new URL(
+      prefill(l, {
+        item: "Hele oppdraget",
+        qty: 1,
+        price: 80000,
+        from: "deposit_final",
+        note: "Innbetalt forskudd",
+      }),
+      "https://invoicor.com",
+    );
+    expect(final.searchParams.get("price")).toBe("80000");
+    expect(final.searchParams.get("note")).toBe("Innbetalt forskudd");
+    expect(final.searchParams.has("doc")).toBe(false);
+  });
+
+  it("has the Norwegian forskudd texts", () => {
+    const d = EXTRA_UI.nb?.deposit;
+    expect(d?.proformaButton).toBeTruthy();
+    expect(d?.finalFullItem).toContain("{what}");
+    expect(d?.finalNote).toContain("{deposit}");
+  });
+});

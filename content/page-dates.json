@@ -1520,16 +1520,56 @@
     "hash": "528c379d1ec39e47"
   },
   "/nb/verktoy": {
-    "updated": "2026-11-18",
-    "hash": "1ad50514f9b713a9"
+    "updated": "2026-11-29",
+    "hash": "0fc9c6655890d7c3"
+  },
+  "/nb/verktoy/beregn-dekningsgrad": {
+    "updated": "2026-11-29",
+    "hash": "ad8ee3c253593ae9"
+  },
+  "/nb/verktoy/beregn-forfallsdato": {
+    "updated": "2026-11-29",
+    "hash": "bfc501ea95763321"
+  },
+  "/nb/verktoy/beregn-forholdsmessig-belop": {
+    "updated": "2026-11-29",
+    "hash": "6ee1a85463b0e5e4"
+  },
+  "/nb/verktoy/beregn-forskudd": {
+    "updated": "2026-11-29",
+    "hash": "44c1a67f0f5777d4"
+  },
+  "/nb/verktoy/beregn-kontantrabatt": {
+    "updated": "2026-11-29",
+    "hash": "605b2f4b19881da9"
+  },
+  "/nb/verktoy/beregn-paslag": {
+    "updated": "2026-11-29",
+    "hash": "6fbc475198c563e0"
+  },
+  "/nb/verktoy/beregn-rabatt": {
+    "updated": "2026-11-29",
+    "hash": "39ca214db79b4cae"
   },
   "/nb/verktoy/beregn-timepris": {
     "updated": "2026-11-18",
     "hash": "1ff7f9ccb6e6817a"
   },
+  "/nb/verktoy/fakturanummer-generator": {
+    "updated": "2026-11-29",
+    "hash": "7a1eba81b2385989"
+  },
   "/nb/verktoy/mva-kalkulator": {
     "updated": "2026-11-18",
     "hash": "908800c6ce327f51"
+  },
+  "/nb/verktoy/paypal-gebyrer": {
+    "updated": "2026-11-29",
+    "hash": "345e291dbb881713"
+  },
+  "/nb/verktoy/stripe-gebyrer": {
+    "updated": "2026-11-29",
+    "hash": "684fa690d50b17a7"
   },
   "/nb/verktoy/timekalkulator": {
     "updated": "2026-11-18",
@@ -2345,7 +2385,7 @@
   },
   "/tools/paypal-fee-calculator": {
     "updated": "2026-11-29",
-    "hash": "6734fe6de2829f9b"
+    "hash": "4b0096504a09e40d"
   },
   "/tools/profit-margin-calculator": {
     "updated": "2026-11-29",
@@ -2369,7 +2409,7 @@
   },
   "/tools/stripe-fee-calculator": {
     "updated": "2026-11-29",
-    "hash": "8f7786ba24162a35"
+    "hash": "1ba3ea647b3c6a9d"
   },
   "/tools/vat-calculator": {
     "updated": "2026-11-18",

@@ -117,8 +117,12 @@ export function Generator({
       const tax = Number(params.get("tax"));
       if (params.has("tax") && Number.isFinite(tax) && tax >= 0 && tax <= 100)
         next.tax_rate = String(tax);
+      // A note from a tool (?note=), added under any notes already there.
+      const note = params.get("note")?.trim().slice(0, 300);
+      if (note) next.notes = next.notes.trim() ? `${next.notes.trim()}\n${note}` : note;
       track("gen_prefill", { from: params.get("from") ?? "unknown" });
-      for (const key of ["item", "qty", "price", "tax", "from", "currency"]) params.delete(key);
+      for (const key of ["item", "qty", "price", "tax", "from", "currency", "note"])
+        params.delete(key);
       const rest = params.toString();
       window.history.replaceState(null, "", window.location.pathname + (rest ? `?${rest}` : ""));
     } else if (params.has("tax")) {

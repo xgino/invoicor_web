@@ -22,6 +22,11 @@ export interface CalcLocale {
   currencyLabel: string;
   /** Where "put this on an invoice" leads: the generator in this language. */
   generatorHref: string;
+  /**
+   * Norway: no invoice with VAT before the job is delivered (bokføringsforskriften § 5-2-6), so a
+   * deposit is asked for on a proforma without VAT and the final invoice carries the whole price.
+   */
+  noVatBeforeDelivery?: boolean;
 }
 
 export const fmt = (text: string, values: Record<string, string | number>) =>
@@ -95,7 +100,17 @@ export function Result({
  */
 export function prefill(
   l: CalcLocale,
-  line: { item: string; qty: number; price: number; tax?: number; from: string },
+  line: {
+    item: string;
+    qty: number;
+    price: number;
+    tax?: number;
+    from: string;
+    /** Open the generator as this document type (?doc=proforma). */
+    doc?: string;
+    /** A line for the notes field. */
+    note?: string;
+  },
 ): string {
   const q = new URLSearchParams({
     item: line.item,
@@ -105,6 +120,8 @@ export function prefill(
     from: line.from,
   });
   if (line.tax !== undefined) q.set("tax", String(line.tax));
+  if (line.doc) q.set("doc", line.doc);
+  if (line.note) q.set("note", line.note);
   return `${l.generatorHref}?${q.toString()}`;
 }
 

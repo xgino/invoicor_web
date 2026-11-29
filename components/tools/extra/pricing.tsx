@@ -311,7 +311,7 @@ export function DepositCalculator({ l, t }: { l: CalcLocale; t: ExtraUi }) {
       </div>
       <div className="grid gap-3 sm:grid-cols-2">
         <GeneratorLink
-          text={d.depositInvoice}
+          text={(l.noVatBeforeDelivery && d.proformaButton) || d.depositInvoice}
           href={prefill(
             { ...l, currency },
             {
@@ -319,6 +319,7 @@ export function DepositCalculator({ l, t }: { l: CalcLocale; t: ExtraUi }) {
               qty: 1,
               price: r.deposit,
               from: "deposit",
+              ...(l.noVatBeforeDelivery ? { doc: "proforma", tax: 0 } : {}),
             },
           )}
         />
@@ -326,12 +327,20 @@ export function DepositCalculator({ l, t }: { l: CalcLocale; t: ExtraUi }) {
           text={d.finalInvoice}
           href={prefill(
             { ...l, currency },
-            {
-              item: fill(d.finalItem, { what, total: m(sum), deposit: m(r.deposit) }),
-              qty: 1,
-              price: r.balance,
-              from: "deposit_final",
-            },
+            l.noVatBeforeDelivery && d.finalFullItem
+              ? {
+                  item: fill(d.finalFullItem, { what }),
+                  qty: 1,
+                  price: sum,
+                  from: "deposit_final",
+                  note: d.finalNote ? fill(d.finalNote, { deposit: m(r.deposit) }) : undefined,
+                }
+              : {
+                  item: fill(d.finalItem, { what, total: m(sum), deposit: m(r.deposit) }),
+                  qty: 1,
+                  price: r.balance,
+                  from: "deposit_final",
+                },
           )}
         />
       </div>

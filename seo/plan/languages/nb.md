@@ -4020,7 +4020,7 @@
 
 ## TL5–TL15 in Norwegian (Bokmål)
 
-[ ] Free tools I · 0/9 live in nb
+[ ] Free tools I · 6/9 live in nb
 
 - **For every tool page:** The local rates and presets (number format, currency, VAT), local units (metric), the local slug in the route table.
 
@@ -4040,7 +4040,7 @@
 
 ### TL7-nb · /tools/due-date-calculator → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [x] **Live in nb**: /nb/verktoy/beregn-forfallsdato
 - **English page:** [invoice due date calculator](https://invoicor.com/tools/due-date-calculator) (live: use it as the source)
 - **Search words:** "kalkulator [invoice due date, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. Invoice date + terms (due on receipt, Net 7/15/30/60, end of month, end of month + 30) = the due date, with the weekday; explain each term in one line.
@@ -4048,7 +4048,7 @@
 
 ### TL8-nb · /tools/invoice-number-generator → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [x] **Live in nb**: /nb/verktoy/fakturanummer-generator
 - **English page:** [invoice number generator](https://invoicor.com/tools/invoice-number-generator) (live: use it as the source)
 - **Search words:** "kalkulator [invoice number, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. Build an invoice number format (prefix, year, client code, sequence) and show the next 5 numbers; the rules in one paragraph (unique, sequential; in the EU no gaps). Copy to the generator.
@@ -4056,28 +4056,28 @@
 
 ### TL9-nb · /tools/discount-calculator → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [x] **Live in nb**: /nb/verktoy/beregn-rabatt
 - **English page:** [discount calculator](https://invoicor.com/tools/discount-calculator) (live: use it as the source)
 - **Search words:** "kalkulator [discount, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. A discount as a percentage or an amount, before or after tax, with the new total; explain early-payment discounts (e.g. 2/10 net 30).
 
 ### TL10-nb · /tools/markup-calculator → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [x] **Live in nb**: /nb/verktoy/beregn-paslag
 - **English page:** [markup calculator](https://invoicor.com/tools/markup-calculator) (live: use it as the source)
 - **Search words:** "kalkulator [markup, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. Cost + markup % = price, and the margin that gives; the difference between markup and margin in plain words (link the margin calculator). Useful for parts and materials on trade invoices.
 
 ### TL11-nb · /tools/profit-margin-calculator → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [x] **Live in nb**: /nb/verktoy/beregn-dekningsgrad
 - **English page:** [profit margin calculator](https://invoicor.com/tools/profit-margin-calculator) (live: use it as the source)
 - **Search words:** "kalkulator [profit margin, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. Price and cost = margin % and profit; or cost and target margin = price. Link the markup calculator both ways.
 
 ### TL12-nb · /tools/deposit-calculator → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [x] **Live in nb**: /nb/verktoy/beregn-forskudd
 - **English page:** [deposit calculator](https://invoicor.com/tools/deposit-calculator) (live: use it as the source)
 - **Search words:** "kalkulator [deposit, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The deposit (% or amount) of a job total, the balance due, and both as invoice lines: the deposit invoice and the final invoice with the deposit subtracted, each one click into the generator. Link the deposit templates.
@@ -4280,13 +4280,13 @@
 
 ## TL63–TL75 in Norwegian (Bokmål)
 
-[ ] Payment fees, terms and payment details · 0/8 live in nb
+[ ] Payment fees, terms and payment details · 4/7 live in nb
 
 - **For every tool page:** The local rates and presets (number format, currency, VAT), local units (metric), the local slug in the route table.
 
 ### TL63-nb · /tools/paypal-fee-calculator → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [x] **Live in nb**: /nb/verktoy/paypal-gebyrer
 - **English page:** [paypal fee calculator](https://invoicor.com/tools/paypal-fee-calculator) (live: use it as the source)
 - **Search words:** "kalkulator [paypal fee, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. PayPal's fees by country and payment type (invoices, goods and services, international, currency conversion), and the reverse: how much to invoice to receive X. Fees from PayPal's own fee page with the date.
@@ -4294,19 +4294,13 @@
 
 ### TL64-nb · /tools/stripe-fee-calculator → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [x] **Live in nb**: /nb/verktoy/stripe-gebyrer
 - **English page:** [stripe fee calculator](https://invoicor.com/tools/stripe-fee-calculator) (live: use it as the source)
 - **Search words:** "kalkulator [stripe fee, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Stripe's card fees by country, international and currency surcharges, invoicing fees, the gross-up. From Stripe's pricing page, dated.
 - **Don't:** What /compare/stripe-invoices already explains (link it); rates without a source and date.
 
-### TL65-nb · /tools/square-fee-calculator → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [square fee calculator](https://invoicor.com/tools/square-fee-calculator) (live: use it as the source)
-- **Search words:** "kalkulator [square fee, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Square's fees for invoices, card-present and online, by country, the gross-up. From Square's pricing page, dated.
-- **Don't:** What /compare/square-invoices already explains (link it); rates without a source and date.
+- ~~**TL65-nb** /tools/square-fee-calculator~~ skipped in nb: parked 2026-11-29 (nb): Square doesn't offer its service in Norway (its markets: US, UK, CA, AU, IE, FR, ES, JP)
 
 ### TL66-nb · /tools/credit-card-surcharge-calculator → Norwegian (Bokmål)
 
@@ -4318,7 +4312,7 @@
 
 ### TL67-nb · /tools/early-payment-discount-calculator → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [x] **Live in nb**: /nb/verktoy/beregn-kontantrabatt
 - **English page:** [early payment discount calculator](https://invoicor.com/tools/early-payment-discount-calculator) (live: use it as the source)
 - **Search words:** "kalkulator [early payment discount, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Terms like 2/10 net 30: the discounted amount, the last discount date, and the effective annual cost of not taking it.
@@ -4326,7 +4320,7 @@
 
 ### TL69-nb · /tools/prorated-invoice-calculator → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [x] **Live in nb**: /nb/verktoy/beregn-forholdsmessig-belop
 - **English page:** [prorated invoice calculator](https://invoicor.com/tools/prorated-invoice-calculator) (live: use it as the source)
 - **Search words:** "kalkulator [prorated invoice, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. A monthly or yearly price for part of a period: by days in the month or a 30-day month, start and end dates, the amount to invoice.
