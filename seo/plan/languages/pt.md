@@ -20,371 +20,121 @@
 
 ## T1–T20 in Portuguese
 
-[ ] Trade templates 1–20 (built) · 0/20 live in pt
+[ ] Trade templates 1–20 (built) · 0/0 live in pt
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
-### T1-pt · /templates/photography → Portuguese
+- ~~**T1-pt** /templates/photography~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [photography invoice template](https://invoicor.com/templates/photography) (live: use it as the source)
-- **Search words:** "modelo de fatura [photography, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T2-pt** /templates/plumbing~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### T2-pt · /templates/plumbing → Portuguese
+- ~~**T3-pt** /templates/hvac~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [plumbing invoice template](https://invoicor.com/templates/plumbing) (live: use it as the source)
-- **Search words:** "modelo de fatura [plumbing, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T4-pt** /templates/freelance-design~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### T3-pt · /templates/hvac → Portuguese
+- ~~**T5-pt** /templates/handyman~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [hvac invoice template](https://invoicor.com/templates/hvac) (live: use it as the source)
-- **Search words:** "modelo de fatura [hvac, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T6-pt** /templates/videography~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### T4-pt · /templates/freelance-design → Portuguese
+- ~~**T7-pt** /templates/landscaping~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [graphic design invoice template](https://invoicor.com/templates/freelance-design) (live: use it as the source)
-- **Search words:** "modelo de fatura [graphic design, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T8-pt** /templates/consulting~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### T5-pt · /templates/handyman → Portuguese
+- ~~**T9-pt** /templates/cleaning-services~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [handyman invoice template](https://invoicor.com/templates/handyman) (live: use it as the source)
-- **Search words:** "modelo de fatura [handyman, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T10-pt** /templates/auto-detailing~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### T6-pt · /templates/videography → Portuguese
+- ~~**T11-pt** /templates/electrician~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [videography invoice template](https://invoicor.com/templates/videography) (live: use it as the source)
-- **Search words:** "modelo de fatura [videography, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T12-pt** /templates/construction~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### T7-pt · /templates/landscaping → Portuguese
+- ~~**T13-pt** /templates/roofing~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [landscaping invoice template](https://invoicor.com/templates/landscaping) (live: use it as the source)
-- **Search words:** "modelo de fatura [landscaping, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T14-pt** /templates/painting~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### T8-pt · /templates/consulting → Portuguese
+- ~~**T15-pt** /templates/web-development~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [consulting invoice template](https://invoicor.com/templates/consulting) (live: use it as the source)
-- **Search words:** "modelo de fatura [consulting, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T16-pt** /templates/personal-training~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### T9-pt · /templates/cleaning-services → Portuguese
+- ~~**T17-pt** /templates/tutoring~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [cleaning invoice template](https://invoicor.com/templates/cleaning-services) (live: use it as the source)
-- **Search words:** "modelo de fatura [cleaning, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T18-pt** /templates/catering~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### T10-pt · /templates/auto-detailing → Portuguese
+- ~~**T19-pt** /templates/moving~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [auto detailing invoice template](https://invoicor.com/templates/auto-detailing) (live: use it as the source)
-- **Search words:** "modelo de fatura [auto detailing, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T11-pt · /templates/electrician → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [electrician invoice template](https://invoicor.com/templates/electrician) (live: use it as the source)
-- **Search words:** "modelo de fatura [electrician, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T12-pt · /templates/construction → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [construction invoice template](https://invoicor.com/templates/construction) (live: use it as the source)
-- **Search words:** "modelo de fatura [construction, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T13-pt · /templates/roofing → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [roofing invoice template](https://invoicor.com/templates/roofing) (live: use it as the source)
-- **Search words:** "modelo de fatura [roofing, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T14-pt · /templates/painting → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [painting invoice template](https://invoicor.com/templates/painting) (live: use it as the source)
-- **Search words:** "modelo de fatura [painting, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T15-pt · /templates/web-development → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [web development invoice template](https://invoicor.com/templates/web-development) (live: use it as the source)
-- **Search words:** "modelo de fatura [web development, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T16-pt · /templates/personal-training → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [personal trainer invoice template](https://invoicor.com/templates/personal-training) (live: use it as the source)
-- **Search words:** "modelo de fatura [personal trainer, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T17-pt · /templates/tutoring → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [tutoring invoice template](https://invoicor.com/templates/tutoring) (live: use it as the source)
-- **Search words:** "modelo de fatura [tutoring, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T18-pt · /templates/catering → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [catering invoice template](https://invoicor.com/templates/catering) (live: use it as the source)
-- **Search words:** "modelo de fatura [catering, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T19-pt · /templates/moving → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [moving company invoice template](https://invoicor.com/templates/moving) (live: use it as the source)
-- **Search words:** "modelo de fatura [moving company, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T20-pt · /templates/pest-control → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [pest control invoice template](https://invoicor.com/templates/pest-control) (live: use it as the source)
-- **Search words:** "modelo de fatura [pest control, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T20-pt** /templates/pest-control~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
 ## T21–T35 in Portuguese
 
-[ ] Trade templates 21–35 (built) · 0/15 live in pt
+[ ] Trade templates 21–35 (built) · 0/0 live in pt
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
-### T21-pt · /templates/virtual-assistant → Portuguese
+- ~~**T21-pt** /templates/virtual-assistant~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [virtual assistant invoice template](https://invoicor.com/templates/virtual-assistant) (live: use it as the source)
-- **Search words:** "modelo de fatura [virtual assistant, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T22-pt** /templates/pet-sitting~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### T22-pt · /templates/pet-sitting → Portuguese
+- ~~**T23-pt** /templates/makeup-artist~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [pet sitting invoice template](https://invoicor.com/templates/pet-sitting) (live: use it as the source)
-- **Search words:** "modelo de fatura [pet sitting, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T24-pt** /templates/carpentry~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### T23-pt · /templates/makeup-artist → Portuguese
+- ~~**T25-pt** /templates/flooring~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [makeup artist invoice template](https://invoicor.com/templates/makeup-artist) (live: use it as the source)
-- **Search words:** "modelo de fatura [makeup artist, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T26-pt** /templates/tile-installation~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### T24-pt · /templates/carpentry → Portuguese
+- ~~**T27-pt** /templates/drywall~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [carpentry invoice template](https://invoicor.com/templates/carpentry) (live: use it as the source)
-- **Search words:** "modelo de fatura [carpentry, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T28-pt** /templates/masonry~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### T25-pt · /templates/flooring → Portuguese
+- ~~**T29-pt** /templates/fence-installation~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [flooring invoice template](https://invoicor.com/templates/flooring) (live: use it as the source)
-- **Search words:** "modelo de fatura [flooring, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T30-pt** /templates/pool-service~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### T26-pt · /templates/tile-installation → Portuguese
+- ~~**T31-pt** /templates/window-cleaning~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [tile installation invoice template](https://invoicor.com/templates/tile-installation) (live: use it as the source)
-- **Search words:** "modelo de fatura [tile installation, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T32-pt** /templates/pressure-washing~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### T27-pt · /templates/drywall → Portuguese
+- ~~**T33-pt** /templates/tree-service~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [drywall invoice template](https://invoicor.com/templates/drywall) (live: use it as the source)
-- **Search words:** "modelo de fatura [drywall, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T34-pt** /templates/snow-removal~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### T28-pt · /templates/masonry → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [masonry invoice template](https://invoicor.com/templates/masonry) (live: use it as the source)
-- **Search words:** "modelo de fatura [masonry, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T29-pt · /templates/fence-installation → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [fence installation invoice template](https://invoicor.com/templates/fence-installation) (live: use it as the source)
-- **Search words:** "modelo de fatura [fence installation, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T30-pt · /templates/pool-service → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [pool service invoice template](https://invoicor.com/templates/pool-service) (live: use it as the source)
-- **Search words:** "modelo de fatura [pool service, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T31-pt · /templates/window-cleaning → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [window cleaning invoice template](https://invoicor.com/templates/window-cleaning) (live: use it as the source)
-- **Search words:** "modelo de fatura [window cleaning, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T32-pt · /templates/pressure-washing → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [pressure washing invoice template](https://invoicor.com/templates/pressure-washing) (live: use it as the source)
-- **Search words:** "modelo de fatura [pressure washing, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T33-pt · /templates/tree-service → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [tree service invoice template](https://invoicor.com/templates/tree-service) (live: use it as the source)
-- **Search words:** "modelo de fatura [tree service, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T34-pt · /templates/snow-removal → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [snow removal invoice template](https://invoicor.com/templates/snow-removal) (live: use it as the source)
-- **Search words:** "modelo de fatura [snow removal, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T35-pt · /templates/locksmith → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [locksmith invoice template](https://invoicor.com/templates/locksmith) (live: use it as the source)
-- **Search words:** "modelo de fatura [locksmith, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T35-pt** /templates/locksmith~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
 ## T36–T50 in Portuguese
 
-[ ] Trade templates 36–50 (built) · 0/15 live in pt
+[ ] Trade templates 36–50 (built) · 0/0 live in pt
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
-### T36-pt · /templates/appliance-repair → Portuguese
+- ~~**T36-pt** /templates/appliance-repair~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [appliance repair invoice template](https://invoicor.com/templates/appliance-repair) (live: use it as the source)
-- **Search words:** "modelo de fatura [appliance repair, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T37-pt** /templates/junk-removal~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### T37-pt · /templates/junk-removal → Portuguese
+- ~~**T38-pt** /templates/carpet-cleaning~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [junk removal invoice template](https://invoicor.com/templates/junk-removal) (live: use it as the source)
-- **Search words:** "modelo de fatura [junk removal, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T39-pt** /templates/interior-design~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### T38-pt · /templates/carpet-cleaning → Portuguese
+- ~~**T40-pt** /templates/remodeling~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [carpet cleaning invoice template](https://invoicor.com/templates/carpet-cleaning) (live: use it as the source)
-- **Search words:** "modelo de fatura [carpet cleaning, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T41-pt** /templates/garage-door-repair~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### T39-pt · /templates/interior-design → Portuguese
+- ~~**T42-pt** /templates/dj~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [interior design invoice template](https://invoicor.com/templates/interior-design) (live: use it as the source)
-- **Search words:** "modelo de fatura [interior design, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T43-pt** /templates/event-planning~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### T40-pt · /templates/remodeling → Portuguese
+- ~~**T44-pt** /templates/florist~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [remodeling invoice template](https://invoicor.com/templates/remodeling) (live: use it as the source)
-- **Search words:** "modelo de fatura [remodeling, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T45-pt** /templates/massage-therapy~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### T41-pt · /templates/garage-door-repair → Portuguese
+- ~~**T46-pt** /templates/translation~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [garage door repair invoice template](https://invoicor.com/templates/garage-door-repair) (live: use it as the source)
-- **Search words:** "modelo de fatura [garage door repair, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T47-pt** /templates/copywriting~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### T42-pt · /templates/dj → Portuguese
+- ~~**T48-pt** /templates/social-media-management~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [dj invoice template](https://invoicor.com/templates/dj) (live: use it as the source)
-- **Search words:** "modelo de fatura [dj, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T49-pt** /templates/music-lessons~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### T43-pt · /templates/event-planning → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [event planner invoice template](https://invoicor.com/templates/event-planning) (live: use it as the source)
-- **Search words:** "modelo de fatura [event planner, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T44-pt · /templates/florist → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [florist invoice template](https://invoicor.com/templates/florist) (live: use it as the source)
-- **Search words:** "modelo de fatura [florist, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T45-pt · /templates/massage-therapy → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [massage therapy invoice template](https://invoicor.com/templates/massage-therapy) (live: use it as the source)
-- **Search words:** "modelo de fatura [massage therapy, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T46-pt · /templates/translation → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [translation invoice template](https://invoicor.com/templates/translation) (live: use it as the source)
-- **Search words:** "modelo de fatura [translation, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T47-pt · /templates/copywriting → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [copywriter invoice template](https://invoicor.com/templates/copywriting) (live: use it as the source)
-- **Search words:** "modelo de fatura [copywriter, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T48-pt · /templates/social-media-management → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [social media manager invoice template](https://invoicor.com/templates/social-media-management) (live: use it as the source)
-- **Search words:** "modelo de fatura [social media manager, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T49-pt · /templates/music-lessons → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [music teacher invoice template](https://invoicor.com/templates/music-lessons) (live: use it as the source)
-- **Search words:** "modelo de fatura [music teacher, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T50-pt · /templates/bookkeeping → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [bookkeeping invoice template](https://invoicor.com/templates/bookkeeping) (live: use it as the source)
-- **Search words:** "modelo de fatura [bookkeeping, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T50-pt** /templates/bookkeeping~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
 ## T51–T60 in Portuguese
 
@@ -1061,129 +811,39 @@
 
 ## T141–T156 in Portuguese
 
-[ ] Trades with demand of their own: auto repair, auto body, architect … · 0/15 live in pt
+[ ] Trades with demand of their own: auto repair, auto body, architect … · 0/0 live in pt
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
-### T141-pt · /templates/auto-repair → Portuguese
+- ~~**T141-pt** /templates/auto-repair~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [auto repair invoice template](https://invoicor.com/templates/auto-repair) (live: use it as the source)
-- **Search words:** "modelo de fatura [auto repair, in Portuguese]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Shop or mobile mechanic: parts with part numbers (new, used, OEM or aftermarket), labor by book hours vs actual hours, diagnostic fee, shop supplies fee, the vehicle (year, make, model, VIN, odometer in and out), parts and labor warranty, old parts returned; some states require itemized repair invoices (hedge; e.g. California BAR: cite and date). When it goes live, move the mechanic content off /templates/auto-detailing.
-- **Don't:** Detailing (/templates/auto-detailing); body and paint (/templates/auto-body).
+- ~~**T142-pt** /templates/auto-body~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### T142-pt · /templates/auto-body → Portuguese
+- ~~**T143-pt** /templates/dog-grooming~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [auto body invoice template](https://invoicor.com/templates/auto-body) (live: use it as the source)
-- **Search words:** "modelo de fatura [auto body, in Portuguese]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Collision and paint: the insurance claim number and adjuster, the estimate vs supplements, the deductible the customer pays vs the insurer's share, paint and materials per hour, frame time, sublet work (glass, alignment), refinish hours. Sample: an insured repair with a $500 deductible.
-- **Don't:** Mechanical repair (/templates/auto-repair); detailing (/templates/auto-detailing).
+- ~~**T144-pt** /templates/hair-salon~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### T143-pt · /templates/dog-grooming → Portuguese
+- ~~**T145-pt** /templates/architect~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [dog grooming invoice template](https://invoicor.com/templates/dog-grooming) (live: use it as the source)
-- **Search words:** "modelo de fatura [dog grooming, in Portuguese]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per dog by size and coat (bath, full groom, hand strip), add-ons (nails, teeth, de-shedding, flea bath), matting and behaviour surcharges, the mobile van fee, no-show policy, a multi-dog discount. Sample: two dogs.
-- **Don't:** Pet sitting and walking (/templates/pet-sitting); training (/templates/dog-training).
+- ~~**T146-pt** /templates/real-estate~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### T144-pt · /templates/hair-salon → Portuguese
+- ~~**T147-pt** /templates/equipment-rental~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [hair salon invoice template](https://invoicor.com/templates/hair-salon) (live: use it as the source)
-- **Search words:** "modelo de fatura [hair salon, in Portuguese]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): When a salon or stylist invoices instead of ringing up at the till: bridal and event hair on location, B2B work (shoots, theatre), weekly booth or chair rent the owner invoices to renters, product sales taxed apart. Say plainly that everyday salon sales are till receipts. Sample: 4 weeks of booth rent + a wedding party.
-- **Don't:** Makeup (/templates/makeup-artist); barbering (/templates/barber).
+- ~~**T148-pt** /templates/private-investigator~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### T145-pt · /templates/architect → Portuguese
+- ~~**T149-pt** /templates/phone-repair~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [architect invoice template](https://invoicor.com/templates/architect) (live: use it as the source)
-- **Search words:** "modelo de fatura [architect, in Portuguese]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Fees by phase (schematic design, design development, construction documents, bidding, construction administration) as a % of a fixed fee or of construction cost, or hourly; reimbursables at cost or with a multiplier; additional services by agreement. Sample: phase 2 at 40% of a $30,000 fee. Fee rules vary by country (Germany's HOAI: the local version; hedge).
-- **Don't:** Interior design (/templates/interior-design); construction billing (/templates/construction-progress-invoice).
+- ~~**T151-pt** /templates/upholstery~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### T146-pt · /templates/real-estate → Portuguese
+- ~~**T152-pt** /templates/life-coaching~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [real estate invoice template](https://invoicor.com/templates/real-estate) (live: use it as the source)
-- **Search words:** "modelo de fatura [real estate, in Portuguese]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Agents and brokers invoicing a brokerage, a seller or a developer: the property, sale price, commission rate and split (agent and brokerage, co-op), referral fees, closing date; or flat-fee services. Who pays and how much is negotiated and varies by state and country (US: buyer-agent pay since the 2024 NAR settlement: cite and date). Sample: a 2.5% side on a $400,000 sale, a 70/30 split.
-- **Don't:** Property management (/templates/property-management); rent (/templates/rent); the math (the commission calculator).
+- ~~**T153-pt** /templates/bartending~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### T147-pt · /templates/equipment-rental → Portuguese
+- ~~**T154-pt** /templates/plastering~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [equipment rental invoice template](https://invoicor.com/templates/equipment-rental) (live: use it as the source)
-- **Search words:** "modelo de fatura [equipment rental, in Portuguese]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Construction and tool rental: day, week and 4-week rates (and when the cheaper rate applies), delivery and pickup, fuel and cleaning charges, damage waiver, hour meter in and out, the deposit, late returns. Sample: a mini excavator for 9 days (a week + 2 days).
-- **Don't:** Party and event rentals (/templates/party-rentals); photo booths (/templates/photo-booth-rental).
+- ~~**T155-pt** /templates/concrete~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### T148-pt · /templates/private-investigator → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [private investigator invoice template](https://invoicor.com/templates/private-investigator) (live: use it as the source)
-- **Search words:** "modelo de fatura [private investigator, in Portuguese]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A retainer, then hourly: surveillance hours, report writing, mileage, database search fees, court time; the licence number many US states require on documents (hedge per state); describe the work without exposing the subject. Sample: 12 h surveillance, 2 h report, 140 miles, database fees.
-- **Don't:** Security guards (/templates/security-guard).
-
-### T149-pt · /templates/phone-repair → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [phone repair invoice template](https://invoicor.com/templates/phone-repair) (live: use it as the source)
-- **Search words:** "modelo de fatura [phone repair, in Portuguese]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per repair: the device (model, IMEI or serial), the fault, parts (OEM or aftermarket screen, battery), labor or a flat price, a diagnostic fee if not repaired, the part's warranty, data-loss and water-damage disclaimers. Sample: a screen + battery.
-- **Don't:** IT support for businesses (/templates/it-services); appliance repair (/templates/appliance-repair).
-
-### T151-pt · /templates/upholstery → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [upholstery invoice template](https://invoicor.com/templates/upholstery) (live: use it as the source)
-- **Search words:** "modelo de fatura [upholstery, in Portuguese]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Labor per piece by type (dining seat, armchair, sofa), fabric by the yard or metre (supplied, or the customer's own with a COM fee), foam and webbing, pickup and delivery, a deposit for the fabric. Sample: a sofa + 6 dining seats.
-- **Don't:** Furniture making (/templates/custom-furniture).
-
-### T152-pt · /templates/life-coaching → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [life coach invoice template](https://invoicor.com/templates/life-coaching) (live: use it as the source)
-- **Search words:** "modelo de fatura [life coach, in Portuguese]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Packages (6 or 12 sessions), single sessions, programmes paid in instalments, cancellation and no-show rules, VAT on coaching (hedge). Not therapy: no health claims. Sample: a 6-session package in 2 instalments.
-- **Don't:** Business consulting (/templates/consulting); therapy (/templates/therapy); sports coaching (/templates/sports-coaching).
-
-### T153-pt · /templates/bartending → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [bartending invoice template](https://invoicor.com/templates/bartending) (live: use it as the source)
-- **Search words:** "modelo de fatura [bartending, in Portuguese]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Event bartending: hours × bartenders with a minimum, setup and breakdown, a bar package per guest when the bartender supplies the drinks (licensing rules vary: hedge), mixers and ice, glassware rental, travel, a gratuity line. Sample: a 120-guest wedding, 2 bartenders, 5 hours.
-- **Don't:** Catering food service (/templates/catering).
-
-### T154-pt · /templates/plastering → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [plastering invoice template](https://invoicor.com/templates/plastering) (live: use it as the source)
-- **Search words:** "modelo de fatura [plastering, in Portuguese]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Skim coat vs full replaster by area, patching per item, ceilings and coving, drying time between coats, materials (bags, beads), access and scaffolding; UK and EU plastering, US stucco and veneer plaster. Sample: replaster a room and skim the ceiling.
-- **Don't:** Drywall hanging and taping (/templates/drywall).
-
-### T155-pt · /templates/concrete → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [concrete invoice template](https://invoicor.com/templates/concrete) (live: use it as the source)
-- **Search words:** "modelo de fatura [concrete, in Portuguese]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Flatwork: slab or driveway by square foot and thickness, cubic yards poured, rebar or mesh, forms, finish (broom, stamped, exposed aggregate), removing the old slab, pump-truck and short-load fees, curing time. Sample: a 600 sq ft driveway.
-- **Don't:** Brick, block and stone (/templates/masonry); the volume math (/tools/concrete-cost-calculator).
-
-### T156-pt · /templates/event-venue → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [event venue invoice template](https://invoicor.com/templates/event-venue) (live: use it as the source)
-- **Search words:** "modelo de fatura [event venue, in Portuguese]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Venue hire: date and hours (setup and breakdown time), the fee by day or hour, a food and beverage minimum, service charge vs gratuity, security and cleaning fees, the damage deposit, the payment schedule (deposit at booking, balance before the event). Sample: a Saturday wedding.
-- **Don't:** Event planning (/templates/event-planning); party rentals (/templates/party-rentals).
+- ~~**T156-pt** /templates/event-venue~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to trades): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
 ## T157–T174 in Portuguese
 
@@ -2413,322 +2073,107 @@
 
 ## I1–I20 in Portuguese
 
-[ ] Industry pages 1–20 (built) · 0/20 live in pt
+[ ] Industry pages 1–20 (built) · 0/0 live in pt
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
-### I1-pt · /industries/plumbers-hvac → Portuguese
+- ~~**I1-pt** /industries/plumbers-hvac~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [invoice app for plumbers](https://invoicor.com/industries/plumbers-hvac) (live: use it as the source)
-- **Search words:** "programa de faturação para [plumbers, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I2-pt** /industries/freelance-designers~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### I2-pt · /industries/freelance-designers → Portuguese
+- ~~**I3-pt** /industries/landscaping-lawn-care~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [invoicing app for freelance designers](https://invoicor.com/industries/freelance-designers) (live: use it as the source)
-- **Search words:** "programa de faturação para [invoicing app for freelance designers, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I4-pt** /industries/electricians~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### I3-pt · /industries/landscaping-lawn-care → Portuguese
+- ~~**I5-pt** /industries/general-contractors~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [landscaping invoicing software](https://invoicor.com/industries/landscaping-lawn-care) (live: use it as the source)
-- **Search words:** "programa de faturação para [landscaping invoicing software, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I6-pt** /industries/photographers-videographers~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### I4-pt · /industries/electricians → Portuguese
+- ~~**I7-pt** /industries/consultants-coaches~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [invoice app for electricians](https://invoicor.com/industries/electricians) (live: use it as the source)
-- **Search words:** "programa de faturação para [electricians, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I8-pt** /industries/cleaning-services~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### I5-pt · /industries/general-contractors → Portuguese
+- ~~**I9-pt** /industries/personal-trainers~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [invoice app for contractors](https://invoicor.com/industries/general-contractors) (live: use it as the source)
-- **Search words:** "programa de faturação para [contractors, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I10-pt** /industries/auto-detailing-mechanics~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### I6-pt · /industries/photographers-videographers → Portuguese
+- ~~**I11-pt** /industries/roofers~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [invoicing software for photographers](https://invoicor.com/industries/photographers-videographers) (live: use it as the source)
-- **Search words:** "programa de faturação para [invoicing software for photographers, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I12-pt** /industries/painters~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### I7-pt · /industries/consultants-coaches → Portuguese
+- ~~**I13-pt** /industries/web-developers~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [invoicing software for consultants](https://invoicor.com/industries/consultants-coaches) (live: use it as the source)
-- **Search words:** "programa de faturação para [invoicing software for consultants, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I14-pt** /industries/tutors~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### I8-pt · /industries/cleaning-services → Portuguese
+- ~~**I15-pt** /industries/caterers~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [invoice app for cleaning business](https://invoicor.com/industries/cleaning-services) (live: use it as the source)
-- **Search words:** "programa de faturação para [cleaning business, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I16-pt** /industries/movers~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### I9-pt · /industries/personal-trainers → Portuguese
+- ~~**I17-pt** /industries/pest-control~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [invoicing for personal trainers](https://invoicor.com/industries/personal-trainers) (live: use it as the source)
-- **Search words:** "programa de faturação para [invoicing for personal trainers, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I18-pt** /industries/virtual-assistants~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### I10-pt · /industries/auto-detailing-mechanics → Portuguese
+- ~~**I19-pt** /industries/pet-care~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [invoice app for mechanics](https://invoicor.com/industries/auto-detailing-mechanics) (live: use it as the source)
-- **Search words:** "programa de faturação para [mechanics, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I11-pt · /industries/roofers → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [roofing invoice app](https://invoicor.com/industries/roofers) (live: use it as the source)
-- **Search words:** "programa de faturação para [roofing invoice app, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I12-pt · /industries/painters → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [invoice app for painters](https://invoicor.com/industries/painters) (live: use it as the source)
-- **Search words:** "programa de faturação para [painters, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I13-pt · /industries/web-developers → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [invoice app for freelance developers](https://invoicor.com/industries/web-developers) (live: use it as the source)
-- **Search words:** "programa de faturação para [freelance developers, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I14-pt · /industries/tutors → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [invoice app for tutors](https://invoicor.com/industries/tutors) (live: use it as the source)
-- **Search words:** "programa de faturação para [tutors, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I15-pt · /industries/caterers → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [invoice app for caterers](https://invoicor.com/industries/caterers) (live: use it as the source)
-- **Search words:** "programa de faturação para [caterers, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I16-pt · /industries/movers → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [invoice app for movers](https://invoicor.com/industries/movers) (live: use it as the source)
-- **Search words:** "programa de faturação para [movers, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I17-pt · /industries/pest-control → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [pest control invoicing software](https://invoicor.com/industries/pest-control) (live: use it as the source)
-- **Search words:** "programa de faturação para [pest control invoicing software, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I18-pt · /industries/virtual-assistants → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [invoice app for virtual assistants](https://invoicor.com/industries/virtual-assistants) (live: use it as the source)
-- **Search words:** "programa de faturação para [virtual assistants, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I19-pt · /industries/pet-care → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [invoice app for dog walkers](https://invoicor.com/industries/pet-care) (live: use it as the source)
-- **Search words:** "programa de faturação para [dog walkers, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I20-pt · /industries/hair-makeup-artists → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [invoice app for makeup artists](https://invoicor.com/industries/hair-makeup-artists) (live: use it as the source)
-- **Search words:** "programa de faturação para [makeup artists, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I20-pt** /industries/hair-makeup-artists~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
 ## I21–I32 in Portuguese
 
-[ ] Industry pages 21–32 (built) · 0/12 live in pt
+[ ] Industry pages 21–32 (built) · 0/0 live in pt
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
-### I21-pt · /industries/carpenters → Portuguese
+- ~~**I21-pt** /industries/carpenters~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [invoice app for carpenters](https://invoicor.com/industries/carpenters) (live: use it as the source)
-- **Search words:** "programa de faturação para [carpenters, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I22-pt** /industries/flooring-installers~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### I22-pt · /industries/flooring-installers → Portuguese
+- ~~**I23-pt** /industries/tile-installers~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [invoice app for flooring installers](https://invoicor.com/industries/flooring-installers) (live: use it as the source)
-- **Search words:** "programa de faturação para [flooring installers, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I24-pt** /industries/masons~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### I23-pt · /industries/tile-installers → Portuguese
+- ~~**I25-pt** /industries/pool-service~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [invoice app for tile installers](https://invoicor.com/industries/tile-installers) (live: use it as the source)
-- **Search words:** "programa de faturação para [tile installers, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I26-pt** /industries/window-cleaners~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### I24-pt · /industries/masons → Portuguese
+- ~~**I27-pt** /industries/pressure-washing~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [invoice app for masons](https://invoicor.com/industries/masons) (live: use it as the source)
-- **Search words:** "programa de faturação para [masons, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I28-pt** /industries/tree-service~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### I25-pt · /industries/pool-service → Portuguese
+- ~~**I29-pt** /industries/snow-removal~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [invoice app for pool service companies](https://invoicor.com/industries/pool-service) (live: use it as the source)
-- **Search words:** "programa de faturação para [pool service companies, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I30-pt** /industries/locksmiths~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### I26-pt · /industries/window-cleaners → Portuguese
+- ~~**I31-pt** /industries/appliance-repair~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [invoice app for window cleaners](https://invoicor.com/industries/window-cleaners) (live: use it as the source)
-- **Search words:** "programa de faturação para [window cleaners, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I27-pt · /industries/pressure-washing → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [invoice app for pressure washing businesses](https://invoicor.com/industries/pressure-washing) (live: use it as the source)
-- **Search words:** "programa de faturação para [pressure washing businesses, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I28-pt · /industries/tree-service → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [invoice app for tree service companies](https://invoicor.com/industries/tree-service) (live: use it as the source)
-- **Search words:** "programa de faturação para [tree service companies, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I29-pt · /industries/snow-removal → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [invoice app for snow removal businesses](https://invoicor.com/industries/snow-removal) (live: use it as the source)
-- **Search words:** "programa de faturação para [snow removal businesses, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I30-pt · /industries/locksmiths → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [invoice app for locksmiths](https://invoicor.com/industries/locksmiths) (live: use it as the source)
-- **Search words:** "programa de faturação para [locksmiths, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I31-pt · /industries/appliance-repair → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [invoice app for appliance repair technicians](https://invoicor.com/industries/appliance-repair) (live: use it as the source)
-- **Search words:** "programa de faturação para [appliance repair technicians, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I32-pt · /industries/junk-removal → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [invoice app for junk removal businesses](https://invoicor.com/industries/junk-removal) (live: use it as the source)
-- **Search words:** "programa de faturação para [junk removal businesses, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I32-pt** /industries/junk-removal~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
 ## I33–I43 in Portuguese
 
-[ ] Industry pages 33–43 (built) · 0/11 live in pt
+[ ] Industry pages 33–43 (built) · 0/0 live in pt
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
-### I33-pt · /industries/carpet-cleaners → Portuguese
+- ~~**I33-pt** /industries/carpet-cleaners~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [invoice app for carpet cleaners](https://invoicor.com/industries/carpet-cleaners) (live: use it as the source)
-- **Search words:** "programa de faturação para [carpet cleaners, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I34-pt** /industries/interior-designers~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### I34-pt · /industries/interior-designers → Portuguese
+- ~~**I35-pt** /industries/djs~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [invoice app for interior designers](https://invoicor.com/industries/interior-designers) (live: use it as the source)
-- **Search words:** "programa de faturação para [interior designers, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I36-pt** /industries/event-planners~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### I35-pt · /industries/djs → Portuguese
+- ~~**I37-pt** /industries/florists~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [invoice app for djs](https://invoicor.com/industries/djs) (live: use it as the source)
-- **Search words:** "programa de faturação para [djs, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I38-pt** /industries/massage-therapists~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### I36-pt · /industries/event-planners → Portuguese
+- ~~**I39-pt** /industries/translators~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [invoice app for event planners](https://invoicor.com/industries/event-planners) (live: use it as the source)
-- **Search words:** "programa de faturação para [event planners, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I40-pt** /industries/copywriters~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### I37-pt · /industries/florists → Portuguese
+- ~~**I41-pt** /industries/social-media-managers~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [invoice app for florists](https://invoicor.com/industries/florists) (live: use it as the source)
-- **Search words:** "programa de faturação para [florists, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I42-pt** /industries/music-teachers~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### I38-pt · /industries/massage-therapists → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [invoice app for massage therapists](https://invoicor.com/industries/massage-therapists) (live: use it as the source)
-- **Search words:** "programa de faturação para [massage therapists, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I39-pt · /industries/translators → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [invoice app for translators](https://invoicor.com/industries/translators) (live: use it as the source)
-- **Search words:** "programa de faturação para [translators, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I40-pt · /industries/copywriters → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [invoice app for copywriters](https://invoicor.com/industries/copywriters) (live: use it as the source)
-- **Search words:** "programa de faturação para [copywriters, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I41-pt · /industries/social-media-managers → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [invoice app for social media managers](https://invoicor.com/industries/social-media-managers) (live: use it as the source)
-- **Search words:** "programa de faturação para [social media managers, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I42-pt · /industries/music-teachers → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [invoice app for music teachers](https://invoicor.com/industries/music-teachers) (live: use it as the source)
-- **Search words:** "programa de faturação para [music teachers, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I43-pt · /industries/bookkeepers → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [invoice app for bookkeepers](https://invoicor.com/industries/bookkeepers) (live: use it as the source)
-- **Search words:** "programa de faturação para [bookkeepers, in Portuguese]"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I43-pt** /industries/bookkeepers~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
 ## I44–I53 in Portuguese
 
@@ -3281,33 +2726,15 @@
 
 ## I144–I152 in Portuguese
 
-[ ] Who invoices: self-employed, freelancers, sellers · 0/3 live in pt
+[ ] Who invoices: self-employed, freelancers, sellers · 0/0 live in pt
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
-### I144-pt · /industries/self-employed → Portuguese
+- ~~**I144-pt** /industries/self-employed~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-- [ ] **Live in pt**
-- **English page:** [invoice app for self employed](https://invoicor.com/industries/self-employed) (live: use it as the source)
-- **Search words:** "programa de faturação para [self employed, in Portuguese]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The self-employed and UK/AU sole traders in any trade: a professional invoice from the phone, the no-VAT note below the threshold, numbering that survives a tax inspection, invoices in the client's currency. Honest: no bookkeeping or tax returns (link accounting compares).
-- **Don't:** The template's content (/templates/freelance-invoice, /templates/no-vat-invoice): link it, don't repeat it; features outside BRAND.md §10.
+- ~~**I145-pt** /industries/freelancers~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
-### I145-pt · /industries/freelancers → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [invoice app for freelancers](https://invoicor.com/industries/freelancers) (live: use it as the source)
-- **Search words:** "programa de faturação para [freelancers, in Portuguese]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Freelancers across fields: foreign clients (currencies, languages, reverse charge), project, hourly and day-rate invoices, chasing payment by re-sending the PDF. Parent of the field pages (designers, developers, writers): link them.
-- **Don't:** The template's content (/templates/freelance-invoice, /templates/hourly-invoice, /templates/day-rate-invoice): link it, don't repeat it; features outside BRAND.md §10.
-
-### I147-pt · /industries/tradespeople → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [invoice app for tradespeople](https://invoicor.com/industries/tradespeople) (live: use it as the source)
-- **Search words:** "programa de faturação para [tradespeople, in Portuguese]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): UK, Irish, Australian and NZ tradespeople (the word they search): labour and materials, CIS or GST notes (hedge, link the country pages), invoicing on site before leaving. Link the trade pages (plumbers, electricians, carpenters).
-- **Don't:** The template's content (/templates/labor-and-materials-invoice): link it, don't repeat it; features outside BRAND.md §10.
+- ~~**I147-pt** /industries/tradespeople~~ skipped in pt: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 
 ## I153–I162 in Portuguese
 

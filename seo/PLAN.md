@@ -8,7 +8,7 @@
 > exists today: [PAGES.md](PAGES.md). Data: [pages/](pages/) (`id`, `brief`,
 > `avoid`), groups and tasks: `scripts/pages-items.mjs`. After any change: `npm run pages`.
 
-**490 / 4,000 pages live** (12%) · planned: 607 English and local pages + 5,428 language versions · **6,525 when everything is built** (fewer after the demand gate parks the weak ones)
+**490 / 4,000 pages live** (12%) · planned: 607 English and local pages + 5,154 language versions · **6,251 when everything is built** (fewer after the demand gate parks the weak ones)
 
 ## How to run
 
@@ -34,10 +34,10 @@ Say which: "do D4" (one page and its language versions), "do D4-de" (one languag
 
 | Category | Page IDs | Groups | Pages done | Pages to build | Languages done |
 |---|---|---|---|---|---|
-| [Trade templates](#trade-templates-t) | T1–T313 | 20 | 65 | 247 | 60/2718 |
+| [Trade templates](#trade-templates-t) | T1–T313 | 20 | 65 | 247 | 60/2582 |
 | [Billing-type templates](#billing-type-templates-b) | B1–B178 | 15 | 0 | 37 | 0/370 |
 | [Invoice types (general documents)](#invoice-types-general-documents-d) | D1–D30 | 2 | 16 | 10 | 65/156 |
-| [Industry pages ("invoice app for …")](#industry-pages-invoice-app-for--i) | I1–I239 | 20 | 47 | 102 | 10/1427 |
+| [Industry pages ("invoice app for …")](#industry-pages-invoice-app-for--i) | I1–I239 | 20 | 47 | 102 | 10/1289 |
 | [Compare pages ("{competitor} alternative")](#compare-pages-competitor-alternative-c) | C1–C97 | 11 | 36 | 57 | none |
 | [Free tools](#free-tools-tl) | TL1–TL113 | 10 | 17 | 71 | 40/680 |
 | [Country pages (English)](#country-pages-english-ct) | CT1–CT39 | 6 | 23 | 16 | 0/10 |
@@ -94,7 +94,7 @@ Rules: [RULES.md § T · Trade templates](RULES.md#t--trade-templates) · every 
 
 ### T1–T20: Trade templates 1–20 (built)
 
-- [x] **T1–T20** · 20/20 live · [languages](#t1t20-in-every-language): 47/127
+- [x] **T1–T20** · 20/20 live · [languages](#t1t20-in-every-language): 47/87
   - [x] **T1** [/templates/photography](https://invoicor.com/templates/photography) photography invoice template
   - [x] **T2** [/templates/plumbing](https://invoicor.com/templates/plumbing) plumbing invoice template
   - [x] **T3** [/templates/hvac](https://invoicor.com/templates/hvac) hvac invoice template
@@ -118,7 +118,7 @@ Rules: [RULES.md § T · Trade templates](RULES.md#t--trade-templates) · every 
 
 ### T21–T35: Trade templates 21–35 (built)
 
-- [x] **T21–T35** · 15/15 live · [languages](#t21t35-in-every-language): 8/55
+- [x] **T21–T35** · 15/15 live · [languages](#t21t35-in-every-language): 8/25
   - [x] **T21** [/templates/virtual-assistant](https://invoicor.com/templates/virtual-assistant) virtual assistant invoice template
   - [x] **T22** [/templates/pet-sitting](https://invoicor.com/templates/pet-sitting) pet sitting invoice template
   - [x] **T23** [/templates/makeup-artist](https://invoicor.com/templates/makeup-artist) makeup artist invoice template
@@ -137,7 +137,7 @@ Rules: [RULES.md § T · Trade templates](RULES.md#t--trade-templates) · every 
 
 ### T36–T50: Trade templates 36–50 (built)
 
-- [x] **T36–T50** · 15/15 live · [languages](#t36t50-in-every-language): 5/65
+- [x] **T36–T50** · 15/15 live · [languages](#t36t50-in-every-language): 5/35
   - [x] **T36** [/templates/appliance-repair](https://invoicor.com/templates/appliance-repair) appliance repair invoice template
   - [x] **T37** [/templates/junk-removal](https://invoicor.com/templates/junk-removal) junk removal invoice template
   - [x] **T38** [/templates/carpet-cleaning](https://invoicor.com/templates/carpet-cleaning) carpet cleaning invoice template
@@ -266,7 +266,7 @@ Rules: [RULES.md § T · Trade templates](RULES.md#t--trade-templates) · every 
 
 ### T141–T156: Trades with demand of their own: auto repair, auto body, architect …
 
-- [x] **T141–T156** · 15/15 live · 1 parked · [languages](#t141t156-in-every-language): 0/141
+- [x] **T141–T156** · 15/15 live · 1 parked · [languages](#t141t156-in-every-language): 0/105
   - [x] **T141** [/templates/auto-repair](https://invoicor.com/templates/auto-repair) auto repair invoice template
   - [x] **T145** [/templates/architect](https://invoicor.com/templates/architect) architect invoice template
   - [x] **T146** [/templates/real-estate](https://invoicor.com/templates/real-estate) real estate invoice template
@@ -775,7 +775,7 @@ Rules: [RULES.md § I · Industry pages ("invoice app for …")](RULES.md#i--ind
 
 ### I1–I20: Industry pages 1–20 (built)
 
-- [x] **I1–I20** · 20/20 live · [languages](#i1i20-in-every-language): 8/192
+- [x] **I1–I20** · 20/20 live · [languages](#i1i20-in-every-language): 8/132
   - [x] **I1** [/industries/plumbers-hvac](https://invoicor.com/industries/plumbers-hvac) invoice app for plumbers
   - [x] **I2** [/industries/freelance-designers](https://invoicor.com/industries/freelance-designers) invoicing app for freelance designers
   - [x] **I3** [/industries/landscaping-lawn-care](https://invoicor.com/industries/landscaping-lawn-care) landscaping invoicing software
@@ -799,7 +799,7 @@ Rules: [RULES.md § I · Industry pages ("invoice app for …")](RULES.md#i--ind
 
 ### I21–I32: Industry pages 21–32 (built)
 
-- [x] **I21–I32** · 12/12 live · [languages](#i21i32-in-every-language): 1/112
+- [x] **I21–I32** · 12/12 live · [languages](#i21i32-in-every-language): 1/76
   - [x] **I21** [/industries/carpenters](https://invoicor.com/industries/carpenters) invoice app for carpenters
   - [x] **I22** [/industries/flooring-installers](https://invoicor.com/industries/flooring-installers) invoice app for flooring installers
   - [x] **I23** [/industries/tile-installers](https://invoicor.com/industries/tile-installers) invoice app for tile installers
@@ -815,7 +815,7 @@ Rules: [RULES.md § I · Industry pages ("invoice app for …")](RULES.md#i--ind
 
 ### I33–I43: Industry pages 33–43 (built)
 
-- [x] **I33–I43** · 11/11 live · [languages](#i33i43-in-every-language): 1/103
+- [x] **I33–I43** · 11/11 live · [languages](#i33i43-in-every-language): 1/70
   - [x] **I33** [/industries/carpet-cleaners](https://invoicor.com/industries/carpet-cleaners) invoice app for carpet cleaners
   - [x] **I34** [/industries/interior-designers](https://invoicor.com/industries/interior-designers) invoice app for interior designers
   - [x] **I35** [/industries/djs](https://invoicor.com/industries/djs) invoice app for djs
@@ -958,7 +958,7 @@ Rules: [RULES.md § I · Industry pages ("invoice app for …")](RULES.md#i--ind
 
 ### I144–I152: Who invoices: self-employed, freelancers, sellers
 
-- [x] **I144–I152** · 4/4 live · 5 parked · [languages](#i144i152-in-every-language): 0/30
+- [x] **I144–I152** · 4/4 live · 5 parked · [languages](#i144i152-in-every-language): 0/21
   - [x] **I148** [/industries/home-service-businesses](https://invoicor.com/industries/home-service-businesses) invoice app for home service businesses
   - [x] **I144** [/industries/self-employed](https://invoicor.com/industries/self-employed) invoice app for self employed
   - [x] **I145** [/industries/freelancers](https://invoicor.com/industries/freelancers) invoice app for freelancers
@@ -1667,8 +1667,8 @@ Trade templates 1–20 (built) · 20 pages
 - [ ] [**T1–T20 in Danish**](plan/languages/da.md#t1t20-in-danish) · 7/12
 - [ ] [**T1–T20 in Norwegian (Bokmål)**](plan/languages/nb.md#t1t20-in-norwegian-bokmål) · 8/18
 - [ ] [**T1–T20 in Italian**](plan/languages/it.md#t1t20-in-italian) · 0/0
-- [ ] [**T1–T20 in Portuguese**](plan/languages/pt.md#t1t20-in-portuguese) · 0/20
-- [ ] [**T1–T20 in Polish**](plan/languages/pl.md#t1t20-in-polish) · 0/20
+- [ ] [**T1–T20 in Portuguese**](plan/languages/pt.md#t1t20-in-portuguese) · 0/0
+- [ ] [**T1–T20 in Polish**](plan/languages/pl.md#t1t20-in-polish) · 0/0
 
 ### T21–T35 in every language
 
@@ -1682,8 +1682,8 @@ Trade templates 21–35 (built) · 15 pages
 - [x] [**T21–T35 in Danish**](plan/languages/da.md#t21t35-in-danish) · 3/3
 - [ ] [**T21–T35 in Norwegian (Bokmål)**](plan/languages/nb.md#t21t35-in-norwegian-bokmål) · 1/8
 - [ ] [**T21–T35 in Italian**](plan/languages/it.md#t21t35-in-italian) · 0/0
-- [ ] [**T21–T35 in Portuguese**](plan/languages/pt.md#t21t35-in-portuguese) · 0/15
-- [ ] [**T21–T35 in Polish**](plan/languages/pl.md#t21t35-in-polish) · 0/15
+- [ ] [**T21–T35 in Portuguese**](plan/languages/pt.md#t21t35-in-portuguese) · 0/0
+- [ ] [**T21–T35 in Polish**](plan/languages/pl.md#t21t35-in-polish) · 0/0
 
 ### T36–T50 in every language
 
@@ -1697,8 +1697,8 @@ Trade templates 36–50 (built) · 15 pages
 - [ ] [**T36–T50 in Danish**](plan/languages/da.md#t36t50-in-danish) · 0/4
 - [ ] [**T36–T50 in Norwegian (Bokmål)**](plan/languages/nb.md#t36t50-in-norwegian-bokmål) · 1/9
 - [ ] [**T36–T50 in Italian**](plan/languages/it.md#t36t50-in-italian) · 0/0
-- [ ] [**T36–T50 in Portuguese**](plan/languages/pt.md#t36t50-in-portuguese) · 0/15
-- [ ] [**T36–T50 in Polish**](plan/languages/pl.md#t36t50-in-polish) · 0/15
+- [ ] [**T36–T50 in Portuguese**](plan/languages/pt.md#t36t50-in-portuguese) · 0/0
+- [ ] [**T36–T50 in Polish**](plan/languages/pl.md#t36t50-in-polish) · 0/0
 
 ### T51–T60 in every language
 
@@ -1786,9 +1786,9 @@ Trades with demand of their own: auto repair, auto body, architect … · 15 pag
 - [ ] [**T141–T156 in Swedish**](plan/languages/sv.md#t141t156-in-swedish) · 0/15
 - [ ] [**T141–T156 in Danish**](plan/languages/da.md#t141t156-in-danish) · 0/15
 - [ ] [**T141–T156 in Norwegian (Bokmål)**](plan/languages/nb.md#t141t156-in-norwegian-bokmål) · 0/15
-- [ ] [**T141–T156 in Italian**](plan/languages/it.md#t141t156-in-italian) · 0/6
-- [ ] [**T141–T156 in Portuguese**](plan/languages/pt.md#t141t156-in-portuguese) · 0/15
-- [ ] [**T141–T156 in Polish**](plan/languages/pl.md#t141t156-in-polish) · 0/15
+- [ ] [**T141–T156 in Italian**](plan/languages/it.md#t141t156-in-italian) · 0/0
+- [ ] [**T141–T156 in Portuguese**](plan/languages/pt.md#t141t156-in-portuguese) · 0/0
+- [ ] [**T141–T156 in Polish**](plan/languages/pl.md#t141t156-in-polish) · 0/0
 
 ### T157–T174 in every language
 
@@ -1966,9 +1966,9 @@ Industry pages 1–20 (built) · 20 pages
 - [ ] [**I1–I20 in Swedish**](plan/languages/sv.md#i1i20-in-swedish) · 0/20
 - [ ] [**I1–I20 in Danish**](plan/languages/da.md#i1i20-in-danish) · 0/20
 - [ ] [**I1–I20 in Norwegian (Bokmål)**](plan/languages/nb.md#i1i20-in-norwegian-bokmål) · 0/20
-- [ ] [**I1–I20 in Italian**](plan/languages/it.md#i1i20-in-italian) · 0/20
-- [ ] [**I1–I20 in Portuguese**](plan/languages/pt.md#i1i20-in-portuguese) · 0/20
-- [ ] [**I1–I20 in Polish**](plan/languages/pl.md#i1i20-in-polish) · 0/20
+- [ ] [**I1–I20 in Italian**](plan/languages/it.md#i1i20-in-italian) · 0/0
+- [ ] [**I1–I20 in Portuguese**](plan/languages/pt.md#i1i20-in-portuguese) · 0/0
+- [ ] [**I1–I20 in Polish**](plan/languages/pl.md#i1i20-in-polish) · 0/0
 
 ### I21–I32 in every language
 
@@ -1981,9 +1981,9 @@ Industry pages 21–32 (built) · 12 pages
 - [ ] [**I21–I32 in Swedish**](plan/languages/sv.md#i21i32-in-swedish) · 0/12
 - [ ] [**I21–I32 in Danish**](plan/languages/da.md#i21i32-in-danish) · 0/12
 - [ ] [**I21–I32 in Norwegian (Bokmål)**](plan/languages/nb.md#i21i32-in-norwegian-bokmål) · 0/12
-- [ ] [**I21–I32 in Italian**](plan/languages/it.md#i21i32-in-italian) · 0/12
-- [ ] [**I21–I32 in Portuguese**](plan/languages/pt.md#i21i32-in-portuguese) · 0/12
-- [ ] [**I21–I32 in Polish**](plan/languages/pl.md#i21i32-in-polish) · 0/12
+- [ ] [**I21–I32 in Italian**](plan/languages/it.md#i21i32-in-italian) · 0/0
+- [ ] [**I21–I32 in Portuguese**](plan/languages/pt.md#i21i32-in-portuguese) · 0/0
+- [ ] [**I21–I32 in Polish**](plan/languages/pl.md#i21i32-in-polish) · 0/0
 
 ### I33–I43 in every language
 
@@ -1996,9 +1996,9 @@ Industry pages 33–43 (built) · 11 pages
 - [ ] [**I33–I43 in Swedish**](plan/languages/sv.md#i33i43-in-swedish) · 0/11
 - [ ] [**I33–I43 in Danish**](plan/languages/da.md#i33i43-in-danish) · 0/11
 - [ ] [**I33–I43 in Norwegian (Bokmål)**](plan/languages/nb.md#i33i43-in-norwegian-bokmål) · 0/11
-- [ ] [**I33–I43 in Italian**](plan/languages/it.md#i33i43-in-italian) · 0/11
-- [ ] [**I33–I43 in Portuguese**](plan/languages/pt.md#i33i43-in-portuguese) · 0/11
-- [ ] [**I33–I43 in Polish**](plan/languages/pl.md#i33i43-in-polish) · 0/11
+- [ ] [**I33–I43 in Italian**](plan/languages/it.md#i33i43-in-italian) · 0/0
+- [ ] [**I33–I43 in Portuguese**](plan/languages/pt.md#i33i43-in-portuguese) · 0/0
+- [ ] [**I33–I43 in Polish**](plan/languages/pl.md#i33i43-in-polish) · 0/0
 
 ### I44–I53 in every language
 
@@ -2116,9 +2116,9 @@ Who invoices: self-employed, freelancers, sellers · 3 pages
 - [ ] [**I144–I152 in Swedish**](plan/languages/sv.md#i144i152-in-swedish) · 0/3
 - [ ] [**I144–I152 in Danish**](plan/languages/da.md#i144i152-in-danish) · 0/3
 - [ ] [**I144–I152 in Norwegian (Bokmål)**](plan/languages/nb.md#i144i152-in-norwegian-bokmål) · 0/3
-- [ ] [**I144–I152 in Italian**](plan/languages/it.md#i144i152-in-italian) · 0/3
-- [ ] [**I144–I152 in Portuguese**](plan/languages/pt.md#i144i152-in-portuguese) · 0/3
-- [ ] [**I144–I152 in Polish**](plan/languages/pl.md#i144i152-in-polish) · 0/3
+- [ ] [**I144–I152 in Italian**](plan/languages/it.md#i144i152-in-italian) · 0/0
+- [ ] [**I144–I152 in Portuguese**](plan/languages/pt.md#i144i152-in-portuguese) · 0/0
+- [ ] [**I144–I152 in Polish**](plan/languages/pl.md#i144i152-in-polish) · 0/0
 
 ### I153–I162 in every language
 

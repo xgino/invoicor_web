@@ -7,7 +7,7 @@
 > `npm run pages:gaps -- de` (a language), `-- de D` (and a letter). Data: [pages/](pages/);
 > then `npm run pages`.
 
-**1,109 language versions missing** for 155 of 170 live pages · 1,109 can be written now, 0 wait for a task (the **Needs** column).
+**835 language versions missing** for 142 of 170 live pages · 835 can be written now, 0 wait for a task (the **Needs** column).
 
 Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet), **–** parked on purpose (no local demand; the reason is in its row).
 
@@ -15,9 +15,9 @@ Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet
 
 | Category | Live pages | Complete | Missing | Needs | de | es | fr | nl | sv | da | nb | it | pt | pl |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [T · Trade templates](#t-trade-templates) | 65 | 0 | 328 | none | 20 | 34 | 33 | 26 | 15 | 24 | 40 | 6 | 65 | 65 |
+| [T · Trade templates](#t-trade-templates) | 65 | 13 | 192 | none | 20 | 34 | 33 | 26 | 15 | 24 | 40 |  |  |  |
 | [D · Invoice types (general documents)](#d-invoice-types-general-documents) | 14 | 5 | 12 | none |  | 3 |  |  | 1 | 1 | 7 |  |  |  |
-| [I · Industry pages ("invoice app for …")](#i-industry-pages-invoice-app-for-) | 46 | 0 | 427 | none | 13 | 46 | 46 | 46 | 46 | 46 | 46 | 46 | 46 | 46 |
+| [I · Industry pages ("invoice app for …")](#i-industry-pages-invoice-app-for-) | 46 | 0 | 289 | none | 13 | 46 | 46 | 46 | 46 | 46 | 46 |  |  |  |
 | [TL · Free tools](#tl-free-tools) | 15 | 4 | 110 | none | 11 | 11 | 11 | 11 | 11 | 11 | 11 | 11 | 11 | 11 |
 | [CT · Country pages (English)](#ct-country-pages-english) | 1 | 0 | 10 | none | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 | [G · Generators](#g-generators) | 9 | 1 | 80 | none | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 |
@@ -28,71 +28,71 @@ Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet
 
 | ID | Page | Needs | de | es | fr | nl | sv | da | nb | it | pt | pl |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| T1 | /templates/photography |  | ✓ | ✓ | ◦ | ✓ | – | ◦ | ✓ | – | · | · |
-| T2 | /templates/plumbing |  | – | ✓ | ✓ | ✓ | – | ✓ | ✓ | – | · | · |
-| T3 | /templates/hvac |  | ✓ | ◦ | ◦ | ◦ | – | – | – | – | · | · |
-| T4 | /templates/freelance-design |  | ✓ | ◦ | ✓ | ✓ | – | ◦ | ◦ | – | · | · |
-| T5 | /templates/handyman |  | ◦ | – | ◦ | – | – | – | ◦ | – | · | · |
-| T6 | /templates/videography |  | – | – | – | – | – | – | ◦ | – | · | · |
-| T7 | /templates/landscaping |  | – | ✓ | ◦ | ✓ | – | ✓ | ◦ | – | · | · |
-| T8 | /templates/consulting |  | ✓ | ◦ | ✓ | ◦ | – | ✓ | ◦ | – | · | · |
-| T9 | /templates/cleaning-services |  | ✓ | ✓ | ✓ | ✓ | – | ✓ | ✓ | – | · | · |
-| T10 | /templates/auto-detailing |  | – | ✓ | ◦ | ◦ | – | – | ✓ | – | · | · |
-| T11 | /templates/electrician |  | – | ✓ | ✓ | ◦ | – | ✓ | ✓ | – | · | · |
-| T12 | /templates/construction |  | – | ◦ | ✓ | ✓ | – | ◦ | ◦ | – | · | · |
-| T13 | /templates/roofing |  | – | – | ◦ | – | – | – | ◦ | – | · | · |
-| T14 | /templates/painting |  | ✓ | ✓ | ✓ | ✓ | – | ✓ | ✓ | – | · | · |
-| T15 | /templates/web-development |  | ✓ | ◦ | ◦ | ◦ | – | ◦ | ◦ | – | · | · |
-| T16 | /templates/personal-training |  | – | ◦ | ◦ | ✓ | – | ✓ | ✓ | – | · | · |
-| T17 | /templates/tutoring |  | – | ✓ | ✓ | ✓ | – | ◦ | ✓ | – | · | · |
-| T18 | /templates/catering |  | ◦ | ◦ | ◦ | ◦ | – | – | ◦ | – | · | · |
-| T19 | /templates/moving |  | – | ◦ | – | – | – | – | ◦ | – | · | · |
-| T20 | /templates/pest-control |  | – | – | – | – | – | – | – | – | · | · |
-| T21 | /templates/virtual-assistant |  | – | – | – | – | – | – | – | – | · | · |
-| T22 | /templates/pet-sitting |  | – | – | – | – | – | – | ◦ | – | · | · |
-| T23 | /templates/makeup-artist |  | – | ◦ | – | – | – | – | ◦ | – | · | · |
-| T24 | /templates/carpentry |  | – | ✓ | ✓ | – | – | ✓ | ✓ | – | · | · |
-| T25 | /templates/flooring |  | – | – | – | – | – | – | ◦ | – | · | · |
-| T26 | /templates/tile-installation |  | ✓ | – | ✓ | – | – | – | – | – | · | · |
-| T27 | /templates/drywall |  | ◦ | – | ◦ | ◦ | – | – | – | – | · | · |
-| T28 | /templates/masonry |  | ◦ | ◦ | · | – | – | ✓ | ◦ | – | · | · |
-| T29 | /templates/fence-installation |  | – | – | – | – | – | – | – | – | · | · |
-| T30 | /templates/pool-service |  | – | – | – | – | – | – | – | – | · | · |
-| T31 | /templates/window-cleaning |  | – | – | – | ◦ | – | ✓ | – | – | · | · |
-| T32 | /templates/pressure-washing |  | – | – | – | – | – | – | – | – | · | · |
-| T33 | /templates/tree-service |  | – | – | – | – | – | – | ◦ | – | · | · |
-| T34 | /templates/snow-removal |  | – | – | – | – | – | – | ◦ | – | · | · |
-| T35 | /templates/locksmith |  | – | ◦ | ◦ | – | – | – | ◦ | – | · | · |
-| T36 | /templates/appliance-repair |  | – | ◦ | – | – | – | ◦ | – | – | · | · |
-| T37 | /templates/junk-removal |  | – | – | – | – | – | – | ◦ | – | · | · |
-| T38 | /templates/carpet-cleaning |  | – | – | – | – | – | – | – | – | · | · |
-| T39 | /templates/interior-design |  | – | ◦ | ◦ | – | – | – | ◦ | – | · | · |
-| T40 | /templates/remodeling |  | – | ✓ | – | – | – | – | – | – | · | · |
-| T41 | /templates/garage-door-repair |  | – | – | – | – | – | – | – | – | · | · |
-| T42 | /templates/dj |  | ◦ | ◦ | – | ◦ | – | ◦ | ◦ | – | · | · |
-| T43 | /templates/event-planning |  | – | – | – | – | – | – | ◦ | – | · | · |
-| T44 | /templates/florist |  | – | – | ◦ | ◦ | – | – | – | – | · | · |
-| T45 | /templates/massage-therapy |  | – | ◦ | ◦ | ◦ | – | ◦ | ◦ | – | · | · |
-| T46 | /templates/translation |  | ✓ | ◦ | ◦ | – | – | – | ◦ | – | · | · |
-| T47 | /templates/copywriting |  | – | ◦ | ◦ | – | – | – | ◦ | – | · | · |
-| T48 | /templates/social-media-management |  | – | ◦ | ◦ | – | – | – | – | – | · | · |
-| T49 | /templates/music-lessons |  | ✓ | ◦ | – | ✓ | – | ◦ | ✓ | – | · | · |
-| T50 | /templates/bookkeeping |  | – | – | – | – | – | – | ◦ | – | · | · |
-| T141 | /templates/auto-repair |  | · | · | · | · | · | · | · | – | · | · |
-| T142 | /templates/auto-body |  | · | · | · | · | · | · | · | – | · | · |
-| T143 | /templates/dog-grooming |  | · | · | · | · | · | · | · | – | · | · |
-| T144 | /templates/hair-salon |  | · | · | · | · | · | · | · | – | · | · |
-| T145 | /templates/architect |  | · | · | · | · | · | · | · | · | · | · |
-| T146 | /templates/real-estate |  | · | · | · | · | · | · | · | · | · | · |
-| T147 | /templates/equipment-rental |  | · | · | · | · | · | · | · | · | · | · |
-| T148 | /templates/private-investigator |  | · | · | · | · | · | · | · | · | · | · |
-| T149 | /templates/phone-repair |  | · | · | · | · | · | · | · | · | · | · |
-| T151 | /templates/upholstery |  | · | · | · | · | · | · | · | · | · | · |
-| T152 | /templates/life-coaching |  | · | · | · | · | · | · | · | – | · | · |
-| T153 | /templates/bartending |  | · | · | · | · | · | · | · | – | · | · |
-| T154 | /templates/plastering |  | · | · | · | · | · | · | · | – | · | · |
-| T155 | /templates/concrete |  | · | · | · | · | · | · | · | – | · | · |
-| T156 | /templates/event-venue |  | · | · | · | · | · | · | · | – | · | · |
+| T1 | /templates/photography |  | ✓ | ✓ | ◦ | ✓ | – | ◦ | ✓ | – | – | – |
+| T2 | /templates/plumbing | complete | – | ✓ | ✓ | ✓ | – | ✓ | ✓ | – | – | – |
+| T3 | /templates/hvac |  | ✓ | ◦ | ◦ | ◦ | – | – | – | – | – | – |
+| T4 | /templates/freelance-design |  | ✓ | ◦ | ✓ | ✓ | – | ◦ | ◦ | – | – | – |
+| T5 | /templates/handyman |  | ◦ | – | ◦ | – | – | – | ◦ | – | – | – |
+| T6 | /templates/videography |  | – | – | – | – | – | – | ◦ | – | – | – |
+| T7 | /templates/landscaping |  | – | ✓ | ◦ | ✓ | – | ✓ | ◦ | – | – | – |
+| T8 | /templates/consulting |  | ✓ | ◦ | ✓ | ◦ | – | ✓ | ◦ | – | – | – |
+| T9 | /templates/cleaning-services | complete | ✓ | ✓ | ✓ | ✓ | – | ✓ | ✓ | – | – | – |
+| T10 | /templates/auto-detailing |  | – | ✓ | ◦ | ◦ | – | – | ✓ | – | – | – |
+| T11 | /templates/electrician |  | – | ✓ | ✓ | ◦ | – | ✓ | ✓ | – | – | – |
+| T12 | /templates/construction |  | – | ◦ | ✓ | ✓ | – | ◦ | ◦ | – | – | – |
+| T13 | /templates/roofing |  | – | – | ◦ | – | – | – | ◦ | – | – | – |
+| T14 | /templates/painting | complete | ✓ | ✓ | ✓ | ✓ | – | ✓ | ✓ | – | – | – |
+| T15 | /templates/web-development |  | ✓ | ◦ | ◦ | ◦ | – | ◦ | ◦ | – | – | – |
+| T16 | /templates/personal-training |  | – | ◦ | ◦ | ✓ | – | ✓ | ✓ | – | – | – |
+| T17 | /templates/tutoring |  | – | ✓ | ✓ | ✓ | – | ◦ | ✓ | – | – | – |
+| T18 | /templates/catering |  | ◦ | ◦ | ◦ | ◦ | – | – | ◦ | – | – | – |
+| T19 | /templates/moving |  | – | ◦ | – | – | – | – | ◦ | – | – | – |
+| T20 | /templates/pest-control | complete | – | – | – | – | – | – | – | – | – | – |
+| T21 | /templates/virtual-assistant | complete | – | – | – | – | – | – | – | – | – | – |
+| T22 | /templates/pet-sitting |  | – | – | – | – | – | – | ◦ | – | – | – |
+| T23 | /templates/makeup-artist |  | – | ◦ | – | – | – | – | ◦ | – | – | – |
+| T24 | /templates/carpentry | complete | – | ✓ | ✓ | – | – | ✓ | ✓ | – | – | – |
+| T25 | /templates/flooring |  | – | – | – | – | – | – | ◦ | – | – | – |
+| T26 | /templates/tile-installation | complete | ✓ | – | ✓ | – | – | – | – | – | – | – |
+| T27 | /templates/drywall |  | ◦ | – | ◦ | ◦ | – | – | – | – | – | – |
+| T28 | /templates/masonry |  | ◦ | ◦ | · | – | – | ✓ | ◦ | – | – | – |
+| T29 | /templates/fence-installation | complete | – | – | – | – | – | – | – | – | – | – |
+| T30 | /templates/pool-service | complete | – | – | – | – | – | – | – | – | – | – |
+| T31 | /templates/window-cleaning |  | – | – | – | ◦ | – | ✓ | – | – | – | – |
+| T32 | /templates/pressure-washing | complete | – | – | – | – | – | – | – | – | – | – |
+| T33 | /templates/tree-service |  | – | – | – | – | – | – | ◦ | – | – | – |
+| T34 | /templates/snow-removal |  | – | – | – | – | – | – | ◦ | – | – | – |
+| T35 | /templates/locksmith |  | – | ◦ | ◦ | – | – | – | ◦ | – | – | – |
+| T36 | /templates/appliance-repair |  | – | ◦ | – | – | – | ◦ | – | – | – | – |
+| T37 | /templates/junk-removal |  | – | – | – | – | – | – | ◦ | – | – | – |
+| T38 | /templates/carpet-cleaning | complete | – | – | – | – | – | – | – | – | – | – |
+| T39 | /templates/interior-design |  | – | ◦ | ◦ | – | – | – | ◦ | – | – | – |
+| T40 | /templates/remodeling | complete | – | ✓ | – | – | – | – | – | – | – | – |
+| T41 | /templates/garage-door-repair | complete | – | – | – | – | – | – | – | – | – | – |
+| T42 | /templates/dj |  | ◦ | ◦ | – | ◦ | – | ◦ | ◦ | – | – | – |
+| T43 | /templates/event-planning |  | – | – | – | – | – | – | ◦ | – | – | – |
+| T44 | /templates/florist |  | – | – | ◦ | ◦ | – | – | – | – | – | – |
+| T45 | /templates/massage-therapy |  | – | ◦ | ◦ | ◦ | – | ◦ | ◦ | – | – | – |
+| T46 | /templates/translation |  | ✓ | ◦ | ◦ | – | – | – | ◦ | – | – | – |
+| T47 | /templates/copywriting |  | – | ◦ | ◦ | – | – | – | ◦ | – | – | – |
+| T48 | /templates/social-media-management |  | – | ◦ | ◦ | – | – | – | – | – | – | – |
+| T49 | /templates/music-lessons |  | ✓ | ◦ | – | ✓ | – | ◦ | ✓ | – | – | – |
+| T50 | /templates/bookkeeping |  | – | – | – | – | – | – | ◦ | – | – | – |
+| T141 | /templates/auto-repair |  | · | · | · | · | · | · | · | – | – | – |
+| T142 | /templates/auto-body |  | · | · | · | · | · | · | · | – | – | – |
+| T143 | /templates/dog-grooming |  | · | · | · | · | · | · | · | – | – | – |
+| T144 | /templates/hair-salon |  | · | · | · | · | · | · | · | – | – | – |
+| T145 | /templates/architect |  | · | · | · | · | · | · | · | – | – | – |
+| T146 | /templates/real-estate |  | · | · | · | · | · | · | · | – | – | – |
+| T147 | /templates/equipment-rental |  | · | · | · | · | · | · | · | – | – | – |
+| T148 | /templates/private-investigator |  | · | · | · | · | · | · | · | – | – | – |
+| T149 | /templates/phone-repair |  | · | · | · | · | · | · | · | – | – | – |
+| T151 | /templates/upholstery |  | · | · | · | · | · | · | · | – | – | – |
+| T152 | /templates/life-coaching |  | · | · | · | · | · | · | · | – | – | – |
+| T153 | /templates/bartending |  | · | · | · | · | · | · | · | – | – | – |
+| T154 | /templates/plastering |  | · | · | · | · | · | · | · | – | – | – |
+| T155 | /templates/concrete |  | · | · | · | · | · | · | · | – | – | – |
+| T156 | /templates/event-venue |  | · | · | · | · | · | · | · | – | – | – |
 
 ## D Invoice types (general documents)
 
@@ -117,52 +117,52 @@ Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet
 
 | ID | Page | Needs | de | es | fr | nl | sv | da | nb | it | pt | pl |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| I1 | /industries/plumbers-hvac |  | ✓ | · | · | · | · | · | · | · | · | · |
-| I2 | /industries/freelance-designers |  | ◦ | · | · | · | · | · | · | · | · | · |
-| I3 | /industries/landscaping-lawn-care |  | ✓ | · | · | · | · | · | · | · | · | · |
-| I4 | /industries/electricians |  | ✓ | · | · | · | · | · | · | · | · | · |
-| I5 | /industries/general-contractors |  | – | · | · | · | · | · | · | · | · | · |
-| I6 | /industries/photographers-videographers |  | ✓ | · | · | · | · | · | · | · | · | · |
-| I7 | /industries/consultants-coaches |  | ✓ | · | · | · | · | · | · | · | · | · |
-| I8 | /industries/cleaning-services |  | ✓ | · | · | · | · | · | · | · | · | · |
-| I9 | /industries/personal-trainers |  | ✓ | · | · | · | · | · | · | · | · | · |
-| I10 | /industries/auto-detailing-mechanics |  | – | · | · | · | · | · | · | · | · | · |
-| I11 | /industries/roofers |  | ◦ | · | · | · | · | · | · | · | · | · |
-| I12 | /industries/painters |  | ✓ | · | · | · | · | · | · | · | · | · |
-| I13 | /industries/web-developers |  | ◦ | · | · | · | · | · | · | · | · | · |
-| I14 | /industries/tutors |  | – | · | · | · | · | · | · | · | · | · |
-| I15 | /industries/caterers |  | ◦ | · | · | · | · | · | · | · | · | · |
-| I16 | /industries/movers |  | – | · | · | · | · | · | · | · | · | · |
-| I17 | /industries/pest-control |  | – | · | · | · | · | · | · | · | · | · |
-| I18 | /industries/virtual-assistants |  | – | · | · | · | · | · | · | · | · | · |
-| I19 | /industries/pet-care |  | – | · | · | · | · | · | · | · | · | · |
-| I20 | /industries/hair-makeup-artists |  | – | · | · | · | · | · | · | · | · | · |
-| I21 | /industries/carpenters |  | ◦ | · | · | · | · | · | · | · | · | · |
-| I22 | /industries/flooring-installers |  | ◦ | · | · | · | · | · | · | · | · | · |
-| I23 | /industries/tile-installers |  | ✓ | · | · | · | · | · | · | · | · | · |
-| I24 | /industries/masons |  | ◦ | · | · | · | · | · | · | · | · | · |
-| I25 | /industries/pool-service |  | – | · | · | · | · | · | · | · | · | · |
-| I26 | /industries/window-cleaners |  | – | · | · | · | · | · | · | · | · | · |
-| I27 | /industries/pressure-washing |  | – | · | · | · | · | · | · | · | · | · |
-| I28 | /industries/tree-service |  | – | · | · | · | · | · | · | · | · | · |
-| I29 | /industries/snow-removal |  | – | · | · | · | · | · | · | · | · | · |
-| I30 | /industries/locksmiths |  | – | · | · | · | · | · | · | · | · | · |
-| I31 | /industries/appliance-repair |  | – | · | · | · | · | · | · | · | · | · |
-| I32 | /industries/junk-removal |  | – | · | · | · | · | · | · | · | · | · |
-| I33 | /industries/carpet-cleaners |  | – | · | · | · | · | · | · | · | · | · |
-| I34 | /industries/interior-designers |  | – | · | · | · | · | · | · | · | · | · |
-| I35 | /industries/djs |  | ✓ | · | · | · | · | · | · | · | · | · |
-| I36 | /industries/event-planners |  | – | · | · | · | · | · | · | · | · | · |
-| I37 | /industries/florists |  | – | · | · | · | · | · | · | · | · | · |
-| I38 | /industries/massage-therapists |  | ◦ | · | · | · | · | · | · | · | · | · |
-| I39 | /industries/translators |  | ◦ | · | · | · | · | · | · | · | · | · |
-| I40 | /industries/copywriters |  | ◦ | · | · | · | · | · | · | · | · | · |
-| I41 | /industries/social-media-managers |  | – | · | · | · | · | · | · | · | · | · |
-| I42 | /industries/music-teachers |  | – | · | · | · | · | · | · | · | · | · |
-| I43 | /industries/bookkeepers |  | – | · | · | · | · | · | · | · | · | · |
-| I144 | /industries/self-employed |  | · | · | · | · | · | · | · | · | · | · |
-| I145 | /industries/freelancers |  | · | · | · | · | · | · | · | · | · | · |
-| I147 | /industries/tradespeople |  | · | · | · | · | · | · | · | · | · | · |
+| I1 | /industries/plumbers-hvac |  | ✓ | · | · | · | · | · | · | – | – | – |
+| I2 | /industries/freelance-designers |  | ◦ | · | · | · | · | · | · | – | – | – |
+| I3 | /industries/landscaping-lawn-care |  | ✓ | · | · | · | · | · | · | – | – | – |
+| I4 | /industries/electricians |  | ✓ | · | · | · | · | · | · | – | – | – |
+| I5 | /industries/general-contractors |  | – | · | · | · | · | · | · | – | – | – |
+| I6 | /industries/photographers-videographers |  | ✓ | · | · | · | · | · | · | – | – | – |
+| I7 | /industries/consultants-coaches |  | ✓ | · | · | · | · | · | · | – | – | – |
+| I8 | /industries/cleaning-services |  | ✓ | · | · | · | · | · | · | – | – | – |
+| I9 | /industries/personal-trainers |  | ✓ | · | · | · | · | · | · | – | – | – |
+| I10 | /industries/auto-detailing-mechanics |  | – | · | · | · | · | · | · | – | – | – |
+| I11 | /industries/roofers |  | ◦ | · | · | · | · | · | · | – | – | – |
+| I12 | /industries/painters |  | ✓ | · | · | · | · | · | · | – | – | – |
+| I13 | /industries/web-developers |  | ◦ | · | · | · | · | · | · | – | – | – |
+| I14 | /industries/tutors |  | – | · | · | · | · | · | · | – | – | – |
+| I15 | /industries/caterers |  | ◦ | · | · | · | · | · | · | – | – | – |
+| I16 | /industries/movers |  | – | · | · | · | · | · | · | – | – | – |
+| I17 | /industries/pest-control |  | – | · | · | · | · | · | · | – | – | – |
+| I18 | /industries/virtual-assistants |  | – | · | · | · | · | · | · | – | – | – |
+| I19 | /industries/pet-care |  | – | · | · | · | · | · | · | – | – | – |
+| I20 | /industries/hair-makeup-artists |  | – | · | · | · | · | · | · | – | – | – |
+| I21 | /industries/carpenters |  | ◦ | · | · | · | · | · | · | – | – | – |
+| I22 | /industries/flooring-installers |  | ◦ | · | · | · | · | · | · | – | – | – |
+| I23 | /industries/tile-installers |  | ✓ | · | · | · | · | · | · | – | – | – |
+| I24 | /industries/masons |  | ◦ | · | · | · | · | · | · | – | – | – |
+| I25 | /industries/pool-service |  | – | · | · | · | · | · | · | – | – | – |
+| I26 | /industries/window-cleaners |  | – | · | · | · | · | · | · | – | – | – |
+| I27 | /industries/pressure-washing |  | – | · | · | · | · | · | · | – | – | – |
+| I28 | /industries/tree-service |  | – | · | · | · | · | · | · | – | – | – |
+| I29 | /industries/snow-removal |  | – | · | · | · | · | · | · | – | – | – |
+| I30 | /industries/locksmiths |  | – | · | · | · | · | · | · | – | – | – |
+| I31 | /industries/appliance-repair |  | – | · | · | · | · | · | · | – | – | – |
+| I32 | /industries/junk-removal |  | – | · | · | · | · | · | · | – | – | – |
+| I33 | /industries/carpet-cleaners |  | – | · | · | · | · | · | · | – | – | – |
+| I34 | /industries/interior-designers |  | – | · | · | · | · | · | · | – | – | – |
+| I35 | /industries/djs |  | ✓ | · | · | · | · | · | · | – | – | – |
+| I36 | /industries/event-planners |  | – | · | · | · | · | · | · | – | – | – |
+| I37 | /industries/florists |  | – | · | · | · | · | · | · | – | – | – |
+| I38 | /industries/massage-therapists |  | ◦ | · | · | · | · | · | · | – | – | – |
+| I39 | /industries/translators |  | ◦ | · | · | · | · | · | · | – | – | – |
+| I40 | /industries/copywriters |  | ◦ | · | · | · | · | · | · | – | – | – |
+| I41 | /industries/social-media-managers |  | – | · | · | · | · | · | · | – | – | – |
+| I42 | /industries/music-teachers |  | – | · | · | · | · | · | · | – | – | – |
+| I43 | /industries/bookkeepers |  | – | · | · | · | · | · | · | – | – | – |
+| I144 | /industries/self-employed |  | · | · | · | · | · | · | · | – | – | – |
+| I145 | /industries/freelancers |  | · | · | · | · | · | · | · | – | – | – |
+| I147 | /industries/tradespeople |  | · | · | · | · | · | · | · | – | – | – |
 
 ## TL Free tools
 

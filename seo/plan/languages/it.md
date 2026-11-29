@@ -811,7 +811,7 @@
 
 ## T141–T156 in Italian
 
-[ ] Trades with demand of their own: auto repair, auto body, architect … · 0/6 live in it
+[ ] Trades with demand of their own: auto repair, auto body, architect … · 0/0 live in it
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
@@ -823,53 +823,17 @@
 
 - ~~**T144-it** /templates/hair-salon~~ skipped in it: parked 2026-11-28 (your decision for Italian, applied to trades): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-### T145-it · /templates/architect → Italian
+- ~~**T145-it** /templates/architect~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to trades): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-- [ ] **Live in it**
-- **English page:** [architect invoice template](https://invoicor.com/templates/architect) (live: use it as the source)
-- **Search words:** "fattura [architect, in Italian] modello"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Fees by phase (schematic design, design development, construction documents, bidding, construction administration) as a % of a fixed fee or of construction cost, or hourly; reimbursables at cost or with a multiplier; additional services by agreement. Sample: phase 2 at 40% of a $30,000 fee. Fee rules vary by country (Germany's HOAI: the local version; hedge).
-- **Don't:** Interior design (/templates/interior-design); construction billing (/templates/construction-progress-invoice).
+- ~~**T146-it** /templates/real-estate~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to trades): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-### T146-it · /templates/real-estate → Italian
+- ~~**T147-it** /templates/equipment-rental~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to trades): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-- [ ] **Live in it**
-- **English page:** [real estate invoice template](https://invoicor.com/templates/real-estate) (live: use it as the source)
-- **Search words:** "fattura [real estate, in Italian] modello"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Agents and brokers invoicing a brokerage, a seller or a developer: the property, sale price, commission rate and split (agent and brokerage, co-op), referral fees, closing date; or flat-fee services. Who pays and how much is negotiated and varies by state and country (US: buyer-agent pay since the 2024 NAR settlement: cite and date). Sample: a 2.5% side on a $400,000 sale, a 70/30 split.
-- **Don't:** Property management (/templates/property-management); rent (/templates/rent); the math (the commission calculator).
+- ~~**T148-it** /templates/private-investigator~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to trades): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-### T147-it · /templates/equipment-rental → Italian
+- ~~**T149-it** /templates/phone-repair~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to trades): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-- [ ] **Live in it**
-- **English page:** [equipment rental invoice template](https://invoicor.com/templates/equipment-rental) (live: use it as the source)
-- **Search words:** "fattura [equipment rental, in Italian] modello"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Construction and tool rental: day, week and 4-week rates (and when the cheaper rate applies), delivery and pickup, fuel and cleaning charges, damage waiver, hour meter in and out, the deposit, late returns. Sample: a mini excavator for 9 days (a week + 2 days).
-- **Don't:** Party and event rentals (/templates/party-rentals); photo booths (/templates/photo-booth-rental).
-
-### T148-it · /templates/private-investigator → Italian
-
-- [ ] **Live in it**
-- **English page:** [private investigator invoice template](https://invoicor.com/templates/private-investigator) (live: use it as the source)
-- **Search words:** "fattura [private investigator, in Italian] modello"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A retainer, then hourly: surveillance hours, report writing, mileage, database search fees, court time; the licence number many US states require on documents (hedge per state); describe the work without exposing the subject. Sample: 12 h surveillance, 2 h report, 140 miles, database fees.
-- **Don't:** Security guards (/templates/security-guard).
-
-### T149-it · /templates/phone-repair → Italian
-
-- [ ] **Live in it**
-- **English page:** [phone repair invoice template](https://invoicor.com/templates/phone-repair) (live: use it as the source)
-- **Search words:** "fattura [phone repair, in Italian] modello"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per repair: the device (model, IMEI or serial), the fault, parts (OEM or aftermarket screen, battery), labor or a flat price, a diagnostic fee if not repaired, the part's warranty, data-loss and water-damage disclaimers. Sample: a screen + battery.
-- **Don't:** IT support for businesses (/templates/it-services); appliance repair (/templates/appliance-repair).
-
-### T151-it · /templates/upholstery → Italian
-
-- [ ] **Live in it**
-- **English page:** [upholstery invoice template](https://invoicor.com/templates/upholstery) (live: use it as the source)
-- **Search words:** "fattura [upholstery, in Italian] modello"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Labor per piece by type (dining seat, armchair, sofa), fabric by the yard or metre (supplied, or the customer's own with a COM fee), foam and webbing, pickup and delivery, a deposit for the fabric. Sample: a sofa + 6 dining seats.
-- **Don't:** Furniture making (/templates/custom-furniture).
+- ~~**T151-it** /templates/upholstery~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to trades): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
 - ~~**T152-it** /templates/life-coaching~~ skipped in it: parked 2026-11-28 (your decision for Italian, applied to trades): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
@@ -2109,322 +2073,107 @@
 
 ## I1–I20 in Italian
 
-[ ] Industry pages 1–20 (built) · 0/20 live in it
+[ ] Industry pages 1–20 (built) · 0/0 live in it
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
-### I1-it · /industries/plumbers-hvac → Italian
+- ~~**I1-it** /industries/plumbers-hvac~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-- [ ] **Live in it**
-- **English page:** [invoice app for plumbers](https://invoicor.com/industries/plumbers-hvac) (live: use it as the source)
-- **Search words:** "programma fatturazione [plumbers, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I2-it** /industries/freelance-designers~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-### I2-it · /industries/freelance-designers → Italian
+- ~~**I3-it** /industries/landscaping-lawn-care~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-- [ ] **Live in it**
-- **English page:** [invoicing app for freelance designers](https://invoicor.com/industries/freelance-designers) (live: use it as the source)
-- **Search words:** "programma fatturazione [invoicing app for freelance designers, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I4-it** /industries/electricians~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-### I3-it · /industries/landscaping-lawn-care → Italian
+- ~~**I5-it** /industries/general-contractors~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-- [ ] **Live in it**
-- **English page:** [landscaping invoicing software](https://invoicor.com/industries/landscaping-lawn-care) (live: use it as the source)
-- **Search words:** "programma fatturazione [landscaping invoicing software, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I6-it** /industries/photographers-videographers~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-### I4-it · /industries/electricians → Italian
+- ~~**I7-it** /industries/consultants-coaches~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-- [ ] **Live in it**
-- **English page:** [invoice app for electricians](https://invoicor.com/industries/electricians) (live: use it as the source)
-- **Search words:** "programma fatturazione [electricians, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I8-it** /industries/cleaning-services~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-### I5-it · /industries/general-contractors → Italian
+- ~~**I9-it** /industries/personal-trainers~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-- [ ] **Live in it**
-- **English page:** [invoice app for contractors](https://invoicor.com/industries/general-contractors) (live: use it as the source)
-- **Search words:** "programma fatturazione [contractors, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I10-it** /industries/auto-detailing-mechanics~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-### I6-it · /industries/photographers-videographers → Italian
+- ~~**I11-it** /industries/roofers~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-- [ ] **Live in it**
-- **English page:** [invoicing software for photographers](https://invoicor.com/industries/photographers-videographers) (live: use it as the source)
-- **Search words:** "programma fatturazione [invoicing software for photographers, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I12-it** /industries/painters~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-### I7-it · /industries/consultants-coaches → Italian
+- ~~**I13-it** /industries/web-developers~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-- [ ] **Live in it**
-- **English page:** [invoicing software for consultants](https://invoicor.com/industries/consultants-coaches) (live: use it as the source)
-- **Search words:** "programma fatturazione [invoicing software for consultants, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I14-it** /industries/tutors~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-### I8-it · /industries/cleaning-services → Italian
+- ~~**I15-it** /industries/caterers~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-- [ ] **Live in it**
-- **English page:** [invoice app for cleaning business](https://invoicor.com/industries/cleaning-services) (live: use it as the source)
-- **Search words:** "programma fatturazione [cleaning business, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I16-it** /industries/movers~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-### I9-it · /industries/personal-trainers → Italian
+- ~~**I17-it** /industries/pest-control~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-- [ ] **Live in it**
-- **English page:** [invoicing for personal trainers](https://invoicor.com/industries/personal-trainers) (live: use it as the source)
-- **Search words:** "programma fatturazione [invoicing for personal trainers, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I18-it** /industries/virtual-assistants~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-### I10-it · /industries/auto-detailing-mechanics → Italian
+- ~~**I19-it** /industries/pet-care~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-- [ ] **Live in it**
-- **English page:** [invoice app for mechanics](https://invoicor.com/industries/auto-detailing-mechanics) (live: use it as the source)
-- **Search words:** "programma fatturazione [mechanics, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I11-it · /industries/roofers → Italian
-
-- [ ] **Live in it**
-- **English page:** [roofing invoice app](https://invoicor.com/industries/roofers) (live: use it as the source)
-- **Search words:** "programma fatturazione [roofing invoice app, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I12-it · /industries/painters → Italian
-
-- [ ] **Live in it**
-- **English page:** [invoice app for painters](https://invoicor.com/industries/painters) (live: use it as the source)
-- **Search words:** "programma fatturazione [painters, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I13-it · /industries/web-developers → Italian
-
-- [ ] **Live in it**
-- **English page:** [invoice app for freelance developers](https://invoicor.com/industries/web-developers) (live: use it as the source)
-- **Search words:** "programma fatturazione [freelance developers, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I14-it · /industries/tutors → Italian
-
-- [ ] **Live in it**
-- **English page:** [invoice app for tutors](https://invoicor.com/industries/tutors) (live: use it as the source)
-- **Search words:** "programma fatturazione [tutors, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I15-it · /industries/caterers → Italian
-
-- [ ] **Live in it**
-- **English page:** [invoice app for caterers](https://invoicor.com/industries/caterers) (live: use it as the source)
-- **Search words:** "programma fatturazione [caterers, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I16-it · /industries/movers → Italian
-
-- [ ] **Live in it**
-- **English page:** [invoice app for movers](https://invoicor.com/industries/movers) (live: use it as the source)
-- **Search words:** "programma fatturazione [movers, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I17-it · /industries/pest-control → Italian
-
-- [ ] **Live in it**
-- **English page:** [pest control invoicing software](https://invoicor.com/industries/pest-control) (live: use it as the source)
-- **Search words:** "programma fatturazione [pest control invoicing software, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I18-it · /industries/virtual-assistants → Italian
-
-- [ ] **Live in it**
-- **English page:** [invoice app for virtual assistants](https://invoicor.com/industries/virtual-assistants) (live: use it as the source)
-- **Search words:** "programma fatturazione [virtual assistants, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I19-it · /industries/pet-care → Italian
-
-- [ ] **Live in it**
-- **English page:** [invoice app for dog walkers](https://invoicor.com/industries/pet-care) (live: use it as the source)
-- **Search words:** "programma fatturazione [dog walkers, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I20-it · /industries/hair-makeup-artists → Italian
-
-- [ ] **Live in it**
-- **English page:** [invoice app for makeup artists](https://invoicor.com/industries/hair-makeup-artists) (live: use it as the source)
-- **Search words:** "programma fatturazione [makeup artists, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I20-it** /industries/hair-makeup-artists~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
 ## I21–I32 in Italian
 
-[ ] Industry pages 21–32 (built) · 0/12 live in it
+[ ] Industry pages 21–32 (built) · 0/0 live in it
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
-### I21-it · /industries/carpenters → Italian
+- ~~**I21-it** /industries/carpenters~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-- [ ] **Live in it**
-- **English page:** [invoice app for carpenters](https://invoicor.com/industries/carpenters) (live: use it as the source)
-- **Search words:** "programma fatturazione [carpenters, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I22-it** /industries/flooring-installers~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-### I22-it · /industries/flooring-installers → Italian
+- ~~**I23-it** /industries/tile-installers~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-- [ ] **Live in it**
-- **English page:** [invoice app for flooring installers](https://invoicor.com/industries/flooring-installers) (live: use it as the source)
-- **Search words:** "programma fatturazione [flooring installers, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I24-it** /industries/masons~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-### I23-it · /industries/tile-installers → Italian
+- ~~**I25-it** /industries/pool-service~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-- [ ] **Live in it**
-- **English page:** [invoice app for tile installers](https://invoicor.com/industries/tile-installers) (live: use it as the source)
-- **Search words:** "programma fatturazione [tile installers, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I26-it** /industries/window-cleaners~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-### I24-it · /industries/masons → Italian
+- ~~**I27-it** /industries/pressure-washing~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-- [ ] **Live in it**
-- **English page:** [invoice app for masons](https://invoicor.com/industries/masons) (live: use it as the source)
-- **Search words:** "programma fatturazione [masons, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I28-it** /industries/tree-service~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-### I25-it · /industries/pool-service → Italian
+- ~~**I29-it** /industries/snow-removal~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-- [ ] **Live in it**
-- **English page:** [invoice app for pool service companies](https://invoicor.com/industries/pool-service) (live: use it as the source)
-- **Search words:** "programma fatturazione [pool service companies, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I30-it** /industries/locksmiths~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-### I26-it · /industries/window-cleaners → Italian
+- ~~**I31-it** /industries/appliance-repair~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-- [ ] **Live in it**
-- **English page:** [invoice app for window cleaners](https://invoicor.com/industries/window-cleaners) (live: use it as the source)
-- **Search words:** "programma fatturazione [window cleaners, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I27-it · /industries/pressure-washing → Italian
-
-- [ ] **Live in it**
-- **English page:** [invoice app for pressure washing businesses](https://invoicor.com/industries/pressure-washing) (live: use it as the source)
-- **Search words:** "programma fatturazione [pressure washing businesses, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I28-it · /industries/tree-service → Italian
-
-- [ ] **Live in it**
-- **English page:** [invoice app for tree service companies](https://invoicor.com/industries/tree-service) (live: use it as the source)
-- **Search words:** "programma fatturazione [tree service companies, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I29-it · /industries/snow-removal → Italian
-
-- [ ] **Live in it**
-- **English page:** [invoice app for snow removal businesses](https://invoicor.com/industries/snow-removal) (live: use it as the source)
-- **Search words:** "programma fatturazione [snow removal businesses, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I30-it · /industries/locksmiths → Italian
-
-- [ ] **Live in it**
-- **English page:** [invoice app for locksmiths](https://invoicor.com/industries/locksmiths) (live: use it as the source)
-- **Search words:** "programma fatturazione [locksmiths, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I31-it · /industries/appliance-repair → Italian
-
-- [ ] **Live in it**
-- **English page:** [invoice app for appliance repair technicians](https://invoicor.com/industries/appliance-repair) (live: use it as the source)
-- **Search words:** "programma fatturazione [appliance repair technicians, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I32-it · /industries/junk-removal → Italian
-
-- [ ] **Live in it**
-- **English page:** [invoice app for junk removal businesses](https://invoicor.com/industries/junk-removal) (live: use it as the source)
-- **Search words:** "programma fatturazione [junk removal businesses, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I32-it** /industries/junk-removal~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
 ## I33–I43 in Italian
 
-[ ] Industry pages 33–43 (built) · 0/11 live in it
+[ ] Industry pages 33–43 (built) · 0/0 live in it
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
-### I33-it · /industries/carpet-cleaners → Italian
+- ~~**I33-it** /industries/carpet-cleaners~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-- [ ] **Live in it**
-- **English page:** [invoice app for carpet cleaners](https://invoicor.com/industries/carpet-cleaners) (live: use it as the source)
-- **Search words:** "programma fatturazione [carpet cleaners, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I34-it** /industries/interior-designers~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-### I34-it · /industries/interior-designers → Italian
+- ~~**I35-it** /industries/djs~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-- [ ] **Live in it**
-- **English page:** [invoice app for interior designers](https://invoicor.com/industries/interior-designers) (live: use it as the source)
-- **Search words:** "programma fatturazione [interior designers, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I36-it** /industries/event-planners~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-### I35-it · /industries/djs → Italian
+- ~~**I37-it** /industries/florists~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-- [ ] **Live in it**
-- **English page:** [invoice app for djs](https://invoicor.com/industries/djs) (live: use it as the source)
-- **Search words:** "programma fatturazione [djs, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I38-it** /industries/massage-therapists~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-### I36-it · /industries/event-planners → Italian
+- ~~**I39-it** /industries/translators~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-- [ ] **Live in it**
-- **English page:** [invoice app for event planners](https://invoicor.com/industries/event-planners) (live: use it as the source)
-- **Search words:** "programma fatturazione [event planners, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I40-it** /industries/copywriters~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-### I37-it · /industries/florists → Italian
+- ~~**I41-it** /industries/social-media-managers~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-- [ ] **Live in it**
-- **English page:** [invoice app for florists](https://invoicor.com/industries/florists) (live: use it as the source)
-- **Search words:** "programma fatturazione [florists, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I42-it** /industries/music-teachers~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-### I38-it · /industries/massage-therapists → Italian
-
-- [ ] **Live in it**
-- **English page:** [invoice app for massage therapists](https://invoicor.com/industries/massage-therapists) (live: use it as the source)
-- **Search words:** "programma fatturazione [massage therapists, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I39-it · /industries/translators → Italian
-
-- [ ] **Live in it**
-- **English page:** [invoice app for translators](https://invoicor.com/industries/translators) (live: use it as the source)
-- **Search words:** "programma fatturazione [translators, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I40-it · /industries/copywriters → Italian
-
-- [ ] **Live in it**
-- **English page:** [invoice app for copywriters](https://invoicor.com/industries/copywriters) (live: use it as the source)
-- **Search words:** "programma fatturazione [copywriters, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I41-it · /industries/social-media-managers → Italian
-
-- [ ] **Live in it**
-- **English page:** [invoice app for social media managers](https://invoicor.com/industries/social-media-managers) (live: use it as the source)
-- **Search words:** "programma fatturazione [social media managers, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I42-it · /industries/music-teachers → Italian
-
-- [ ] **Live in it**
-- **English page:** [invoice app for music teachers](https://invoicor.com/industries/music-teachers) (live: use it as the source)
-- **Search words:** "programma fatturazione [music teachers, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I43-it · /industries/bookkeepers → Italian
-
-- [ ] **Live in it**
-- **English page:** [invoice app for bookkeepers](https://invoicor.com/industries/bookkeepers) (live: use it as the source)
-- **Search words:** "programma fatturazione [bookkeepers, in Italian]"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I43-it** /industries/bookkeepers~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
 ## I44–I53 in Italian
 
@@ -2977,33 +2726,15 @@
 
 ## I144–I152 in Italian
 
-[ ] Who invoices: self-employed, freelancers, sellers · 0/3 live in it
+[ ] Who invoices: self-employed, freelancers, sellers · 0/0 live in it
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
-### I144-it · /industries/self-employed → Italian
+- ~~**I144-it** /industries/self-employed~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-- [ ] **Live in it**
-- **English page:** [invoice app for self employed](https://invoicor.com/industries/self-employed) (live: use it as the source)
-- **Search words:** "programma fatturazione [self employed, in Italian]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The self-employed and UK/AU sole traders in any trade: a professional invoice from the phone, the no-VAT note below the threshold, numbering that survives a tax inspection, invoices in the client's currency. Honest: no bookkeeping or tax returns (link accounting compares).
-- **Don't:** The template's content (/templates/freelance-invoice, /templates/no-vat-invoice): link it, don't repeat it; features outside BRAND.md §10.
+- ~~**I145-it** /industries/freelancers~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
-### I145-it · /industries/freelancers → Italian
-
-- [ ] **Live in it**
-- **English page:** [invoice app for freelancers](https://invoicor.com/industries/freelancers) (live: use it as the source)
-- **Search words:** "programma fatturazione [freelancers, in Italian]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Freelancers across fields: foreign clients (currencies, languages, reverse charge), project, hourly and day-rate invoices, chasing payment by re-sending the PDF. Parent of the field pages (designers, developers, writers): link them.
-- **Don't:** The template's content (/templates/freelance-invoice, /templates/hourly-invoice, /templates/day-rate-invoice): link it, don't repeat it; features outside BRAND.md §10.
-
-### I147-it · /industries/tradespeople → Italian
-
-- [ ] **Live in it**
-- **English page:** [invoice app for tradespeople](https://invoicor.com/industries/tradespeople) (live: use it as the source)
-- **Search words:** "programma fatturazione [tradespeople, in Italian]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): UK, Irish, Australian and NZ tradespeople (the word they search): labour and materials, CIS or GST notes (hedge, link the country pages), invoicing on site before leaving. Link the trade pages (plumbers, electricians, carpenters).
-- **Don't:** The template's content (/templates/labor-and-materials-invoice): link it, don't repeat it; features outside BRAND.md §10.
+- ~~**I147-it** /industries/tradespeople~~ skipped in it: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 
 ## I153–I162 in Italian
 

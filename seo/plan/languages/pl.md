@@ -20,371 +20,121 @@
 
 ## T1–T20 in Polish
 
-[ ] Trade templates 1–20 (built) · 0/20 live in pl
+[ ] Trade templates 1–20 (built) · 0/0 live in pl
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
-### T1-pl · /templates/photography → Polish
+- ~~**T1-pl** /templates/photography~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [photography invoice template](https://invoicor.com/templates/photography) (live: use it as the source)
-- **Search words:** "wzór faktury [photography, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T2-pl** /templates/plumbing~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T2-pl · /templates/plumbing → Polish
+- ~~**T3-pl** /templates/hvac~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [plumbing invoice template](https://invoicor.com/templates/plumbing) (live: use it as the source)
-- **Search words:** "wzór faktury [plumbing, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T4-pl** /templates/freelance-design~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T3-pl · /templates/hvac → Polish
+- ~~**T5-pl** /templates/handyman~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [hvac invoice template](https://invoicor.com/templates/hvac) (live: use it as the source)
-- **Search words:** "wzór faktury [hvac, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T6-pl** /templates/videography~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T4-pl · /templates/freelance-design → Polish
+- ~~**T7-pl** /templates/landscaping~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [graphic design invoice template](https://invoicor.com/templates/freelance-design) (live: use it as the source)
-- **Search words:** "wzór faktury [graphic design, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T8-pl** /templates/consulting~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T5-pl · /templates/handyman → Polish
+- ~~**T9-pl** /templates/cleaning-services~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [handyman invoice template](https://invoicor.com/templates/handyman) (live: use it as the source)
-- **Search words:** "wzór faktury [handyman, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T10-pl** /templates/auto-detailing~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T6-pl · /templates/videography → Polish
+- ~~**T11-pl** /templates/electrician~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [videography invoice template](https://invoicor.com/templates/videography) (live: use it as the source)
-- **Search words:** "wzór faktury [videography, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T12-pl** /templates/construction~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T7-pl · /templates/landscaping → Polish
+- ~~**T13-pl** /templates/roofing~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [landscaping invoice template](https://invoicor.com/templates/landscaping) (live: use it as the source)
-- **Search words:** "wzór faktury [landscaping, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T14-pl** /templates/painting~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T8-pl · /templates/consulting → Polish
+- ~~**T15-pl** /templates/web-development~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [consulting invoice template](https://invoicor.com/templates/consulting) (live: use it as the source)
-- **Search words:** "wzór faktury [consulting, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T16-pl** /templates/personal-training~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T9-pl · /templates/cleaning-services → Polish
+- ~~**T17-pl** /templates/tutoring~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [cleaning invoice template](https://invoicor.com/templates/cleaning-services) (live: use it as the source)
-- **Search words:** "wzór faktury [cleaning, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T18-pl** /templates/catering~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T10-pl · /templates/auto-detailing → Polish
+- ~~**T19-pl** /templates/moving~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [auto detailing invoice template](https://invoicor.com/templates/auto-detailing) (live: use it as the source)
-- **Search words:** "wzór faktury [auto detailing, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T11-pl · /templates/electrician → Polish
-
-- [ ] **Live in pl**
-- **English page:** [electrician invoice template](https://invoicor.com/templates/electrician) (live: use it as the source)
-- **Search words:** "wzór faktury [electrician, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T12-pl · /templates/construction → Polish
-
-- [ ] **Live in pl**
-- **English page:** [construction invoice template](https://invoicor.com/templates/construction) (live: use it as the source)
-- **Search words:** "wzór faktury [construction, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T13-pl · /templates/roofing → Polish
-
-- [ ] **Live in pl**
-- **English page:** [roofing invoice template](https://invoicor.com/templates/roofing) (live: use it as the source)
-- **Search words:** "wzór faktury [roofing, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T14-pl · /templates/painting → Polish
-
-- [ ] **Live in pl**
-- **English page:** [painting invoice template](https://invoicor.com/templates/painting) (live: use it as the source)
-- **Search words:** "wzór faktury [painting, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T15-pl · /templates/web-development → Polish
-
-- [ ] **Live in pl**
-- **English page:** [web development invoice template](https://invoicor.com/templates/web-development) (live: use it as the source)
-- **Search words:** "wzór faktury [web development, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T16-pl · /templates/personal-training → Polish
-
-- [ ] **Live in pl**
-- **English page:** [personal trainer invoice template](https://invoicor.com/templates/personal-training) (live: use it as the source)
-- **Search words:** "wzór faktury [personal trainer, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T17-pl · /templates/tutoring → Polish
-
-- [ ] **Live in pl**
-- **English page:** [tutoring invoice template](https://invoicor.com/templates/tutoring) (live: use it as the source)
-- **Search words:** "wzór faktury [tutoring, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T18-pl · /templates/catering → Polish
-
-- [ ] **Live in pl**
-- **English page:** [catering invoice template](https://invoicor.com/templates/catering) (live: use it as the source)
-- **Search words:** "wzór faktury [catering, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T19-pl · /templates/moving → Polish
-
-- [ ] **Live in pl**
-- **English page:** [moving company invoice template](https://invoicor.com/templates/moving) (live: use it as the source)
-- **Search words:** "wzór faktury [moving company, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T20-pl · /templates/pest-control → Polish
-
-- [ ] **Live in pl**
-- **English page:** [pest control invoice template](https://invoicor.com/templates/pest-control) (live: use it as the source)
-- **Search words:** "wzór faktury [pest control, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T20-pl** /templates/pest-control~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
 ## T21–T35 in Polish
 
-[ ] Trade templates 21–35 (built) · 0/15 live in pl
+[ ] Trade templates 21–35 (built) · 0/0 live in pl
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
-### T21-pl · /templates/virtual-assistant → Polish
+- ~~**T21-pl** /templates/virtual-assistant~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [virtual assistant invoice template](https://invoicor.com/templates/virtual-assistant) (live: use it as the source)
-- **Search words:** "wzór faktury [virtual assistant, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T22-pl** /templates/pet-sitting~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T22-pl · /templates/pet-sitting → Polish
+- ~~**T23-pl** /templates/makeup-artist~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [pet sitting invoice template](https://invoicor.com/templates/pet-sitting) (live: use it as the source)
-- **Search words:** "wzór faktury [pet sitting, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T24-pl** /templates/carpentry~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T23-pl · /templates/makeup-artist → Polish
+- ~~**T25-pl** /templates/flooring~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [makeup artist invoice template](https://invoicor.com/templates/makeup-artist) (live: use it as the source)
-- **Search words:** "wzór faktury [makeup artist, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T26-pl** /templates/tile-installation~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T24-pl · /templates/carpentry → Polish
+- ~~**T27-pl** /templates/drywall~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [carpentry invoice template](https://invoicor.com/templates/carpentry) (live: use it as the source)
-- **Search words:** "wzór faktury [carpentry, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T28-pl** /templates/masonry~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T25-pl · /templates/flooring → Polish
+- ~~**T29-pl** /templates/fence-installation~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [flooring invoice template](https://invoicor.com/templates/flooring) (live: use it as the source)
-- **Search words:** "wzór faktury [flooring, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T30-pl** /templates/pool-service~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T26-pl · /templates/tile-installation → Polish
+- ~~**T31-pl** /templates/window-cleaning~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [tile installation invoice template](https://invoicor.com/templates/tile-installation) (live: use it as the source)
-- **Search words:** "wzór faktury [tile installation, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T32-pl** /templates/pressure-washing~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T27-pl · /templates/drywall → Polish
+- ~~**T33-pl** /templates/tree-service~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [drywall invoice template](https://invoicor.com/templates/drywall) (live: use it as the source)
-- **Search words:** "wzór faktury [drywall, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T34-pl** /templates/snow-removal~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T28-pl · /templates/masonry → Polish
-
-- [ ] **Live in pl**
-- **English page:** [masonry invoice template](https://invoicor.com/templates/masonry) (live: use it as the source)
-- **Search words:** "wzór faktury [masonry, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T29-pl · /templates/fence-installation → Polish
-
-- [ ] **Live in pl**
-- **English page:** [fence installation invoice template](https://invoicor.com/templates/fence-installation) (live: use it as the source)
-- **Search words:** "wzór faktury [fence installation, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T30-pl · /templates/pool-service → Polish
-
-- [ ] **Live in pl**
-- **English page:** [pool service invoice template](https://invoicor.com/templates/pool-service) (live: use it as the source)
-- **Search words:** "wzór faktury [pool service, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T31-pl · /templates/window-cleaning → Polish
-
-- [ ] **Live in pl**
-- **English page:** [window cleaning invoice template](https://invoicor.com/templates/window-cleaning) (live: use it as the source)
-- **Search words:** "wzór faktury [window cleaning, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T32-pl · /templates/pressure-washing → Polish
-
-- [ ] **Live in pl**
-- **English page:** [pressure washing invoice template](https://invoicor.com/templates/pressure-washing) (live: use it as the source)
-- **Search words:** "wzór faktury [pressure washing, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T33-pl · /templates/tree-service → Polish
-
-- [ ] **Live in pl**
-- **English page:** [tree service invoice template](https://invoicor.com/templates/tree-service) (live: use it as the source)
-- **Search words:** "wzór faktury [tree service, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T34-pl · /templates/snow-removal → Polish
-
-- [ ] **Live in pl**
-- **English page:** [snow removal invoice template](https://invoicor.com/templates/snow-removal) (live: use it as the source)
-- **Search words:** "wzór faktury [snow removal, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T35-pl · /templates/locksmith → Polish
-
-- [ ] **Live in pl**
-- **English page:** [locksmith invoice template](https://invoicor.com/templates/locksmith) (live: use it as the source)
-- **Search words:** "wzór faktury [locksmith, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T35-pl** /templates/locksmith~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
 ## T36–T50 in Polish
 
-[ ] Trade templates 36–50 (built) · 0/15 live in pl
+[ ] Trade templates 36–50 (built) · 0/0 live in pl
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
-### T36-pl · /templates/appliance-repair → Polish
+- ~~**T36-pl** /templates/appliance-repair~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [appliance repair invoice template](https://invoicor.com/templates/appliance-repair) (live: use it as the source)
-- **Search words:** "wzór faktury [appliance repair, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T37-pl** /templates/junk-removal~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T37-pl · /templates/junk-removal → Polish
+- ~~**T38-pl** /templates/carpet-cleaning~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [junk removal invoice template](https://invoicor.com/templates/junk-removal) (live: use it as the source)
-- **Search words:** "wzór faktury [junk removal, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T39-pl** /templates/interior-design~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T38-pl · /templates/carpet-cleaning → Polish
+- ~~**T40-pl** /templates/remodeling~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [carpet cleaning invoice template](https://invoicor.com/templates/carpet-cleaning) (live: use it as the source)
-- **Search words:** "wzór faktury [carpet cleaning, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T41-pl** /templates/garage-door-repair~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T39-pl · /templates/interior-design → Polish
+- ~~**T42-pl** /templates/dj~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [interior design invoice template](https://invoicor.com/templates/interior-design) (live: use it as the source)
-- **Search words:** "wzór faktury [interior design, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T43-pl** /templates/event-planning~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T40-pl · /templates/remodeling → Polish
+- ~~**T44-pl** /templates/florist~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [remodeling invoice template](https://invoicor.com/templates/remodeling) (live: use it as the source)
-- **Search words:** "wzór faktury [remodeling, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T45-pl** /templates/massage-therapy~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T41-pl · /templates/garage-door-repair → Polish
+- ~~**T46-pl** /templates/translation~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [garage door repair invoice template](https://invoicor.com/templates/garage-door-repair) (live: use it as the source)
-- **Search words:** "wzór faktury [garage door repair, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T47-pl** /templates/copywriting~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T42-pl · /templates/dj → Polish
+- ~~**T48-pl** /templates/social-media-management~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [dj invoice template](https://invoicor.com/templates/dj) (live: use it as the source)
-- **Search words:** "wzór faktury [dj, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T49-pl** /templates/music-lessons~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T43-pl · /templates/event-planning → Polish
-
-- [ ] **Live in pl**
-- **English page:** [event planner invoice template](https://invoicor.com/templates/event-planning) (live: use it as the source)
-- **Search words:** "wzór faktury [event planner, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T44-pl · /templates/florist → Polish
-
-- [ ] **Live in pl**
-- **English page:** [florist invoice template](https://invoicor.com/templates/florist) (live: use it as the source)
-- **Search words:** "wzór faktury [florist, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T45-pl · /templates/massage-therapy → Polish
-
-- [ ] **Live in pl**
-- **English page:** [massage therapy invoice template](https://invoicor.com/templates/massage-therapy) (live: use it as the source)
-- **Search words:** "wzór faktury [massage therapy, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T46-pl · /templates/translation → Polish
-
-- [ ] **Live in pl**
-- **English page:** [translation invoice template](https://invoicor.com/templates/translation) (live: use it as the source)
-- **Search words:** "wzór faktury [translation, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T47-pl · /templates/copywriting → Polish
-
-- [ ] **Live in pl**
-- **English page:** [copywriter invoice template](https://invoicor.com/templates/copywriting) (live: use it as the source)
-- **Search words:** "wzór faktury [copywriter, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T48-pl · /templates/social-media-management → Polish
-
-- [ ] **Live in pl**
-- **English page:** [social media manager invoice template](https://invoicor.com/templates/social-media-management) (live: use it as the source)
-- **Search words:** "wzór faktury [social media manager, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T49-pl · /templates/music-lessons → Polish
-
-- [ ] **Live in pl**
-- **English page:** [music teacher invoice template](https://invoicor.com/templates/music-lessons) (live: use it as the source)
-- **Search words:** "wzór faktury [music teacher, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T50-pl · /templates/bookkeeping → Polish
-
-- [ ] **Live in pl**
-- **English page:** [bookkeeping invoice template](https://invoicor.com/templates/bookkeeping) (live: use it as the source)
-- **Search words:** "wzór faktury [bookkeeping, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T50-pl** /templates/bookkeeping~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
 ## T51–T60 in Polish
 
@@ -1061,129 +811,39 @@
 
 ## T141–T156 in Polish
 
-[ ] Trades with demand of their own: auto repair, auto body, architect … · 0/15 live in pl
+[ ] Trades with demand of their own: auto repair, auto body, architect … · 0/0 live in pl
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
-### T141-pl · /templates/auto-repair → Polish
+- ~~**T141-pl** /templates/auto-repair~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [auto repair invoice template](https://invoicor.com/templates/auto-repair) (live: use it as the source)
-- **Search words:** "wzór faktury [auto repair, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Shop or mobile mechanic: parts with part numbers (new, used, OEM or aftermarket), labor by book hours vs actual hours, diagnostic fee, shop supplies fee, the vehicle (year, make, model, VIN, odometer in and out), parts and labor warranty, old parts returned; some states require itemized repair invoices (hedge; e.g. California BAR: cite and date). When it goes live, move the mechanic content off /templates/auto-detailing.
-- **Don't:** Detailing (/templates/auto-detailing); body and paint (/templates/auto-body).
+- ~~**T142-pl** /templates/auto-body~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T142-pl · /templates/auto-body → Polish
+- ~~**T143-pl** /templates/dog-grooming~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [auto body invoice template](https://invoicor.com/templates/auto-body) (live: use it as the source)
-- **Search words:** "wzór faktury [auto body, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Collision and paint: the insurance claim number and adjuster, the estimate vs supplements, the deductible the customer pays vs the insurer's share, paint and materials per hour, frame time, sublet work (glass, alignment), refinish hours. Sample: an insured repair with a $500 deductible.
-- **Don't:** Mechanical repair (/templates/auto-repair); detailing (/templates/auto-detailing).
+- ~~**T144-pl** /templates/hair-salon~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T143-pl · /templates/dog-grooming → Polish
+- ~~**T145-pl** /templates/architect~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [dog grooming invoice template](https://invoicor.com/templates/dog-grooming) (live: use it as the source)
-- **Search words:** "wzór faktury [dog grooming, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per dog by size and coat (bath, full groom, hand strip), add-ons (nails, teeth, de-shedding, flea bath), matting and behaviour surcharges, the mobile van fee, no-show policy, a multi-dog discount. Sample: two dogs.
-- **Don't:** Pet sitting and walking (/templates/pet-sitting); training (/templates/dog-training).
+- ~~**T146-pl** /templates/real-estate~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T144-pl · /templates/hair-salon → Polish
+- ~~**T147-pl** /templates/equipment-rental~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [hair salon invoice template](https://invoicor.com/templates/hair-salon) (live: use it as the source)
-- **Search words:** "wzór faktury [hair salon, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): When a salon or stylist invoices instead of ringing up at the till: bridal and event hair on location, B2B work (shoots, theatre), weekly booth or chair rent the owner invoices to renters, product sales taxed apart. Say plainly that everyday salon sales are till receipts. Sample: 4 weeks of booth rent + a wedding party.
-- **Don't:** Makeup (/templates/makeup-artist); barbering (/templates/barber).
+- ~~**T148-pl** /templates/private-investigator~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T145-pl · /templates/architect → Polish
+- ~~**T149-pl** /templates/phone-repair~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [architect invoice template](https://invoicor.com/templates/architect) (live: use it as the source)
-- **Search words:** "wzór faktury [architect, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Fees by phase (schematic design, design development, construction documents, bidding, construction administration) as a % of a fixed fee or of construction cost, or hourly; reimbursables at cost or with a multiplier; additional services by agreement. Sample: phase 2 at 40% of a $30,000 fee. Fee rules vary by country (Germany's HOAI: the local version; hedge).
-- **Don't:** Interior design (/templates/interior-design); construction billing (/templates/construction-progress-invoice).
+- ~~**T151-pl** /templates/upholstery~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T146-pl · /templates/real-estate → Polish
+- ~~**T152-pl** /templates/life-coaching~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [real estate invoice template](https://invoicor.com/templates/real-estate) (live: use it as the source)
-- **Search words:** "wzór faktury [real estate, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Agents and brokers invoicing a brokerage, a seller or a developer: the property, sale price, commission rate and split (agent and brokerage, co-op), referral fees, closing date; or flat-fee services. Who pays and how much is negotiated and varies by state and country (US: buyer-agent pay since the 2024 NAR settlement: cite and date). Sample: a 2.5% side on a $400,000 sale, a 70/30 split.
-- **Don't:** Property management (/templates/property-management); rent (/templates/rent); the math (the commission calculator).
+- ~~**T153-pl** /templates/bartending~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T147-pl · /templates/equipment-rental → Polish
+- ~~**T154-pl** /templates/plastering~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [equipment rental invoice template](https://invoicor.com/templates/equipment-rental) (live: use it as the source)
-- **Search words:** "wzór faktury [equipment rental, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Construction and tool rental: day, week and 4-week rates (and when the cheaper rate applies), delivery and pickup, fuel and cleaning charges, damage waiver, hour meter in and out, the deposit, late returns. Sample: a mini excavator for 9 days (a week + 2 days).
-- **Don't:** Party and event rentals (/templates/party-rentals); photo booths (/templates/photo-booth-rental).
+- ~~**T155-pl** /templates/concrete~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T148-pl · /templates/private-investigator → Polish
-
-- [ ] **Live in pl**
-- **English page:** [private investigator invoice template](https://invoicor.com/templates/private-investigator) (live: use it as the source)
-- **Search words:** "wzór faktury [private investigator, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A retainer, then hourly: surveillance hours, report writing, mileage, database search fees, court time; the licence number many US states require on documents (hedge per state); describe the work without exposing the subject. Sample: 12 h surveillance, 2 h report, 140 miles, database fees.
-- **Don't:** Security guards (/templates/security-guard).
-
-### T149-pl · /templates/phone-repair → Polish
-
-- [ ] **Live in pl**
-- **English page:** [phone repair invoice template](https://invoicor.com/templates/phone-repair) (live: use it as the source)
-- **Search words:** "wzór faktury [phone repair, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per repair: the device (model, IMEI or serial), the fault, parts (OEM or aftermarket screen, battery), labor or a flat price, a diagnostic fee if not repaired, the part's warranty, data-loss and water-damage disclaimers. Sample: a screen + battery.
-- **Don't:** IT support for businesses (/templates/it-services); appliance repair (/templates/appliance-repair).
-
-### T151-pl · /templates/upholstery → Polish
-
-- [ ] **Live in pl**
-- **English page:** [upholstery invoice template](https://invoicor.com/templates/upholstery) (live: use it as the source)
-- **Search words:** "wzór faktury [upholstery, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Labor per piece by type (dining seat, armchair, sofa), fabric by the yard or metre (supplied, or the customer's own with a COM fee), foam and webbing, pickup and delivery, a deposit for the fabric. Sample: a sofa + 6 dining seats.
-- **Don't:** Furniture making (/templates/custom-furniture).
-
-### T152-pl · /templates/life-coaching → Polish
-
-- [ ] **Live in pl**
-- **English page:** [life coach invoice template](https://invoicor.com/templates/life-coaching) (live: use it as the source)
-- **Search words:** "wzór faktury [life coach, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Packages (6 or 12 sessions), single sessions, programmes paid in instalments, cancellation and no-show rules, VAT on coaching (hedge). Not therapy: no health claims. Sample: a 6-session package in 2 instalments.
-- **Don't:** Business consulting (/templates/consulting); therapy (/templates/therapy); sports coaching (/templates/sports-coaching).
-
-### T153-pl · /templates/bartending → Polish
-
-- [ ] **Live in pl**
-- **English page:** [bartending invoice template](https://invoicor.com/templates/bartending) (live: use it as the source)
-- **Search words:** "wzór faktury [bartending, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Event bartending: hours × bartenders with a minimum, setup and breakdown, a bar package per guest when the bartender supplies the drinks (licensing rules vary: hedge), mixers and ice, glassware rental, travel, a gratuity line. Sample: a 120-guest wedding, 2 bartenders, 5 hours.
-- **Don't:** Catering food service (/templates/catering).
-
-### T154-pl · /templates/plastering → Polish
-
-- [ ] **Live in pl**
-- **English page:** [plastering invoice template](https://invoicor.com/templates/plastering) (live: use it as the source)
-- **Search words:** "wzór faktury [plastering, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Skim coat vs full replaster by area, patching per item, ceilings and coving, drying time between coats, materials (bags, beads), access and scaffolding; UK and EU plastering, US stucco and veneer plaster. Sample: replaster a room and skim the ceiling.
-- **Don't:** Drywall hanging and taping (/templates/drywall).
-
-### T155-pl · /templates/concrete → Polish
-
-- [ ] **Live in pl**
-- **English page:** [concrete invoice template](https://invoicor.com/templates/concrete) (live: use it as the source)
-- **Search words:** "wzór faktury [concrete, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Flatwork: slab or driveway by square foot and thickness, cubic yards poured, rebar or mesh, forms, finish (broom, stamped, exposed aggregate), removing the old slab, pump-truck and short-load fees, curing time. Sample: a 600 sq ft driveway.
-- **Don't:** Brick, block and stone (/templates/masonry); the volume math (/tools/concrete-cost-calculator).
-
-### T156-pl · /templates/event-venue → Polish
-
-- [ ] **Live in pl**
-- **English page:** [event venue invoice template](https://invoicor.com/templates/event-venue) (live: use it as the source)
-- **Search words:** "wzór faktury [event venue, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Venue hire: date and hours (setup and breakdown time), the fee by day or hour, a food and beverage minimum, service charge vs gratuity, security and cleaning fees, the damage deposit, the payment schedule (deposit at booking, balance before the event). Sample: a Saturday wedding.
-- **Don't:** Event planning (/templates/event-planning); party rentals (/templates/party-rentals).
+- ~~**T156-pl** /templates/event-venue~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
 ## T157–T174 in Polish
 
@@ -2413,322 +2073,107 @@
 
 ## I1–I20 in Polish
 
-[ ] Industry pages 1–20 (built) · 0/20 live in pl
+[ ] Industry pages 1–20 (built) · 0/0 live in pl
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
-### I1-pl · /industries/plumbers-hvac → Polish
+- ~~**I1-pl** /industries/plumbers-hvac~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoice app for plumbers](https://invoicor.com/industries/plumbers-hvac) (live: use it as the source)
-- **Search words:** "program do faktur dla [plumbers, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I2-pl** /industries/freelance-designers~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I2-pl · /industries/freelance-designers → Polish
+- ~~**I3-pl** /industries/landscaping-lawn-care~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoicing app for freelance designers](https://invoicor.com/industries/freelance-designers) (live: use it as the source)
-- **Search words:** "program do faktur dla [invoicing app for freelance designers, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I4-pl** /industries/electricians~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I3-pl · /industries/landscaping-lawn-care → Polish
+- ~~**I5-pl** /industries/general-contractors~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [landscaping invoicing software](https://invoicor.com/industries/landscaping-lawn-care) (live: use it as the source)
-- **Search words:** "program do faktur dla [landscaping invoicing software, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I6-pl** /industries/photographers-videographers~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I4-pl · /industries/electricians → Polish
+- ~~**I7-pl** /industries/consultants-coaches~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoice app for electricians](https://invoicor.com/industries/electricians) (live: use it as the source)
-- **Search words:** "program do faktur dla [electricians, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I8-pl** /industries/cleaning-services~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I5-pl · /industries/general-contractors → Polish
+- ~~**I9-pl** /industries/personal-trainers~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoice app for contractors](https://invoicor.com/industries/general-contractors) (live: use it as the source)
-- **Search words:** "program do faktur dla [contractors, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I10-pl** /industries/auto-detailing-mechanics~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I6-pl · /industries/photographers-videographers → Polish
+- ~~**I11-pl** /industries/roofers~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoicing software for photographers](https://invoicor.com/industries/photographers-videographers) (live: use it as the source)
-- **Search words:** "program do faktur dla [invoicing software for photographers, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I12-pl** /industries/painters~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I7-pl · /industries/consultants-coaches → Polish
+- ~~**I13-pl** /industries/web-developers~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoicing software for consultants](https://invoicor.com/industries/consultants-coaches) (live: use it as the source)
-- **Search words:** "program do faktur dla [invoicing software for consultants, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I14-pl** /industries/tutors~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I8-pl · /industries/cleaning-services → Polish
+- ~~**I15-pl** /industries/caterers~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoice app for cleaning business](https://invoicor.com/industries/cleaning-services) (live: use it as the source)
-- **Search words:** "program do faktur dla [cleaning business, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I16-pl** /industries/movers~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I9-pl · /industries/personal-trainers → Polish
+- ~~**I17-pl** /industries/pest-control~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoicing for personal trainers](https://invoicor.com/industries/personal-trainers) (live: use it as the source)
-- **Search words:** "program do faktur dla [invoicing for personal trainers, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I18-pl** /industries/virtual-assistants~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I10-pl · /industries/auto-detailing-mechanics → Polish
+- ~~**I19-pl** /industries/pet-care~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoice app for mechanics](https://invoicor.com/industries/auto-detailing-mechanics) (live: use it as the source)
-- **Search words:** "program do faktur dla [mechanics, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I11-pl · /industries/roofers → Polish
-
-- [ ] **Live in pl**
-- **English page:** [roofing invoice app](https://invoicor.com/industries/roofers) (live: use it as the source)
-- **Search words:** "program do faktur dla [roofing invoice app, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I12-pl · /industries/painters → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for painters](https://invoicor.com/industries/painters) (live: use it as the source)
-- **Search words:** "program do faktur dla [painters, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I13-pl · /industries/web-developers → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for freelance developers](https://invoicor.com/industries/web-developers) (live: use it as the source)
-- **Search words:** "program do faktur dla [freelance developers, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I14-pl · /industries/tutors → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for tutors](https://invoicor.com/industries/tutors) (live: use it as the source)
-- **Search words:** "program do faktur dla [tutors, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I15-pl · /industries/caterers → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for caterers](https://invoicor.com/industries/caterers) (live: use it as the source)
-- **Search words:** "program do faktur dla [caterers, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I16-pl · /industries/movers → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for movers](https://invoicor.com/industries/movers) (live: use it as the source)
-- **Search words:** "program do faktur dla [movers, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I17-pl · /industries/pest-control → Polish
-
-- [ ] **Live in pl**
-- **English page:** [pest control invoicing software](https://invoicor.com/industries/pest-control) (live: use it as the source)
-- **Search words:** "program do faktur dla [pest control invoicing software, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I18-pl · /industries/virtual-assistants → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for virtual assistants](https://invoicor.com/industries/virtual-assistants) (live: use it as the source)
-- **Search words:** "program do faktur dla [virtual assistants, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I19-pl · /industries/pet-care → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for dog walkers](https://invoicor.com/industries/pet-care) (live: use it as the source)
-- **Search words:** "program do faktur dla [dog walkers, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I20-pl · /industries/hair-makeup-artists → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for makeup artists](https://invoicor.com/industries/hair-makeup-artists) (live: use it as the source)
-- **Search words:** "program do faktur dla [makeup artists, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I20-pl** /industries/hair-makeup-artists~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
 ## I21–I32 in Polish
 
-[ ] Industry pages 21–32 (built) · 0/12 live in pl
+[ ] Industry pages 21–32 (built) · 0/0 live in pl
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
-### I21-pl · /industries/carpenters → Polish
+- ~~**I21-pl** /industries/carpenters~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoice app for carpenters](https://invoicor.com/industries/carpenters) (live: use it as the source)
-- **Search words:** "program do faktur dla [carpenters, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I22-pl** /industries/flooring-installers~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I22-pl · /industries/flooring-installers → Polish
+- ~~**I23-pl** /industries/tile-installers~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoice app for flooring installers](https://invoicor.com/industries/flooring-installers) (live: use it as the source)
-- **Search words:** "program do faktur dla [flooring installers, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I24-pl** /industries/masons~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I23-pl · /industries/tile-installers → Polish
+- ~~**I25-pl** /industries/pool-service~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoice app for tile installers](https://invoicor.com/industries/tile-installers) (live: use it as the source)
-- **Search words:** "program do faktur dla [tile installers, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I26-pl** /industries/window-cleaners~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I24-pl · /industries/masons → Polish
+- ~~**I27-pl** /industries/pressure-washing~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoice app for masons](https://invoicor.com/industries/masons) (live: use it as the source)
-- **Search words:** "program do faktur dla [masons, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I28-pl** /industries/tree-service~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I25-pl · /industries/pool-service → Polish
+- ~~**I29-pl** /industries/snow-removal~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoice app for pool service companies](https://invoicor.com/industries/pool-service) (live: use it as the source)
-- **Search words:** "program do faktur dla [pool service companies, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I30-pl** /industries/locksmiths~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I26-pl · /industries/window-cleaners → Polish
+- ~~**I31-pl** /industries/appliance-repair~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoice app for window cleaners](https://invoicor.com/industries/window-cleaners) (live: use it as the source)
-- **Search words:** "program do faktur dla [window cleaners, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I27-pl · /industries/pressure-washing → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for pressure washing businesses](https://invoicor.com/industries/pressure-washing) (live: use it as the source)
-- **Search words:** "program do faktur dla [pressure washing businesses, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I28-pl · /industries/tree-service → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for tree service companies](https://invoicor.com/industries/tree-service) (live: use it as the source)
-- **Search words:** "program do faktur dla [tree service companies, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I29-pl · /industries/snow-removal → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for snow removal businesses](https://invoicor.com/industries/snow-removal) (live: use it as the source)
-- **Search words:** "program do faktur dla [snow removal businesses, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I30-pl · /industries/locksmiths → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for locksmiths](https://invoicor.com/industries/locksmiths) (live: use it as the source)
-- **Search words:** "program do faktur dla [locksmiths, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I31-pl · /industries/appliance-repair → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for appliance repair technicians](https://invoicor.com/industries/appliance-repair) (live: use it as the source)
-- **Search words:** "program do faktur dla [appliance repair technicians, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I32-pl · /industries/junk-removal → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for junk removal businesses](https://invoicor.com/industries/junk-removal) (live: use it as the source)
-- **Search words:** "program do faktur dla [junk removal businesses, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I32-pl** /industries/junk-removal~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
 ## I33–I43 in Polish
 
-[ ] Industry pages 33–43 (built) · 0/11 live in pl
+[ ] Industry pages 33–43 (built) · 0/0 live in pl
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
-### I33-pl · /industries/carpet-cleaners → Polish
+- ~~**I33-pl** /industries/carpet-cleaners~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoice app for carpet cleaners](https://invoicor.com/industries/carpet-cleaners) (live: use it as the source)
-- **Search words:** "program do faktur dla [carpet cleaners, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I34-pl** /industries/interior-designers~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I34-pl · /industries/interior-designers → Polish
+- ~~**I35-pl** /industries/djs~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoice app for interior designers](https://invoicor.com/industries/interior-designers) (live: use it as the source)
-- **Search words:** "program do faktur dla [interior designers, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I36-pl** /industries/event-planners~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I35-pl · /industries/djs → Polish
+- ~~**I37-pl** /industries/florists~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoice app for djs](https://invoicor.com/industries/djs) (live: use it as the source)
-- **Search words:** "program do faktur dla [djs, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I38-pl** /industries/massage-therapists~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I36-pl · /industries/event-planners → Polish
+- ~~**I39-pl** /industries/translators~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoice app for event planners](https://invoicor.com/industries/event-planners) (live: use it as the source)
-- **Search words:** "program do faktur dla [event planners, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I40-pl** /industries/copywriters~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I37-pl · /industries/florists → Polish
+- ~~**I41-pl** /industries/social-media-managers~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoice app for florists](https://invoicor.com/industries/florists) (live: use it as the source)
-- **Search words:** "program do faktur dla [florists, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I42-pl** /industries/music-teachers~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I38-pl · /industries/massage-therapists → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for massage therapists](https://invoicor.com/industries/massage-therapists) (live: use it as the source)
-- **Search words:** "program do faktur dla [massage therapists, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I39-pl · /industries/translators → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for translators](https://invoicor.com/industries/translators) (live: use it as the source)
-- **Search words:** "program do faktur dla [translators, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I40-pl · /industries/copywriters → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for copywriters](https://invoicor.com/industries/copywriters) (live: use it as the source)
-- **Search words:** "program do faktur dla [copywriters, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I41-pl · /industries/social-media-managers → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for social media managers](https://invoicor.com/industries/social-media-managers) (live: use it as the source)
-- **Search words:** "program do faktur dla [social media managers, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I42-pl · /industries/music-teachers → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for music teachers](https://invoicor.com/industries/music-teachers) (live: use it as the source)
-- **Search words:** "program do faktur dla [music teachers, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I43-pl · /industries/bookkeepers → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for bookkeepers](https://invoicor.com/industries/bookkeepers) (live: use it as the source)
-- **Search words:** "program do faktur dla [bookkeepers, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I43-pl** /industries/bookkeepers~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
 ## I44–I53 in Polish
 
@@ -3281,33 +2726,15 @@
 
 ## I144–I152 in Polish
 
-[ ] Who invoices: self-employed, freelancers, sellers · 0/3 live in pl
+[ ] Who invoices: self-employed, freelancers, sellers · 0/0 live in pl
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
-### I144-pl · /industries/self-employed → Polish
+- ~~**I144-pl** /industries/self-employed~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoice app for self employed](https://invoicor.com/industries/self-employed) (live: use it as the source)
-- **Search words:** "program do faktur dla [self employed, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The self-employed and UK/AU sole traders in any trade: a professional invoice from the phone, the no-VAT note below the threshold, numbering that survives a tax inspection, invoices in the client's currency. Honest: no bookkeeping or tax returns (link accounting compares).
-- **Don't:** The template's content (/templates/freelance-invoice, /templates/no-vat-invoice): link it, don't repeat it; features outside BRAND.md §10.
+- ~~**I145-pl** /industries/freelancers~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I145-pl · /industries/freelancers → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for freelancers](https://invoicor.com/industries/freelancers) (live: use it as the source)
-- **Search words:** "program do faktur dla [freelancers, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Freelancers across fields: foreign clients (currencies, languages, reverse charge), project, hourly and day-rate invoices, chasing payment by re-sending the PDF. Parent of the field pages (designers, developers, writers): link them.
-- **Don't:** The template's content (/templates/freelance-invoice, /templates/hourly-invoice, /templates/day-rate-invoice): link it, don't repeat it; features outside BRAND.md §10.
-
-### I147-pl · /industries/tradespeople → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for tradespeople](https://invoicor.com/industries/tradespeople) (live: use it as the source)
-- **Search words:** "program do faktur dla [tradespeople, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): UK, Irish, Australian and NZ tradespeople (the word they search): labour and materials, CIS or GST notes (hedge, link the country pages), invoicing on site before leaving. Link the trade pages (plumbers, electricians, carpenters).
-- **Don't:** The template's content (/templates/labor-and-materials-invoice): link it, don't repeat it; features outside BRAND.md §10.
+- ~~**I147-pl** /industries/tradespeople~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
 ## I153–I162 in Polish
 
