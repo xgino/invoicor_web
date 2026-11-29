@@ -3,15 +3,15 @@
 > **Generated, don't edit by hand.** Rules: [RULES.md](../RULES.md); pages and briefs:
 > `seo/pages/`; then `npm run pages`. Back to the [plan](../PLAN.md).
 
-**14 done · 63 planned**
+**15 done · 63 planned**
 
 ## Direction
 
 URL, key, sections, what these pages can and can't do, links and languages: [RULES.md § LO · Local pages (in the country's own language)](../RULES.md#lo--local-pages-in-the-countrys-own-language).
 
-## Done (14): don't build these again
+## Done (15): don't build these again
 
-**CT7-de** `/de/reverse-charge-rechnung` reverse charge rechnung · **CT7-es** `/es/factura-inversion-sujeto-pasivo` factura intracomunitaria · **CT7-fr** `/fr/facture-autoliquidation` facture autoliquidation · **CT14-de** `/de/rechnung-pflichtangaben` pflichtangaben rechnung · **CT15-nl** `/nl/factuureisen` factuureisen · **CT16-fr** `/fr/mentions-obligatoires-facture` mentions obligatoires facture · **CT17-es** `/es/requisitos-factura` requisitos de una factura · **CT19-sv** `/sv/vad-ska-sta-pa-en-faktura` vad ska stå på en faktura · **CT20-da** `/da/krav-til-faktura` krav til faktura · **CT21-nb** `/nb/krav-til-faktura` krav til faktura · **LO8** `/de/kleinbetragsrechnung` kleinbetragsrechnung · **LO9** `/de/handwerkerrechnung` handwerkerrechnung steuer absetzen · **LO10** `/es/factura-simplificada` factura simplificada · **LO12** `/da/haandvaerkerfradrag-faktura` håndværkerfradrag faktura
+**CT7-de** `/de/reverse-charge-rechnung` reverse charge rechnung · **CT7-es** `/es/factura-inversion-sujeto-pasivo` factura intracomunitaria · **CT7-fr** `/fr/facture-autoliquidation` facture autoliquidation · **CT7-nl** `/nl/btw-verlegd-factuur` btw verlegd factuur · **CT14-de** `/de/rechnung-pflichtangaben` pflichtangaben rechnung · **CT15-nl** `/nl/factuureisen` factuureisen · **CT16-fr** `/fr/mentions-obligatoires-facture` mentions obligatoires facture · **CT17-es** `/es/requisitos-factura` requisitos de una factura · **CT19-sv** `/sv/vad-ska-sta-pa-en-faktura` vad ska stå på en faktura · **CT20-da** `/da/krav-til-faktura` krav til faktura · **CT21-nb** `/nb/krav-til-faktura` krav til faktura · **LO8** `/de/kleinbetragsrechnung` kleinbetragsrechnung · **LO9** `/de/handwerkerrechnung` handwerkerrechnung steuer absetzen · **LO10** `/es/factura-simplificada` factura simplificada · **LO12** `/da/haandvaerkerfradrag-faktura` håndværkerfradrag faktura
 
 ## Planned (63)
 

@@ -273,5 +273,192 @@
       "cta": "Factuur maken",
       "hub": "Factuurregels"
     }
+  },
+  {
+    "slug": "btw-verlegd-factuur",
+    "kind": "topic",
+    "translation_of": "reverse-charge-invoice",
+    "country": "Nederland en EU",
+    "title": "Factuur met btw verlegd aan een klant in de EU | Invoicor",
+    "meta_description": "Factureren zonder btw aan een ondernemer in een ander EU-land: beide btw-id's, de vermelding 'btw verlegd', uiterlijk de 15e en de opgaaf ICP.",
+    "h1": "Factuur met btw verlegd aan een klant in de EU",
+    "subtitle": "Wanneer je een ondernemer in een ander EU-land geen btw rekent, wat er dan op de factuur moet staan en hoe je het btw-id van je klant controleert.",
+    "answer": "Lever je een dienst aan een ondernemer in een ander EU-land, of stuur je goederen naar een ondernemer daar, dan reken je meestal geen Nederlandse btw: je klant betaalt de btw in zijn eigen land. Op de factuur staan jouw btw-id en dat van je klant, geen btw-bedrag en bij diensten de vermelding 'btw verlegd'. Bij goederen reken je 0% en vermeld je dat het een intracommunautaire levering is. Je reikt de factuur uiterlijk de 15e van de volgende maand uit en geeft de omzet op in je btw-aangifte en de opgaaf ICP.",
+    "preset": {
+      "currency": "EUR",
+      "tax_rate": 0,
+      "label": "Geen btw: 0%, met 'btw verlegd' in de notities"
+    },
+    "checklist": [
+      {
+        "title": "Jouw btw-id",
+        "text": "Het nummer met NL ervoor, niet je omzetbelastingnummer."
+      },
+      {
+        "title": "Het btw-id van je klant",
+        "text": "Met de landcode ervoor, zoals DE of FR; controleer het in VIES."
+      },
+      {
+        "title": "De vermelding 'btw verlegd'",
+        "text": "Als je klant de btw moet betalen (Wet OB, art. 35a lid 1 onder m)."
+      },
+      {
+        "title": "Bij goederen: de intracommunautaire levering",
+        "text": "0% met een aanduiding van de levering, bijvoorbeeld 'intracommunautaire levering' (art. 35a lid 1 onder l)."
+      },
+      {
+        "title": "Geen btw-bedrag",
+        "text": "Je rekent zelf geen btw; vermeld wel het bedrag zonder btw."
+      },
+      {
+        "title": "Uitreiken uiterlijk de 15e van de volgende maand",
+        "text": "Na de maand waarin je de dienst of levering verrichtte (art. 34g)."
+      },
+      {
+        "title": "De andere factuureisen",
+        "text": "Factuurnummer, factuurdatum, namen en adressen, KvK-nummer, omschrijving en bedragen."
+      }
+    ],
+    "sections": [
+      {
+        "id": "wanneer",
+        "heading": "Wanneer je de btw verlegt",
+        "paragraphs": [
+          "Bij de meeste diensten aan een ondernemer is de dienst belast in het land van je klant. Zit je klant in een ander EU-land, dan verleg je de btw: je klant berekent en betaalt de btw in zijn eigen land, en jij zet geen btw op de factuur. Stuur je goederen naar een ondernemer in een ander EU-land, dan is dat een intracommunautaire levering tegen 0%, als je klant een geldig btw-id heeft en de goederen Nederland verlaten.",
+          "Verleggen kan alleen tussen ondernemers. Verkoop je aan particulieren in andere EU-landen, dan gelden andere regels, vaak met het éénloketsysteem (OSS). Heeft je klant geen geldig btw-id, dan reken je in de regel Nederlandse btw, net als in Nederland. Twijfel je bij een dienst waar die belast is, gebruik dan het hulpmiddel van de Belastingdienst."
+        ]
+      },
+      {
+        "id": "controleren",
+        "heading": "Het btw-id controleren",
+        "paragraphs": [
+          "Controleer het btw-id van je klant in VIES, het systeem van de Europese Commissie, voordat je zonder btw factureert. Is het nummer ongeldig, dan is het niet geregistreerd voor handel binnen de EU, nog niet actief, of het bestaat niet. Bewaar de uitkomst bij je administratie, zodat je hem bij een controle kunt laten zien."
+        ]
+      },
+      {
+        "id": "aangifte",
+        "heading": "Termijn, btw-aangifte en opgaaf ICP",
+        "paragraphs": [
+          "Je reikt de factuur uiterlijk uit op de 15e dag van de maand na de maand waarin je de dienst of levering verrichtte. Het bedrag zet je in je btw-aangifte bij rubriek 3b. Daarnaast doe je een opgaaf ICP (intracommunautaire prestaties): een lijst van je klanten met hun btw-id en de bedragen, uiterlijk de laatste dag van de maand na het tijdvak.",
+          "Het tijdvak voor de opgaaf ICP is een maand. Lever je alleen diensten, dan mag je per kwartaal opgeven. Voor goederen mag dat ook, zolang je per kwartaal onder het drempelbedrag blijft dat de minister vaststelt; ga je erboven, dan geef je vanaf die maand maandelijks op.",
+          "Een pdf per e-mail is prima: er is nu geen Nederlandse plicht om e-facturen aan bedrijven te sturen. Op Europees niveau worden e-facturen en digitale rapportage voor handel tussen ondernemers in verschillende EU-landen vanaf 1 juli 2030 de regel."
+        ]
+      },
+      {
+        "id": "binnenland",
+        "heading": "Btw verlegd binnen Nederland",
+        "paragraphs": [
+          "De verleggingsregeling geldt ook in een aantal binnenlandse situaties, bijvoorbeeld als je als onderaannemer werkt voor een aannemer in de bouw, of bij de levering van bepaalde goederen zoals mobiele telefoons boven een drempelbedrag. Ook dan zet je 'btw verlegd' op de factuur. Voor de bouw lees je meer bij de factuur voor onderaannemers; deze pagina gaat over klanten in andere EU-landen."
+        ]
+      },
+      {
+        "id": "invoicor",
+        "heading": "In Invoicor en de gratis generator",
+        "paragraphs": [
+          "Zet je btw-id bij je bedrijfsgegevens en het btw-id van je klant bij zijn gegevens, zet het btw-tarief op 0% en schrijf 'btw verlegd' (bij goederen: 'intracommunautaire levering') in de notities. De knop op deze pagina opent de generator met 0% al ingesteld."
+        ]
+      }
+    ],
+    "sample": {
+      "title": "Voorbeeld: factuur met btw verlegd aan een Duitse klant",
+      "intro": "Een zzp-ontwikkelaar uit Utrecht factureert een bedrijf in Berlijn voor app-ontwikkeling in november 2026.",
+      "body": "Bakker Development\nOudegracht 100, 3511 AV Utrecht\nKvK 12345678 · btw-id NL001234567B01\n\nAan: Nordlicht GmbH, Hauptstraße 5, 10115 Berlijn, Duitsland\nbtw-id DE123456789\n\nFactuur 2026-0118\nFactuurdatum: 30-11-2026\nPeriode: 3 t/m 28 november 2026\n\nApp-ontwikkeling november: 40 uur × € 85,00 = € 3.400,00\n\nTotaal excl. btw: € 3.400,00\nBtw 0%: € 0,00\nTotaal: € 3.400,00\n\nBtw verlegd.\nTe betalen uiterlijk 30-12-2026."
+    },
+    "sources": [
+      {
+        "title": "Wet op de omzetbelasting 1968: art. 34g (termijn), 35a (factuurvermeldingen) en 37a (opgaaf ICP)",
+        "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002629/2026-01-01_0/xml/BWBR0002629_2026-01-01_0.xml",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Ondernemersplein: btw bij diensten in het buitenland",
+        "url": "https://ondernemersplein.overheid.nl/btw-bij-diensten-in-het-buitenland/",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "KVK: alles over btw en internationaal zakendoen",
+        "url": "https://kvk.nl/internationaal/alles-over-btw-en-internationaal-zakendoen/",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Belastingdienst: hoe werkt btw verleggen",
+        "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/btw/btw_berekenen_aan_uw_klanten/waarover_btw_berekenen/verleggingsregeling/hoe_werkt_btw_verleggen",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Europese Commissie: VIES, btw-id controleren",
+        "url": "https://ec.europa.eu/taxation_customs/vies/",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Richtlijn (EU) 2025/516 (btw in het digitale tijdperk)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202500516",
+        "checked": "2026-11-29"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Wanneer reken ik geen btw aan een klant in de EU?",
+        "answer": "Als je klant een ondernemer in een ander EU-land is met een geldig btw-id: bij de meeste diensten en bij goederen die je naar zijn land stuurt."
+      },
+      {
+        "question": "Wat zet ik op de factuur bij btw verlegd?",
+        "answer": "Jouw btw-id en dat van je klant, geen btw-bedrag en de vermelding 'btw verlegd'. Bij goederen 0% en een aanduiding dat het een intracommunautaire levering is."
+      },
+      {
+        "question": "Wanneer moet ik de factuur sturen?",
+        "answer": "Uiterlijk op de 15e dag van de maand na de maand waarin je de dienst of levering verrichtte."
+      },
+      {
+        "question": "Moet ik een opgaaf ICP doen?",
+        "answer": "Ja, naast je btw-aangifte. Per maand, of per kwartaal als je alleen diensten levert of met goederen onder de drempel blijft."
+      },
+      {
+        "question": "Mag ik de factuur als pdf sturen?",
+        "answer": "Ja. Er is nu geen Nederlandse e-factuurplicht tussen bedrijven, ook niet voor klanten in andere EU-landen."
+      },
+      {
+        "question": "Geldt dit ook voor klanten in het Verenigd Koninkrijk of Zwitserland?",
+        "answer": "Nee, die horen niet bij het btw-systeem van de EU. Er geldt geen opgaaf ICP; voor de dienst kijk je met het hulpmiddel van de Belastingdienst waar die belast is."
+      }
+    ],
+    "links": [
+      {
+        "title": "Gratis factuur maken",
+        "href": "/nl/gratis-factuur-maken"
+      },
+      {
+        "title": "Factuureisen in Nederland",
+        "href": "/nl/factuureisen"
+      },
+      {
+        "title": "Factuur voor onderaannemers (btw verlegd in de bouw)",
+        "href": "/nl/templates/factuur-onderaannemer"
+      },
+      {
+        "title": "Factuur zonder btw",
+        "href": "/nl/templates/factuur-zonder-btw"
+      },
+      {
+        "title": "Proforma factuur maken",
+        "href": "/nl/proforma-factuur-maken"
+      },
+      {
+        "title": "Btw berekenen",
+        "href": "/nl/tools/btw-berekenen"
+      }
+    ],
+    "labels": {
+      "eyebrow": "Factuurregels",
+      "short": "Kort antwoord",
+      "checklist": "Wat er op je factuur moet staan",
+      "sample": "Voorbeeldfactuur",
+      "faq": "Veelgestelde vragen",
+      "sources": "Bronnen",
+      "checked": "gecontroleerd op",
+      "links": "Verder lezen",
+      "cta": "Factuur maken",
+      "hub": "Factuurregels"
+    }
   }
 ]

@@ -43,6 +43,7 @@
 /de/handwerkerrechnung
 /de/reverse-charge-rechnung
 /nl/factuureisen
+/nl/btw-verlegd-factuur
 /fr/mentions-obligatoires-facture
 /fr/facture-autoliquidation
 /es/requisitos-factura

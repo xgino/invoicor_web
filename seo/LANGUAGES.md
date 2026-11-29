@@ -7,7 +7,7 @@
 > `npm run pages:gaps -- de` (a language), `-- de D` (and a letter). Data: [pages/](pages/);
 > then `npm run pages`.
 
-**639 language versions missing** for 123 of 170 live pages · 639 can be written now, 0 wait for a task (the **Needs** column).
+**638 language versions missing** for 123 of 170 live pages · 638 can be written now, 0 wait for a task (the **Needs** column).
 
 Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet), **–** parked on purpose (no local demand; the reason is in its row).
 
@@ -19,7 +19,7 @@ Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet
 | [D · Invoice types (general documents)](#d-invoice-types-general-documents) | 14 | 5 | 12 | none |  | 3 |  |  | 1 | 1 | 7 |  |  |  |
 | [I · Industry pages ("invoice app for …")](#i-industry-pages-invoice-app-for-) | 46 | 0 | 289 | none | 13 | 46 | 46 | 46 | 46 | 46 | 46 |  |  |  |
 | [TL · Free tools](#tl-free-tools) | 15 | 15 | 0 | none |  |  |  |  |  |  |  |  |  |  |
-| [CT · Country pages (English)](#ct-country-pages-english) | 1 | 0 | 4 | none |  |  |  | 1 | 1 | 1 | 1 |  |  |  |
+| [CT · Country pages (English)](#ct-country-pages-english) | 1 | 0 | 3 | none |  |  |  |  | 1 | 1 | 1 |  |  |  |
 | [G · Generators](#g-generators) | 9 | 9 | 0 | none |  |  |  |  |  |  |  |  |  |  |
 | [GU · Guides](#gu-guides) | 9 | 0 | 90 | none | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 |
 | [P · Core pages, hubs, trust and legal](#p-core-pages-hubs-trust-and-legal) | 11 | 5 | 52 | none | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 6 | 6 | 6 |
@@ -188,7 +188,7 @@ Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet
 
 | ID | Page | Needs | de | es | fr | nl | sv | da | nb | it | pt | pl |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| CT7 | /reverse-charge-invoice |  | ✓ | ✓ | ✓ | · | · | · | · | – | – | – |
+| CT7 | /reverse-charge-invoice |  | ✓ | ✓ | ✓ | ✓ | · | · | · | – | – | – |
 
 ## G Generators
 
