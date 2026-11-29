@@ -179,6 +179,46 @@
     "updated": "2026-11-18",
     "hash": "fc0f2ed51d886e35"
   },
+  "/da/guides": {
+    "updated": "2026-11-29",
+    "hash": "59de32c32bb5edab"
+  },
+  "/da/guides/faktura-eller-kvittering": {
+    "updated": "2026-11-29",
+    "hash": "abd3d40d73a3a4d6"
+  },
+  "/da/guides/fakturere-som-freelancer": {
+    "updated": "2026-11-29",
+    "hash": "97118c6662f05d2c"
+  },
+  "/da/guides/hold-styr-paa-fakturaer": {
+    "updated": "2026-11-29",
+    "hash": "0ae71413e6d88230"
+  },
+  "/da/guides/hvad-er-en-faktura": {
+    "updated": "2026-11-29",
+    "hash": "68523688172fd00e"
+  },
+  "/da/guides/hvordan-laver-man-en-faktura": {
+    "updated": "2026-11-29",
+    "hash": "ec365c1676018b60"
+  },
+  "/da/guides/lav-faktura-paa-iphone": {
+    "updated": "2026-11-29",
+    "hash": "ec64806a95626003"
+  },
+  "/da/guides/netto-30-dage": {
+    "updated": "2026-11-29",
+    "hash": "715f68c4a3dcfc3a"
+  },
+  "/da/guides/send-en-faktura": {
+    "updated": "2026-11-29",
+    "hash": "6a8b8e37d507866a"
+  },
+  "/da/guides/tilbud-eller-faktura": {
+    "updated": "2026-11-29",
+    "hash": "d0e0feef5f38d5a8"
+  },
   "/da/haandvaerkerfradrag-faktura": {
     "updated": "2026-11-29",
     "hash": "b76e44015dbd36c9"
@@ -1781,7 +1821,7 @@
   },
   "/nl/gidsen": {
     "updated": "2026-11-29",
-    "hash": "7b5b09d8bb50efa1"
+    "hash": "2eb53c9636607cc9"
   },
   "/nl/gidsen/betalingstermijn-30-dagen": {
     "updated": "2026-11-29",

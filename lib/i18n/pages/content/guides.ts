@@ -167,7 +167,7 @@ const guideTextNl: GuideText = {
     meta: {
       title: "Gidsen over factureren: maken, versturen en betaald worden | Invoicor",
       description:
-        "Heldere antwoorden over facturen: wat erop moet, hoe je ze verstuurt, betalingstermijnen, factuur, kwitantie en offerte vergeleken en je facturen bijhouden.",
+        "Heldere antwoorden over facturen: wat erop moet, hoe je ze verstuurt, betalingstermijnen, factuur, kwitantie en offerte, en je facturen bijhouden.",
     },
     title: "Factureren, helder uitgelegd.",
     subtitle:
@@ -232,6 +232,43 @@ const guideTextSv: GuideText = {
   },
 };
 
+/** Danish, for Denmark, in "du". */
+const guideTextDa: GuideText = {
+  hubName: "Guides",
+  footer: "Guides om fakturering",
+  eyebrow: "Guide",
+  hub: {
+    meta: {
+      title: "Guides om fakturering: lav, send og få betaling | Invoicor",
+      description:
+        "Klare svar om fakturaer: hvad der skal stå på dem, hvordan du sender dem, betalingsbetingelser, faktura, kvittering og tilbud og styr på ubetalte.",
+    },
+    title: "Fakturering, forklaret enkelt.",
+    subtitle:
+      "Korte, ærlige svar på de spørgsmål, freelancere og små virksomheder har om fakturaer: hvad der skal stå på dem, hvordan du sender dem, og hvordan du får betaling.",
+    explainerTitle: "Fra tilbud til betaling",
+    explainer: [
+      "En faktura er et led i en kort kæde: I aftaler opgave og pris, du udfører den, sender fakturaen med en tydelig forfaldsdato og rykker, hvis betalingen udebliver. Hver guide handler om ét led, med et regnet eksempel og de fejl, der forsinker betalingen.",
+      "Når en regel kommer fra momsreglerne, renteloven eller aftaleloven, siger guiden det og linker til siden med detaljerne. Til hver guide hører de skabeloner og gratis værktøjer, der passer.",
+    ],
+    cta: "Læs guiden",
+  },
+  shortAnswer: "Det korte svar",
+  mistakes: "Fejl, du bør undgå",
+  faqToc: "Spørgsmål",
+  faqTitle: "Ofte stillede spørgsmål",
+  makeOneNow: "Lav en nu",
+  templates: "Skabeloner til det",
+  tools: "Gratis værktøjer",
+  more: "Flere guides",
+  makeFree: "Lav en faktura gratis",
+  closing: {
+    title: "Din næste faktura",
+    gradient: "på få sekunder.",
+    text: "Gemte kunder og varer, automatiske beløb og en flot PDF, som du sender fra din iPhone.",
+  },
+};
+
 /** Filled per language as its guides are written. */
 export const GUIDE_TEXT: Partial<Record<Locale, GuideText>> = {
   en: guideTextEn,
@@ -240,4 +277,5 @@ export const GUIDE_TEXT: Partial<Record<Locale, GuideText>> = {
   es: guideTextEs,
   nl: guideTextNl,
   sv: guideTextSv,
+  da: guideTextDa,
 };

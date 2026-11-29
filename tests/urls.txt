@@ -218,6 +218,16 @@
 /sv/guider/fakturera-som-frilansare
 /sv/guider/skapa-faktura-i-iphone
 /sv/guider/hall-koll-pa-fakturor
+/da/guides
+/da/guides/hvordan-laver-man-en-faktura
+/da/guides/hvad-er-en-faktura
+/da/guides/faktura-eller-kvittering
+/da/guides/tilbud-eller-faktura
+/da/guides/netto-30-dage
+/da/guides/send-en-faktura
+/da/guides/fakturere-som-freelancer
+/da/guides/lav-faktura-paa-iphone
+/da/guides/hold-styr-paa-fakturaer
 /nl/android
 /de/android
 /fr/android

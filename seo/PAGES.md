@@ -7,7 +7,7 @@
 > Is a key taken? `npm run pages -- --check "plumbing deposit invoice"` (`--lang de` for German).
 > The site test fails when this file or the CSV is behind the site.
 
-**691 live pages** · last change 2026-11-29 · 717 more planned in [PLAN.md](PLAN.md)
+**701 live pages** · last change 2026-11-29 · 717 more planned in [PLAN.md](PLAN.md)
 
 ## Counts
 
@@ -19,7 +19,7 @@
 | /industries | 48 | industry 47, hub 1 |
 | /templates | 82 | template 65, template (invoice type) 16, hub 1 |
 | /tools | 17 | tool 17 |
-| /da | 49 | tool 14, template (invoice type) 11, template (trade) 10, generator 5, country 2, trust 2, local topic 1, home 1, hub 1, support 1, android 1 |
+| /da | 59 | tool 14, template (invoice type) 11, template (trade) 10, guide 9, generator 5, country 2, hub 2, trust 2, local topic 1, home 1, support 1, android 1 |
 | /de | 74 | tool 14, template (invoice type) 12, template 10, industry 10, guide 9, generator 7, hub 3, country 2, local topic 2, trust 2, home 1, support 1, android 1 |
 | /es | 56 | tool 15, template (trade) 10, template (invoice type) 8, guide 8, generator 5, country 2, hub 2, trust 2, local topic 1, home 1, support 1, android 1 |
 | /fr | 63 | tool 15, template (invoice type) 12, template (trade) 10, guide 9, generator 8, country 2, hub 2, trust 2, home 1, support 1, android 1 |
@@ -46,16 +46,16 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | tool | yes, en-only | 17 | 13–15 | 9 |
 | country | en-only, yes | 23 | 0–2 | 3 |
 | generator | yes | 9 | 1–8 | 38 |
-| guide | yes, en-only | 10 | 0–9 | 46 |
+| guide | yes, en-only | 10 | 0–9 | 37 |
 | home | yes | 1 | 1 |  |
-| hub | yes, en-only | 5 | 0–3 | 17 |
+| hub | yes, en-only | 5 | 0–3 | 16 |
 | support | yes | 1 | 1 |  |
 | program | yes | 1 | 0 | 10 |
 | legal | yes | 2 | 0 | 20 |
 | android | yes | 1 | 1 |  |
 | trust | yes | 2 | 2 |  |
 
-**1306 language versions still to write** for live pages.
+**1296 language versions still to write** for live pages.
 
 ### invoicor.com: page type × language
 
@@ -70,9 +70,9 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | country | 23 | 2 | 2 | 2 | 2 | · | · | · | 2 | 2 | 2 |
 | local topic | · | · | 2 | · | 1 | · | · | · | · | 1 | · |
 | generator | 9 | 6 | 7 | 8 | 5 | 5 | 1 | 6 | 5 | 5 | 4 |
-| guide | 10 | 9 | 9 | 9 | 8 | · | · | · | 9 | · | · |
+| guide | 10 | 9 | 9 | 9 | 8 | · | · | · | 9 | 9 | · |
 | home | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
-| hub | 5 | 2 | 3 | 2 | 2 | · | · | · | 2 | 1 | 1 |
+| hub | 5 | 2 | 3 | 2 | 2 | · | · | · | 2 | 2 | 1 |
 | support | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 | program | 1 | · | · | · | · | · | · | · | · | · | · |
 | legal | 2 | · | · | · | · | · | · | · | · | · | · |
@@ -83,7 +83,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 
 | Date | Pages | What |
 |---|---|---|
-| 2026-11-29 | 241 | country 16, tool 13, translations 212 (10 languages: tool 101, guide 44, generator 42, country 14, hub 5, local topic 4, template (invoice type) 2) |
+| 2026-11-29 | 251 | country 16, tool 13, translations 222 (10 languages: tool 101, guide 53, generator 42, country 14, hub 6, local topic 4, template (invoice type) 2) |
 | 2026-11-28 | 195 | compare 16, template 15, guide 10, generator 8, country 7, industry 4, hub 2, translations 133 (10 languages: template (invoice type) 53, template (trade) 50, trust 20, industry 10) |
 | 2026-11-27 | 48 | template (invoice type) 16, trust 2, translations 30 (7 languages: template (invoice type) 12, template 10, hub 8) |
 | 2026-11-26 | 53 | template 30, industry 23 |
@@ -100,6 +100,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 | 68% | /free-invoice-generator | free invoice generator | /free-estimate-generator | free estimate generator |
 | 62% | /es/guias/factura-o-recibo | diferencia entre factura y recibo | /es/guias/presupuesto-o-factura | diferencia entre presupuesto y factura |
 | 62% | /sv/guider/faktura-eller-kvitto | skillnad mellan faktura och kvitto | /sv/guider/offert-eller-faktura | skillnad mellan offert och faktura |
+| 62% | /da/guides/faktura-eller-kvittering | forskel på faktura og kvittering | /da/guides/tilbud-eller-faktura | forskel på tilbud og faktura |
 | 62% | /templates/cleaning-services | cleaning invoice template | /templates/window-cleaning | window cleaning invoice template |
 | 62% | /templates/cleaning-services | cleaning invoice template | /templates/carpet-cleaning | carpet cleaning invoice template |
 | 60% | /fr/outils/calcul-taux-de-marge | calcul taux de marge | /fr/outils/calcul-taux-de-marque | calcul taux de marque |
@@ -372,12 +373,22 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /tools/stripe-fee-calculator | stripe fee calculator | tool | yes | 2026-11-29 |
 | /tools/vat-calculator | vat calculator | tool | yes | 2026-11-18 |
 
-### /da (49)
+### /da (59)
 
 | URL | Key | Type | Languages | Made |
 |---|---|---|---|---|
 | /da | faktura-app til iphone | home | yes | 2026-11-18 |
 | /da/android | invoicor til android: kommer snart | android | yes | 2026-11-18 |
+| /da/guides | guide til fakturering | hub | yes | 2026-11-29 |
+| /da/guides/faktura-eller-kvittering | forskel på faktura og kvittering | guide | yes | 2026-11-29 |
+| /da/guides/fakturere-som-freelancer | fakturere som freelancer | guide | yes | 2026-11-29 |
+| /da/guides/hold-styr-paa-fakturaer | holde styr på fakturaer | guide | yes | 2026-11-29 |
+| /da/guides/hvad-er-en-faktura | hvad er en faktura | guide | yes | 2026-11-29 |
+| /da/guides/hvordan-laver-man-en-faktura | hvordan laver man en faktura | guide | yes | 2026-11-29 |
+| /da/guides/lav-faktura-paa-iphone | lav faktura på iphone | guide | yes | 2026-11-29 |
+| /da/guides/netto-30-dage | netto 30 dage | guide | yes | 2026-11-29 |
+| /da/guides/send-en-faktura | sende faktura på mail | guide | yes | 2026-11-29 |
+| /da/guides/tilbud-eller-faktura | forskel på tilbud og faktura | guide | yes | 2026-11-29 |
 | /da/haandvaerkerfradrag-faktura | håndværkerfradrag faktura | local topic | local | 2026-11-29 |
 | /da/hjaelp | hjælp og ofte stillede spørgsmål | support | yes | 2026-11-18 |
 | /da/kontakt | kontakt invoicor | trust | yes | 2026-11-28 |
