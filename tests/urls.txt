@@ -208,6 +208,16 @@
 /nl/gidsen/factureren-als-zzper
 /nl/gidsen/factuur-maken-op-iphone
 /nl/gidsen/facturen-bijhouden
+/sv/guider
+/sv/guider/hur-skriver-man-en-faktura
+/sv/guider/vad-ar-en-faktura
+/sv/guider/faktura-eller-kvitto
+/sv/guider/offert-eller-faktura
+/sv/guider/30-dagar-netto
+/sv/guider/skicka-faktura
+/sv/guider/fakturera-som-frilansare
+/sv/guider/skapa-faktura-i-iphone
+/sv/guider/hall-koll-pa-fakturor
 /nl/android
 /de/android
 /fr/android

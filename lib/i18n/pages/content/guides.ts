@@ -195,6 +195,43 @@ const guideTextNl: GuideText = {
   },
 };
 
+/** Swedish, for Sweden, in "du". */
+const guideTextSv: GuideText = {
+  hubName: "Guider",
+  footer: "Guider om fakturering",
+  eyebrow: "Guide",
+  hub: {
+    meta: {
+      title: "Guider om fakturering: skriva, skicka och få betalt | Invoicor",
+      description:
+        "Tydliga svar om fakturor: vad som ska stå på dem, hur du skickar dem, betalningsvillkor, faktura, kvitto och offert jämförda och koll på obetalda fakturor.",
+    },
+    title: "Fakturering, enkelt förklarat.",
+    subtitle:
+      "Korta, ärliga svar på frågorna som frilansare och småföretag har om fakturor: vad som ska stå på dem, hur du skickar dem och hur du får betalt.",
+    explainerTitle: "Från offert till betalning",
+    explainer: [
+      "En faktura är ett steg i en kort kedja: ni kommer överens om jobb och pris, du gör jobbet, skickar fakturan med tydligt förfallodatum och påminner om betalningen dröjer. Varje guide handlar om ett steg, med ett räknat exempel och misstagen som försenar betalningen.",
+      "När en regel kommer från momslagen, räntelagen eller avtalslagen säger guiden det och länkar till sidan med detaljerna. Till varje guide hör mallar och gratis verktyg som passar.",
+    ],
+    cta: "Läs guiden",
+  },
+  shortAnswer: "Det korta svaret",
+  mistakes: "Misstag att undvika",
+  faqToc: "Frågor",
+  faqTitle: "Vanliga frågor",
+  makeOneNow: "Gör en nu",
+  templates: "Mallar till detta",
+  tools: "Gratis verktyg",
+  more: "Fler guider",
+  makeFree: "Skapa en faktura gratis",
+  closing: {
+    title: "Din nästa faktura",
+    gradient: "på några sekunder.",
+    text: "Sparade kunder och artiklar, automatiska summor och en snygg PDF som du skickar från din iPhone.",
+  },
+};
+
 /** Filled per language as its guides are written. */
 export const GUIDE_TEXT: Partial<Record<Locale, GuideText>> = {
   en: guideTextEn,
@@ -202,4 +239,5 @@ export const GUIDE_TEXT: Partial<Record<Locale, GuideText>> = {
   fr: guideTextFr,
   es: guideTextEs,
   nl: guideTextNl,
+  sv: guideTextSv,
 };

@@ -2183,6 +2183,46 @@
     "updated": "2026-11-29",
     "hash": "f243118023ef2cd2"
   },
+  "/sv/guider": {
+    "updated": "2026-11-29",
+    "hash": "b525432626a79119"
+  },
+  "/sv/guider/30-dagar-netto": {
+    "updated": "2026-11-29",
+    "hash": "a5ce94f0bd26d2e0"
+  },
+  "/sv/guider/faktura-eller-kvitto": {
+    "updated": "2026-11-29",
+    "hash": "855226713b7f10ff"
+  },
+  "/sv/guider/fakturera-som-frilansare": {
+    "updated": "2026-11-29",
+    "hash": "0a68669c530903ce"
+  },
+  "/sv/guider/hall-koll-pa-fakturor": {
+    "updated": "2026-11-29",
+    "hash": "268c491f4f5f685c"
+  },
+  "/sv/guider/hur-skriver-man-en-faktura": {
+    "updated": "2026-11-29",
+    "hash": "0cd8d489b9b541d3"
+  },
+  "/sv/guider/offert-eller-faktura": {
+    "updated": "2026-11-29",
+    "hash": "5a78da06c3b2b0a1"
+  },
+  "/sv/guider/skapa-faktura-i-iphone": {
+    "updated": "2026-11-29",
+    "hash": "27d3a19e9d1bfbb3"
+  },
+  "/sv/guider/skicka-faktura": {
+    "updated": "2026-11-29",
+    "hash": "e28813e43aa8ba03"
+  },
+  "/sv/guider/vad-ar-en-faktura": {
+    "updated": "2026-11-29",
+    "hash": "e153927e0a44c864"
+  },
   "/sv/hjalp": {
     "updated": "2026-11-18",
     "hash": "f985b2a7dcf0a190"
