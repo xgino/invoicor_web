@@ -328,6 +328,16 @@
 /es/herramientas/calculadora-comisiones-stripe
 /es/herramientas/calculadora-comisiones-square
 /it/strumenti/calcolo-tariffa-oraria
+/it/strumenti/calcolo-scadenza-fattura
+/it/strumenti/generatore-numero-fattura
+/it/strumenti/calcolo-pro-rata
+/it/strumenti/calcolo-sconto
+/it/strumenti/calcolo-ricarico
+/it/strumenti/calcolo-margine
+/it/strumenti/calcolo-acconto
+/it/strumenti/sconto-pagamento-anticipato
+/it/strumenti/calcolo-commissioni-paypal
+/it/strumenti/calcolo-commissioni-stripe
 /pt/ferramentas/calcular-preco-hora
 /pl/narzedzia/kalkulator-stawki-godzinowej
 /sv/verktyg/rakna-ut-timpris

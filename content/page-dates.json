@@ -1408,20 +1408,60 @@
     "hash": "a9ef246f894c0029"
   },
   "/it/strumenti": {
-    "updated": "2026-11-18",
-    "hash": "15a0b3fbe014f484"
+    "updated": "2026-11-29",
+    "hash": "dcd82cd5ada06500"
+  },
+  "/it/strumenti/calcolo-acconto": {
+    "updated": "2026-11-29",
+    "hash": "e42ceb4d1e37a985"
+  },
+  "/it/strumenti/calcolo-commissioni-paypal": {
+    "updated": "2026-11-29",
+    "hash": "cb5b4da37284248e"
+  },
+  "/it/strumenti/calcolo-commissioni-stripe": {
+    "updated": "2026-11-29",
+    "hash": "163359662a5a8b9c"
   },
   "/it/strumenti/calcolo-iva": {
     "updated": "2026-11-18",
     "hash": "56a8e2c169eaa7e1"
   },
+  "/it/strumenti/calcolo-margine": {
+    "updated": "2026-11-29",
+    "hash": "9f1eb72bc72c00a9"
+  },
   "/it/strumenti/calcolo-ore": {
     "updated": "2026-11-18",
     "hash": "234db48256751bb5"
   },
+  "/it/strumenti/calcolo-pro-rata": {
+    "updated": "2026-11-29",
+    "hash": "5099683bfb058c57"
+  },
+  "/it/strumenti/calcolo-ricarico": {
+    "updated": "2026-11-29",
+    "hash": "d78430b11538e62c"
+  },
+  "/it/strumenti/calcolo-scadenza-fattura": {
+    "updated": "2026-11-29",
+    "hash": "7ee0966f5287ee61"
+  },
+  "/it/strumenti/calcolo-sconto": {
+    "updated": "2026-11-29",
+    "hash": "0a8c15af1f1452f6"
+  },
   "/it/strumenti/calcolo-tariffa-oraria": {
     "updated": "2026-11-18",
     "hash": "63cbb78a75f00f1d"
+  },
+  "/it/strumenti/generatore-numero-fattura": {
+    "updated": "2026-11-29",
+    "hash": "d6aedaed1964a708"
+  },
+  "/it/strumenti/sconto-pagamento-anticipato": {
+    "updated": "2026-11-29",
+    "hash": "ab552e274433d8d2"
   },
   "/nb": {
     "updated": "2026-11-18",
@@ -2385,7 +2425,7 @@
   },
   "/tools/paypal-fee-calculator": {
     "updated": "2026-11-29",
-    "hash": "4b0096504a09e40d"
+    "hash": "be0502d12cf31365"
   },
   "/tools/profit-margin-calculator": {
     "updated": "2026-11-29",

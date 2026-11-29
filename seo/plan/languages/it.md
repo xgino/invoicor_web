@@ -3462,7 +3462,7 @@
 
 ## TL5–TL15 in Italian
 
-[ ] Free tools I · 0/9 live in it
+[ ] Free tools I · 6/9 live in it
 
 - **For every tool page:** The local rates and presets (number format, currency, VAT), local units (metric), the local slug in the route table.
 
@@ -3482,7 +3482,7 @@
 
 ### TL7-it · /tools/due-date-calculator → Italian
 
-- [ ] **Live in it**
+- [x] **Live in it**: /it/strumenti/calcolo-scadenza-fattura
 - **English page:** [invoice due date calculator](https://invoicor.com/tools/due-date-calculator) (live: use it as the source)
 - **Search words:** "calcolo [invoice due date, in Italian]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. Invoice date + terms (due on receipt, Net 7/15/30/60, end of month, end of month + 30) = the due date, with the weekday; explain each term in one line.
@@ -3490,7 +3490,7 @@
 
 ### TL8-it · /tools/invoice-number-generator → Italian
 
-- [ ] **Live in it**
+- [x] **Live in it**: /it/strumenti/generatore-numero-fattura
 - **English page:** [invoice number generator](https://invoicor.com/tools/invoice-number-generator) (live: use it as the source)
 - **Search words:** "calcolo [invoice number, in Italian]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. Build an invoice number format (prefix, year, client code, sequence) and show the next 5 numbers; the rules in one paragraph (unique, sequential; in the EU no gaps). Copy to the generator.
@@ -3498,28 +3498,28 @@
 
 ### TL9-it · /tools/discount-calculator → Italian
 
-- [ ] **Live in it**
+- [x] **Live in it**: /it/strumenti/calcolo-sconto
 - **English page:** [discount calculator](https://invoicor.com/tools/discount-calculator) (live: use it as the source)
 - **Search words:** "calcolo [discount, in Italian]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. A discount as a percentage or an amount, before or after tax, with the new total; explain early-payment discounts (e.g. 2/10 net 30).
 
 ### TL10-it · /tools/markup-calculator → Italian
 
-- [ ] **Live in it**
+- [x] **Live in it**: /it/strumenti/calcolo-ricarico
 - **English page:** [markup calculator](https://invoicor.com/tools/markup-calculator) (live: use it as the source)
 - **Search words:** "calcolo [markup, in Italian]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. Cost + markup % = price, and the margin that gives; the difference between markup and margin in plain words (link the margin calculator). Useful for parts and materials on trade invoices.
 
 ### TL11-it · /tools/profit-margin-calculator → Italian
 
-- [ ] **Live in it**
+- [x] **Live in it**: /it/strumenti/calcolo-margine
 - **English page:** [profit margin calculator](https://invoicor.com/tools/profit-margin-calculator) (live: use it as the source)
 - **Search words:** "calcolo [profit margin, in Italian]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. Price and cost = margin % and profit; or cost and target margin = price. Link the markup calculator both ways.
 
 ### TL12-it · /tools/deposit-calculator → Italian
 
-- [ ] **Live in it**
+- [x] **Live in it**: /it/strumenti/calcolo-acconto
 - **English page:** [deposit calculator](https://invoicor.com/tools/deposit-calculator) (live: use it as the source)
 - **Search words:** "calcolo [deposit, in Italian]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The deposit (% or amount) of a job total, the balance due, and both as invoice lines: the deposit invoice and the final invoice with the deposit subtracted, each one click into the generator. Link the deposit templates.
@@ -3722,13 +3722,13 @@
 
 ## TL63–TL75 in Italian
 
-[ ] Payment fees, terms and payment details · 0/8 live in it
+[ ] Payment fees, terms and payment details · 4/7 live in it
 
 - **For every tool page:** The local rates and presets (number format, currency, VAT), local units (metric), the local slug in the route table.
 
 ### TL63-it · /tools/paypal-fee-calculator → Italian
 
-- [ ] **Live in it**
+- [x] **Live in it**: /it/strumenti/calcolo-commissioni-paypal
 - **English page:** [paypal fee calculator](https://invoicor.com/tools/paypal-fee-calculator) (live: use it as the source)
 - **Search words:** "calcolo [paypal fee, in Italian]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. PayPal's fees by country and payment type (invoices, goods and services, international, currency conversion), and the reverse: how much to invoice to receive X. Fees from PayPal's own fee page with the date.
@@ -3736,19 +3736,13 @@
 
 ### TL64-it · /tools/stripe-fee-calculator → Italian
 
-- [ ] **Live in it**
+- [x] **Live in it**: /it/strumenti/calcolo-commissioni-stripe
 - **English page:** [stripe fee calculator](https://invoicor.com/tools/stripe-fee-calculator) (live: use it as the source)
 - **Search words:** "calcolo [stripe fee, in Italian]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Stripe's card fees by country, international and currency surcharges, invoicing fees, the gross-up. From Stripe's pricing page, dated.
 - **Don't:** What /compare/stripe-invoices already explains (link it); rates without a source and date.
 
-### TL65-it · /tools/square-fee-calculator → Italian
-
-- [ ] **Live in it**
-- **English page:** [square fee calculator](https://invoicor.com/tools/square-fee-calculator) (live: use it as the source)
-- **Search words:** "calcolo [square fee, in Italian]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Square's fees for invoices, card-present and online, by country, the gross-up. From Square's pricing page, dated.
-- **Don't:** What /compare/square-invoices already explains (link it); rates without a source and date.
+- ~~**TL65-it** /tools/square-fee-calculator~~ skipped in it: parked 2026-11-29 (it): Square doesn't offer its service in Italy (its markets: US, UK, CA, AU, IE, FR, ES, JP)
 
 ### TL66-it · /tools/credit-card-surcharge-calculator → Italian
 
@@ -3760,7 +3754,7 @@
 
 ### TL67-it · /tools/early-payment-discount-calculator → Italian
 
-- [ ] **Live in it**
+- [x] **Live in it**: /it/strumenti/sconto-pagamento-anticipato
 - **English page:** [early payment discount calculator](https://invoicor.com/tools/early-payment-discount-calculator) (live: use it as the source)
 - **Search words:** "calcolo [early payment discount, in Italian]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Terms like 2/10 net 30: the discounted amount, the last discount date, and the effective annual cost of not taking it.
@@ -3768,7 +3762,7 @@
 
 ### TL69-it · /tools/prorated-invoice-calculator → Italian
 
-- [ ] **Live in it**
+- [x] **Live in it**: /it/strumenti/calcolo-pro-rata
 - **English page:** [prorated invoice calculator](https://invoicor.com/tools/prorated-invoice-calculator) (live: use it as the source)
 - **Search words:** "calcolo [prorated invoice, in Italian]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. A monthly or yearly price for part of a period: by days in the month or a 30-day month, start and end dates, the amount to invoice.

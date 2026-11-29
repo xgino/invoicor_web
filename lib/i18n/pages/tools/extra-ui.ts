@@ -3,6 +3,7 @@ import { extraUiDe } from "./extra-ui-de";
 import { extraUiEn, type ExtraUi } from "./extra-ui-en";
 import { extraUiEs } from "./extra-ui-es";
 import { extraUiFr } from "./extra-ui-fr";
+import { extraUiIt } from "./extra-ui-it";
 import { extraUiDa } from "./extra-ui-da";
 import { extraUiNb } from "./extra-ui-nb";
 import { extraUiNl } from "./extra-ui-nl";
@@ -18,6 +19,7 @@ export const EXTRA_UI: Partial<Record<Locale, ExtraUi>> = {
   sv: extraUiSv,
   da: extraUiDa,
   nb: extraUiNb,
+  it: extraUiIt,
 };
 
 export type { ExtraUi };

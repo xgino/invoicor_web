@@ -315,6 +315,49 @@ export const FEES: Record<FeeProvider, FeeMarket[]> = {
       },
     },
     {
+      code: "IT",
+      name: "Italy",
+      currency: "EUR",
+      rates: [
+        {
+          id: "other_commercial",
+          label: "Commercial payment (goods and services)",
+          percent: 3.4,
+          fixed: 0.35,
+        },
+        {
+          id: "guest_card",
+          label: "Card payment by a payer without a PayPal account",
+          percent: 1.2,
+          fixed: 0.35,
+        },
+      ],
+      origins: [
+        {
+          id: "domestic",
+          label: "Same country or the EEA",
+          percent: 0,
+        },
+        {
+          id: "UK",
+          label: "The United Kingdom",
+          percent: 1.29,
+        },
+        {
+          id: "all_other_markets",
+          label: "Anywhere else",
+          percent: 1.99,
+        },
+      ],
+      extras: [],
+      note: "Standard rates. The fixed fee shown is for payments received in EUR; it differs per currency received, and converting a foreign-currency payment costs a further spread. PayPal's fee table for this country lists no separate invoicing rate, so the commercial rate is used.",
+      source: {
+        title: "PayPal Italia: Tariffe per commercianti (PDF, 4 novembre 2026)",
+        url: "https://www.paypalobjects.com/marketing/ua/pdf/IT/it/it-it-merchant-fees-04-nov-2026.pdf",
+        checked: "2026-11-29",
+      },
+    },
+    {
       code: "SE",
       name: "Sweden",
       currency: "SEK",
@@ -1574,6 +1617,37 @@ export const FEE_LOCAL: Partial<Record<Locale, Partial<Record<FeeProvider, FeeLo
       },
       notes: {
         NO: "Standardpriser uten avtale, i norske kroner; for store volumer tilbyr Stripe egne priser. Gebyret for Stripe Invoicing kommer i tillegg til kortgebyret.",
+      },
+    },
+  },
+  it: {
+    paypal: {
+      markets: ["IT"],
+      labels: {
+        other_commercial: "Pagamento commerciale (beni e servizi)",
+        guest_card: "Pagamento con carta di chi non ha un conto PayPal",
+        domestic: "Italia o SEE",
+        UK: "Regno Unito",
+        all_other_markets: "Altri paesi",
+      },
+      notes: {
+        IT: "Tariffe standard di un conto PayPal italiano. La tariffa fissa indicata vale per i pagamenti ricevuti in euro; in altre valute è diversa, e la conversione aggiunge un margine sul cambio. La tabella italiana di PayPal non ha una tariffa propria per le fatture, quindi vale quella commerciale.",
+      },
+    },
+    stripe: {
+      markets: ["EEA"],
+      names: { EEA: "Italia e SEE" },
+      labels: {
+        domestic: "Carte standard del SEE",
+        domestic_premium: "Carte premium del SEE",
+        uk_cards: "Carte del Regno Unito",
+        international: "Carte internazionali",
+        conversion: "Conversione di valuta (+2%)",
+        invoicing: "Stripe Invoicing Starter (+0,4%)",
+        invoicing_plus: "Stripe Invoicing Plus (+0,5%)",
+      },
+      notes: {
+        EEA: "Tariffe standard senza contratto; per volumi elevati Stripe offre prezzi personalizzati. La commissione di Stripe Invoicing si aggiunge a quella della carta. Le stesse tariffe compaiono sulle pagine dei prezzi di Stripe per Italia, Irlanda, Germania, Francia e Paesi Bassi.",
       },
     },
   },

@@ -8,7 +8,7 @@
 > exists today: [PAGES.md](PAGES.md). Data: [pages/](pages/) (`id`, `brief`,
 > `avoid`), groups and tasks: `scripts/pages-items.mjs`. After any change: `npm run pages`.
 
-**604 / 4,000 pages live** (15%) · planned: 607 English and local pages + 4,997 language versions · **6,208 when everything is built** (fewer after the demand gate parks the weak ones)
+**614 / 4,000 pages live** (15%) · planned: 607 English and local pages + 4,986 language versions · **6,207 when everything is built** (fewer after the demand gate parks the weak ones)
 
 ## How to run
 
@@ -39,7 +39,7 @@ Say which: "do D4" (one page and its language versions), "do D4-de" (one languag
 | [Invoice types (general documents)](#invoice-types-general-documents-d) | D1–D30 | 2 | 16 | 10 | 65/156 |
 | [Industry pages ("invoice app for …")](#industry-pages-invoice-app-for--i) | I1–I239 | 20 | 47 | 102 | 10/1289 |
 | [Compare pages ("{competitor} alternative")](#compare-pages-competitor-alternative-c) | C1–C97 | 11 | 36 | 57 | none |
-| [Free tools](#free-tools-tl) | TL1–TL113 | 10 | 17 | 71 | 112/675 |
+| [Free tools](#free-tools-tl) | TL1–TL113 | 10 | 17 | 71 | 122/674 |
 | [Country pages (English)](#country-pages-english-ct) | CT1–CT39 | 6 | 23 | 16 | 0/10 |
 | [Local pages (in the country's own language)](#local-pages-in-the-countrys-own-language-lo) | LO1–LO74 | 8 | 4 | 60 | none |
 | [Generators](#generators-g) | G1–G10 | 3 | 9 | 0 | 52/52 |
@@ -1251,7 +1251,7 @@ Rules: [RULES.md § TL · Free tools](RULES.md#tl--free-tools) · every brief: [
 
 ### TL5–TL15: Free tools I
 
-- [ ] **TL5–TL15** · 8/11 live · [languages](#tl5tl15-in-every-language): 42/90
+- [ ] **TL5–TL15** · 8/11 live · [languages](#tl5tl15-in-every-language): 48/90
   - [ ] **TL6** [/tools/late-payment-interest-calculator](plan/tools.md#tl6--toolslate-payment-interest-calculator) late payment interest calculator · score 4
   - [x] **TL10** [/tools/markup-calculator](https://invoicor.com/tools/markup-calculator) markup calculator
   - [x] **TL11** [/tools/profit-margin-calculator](https://invoicor.com/tools/profit-margin-calculator) profit margin calculator
@@ -1329,7 +1329,7 @@ Rules: [RULES.md § TL · Free tools](RULES.md#tl--free-tools) · every brief: [
 
 ### TL63–TL75: Payment fees, terms and payment details
 
-- [ ] **TL63–TL75** · 5/8 live · 5 parked · [languages](#tl63tl75-in-every-language): 30/75
+- [ ] **TL63–TL75** · 5/8 live · 5 parked · [languages](#tl63tl75-in-every-language): 34/74
   - [x] **TL63** [/tools/paypal-fee-calculator](https://invoicor.com/tools/paypal-fee-calculator) paypal fee calculator
   - [x] **TL64** [/tools/stripe-fee-calculator](https://invoicor.com/tools/stripe-fee-calculator) stripe fee calculator
   - [x] **TL65** [/tools/square-fee-calculator](https://invoicor.com/tools/square-fee-calculator) square fee calculator
@@ -2341,7 +2341,7 @@ Free tools I · 9 pages
 - [ ] [**TL5–TL15 in Swedish**](plan/languages/sv.md#tl5tl15-in-swedish) · 6/9
 - [ ] [**TL5–TL15 in Danish**](plan/languages/da.md#tl5tl15-in-danish) · 6/9
 - [ ] [**TL5–TL15 in Norwegian (Bokmål)**](plan/languages/nb.md#tl5tl15-in-norwegian-bokmål) · 6/9
-- [ ] [**TL5–TL15 in Italian**](plan/languages/it.md#tl5tl15-in-italian) · 0/9
+- [ ] [**TL5–TL15 in Italian**](plan/languages/it.md#tl5tl15-in-italian) · 6/9
 - [ ] [**TL5–TL15 in Portuguese**](plan/languages/pt.md#tl5tl15-in-portuguese) · 0/9
 - [ ] [**TL5–TL15 in Polish**](plan/languages/pl.md#tl5tl15-in-polish) · 0/9
 
@@ -2401,7 +2401,7 @@ Payment fees, terms and payment details · 8 pages
 - [ ] [**TL63–TL75 in Swedish**](plan/languages/sv.md#tl63tl75-in-swedish) · 4/7
 - [ ] [**TL63–TL75 in Danish**](plan/languages/da.md#tl63tl75-in-danish) · 4/7
 - [ ] [**TL63–TL75 in Norwegian (Bokmål)**](plan/languages/nb.md#tl63tl75-in-norwegian-bokmål) · 4/7
-- [ ] [**TL63–TL75 in Italian**](plan/languages/it.md#tl63tl75-in-italian) · 0/8
+- [ ] [**TL63–TL75 in Italian**](plan/languages/it.md#tl63tl75-in-italian) · 4/7
 - [ ] [**TL63–TL75 in Portuguese**](plan/languages/pt.md#tl63tl75-in-portuguese) · 0/8
 - [ ] [**TL63–TL75 in Polish**](plan/languages/pl.md#tl63tl75-in-polish) · 0/8
 
