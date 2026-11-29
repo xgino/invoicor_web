@@ -3,15 +3,15 @@
 > **Generated, don't edit by hand.** Rules: [RULES.md](../RULES.md); pages and briefs:
 > `seo/pages/`; then `npm run pages`. Back to the [plan](../PLAN.md).
 
-**11 done · 63 planned**
+**12 done · 63 planned**
 
 ## Direction
 
 URL, key, sections, what these pages can and can't do, links and languages: [RULES.md § LO · Local pages (in the country's own language)](../RULES.md#lo--local-pages-in-the-countrys-own-language).
 
-## Done (11): don't build these again
+## Done (12): don't build these again
 
-**CT14-de** `/de/rechnung-pflichtangaben` pflichtangaben rechnung · **CT15-nl** `/nl/factuureisen` factuureisen · **CT16-fr** `/fr/mentions-obligatoires-facture` mentions obligatoires facture · **CT17-es** `/es/requisitos-factura` requisitos de una factura · **CT19-sv** `/sv/vad-ska-sta-pa-en-faktura` vad ska stå på en faktura · **CT20-da** `/da/krav-til-faktura` krav til faktura · **CT21-nb** `/nb/krav-til-faktura` krav til faktura · **LO8** `/de/kleinbetragsrechnung` kleinbetragsrechnung · **LO9** `/de/handwerkerrechnung` handwerkerrechnung steuer absetzen · **LO10** `/es/factura-simplificada` factura simplificada · **LO12** `/da/haandvaerkerfradrag-faktura` håndværkerfradrag faktura
+**CT7-de** `/de/reverse-charge-rechnung` reverse charge rechnung · **CT14-de** `/de/rechnung-pflichtangaben` pflichtangaben rechnung · **CT15-nl** `/nl/factuureisen` factuureisen · **CT16-fr** `/fr/mentions-obligatoires-facture` mentions obligatoires facture · **CT17-es** `/es/requisitos-factura` requisitos de una factura · **CT19-sv** `/sv/vad-ska-sta-pa-en-faktura` vad ska stå på en faktura · **CT20-da** `/da/krav-til-faktura` krav til faktura · **CT21-nb** `/nb/krav-til-faktura` krav til faktura · **LO8** `/de/kleinbetragsrechnung` kleinbetragsrechnung · **LO9** `/de/handwerkerrechnung` handwerkerrechnung steuer absetzen · **LO10** `/es/factura-simplificada` factura simplificada · **LO12** `/da/haandvaerkerfradrag-faktura` håndværkerfradrag faktura
 
 ## Planned (63)
 
@@ -456,3 +456,11 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Group:** on hold: e-invoicing · **Score:** not scored · **Intent:** country rules · **Languages:** local (written in pl)
 - **Write about:** On hold: Poland's KSeF makes structured e-invoices mandatory for businesses in 2026 (check the dates and any small-business exceptions). After that a PDF isn't a valid B2B invoice. Decide when the dates are clear.
 - **Notes:** blocked by e-invoicing law
+
+## Parked (3): not built, key reserved
+
+No proven demand, or the parent page covers it. Unpark (`status: planned`) only with new evidence.
+
+- **CT7-it** `/it/fattura-reverse-charge` fattura reverse charge: parked 2026-11-29 (it): Italian sellers issue cross-border invoices as e-invoices through the SdI too, so a PDF reverse-charge invoice page would mislead (same reason as the Italian invoice pages)
+- **CT7-pt** `/pt/fatura-autoliquidacao` fatura autoliquidação: parked 2026-11-29 (pt): Portuguese sellers must issue every invoice, cross-border ones included, from AT-certified software (DL 28/2019), so a PDF reverse-charge invoice page would mislead
+- **CT7-pl** `/pl/faktura-odwrotne-obciazenie` faktura odwrotne obciążenie: parked 2026-11-29 (pl): Polish VAT invoices, including those to EU buyers, are issued in KSeF, so a PDF reverse-charge invoice page would mislead (same reason as the Polish invoice pages)

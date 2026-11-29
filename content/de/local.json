@@ -684,5 +684,197 @@
       "cta": "Rechnung erstellen",
       "hub": "Rechnungsregeln"
     }
+  },
+  {
+    "slug": "reverse-charge-rechnung",
+    "kind": "topic",
+    "translation_of": "reverse-charge-invoice",
+    "country": "Deutschland und EU",
+    "title": "Reverse-Charge-Rechnung an EU-Kunden: Pflichtangaben | Invoicor",
+    "meta_description": "Rechnung ohne Umsatzsteuer an ein Unternehmen in einem anderen EU-Staat: beide USt-IdNr., der Hinweis nach § 14a UStG, Frist bis zum 15. und die ZM.",
+    "h1": "Reverse-Charge-Rechnung an Kunden in der EU",
+    "subtitle": "Wann Sie einem Unternehmen in einem anderen EU-Staat keine Umsatzsteuer berechnen, was dann auf der Rechnung stehen muss und wie Sie die USt-IdNr. prüfen.",
+    "answer": "Erbringen Sie eine Dienstleistung an ein Unternehmen in einem anderen EU-Staat oder liefern Sie Waren dorthin, berechnen Sie in der Regel keine deutsche Umsatzsteuer: Ihr Kunde schuldet die Steuer in seinem Land. Die Rechnung muss Ihre und seine USt-IdNr. enthalten, keine Umsatzsteuer ausweisen und bei Dienstleistungen den Hinweis „Steuerschuldnerschaft des Leistungsempfängers“ tragen, bei Warenlieferungen den Hinweis auf die steuerfreie innergemeinschaftliche Lieferung. Ausstellen müssen Sie sie bis zum 15. des Folgemonats.",
+    "preset": {
+      "currency": "EUR",
+      "tax_rate": 0,
+      "label": "Keine Umsatzsteuer: 0 %, mit dem Hinweis „Steuerschuldnerschaft des Leistungsempfängers“"
+    },
+    "checklist": [
+      {
+        "title": "Ihre USt-IdNr.",
+        "text": "Bei Dienstleistungen nach § 3a Abs. 2 UStG und innergemeinschaftlichen Lieferungen Pflicht (§ 14a Abs. 1 und 3 UStG)."
+      },
+      {
+        "title": "Die USt-IdNr. Ihres Kunden",
+        "text": "Die Nummer, unter der er die Leistung bezieht; vorher in VIES oder beim BZSt bestätigen lassen."
+      },
+      {
+        "title": "„Steuerschuldnerschaft des Leistungsempfängers“",
+        "text": "Bei Dienstleistungen, für die der Kunde die Steuer in seinem Land schuldet (§ 14a Abs. 1 UStG)."
+      },
+      {
+        "title": "Bei Waren: Hinweis auf die Steuerbefreiung",
+        "text": "Zum Beispiel „Steuerfreie innergemeinschaftliche Lieferung“ (§ 14 Abs. 4 Nr. 8 UStG)."
+      },
+      {
+        "title": "Keine Umsatzsteuer",
+        "text": "Steuersatz 0 %, kein Steuerbetrag; der Kunde meldet die Steuer in seinem Land."
+      },
+      {
+        "title": "Ausstellung bis zum 15. des Folgemonats",
+        "text": "Für beide Fälle, Dienstleistung und Warenlieferung (§ 14a Abs. 1 und 3 UStG)."
+      },
+      {
+        "title": "Alle üblichen Pflichtangaben",
+        "text": "Rechnungsnummer, Datum, Name und Anschrift beider Seiten, Leistung, Leistungszeitpunkt und Betrag."
+      }
+    ],
+    "sections": [
+      {
+        "id": "wann",
+        "heading": "Wann das Reverse-Charge-Verfahren gilt",
+        "paragraphs": [
+          "Bei Dienstleistungen an ein anderes Unternehmen liegt der Ort der Leistung in der Regel dort, wo der Kunde sitzt (§ 3a Abs. 2 UStG). Sitzt er in einem anderen EU-Staat, schuldet er die Steuer dort, und Sie stellen eine Rechnung ohne deutsche Umsatzsteuer aus. Liefern Sie Waren an ein Unternehmen in einem anderen EU-Staat, ist das eine steuerfreie innergemeinschaftliche Lieferung, wenn der Kunde eine gültige USt-IdNr. eines anderen Mitgliedstaats verwendet und die Ware dorthin gelangt.",
+          "Das Verfahren gilt nur zwischen Unternehmen. Verkaufen Sie an Privatpersonen in anderen EU-Staaten, gelten andere Regeln, oft mit dem One-Stop-Shop. Hat der Kunde keine gültige USt-IdNr., berechnen Sie in der Regel deutsche Umsatzsteuer wie im Inland."
+        ]
+      },
+      {
+        "id": "pruefen",
+        "heading": "Die USt-IdNr. prüfen",
+        "paragraphs": [
+          "Prüfen Sie die USt-IdNr. Ihres Kunden, bevor Sie ohne Umsatzsteuer abrechnen: im VIES-System der EU oder mit einer Bestätigungsanfrage beim Bundeszentralamt für Steuern. Die Abfrage beim BZSt kann auch Name und Anschrift mitprüfen. Bewahren Sie das Ergebnis auf, damit Sie es bei einer Prüfung vorlegen können.",
+          "Ist die Nummer ungültig, ist sie nicht für den grenzüberschreitenden Handel registriert, noch nicht freigeschaltet oder es gibt sie nicht. Dann gilt die Steuerbefreiung bei Waren nicht, und bei Dienstleistungen fehlt der Nachweis, dass Ihr Kunde ein Unternehmen ist."
+        ]
+      },
+      {
+        "id": "fristen",
+        "heading": "Fristen und die Zusammenfassende Meldung",
+        "paragraphs": [
+          "Die Rechnung müssen Sie bis zum 15. Tag des Monats ausstellen, der auf die Leistung folgt. Außerdem melden Sie diese Umsätze in der Zusammenfassenden Meldung an das Bundeszentralamt für Steuern: für Warenlieferungen monatlich bis zum 25. Tag nach Monatsende, bei höchstens 50.000 € je Quartal auch vierteljährlich, für Dienstleistungen vierteljährlich bis zum 25. Tag nach Quartalsende.",
+          "Die Pflicht zur E-Rechnung in Deutschland gilt nur, wenn Sie und Ihr Kunde beide im Inland ansässig sind. Eine Rechnung an ein Unternehmen in einem anderen EU-Staat dürfen Sie deshalb weiter als PDF schicken. Mit dem EU-Paket „MwSt im digitalen Zeitalter“ werden E-Rechnungen und digitale Meldungen für grenzüberschreitende Umsätze zwischen Unternehmen ab dem 1. Juli 2030 zur Regel."
+        ]
+      },
+      {
+        "id": "inland",
+        "heading": "Reverse-Charge auch im Inland",
+        "paragraphs": [
+          "In einigen Fällen schuldet auch ein deutscher Kunde die Steuer selbst, etwa bei bestimmten Bauleistungen, bei der Reinigung von Gebäuden, bei Lieferungen von Gold oder von Mobilfunkgeräten und Tablets ab bestimmten Beträgen (§ 13b UStG). Auch dann trägt die Rechnung den Hinweis „Steuerschuldnerschaft des Leistungsempfängers“ (§ 14a Abs. 5 UStG). Ob Ihr Umsatz darunter fällt, klären Sie im Zweifel mit Ihrer Steuerberatung; diese Seite beschreibt den grenzüberschreitenden Fall."
+        ]
+      },
+      {
+        "id": "invoicor",
+        "heading": "In Invoicor und im kostenlosen Generator",
+        "paragraphs": [
+          "Tragen Sie Ihre USt-IdNr. bei Ihren Firmendaten und die USt-IdNr. des Kunden bei seinen Daten ein, setzen Sie den Steuersatz auf 0 % und schreiben Sie den Hinweis „Steuerschuldnerschaft des Leistungsempfängers“ (bei Waren: „Steuerfreie innergemeinschaftliche Lieferung“) in die Anmerkungen. Der Button auf dieser Seite öffnet den Generator schon mit 0 %."
+        ]
+      }
+    ],
+    "sample": {
+      "title": "Muster: Reverse-Charge-Rechnung an ein Unternehmen in den Niederlanden",
+      "intro": "Eine Softwareentwicklerin aus Köln stellt einer niederländischen BV Programmierarbeiten im November 2026 in Rechnung.",
+      "body": "Schneider Software, Inh. Anna Schneider\nVenloer Straße 20, 50672 Köln\nUSt-IdNr.: DE123456789\n\nAn: Delta Apps B.V., Keizersgracht 10, 1015 Amsterdam, Niederlande\nUSt-IdNr.: NL123456789B01\n\nRechnung Nr. 2026-052\nRechnungsdatum: 30.11.2026\nLeistungszeitraum: 03.11.2026 bis 28.11.2026\n\nApp-Entwicklung, November: 40 Std. × 85,00 € = 3.400,00 €\n\nNettobetrag: 3.400,00 €\nUmsatzsteuer 0 %: 0,00 €\nGesamtbetrag: 3.400,00 €\n\nSteuerschuldnerschaft des Leistungsempfängers.\nZahlbar bis 14.12.2026 ohne Abzug."
+    },
+    "sources": [
+      {
+        "title": "§ 14a UStG: Zusätzliche Pflichten bei der Ausstellung von Rechnungen in besonderen Fällen",
+        "url": "https://www.gesetze-im-internet.de/ustg_1980/__14a.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "§ 14 UStG: Ausstellung von Rechnungen (E-Rechnung im Inland, Pflichtangaben)",
+        "url": "https://www.gesetze-im-internet.de/ustg_1980/__14.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "§ 18a UStG: Zusammenfassende Meldung",
+        "url": "https://www.gesetze-im-internet.de/ustg_1980/__18a.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "§ 13b UStG: Leistungsempfänger als Steuerschuldner",
+        "url": "https://www.gesetze-im-internet.de/ustg_1980/__13b.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Bundeszentralamt für Steuern: Umsatzsteuer-Identifikationsnummer und Bestätigungsverfahren",
+        "url": "https://www.bzst.de/DE/Unternehmen/Identifikationsnummern/Umsatzsteuer-Identifikationsnummer/umsatzsteuer-identifikationsnummer_node.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Europäische Kommission: VIES, Prüfung der USt-IdNr.",
+        "url": "https://ec.europa.eu/taxation_customs/vies/",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Richtlinie (EU) 2025/516 (MwSt im digitalen Zeitalter)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202500516",
+        "checked": "2026-11-29"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Wann stelle ich einem EU-Kunden keine Umsatzsteuer in Rechnung?",
+        "answer": "Wenn Ihr Kunde ein Unternehmen in einem anderen EU-Staat ist und eine gültige USt-IdNr. verwendet: bei den meisten Dienstleistungen und bei Warenlieferungen dorthin."
+      },
+      {
+        "question": "Was muss auf einer Reverse-Charge-Rechnung stehen?",
+        "answer": "Beide USt-IdNr., keine Umsatzsteuer und der Hinweis „Steuerschuldnerschaft des Leistungsempfängers“; bei Waren der Hinweis auf die steuerfreie innergemeinschaftliche Lieferung."
+      },
+      {
+        "question": "Bis wann muss ich die Rechnung ausstellen?",
+        "answer": "Bis zum 15. Tag des Monats, der auf die Leistung folgt (§ 14a UStG)."
+      },
+      {
+        "question": "Muss die Rechnung an einen EU-Kunden eine E-Rechnung sein?",
+        "answer": "Nein. Die deutsche E-Rechnungspflicht gilt nur, wenn beide Unternehmen im Inland ansässig sind. Ein PDF ist für EU-Kunden weiter in Ordnung."
+      },
+      {
+        "question": "Was ist, wenn mein Kunde keine USt-IdNr. hat?",
+        "answer": "Dann berechnen Sie in der Regel deutsche Umsatzsteuer wie bei einem Inlandsumsatz."
+      },
+      {
+        "question": "Gilt das auch für Kunden in Großbritannien oder der Schweiz?",
+        "answer": "Nein, beide gehören nicht zum EU-Mehrwertsteuersystem. Für Leistungen dorthin gelten andere Regeln; der Hinweis „Steuerschuldnerschaft des Leistungsempfängers“ passt dann nicht ohne Weiteres."
+      }
+    ],
+    "links": [
+      {
+        "title": "Rechnung kostenlos erstellen",
+        "href": "/de/rechnung-erstellen"
+      },
+      {
+        "title": "Pflichtangaben auf der Rechnung in Deutschland",
+        "href": "/de/rechnung-pflichtangaben"
+      },
+      {
+        "title": "Gutschrift erstellen",
+        "href": "/de/gutschrift-erstellen"
+      },
+      {
+        "title": "Proforma-Rechnung für den Export",
+        "href": "/de/proforma-rechnung-erstellen"
+      },
+      {
+        "title": "Mehrwertsteuer-Rechner",
+        "href": "/de/tools/mehrwertsteuer-rechner"
+      },
+      {
+        "title": "Zahlungsziel-Rechner",
+        "href": "/de/tools/zahlungsziel-rechner"
+      }
+    ],
+    "labels": {
+      "eyebrow": "Rechnungsregeln",
+      "short": "Kurz gesagt",
+      "checklist": "Was auf der Rechnung stehen muss",
+      "sample": "Beispielrechnung",
+      "faq": "Häufige Fragen",
+      "sources": "Quellen",
+      "checked": "geprüft am",
+      "links": "Passend dazu",
+      "cta": "Rechnung erstellen",
+      "hub": "Rechnungsregeln"
+    }
   }
 ]

@@ -41,6 +41,7 @@
 /de/rechnung-pflichtangaben
 /de/kleinbetragsrechnung
 /de/handwerkerrechnung
+/de/reverse-charge-rechnung
 /nl/factuureisen
 /fr/mentions-obligatoires-facture
 /es/requisitos-factura
