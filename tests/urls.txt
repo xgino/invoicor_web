@@ -282,6 +282,16 @@
 /da/vaerktoejer/timeberegner
 /nb/verktoy/timekalkulator
 /nl/tools/uurtarief-berekenen
+/nl/tools/vervaldatum-berekenen
+/nl/tools/factuurnummer-generator
+/nl/tools/naar-rato-berekenen
+/nl/tools/korting-berekenen
+/nl/tools/opslag-berekenen
+/nl/tools/marge-berekenen
+/nl/tools/aanbetaling-berekenen
+/nl/tools/betalingskorting-berekenen
+/nl/tools/paypal-kosten-berekenen
+/nl/tools/stripe-kosten-berekenen
 /de/tools/stundensatz-rechner
 /de/tools/zahlungsziel-rechner
 /de/tools/rechnungsnummer-generator

@@ -1191,4 +1191,35 @@ export const FEE_LOCAL: Partial<Record<Locale, Partial<Record<FeeProvider, FeeLo
       },
     },
   },
+  nl: {
+    paypal: {
+      markets: ["NL"],
+      labels: {
+        other_commercial: "Zakelijke betaling (goederen en diensten)",
+        guest_card: "Kaartbetaling van iemand zonder PayPal-rekening",
+        domestic: "Nederland of EER",
+        UK: "Verenigd Koninkrijk",
+        all_other_markets: "Overige landen",
+      },
+      notes: {
+        NL: "Standaardtarieven voor een Nederlandse PayPal-rekening. De vaste kosten gelden voor betalingen in euro; in andere valuta zijn ze anders, en bij omrekening komt er een opslag van zo'n 3 à 4% bij. De Nederlandse tarieventabel van PayPal noemt geen apart tarief voor facturen, dus geldt het zakelijke tarief.",
+      },
+    },
+    stripe: {
+      markets: ["EEA"],
+      names: { EEA: "Nederland en EER" },
+      labels: {
+        domestic: "Standaardkaarten uit de EER",
+        domestic_premium: "Premiumkaarten uit de EER",
+        uk_cards: "Kaarten uit het Verenigd Koninkrijk",
+        international: "Internationale kaarten",
+        conversion: "Valuta-omrekening (+2%)",
+        invoicing: "Stripe Invoicing Starter (+0,4%)",
+        invoicing_plus: "Stripe Invoicing Plus (+0,5%)",
+      },
+      notes: {
+        EEA: "Standaardtarieven zonder contract; voor grote volumes biedt Stripe tarieven op maat. De kosten van Stripe Invoicing komen bovenop de kaartkosten. Dezelfde tarieven staan op de prijspagina's van Stripe voor Nederland, Ierland, Duitsland en Frankrijk.",
+      },
+    },
+  },
 };

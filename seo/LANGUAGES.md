@@ -7,7 +7,7 @@
 > `npm run pages:gaps -- de` (a language), `-- de D` (and a letter). Data: [pages/](pages/);
 > then `npm run pages`.
 
-**722 language versions missing** for 134 of 170 live pages · 722 can be written now, 0 wait for a task (the **Needs** column).
+**711 language versions missing** for 134 of 170 live pages · 711 can be written now, 0 wait for a task (the **Needs** column).
 
 Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet), **–** parked on purpose (no local demand; the reason is in its row).
 
@@ -18,7 +18,7 @@ Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet
 | [T · Trade templates](#t-trade-templates) | 65 | 13 | 192 | none | 20 | 34 | 33 | 26 | 15 | 24 | 40 |  |  |  |
 | [D · Invoice types (general documents)](#d-invoice-types-general-documents) | 14 | 5 | 12 | none |  | 3 |  |  | 1 | 1 | 7 |  |  |  |
 | [I · Industry pages ("invoice app for …")](#i-industry-pages-invoice-app-for-) | 46 | 0 | 289 | none | 13 | 46 | 46 | 46 | 46 | 46 | 46 |  |  |  |
-| [TL · Free tools](#tl-free-tools) | 15 | 4 | 77 | none |  |  |  | 11 | 11 | 11 | 11 | 11 | 11 | 11 |
+| [TL · Free tools](#tl-free-tools) | 15 | 4 | 66 | none |  |  |  |  | 11 | 11 | 11 | 11 | 11 | 11 |
 | [CT · Country pages (English)](#ct-country-pages-english) | 1 | 0 | 10 | none | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 | [G · Generators](#g-generators) | 9 | 9 | 0 | none |  |  |  |  |  |  |  |  |  |  |
 | [GU · Guides](#gu-guides) | 9 | 0 | 90 | none | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 |
@@ -172,17 +172,17 @@ Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet
 | TL2 | /tools/vat-calculator | complete | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | TL3 | /tools/hours-calculator | complete | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | TL4 | /tools/hourly-rate-calculator | complete | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| TL7 | /tools/due-date-calculator |  | ✓ | ✓ | ✓ | · | · | · | · | · | · | · |
-| TL8 | /tools/invoice-number-generator |  | ✓ | ✓ | ✓ | · | · | · | · | · | · | · |
-| TL9 | /tools/discount-calculator |  | ✓ | ✓ | ✓ | · | · | · | · | · | · | · |
-| TL10 | /tools/markup-calculator |  | ✓ | ✓ | ✓ | · | · | · | · | · | · | · |
-| TL11 | /tools/profit-margin-calculator |  | ✓ | ✓ | ✓ | · | · | · | · | · | · | · |
-| TL12 | /tools/deposit-calculator |  | ✓ | ✓ | ✓ | · | · | · | · | · | · | · |
-| TL63 | /tools/paypal-fee-calculator |  | ✓ | ✓ | ✓ | · | · | · | · | · | · | · |
-| TL64 | /tools/stripe-fee-calculator |  | ✓ | ✓ | ✓ | · | · | · | · | · | · | · |
-| TL65 | /tools/square-fee-calculator |  | – | ✓ | ✓ | · | · | · | · | · | · | · |
-| TL67 | /tools/early-payment-discount-calculator |  | ✓ | ✓ | ✓ | · | · | · | · | · | · | · |
-| TL69 | /tools/prorated-invoice-calculator |  | ✓ | ✓ | ✓ | · | · | · | · | · | · | · |
+| TL7 | /tools/due-date-calculator |  | ✓ | ✓ | ✓ | ✓ | · | · | · | · | · | · |
+| TL8 | /tools/invoice-number-generator |  | ✓ | ✓ | ✓ | ✓ | · | · | · | · | · | · |
+| TL9 | /tools/discount-calculator |  | ✓ | ✓ | ✓ | ✓ | · | · | · | · | · | · |
+| TL10 | /tools/markup-calculator |  | ✓ | ✓ | ✓ | ✓ | · | · | · | · | · | · |
+| TL11 | /tools/profit-margin-calculator |  | ✓ | ✓ | ✓ | ✓ | · | · | · | · | · | · |
+| TL12 | /tools/deposit-calculator |  | ✓ | ✓ | ✓ | ✓ | · | · | · | · | · | · |
+| TL63 | /tools/paypal-fee-calculator |  | ✓ | ✓ | ✓ | ✓ | · | · | · | · | · | · |
+| TL64 | /tools/stripe-fee-calculator |  | ✓ | ✓ | ✓ | ✓ | · | · | · | · | · | · |
+| TL65 | /tools/square-fee-calculator |  | – | ✓ | ✓ | – | · | · | · | · | · | · |
+| TL67 | /tools/early-payment-discount-calculator |  | ✓ | ✓ | ✓ | ✓ | · | · | · | · | · | · |
+| TL69 | /tools/prorated-invoice-calculator |  | ✓ | ✓ | ✓ | ✓ | · | · | · | · | · | · |
 
 ## CT Country pages (English)
 

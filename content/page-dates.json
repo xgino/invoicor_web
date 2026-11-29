@@ -1628,12 +1628,48 @@
     "hash": "9f5d4261637ca517"
   },
   "/nl/tools": {
-    "updated": "2026-11-18",
-    "hash": "e2c0d83ddca58911"
+    "updated": "2026-11-29",
+    "hash": "7270c8e5da28a9bf"
+  },
+  "/nl/tools/aanbetaling-berekenen": {
+    "updated": "2026-11-29",
+    "hash": "02fc0e4786aeff56"
+  },
+  "/nl/tools/betalingskorting-berekenen": {
+    "updated": "2026-11-29",
+    "hash": "0dd7e16a28df4313"
   },
   "/nl/tools/btw-berekenen": {
     "updated": "2026-11-18",
     "hash": "f273b914656023e1"
+  },
+  "/nl/tools/factuurnummer-generator": {
+    "updated": "2026-11-29",
+    "hash": "5633c75c6f47bb53"
+  },
+  "/nl/tools/korting-berekenen": {
+    "updated": "2026-11-29",
+    "hash": "1e4d45c0d44b2e85"
+  },
+  "/nl/tools/marge-berekenen": {
+    "updated": "2026-11-29",
+    "hash": "401e8f01124b9616"
+  },
+  "/nl/tools/naar-rato-berekenen": {
+    "updated": "2026-11-29",
+    "hash": "9eeae211ff6e259f"
+  },
+  "/nl/tools/opslag-berekenen": {
+    "updated": "2026-11-29",
+    "hash": "c1a01e8802de58be"
+  },
+  "/nl/tools/paypal-kosten-berekenen": {
+    "updated": "2026-11-29",
+    "hash": "5b7b19f21dedf1e5"
+  },
+  "/nl/tools/stripe-kosten-berekenen": {
+    "updated": "2026-11-29",
+    "hash": "bdcc435cdbbdb437"
   },
   "/nl/tools/uren-berekenen": {
     "updated": "2026-11-18",
@@ -1642,6 +1678,10 @@
   "/nl/tools/uurtarief-berekenen": {
     "updated": "2026-11-18",
     "hash": "42e68047ee2ec206"
+  },
+  "/nl/tools/vervaldatum-berekenen": {
+    "updated": "2026-11-29",
+    "hash": "9d0505ac6dfea469"
   },
   "/pl": {
     "updated": "2026-11-18",
