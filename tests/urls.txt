@@ -179,6 +179,16 @@
 /de/ratgeber/rechnung-als-freelancer
 /de/ratgeber/rechnung-mit-dem-iphone
 /de/ratgeber/offene-rechnungen
+/fr/guides
+/fr/guides/comment-faire-une-facture
+/fr/guides/qu-est-ce-qu-une-facture
+/fr/guides/facture-ou-recu
+/fr/guides/devis-ou-facture
+/fr/guides/paiement-a-30-jours
+/fr/guides/envoyer-une-facture
+/fr/guides/facturer-en-freelance
+/fr/guides/faire-une-facture-sur-iphone
+/fr/guides/suivi-des-factures
 /nl/android
 /de/android
 /fr/android

@@ -84,8 +84,46 @@ const guideTextDe: GuideText = {
   },
 };
 
+/** French, for France, in "vous". */
+const guideTextFr: GuideText = {
+  hubName: "Guides",
+  footer: "Guides de facturation",
+  eyebrow: "Guide",
+  hub: {
+    meta: {
+      title: "Guides de facturation : faire, envoyer et suivre ses factures | Invoicor",
+      description:
+        "Des réponses claires sur la facture : quoi y mettre, comment l'envoyer, les délais de paiement, facture, reçu et devis comparés, et le suivi des factures.",
+    },
+    title: "La facturation, expliquée simplement.",
+    subtitle:
+      "Des réponses courtes et honnêtes aux questions que se posent les indépendants et les petites entreprises sur la facture : quoi y mettre, comment l'envoyer et comment être payé.",
+    explainerTitle: "Du devis au paiement",
+    explainer: [
+      "Une facture est une étape d'une chaîne courte : vous convenez du travail et du prix, vous le réalisez, vous envoyez la facture avec une échéance claire et vous relancez si le paiement tarde. Chaque guide traite une étape, avec un exemple chiffré et les erreurs qui retardent le paiement.",
+      "Quand une règle vient du Code de commerce ou du Code général des impôts, le guide le dit et renvoie à la page qui la détaille. Chaque guide propose aussi les modèles et les outils gratuits qui vont avec.",
+    ],
+    cta: "Lire le guide",
+  },
+  shortAnswer: "La réponse courte",
+  mistakes: "Les erreurs à éviter",
+  faqToc: "FAQ",
+  faqTitle: "Questions fréquentes",
+  makeOneNow: "À vous de jouer",
+  templates: "Modèles utiles",
+  tools: "Outils gratuits",
+  more: "Autres guides",
+  makeFree: "Créer une facture gratuitement",
+  closing: {
+    title: "Votre prochaine facture",
+    gradient: "en quelques secondes.",
+    text: "Clients et prestations enregistrés, totaux calculés et un PDF soigné que vous envoyez depuis votre iPhone.",
+  },
+};
+
 /** Filled per language as its guides are written. */
 export const GUIDE_TEXT: Partial<Record<Locale, GuideText>> = {
   en: guideTextEn,
   de: guideTextDe,
+  fr: guideTextFr,
 };

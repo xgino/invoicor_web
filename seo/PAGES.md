@@ -7,7 +7,7 @@
 > Is a key taken? `npm run pages -- --check "plumbing deposit invoice"` (`--lang de` for German).
 > The site test fails when this file or the CSV is behind the site.
 
-**652 live pages** · last change 2026-11-29 · 716 more planned in [PLAN.md](PLAN.md)
+**662 live pages** · last change 2026-11-29 · 716 more planned in [PLAN.md](PLAN.md)
 
 ## Counts
 
@@ -22,7 +22,7 @@
 | /da | 49 | tool 14, template (invoice type) 11, template (trade) 10, generator 5, country 2, trust 2, local topic 1, home 1, hub 1, support 1, android 1 |
 | /de | 74 | tool 14, template (invoice type) 12, template 10, industry 10, guide 9, generator 7, hub 3, country 2, local topic 2, trust 2, home 1, support 1, android 1 |
 | /es | 47 | tool 15, template (trade) 10, template (invoice type) 8, generator 5, country 2, trust 2, local topic 1, home 1, hub 1, support 1, android 1 |
-| /fr | 53 | tool 15, template (invoice type) 12, template (trade) 10, generator 8, country 2, trust 2, home 1, hub 1, support 1, android 1 |
+| /fr | 63 | tool 15, template (invoice type) 12, template (trade) 10, guide 9, generator 8, country 2, hub 2, trust 2, home 1, support 1, android 1 |
 | /it | 24 | tool 14, generator 5, trust 2, home 1, support 1, android 1 |
 | /nb | 39 | tool 14, template (trade) 10, generator 4, template (invoice type) 3, country 2, trust 2, home 1, hub 1, support 1, android 1 |
 | /nl | 48 | tool 14, template (trade) 10, template (invoice type) 10, generator 6, country 2, trust 2, home 1, hub 1, support 1, android 1 |
@@ -46,16 +46,16 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | tool | yes, en-only | 17 | 13–15 | 9 |
 | country | en-only, yes | 23 | 0–2 | 3 |
 | generator | yes | 9 | 1–8 | 38 |
-| guide | yes, en-only | 10 | 0–9 | 81 |
+| guide | yes, en-only | 10 | 0–9 | 72 |
 | home | yes | 1 | 1 |  |
-| hub | yes, en-only | 5 | 0–3 | 21 |
+| hub | yes, en-only | 5 | 0–3 | 20 |
 | support | yes | 1 | 1 |  |
 | program | yes | 1 | 0 | 10 |
 | legal | yes | 2 | 0 | 20 |
 | android | yes | 1 | 1 |  |
 | trust | yes | 2 | 2 |  |
 
-**1345 language versions still to write** for live pages.
+**1335 language versions still to write** for live pages.
 
 ### invoicor.com: page type × language
 
@@ -70,9 +70,9 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | country | 23 | 2 | 2 | 2 | 2 | · | · | · | 2 | 2 | 2 |
 | local topic | · | · | 2 | · | 1 | · | · | · | · | 1 | · |
 | generator | 9 | 6 | 7 | 8 | 5 | 5 | 1 | 6 | 5 | 5 | 4 |
-| guide | 10 | · | 9 | · | · | · | · | · | · | · | · |
+| guide | 10 | · | 9 | 9 | · | · | · | · | · | · | · |
 | home | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
-| hub | 5 | 1 | 3 | 1 | 1 | · | · | · | 1 | 1 | 1 |
+| hub | 5 | 1 | 3 | 2 | 1 | · | · | · | 1 | 1 | 1 |
 | support | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 | program | 1 | · | · | · | · | · | · | · | · | · | · |
 | legal | 2 | · | · | · | · | · | · | · | · | · | · |
@@ -83,7 +83,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 
 | Date | Pages | What |
 |---|---|---|
-| 2026-11-29 | 202 | country 16, tool 13, translations 173 (10 languages: tool 101, generator 42, country 14, guide 9, local topic 4, template (invoice type) 2, hub 1) |
+| 2026-11-29 | 212 | country 16, tool 13, translations 183 (10 languages: tool 101, generator 42, guide 18, country 14, local topic 4, template (invoice type) 2, hub 2) |
 | 2026-11-28 | 195 | compare 16, template 15, guide 10, generator 8, country 7, industry 4, hub 2, translations 133 (10 languages: template (invoice type) 53, template (trade) 50, trust 20, industry 10) |
 | 2026-11-27 | 48 | template (invoice type) 16, trust 2, translations 30 (7 languages: template (invoice type) 12, template 10, hub 8) |
 | 2026-11-26 | 53 | template 30, industry 23 |
@@ -555,7 +555,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /es/requisitos-factura | requisitos de una factura | country | local | 2026-11-29 |
 | /es/sobre-nosotros | quiénes somos invoicor | trust | yes | 2026-11-28 |
 
-### /fr (53)
+### /fr (63)
 
 | URL | Key | Type | Languages | Made |
 |---|---|---|---|---|
@@ -573,6 +573,16 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /fr/facture-d-avoir | facture d'avoir | generator | yes | 2026-11-29 |
 | /fr/facture-proforma | facture proforma | generator | yes | 2026-11-29 |
 | /fr/faire-un-devis | faire un devis gratuit | generator | yes | 2026-11-29 |
+| /fr/guides | guide facturation | hub | yes | 2026-11-29 |
+| /fr/guides/comment-faire-une-facture | comment faire une facture | guide | yes | 2026-11-29 |
+| /fr/guides/devis-ou-facture | différence devis et facture | guide | yes | 2026-11-29 |
+| /fr/guides/envoyer-une-facture | envoyer une facture | guide | yes | 2026-11-29 |
+| /fr/guides/facture-ou-recu | différence facture et reçu | guide | yes | 2026-11-29 |
+| /fr/guides/facturer-en-freelance | comment facturer en freelance | guide | yes | 2026-11-29 |
+| /fr/guides/faire-une-facture-sur-iphone | faire une facture sur iphone | guide | yes | 2026-11-29 |
+| /fr/guides/paiement-a-30-jours | paiement à 30 jours | guide | yes | 2026-11-29 |
+| /fr/guides/qu-est-ce-qu-une-facture | qu'est-ce qu'une facture | guide | yes | 2026-11-29 |
+| /fr/guides/suivi-des-factures | suivi des factures clients | guide | yes | 2026-11-29 |
 | /fr/mentions-obligatoires-facture | mentions obligatoires facture | country | local | 2026-11-29 |
 | /fr/modeles | modèles de facture | hub | yes | 2026-11-27 |
 | /fr/modeles/facture-acompte | facture d'acompte | template (invoice type) | yes | 2026-11-28 |

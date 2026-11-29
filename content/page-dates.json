@@ -907,6 +907,46 @@
     "updated": "2026-11-29",
     "hash": "727ed551fa07511f"
   },
+  "/fr/guides": {
+    "updated": "2026-11-29",
+    "hash": "e420342ff64de9b4"
+  },
+  "/fr/guides/comment-faire-une-facture": {
+    "updated": "2026-11-29",
+    "hash": "1ae2dde786eb787a"
+  },
+  "/fr/guides/devis-ou-facture": {
+    "updated": "2026-11-29",
+    "hash": "c4808bfa63245f79"
+  },
+  "/fr/guides/envoyer-une-facture": {
+    "updated": "2026-11-29",
+    "hash": "68e8ee72ec7517c2"
+  },
+  "/fr/guides/facture-ou-recu": {
+    "updated": "2026-11-29",
+    "hash": "34a56f549b4d97d6"
+  },
+  "/fr/guides/facturer-en-freelance": {
+    "updated": "2026-11-29",
+    "hash": "16aebd6db186df49"
+  },
+  "/fr/guides/faire-une-facture-sur-iphone": {
+    "updated": "2026-11-29",
+    "hash": "55c50691914c14dc"
+  },
+  "/fr/guides/paiement-a-30-jours": {
+    "updated": "2026-11-29",
+    "hash": "7d8bb97a412bd23f"
+  },
+  "/fr/guides/qu-est-ce-qu-une-facture": {
+    "updated": "2026-11-29",
+    "hash": "6745f3c371396c2e"
+  },
+  "/fr/guides/suivi-des-factures": {
+    "updated": "2026-11-29",
+    "hash": "123c02a0dc07d481"
+  },
   "/fr/mentions-obligatoires-facture": {
     "updated": "2026-11-29",
     "hash": "dc509979b0742057"
