@@ -1649,7 +1649,8 @@
         "slug": "facture-carreleur"
       }
     ],
-    "invoice_types": ["facture-travaux", "facture-acompte", "facture-sous-traitant"]
+    "invoice_types": ["facture-travaux", "facture-acompte", "facture-sous-traitant"],
+    "industry": "logiciel-facturation-plombier"
   },
   {
     "slug": "facture-electricien",
@@ -1789,7 +1790,8 @@
         "slug": "facture-macon"
       }
     ],
-    "invoice_types": ["facture-travaux", "facture-acompte", "facture-sous-traitant"]
+    "invoice_types": ["facture-travaux", "facture-acompte", "facture-sous-traitant"],
+    "industry": "logiciel-facturation-electricien"
   },
   {
     "slug": "facture-macon",
@@ -1929,7 +1931,8 @@
         "slug": "facture-peintre"
       }
     ],
-    "invoice_types": ["facture-situation", "facture-acompte", "facture-sous-traitant"]
+    "invoice_types": ["facture-situation", "facture-acompte", "facture-sous-traitant"],
+    "industry": "logiciel-facturation-macon"
   },
   {
     "slug": "facture-peintre",
@@ -2069,7 +2072,8 @@
         "slug": "facture-carreleur"
       }
     ],
-    "invoice_types": ["facture-travaux", "facture-acompte", "facture-solde"]
+    "invoice_types": ["facture-travaux", "facture-acompte", "facture-solde"],
+    "industry": "logiciel-facturation-peintre"
   },
   {
     "slug": "facture-menuisier",
@@ -2213,7 +2217,8 @@
         "slug": "facture-macon"
       }
     ],
-    "invoice_types": ["facture-travaux", "facture-acompte", "facture-vente"]
+    "invoice_types": ["facture-travaux", "facture-acompte", "facture-vente"],
+    "industry": "logiciel-facturation-menuisier"
   },
   {
     "slug": "facture-carreleur",
@@ -2361,7 +2366,8 @@
         "slug": "facture-plombier"
       }
     ],
-    "invoice_types": ["facture-travaux", "facture-acompte", "facture-sous-traitant"]
+    "invoice_types": ["facture-travaux", "facture-acompte", "facture-sous-traitant"],
+    "industry": "logiciel-facturation-carreleur"
   },
   {
     "slug": "facture-graphiste",

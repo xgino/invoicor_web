@@ -1063,6 +1063,58 @@
     "updated": "2026-11-29",
     "hash": "dc509979b0742057"
   },
+  "/fr/metiers": {
+    "updated": "2026-11-29",
+    "hash": "cd69e4c1c0c04cdb"
+  },
+  "/fr/metiers/logiciel-facturation-architecte-interieur": {
+    "updated": "2026-11-29",
+    "hash": "2f04423d00182a66"
+  },
+  "/fr/metiers/logiciel-facturation-carreleur": {
+    "updated": "2026-11-29",
+    "hash": "9777ccd744a57f78"
+  },
+  "/fr/metiers/logiciel-facturation-couvreur": {
+    "updated": "2026-11-29",
+    "hash": "0420dcdfc4566969"
+  },
+  "/fr/metiers/logiciel-facturation-electricien": {
+    "updated": "2026-11-29",
+    "hash": "b82eacfd1e7cb2b4"
+  },
+  "/fr/metiers/logiciel-facturation-macon": {
+    "updated": "2026-11-29",
+    "hash": "b870de9b1f93fb0d"
+  },
+  "/fr/metiers/logiciel-facturation-menuisier": {
+    "updated": "2026-11-29",
+    "hash": "63de462457e9ae63"
+  },
+  "/fr/metiers/logiciel-facturation-paysagiste": {
+    "updated": "2026-11-29",
+    "hash": "acd1f9ebdb4781a5"
+  },
+  "/fr/metiers/logiciel-facturation-peintre": {
+    "updated": "2026-11-29",
+    "hash": "4a025a819b8ea218"
+  },
+  "/fr/metiers/logiciel-facturation-photographe": {
+    "updated": "2026-11-29",
+    "hash": "e88af5f427d8939c"
+  },
+  "/fr/metiers/logiciel-facturation-plombier": {
+    "updated": "2026-11-29",
+    "hash": "cf2548bc778bdc1b"
+  },
+  "/fr/metiers/logiciel-facturation-traducteur": {
+    "updated": "2026-11-29",
+    "hash": "1ec565bc849e84ca"
+  },
+  "/fr/metiers/logiciel-facturation-wedding-planner": {
+    "updated": "2026-11-29",
+    "hash": "f87932ddb7e5340c"
+  },
   "/fr/modeles": {
     "updated": "2026-11-28",
     "hash": "320d904a9f49fbdd"
@@ -1072,8 +1124,8 @@
     "hash": "7c800128f226a7b2"
   },
   "/fr/modeles/facture-carreleur": {
-    "updated": "2026-11-28",
-    "hash": "924214b4ea261163"
+    "updated": "2026-11-29",
+    "hash": "b66ae69e15373d47"
   },
   "/fr/modeles/facture-commerciale": {
     "updated": "2026-11-28",
@@ -1088,8 +1140,8 @@
     "hash": "2828a11e940cd4b5"
   },
   "/fr/modeles/facture-electricien": {
-    "updated": "2026-11-28",
-    "hash": "40b6af73ed1cbb65"
+    "updated": "2026-11-29",
+    "hash": "3dd8b8060123fc83"
   },
   "/fr/modeles/facture-freelance": {
     "updated": "2026-11-28",
@@ -1100,24 +1152,24 @@
     "hash": "e788d4567f8cf163"
   },
   "/fr/modeles/facture-macon": {
-    "updated": "2026-11-28",
-    "hash": "b833ea6d2cbf4a16"
+    "updated": "2026-11-29",
+    "hash": "2bcc2272767a0ef8"
   },
   "/fr/modeles/facture-menuisier": {
-    "updated": "2026-11-28",
-    "hash": "d3fd771afa870ba5"
+    "updated": "2026-11-29",
+    "hash": "200013cc51fd4027"
   },
   "/fr/modeles/facture-nettoyage": {
     "updated": "2026-11-28",
     "hash": "cf28469c822ec167"
   },
   "/fr/modeles/facture-peintre": {
-    "updated": "2026-11-28",
-    "hash": "da0e58be866c5fa4"
+    "updated": "2026-11-29",
+    "hash": "446dd749c8811d47"
   },
   "/fr/modeles/facture-plombier": {
-    "updated": "2026-11-28",
-    "hash": "7979161066837d47"
+    "updated": "2026-11-29",
+    "hash": "0bd483cd7d303fc3"
   },
   "/fr/modeles/facture-prestation-de-services": {
     "updated": "2026-11-28",

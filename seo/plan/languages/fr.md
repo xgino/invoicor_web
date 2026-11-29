@@ -2303,322 +2303,167 @@
 
 ## I1–I20 in French
 
-[ ] Industry pages 1–20 (built) · 0/20 live in fr
+[x] Industry pages 1–20 (built) · 6/6 live in fr
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
 ### I1-fr · /industries/plumbers-hvac → French
 
-- [ ] **Live in fr**
+- [x] **Live in fr**: /fr/metiers/logiciel-facturation-plombier
 - **English page:** [invoice app for plumbers](https://invoicor.com/industries/plumbers-hvac) (live: use it as the source)
 - **Search words:** "logiciel de facturation [plumbers, in French]"
 - **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### I2-fr · /industries/freelance-designers → French
-
-- [ ] **Live in fr**
-- **English page:** [invoicing app for freelance designers](https://invoicor.com/industries/freelance-designers) (live: use it as the source)
-- **Search words:** "logiciel de facturation [invoicing app for freelance designers, in French]"
-- **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I2-fr** /industries/freelance-designers~~ skipped in fr: parked 2026-11-29 (demand gate, fr): clients are businesses: from 1 September 2027 every French firm, micro-entrepreneurs in franchise included, issues e-invoices to business clients via a plateforme agréée; a PDF-only page would be out of date within a year, and rights at 10 % need a second rate
 
 ### I3-fr · /industries/landscaping-lawn-care → French
 
-- [ ] **Live in fr**
+- [x] **Live in fr**: /fr/metiers/logiciel-facturation-paysagiste
 - **English page:** [landscaping invoicing software](https://invoicor.com/industries/landscaping-lawn-care) (live: use it as the source)
 - **Search words:** "logiciel de facturation [landscaping invoicing software, in French]"
 - **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### I4-fr · /industries/electricians → French
 
-- [ ] **Live in fr**
+- [x] **Live in fr**: /fr/metiers/logiciel-facturation-electricien
 - **English page:** [invoice app for electricians](https://invoicor.com/industries/electricians) (live: use it as the source)
 - **Search words:** "logiciel de facturation [electricians, in French]"
 - **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### I5-fr · /industries/general-contractors → French
-
-- [ ] **Live in fr**
-- **English page:** [invoice app for contractors](https://invoicor.com/industries/general-contractors) (live: use it as the source)
-- **Search words:** "logiciel de facturation [contractors, in French]"
-- **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I5-fr** /industries/general-contractors~~ skipped in fr: parked 2026-11-29 (demand gate, fr): head term owned by Obat, Qonto, Indy, Abby and comparison sites; buyers expect situations, retenue de garantie and devis; the 7 trade pages cover it trade by trade
 
 ### I6-fr · /industries/photographers-videographers → French
 
-- [ ] **Live in fr**
+- [x] **Live in fr**: /fr/metiers/logiciel-facturation-photographe
 - **English page:** [invoicing software for photographers](https://invoicor.com/industries/photographers-videographers) (live: use it as the source)
 - **Search words:** "logiciel de facturation [invoicing software for photographers, in French]"
 - **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### I7-fr · /industries/consultants-coaches → French
+- ~~**I7-fr** /industries/consultants-coaches~~ skipped in fr: parked 2026-11-29 (demand gate, fr): consultants bill businesses: e-invoicing via a plateforme agréée from 1 September 2027 for small firms; a PDF-only page would be out of date within a year
 
-- [ ] **Live in fr**
-- **English page:** [invoicing software for consultants](https://invoicor.com/industries/consultants-coaches) (live: use it as the source)
-- **Search words:** "logiciel de facturation [invoicing software for consultants, in French]"
-- **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I8-fr** /industries/cleaning-services~~ skipped in fr: parked 2026-11-29 (demand gate, fr): home cleaning runs on services à la personne (attestation fiscale, avance immédiate) and office cleaning is B2B with monthly contracts and e-invoicing; Invoicor does neither
 
-### I8-fr · /industries/cleaning-services → French
+- ~~**I9-fr** /industries/personal-trainers~~ skipped in fr: parked 2026-11-29 (demand gate, fr): buyers expect booking and subscription billing (and SAP at home), not PDF invoices
 
-- [ ] **Live in fr**
-- **English page:** [invoice app for cleaning business](https://invoicor.com/industries/cleaning-services) (live: use it as the source)
-- **Search words:** "logiciel de facturation [cleaning business, in French]"
-- **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I9-fr · /industries/personal-trainers → French
-
-- [ ] **Live in fr**
-- **English page:** [invoicing for personal trainers](https://invoicor.com/industries/personal-trainers) (live: use it as the source)
-- **Search words:** "logiciel de facturation [invoicing for personal trainers, in French]"
-- **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I10-fr · /industries/auto-detailing-mechanics → French
-
-- [ ] **Live in fr**
-- **English page:** [invoice app for mechanics](https://invoicor.com/industries/auto-detailing-mechanics) (live: use it as the source)
-- **Search words:** "logiciel de facturation [mechanics, in French]"
-- **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I10-fr** /industries/auto-detailing-mechanics~~ skipped in fr: parked 2026-11-29 (demand gate, fr): specialist DMS category: ordre de réparation, parts stock, vehicle data
 
 ### I11-fr · /industries/roofers → French
 
-- [ ] **Live in fr**
+- [x] **Live in fr**: /fr/metiers/logiciel-facturation-couvreur
 - **English page:** [roofing invoice app](https://invoicor.com/industries/roofers) (live: use it as the source)
 - **Search words:** "logiciel de facturation [roofing invoice app, in French]"
 - **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### I12-fr · /industries/painters → French
 
-- [ ] **Live in fr**
+- [x] **Live in fr**: /fr/metiers/logiciel-facturation-peintre
 - **English page:** [invoice app for painters](https://invoicor.com/industries/painters) (live: use it as the source)
 - **Search words:** "logiciel de facturation [painters, in French]"
 - **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### I13-fr · /industries/web-developers → French
+- ~~**I13-fr** /industries/web-developers~~ skipped in fr: parked 2026-11-29 (demand gate, fr): weak dedicated demand and clients are businesses: e-invoicing from 1 September 2027
 
-- [ ] **Live in fr**
-- **English page:** [invoice app for freelance developers](https://invoicor.com/industries/web-developers) (live: use it as the source)
-- **Search words:** "logiciel de facturation [freelance developers, in French]"
-- **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I14-fr** /industries/tutors~~ skipped in fr: parked 2026-11-29 (demand gate, fr): home tutoring is services à la personne (50 % credit, avance immédiate, attestation fiscale), which Invoicor can't do
 
-### I14-fr · /industries/tutors → French
+- ~~**I15-fr** /industries/caterers~~ skipped in fr: parked 2026-11-29 (demand gate, fr): devis-led, and food and drinks mix 5.5/10/20 % on one order; Invoicor has one rate per invoice
 
-- [ ] **Live in fr**
-- **English page:** [invoice app for tutors](https://invoicor.com/industries/tutors) (live: use it as the source)
-- **Search words:** "logiciel de facturation [tutors, in French]"
-- **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I16-fr** /industries/movers~~ skipped in fr: parked 2026-11-29 (demand gate, fr): regulated: written devis and lettre de voiture; weak results
 
-### I15-fr · /industries/caterers → French
+- ~~**I17-fr** /industries/pest-control~~ skipped in fr: parked 2026-11-29 (demand gate, fr): specialist field-service tools; B2B maintenance contracts with recurring billing and e-invoicing
 
-- [ ] **Live in fr**
-- **English page:** [invoice app for caterers](https://invoicor.com/industries/caterers) (live: use it as the source)
-- **Search words:** "logiciel de facturation [caterers, in French]"
-- **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I18-fr** /industries/virtual-assistants~~ skipped in fr: parked 2026-11-29 (demand gate, fr): weak demand; clients are businesses (e-invoicing from 1 September 2027)
 
-### I16-fr · /industries/movers → French
+- ~~**I19-fr** /industries/pet-care~~ skipped in fr: parked 2026-11-29 (demand gate, fr): directory listings only; booking apps expected
 
-- [ ] **Live in fr**
-- **English page:** [invoice app for movers](https://invoicor.com/industries/movers) (live: use it as the source)
-- **Search words:** "logiciel de facturation [movers, in French]"
-- **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I17-fr · /industries/pest-control → French
-
-- [ ] **Live in fr**
-- **English page:** [pest control invoicing software](https://invoicor.com/industries/pest-control) (live: use it as the source)
-- **Search words:** "logiciel de facturation [pest control invoicing software, in French]"
-- **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I18-fr · /industries/virtual-assistants → French
-
-- [ ] **Live in fr**
-- **English page:** [invoice app for virtual assistants](https://invoicor.com/industries/virtual-assistants) (live: use it as the source)
-- **Search words:** "logiciel de facturation [virtual assistants, in French]"
-- **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I19-fr · /industries/pet-care → French
-
-- [ ] **Live in fr**
-- **English page:** [invoice app for dog walkers](https://invoicor.com/industries/pet-care) (live: use it as the source)
-- **Search words:** "logiciel de facturation [dog walkers, in French]"
-- **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I20-fr · /industries/hair-makeup-artists → French
-
-- [ ] **Live in fr**
-- **English page:** [invoice app for makeup artists](https://invoicor.com/industries/hair-makeup-artists) (live: use it as the source)
-- **Search words:** "logiciel de facturation [makeup artists, in French]"
-- **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I20-fr** /industries/hair-makeup-artists~~ skipped in fr: parked 2026-11-29 (demand gate, fr): hair runs on certified tills (NF525) and booking; 'maquilleuse' has no demand
 
 ## I21–I32 in French
 
-[ ] Industry pages 21–32 (built) · 0/12 live in fr
+[x] Industry pages 21–32 (built) · 3/3 live in fr
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
 ### I21-fr · /industries/carpenters → French
 
-- [ ] **Live in fr**
+- [x] **Live in fr**: /fr/metiers/logiciel-facturation-menuisier
 - **English page:** [invoice app for carpenters](https://invoicor.com/industries/carpenters) (live: use it as the source)
 - **Search words:** "logiciel de facturation [carpenters, in French]"
 - **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### I22-fr · /industries/flooring-installers → French
-
-- [ ] **Live in fr**
-- **English page:** [invoice app for flooring installers](https://invoicor.com/industries/flooring-installers) (live: use it as the source)
-- **Search words:** "logiciel de facturation [flooring installers, in French]"
-- **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I22-fr** /industries/flooring-installers~~ skipped in fr: parked 2026-11-29 (demand gate, fr): no French page for this trade; covered by the carreleur and peintre pages
 
 ### I23-fr · /industries/tile-installers → French
 
-- [ ] **Live in fr**
+- [x] **Live in fr**: /fr/metiers/logiciel-facturation-carreleur
 - **English page:** [invoice app for tile installers](https://invoicor.com/industries/tile-installers) (live: use it as the source)
 - **Search words:** "logiciel de facturation [tile installers, in French]"
 - **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### I24-fr · /industries/masons → French
 
-- [ ] **Live in fr**
+- [x] **Live in fr**: /fr/metiers/logiciel-facturation-macon
 - **English page:** [invoice app for masons](https://invoicor.com/industries/masons) (live: use it as the source)
 - **Search words:** "logiciel de facturation [masons, in French]"
 - **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### I25-fr · /industries/pool-service → French
+- ~~**I25-fr** /industries/pool-service~~ skipped in fr: parked 2026-11-29 (demand gate, fr): small niche wanting routing and maintenance suites
 
-- [ ] **Live in fr**
-- **English page:** [invoice app for pool service companies](https://invoicor.com/industries/pool-service) (live: use it as the source)
-- **Search words:** "logiciel de facturation [pool service companies, in French]"
-- **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I26-fr** /industries/window-cleaners~~ skipped in fr: parked 2026-11-29 (demand gate, fr): weak, and home window cleaning is services à la personne
 
-### I26-fr · /industries/window-cleaners → French
+- ~~**I27-fr** /industries/pressure-washing~~ skipped in fr: parked 2026-11-29 (demand gate, fr): not a French trade identity; translated US content only
 
-- [ ] **Live in fr**
-- **English page:** [invoice app for window cleaners](https://invoicor.com/industries/window-cleaners) (live: use it as the source)
-- **Search words:** "logiciel de facturation [window cleaners, in French]"
-- **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I28-fr** /industries/tree-service~~ skipped in fr: parked 2026-11-29 (demand gate, fr): demand sits under paysagiste; the paysagiste page covers it
 
-### I27-fr · /industries/pressure-washing → French
+- ~~**I29-fr** /industries/snow-removal~~ skipped in fr: parked 2026-11-29 (demand gate, fr): Québec query; no private snow-clearing trade in France
 
-- [ ] **Live in fr**
-- **English page:** [invoice app for pressure washing businesses](https://invoicor.com/industries/pressure-washing) (live: use it as the source)
-- **Search words:** "logiciel de facturation [pressure washing businesses, in French]"
-- **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I30-fr** /industries/locksmiths~~ skipped in fr: parked 2026-11-29 (demand gate, fr): the trade is mostly dépannage, where the detailed devis before work is the legal core (arrêté du 24 janvier 2017) and Invoicor has no quotes
 
-### I28-fr · /industries/tree-service → French
+- ~~**I31-fr** /industries/appliance-repair~~ skipped in fr: parked 2026-11-29 (demand gate, fr): weak; workshop tools with certified tills and the dépannage devis rule
 
-- [ ] **Live in fr**
-- **English page:** [invoice app for tree service companies](https://invoicor.com/industries/tree-service) (live: use it as the source)
-- **Search words:** "logiciel de facturation [tree service companies, in French]"
-- **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I29-fr · /industries/snow-removal → French
-
-- [ ] **Live in fr**
-- **English page:** [invoice app for snow removal businesses](https://invoicor.com/industries/snow-removal) (live: use it as the source)
-- **Search words:** "logiciel de facturation [snow removal businesses, in French]"
-- **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I30-fr · /industries/locksmiths → French
-
-- [ ] **Live in fr**
-- **English page:** [invoice app for locksmiths](https://invoicor.com/industries/locksmiths) (live: use it as the source)
-- **Search words:** "logiciel de facturation [locksmiths, in French]"
-- **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I31-fr · /industries/appliance-repair → French
-
-- [ ] **Live in fr**
-- **English page:** [invoice app for appliance repair technicians](https://invoicor.com/industries/appliance-repair) (live: use it as the source)
-- **Search words:** "logiciel de facturation [appliance repair technicians, in French]"
-- **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I32-fr · /industries/junk-removal → French
-
-- [ ] **Live in fr**
-- **English page:** [invoice app for junk removal businesses](https://invoicor.com/industries/junk-removal) (live: use it as the source)
-- **Search words:** "logiciel de facturation [junk removal businesses, in French]"
-- **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I32-fr** /industries/junk-removal~~ skipped in fr: parked 2026-11-29 (demand gate, fr): no dedicated French pages
 
 ## I33–I43 in French
 
-[ ] Industry pages 33–43 (built) · 0/11 live in fr
+[x] Industry pages 33–43 (built) · 3/3 live in fr
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
-### I33-fr · /industries/carpet-cleaners → French
-
-- [ ] **Live in fr**
-- **English page:** [invoice app for carpet cleaners](https://invoicor.com/industries/carpet-cleaners) (live: use it as the source)
-- **Search words:** "logiciel de facturation [carpet cleaners, in French]"
-- **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I33-fr** /industries/carpet-cleaners~~ skipped in fr: parked 2026-11-29 (demand gate, fr): directories and translations only; folds into cleaning
 
 ### I34-fr · /industries/interior-designers → French
 
-- [ ] **Live in fr**
+- [x] **Live in fr**: /fr/metiers/logiciel-facturation-architecte-interieur
 - **English page:** [invoice app for interior designers](https://invoicor.com/industries/interior-designers) (live: use it as the source)
 - **Search words:** "logiciel de facturation [interior designers, in French]"
 - **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### I35-fr · /industries/djs → French
-
-- [ ] **Live in fr**
-- **English page:** [invoice app for djs](https://invoicor.com/industries/djs) (live: use it as the source)
-- **Search words:** "logiciel de facturation [djs, in French]"
-- **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I35-fr** /industries/djs~~ skipped in fr: parked 2026-11-29 (demand gate, fr): results are mixing software; many DJs are paid as intermittents via GUSO
 
 ### I36-fr · /industries/event-planners → French
 
-- [ ] **Live in fr**
+- [x] **Live in fr**: /fr/metiers/logiciel-facturation-wedding-planner
 - **English page:** [invoice app for event planners](https://invoicor.com/industries/event-planners) (live: use it as the source)
 - **Search words:** "logiciel de facturation [event planners, in French]"
 - **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### I37-fr · /industries/florists → French
+- ~~**I37-fr** /industries/florists~~ skipped in fr: parked 2026-11-29 (demand gate, fr): shop trade on certified tills (NF525); invoicing is secondary
 
-- [ ] **Live in fr**
-- **English page:** [invoice app for florists](https://invoicor.com/industries/florists) (live: use it as the source)
-- **Search words:** "logiciel de facturation [florists, in French]"
-- **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I38-fr · /industries/massage-therapists → French
-
-- [ ] **Live in fr**
-- **English page:** [invoice app for massage therapists](https://invoicor.com/industries/massage-therapists) (live: use it as the source)
-- **Search words:** "logiciel de facturation [massage therapists, in French]"
-- **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I38-fr** /industries/massage-therapists~~ skipped in fr: parked 2026-11-29 (demand gate, fr): weak, and 'massage' is legally sensitive wording (reserved to masseurs-kinésithérapeutes)
 
 ### I39-fr · /industries/translators → French
 
-- [ ] **Live in fr**
+- [x] **Live in fr**: /fr/metiers/logiciel-facturation-traducteur
 - **English page:** [invoice app for translators](https://invoicor.com/industries/translators) (live: use it as the source)
 - **Search words:** "logiciel de facturation [translators, in French]"
 - **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### I40-fr · /industries/copywriters → French
+- ~~**I40-fr** /industries/copywriters~~ skipped in fr: parked 2026-11-29 (demand gate, fr): clients are businesses: e-invoicing via a plateforme agréée from 1 September 2027; a PDF-only page would be out of date within a year
 
-- [ ] **Live in fr**
-- **English page:** [invoice app for copywriters](https://invoicor.com/industries/copywriters) (live: use it as the source)
-- **Search words:** "logiciel de facturation [copywriters, in French]"
-- **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I41-fr** /industries/social-media-managers~~ skipped in fr: parked 2026-11-29 (demand gate, fr): business clients on monthly retainers: e-invoicing from 1 September 2027 and no recurring invoices
 
-### I41-fr · /industries/social-media-managers → French
+- ~~**I42-fr** /industries/music-teachers~~ skipped in fr: parked 2026-11-29 (demand gate, fr): home lessons are services à la personne (credit, avance immédiate); school software results
 
-- [ ] **Live in fr**
-- **English page:** [invoice app for social media managers](https://invoicor.com/industries/social-media-managers) (live: use it as the source)
-- **Search words:** "logiciel de facturation [social media managers, in French]"
-- **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I42-fr · /industries/music-teachers → French
-
-- [ ] **Live in fr**
-- **English page:** [invoice app for music teachers](https://invoicor.com/industries/music-teachers) (live: use it as the source)
-- **Search words:** "logiciel de facturation [music teachers, in French]"
-- **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I43-fr · /industries/bookkeepers → French
-
-- [ ] **Live in fr**
-- **English page:** [invoice app for bookkeepers](https://invoicor.com/industries/bookkeepers) (live: use it as the source)
-- **Search words:** "logiciel de facturation [bookkeepers, in French]"
-- **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I43-fr** /industries/bookkeepers~~ skipped in fr: parked 2026-11-29 (demand gate, fr): keeping books for others is reserved to experts-comptables; the query means software for freelancers
 
 ## I44–I53 in French
 
@@ -3171,33 +3016,15 @@
 
 ## I144–I152 in French
 
-[ ] Who invoices: self-employed, freelancers, sellers · 0/3 live in fr
+[ ] Who invoices: self-employed, freelancers, sellers · 0/0 live in fr
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
-### I144-fr · /industries/self-employed → French
+- ~~**I144-fr** /industries/self-employed~~ skipped in fr: parked 2026-11-29 (demand gate, fr): head term owned by fintechs and comparators, all leading with plateforme agréée and Factur-X
 
-- [ ] **Live in fr**
-- **English page:** [invoice app for self employed](https://invoicor.com/industries/self-employed) (live: use it as the source)
-- **Search words:** "logiciel de facturation [self employed, in French]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The self-employed and UK/AU sole traders in any trade: a professional invoice from the phone, the no-VAT note below the threshold, numbering that survives a tax inspection, invoices in the client's currency. Honest: no bookkeeping or tax returns (link accounting compares).
-- **Don't:** The template's content (/templates/freelance-invoice, /templates/no-vat-invoice): link it, don't repeat it; features outside BRAND.md §10.
+- ~~**I145-fr** /industries/freelancers~~ skipped in fr: parked 2026-11-29 (demand gate, fr): head term owned by comparators and big brands; freelancers bill businesses (e-invoicing from 1 September 2027)
 
-### I145-fr · /industries/freelancers → French
-
-- [ ] **Live in fr**
-- **English page:** [invoice app for freelancers](https://invoicor.com/industries/freelancers) (live: use it as the source)
-- **Search words:** "logiciel de facturation [freelancers, in French]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Freelancers across fields: foreign clients (currencies, languages, reverse charge), project, hourly and day-rate invoices, chasing payment by re-sending the PDF. Parent of the field pages (designers, developers, writers): link them.
-- **Don't:** The template's content (/templates/freelance-invoice, /templates/hourly-invoice, /templates/day-rate-invoice): link it, don't repeat it; features outside BRAND.md §10.
-
-### I147-fr · /industries/tradespeople → French
-
-- [ ] **Live in fr**
-- **English page:** [invoice app for tradespeople](https://invoicor.com/industries/tradespeople) (live: use it as the source)
-- **Search words:** "logiciel de facturation [tradespeople, in French]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): UK, Irish, Australian and NZ tradespeople (the word they search): labour and materials, CIS or GST notes (hedge, link the country pages), invoicing on site before leaving. Link the trade pages (plumbers, electricians, carpenters).
-- **Don't:** The template's content (/templates/labor-and-materials-invoice): link it, don't repeat it; features outside BRAND.md §10.
+- ~~**I147-fr** /industries/tradespeople~~ skipped in fr: parked 2026-11-29 (demand gate, fr): head term (same intent as I5-fr); quotes and several VAT rates are core; the 7 trade pages cover it
 
 ## I153–I162 in French
 
@@ -4718,7 +4545,7 @@
 
 ## P1–P9 in French
 
-[ ] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 4/8 live in fr
+[ ] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 5/8 live in fr
 
 - **For every home page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every hub page:** The same facts (BRAND.md §10), written naturally in that language.
@@ -4743,7 +4570,7 @@
 
 ### P3-fr · /industries → French
 
-- [ ] **Live in fr**
+- [x] **Live in fr**: /fr/metiers
 - **English page:** [invoicing software by industry](https://invoicor.com/industries) (live: use it as the source)
 - **Search words:** the French term for "invoicing software by industry"
 - **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.

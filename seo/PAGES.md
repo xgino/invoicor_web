@@ -7,7 +7,7 @@
 > Is a key taken? `npm run pages -- --check "plumbing deposit invoice"` (`--lang de` for German).
 > The site test fails when this file or the CSV is behind the site.
 
-**719 live pages** · last change 2026-11-29 · 708 more planned in [PLAN.md](PLAN.md)
+**732 live pages** · last change 2026-11-29 · 708 more planned in [PLAN.md](PLAN.md)
 
 ## Counts
 
@@ -22,7 +22,7 @@
 | /da | 59 | tool 14, template (invoice type) 11, template (trade) 10, guide 9, generator 5, country 2, hub 2, trust 2, local topic 1, home 1, support 1, android 1 |
 | /de | 83 | industry 19, tool 14, template (invoice type) 12, template 10, guide 9, generator 7, hub 3, country 2, local topic 2, trust 2, home 1, support 1, android 1 |
 | /es | 56 | tool 15, template (trade) 10, template (invoice type) 8, guide 8, generator 5, country 2, hub 2, trust 2, local topic 1, home 1, support 1, android 1 |
-| /fr | 63 | tool 15, template (invoice type) 12, template (trade) 10, guide 9, generator 8, country 2, hub 2, trust 2, home 1, support 1, android 1 |
+| /fr | 76 | tool 15, template (invoice type) 12, industry 12, template (trade) 10, guide 9, generator 8, hub 3, country 2, trust 2, home 1, support 1, android 1 |
 | /it | 24 | tool 14, generator 5, trust 2, home 1, support 1, android 1 |
 | /nb | 48 | tool 14, template (trade) 10, guide 8, generator 4, template (invoice type) 3, country 2, hub 2, trust 2, home 1, support 1, android 1 |
 | /nl | 58 | tool 14, template (trade) 10, template (invoice type) 10, guide 9, generator 6, country 2, hub 2, trust 2, home 1, support 1, android 1 |
@@ -41,21 +41,21 @@ in its own language, **en-only** = stays English. Which live page misses which l
 |---|---|---|---|---|
 | template | yes | 65 | 0–10 | 640 |
 | template (invoice type) | yes, en-only | 16 | 0–12 | 73 |
-| industry | yes, en-only | 47 | 0–19 | 441 |
+| industry | yes, en-only | 47 | 0–19 | 429 |
 | compare | en-only | 36 | 0 |  |
 | tool | yes, en-only | 17 | 13–15 | 9 |
 | country | en-only, yes | 23 | 0–2 | 3 |
 | generator | yes | 9 | 1–8 | 38 |
 | guide | yes, en-only | 10 | 0–9 | 29 |
 | home | yes | 1 | 1 |  |
-| hub | yes, en-only | 5 | 0–3 | 15 |
+| hub | yes, en-only | 5 | 0–3 | 14 |
 | support | yes | 1 | 1 |  |
 | program | yes | 1 | 0 | 10 |
 | legal | yes | 2 | 0 | 20 |
 | android | yes | 1 | 1 |  |
 | trust | yes | 2 | 2 |  |
 
-**1278 language versions still to write** for live pages.
+**1265 language versions still to write** for live pages.
 
 ### invoicor.com: page type × language
 
@@ -64,7 +64,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | template | 65 | · | 10 | · | · | · | · | · | · | · | · |
 | template (trade) | · | 10 | · | 10 | 10 | · | · | · | · | 10 | 10 |
 | template (invoice type) | 16 | 10 | 12 | 12 | 8 | · | · | · | 11 | 11 | 3 |
-| industry | 47 | · | 19 | · | · | · | · | · | · | · | · |
+| industry | 47 | · | 19 | 12 | · | · | · | · | · | · | · |
 | compare | 36 | · | · | · | · | · | · | · | · | · | · |
 | tool | 17 | 14 | 14 | 15 | 15 | 14 | 13 | 14 | 14 | 14 | 14 |
 | country | 23 | 2 | 2 | 2 | 2 | · | · | · | 2 | 2 | 2 |
@@ -72,7 +72,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | generator | 9 | 6 | 7 | 8 | 5 | 5 | 1 | 6 | 5 | 5 | 4 |
 | guide | 10 | 9 | 9 | 9 | 8 | · | · | · | 9 | 9 | 8 |
 | home | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
-| hub | 5 | 2 | 3 | 2 | 2 | · | · | · | 2 | 2 | 2 |
+| hub | 5 | 2 | 3 | 3 | 2 | · | · | · | 2 | 2 | 2 |
 | support | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 | program | 1 | · | · | · | · | · | · | · | · | · | · |
 | legal | 2 | · | · | · | · | · | · | · | · | · | · |
@@ -83,9 +83,9 @@ in its own language, **en-only** = stays English. Which live page misses which l
 
 | Date | Pages | What |
 |---|---|---|
-| 2026-11-29 | 269 | country 16, tool 13, translations 240 (10 languages: tool 101, guide 61, generator 42, country 14, industry 9, hub 7, local topic 4, template (invoice type) 2) |
+| 2026-11-29 | 281 | country 16, tool 13, translations 252 (10 languages: tool 101, guide 61, generator 42, industry 21, country 14, hub 7, local topic 4, template (invoice type) 2) |
 | 2026-11-28 | 195 | compare 16, template 15, guide 10, generator 8, country 7, industry 4, hub 2, translations 133 (10 languages: template (invoice type) 53, template (trade) 50, trust 20, industry 10) |
-| 2026-11-27 | 48 | template (invoice type) 16, trust 2, translations 30 (7 languages: template (invoice type) 12, template 10, hub 8) |
+| 2026-11-27 | 49 | template (invoice type) 16, trust 2, translations 31 (7 languages: template (invoice type) 12, template 10, hub 9) |
 | 2026-11-26 | 53 | template 30, industry 23 |
 | 2026-11-18 | 124 | template 10, industry 10, compare 10, tool 4, hub 3, legal 2, generator 1, home 1, support 1, program 1, android 1, translations 80 (10 languages: tool 40, generator 10, home 10, support 10, android 10) |
 | 2026-11-17 | 30 | template 10, industry 10, compare 10 |
@@ -587,7 +587,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /es/requisitos-factura | requisitos de una factura | country | local | 2026-11-29 |
 | /es/sobre-nosotros | quiénes somos invoicor | trust | yes | 2026-11-28 |
 
-### /fr (63)
+### /fr (76)
 
 | URL | Key | Type | Languages | Made |
 |---|---|---|---|---|
@@ -616,6 +616,19 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /fr/guides/qu-est-ce-qu-une-facture | qu'est-ce qu'une facture | guide | yes | 2026-11-29 |
 | /fr/guides/suivi-des-factures | suivi des factures clients | guide | yes | 2026-11-29 |
 | /fr/mentions-obligatoires-facture | mentions obligatoires facture | country | local | 2026-11-29 |
+| /fr/metiers | logiciel de facturation par métier | hub | yes | 2026-11-27 |
+| /fr/metiers/logiciel-facturation-architecte-interieur | logiciel facturation architecte d'intérieur | industry | yes | 2026-11-29 |
+| /fr/metiers/logiciel-facturation-carreleur | logiciel facturation carreleur | industry | yes | 2026-11-29 |
+| /fr/metiers/logiciel-facturation-couvreur | logiciel facturation couvreur | industry | yes | 2026-11-29 |
+| /fr/metiers/logiciel-facturation-electricien | logiciel facturation électricien | industry | yes | 2026-11-29 |
+| /fr/metiers/logiciel-facturation-macon | logiciel facturation maçon | industry | yes | 2026-11-29 |
+| /fr/metiers/logiciel-facturation-menuisier | logiciel facturation menuisier | industry | yes | 2026-11-29 |
+| /fr/metiers/logiciel-facturation-paysagiste | logiciel facturation paysagiste | industry | yes | 2026-11-29 |
+| /fr/metiers/logiciel-facturation-peintre | logiciel facturation peintre en bâtiment | industry | yes | 2026-11-29 |
+| /fr/metiers/logiciel-facturation-photographe | logiciel facturation photographe | industry | yes | 2026-11-29 |
+| /fr/metiers/logiciel-facturation-plombier | logiciel facturation plombier | industry | yes | 2026-11-29 |
+| /fr/metiers/logiciel-facturation-traducteur | logiciel facturation traducteur | industry | yes | 2026-11-29 |
+| /fr/metiers/logiciel-facturation-wedding-planner | logiciel facturation wedding planner | industry | yes | 2026-11-29 |
 | /fr/modeles | modèles de facture | hub | yes | 2026-11-27 |
 | /fr/modeles/facture-acompte | facture d'acompte | template (invoice type) | yes | 2026-11-28 |
 | /fr/modeles/facture-carreleur | facture carreleur | template (trade) | yes | 2026-11-28 |
