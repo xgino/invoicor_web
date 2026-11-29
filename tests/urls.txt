@@ -35,6 +35,7 @@
 /invoice-generator-norway
 /reverse-charge-invoice
 /sv/vad-ska-sta-pa-en-faktura
+/sv/omvand-betalningsskyldighet-faktura
 /da/krav-til-faktura
 /da/haandvaerkerfradrag-faktura
 /nb/krav-til-faktura
