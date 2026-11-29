@@ -44,6 +44,7 @@
 /de/reverse-charge-rechnung
 /nl/factuureisen
 /fr/mentions-obligatoires-facture
+/fr/facture-autoliquidation
 /es/requisitos-factura
 /es/factura-simplificada
 /templates

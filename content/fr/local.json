@@ -241,5 +241,189 @@
       "cta": "Créer une facture",
       "hub": "Règles de facturation"
     }
+  },
+  {
+    "slug": "facture-autoliquidation",
+    "kind": "topic",
+    "translation_of": "reverse-charge-invoice",
+    "country": "France et UE",
+    "title": "Facture en autoliquidation à un client de l'UE | Invoicor",
+    "meta_description": "Facturer sans TVA une entreprise d'un autre État de l'UE : les deux numéros de TVA, la mention « Autoliquidation », le délai du 15 et la DES.",
+    "h1": "Facture en autoliquidation à un client de l'UE",
+    "subtitle": "Quand vous ne facturez pas de TVA à une entreprise d'un autre État membre, ce que la facture doit indiquer et comment vérifier son numéro de TVA.",
+    "answer": "Quand vous vendez une prestation de services à une entreprise établie dans un autre État de l'UE, ou que vous lui livrez des biens, vous ne facturez en général pas de TVA française : votre client l'autoliquide dans son pays. La facture porte votre numéro de TVA intracommunautaire et celui du client, aucun montant de TVA et, pour une prestation, la mention « Autoliquidation » ; pour des biens, la mention « Exonération TVA, art. 262 ter-I du CGI ». Elle est émise au plus tard le 15 du mois suivant.",
+    "preset": {
+      "currency": "EUR",
+      "tax_rate": 0,
+      "label": "Sans TVA : 0 %, avec la mention « Autoliquidation »"
+    },
+    "checklist": [
+      {
+        "title": "Votre numéro de TVA intracommunautaire",
+        "text": "Obligatoire lorsque le client est redevable de la taxe (CGI, ann. II, art. 242 nonies A, I-4°)."
+      },
+      {
+        "title": "Le numéro de TVA du client",
+        "text": "Celui sous lequel il reçoit la prestation ou les biens, vérifié dans VIES."
+      },
+      {
+        "title": "La mention « Autoliquidation »",
+        "text": "Pour une prestation dont le client est redevable de la TVA (CGI, ann. II, art. 242 nonies A, I-13°)."
+      },
+      {
+        "title": "Pour des biens : « Exonération TVA, art. 262 ter-I du CGI »",
+        "text": "Ou une mention équivalente, pour une livraison intracommunautaire exonérée."
+      },
+      {
+        "title": "Aucun montant de TVA",
+        "text": "Taux à 0 % : le client déclare la TVA dans son pays."
+      },
+      {
+        "title": "Émission au plus tard le 15 du mois suivant",
+        "text": "Pour ces opérations intracommunautaires, la facture peut être différée jusqu'au 15 du mois qui suit l'opération."
+      },
+      {
+        "title": "Toutes les mentions habituelles",
+        "text": "Numéro, date, noms et adresses des deux parties, désignation, quantités, prix et total."
+      }
+    ],
+    "sections": [
+      {
+        "id": "quand",
+        "heading": "Quand l'autoliquidation s'applique",
+        "paragraphs": [
+          "Pour une prestation de services rendue à une entreprise, le lieu de la prestation est en général celui où le client est établi. S'il est établi dans un autre État membre, c'est lui qui déclare la TVA dans son pays, et votre facture ne comporte pas de TVA française. Pour des biens expédiés à une entreprise d'un autre État membre, la livraison intracommunautaire est exonérée si le client vous a communiqué un numéro de TVA valide et que les biens quittent la France.",
+          "L'autoliquidation ne concerne que les ventes entre entreprises. Les ventes à des particuliers d'autres États membres suivent d'autres règles, souvent avec le guichet unique (OSS). Si le client n'a pas de numéro de TVA valide, vous facturez en principe la TVA française comme pour une vente en France."
+        ]
+      },
+      {
+        "id": "verifier",
+        "heading": "Vérifier le numéro de TVA",
+        "paragraphs": [
+          "Avant de facturer sans TVA, vérifiez le numéro de TVA intracommunautaire de votre client dans VIES, l'outil de la Commission européenne. Un résultat « non valide » signifie que le numéro n'est pas enregistré pour les échanges intracommunautaires : il n'existe pas, n'est pas encore activé ou l'immatriculation n'est pas terminée. Gardez une trace de la vérification en cas de contrôle."
+        ]
+      },
+      {
+        "id": "declarations",
+        "heading": "Délais et déclarations",
+        "paragraphs": [
+          "Ces opérations doivent être facturées au plus tard le 15 du mois qui suit celui de la livraison ou de la prestation. Les prestations de services autoliquidées par le client sont ensuite déclarées chaque mois dans la déclaration européenne de services (DES), au plus tard le dixième jour ouvrable du mois suivant ; les livraisons de biens, dans l'état récapitulatif TVA.",
+          "La réforme de la facturation électronique ne transforme pas ces factures en factures électroniques : les ventes à des clients étrangers relèvent de l'e-reporting, c'est-à-dire de la transmission de données à l'administration via une plateforme agréée, et vous envoyez la facture au client par le canal de votre choix. Au niveau européen, le paquet « TVA à l'ère numérique » prévoit la facturation électronique et la déclaration numérique pour les ventes intracommunautaires entre entreprises à partir du 1er juillet 2030."
+        ]
+      },
+      {
+        "id": "invoicor",
+        "heading": "Dans Invoicor et le générateur gratuit",
+        "paragraphs": [
+          "Ajoutez votre numéro de TVA intracommunautaire à vos informations et celui du client aux siennes, mettez le taux de TVA à 0 % et écrivez « Autoliquidation » (pour des biens : « Exonération TVA, art. 262 ter-I du CGI ») dans les notes. Le bouton de cette page ouvre le générateur avec 0 % déjà réglé."
+        ]
+      }
+    ],
+    "sample": {
+      "title": "Exemple : facture en autoliquidation à une entreprise allemande",
+      "intro": "Une graphiste indépendante de Lyon facture une société de Berlin pour la création d'une identité visuelle en novembre 2026.",
+      "body": "Claire Martin, graphiste\n12 rue de la République, 69002 Lyon\nSIREN 123 456 789 · TVA FR12123456789\n\nÀ : Nordlicht GmbH, Hauptstraße 5, 10115 Berlin, Allemagne\nTVA DE123456789\n\nFacture n° 2026-087\nDate : 30 novembre 2026\nPrestation réalisée du 3 au 27 novembre 2026\n\nCréation d'une identité visuelle (logo, charte, déclinaisons) : 2 400,00 €\n\nTotal HT : 2 400,00 €\nTVA 0 % : 0,00 €\nTotal : 2 400,00 €\n\nAutoliquidation.\nÀ régler avant le 30 décembre 2026. Escompte pour paiement anticipé : néant."
+    },
+    "sources": [
+      {
+        "title": "BOFiP BOI-TVA-DECLA-30-20-20-30 : mentions obligatoires spécifiques (autoliquidation, art. 262 ter I)",
+        "url": "https://bofip.impots.gouv.fr/bofip/1531-PGP.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "BOFiP BOI-TVA-DECLA-30-20-10-40 : date d'émission de la facture, différé jusqu'au 15 du mois suivant",
+        "url": "https://bofip.impots.gouv.fr/bofip/13245-PGP.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Douane : la déclaration européenne de services (DES)",
+        "url": "https://www.douane.gouv.fr/fiche/la-declaration-europeenne-de-services-des",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Service-public : formalités TVA des échanges intracommunautaires (état récapitulatif)",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F39275",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Commission européenne : VIES, vérification du numéro de TVA",
+        "url": "https://ec.europa.eu/taxation_customs/vies/",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "impots.gouv.fr : FAQ facturation électronique (e-reporting des ventes à l'international)",
+        "url": "https://www.impots.gouv.fr/sites/default/files/media/1_metier/2_professionnel/EV/2_gestion/290_facturation_electronique/faq---fe_je-decouvre-la-facturation-electronique.pdf",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Directive (UE) 2025/516 (TVA à l'ère numérique)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202500516",
+        "checked": "2026-11-29"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Quand ne pas facturer de TVA à un client de l'UE ?",
+        "answer": "Quand votre client est une entreprise établie dans un autre État membre et vous communique un numéro de TVA valide : pour la plupart des prestations de services et pour les biens expédiés dans son pays."
+      },
+      {
+        "question": "Quelle mention écrire sur la facture ?",
+        "answer": "« Autoliquidation » pour une prestation de services ; « Exonération TVA, art. 262 ter-I du CGI » pour une livraison intracommunautaire de biens. Ajoutez les deux numéros de TVA."
+      },
+      {
+        "question": "Quand faut-il émettre la facture ?",
+        "answer": "Au plus tard le 15 du mois qui suit celui de la livraison ou de la prestation."
+      },
+      {
+        "question": "Faut-il déclarer ces ventes ?",
+        "answer": "Oui. Les prestations autoliquidées vont dans la déclaration européenne de services (DES), chaque mois ; les livraisons de biens dans l'état récapitulatif TVA. Elles figurent aussi sur votre déclaration de TVA."
+      },
+      {
+        "question": "Cette facture doit-elle être électronique ?",
+        "answer": "Non. Les ventes à des clients étrangers relèvent de l'e-reporting, et la facture au client peut rester en PDF."
+      },
+      {
+        "question": "Et pour un client au Royaume-Uni ou en Suisse ?",
+        "answer": "Ces pays ne font pas partie du système de TVA de l'UE : la mention et les déclarations ci-dessus ne s'appliquent pas telles quelles. Vérifiez les règles d'exportation de services auprès de votre service des impôts."
+      }
+    ],
+    "links": [
+      {
+        "title": "Créer une facture gratuitement",
+        "href": "/fr/creer-une-facture"
+      },
+      {
+        "title": "Mentions obligatoires sur une facture en France",
+        "href": "/fr/mentions-obligatoires-facture"
+      },
+      {
+        "title": "Facture d'avoir",
+        "href": "/fr/facture-d-avoir"
+      },
+      {
+        "title": "Facture pro forma",
+        "href": "/fr/facture-proforma"
+      },
+      {
+        "title": "Calcul de la TVA",
+        "href": "/fr/outils/calcul-tva"
+      },
+      {
+        "title": "Calcul de date d'échéance",
+        "href": "/fr/outils/calcul-date-echeance"
+      }
+    ],
+    "labels": {
+      "eyebrow": "Règles de facturation",
+      "short": "En bref",
+      "checklist": "Ce que doit contenir votre facture",
+      "sample": "Exemple de facture",
+      "faq": "Questions fréquentes",
+      "sources": "Sources",
+      "checked": "vérifié le",
+      "links": "À lire aussi",
+      "cta": "Créer une facture",
+      "hub": "Règles de facturation"
+    }
   }
 ]
