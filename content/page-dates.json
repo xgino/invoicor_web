@@ -215,6 +215,10 @@
     "updated": "2026-11-28",
     "hash": "daa7834f4cb21108"
   },
+  "/da/proformafaktura": {
+    "updated": "2026-11-29",
+    "hash": "3539ee46282a8917"
+  },
   "/da/skabeloner": {
     "updated": "2026-11-28",
     "hash": "8c75c3b5a0fcf274"
@@ -1219,6 +1223,22 @@
     "updated": "2026-11-28",
     "hash": "524f3faf53bf2a3d"
   },
+  "/it/documento-di-trasporto": {
+    "updated": "2026-11-29",
+    "hash": "2e941f8bf9eb98a2"
+  },
+  "/it/fattura-proforma": {
+    "updated": "2026-11-29",
+    "hash": "62763196dafbf22f"
+  },
+  "/it/ordine-di-acquisto": {
+    "updated": "2026-11-29",
+    "hash": "652b9649625c1c5e"
+  },
+  "/it/preventivo": {
+    "updated": "2026-11-29",
+    "hash": "a9ef246f894c0029"
+  },
   "/it/strumenti": {
     "updated": "2026-11-18",
     "hash": "15a0b3fbe014f484"
@@ -1503,9 +1523,21 @@
     "updated": "2026-11-18",
     "hash": "f7cece32efa129c5"
   },
+  "/pl/dowod-dostawy": {
+    "updated": "2026-11-29",
+    "hash": "dd1d70442aef154f"
+  },
+  "/pl/faktura-proforma": {
+    "updated": "2026-11-29",
+    "hash": "6ea1673be031ee59"
+  },
   "/pl/kontakt": {
     "updated": "2026-11-28",
     "hash": "15ab31a66b14a4fe"
+  },
+  "/pl/kosztorys": {
+    "updated": "2026-11-29",
+    "hash": "8fd32658e9bb5134"
   },
   "/pl/narzedzia": {
     "updated": "2026-11-18",
@@ -1527,6 +1559,10 @@
     "updated": "2026-11-28",
     "hash": "170513c388cb5b58"
   },
+  "/pl/pokwitowanie": {
+    "updated": "2026-11-29",
+    "hash": "0bb44935c9919552"
+  },
   "/pl/pomoc": {
     "updated": "2026-11-18",
     "hash": "db110ea7744f5255"
@@ -1534,6 +1570,10 @@
   "/pl/wystaw-fakture": {
     "updated": "2026-11-28",
     "hash": "1b2d0925478d2bd6"
+  },
+  "/pl/zamowienie": {
+    "updated": "2026-11-29",
+    "hash": "9107640bdf9f5fc8"
   },
   "/privacy": {
     "updated": "2026-11-25",
@@ -1590,6 +1630,10 @@
   "/sv/android": {
     "updated": "2026-11-18",
     "hash": "98268165342e7876"
+  },
+  "/sv/arbetsorder": {
+    "updated": "2026-11-29",
+    "hash": "f243118023ef2cd2"
   },
   "/sv/hjalp": {
     "updated": "2026-11-18",

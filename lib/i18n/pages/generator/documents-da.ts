@@ -4,8 +4,7 @@ import type { GeneratorDict } from "./en";
 /**
  * The document generator pages in Danish (G2–G10 da): the same tool as /da/lav-faktura, opened
  * in that document's mode, with text written for Denmark (not translated). Facts checked
- * 2026-11-29 on info.skat.dk. Følgeseddel is parked (little Danish demand found);
- * proformafaktura stays planned: seo/pages/G-generators.csv.
+ * 2026-11-29 on info.skat.dk. Følgeseddel is parked (little Danish demand found): seo/pages/G-generators.csv.
  */
 type Page = GeneratorDict["page"];
 
@@ -402,6 +401,129 @@ export const DOC_PAGES_DA: Partial<Record<DocPageKey, Page>> = {
         question: "Laver Invoicor-appen kreditnotaer?",
         answer:
           "Nej, appen laver kun fakturaer. Der annullerer du en sendt faktura og duplikerer den; selve kreditnotaen laver du her.",
+      },
+    ],
+  },
+  proforma: {
+    ...COMMON,
+    meta: {
+      title: "Proformafaktura: lav den gratis som pdf | Invoicor",
+      description:
+        "Lav en proformafaktura online: varer, priser, moms og betalingsoplysninger som pdf, til forudbetaling eller forsendelse. Gratis, uden tilmelding.",
+    },
+    crumb: "Proformafaktura",
+    h1: "Lav en proformafaktura",
+    lead: "Send en proformafaktura før levering: hvad køberen får, til hvilken pris og hvordan der betales forud. Gratis, uden konto, i 38 valutaer.",
+    howTitle: "En proformafaktura i 3 trin",
+    howDescription: "Lav en proformafaktura online og hent den som pdf.",
+    steps: [
+      {
+        name: "Din virksomhed og køberen",
+        text: "Dine oplysninger, CVR-nummer og logo, derefter køberens virksomhed, adresse og momsnummer, hvis de har et.",
+      },
+      {
+        name: "Varer eller ydelser",
+        text: "Hver linje med en klar beskrivelse, antal og pris, momssatsen og dine bankoplysninger eller dit betalingslink.",
+      },
+      {
+        name: "Send, og fakturér bagefter",
+        text: "Hent pdf'en. Efter betaling eller levering sender du den rigtige faktura med sit eget fakturanummer.",
+      },
+    ],
+    mustTitle: "Det skal stå på en proformafaktura",
+    mustIntro:
+      "Den ligner en faktura, men er det ikke. Skriv det tydeligt, og giv køberen det, der skal til for at godkende og betale.",
+    mustHave: [
+      "Ordet “Proformafaktura” og et eget nummer",
+      "Dato og eventuelt hvor længe den gælder",
+      "Din virksomhed og køberen med adresser",
+      "Beskrivelse, antal og pris for hver linje",
+      "Beløb uden moms, moms og total",
+      "Betalingsbetingelser og bankoplysninger",
+      "For varer: vægt, oprindelse og leveringsbetingelser i notefeltet",
+      "At den rigtige faktura følger",
+    ],
+    typesTitle: "Proformafaktura, tilbud eller faktura?",
+    types: [
+      {
+        title: "Tilbud",
+        text: "Før beslutningen: en pris, kunden kan sige ja eller nej til.",
+      },
+      {
+        title: "Proformafaktura",
+        text: "Når salget er aftalt: et udkast til fakturaen, ofte til forudbetaling eller en forsendelse.",
+      },
+      {
+        title: "Faktura",
+        text: "Efter levering: med alle oplysninger fra momsbekendtgørelsen, og grundlaget for kundens momsfradrag.",
+      },
+    ],
+    typesNote:
+      "En proformafaktura er ikke en faktura: den bogføres ikke som salg, og køberen kan ikke trække momsen fra med den.",
+    termsTitle: "Hvad en proformafaktura bruges til",
+    termsText:
+      "Mest til forudbetaling: en køber, ofte i udlandet, vil have et dokument med prisen og dine bankoplysninger, før betalingen godkendes. Den bruges også, når varer sendes ud af EU uden et salg, fx vareprøver eller garantivarer, hvor toldmyndighederne skal kende varens værdi; hvilke oplysninger der kræves, afklarer du med din speditør. Fordi proformafakturaen ikke er en faktura, kommer den ikke med i din fortløbende fakturanummerering, og den indgår ikke i din momsangivelse. Efter levering udsteder du den rigtige faktura, der opfylder momsbekendtgørelsens krav, og gemmer den som bilag i dit bogføringssystem.",
+    tipsTitle: "Styr på proformafakturaerne",
+    tips: [
+      {
+        title: "Eget præfiks",
+        text: "Når du vælger “Proformafaktura”, bruger generatoren præfikset PRO, så dine fakturanumre forbliver fortløbende.",
+      },
+      {
+        title: "Samme linjer på fakturaen",
+        text: "Overfør beskrivelser og priser til den rigtige faktura, så køberen kan sammenholde de to dokumenter.",
+      },
+      {
+        title: "Køberens valuta",
+        text: "Til en udenlandsk kunde laver du proformaen i kundens valuta; der er 38 at vælge imellem.",
+      },
+    ],
+    vsTitle: "Denne generator eller Invoicor-appen?",
+    vsIntro:
+      "Generatoren laver proformafakturaer. Invoicor-appen laver kun fakturaer: proformaen laver du her og fakturaen bagefter i appen eller her.",
+    vsCaption: "Proformafaktura i generatoren og Invoicor-appen sammenlignet",
+    compare: [
+      ["Proformafakturaer", "Ja", "Nej, kun fakturaer"],
+      PRICE,
+      WATERMARK,
+      ["Valutaer", "38", "38"],
+      WHERE,
+    ],
+    moreTitle: "Efter proformaen: fakturaen",
+    moreBefore: "Til den rigtige faktura har vi",
+    moreAfter: ", for eksempel:",
+    useCases: [
+      { href: "/da/skabeloner/handelsfaktura", label: "Handelsfaktura" },
+      { href: "/da/skabeloner/acontofaktura", label: "Acontofaktura" },
+      { href: "/da/krav-til-faktura", label: "Krav til en faktura" },
+    ],
+    faqTitle: "Proformafaktura: ofte stillede spørgsmål",
+    faqs: [
+      FREE("proformafakturaer"),
+      {
+        question: "Er en proformafaktura en rigtig faktura?",
+        answer:
+          "Nej. Den varsler en faktura, men bogføres ikke som salg, og køberen kan ikke trække momsen fra med den. Efter levering eller betaling sender du den rigtige faktura.",
+      },
+      {
+        question: "Skal proformaen have et nummer?",
+        answer:
+          "Ja, men i en serie for sig, fx PRO-0001, så dine fakturanumre fortsat er fortløbende uden huller.",
+      },
+      {
+        question: "Kan jeg gøre den til en faktura bagefter?",
+        answer:
+          "Ja. Vælg “Faktura” under “Dokument” i samme kladde: overskrift og nummer skifter, og linjerne bliver stående.",
+      },
+      {
+        question: "Kan proformafakturaen sendes til udlandet?",
+        answer:
+          "Ja. Lav den i køberens valuta og eventuelt på engelsk; generatoren laver dokumenter på 11 sprog. Skal varerne gennem told, så aftal med speditøren, hvilke oplysninger der skal med.",
+      },
+      {
+        question: "Laver Invoicor-appen proformafakturaer?",
+        answer:
+          "Nej, appen laver kun fakturaer. Proformafakturaer laver du her i den gratis generator.",
       },
     ],
   },

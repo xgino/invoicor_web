@@ -4,8 +4,8 @@ import type { GeneratorDict } from "./en";
 /**
  * The document generator pages in Swedish (G2–G10 sv): the same tool as /sv/skapa-faktura,
  * opened in that document's mode, with text written for Sweden (not translated). Facts checked
- * 2026-11-29 on skatteverket.se and riksdagen.se. Proformafaktura and följesedel are parked
- * (little Swedish demand found): seo/pages/G-generators.csv.
+ * 2026-11-29 on skatteverket.se and riksdagen.se. Proformafaktura, följesedel, inköpsorder and kontoutdrag are
+ * parked (little Swedish demand found): seo/pages/G-generators.csv.
  */
 type Page = GeneratorDict["page"];
 
@@ -404,6 +404,129 @@ export const DOC_PAGES_SV: Partial<Record<DocPageKey, Page>> = {
         question: "Gör Invoicor-appen kreditfakturor?",
         answer:
           "Nej, appen gör bara fakturor. Där makulerar du en skickad faktura och duplicerar den; själva kreditfakturan gör du här.",
+      },
+    ],
+  },
+  work_order: {
+    ...COMMON,
+    meta: {
+      title: "Arbetsorder: gratis mall som pdf | Invoicor",
+      description:
+        "Skapa en arbetsorder online: uppgifter, material, timmar och färdigdatum, som pdf att skriva under. Gratis, utan konto, och sedan som faktura.",
+    },
+    crumb: "Arbetsorder",
+    h1: "Skapa arbetsorder",
+    lead: "Skriv ner vad som ska göras innan jobbet börjar: uppgifter, material, timmar och när det ska vara klart. Gratis, utan konto, som pdf till kund eller montör.",
+    howTitle: "En arbetsorder i 3 steg",
+    howDescription: "Skapa en arbetsorder online och ladda ner den som pdf.",
+    steps: [
+      {
+        name: "Ditt företag och kunden",
+        text: "Dina uppgifter, sedan kunden och i anteckningsfältet adressen för jobbet och vem som är kontaktperson på plats.",
+      },
+      {
+        name: "Beskriv jobbet",
+        text: "Uppgifter, material och beräknade timmar, med priser om de är överenskomna, och färdigdatumet.",
+      },
+      {
+        name: "Ladda ner, fakturera sedan",
+        text: "Ladda ner pdf:en för jobbet eller kundens godkännande. När jobbet är klart byter du samma utkast till ”Faktura”.",
+      },
+    ],
+    mustTitle: "Det här bör stå på en arbetsorder",
+    mustIntro:
+      "En bra arbetsorder svarar i förväg på frågorna som annars kommer på plats eller när fakturan skickas.",
+    mustHave: [
+      "Ordet ”Arbetsorder” och ett ordernummer",
+      "Datum och när jobbet ska vara klart",
+      "Kunden och adressen för jobbet",
+      "Uppgifterna, steg för steg",
+      "Material och reservdelar",
+      "Beräknade timmar och överenskomna priser",
+      "Kontaktperson och tillträde på plats",
+      "Plats för kundens underskrift",
+    ],
+    typesTitle: "Arbetsorder, offert eller faktura?",
+    types: [
+      {
+        title: "Offert",
+        text: "Före jobbet: priset som kunden säger ja till.",
+      },
+      {
+        title: "Arbetsorder",
+        text: "Inför och under jobbet: vad som ska göras, från kontoret till montören eller godkänd av kunden.",
+      },
+      {
+        title: "Faktura",
+        text: "Efter jobbet: begär betalning med det som mervärdesskattelagen kräver.",
+      },
+    ],
+    typesNote:
+      "Vissa företag använder arbetsordern internt, andra låter kunden skriva under innan jobbet börjar. Generatorn passar för båda.",
+    termsTitle: "Ungefärligt pris till konsumenter: högst 15 procent över",
+    termsText:
+      "Gör du ett jobb åt en konsument gäller konsumenttjänstlagen. Har du angett ett ungefärligt pris får det slutliga priset enligt lagen inte överstiga det med mer än 15 procent, om inte annat följer av avtalet. Skriv därför i arbetsordern om priset är fast eller ungefärligt, och be kunden godkänna tilläggsarbeten innan du gör dem. Gör du rot- eller rutarbete ska fakturan senare visa skattereduktionen och vad kunden ska betala, vilket Invoicors faktura inte kan; för de jobben behöver du ett annat program för faktureringen.",
+    tipsTitle: "Goda vanor",
+    tips: [
+      {
+        title: "Godkännande före start",
+        text: "Låt kunden skriva under innan du börjar, särskilt när priset är löpande räkning.",
+      },
+      {
+        title: "Skriv ner tilläggen",
+        text: "Tillkommer arbete på plats, skriv ner det och låt kunden godkänna. Då stämmer fakturan senare.",
+      },
+      {
+        title: "Foton och anteckningar",
+        text: "Ett foto före och efter och en kort anteckning i anteckningsfältet besvarar många frågor i efterhand.",
+      },
+    ],
+    vsTitle: "Den här generatorn eller Invoicor-appen?",
+    vsIntro:
+      "Generatorn gör arbetsordrar. Invoicor-appen gör bara fakturor: arbetsordern gör du här och fakturan efter jobbet i appen eller här.",
+    vsCaption: "Arbetsorder i generatorn och Invoicor-appen jämförda",
+    compare: [
+      ["Arbetsordrar", "Ja", "Nej, bara fakturor"],
+      ["Göra faktura av den", "Byt samma utkast", "Skapa fakturan i appen"],
+      PRICE,
+      WATERMARK,
+      WHERE,
+    ],
+    moreTitle: "Efter jobbet: fakturan",
+    moreBefore: "För fakturan efter jobbet finns våra",
+    moreAfter: ", till exempel:",
+    useCases: [
+      { href: "/sv/mallar/faktura-arbete-och-material", label: "Faktura för arbete och material" },
+      { href: "/sv/mallar/slutfaktura", label: "Slutfaktura" },
+      { href: "/sv/mallar/omvand-byggmoms-faktura", label: "Faktura med omvänd byggmoms" },
+    ],
+    faqTitle: "Arbetsorder: vanliga frågor",
+    faqs: [
+      FREE("arbetsordrar"),
+      {
+        question: "Ska priser stå på arbetsordern?",
+        answer:
+          "Det kan de. Många anger överenskomna priser eller beräknade timmar, så att kunden godkänner både omfattning och kostnad; interna arbetsordrar utelämnar dem ofta.",
+      },
+      {
+        question: "Hur mycket får jag gå över ett ungefärligt pris?",
+        answer:
+          "Till konsumenter högst 15 procent enligt konsumenttjänstlagen, om inget annat har avtalats.",
+      },
+      {
+        question: "Hur gör jag en faktura av arbetsordern?",
+        answer:
+          "Välj ”Faktura” under ”Dokument” i samma utkast: raderna ligger kvar och rubrik, nummer och datum ändras. Justera timmarna efter det verkliga jobbet.",
+      },
+      {
+        question: "Behövs arbetsordern om jag redan har skickat en offert?",
+        answer:
+          "Offerten anger priset, arbetsordern beskriver själva jobbet för den som utför det: uppgifter, material och tider. För mindre jobb räcker ofta offerten, för större hjälper båda.",
+      },
+      {
+        question: "Gör Invoicor-appen arbetsordrar?",
+        answer:
+          "Nej, appen gör bara fakturor. Arbetsordrar gör du här i den kostnadsfria generatorn.",
       },
     ],
   },

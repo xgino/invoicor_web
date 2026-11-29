@@ -4612,35 +4612,17 @@
 
 ## G6–G10 in Norwegian (Bokmål)
 
-[ ] Document generators II (purchase order, delivery note, statement, debit note, work order) · 0/3 live in nb
+[ ] Document generators II (purchase order, delivery note, statement, debit note, work order) · 0/0 live in nb
 
 - **For every generator page:** The local document name and its rules there; the local generator presets.
 
-### G6-nb · /free-purchase-order-generator → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [purchase order generator](https://invoicor.com/free-purchase-order-generator) (live: use it as the source)
-- **Search words:** the Norwegian (Bokmål) term for "purchase order generator"; known local terms: Bestellung (de), bon de commande (fr), inkooporder (nl): check the local word
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The generator's purchase order mode exists (task S8, lib/generator/documents.ts: the supplier box replaces Bill to, a delivery date replaces the due date, no pay-online button); the page opens /free-invoice-generator in it like G2–G5 (GeneratorPage doc prop, lib/i18n/pages/generator/documents-en.ts). Same blueprint as the invoice generator page. The page says plainly that the app itself makes invoices only. A PO a small business sends to a supplier: PO number, supplier and ship-to address, items with quantities and agreed prices, delivery date, terms; no tax invoice wording. Show how the supplier's invoice then quotes the PO number (link /templates/purchase-order-invoice).
-- **Don't:** Invoicing against a PO (/templates/purchase-order-invoice: link it both ways).
+- ~~**G6-nb** /free-purchase-order-generator~~ skipped in nb: parked 2026-11-29 (nb): weak: the Swedish check found only ClickUp roundups; not searched separately (re-check with Search Console)
 
 - ~~**G7-nb** /free-delivery-note-generator~~ skipped in nb: parked 2026-11-29 at the demand gate (nb): none: no Norwegian følgeseddel templates found
 
-### G8-nb · /free-statement-of-account-generator → Norwegian (Bokmål)
+- ~~**G8-nb** /free-statement-of-account-generator~~ skipped in nb: parked 2026-11-29 (nb): not searched: statement demand was weak in de, fr, es and nl (software help and reminder letters)
 
-- [ ] **Live in nb**
-- **English page:** [statement of account generator](https://invoicor.com/free-statement-of-account-generator) (live: use it as the source)
-- **Search words:** the Norwegian (Bokmål) term for "statement of account generator"; known local terms: Kontoauszug means a bank statement in German: use Offene-Posten-Liste / Saldenbestätigung (check)
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The generator's statement mode exists (task S8, lib/generator/documents.ts: list each invoice and each payment (as a negative line) and the total reads Balance Due); the page opens /free-invoice-generator in it like G2–G5 (GeneratorPage doc prop, lib/i18n/pages/generator/documents-en.ts). Same blueprint as the invoice generator page. The page says plainly that the app itself makes invoices only. A statement for one client over a period: opening balance, each invoice and payment by date and number, the balance due, an ageing line (current, 30, 60, 90+ days). The user types the invoices in (no link to the app's data: say so). When to send one (month end, before chasing).
-- **Don't:** Re-sending one overdue invoice (/templates/past-due-invoice: link it); DSO math (/tools/dso-calculator).
-
-### G10-nb · /free-work-order-generator → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [work order generator](https://invoicor.com/free-work-order-generator) (live: use it as the source)
-- **Search words:** the Norwegian (Bokmål) term for "work order generator"; known local terms: Arbeitsauftrag / Auftragszettel (de), bon d'intervention (fr), werkbon (nl): check
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The generator's work order mode exists (task S8, lib/generator/documents.ts: a completion date replaces the due date, no pay-online button; switch the same draft to Invoice when the job is done); the page opens /free-invoice-generator in it like G2–G5 (GeneratorPage doc prop, lib/i18n/pages/generator/documents-en.ts). Same blueprint as the invoice generator page. The page says plainly that the app itself makes invoices only. A work order for a job: client and site, the work to do, parts and hours used, the technician, a line for the client's signature on paper; then turn it into an invoice in one click (prefill the invoice generator with the lines). For trades: plumbing, HVAC, repairs.
-- **Don't:** The estimate before the job (/free-estimate-generator); labor and materials invoices (/templates/labor-and-materials-invoice: link it).
+- ~~**G10-nb** /free-work-order-generator~~ skipped in nb: parked 2026-11-29 (nb): weak: no Norwegian templates, results are contracts (huseierne.no, wonder.legal) and English templates
 
 ## GU1–GU10 in Norwegian (Bokmål)
 

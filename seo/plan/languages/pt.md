@@ -4023,77 +4023,31 @@
 
 ## G2–G5 in Portuguese
 
-[ ] Document generators (receipt, estimate, proforma, credit note) · 0/4 live in pt
+[ ] Document generators (receipt, estimate, proforma, credit note) · 0/0 live in pt
 
 - **For every generator page:** The local document name and its rules there; the local generator presets.
 
-### G2-pt · /free-receipt-generator → Portuguese
+- ~~**G2-pt** /free-receipt-generator~~ skipped in pt: parked 2026-11-29 (pt): Portugal: certified invoicing software is required for invoices, receipts and the documents shown to customers for checking (quotes, proformas, order and delivery documents), Decree-Law 28/2019 and AT circular 30213/2019 (OCC summaries); an honest page couldn't offer to make them
 
-- [ ] **Live in pt**
-- **English page:** [free receipt generator](https://invoicor.com/free-receipt-generator) (live: use it as the source)
-- **Search words:** the Portuguese term for "free receipt generator"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The generator's receipt mode exists (task S6, lib/generator/documents.ts): the page's tool opens /free-invoice-generator?doc=receipt (or embeds the generator in that mode). The page says plainly that the app itself makes invoices, not receipts.
+- ~~**G3-pt** /free-estimate-generator~~ skipped in pt: parked 2026-11-29 (pt): Portugal: certified invoicing software is required for invoices, receipts and the documents shown to customers for checking (quotes, proformas, order and delivery documents), Decree-Law 28/2019 and AT circular 30213/2019 (OCC summaries); an honest page couldn't offer to make them
 
-### G3-pt · /free-estimate-generator → Portuguese
+- ~~**G4-pt** /free-proforma-invoice-generator~~ skipped in pt: parked 2026-11-29 (pt): Portugal: certified invoicing software is required for invoices, receipts and the documents shown to customers for checking (quotes, proformas, order and delivery documents), Decree-Law 28/2019 and AT circular 30213/2019 (OCC summaries); an honest page couldn't offer to make them
 
-- [ ] **Live in pt**
-- **English page:** [free estimate generator](https://invoicor.com/free-estimate-generator) (live: use it as the source)
-- **Search words:** the Portuguese term for "free estimate generator"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The generator's estimate mode exists (task S6, lib/generator/documents.ts): the page's tool opens /free-invoice-generator?doc=estimate (or embeds the generator in that mode). The page says plainly that the app has no estimates or quotes.
-
-### G4-pt · /free-proforma-invoice-generator → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [proforma invoice generator](https://invoicor.com/free-proforma-invoice-generator) (live: use it as the source)
-- **Search words:** the Portuguese term for "proforma invoice generator"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Explain when a proforma is used (prepayment, customs, quotes for imports). The app itself makes invoices only.
-- **Don't:** What a proforma invoice is in depth: link /free-proforma-invoice-generator.
-
-### G5-pt · /free-credit-note-generator → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [credit note generator](https://invoicor.com/free-credit-note-generator) (live: use it as the source)
-- **Search words:** the Portuguese term for "credit note generator"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The app has no credit notes: say so; in the app you cancel and duplicate.
-- **Don't:** What a credit note is in depth: link /free-credit-note-generator.
+- ~~**G5-pt** /free-credit-note-generator~~ skipped in pt: parked 2026-11-29 (pt): Portugal: certified invoicing software is required for invoices, receipts and the documents shown to customers for checking (quotes, proformas, order and delivery documents), Decree-Law 28/2019 and AT circular 30213/2019 (OCC summaries); an honest page couldn't offer to make them
 
 ## G6–G10 in Portuguese
 
-[ ] Document generators II (purchase order, delivery note, statement, debit note, work order) · 0/4 live in pt
+[ ] Document generators II (purchase order, delivery note, statement, debit note, work order) · 0/0 live in pt
 
 - **For every generator page:** The local document name and its rules there; the local generator presets.
 
-### G6-pt · /free-purchase-order-generator → Portuguese
+- ~~**G6-pt** /free-purchase-order-generator~~ skipped in pt: parked 2026-11-29 (pt): Portugal: certified invoicing software is required for invoices, receipts and the documents shown to customers for checking (quotes, proformas, order and delivery documents), Decree-Law 28/2019 and AT circular 30213/2019 (OCC summaries); an honest page couldn't offer to make them
 
-- [ ] **Live in pt**
-- **English page:** [purchase order generator](https://invoicor.com/free-purchase-order-generator) (live: use it as the source)
-- **Search words:** the Portuguese term for "purchase order generator"; known local terms: Bestellung (de), bon de commande (fr), inkooporder (nl): check the local word
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The generator's purchase order mode exists (task S8, lib/generator/documents.ts: the supplier box replaces Bill to, a delivery date replaces the due date, no pay-online button); the page opens /free-invoice-generator in it like G2–G5 (GeneratorPage doc prop, lib/i18n/pages/generator/documents-en.ts). Same blueprint as the invoice generator page. The page says plainly that the app itself makes invoices only. A PO a small business sends to a supplier: PO number, supplier and ship-to address, items with quantities and agreed prices, delivery date, terms; no tax invoice wording. Show how the supplier's invoice then quotes the PO number (link /templates/purchase-order-invoice).
-- **Don't:** Invoicing against a PO (/templates/purchase-order-invoice: link it both ways).
+- ~~**G7-pt** /free-delivery-note-generator~~ skipped in pt: parked 2026-11-29 (pt): Portugal: certified invoicing software is required for invoices, receipts and the documents shown to customers for checking (quotes, proformas, order and delivery documents), Decree-Law 28/2019 and AT circular 30213/2019 (OCC summaries); an honest page couldn't offer to make them
 
-### G7-pt · /free-delivery-note-generator → Portuguese
+- ~~**G8-pt** /free-statement-of-account-generator~~ skipped in pt: parked 2026-11-29 (pt): Portugal: certified invoicing software is required for invoices, receipts and the documents shown to customers for checking (quotes, proformas, order and delivery documents), Decree-Law 28/2019 and AT circular 30213/2019 (OCC summaries); an honest page couldn't offer to make them
 
-- [ ] **Live in pt**
-- **English page:** [delivery note generator](https://invoicor.com/free-delivery-note-generator) (live: use it as the source)
-- **Search words:** the Portuguese term for "delivery note generator"; known local terms: Lieferschein (de), bon de livraison (fr), pakbon (nl), albarán (es): big local searches
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The generator's delivery note mode exists (task S8, lib/generator/documents.ts: prices and totals are hidden, Deliver to replaces Bill to, a delivery date replaces the due date); the page opens /free-invoice-generator in it like G2–G5 (GeneratorPage doc prop, lib/i18n/pages/generator/documents-en.ts). Same blueprint as the invoice generator page. The page says plainly that the app itself makes invoices only. A delivery note or packing slip: what was delivered, quantities, the order or PO number, no prices (or an option to show them), a line for the receiver's signature and date (printed, not e-signed: the generator has no e-signatures). How it differs from the invoice that follows.
-- **Don't:** Customs documents (/templates/commercial-invoice: link it).
-
-### G8-pt · /free-statement-of-account-generator → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [statement of account generator](https://invoicor.com/free-statement-of-account-generator) (live: use it as the source)
-- **Search words:** the Portuguese term for "statement of account generator"; known local terms: Kontoauszug means a bank statement in German: use Offene-Posten-Liste / Saldenbestätigung (check)
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The generator's statement mode exists (task S8, lib/generator/documents.ts: list each invoice and each payment (as a negative line) and the total reads Balance Due); the page opens /free-invoice-generator in it like G2–G5 (GeneratorPage doc prop, lib/i18n/pages/generator/documents-en.ts). Same blueprint as the invoice generator page. The page says plainly that the app itself makes invoices only. A statement for one client over a period: opening balance, each invoice and payment by date and number, the balance due, an ageing line (current, 30, 60, 90+ days). The user types the invoices in (no link to the app's data: say so). When to send one (month end, before chasing).
-- **Don't:** Re-sending one overdue invoice (/templates/past-due-invoice: link it); DSO math (/tools/dso-calculator).
-
-### G10-pt · /free-work-order-generator → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [work order generator](https://invoicor.com/free-work-order-generator) (live: use it as the source)
-- **Search words:** the Portuguese term for "work order generator"; known local terms: Arbeitsauftrag / Auftragszettel (de), bon d'intervention (fr), werkbon (nl): check
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The generator's work order mode exists (task S8, lib/generator/documents.ts: a completion date replaces the due date, no pay-online button; switch the same draft to Invoice when the job is done); the page opens /free-invoice-generator in it like G2–G5 (GeneratorPage doc prop, lib/i18n/pages/generator/documents-en.ts). Same blueprint as the invoice generator page. The page says plainly that the app itself makes invoices only. A work order for a job: client and site, the work to do, parts and hours used, the technician, a line for the client's signature on paper; then turn it into an invoice in one click (prefill the invoice generator with the lines). For trades: plumbing, HVAC, repairs.
-- **Don't:** The estimate before the job (/free-estimate-generator); labor and materials invoices (/templates/labor-and-materials-invoice: link it).
+- ~~**G10-pt** /free-work-order-generator~~ skipped in pt: parked 2026-11-29 (pt): Portugal: certified invoicing software is required for invoices, receipts and the documents shown to customers for checking (quotes, proformas, order and delivery documents), Decree-Law 28/2019 and AT circular 30213/2019 (OCC summaries); an honest page couldn't offer to make them
 
 ## GU1–GU10 in Portuguese
 

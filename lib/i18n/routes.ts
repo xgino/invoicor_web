@@ -38,6 +38,7 @@ export const ROUTES: Record<PageKey, Partial<Record<Locale, string>>> = {
     es: "/es/hacer-recibo",
     sv: "/sv/skapa-kvitto",
     da: "/da/lav-kvittering",
+    pl: "/pl/pokwitowanie",
   },
   estimate: {
     en: "/free-estimate-generator",
@@ -48,6 +49,8 @@ export const ROUTES: Record<PageKey, Partial<Record<Locale, string>>> = {
     sv: "/sv/skriva-offert",
     da: "/da/lav-tilbud",
     nb: "/nb/lage-tilbud",
+    it: "/it/preventivo",
+    pl: "/pl/kosztorys",
   },
   proforma: {
     en: "/free-proforma-invoice-generator",
@@ -56,6 +59,9 @@ export const ROUTES: Record<PageKey, Partial<Record<Locale, string>>> = {
     nl: "/nl/proforma-factuur-maken",
     es: "/es/factura-proforma",
     nb: "/nb/proformafaktura",
+    it: "/it/fattura-proforma",
+    pl: "/pl/faktura-proforma",
+    da: "/da/proformafaktura",
   },
   credit_note: {
     en: "/free-credit-note-generator",
@@ -66,19 +72,27 @@ export const ROUTES: Record<PageKey, Partial<Record<Locale, string>>> = {
     da: "/da/lav-kreditnota",
     nb: "/nb/lage-kreditnota",
   },
-  purchase_order: { en: "/free-purchase-order-generator", fr: "/fr/bon-de-commande" },
+  purchase_order: {
+    en: "/free-purchase-order-generator",
+    fr: "/fr/bon-de-commande",
+    it: "/it/ordine-di-acquisto",
+    pl: "/pl/zamowienie",
+  },
   delivery_note: {
     en: "/free-delivery-note-generator",
     de: "/de/lieferschein-erstellen",
     fr: "/fr/bon-de-livraison",
     nl: "/nl/pakbon-maken",
     es: "/es/hacer-albaran",
+    it: "/it/documento-di-trasporto",
+    pl: "/pl/dowod-dostawy",
   },
   statement: { en: "/free-statement-of-account-generator" },
   work_order: {
     en: "/free-work-order-generator",
     de: "/de/arbeitsauftrag-erstellen",
     fr: "/fr/bon-d-intervention",
+    sv: "/sv/arbetsorder",
   },
   home: {
     en: "/",

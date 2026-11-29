@@ -4547,7 +4547,7 @@
 
 ## G6–G10 in Dutch
 
-[ ] Document generators II (purchase order, delivery note, statement, debit note, work order) · 1/2 live in nl
+[x] Document generators II (purchase order, delivery note, statement, debit note, work order) · 1/1 live in nl
 
 - **For every generator page:** The local document name and its rules there; the local generator presets.
 
@@ -4561,13 +4561,7 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The generator's delivery note mode exists (task S8, lib/generator/documents.ts: prices and totals are hidden, Deliver to replaces Bill to, a delivery date replaces the due date); the page opens /free-invoice-generator in it like G2–G5 (GeneratorPage doc prop, lib/i18n/pages/generator/documents-en.ts). Same blueprint as the invoice generator page. The page says plainly that the app itself makes invoices only. A delivery note or packing slip: what was delivered, quantities, the order or PO number, no prices (or an option to show them), a line for the receiver's signature and date (printed, not e-signed: the generator has no e-signatures). How it differs from the invoice that follows.
 - **Don't:** Customs documents (/templates/commercial-invoice: link it).
 
-### G8-nl · /free-statement-of-account-generator → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [statement of account generator](https://invoicor.com/free-statement-of-account-generator) (live: use it as the source)
-- **Search words:** the Dutch term for "statement of account generator"; known local terms: Kontoauszug means a bank statement in German: use Offene-Posten-Liste / Saldenbestätigung (check)
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The generator's statement mode exists (task S8, lib/generator/documents.ts: list each invoice and each payment (as a negative line) and the total reads Balance Due); the page opens /free-invoice-generator in it like G2–G5 (GeneratorPage doc prop, lib/i18n/pages/generator/documents-en.ts). Same blueprint as the invoice generator page. The page says plainly that the app itself makes invoices only. A statement for one client over a period: opening balance, each invoice and payment by date and number, the balance due, an ageing line (current, 30, 60, 90+ days). The user types the invoices in (no link to the app's data: say so). When to send one (month end, before chasing).
-- **Don't:** Re-sending one overdue invoice (/templates/past-due-invoice: link it); DSO math (/tools/dso-calculator).
+- ~~**G8-nl** /free-statement-of-account-generator~~ skipped in nl: parked 2026-11-29 (nl): weak: results are software help (afas) and ClickUp
 
 - ~~**G10-nl** /free-work-order-generator~~ skipped in nl: parked 2026-11-29 at the demand gate (nl): weak: results are software help pages (afas, iamd) and apps, no generators
 
