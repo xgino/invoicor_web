@@ -7,7 +7,7 @@
 > `npm run pages:gaps -- de` (a language), `-- de D` (and a letter). Data: [pages/](pages/);
 > then `npm run pages`.
 
-**635 language versions missing** for 122 of 170 live pages · 635 can be written now, 0 wait for a task (the **Needs** column).
+**633 language versions missing** for 121 of 170 live pages · 633 can be written now, 0 wait for a task (the **Needs** column).
 
 Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet), **–** parked on purpose (no local demand; the reason is in its row).
 
@@ -16,7 +16,7 @@ Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet
 | Category | Live pages | Complete | Missing | Needs | de | es | fr | nl | sv | da | nb | it | pt | pl |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | [T · Trade templates](#t-trade-templates) | 65 | 13 | 192 | none | 20 | 34 | 33 | 26 | 15 | 24 | 40 |  |  |  |
-| [D · Invoice types (general documents)](#d-invoice-types-general-documents) | 14 | 5 | 12 | none |  | 3 |  |  | 1 | 1 | 7 |  |  |  |
+| [D · Invoice types (general documents)](#d-invoice-types-general-documents) | 14 | 6 | 10 | none |  | 3 |  |  |  |  | 7 |  |  |  |
 | [I · Industry pages ("invoice app for …")](#i-industry-pages-invoice-app-for-) | 46 | 0 | 289 | none | 13 | 46 | 46 | 46 | 46 | 46 | 46 |  |  |  |
 | [TL · Free tools](#tl-free-tools) | 15 | 15 | 0 | none |  |  |  |  |  |  |  |  |  |  |
 | [CT · Country pages (English)](#ct-country-pages-english) | 1 | 1 | 0 | none |  |  |  |  |  |  |  |  |  |  |
@@ -105,8 +105,8 @@ Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet
 | D6 | /templates/retainer-invoice | complete | – | – | – | – | – | – | – | – | – | – |
 | D7 | /templates/monthly-invoice |  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ◦ | – | – | – |
 | D8 | /templates/labor-and-materials-invoice | complete | ✓ | ✓ | ✓ | – | ✓ | ✓ | ✓ | – | – | – |
-| D9 | /templates/service-invoice |  | ✓ | ◦ | ✓ | – | ◦ | ✓ | – | – | – | – |
-| D10 | /templates/sales-invoice |  | – | ✓ | ✓ | ✓ | – | ◦ | – | – | – | – |
+| D9 | /templates/service-invoice |  | ✓ | ◦ | ✓ | – | ✓ | ✓ | – | – | – | – |
+| D10 | /templates/sales-invoice | complete | – | ✓ | ✓ | ✓ | – | ✓ | – | – | – | – |
 | D11 | /templates/commercial-invoice | complete | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – | – | – |
 | D14 | /templates/expense-reimbursement-invoice |  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ◦ | – | – | – |
 | D15 | /templates/no-vat-invoice | complete | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – | – | – |

@@ -2564,5 +2564,126 @@
       }
     ],
     "invoice_types": ["faktura-timer", "faktura-ydelser", "udlaeg-faktura"]
+  },
+  {
+    "slug": "salgsfaktura",
+    "translation_of": "sales-invoice",
+    "niche": "Salgsfaktura",
+    "title": "Salgsfaktura for varer: gratis skabelon og eksempel | Invoicor",
+    "meta_description": "Gratis skabelon til salgsfaktura for varer: varenumre, antal og stykpris, fragt, moms og leveringsdato. Se eksemplet, og lav en pdf.",
+    "h1": "Salgsfaktura for varer: gratis skabelon",
+    "subtitle": "Til producenter, forhandlere og grossister: sådan skriver du varerne op, sætter pris på fragt, lægger moms på og skriver returbetingelser.",
+    "intro_paragraph": "En salgsfaktura kræver betaling for varer, der forlader dit lager og når frem til køberen. Den skal passe til ordren linje for linje, så køberen kan tjekke kassen mod papiret og bogføre varerne. Vægten ligger på antal, stykpriser, varenumre og levering. Den er ikke en kvittering: en faktura beder om betaling, en kvittering bekræfter den. Og den er ikke en handelsfaktura, som følger varer over en grænse. Den her side handler om salg af varer i Danmark. Fakturaen kan sendes som pdf til virksomheder og private; kun offentlige myndigheder kræver e-faktura via Nemhandel.",
+    "include_title": "Det skal stå på en salgsfaktura",
+    "what_to_include_intro": "Ud over de oplysninger, enhver fuld faktura skal have efter momsbekendtgørelsen, er der nogle felter, der gør en varefaktura nem at kontrollere.",
+    "req_1_title": "Varenavn og varenummer på hver linje",
+    "req_1_text": "Fakturaen skal angive mængden og arten af de leverede varer. Et varenummer er ikke et lovkrav, men det gør det let for køberen at matche linjen med ordren og lageret.",
+    "req_2_title": "Antal og stykpris, ikke kun en linjesum",
+    "req_2_text": "Prisen pr. enhed uden moms skal stå på fakturaen. Med antal og stykpris kan køberen regne efter og opdage en fejl, før fakturaen bliver betalt.",
+    "req_3_title": "Fragt og ekspedition på en linje for sig",
+    "req_3_text": "Omkostninger til fragt, emballage og forsikring, som du opkræver hos køberen, indgår i momsgrundlaget. Sæt dem på en egen linje, så det er tydeligt, hvad der er vare, og hvad der er levering.",
+    "req_4_title": "Moms med sats og beløb",
+    "req_4_text": "Dansk moms er 25 %. Momssatsen og momsbeløbet skal stå på fakturaen sammen med dit CVR-nummer. Under 3.000 kr. inklusive moms kan en forenklet faktura være nok.",
+    "req_5_title": "Leveringsdato og leveringsadresse",
+    "req_5_text": "Leveringsdatoen skal stå på fakturaen, når den ikke er den samme som fakturadatoen. Leveringsadressen er nyttig, når varerne går et andet sted hen end til fakturaadressen.",
+    "req_6_title": "Retur- og reklamationsbetingelser",
+    "req_6_text": "Skriv kort, hvordan køberen returnerer eller reklamerer over beskadigede varer. Sælger du til forbrugere online, har de som regel 14 dages fortrydelsesret, og det skal du oplyse om.",
+    "what_to_include_outro": "Med de felter kan køberen kontrollere leverancen og betale uden at spørge. Alle krav til en fuld faktura gennemgår vi på siden om krav til faktura i Danmark.",
+    "paper_label": "Salgsfaktura · eksempel",
+    "sample_breakdown_title": "Eksempel på salgsfaktura",
+    "sample_breakdown_intro": "Et lille keramikværksted sælger krus og skåle til en café i Aarhus og sender dem med fragtmand. Eksemplet har 25 % moms, også på fragten.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Krus, hvid glasur, varenr. KR-12",
+        "qty": "48",
+        "rate": "85,00 kr.",
+        "amount": "4.080,00 kr."
+      },
+      {
+        "description": "Skål, 15 cm, varenr. SK-15",
+        "qty": "24",
+        "rate": "110,00 kr.",
+        "amount": "2.640,00 kr."
+      },
+      {
+        "description": "Fragt og emballage",
+        "qty": "1",
+        "rate": "295,00 kr.",
+        "amount": "295,00 kr."
+      }
+    ],
+    "sample_breakdown_subtotal": "7.015,00 kr.",
+    "sample_breakdown_tax_label": "Moms 25 %",
+    "sample_breakdown_tax": "1.753,75 kr.",
+    "sample_breakdown_balance": "8.768,75 kr.",
+    "sample_breakdown_notes": "Leveret 24.11.2026 til Café Nord, Mejlgade 20, 8000 Aarhus C. Ordre nr. 3391. Betaling senest 24.12.2026 til reg.nr. 1234 kontonr. 1234567. Beskadigede varer anmeldes inden 8 dage efter levering.",
+    "industry_notes_title": "Godt at vide om salgsfakturaer",
+    "industry_notes": [
+      {
+        "title": "Moms på fragten",
+        "text": "Fragt, emballage og forsikring, som køberen betaler, er en del af salget og skal have samme moms som varerne. Glemmer du momsen på fragtlinjen, betaler du den selv."
+      },
+      {
+        "title": "Salg til en forhandler",
+        "text": "Sælger du til en anden virksomhed, der videresælger varerne, lægger du stadig dansk moms på; forhandleren trækker den fra som købsmoms. Kun salg til virksomheder i andre EU-lande kan ske uden moms, se siden om omvendt betalingspligt."
+      },
+      {
+        "title": "Rettelser på en kreditnota",
+        "text": "En sendt faktura retter du ikke. Returnerer køberen varer, eller er prisen forkert, laver du en kreditnota med eget nummer, der henviser til fakturaen."
+      }
+    ],
+    "mistakes_title": "Tre fejl på salgsfakturaer",
+    "mistakes": [
+      {
+        "title": "Én linje for hele ordren",
+        "text": "”Varer ifølge ordre 3391: 7.015 kr.” kan køberen ikke kontrollere. Skriv hver vare på sin egen linje med antal og stykpris."
+      },
+      {
+        "title": "Fragt uden moms",
+        "text": "Fragt er en del af leverancen og skal have moms. Glemmer du det, mangler momsen i dit regnskab."
+      },
+      {
+        "title": "En faktura, når køberen allerede har betalt",
+        "text": "Har kunden betalt ved bestillingen, så skal fakturaen vise, at beløbet er betalt, eller du sender en kvittering. Ellers risikerer kunden at betale to gange."
+      }
+    ],
+    "tip_title": "Et tip til salgsfakturaer",
+    "pro_tip": "Brug de samme varenumre på tilbud, ordrebekræftelse, følgeseddel og faktura. Så kan køberen kontrollere hele kæden på få sekunder. Gem dine varer med pris og varenummer i Invoicor-appen, så skal du ikke taste dem igen.",
+    "format_pdf_desc": "En pdf beholder dit layout, kan ikke ændres ved en fejl og åbner på alle enheder. Bogholderier arkiverer og videresender fakturaer som pdf.",
+    "faq_title": "Spørgsmål om salgsfakturaer",
+    "faqs": [
+      {
+        "question": "Hvad er forskellen på en salgsfaktura og en kvittering?",
+        "answer": "En salgsfaktura beder om betaling for varer, en kvittering bekræfter, at der er betalt. Betaler kunden med det samme, er en kvittering ofte nok."
+      },
+      {
+        "question": "Er en salgsfaktura det samme som en handelsfaktura?",
+        "answer": "Nej. En handelsfaktura følger varer over en grænse og bruges til told. Denne side handler om salg af varer i Danmark."
+      },
+      {
+        "question": "Skal der stå varenummer på fakturaen?",
+        "answer": "Det er ikke et lovkrav, men det gør det nemt for køberen at matche fakturaen med ordren og lageret."
+      },
+      {
+        "question": "Hvordan sætter jeg fragt på fakturaen?",
+        "answer": "På en linje for sig med samme moms som varerne. Fragt, emballage og forsikring, som køberen betaler, indgår i momsgrundlaget."
+      },
+      {
+        "question": "Hvilke betalingsbetingelser passer til salg af varer?",
+        "answer": "Netto 8 eller 14 dage er almindeligt; mellem virksomheder er 30 dage hovedreglen i renteloven, medmindre andet udtrykkeligt er aftalt. Skriv forfaldsdatoen på fakturaen."
+      }
+    ],
+    "cta_title": "Lav din salgsfaktura",
+    "related": [
+      {
+        "name": "Faktura for ydelser",
+        "slug": "faktura-ydelser"
+      },
+      {
+        "name": "Handelsfaktura",
+        "slug": "handelsfaktura"
+      }
+    ],
+    "invoice_types": []
   }
 ]

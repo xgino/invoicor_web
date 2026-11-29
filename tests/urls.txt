@@ -514,6 +514,7 @@
 /sv/mallar/handelsfaktura
 /sv/mallar/faktura-utan-moms
 /sv/mallar/faktura-frilans
+/sv/mallar/faktura-tjanster
 /sv/mallar/omvand-byggmoms-faktura
 /da/hjaelp
 /da/skabeloner
@@ -523,6 +524,7 @@
 /da/skabeloner/abonnementsfaktura
 /da/skabeloner/faktura-arbejdsloen-og-materialer
 /da/skabeloner/faktura-ydelser
+/da/skabeloner/salgsfaktura
 /da/skabeloner/handelsfaktura
 /da/skabeloner/udlaeg-faktura
 /da/skabeloner/faktura-uden-moms

@@ -8,7 +8,7 @@
 > exists today: [PAGES.md](PAGES.md). Data: [pages/](pages/) (`id`, `brief`,
 > `avoid`), groups and tasks: `scripts/pages-items.mjs`. After any change: `npm run pages`.
 
-**640 / 4,000 pages live** (16%) · planned: 607 English and local pages + 4,954 language versions · **6,201 when everything is built** (fewer after the demand gate parks the weak ones)
+**642 / 4,000 pages live** (16%) · planned: 607 English and local pages + 4,952 language versions · **6,201 when everything is built** (fewer after the demand gate parks the weak ones)
 
 ## How to run
 
@@ -36,7 +36,7 @@ Say which: "do D4" (one page and its language versions), "do D4-de" (one languag
 |---|---|---|---|---|---|
 | [Trade templates](#trade-templates-t) | T1–T313 | 20 | 65 | 247 | 60/2582 |
 | [Billing-type templates](#billing-type-templates-b) | B1–B178 | 15 | 0 | 37 | 0/370 |
-| [Invoice types (general documents)](#invoice-types-general-documents-d) | D1–D30 | 2 | 16 | 10 | 65/156 |
+| [Invoice types (general documents)](#invoice-types-general-documents-d) | D1–D30 | 2 | 16 | 10 | 67/156 |
 | [Industry pages ("invoice app for …")](#industry-pages-invoice-app-for--i) | I1–I239 | 20 | 47 | 102 | 10/1289 |
 | [Compare pages ("{competitor} alternative")](#compare-pages-competitor-alternative-c) | C1–C97 | 11 | 36 | 57 | none |
 | [Free tools](#free-tools-tl) | TL1–TL113 | 10 | 17 | 71 | 141/671 |
@@ -733,7 +733,7 @@ Rules: [RULES.md § D · Invoice types (general documents)](RULES.md#d--invoice-
 
 ### D1–D20: Invoice types: the general documents
 
-- [x] **D1–D20** · 16/16 live · 4 parked · the parents of the billing types and big local searches (Anzahlungsrechnung, factuur zzp): build first · [languages](#d1d20-in-every-language): 65/77
+- [x] **D1–D20** · 16/16 live · 4 parked · the parents of the billing types and big local searches (Anzahlungsrechnung, factuur zzp): build first · [languages](#d1d20-in-every-language): 67/77
   - [x] **D1** [/templates/deposit-invoice](https://invoicor.com/templates/deposit-invoice) deposit invoice template
   - [x] **D4** [/templates/hourly-invoice](https://invoicor.com/templates/hourly-invoice) hourly invoice template
   - [x] **D6** [/templates/retainer-invoice](https://invoicor.com/templates/retainer-invoice) retainer invoice template
@@ -2293,8 +2293,8 @@ Invoice types: the general documents · 14 pages
 - [ ] [**D1–D20 in Spanish**](plan/languages/es.md#d1d20-in-spanish) · 8/11
 - [x] [**D1–D20 in French**](plan/languages/fr.md#d1d20-in-french) · 12/12
 - [x] [**D1–D20 in Dutch**](plan/languages/nl.md#d1d20-in-dutch) · 10/10
-- [ ] [**D1–D20 in Swedish**](plan/languages/sv.md#d1d20-in-swedish) · 10/11
-- [ ] [**D1–D20 in Danish**](plan/languages/da.md#d1d20-in-danish) · 10/11
+- [x] [**D1–D20 in Swedish**](plan/languages/sv.md#d1d20-in-swedish) · 11/11
+- [x] [**D1–D20 in Danish**](plan/languages/da.md#d1d20-in-danish) · 11/11
 - [ ] [**D1–D20 in Norwegian (Bokmål)**](plan/languages/nb.md#d1d20-in-norwegian-bokmål) · 3/10
 - [ ] [**D1–D20 in Italian**](plan/languages/it.md#d1d20-in-italian) · 0/0
 - [ ] [**D1–D20 in Portuguese**](plan/languages/pt.md#d1d20-in-portuguese) · 0/0

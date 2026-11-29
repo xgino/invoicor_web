@@ -224,8 +224,8 @@
     "hash": "3539ee46282a8917"
   },
   "/da/skabeloner": {
-    "updated": "2026-11-28",
-    "hash": "8c75c3b5a0fcf274"
+    "updated": "2026-11-29",
+    "hash": "e896688c94d9873d"
   },
   "/da/skabeloner/abonnementsfaktura": {
     "updated": "2026-11-28",
@@ -302,6 +302,10 @@
   "/da/skabeloner/handelsfaktura": {
     "updated": "2026-11-28",
     "hash": "09fb865f6951660c"
+  },
+  "/da/skabeloner/salgsfaktura": {
+    "updated": "2026-11-29",
+    "hash": "cb015dcde3510cbf"
   },
   "/da/skabeloner/udlaeg-faktura": {
     "updated": "2026-11-28",
@@ -2036,8 +2040,8 @@
     "hash": "79e1dea98ea3a9e7"
   },
   "/sv/mallar": {
-    "updated": "2026-11-28",
-    "hash": "5937f56dc10e4196"
+    "updated": "2026-11-29",
+    "hash": "4ea9b9f10025f866"
   },
   "/sv/mallar/aterkommande-faktura": {
     "updated": "2026-11-28",
@@ -2054,6 +2058,10 @@
   "/sv/mallar/faktura-frilans": {
     "updated": "2026-11-28",
     "hash": "07bc7d6aba76bc42"
+  },
+  "/sv/mallar/faktura-tjanster": {
+    "updated": "2026-11-29",
+    "hash": "b523debd94a66a4a"
   },
   "/sv/mallar/faktura-utan-moms": {
     "updated": "2026-11-28",

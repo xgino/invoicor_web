@@ -3742,7 +3742,7 @@
 
 ## D1–D20 in Danish
 
-[ ] Invoice types: the general documents · 10/11 live in da
+[x] Invoice types: the general documents · 11/11 live in da
 
 - **For every template (invoice type) page:** This document under that country's rules (the local terms list): what it must show there, the law or tax office as the source with the date checked.
 
@@ -3800,7 +3800,7 @@
 
 ### D10-da · /templates/sales-invoice → Danish
 
-- [ ] **Live in da**: /da/skabeloner/salgsfaktura
+- [x] **Live in da**: /da/skabeloner/salgsfaktura
 - **English page:** [sales invoice template](https://invoicor.com/templates/sales-invoice) (live: use it as the source)
 - **Search words:** the Danish term for "sales invoice template"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Selling goods: item and SKU, quantity, unit price, discount, shipping, sales tax or VAT on goods, delivery date and address, returns terms. How it differs from a receipt (already paid) and a commercial invoice (export). Sample: 4 products + shipping, for makers, resellers and B2B orders.

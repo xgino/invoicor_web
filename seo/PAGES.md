@@ -7,7 +7,7 @@
 > Is a key taken? `npm run pages -- --check "plumbing deposit invoice"` (`--lang de` for German).
 > The site test fails when this file or the CSV is behind the site.
 
-**640 live pages** · last change 2026-11-29 · 718 more planned in [PLAN.md](PLAN.md)
+**642 live pages** · last change 2026-11-29 · 716 more planned in [PLAN.md](PLAN.md)
 
 ## Counts
 
@@ -19,7 +19,7 @@
 | /industries | 48 | industry 47, hub 1 |
 | /templates | 82 | template 65, template (invoice type) 16, hub 1 |
 | /tools | 17 | tool 17 |
-| /da | 48 | tool 14, template (trade) 10, template (invoice type) 10, generator 5, country 2, trust 2, local topic 1, home 1, hub 1, support 1, android 1 |
+| /da | 49 | tool 14, template (invoice type) 11, template (trade) 10, generator 5, country 2, trust 2, local topic 1, home 1, hub 1, support 1, android 1 |
 | /de | 64 | tool 14, template (invoice type) 12, template 10, industry 10, generator 7, country 2, local topic 2, hub 2, trust 2, home 1, support 1, android 1 |
 | /es | 47 | tool 15, template (trade) 10, template (invoice type) 8, generator 5, country 2, trust 2, local topic 1, home 1, hub 1, support 1, android 1 |
 | /fr | 53 | tool 15, template (invoice type) 12, template (trade) 10, generator 8, country 2, trust 2, home 1, hub 1, support 1, android 1 |
@@ -28,7 +28,7 @@
 | /nl | 48 | tool 14, template (trade) 10, template (invoice type) 10, generator 6, country 2, trust 2, home 1, hub 1, support 1, android 1 |
 | /pl | 25 | tool 14, generator 6, trust 2, home 1, support 1, android 1 |
 | /pt | 19 | tool 13, trust 2, generator 1, home 1, support 1, android 1 |
-| /sv | 37 | tool 14, template (invoice type) 10, generator 5, country 2, trust 2, home 1, hub 1, support 1, android 1 |
+| /sv | 38 | tool 14, template (invoice type) 11, generator 5, country 2, trust 2, home 1, hub 1, support 1, android 1 |
 
 ## Languages
 
@@ -40,7 +40,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | Page type | Decision | English | Per other language | Still to write |
 |---|---|---|---|---|
 | template | yes | 65 | 0–10 | 640 |
-| template (invoice type) | yes, en-only | 16 | 0–12 | 75 |
+| template (invoice type) | yes, en-only | 16 | 0–12 | 73 |
 | industry | yes, en-only | 47 | 0–10 | 450 |
 | compare | en-only | 36 | 0 |  |
 | tool | yes, en-only | 17 | 13–15 | 9 |
@@ -55,7 +55,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | android | yes | 1 | 1 |  |
 | trust | yes | 2 | 2 |  |
 
-**1357 language versions still to write** for live pages.
+**1355 language versions still to write** for live pages.
 
 ### invoicor.com: page type × language
 
@@ -63,7 +63,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | template | 65 | · | 10 | · | · | · | · | · | · | · | · |
 | template (trade) | · | 10 | · | 10 | 10 | · | · | · | · | 10 | 10 |
-| template (invoice type) | 16 | 10 | 12 | 12 | 8 | · | · | · | 10 | 10 | 3 |
+| template (invoice type) | 16 | 10 | 12 | 12 | 8 | · | · | · | 11 | 11 | 3 |
 | industry | 47 | · | 10 | · | · | · | · | · | · | · | · |
 | compare | 36 | · | · | · | · | · | · | · | · | · | · |
 | tool | 17 | 14 | 14 | 15 | 15 | 14 | 13 | 14 | 14 | 14 | 14 |
@@ -83,7 +83,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 
 | Date | Pages | What |
 |---|---|---|
-| 2026-11-29 | 190 | country 16, tool 13, translations 161 (10 languages: tool 101, generator 42, country 14, local topic 4) |
+| 2026-11-29 | 192 | country 16, tool 13, translations 163 (10 languages: tool 101, generator 42, country 14, local topic 4, template (invoice type) 2) |
 | 2026-11-28 | 195 | compare 16, template 15, guide 10, generator 8, country 7, industry 4, hub 2, translations 133 (10 languages: template (invoice type) 53, template (trade) 50, trust 20, industry 10) |
 | 2026-11-27 | 48 | template (invoice type) 16, trust 2, translations 30 (7 languages: template (invoice type) 12, template 10, hub 8) |
 | 2026-11-26 | 53 | template 30, industry 23 |
@@ -370,7 +370,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /tools/stripe-fee-calculator | stripe fee calculator | tool | yes | 2026-11-29 |
 | /tools/vat-calculator | vat calculator | tool | yes | 2026-11-18 |
 
-### /da (48)
+### /da (49)
 
 | URL | Key | Type | Languages | Made |
 |---|---|---|---|---|
@@ -407,6 +407,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /da/skabeloner/faktura-ydelser | faktura for ydelser | template (invoice type) | yes | 2026-11-28 |
 | /da/skabeloner/freelance-faktura | freelance faktura | template (invoice type) | yes | 2026-11-28 |
 | /da/skabeloner/handelsfaktura | handelsfaktura | template (invoice type) | yes | 2026-11-28 |
+| /da/skabeloner/salgsfaktura | salgsfaktura | template (invoice type) | yes | 2026-11-29 |
 | /da/skabeloner/udlaeg-faktura | udlæg faktura | template (invoice type) | yes | 2026-11-28 |
 | /da/vaerktoejer | gratis værktøjer: fakturagenerator og beregnere | tool | yes | 2026-11-18 |
 | /da/vaerktoejer/beregn-daekningsgrad | beregn dækningsgrad | tool | yes | 2026-11-29 |
@@ -782,7 +783,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /pt/ferramentas/desconto-pronto-pagamento | desconto de pronto pagamento | tool | yes | 2026-11-29 |
 | /pt/sobre-nos | sobre o invoicor | trust | yes | 2026-11-28 |
 
-### /sv (37)
+### /sv (38)
 
 | URL | Key | Type | Languages | Made |
 |---|---|---|---|---|
@@ -797,6 +798,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /sv/mallar/delfaktura | delfaktura | template (invoice type) | yes | 2026-11-28 |
 | /sv/mallar/faktura-arbete-och-material | faktura arbete och material | template (invoice type) | yes | 2026-11-28 |
 | /sv/mallar/faktura-frilans | faktura frilans | template (invoice type) | yes | 2026-11-28 |
+| /sv/mallar/faktura-tjanster | faktura tjänster | template (invoice type) | yes | 2026-11-29 |
 | /sv/mallar/faktura-utan-moms | faktura utan moms | template (invoice type) | yes | 2026-11-28 |
 | /sv/mallar/forskottsfaktura | förskottsfaktura | template (invoice type) | yes | 2026-11-28 |
 | /sv/mallar/handelsfaktura | handelsfaktura | template (invoice type) | yes | 2026-11-28 |

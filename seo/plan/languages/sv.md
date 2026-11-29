@@ -3647,7 +3647,7 @@
 
 ## D1–D20 in Swedish
 
-[ ] Invoice types: the general documents · 10/11 live in sv
+[x] Invoice types: the general documents · 11/11 live in sv
 
 - **For every template (invoice type) page:** This document under that country's rules (the local terms list): what it must show there, the law or tax office as the source with the date checked.
 
@@ -3697,7 +3697,7 @@
 
 ### D9-sv · /templates/service-invoice → Swedish
 
-- [ ] **Live in sv**: /sv/mallar/faktura-tjanster
+- [x] **Live in sv**: /sv/mallar/faktura-tjanster
 - **English page:** [service invoice template](https://invoicor.com/templates/service-invoice) (live: use it as the source)
 - **Search words:** the Swedish term for "service invoice template"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Invoicing services rather than goods, for any business: a description the client recognises (what, when, for whom), service date vs invoice date, hours, visits or a flat fee, tax on services (often different from goods: hedge), payment terms. Sample: 3 service lines. 'Find your trade' links to the templates hub.
