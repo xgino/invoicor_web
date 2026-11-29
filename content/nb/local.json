@@ -227,5 +227,191 @@
       "cta": "Lag faktura",
       "hub": "Fakturaregler"
     }
+  },
+  {
+    "slug": "faktura-uten-mva-til-utlandet",
+    "kind": "topic",
+    "translation_of": "reverse-charge-invoice",
+    "country": "Norge, salg til EU",
+    "title": "Faktura uten mva til kunde i EU og utlandet | Invoicor",
+    "meta_description": "Fakturer uten norsk mva til en bedrift i EU eller utlandet: fritak for utførsel etter mva-loven § 6-22, kundens adresse, og hva du skriver på fakturaen.",
+    "h1": "Faktura uten mva til kunder i EU og utlandet",
+    "subtitle": "Norge er ikke med i EUs momssystem. Slik fakturerer du en bedrift i et EU-land uten norsk mva, hva fakturaen bør vise, og hvordan omvendt avgiftsplikt virker andre veien.",
+    "answer": "Selger du fjernleverbare tjenester, som rådgivning, design eller programmering, til en kunde som holder til utenfor Norge, er salget fritatt for mva etter mva-loven § 6-22. Varer som sendes ut av landet, er fritatt etter § 6-21. Fakturaen viser derfor ingen norsk mva, men må vise kundens adresse i utlandet. Kunden i et EU-land beregner selv moms i sitt land. Fakturaen kan sendes som PDF også etter at e-faktura blir påbudt i Norge i 2027.",
+    "preset": {
+      "currency": "EUR",
+      "tax_rate": 0,
+      "label": "Ingen norsk mva: 0 %, fritatt etter mva-loven § 6-22"
+    },
+    "checklist": [
+      {
+        "title": "Ditt organisasjonsnummer med MVA",
+        "text": "Er du mva-registrert, skrives det som 123 456 789 MVA (bokføringsforskriften § 5-1-2)."
+      },
+      {
+        "title": "Kundens navn og adresse i utlandet",
+        "text": "Fritaket for fjernleverbare tjenester dokumenteres med en faktura der det går fram at kundens adresse er utenfor Norge (mva-forskriften § 6-22-1)."
+      },
+      {
+        "title": "Kundens momsnummer i EU",
+        "text": "Ikke et norsk krav, men nyttig: det viser at kunden er en bedrift, og kunden trenger det i sitt eget momsoppgjør."
+      },
+      {
+        "title": "Ingen mva-beløp",
+        "text": "0 %, og det fritatte salget vises og summeres for seg (bokføringsforskriften § 5-1-5)."
+      },
+      {
+        "title": "En tekst om fritaket",
+        "text": "Skriv for eksempel «Fritatt for mva, jf. mva-loven § 6-22» og gjerne «Reverse charge» for kunden i EU."
+      },
+      {
+        "title": "Ved varer: utførselsdokumentasjon",
+        "text": "Fritaket for varer dokumenteres med faktura, tolldeklarasjon og attest for utførsel (mva-forskriften § 6-21-1)."
+      },
+      {
+        "title": "Alt annet en faktura skal ha",
+        "text": "Nummer, dato, leveringstidspunkt, beskrivelse og beløp, som på en vanlig faktura."
+      }
+    ],
+    "sections": [
+      {
+        "id": "hvorfor",
+        "heading": "Hvorfor det ikke blir norsk mva",
+        "paragraphs": [
+          "Norge er utenfor EUs momssystem, så EUs ordning med omvendt avgiftsplikt mellom medlemslandene gjelder ikke for deg. I stedet sier mva-loven at omsetning av fjernleverbare tjenester er fritatt når mottakeren holder til utenfor Norge (§ 6-22 annet ledd). Fjernleverbare tjenester er tjenester som kan leveres på avstand, for eksempel rådgivning, design, oversettelse, programvareutvikling og markedsføring. Andre tjenester er bare fritatt når de helt ut skal brukes utenfor Norge (§ 6-22 første ledd).",
+          "Varer som du selger ut av Norge, er fritatt etter § 6-21. Da må varene deklareres for utførsel hos Tolletaten, og du dokumenterer fritaket med fakturaen, deklarasjonen og attest for utførsel. Kunden i et EU-land betaler importmoms eller beregner moms selv etter reglene i sitt land."
+        ]
+      },
+      {
+        "id": "kunden-i-eu",
+        "heading": "Hva kunden i EU gjør",
+        "paragraphs": [
+          "For en bedrift i et EU-land er tjenesten kjøpt fra et land utenfor EU, og bedriften beregner selv moms i sitt land etter omvendt avgiftsplikt. Norske regler krever ingen bestemt tekst for dette, men det hjelper kunden om fakturaen viser kundens momsnummer og teksten «Reverse charge». Sjekk gjerne kundens momsnummer i EUs VIES-system før du sender fakturaen.",
+          "Salget til utlandet føres som fritatt omsetning i mva-meldingen din. Det er ingen egen EU-oppgave, som de periodiske listene bedrifter i EU leverer."
+        ]
+      },
+      {
+        "id": "andre-veien",
+        "heading": "Omvendt avgiftsplikt andre veien",
+        "paragraphs": [
+          "Kjøper en norsk bedrift fjernleverbare tjenester fra utlandet, for eksempel programvare eller rådgivning fra et selskap i EU, skal den selv beregne norsk mva av kjøpet (mva-loven § 3-30). Det er dette som kalles omvendt avgiftsplikt i Norge. Er tjenesten til bruk i virksomhet med fradragsrett, kan bedriften som regel trekke fra den samme mva-en som inngående avgift, slik at beløpet går i null."
+        ]
+      },
+      {
+        "id": "pdf-og-ehf",
+        "heading": "PDF eller e-faktura",
+        "paragraphs": [
+          "Fra 1. januar 2027 skal fakturaer til bokføringspliktige kjøpere som er registrert i ELMA, sendes som e-faktura (EHF/Peppol). En kunde i utlandet er normalt ikke registrert i ELMA, så fakturaen dit kan fortsatt være en PDF. Du må likevel ta vare på fakturaen i regnskapet ditt slik bokføringsreglene krever."
+        ]
+      },
+      {
+        "id": "invoicor",
+        "heading": "I Invoicor og gratisgeneratoren",
+        "paragraphs": [
+          "Legg inn organisasjonsnummeret ditt med MVA under dine opplysninger og kundens adresse og momsnummer under kunden, sett mva-satsen til 0 % og skriv «Fritatt for mva, jf. mva-loven § 6-22. Reverse charge.» i merknadene. Knappen på siden åpner generatoren med 0 % allerede valgt."
+        ]
+      }
+    ],
+    "sample": {
+      "title": "Eksempel: faktura uten mva til en tysk bedrift",
+      "intro": "En frilans utvikler i Bergen fakturerer et selskap i Berlin for apputvikling i november 2026.",
+      "body": "Berg Utvikling\nBryggen 10, 5003 Bergen\nOrg.nr. 912 345 678 MVA\n\nTil: Nordlicht GmbH, Hauptstraße 5, 10115 Berlin, Tyskland\nMomsnr. DE123456789\n\nFaktura nr. 2026-0109\nFakturadato: 30.11.2026\nLeveringsperiode: 3.–28. november 2026\n\nApputvikling, november: 40 timer × 85,00 € = 3 400,00 €\n\nSum fritatt for mva: 3 400,00 €\nMva 0 %: 0,00 €\nÅ betale: 3 400,00 €\n\nFritatt for mva, jf. mva-loven § 6-22. Reverse charge.\nForfallsdato: 30.12.2026."
+    },
+    "sources": [
+      {
+        "title": "Merverdiavgiftsloven kapittel 6, §§ 6-21 og 6-22 (Lovdata)",
+        "url": "https://lovdata.no/dokument/NL/lov/2009-06-19-58/KAPITTEL_6",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Merverdiavgiftsloven kapittel 3, § 3-30 (Lovdata)",
+        "url": "https://lovdata.no/dokument/NL/lov/2009-06-19-58/KAPITTEL_3",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Merverdiavgiftsforskriften kapittel 6, §§ 6-21-1 og 6-22-1 (Lovdata)",
+        "url": "https://lovdata.no/dokument/SF/forskrift/2009-12-15-1540/KAPITTEL_6",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Bokføringsforskriften kapittel 5-1, §§ 5-1-2 og 5-1-5 (Lovdata)",
+        "url": "https://lovdata.no/dokument/SF/forskrift/2004-12-01-1558/KAPITTEL_5-1",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Skatteetaten: pliktig e-faktura",
+        "url": "https://www.skatteetaten.no/bedrift-og-organisasjon/starte-og-drive/rutiner-regnskap-og-kassasystem/pliktig-efaktura/",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Europakommisjonen: VIES, sjekk momsnummer",
+        "url": "https://ec.europa.eu/taxation_customs/vies/",
+        "checked": "2026-11-29"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Skal jeg ta norsk mva av en kunde i EU?",
+        "answer": "Ikke for fjernleverbare tjenester til en kunde som holder til utenfor Norge, og ikke for varer som går ut av landet. Begge deler er fritatt etter mva-loven §§ 6-21 og 6-22."
+      },
+      {
+        "question": "Hva er fjernleverbare tjenester?",
+        "answer": "Tjenester som kan leveres på avstand, som rådgivning, design, oversettelse og programvareutvikling. Arbeid som utføres på et sted i Norge, er normalt ikke fjernleverbart."
+      },
+      {
+        "question": "Hva skal stå på fakturaen?",
+        "answer": "Organisasjonsnummeret ditt med MVA, kundens navn og adresse i utlandet, ingen mva og en tekst om fritaket. Kundens momsnummer og «Reverse charge» hjelper kunden i EU."
+      },
+      {
+        "question": "Gjelder EUs omvendt avgiftsplikt for meg?",
+        "answer": "Ikke på samme måte, fordi Norge ikke er i EUs momssystem. Kunden i EU beregner likevel selv moms i sitt land når den kjøper en tjeneste fra deg."
+      },
+      {
+        "question": "Må fakturaen være EHF fra 2027?",
+        "answer": "Ikke til en kunde i utlandet som ikke er registrert i ELMA. Da kan du fortsatt sende PDF."
+      },
+      {
+        "question": "Hva hvis jeg kjøper en tjeneste fra utlandet?",
+        "answer": "Da beregner bedriften din selv norsk mva av kjøpet (mva-loven § 3-30), og trekker den som regel fra igjen som inngående avgift."
+      }
+    ],
+    "links": [
+      {
+        "title": "Lag faktura gratis",
+        "href": "/nb/lag-faktura"
+      },
+      {
+        "title": "Krav til faktura i Norge",
+        "href": "/nb/krav-til-faktura"
+      },
+      {
+        "title": "Faktura uten mva",
+        "href": "/nb/maler/faktura-uten-mva"
+      },
+      {
+        "title": "Handelsfaktura for eksport",
+        "href": "/nb/maler/handelsfaktura"
+      },
+      {
+        "title": "Proformafaktura",
+        "href": "/nb/proformafaktura"
+      },
+      {
+        "title": "Mva-kalkulator",
+        "href": "/nb/verktoy/mva-kalkulator"
+      }
+    ],
+    "labels": {
+      "eyebrow": "Fakturaregler",
+      "short": "Kort sagt",
+      "checklist": "Dette må stå på fakturaen",
+      "sample": "Eksempelfaktura",
+      "faq": "Vanlige spørsmål",
+      "sources": "Kilder",
+      "checked": "sjekket",
+      "links": "Se også",
+      "cta": "Lag faktura",
+      "hub": "Fakturaregler"
+    }
   }
 ]

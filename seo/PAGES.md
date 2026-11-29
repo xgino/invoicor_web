@@ -7,7 +7,7 @@
 > Is a key taken? `npm run pages -- --check "plumbing deposit invoice"` (`--lang de` for German).
 > The site test fails when this file or the CSV is behind the site.
 
-**639 live pages** · last change 2026-11-29 · 718 more planned in [PLAN.md](PLAN.md)
+**640 live pages** · last change 2026-11-29 · 718 more planned in [PLAN.md](PLAN.md)
 
 ## Counts
 
@@ -24,7 +24,7 @@
 | /es | 47 | tool 15, template (trade) 10, template (invoice type) 8, generator 5, country 2, trust 2, local topic 1, home 1, hub 1, support 1, android 1 |
 | /fr | 53 | tool 15, template (invoice type) 12, template (trade) 10, generator 8, country 2, trust 2, home 1, hub 1, support 1, android 1 |
 | /it | 24 | tool 14, generator 5, trust 2, home 1, support 1, android 1 |
-| /nb | 38 | tool 14, template (trade) 10, generator 4, template (invoice type) 3, trust 2, country 1, home 1, hub 1, support 1, android 1 |
+| /nb | 39 | tool 14, template (trade) 10, generator 4, template (invoice type) 3, country 2, trust 2, home 1, hub 1, support 1, android 1 |
 | /nl | 48 | tool 14, template (trade) 10, template (invoice type) 10, generator 6, country 2, trust 2, home 1, hub 1, support 1, android 1 |
 | /pl | 25 | tool 14, generator 6, trust 2, home 1, support 1, android 1 |
 | /pt | 19 | tool 13, trust 2, generator 1, home 1, support 1, android 1 |
@@ -67,7 +67,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | industry | 47 | · | 10 | · | · | · | · | · | · | · | · |
 | compare | 36 | · | · | · | · | · | · | · | · | · | · |
 | tool | 17 | 14 | 14 | 15 | 15 | 14 | 13 | 14 | 14 | 14 | 14 |
-| country | 23 | 2 | 2 | 2 | 2 | · | · | · | 2 | 2 | 1 |
+| country | 23 | 2 | 2 | 2 | 2 | · | · | · | 2 | 2 | 2 |
 | local topic | · | · | 2 | · | 1 | · | · | · | · | 1 | · |
 | generator | 9 | 6 | 7 | 8 | 5 | 5 | 1 | 6 | 5 | 5 | 4 |
 | guide | 10 | · | · | · | · | · | · | · | · | · | · |
@@ -83,7 +83,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 
 | Date | Pages | What |
 |---|---|---|
-| 2026-11-29 | 189 | country 16, tool 13, translations 160 (10 languages: tool 101, generator 42, country 13, local topic 4) |
+| 2026-11-29 | 190 | country 16, tool 13, translations 161 (10 languages: tool 101, generator 42, country 14, local topic 4) |
 | 2026-11-28 | 195 | compare 16, template 15, guide 10, generator 8, country 7, industry 4, hub 2, translations 133 (10 languages: template (invoice type) 53, template (trade) 50, trust 20, industry 10) |
 | 2026-11-27 | 48 | template (invoice type) 16, trust 2, translations 30 (7 languages: template (invoice type) 12, template 10, hub 8) |
 | 2026-11-26 | 53 | template 30, industry 23 |
@@ -631,12 +631,13 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /it/strumenti/generatore-numero-fattura | numerazione fatture | tool | yes | 2026-11-29 |
 | /it/strumenti/sconto-pagamento-anticipato | sconto pagamento anticipato | tool | yes | 2026-11-29 |
 
-### /nb (38)
+### /nb (39)
 
 | URL | Key | Type | Languages | Made |
 |---|---|---|---|---|
 | /nb | faktura-app for iphone | home | yes | 2026-11-18 |
 | /nb/android | invoicor for android: kommer snart | android | yes | 2026-11-18 |
+| /nb/faktura-uten-mva-til-utlandet | faktura til utlandet uten mva | country | local | 2026-11-29 |
 | /nb/hjelp | hjelp og vanlige spørsmål | support | yes | 2026-11-18 |
 | /nb/kontakt | kontakt invoicor | trust | yes | 2026-11-28 |
 | /nb/krav-til-faktura | krav til faktura | country | local | 2026-11-29 |
