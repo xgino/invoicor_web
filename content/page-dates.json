@@ -860,12 +860,52 @@
     "hash": "66cb4d9171d21a4f"
   },
   "/fr/outils": {
-    "updated": "2026-11-18",
-    "hash": "4be7e798d39dc2b8"
+    "updated": "2026-11-29",
+    "hash": "0a4c9665bcf9c88f"
+  },
+  "/fr/outils/calcul-acompte": {
+    "updated": "2026-11-29",
+    "hash": "855a22d8b0922421"
+  },
+  "/fr/outils/calcul-date-echeance": {
+    "updated": "2026-11-29",
+    "hash": "29bb2e93da6a9c8a"
+  },
+  "/fr/outils/calcul-escompte": {
+    "updated": "2026-11-29",
+    "hash": "9d733bfb0fb432ae"
+  },
+  "/fr/outils/calcul-frais-paypal": {
+    "updated": "2026-11-29",
+    "hash": "741c3e9846e6b9d7"
+  },
+  "/fr/outils/calcul-frais-square": {
+    "updated": "2026-11-29",
+    "hash": "d7f91a9bac92a944"
+  },
+  "/fr/outils/calcul-frais-stripe": {
+    "updated": "2026-11-29",
+    "hash": "8b93104928d876f5"
   },
   "/fr/outils/calcul-heures": {
     "updated": "2026-11-18",
     "hash": "809322465b38240d"
+  },
+  "/fr/outils/calcul-prorata-temporis": {
+    "updated": "2026-11-29",
+    "hash": "80e648ba2344bd75"
+  },
+  "/fr/outils/calcul-remise": {
+    "updated": "2026-11-29",
+    "hash": "b4dfec325b9136d5"
+  },
+  "/fr/outils/calcul-taux-de-marge": {
+    "updated": "2026-11-29",
+    "hash": "540c378997beb2d7"
+  },
+  "/fr/outils/calcul-taux-de-marque": {
+    "updated": "2026-11-29",
+    "hash": "4bb24e87cec1dd26"
   },
   "/fr/outils/calcul-taux-horaire": {
     "updated": "2026-11-18",
@@ -874,6 +914,10 @@
   "/fr/outils/calcul-tva": {
     "updated": "2026-11-18",
     "hash": "72960c99c88ca5f3"
+  },
+  "/fr/outils/generateur-numero-facture": {
+    "updated": "2026-11-29",
+    "hash": "014674f1c3d647b2"
   },
   "/free-credit-note-generator": {
     "updated": "2026-11-28",

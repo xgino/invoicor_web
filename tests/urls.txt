@@ -294,6 +294,17 @@
 /de/tools/paypal-gebuehrenrechner
 /de/tools/stripe-gebuehrenrechner
 /fr/outils/calcul-taux-horaire
+/fr/outils/calcul-date-echeance
+/fr/outils/generateur-numero-facture
+/fr/outils/calcul-prorata-temporis
+/fr/outils/calcul-remise
+/fr/outils/calcul-taux-de-marge
+/fr/outils/calcul-taux-de-marque
+/fr/outils/calcul-acompte
+/fr/outils/calcul-escompte
+/fr/outils/calcul-frais-paypal
+/fr/outils/calcul-frais-stripe
+/fr/outils/calcul-frais-square
 /es/herramientas/calcular-precio-hora
 /it/strumenti/calcolo-tariffa-oraria
 /pt/ferramentas/calcular-preco-hora

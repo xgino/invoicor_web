@@ -7,7 +7,7 @@
 > Is a key taken? `npm run pages -- --check "plumbing deposit invoice"` (`--lang de` for German).
 > The site test fails when this file or the CSV is behind the site.
 
-**542 live pages** · last change 2026-11-29 · 718 more planned in [PLAN.md](PLAN.md)
+**553 live pages** · last change 2026-11-29 · 718 more planned in [PLAN.md](PLAN.md)
 
 ## Counts
 
@@ -22,7 +22,7 @@
 | /da | 37 | template (trade) 10, template (invoice type) 10, generator 5, tool 4, trust 2, country 1, local topic 1, home 1, hub 1, support 1, android 1 |
 | /de | 63 | tool 14, template (invoice type) 12, template 10, industry 10, generator 7, local topic 2, hub 2, trust 2, country 1, home 1, support 1, android 1 |
 | /es | 35 | template (trade) 10, template (invoice type) 8, generator 5, tool 4, trust 2, country 1, local topic 1, home 1, hub 1, support 1, android 1 |
-| /fr | 41 | template (invoice type) 12, template (trade) 10, generator 8, tool 4, trust 2, country 1, home 1, hub 1, support 1, android 1 |
+| /fr | 52 | tool 15, template (invoice type) 12, template (trade) 10, generator 8, trust 2, country 1, home 1, hub 1, support 1, android 1 |
 | /it | 14 | generator 5, tool 4, trust 2, home 1, support 1, android 1 |
 | /nb | 28 | template (trade) 10, tool 4, generator 4, template (invoice type) 3, trust 2, country 1, home 1, hub 1, support 1, android 1 |
 | /nl | 37 | template (trade) 10, template (invoice type) 10, generator 6, tool 4, trust 2, country 1, home 1, hub 1, support 1, android 1 |
@@ -43,7 +43,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | template (invoice type) | yes, en-only | 16 | 0–12 | 75 |
 | industry | yes, en-only | 47 | 0–10 | 450 |
 | compare | en-only | 36 | 0 |  |
-| tool | yes, en-only | 17 | 4–14 | 100 |
+| tool | yes, en-only | 17 | 4–15 | 89 |
 | country | en-only, yes | 23 | 0–1 | 3 |
 | generator | yes | 9 | 1–8 | 38 |
 | guide | yes, en-only | 10 | 0 | 90 |
@@ -55,7 +55,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | android | yes | 1 | 1 |  |
 | trust | yes | 2 | 2 |  |
 
-**1448 language versions still to write** for live pages.
+**1437 language versions still to write** for live pages.
 
 ### invoicor.com: page type × language
 
@@ -66,7 +66,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | template (invoice type) | 16 | 10 | 12 | 12 | 8 | · | · | · | 10 | 10 | 3 |
 | industry | 47 | · | 10 | · | · | · | · | · | · | · | · |
 | compare | 36 | · | · | · | · | · | · | · | · | · | · |
-| tool | 17 | 4 | 14 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
+| tool | 17 | 4 | 14 | 15 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
 | country | 23 | 1 | 1 | 1 | 1 | · | · | · | 1 | 1 | 1 |
 | local topic | · | · | 2 | · | 1 | · | · | · | · | 1 | · |
 | generator | 9 | 6 | 7 | 8 | 5 | 5 | 1 | 6 | 5 | 5 | 4 |
@@ -83,7 +83,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 
 | Date | Pages | What |
 |---|---|---|
-| 2026-11-29 | 92 | country 16, tool 13, translations 63 (9 languages: generator 42, tool 10, country 7, local topic 4) |
+| 2026-11-29 | 103 | country 16, tool 13, translations 74 (9 languages: generator 42, tool 21, country 7, local topic 4) |
 | 2026-11-28 | 195 | compare 16, template 15, guide 10, generator 8, country 7, industry 4, hub 2, translations 133 (10 languages: template (invoice type) 53, template (trade) 50, trust 20, industry 10) |
 | 2026-11-27 | 48 | template (invoice type) 16, trust 2, translations 30 (7 languages: template (invoice type) 12, template 10, hub 8) |
 | 2026-11-26 | 53 | template 30, industry 23 |
@@ -100,6 +100,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 | 68% | /free-invoice-generator | free invoice generator | /free-estimate-generator | free estimate generator |
 | 62% | /templates/cleaning-services | cleaning invoice template | /templates/window-cleaning | window cleaning invoice template |
 | 62% | /templates/cleaning-services | cleaning invoice template | /templates/carpet-cleaning | carpet cleaning invoice template |
+| 60% | /fr/outils/calcul-taux-de-marge | calcul taux de marge | /fr/outils/calcul-taux-de-marque | calcul taux de marque |
 
 ## All pages
 
@@ -519,7 +520,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /es/requisitos-factura | requisitos de una factura | country | local | 2026-11-29 |
 | /es/sobre-nosotros | quiénes somos invoicor | trust | yes | 2026-11-28 |
 
-### /fr (41)
+### /fr (52)
 
 | URL | Key | Type | Languages | Made |
 |---|---|---|---|---|
@@ -561,9 +562,20 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /fr/modeles/facture-vente | facture de vente | template (invoice type) | yes | 2026-11-28 |
 | /fr/modeles/refacturation-frais | refacturation de frais | template (invoice type) | yes | 2026-11-28 |
 | /fr/outils | outils gratuits : facture, calcul tva, heures | tool | yes | 2026-11-18 |
+| /fr/outils/calcul-acompte | calcul acompte | tool | yes | 2026-11-29 |
+| /fr/outils/calcul-date-echeance | calcul date d'échéance facture | tool | yes | 2026-11-29 |
+| /fr/outils/calcul-escompte | calcul escompte | tool | yes | 2026-11-29 |
+| /fr/outils/calcul-frais-paypal | calcul frais paypal | tool | yes | 2026-11-29 |
+| /fr/outils/calcul-frais-square | frais square | tool | yes | 2026-11-29 |
+| /fr/outils/calcul-frais-stripe | calcul frais stripe | tool | yes | 2026-11-29 |
 | /fr/outils/calcul-heures | calcul heures | tool | yes | 2026-11-18 |
+| /fr/outils/calcul-prorata-temporis | calcul prorata temporis | tool | yes | 2026-11-29 |
+| /fr/outils/calcul-remise | calcul remise | tool | yes | 2026-11-29 |
+| /fr/outils/calcul-taux-de-marge | calcul taux de marge | tool | yes | 2026-11-29 |
+| /fr/outils/calcul-taux-de-marque | calcul taux de marque | tool | yes | 2026-11-29 |
 | /fr/outils/calcul-taux-horaire | calcul taux horaire | tool | yes | 2026-11-18 |
 | /fr/outils/calcul-tva | calcul tva | tool | yes | 2026-11-18 |
+| /fr/outils/generateur-numero-facture | numérotation facture | tool | yes | 2026-11-29 |
 
 ### /it (14)
 

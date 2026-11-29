@@ -3997,7 +3997,7 @@
 
 ## TL5–TL15 in French
 
-[ ] Free tools I · 0/9 live in fr
+[ ] Free tools I · 6/9 live in fr
 
 - **For every tool page:** The local rates and presets (number format, currency, VAT), local units (metric), the local slug in the route table.
 
@@ -4017,7 +4017,7 @@
 
 ### TL7-fr · /tools/due-date-calculator → French
 
-- [ ] **Live in fr**
+- [x] **Live in fr**: /fr/outils/calcul-date-echeance
 - **English page:** [invoice due date calculator](https://invoicor.com/tools/due-date-calculator) (live: use it as the source)
 - **Search words:** "calculateur [invoice due date, in French]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. Invoice date + terms (due on receipt, Net 7/15/30/60, end of month, end of month + 30) = the due date, with the weekday; explain each term in one line.
@@ -4025,7 +4025,7 @@
 
 ### TL8-fr · /tools/invoice-number-generator → French
 
-- [ ] **Live in fr**
+- [x] **Live in fr**: /fr/outils/generateur-numero-facture
 - **English page:** [invoice number generator](https://invoicor.com/tools/invoice-number-generator) (live: use it as the source)
 - **Search words:** "calculateur [invoice number, in French]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. Build an invoice number format (prefix, year, client code, sequence) and show the next 5 numbers; the rules in one paragraph (unique, sequential; in the EU no gaps). Copy to the generator.
@@ -4033,28 +4033,28 @@
 
 ### TL9-fr · /tools/discount-calculator → French
 
-- [ ] **Live in fr**
+- [x] **Live in fr**: /fr/outils/calcul-remise
 - **English page:** [discount calculator](https://invoicor.com/tools/discount-calculator) (live: use it as the source)
 - **Search words:** "calculateur [discount, in French]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. A discount as a percentage or an amount, before or after tax, with the new total; explain early-payment discounts (e.g. 2/10 net 30).
 
 ### TL10-fr · /tools/markup-calculator → French
 
-- [ ] **Live in fr**
+- [x] **Live in fr**: /fr/outils/calcul-taux-de-marge
 - **English page:** [markup calculator](https://invoicor.com/tools/markup-calculator) (live: use it as the source)
 - **Search words:** "calculateur [markup, in French]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. Cost + markup % = price, and the margin that gives; the difference between markup and margin in plain words (link the margin calculator). Useful for parts and materials on trade invoices.
 
 ### TL11-fr · /tools/profit-margin-calculator → French
 
-- [ ] **Live in fr**
+- [x] **Live in fr**: /fr/outils/calcul-taux-de-marque
 - **English page:** [profit margin calculator](https://invoicor.com/tools/profit-margin-calculator) (live: use it as the source)
 - **Search words:** "calculateur [profit margin, in French]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. Price and cost = margin % and profit; or cost and target margin = price. Link the markup calculator both ways.
 
 ### TL12-fr · /tools/deposit-calculator → French
 
-- [ ] **Live in fr**
+- [x] **Live in fr**: /fr/outils/calcul-acompte
 - **English page:** [deposit calculator](https://invoicor.com/tools/deposit-calculator) (live: use it as the source)
 - **Search words:** "calculateur [deposit, in French]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The deposit (% or amount) of a job total, the balance due, and both as invoice lines: the deposit invoice and the final invoice with the deposit subtracted, each one click into the generator. Link the deposit templates.
@@ -4257,13 +4257,13 @@
 
 ## TL63–TL75 in French
 
-[ ] Payment fees, terms and payment details · 0/8 live in fr
+[ ] Payment fees, terms and payment details · 5/8 live in fr
 
 - **For every tool page:** The local rates and presets (number format, currency, VAT), local units (metric), the local slug in the route table.
 
 ### TL63-fr · /tools/paypal-fee-calculator → French
 
-- [ ] **Live in fr**
+- [x] **Live in fr**: /fr/outils/calcul-frais-paypal
 - **English page:** [paypal fee calculator](https://invoicor.com/tools/paypal-fee-calculator) (live: use it as the source)
 - **Search words:** "calculateur [paypal fee, in French]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. PayPal's fees by country and payment type (invoices, goods and services, international, currency conversion), and the reverse: how much to invoice to receive X. Fees from PayPal's own fee page with the date.
@@ -4271,7 +4271,7 @@
 
 ### TL64-fr · /tools/stripe-fee-calculator → French
 
-- [ ] **Live in fr**
+- [x] **Live in fr**: /fr/outils/calcul-frais-stripe
 - **English page:** [stripe fee calculator](https://invoicor.com/tools/stripe-fee-calculator) (live: use it as the source)
 - **Search words:** "calculateur [stripe fee, in French]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Stripe's card fees by country, international and currency surcharges, invoicing fees, the gross-up. From Stripe's pricing page, dated.
@@ -4279,7 +4279,7 @@
 
 ### TL65-fr · /tools/square-fee-calculator → French
 
-- [ ] **Live in fr**
+- [x] **Live in fr**: /fr/outils/calcul-frais-square
 - **English page:** [square fee calculator](https://invoicor.com/tools/square-fee-calculator) (live: use it as the source)
 - **Search words:** "calculateur [square fee, in French]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Square's fees for invoices, card-present and online, by country, the gross-up. From Square's pricing page, dated.
@@ -4295,7 +4295,7 @@
 
 ### TL67-fr · /tools/early-payment-discount-calculator → French
 
-- [ ] **Live in fr**
+- [x] **Live in fr**: /fr/outils/calcul-escompte
 - **English page:** [early payment discount calculator](https://invoicor.com/tools/early-payment-discount-calculator) (live: use it as the source)
 - **Search words:** "calculateur [early payment discount, in French]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Terms like 2/10 net 30: the discounted amount, the last discount date, and the effective annual cost of not taking it.
@@ -4303,7 +4303,7 @@
 
 ### TL69-fr · /tools/prorated-invoice-calculator → French
 
-- [ ] **Live in fr**
+- [x] **Live in fr**: /fr/outils/calcul-prorata-temporis
 - **English page:** [prorated invoice calculator](https://invoicor.com/tools/prorated-invoice-calculator) (live: use it as the source)
 - **Search words:** "calculateur [prorated invoice, in French]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. A monthly or yearly price for part of a period: by days in the month or a 30-day month, start and end dates, the amount to invoice.

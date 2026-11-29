@@ -1057,4 +1057,49 @@ export const FEE_LOCAL: Partial<Record<Locale, Partial<Record<FeeProvider, FeeLo
       },
     },
   },
+  fr: {
+    paypal: {
+      markets: ["FR"],
+      labels: {
+        other_commercial: "Paiement commercial (biens et services)",
+        guest_card: "Paiement par carte d'un payeur sans compte PayPal",
+        domestic: "France ou EEE",
+        UK: "Royaume-Uni",
+        all_other_markets: "Autres pays",
+      },
+      notes: {
+        FR: "Tarifs standard d'un compte PayPal français. Les frais fixes indiqués valent pour les paiements reçus en euros ; ils diffèrent dans les autres devises, et la conversion ajoute une marge d'environ 3 à 4 %. La page française de PayPal ne donne pas de tarif propre aux factures : le tarif commercial s'applique.",
+      },
+    },
+    stripe: {
+      markets: ["EEA"],
+      names: { EEA: "France et EEE" },
+      labels: {
+        domestic: "Cartes standard de l'EEE",
+        domestic_premium: "Cartes premium de l'EEE",
+        uk_cards: "Cartes britanniques",
+        international: "Cartes internationales",
+        conversion: "Conversion de devise (+2 %)",
+        invoicing: "Stripe Invoicing Starter (+0,4 %)",
+        invoicing_plus: "Stripe Invoicing Plus (+0,5 %)",
+      },
+      notes: {
+        EEA: "Tarifs standard sans contrat ; Stripe propose des tarifs personnalisés pour les gros volumes. Les frais Stripe Invoicing s'ajoutent aux frais de carte. Les mêmes taux figurent sur les pages tarifaires de Stripe pour la France, l'Irlande, l'Allemagne et les Pays-Bas.",
+      },
+    },
+    square: {
+      markets: ["FR"],
+      labels: {
+        invoice: "Facture payée par carte",
+        present: "Carte présente (en personne)",
+        online: "Paiement en ligne ou lien de paiement",
+        manual: "Saisie manuelle",
+        card_on_file: "Carte enregistrée",
+        international: "Carte émise hors de France (+1,5 %)",
+      },
+      notes: {
+        FR: "Taux de la page tarifaire française de Square ; en personne et en ligne sont des taux « à partir de ». Factures Square Plus est en option à 20 € HT par mois.",
+      },
+    },
+  },
 };

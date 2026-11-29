@@ -1,1 +1,694 @@
-[]
+[
+  {
+    "key": "due_date",
+    "slug": "calcul-date-echeance",
+    "name": "Calcul de date d'échéance",
+    "short": "Date de facture et délai de paiement : vous voyez la date d'échéance exacte, avec le jour de la semaine.",
+    "group": "Invoice basics",
+    "icon": "CalendarDays",
+    "title": "Calcul de date d'échéance de facture | Invoicor",
+    "meta_description": "Calculez la date d'échéance d'une facture : 30 jours, fin de mois, 45 jours fin de mois. Avec les délais légaux entre professionnels. Gratuit.",
+    "h1": "Calcul de date d'échéance de facture",
+    "subtitle": "Choisissez la date de facture et le délai de paiement : vous voyez aussitôt le jour où la facture doit être réglée, et si c'est un week-end.",
+    "sections": [
+      {
+        "title": "Comment le calcul fonctionne",
+        "paragraphs": [
+          "La date d'échéance, c'est la date de facture plus le délai convenu. Une facture du 10 mars à 30 jours est payable le 9 avril. « Fin de mois » veut dire le dernier jour du mois de la facture. « Fin de mois + 30 jours » part de ce dernier jour et ajoute 30 jours : une facture du 10 mars est alors payable le 30 avril.",
+          "Le calcul compte des jours calendaires, comme les conditions de paiement en France. Si le résultat tombe un samedi ou un dimanche, l'outil vous le signale, pour que vous choisissiez une date plus claire avant d'envoyer la facture."
+        ]
+      },
+      {
+        "title": "Les délais légaux entre professionnels",
+        "paragraphs": [
+          "Sans accord particulier, le délai de paiement est de 30 jours à partir de la réception de la marchandise ou de la fin de la prestation. Les parties peuvent convenir d'un délai plus long, dans la limite de 60 jours à compter de la date d'émission de la facture, ou de 45 jours fin de mois. Certains secteurs ont leurs propres règles, comme le transport ou les denrées périssables.",
+          "Pour « 45 jours fin de mois », deux méthodes de calcul sont admises, et l'écart peut dépasser deux semaines. Pour une facture du 1er août 2026 : fin du mois d'émission puis 45 jours, cela donne le 15 octobre ; 45 jours puis fin du mois, cela donne le 30 septembre. Écrivez dans vos CGV ou votre contrat quelle méthode vous appliquez."
+        ]
+      },
+      {
+        "title": "Ce que la facture doit dire",
+        "paragraphs": [
+          "Entre professionnels, la facture indique la date à laquelle le règlement doit intervenir, le taux des pénalités de retard et l'indemnité forfaitaire pour frais de recouvrement de 40 €. Le taux des pénalités ne peut pas être inférieur à trois fois le taux de l'intérêt légal ; sans précision, c'est le taux de la BCE majoré de 10 points.",
+          "Inscrivez donc la date elle-même, par exemple « À régler au plus tard le 9 avril 2026 », plutôt qu'un simple « 30 jours ». Une date ne laisse aucun doute sur le point de départ du délai, et la relance qui suit, si elle est nécessaire, est beaucoup plus simple à rédiger."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "À partir de quand compte le délai de paiement ?",
+        "answer": "Le plafond légal de 60 jours compte à partir de la date d'émission de la facture. Le délai par défaut de 30 jours, lui, part de la réception de la marchandise ou de la fin de la prestation. Le plus simple : écrire la date d'échéance sur la facture."
+      },
+      {
+        "question": "Quel est le délai de paiement maximum entre entreprises ?",
+        "answer": "60 jours à compter de la date d'émission de la facture, ou 45 jours fin de mois si c'est prévu au contrat et que ce n'est pas abusif. Des secteurs comme le transport ont des délais plus courts."
+      },
+      {
+        "question": "Comment calculer 45 jours fin de mois ?",
+        "answer": "Deux méthodes existent : aller à la fin du mois de la facture puis ajouter 45 jours, ou ajouter 45 jours puis aller à la fin du mois. Les deux sont admises ; précisez laquelle vous appliquez dans vos conditions générales de vente."
+      },
+      {
+        "question": "Que se passe-t-il si le client paie en retard ?",
+        "answer": "Entre professionnels, les pénalités de retard courent dès le lendemain de l'échéance, sans rappel préalable, et l'indemnité forfaitaire de 40 € est due pour chaque facture payée en retard."
+      },
+      {
+        "question": "Ces délais valent-ils aussi pour les particuliers ?",
+        "answer": "Non, les plafonds de 60 jours et de 45 jours fin de mois visent les relations entre professionnels. Avec un particulier, c'est le contrat ou le devis qui fixe la date de paiement ; écrivez-la clairement sur la facture."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Service-public : délais de paiement entre professionnels et pénalités de retard",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F33343",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Service-public : mentions obligatoires sur une facture",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31808",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "invoice_number",
+    "slug": "generateur-numero-facture",
+    "name": "Générateur de numéro de facture",
+    "short": "Choisissez un format (préfixe, année, chiffres) : vous obtenez vos prochains numéros de facture.",
+    "group": "Invoice basics",
+    "icon": "Hash",
+    "title": "Générateur de numéro de facture : format | Invoicor",
+    "meta_description": "Créez un format de numérotation de facture : préfixe, année, code client et chiffres. Avec les règles françaises de numérotation continue. Gratuit.",
+    "h1": "Générateur de numéro de facture",
+    "subtitle": "Choisissez un préfixe, l'année et le nombre de chiffres : l'outil affiche vos cinq prochains numéros de facture, prêts à copier.",
+    "sections": [
+      {
+        "title": "Ce que la loi exige",
+        "paragraphs": [
+          "Chaque facture porte un numéro unique, basé sur une séquence chronologique et continue. Concrètement : pas de trou dans la suite, pas de doublon, et une facture émise après une autre porte un numéro plus élevé. Si vous avez fait une erreur, vous ne supprimez pas la facture et vous ne réutilisez pas son numéro : vous émettez un avoir, qui a lui-même son numéro.",
+          "Le premier numéro est libre. Vous pouvez commencer à 1, à 100 ou à 2026-0001 ; ce qui compte, c'est que la suite soit continue ensuite."
+        ]
+      },
+      {
+        "title": "Les formats courants",
+        "paragraphs": [
+          "Le format le plus répandu associe un préfixe, l'année et un compteur : FA-2026-0001, FA-2026-0002, et ainsi de suite. L'année dans le numéro permet de repartir à 0001 au 1er janvier sans risque de doublon. Sans l'année, le compteur continue simplement d'une année sur l'autre.",
+          "Vous pouvez tenir des séries distinctes, par exemple une par activité ou par établissement, quand vos conditions d'exercice le justifient. Chaque série doit alors rester continue, et un préfixe différent évite de les confondre. Prévoyez assez de chiffres : avec 001, vous serez à l'étroit dès la millième facture."
+        ]
+      },
+      {
+        "title": "Facture électronique et numérotation",
+        "paragraphs": [
+          "La facturation électronique se déploie en France à partir du 1er septembre 2026, avec des plateformes agréées pour envoyer et recevoir les factures. Le canal change, pas la règle : la numérotation reste unique, chronologique et continue. Un format clair et stable dès aujourd'hui vous évitera de le changer en cours de route."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Le numéro de facture est-il obligatoire ?",
+        "answer": "Oui, c'est une mention obligatoire : un numéro unique, basé sur une séquence chronologique et continue, sur chaque facture."
+      },
+      {
+        "question": "Puis-je recommencer la numérotation chaque année ?",
+        "answer": "Oui, à condition que l'année fasse partie du numéro, par exemple 2026-0001 puis 2027-0001. Ainsi, aucun numéro n'est utilisé deux fois."
+      },
+      {
+        "question": "Que faire si je me suis trompé sur une facture ?",
+        "answer": "Ne la supprimez pas et ne réutilisez pas son numéro. Émettez un avoir qui annule tout ou partie de la facture, puis une nouvelle facture avec le numéro suivant."
+      },
+      {
+        "question": "Puis-je avoir plusieurs séries de numéros ?",
+        "answer": "Oui, quand vos conditions d'exercice le justifient, par exemple plusieurs établissements ou activités. Chaque série reste continue, et un préfixe propre à chacune évite les confusions."
+      },
+      {
+        "question": "Les devis et les avoirs suivent-ils la même suite ?",
+        "answer": "Les avoirs doivent être numérotés eux aussi ; beaucoup d'entreprises leur donnent une série à part, par exemple AV-2026-0001. Les devis ne sont pas des factures et peuvent avoir leur propre numérotation."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Service-public : mentions obligatoires sur une facture",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31808",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "impots.gouv.fr : facturation électronique et plateformes agréées",
+        "url": "https://www.impots.gouv.fr/facturation-electronique-et-plateformes-agreees",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "prorated",
+    "slug": "calcul-prorata-temporis",
+    "name": "Calcul au prorata temporis",
+    "short": "Prix mensuel ou annuel et période : vous obtenez le montant exact à facturer au prorata.",
+    "group": "Invoice basics",
+    "icon": "CalendarRange",
+    "title": "Calcul au prorata temporis pour une facture | Invoicor",
+    "meta_description": "Calculez un montant au prorata temporis : prix mensuel ou annuel, premier et dernier jour, jours réels ou mois de 30 jours. Ligne de facture prête.",
+    "h1": "Calcul au prorata temporis",
+    "subtitle": "Entrez le prix mensuel ou annuel et la période réelle : l'outil calcule le montant à facturer, mois par mois.",
+    "sections": [
+      {
+        "title": "Le principe",
+        "paragraphs": [
+          "Le prorata temporis ramène un prix à la durée réellement utilisée. On divise le prix de la période par son nombre de jours, puis on multiplie par les jours facturés. Un abonnement à 60 € par mois, commencé le 17 d'un mois de 30 jours, couvre 14 jours : 60 × 14 ÷ 30 = 28 €.",
+          "Le premier et le dernier jour sont inclus. Une période du 17 au 30 compte donc 14 jours, pas 13."
+        ]
+      },
+      {
+        "title": "Trois méthodes",
+        "paragraphs": [
+          "Jours réels : chaque mois est divisé par son propre nombre de jours, 28, 30 ou 31. C'est la méthode la plus exacte, et celle que les clients vérifient le plus facilement. Mois de 30 jours : chaque mois compte pour 30 jours, ce qui donne le même tarif journalier toute l'année. Taux journalier : le prix annuel est divisé par 365, puis multiplié par le nombre de jours.",
+          "Les trois méthodes donnent des écarts de quelques centimes à quelques euros. Aucune n'est imposée par la loi : choisissez-en une, écrivez-la dans votre contrat ou vos conditions, et tenez-vous-y."
+        ]
+      },
+      {
+        "title": "Sur la facture",
+        "paragraphs": [
+          "Indiquez la période exacte, par exemple « Abonnement du 17 au 30 juin (prorata temporis) », pour que le client comprenne le montant sans vous écrire. La date ou la période de la prestation fait d'ailleurs partie des mentions de la facture. Le montant au prorata est un montant HT : la TVA s'applique dessus au taux habituel."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Comment calculer un prorata temporis ?",
+        "answer": "Prix de la période × jours facturés ÷ jours de la période. Pour 60 € par mois sur 14 jours d'un mois de 30 jours : 60 × 14 ÷ 30 = 28 €."
+      },
+      {
+        "question": "Faut-il compter le premier et le dernier jour ?",
+        "answer": "Oui, en général les deux sont inclus. Du 17 au 30 du mois, cela fait 14 jours."
+      },
+      {
+        "question": "Quelle méthode choisir ?",
+        "answer": "Les jours réels sont les plus exacts. Les mois de 30 jours sont plus simples si vous facturez beaucoup de périodes partielles. L'essentiel est d'utiliser toujours la même méthode et de l'annoncer."
+      },
+      {
+        "question": "La TVA change-t-elle avec le prorata ?",
+        "answer": "Non. Le prorata réduit le montant HT ; la TVA se calcule ensuite sur ce montant, au même taux que pour un mois complet."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Service-public : mentions obligatoires sur une facture",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31808",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "discount",
+    "slug": "calcul-remise",
+    "name": "Calcul de remise",
+    "short": "Prix HT, remise en % ou en euros et TVA : vous voyez le net HT, la TVA et le total TTC.",
+    "group": "Pricing and discounts",
+    "icon": "BadgePercent",
+    "title": "Calcul de remise sur facture : HT et TVA | Invoicor",
+    "meta_description": "Calculez une remise en pourcentage ou en euros, puis la TVA sur le prix net : net HT, TVA et TTC en un coup d'œil. Remise, rabais, ristourne. Gratuit.",
+    "h1": "Calcul de remise",
+    "subtitle": "Entrez le prix HT, la remise et le taux de TVA : vous voyez le prix net, la TVA et le total TTC, prêts à mettre sur une facture.",
+    "sections": [
+      {
+        "title": "Comment le calcul fonctionne",
+        "paragraphs": [
+          "La remise est déduite du prix HT, puis la TVA est calculée sur le prix net. Pour 1 000 € HT avec 10 % de remise et 20 % de TVA : net HT 900 €, TVA 180 €, total 1 080 € TTC. C'est la règle en France : la base de la TVA est le prix net de toutes les remises, rabais et ristournes accordés au client.",
+          "Des remises successives ne s'additionnent pas. 10 % puis 5 % font 14,5 % au total, pas 15 % : 1 000 € × 0,90 × 0,95 = 855 €. Calculez-les l'une après l'autre."
+        ]
+      },
+      {
+        "title": "Remise, rabais ou ristourne",
+        "paragraphs": [
+          "La remise est accordée au moment de la vente, souvent pour une quantité ou un client fidèle. Le rabais compense un défaut ou un retard de livraison. La ristourne est calculée après coup, sur le chiffre d'affaires réalisé avec un client sur une période, et passe généralement par un avoir.",
+          "Sur la facture, toute réduction de prix acquise à la date de la vente et directement liée à l'opération doit apparaître. Montrez le prix de départ, la remise et le prix net sur des lignes distinctes : le client voit ce qu'il gagne, et votre comptable aussi."
+        ]
+      },
+      {
+        "title": "Remise et marge",
+        "paragraphs": [
+          "Une remise se paie sur votre marge, pas sur votre chiffre d'affaires. Avec un taux de marque de 30 %, une remise de 10 % fait fondre un tiers de votre marge. Avant d'accorder une remise importante, vérifiez avec le calcul du taux de marque ce qu'il vous reste vraiment."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "La TVA se calcule-t-elle avant ou après la remise ?",
+        "answer": "Après. La TVA se calcule sur le prix net, une fois toutes les remises accordées au client déduites."
+      },
+      {
+        "question": "Comment calculer un prix après remise ?",
+        "answer": "Prix × (1 − remise ÷ 100). Pour 250 € avec 20 % de remise : 250 × 0,80 = 200 €."
+      },
+      {
+        "question": "Comment retrouver le pourcentage de remise ?",
+        "answer": "(Prix de départ − prix remisé) ÷ prix de départ × 100. De 120 € à 84 €, la remise est de 30 %."
+      },
+      {
+        "question": "Une remise doit-elle figurer sur la facture ?",
+        "answer": "Oui, toute réduction de prix acquise au moment de la vente et directement liée à l'opération est une mention de la facture. Indiquez-la sur une ligne à part."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Service-public : mentions obligatoires sur une facture",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31808",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "markup",
+    "slug": "calcul-taux-de-marge",
+    "name": "Calcul du taux de marge",
+    "short": "Coût et taux de marge, ou coût et prix : vous obtenez le prix de vente HT, la marge et le coefficient.",
+    "group": "Pricing and discounts",
+    "icon": "Tag",
+    "title": "Calcul du taux de marge et du prix de vente | Invoicor",
+    "meta_description": "Calculez le taux de marge sur le coût d'achat, le prix de vente HT et le coefficient multiplicateur. Taux de marge ou taux de marque : la différence.",
+    "h1": "Calcul du taux de marge",
+    "subtitle": "Partez de votre coût d'achat HT : ajoutez un taux de marge pour obtenir le prix de vente, ou entrez le prix pour voir votre taux de marge.",
+    "sections": [
+      {
+        "title": "La formule",
+        "paragraphs": [
+          "Le taux de marge se calcule sur le coût d'achat HT : marge ÷ coût d'achat × 100. Un article acheté 60 € HT et vendu 100 € HT laisse une marge de 40 €, soit un taux de marge de 66,67 %. Dans l'autre sens, prix de vente HT = coût d'achat HT × (1 + taux de marge ÷ 100).",
+          "Le coefficient multiplicateur dit la même chose autrement : prix de vente HT ÷ coût d'achat HT. Ici 100 ÷ 60 = 1,667. Un coefficient de 2 correspond à un taux de marge de 100 %. En commerce de détail, beaucoup calculent aussi un coefficient sur le prix TTC, qui inclut la TVA : ne confondez pas les deux."
+        ]
+      },
+      {
+        "title": "Taux de marge ou taux de marque",
+        "paragraphs": [
+          "Les deux reposent sur la même marge, mais pas sur la même base. Le taux de marge se rapporte au coût d'achat, le taux de marque au prix de vente HT. Dans l'exemple ci-dessus, le taux de marge est de 66,67 % et le taux de marque de 40 %. Le taux de marge est toujours le plus élevé des deux.",
+          "Pour passer de l'un à l'autre : taux de marque = taux de marge ÷ (1 + taux de marge), et taux de marge = taux de marque ÷ (1 − taux de marque), en écrivant les taux en décimales. Un taux de marge de 25 % donne un taux de marque de 20 %."
+        ]
+      },
+      {
+        "title": "Fixer vos prix",
+        "paragraphs": [
+          "Le taux de marge est pratique pour fixer un prix à partir d'un coût : fournitures, matériaux, sous-traitance. Il doit couvrir vos frais généraux, vos heures non facturées et votre résultat, pas seulement la marchandise. Si vous refacturez des fournitures sur une facture, mettez-les sur une ligne à part : le client voit ce qu'il paie, et vous gardez la trace de votre marge."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Comment calculer un taux de marge ?",
+        "answer": "(Prix de vente HT − coût d'achat HT) ÷ coût d'achat HT × 100. Pour un achat à 60 € et une vente à 100 € : 40 ÷ 60 = 66,67 %."
+      },
+      {
+        "question": "Quelle différence entre taux de marge et taux de marque ?",
+        "answer": "Le taux de marge se calcule sur le coût d'achat, le taux de marque sur le prix de vente HT. Pour la même vente, le taux de marge est toujours plus élevé."
+      },
+      {
+        "question": "Comment calculer le prix de vente avec un taux de marge ?",
+        "answer": "Coût d'achat HT × (1 + taux de marge). Avec un coût de 80 € et un taux de marge de 25 % : 80 × 1,25 = 100 € HT."
+      },
+      {
+        "question": "Qu'est-ce que le coefficient multiplicateur ?",
+        "answer": "Le rapport entre le prix de vente et le coût d'achat. Un coefficient de 1,5 correspond à un taux de marge de 50 %. Vérifiez s'il est calculé sur le prix HT ou TTC."
+      },
+      {
+        "question": "La TVA entre-t-elle dans le taux de marge ?",
+        "answer": "Non. Le taux de marge se calcule sur des montants HT. La TVA s'ajoute ensuite au prix de vente HT."
+      },
+      {
+        "question": "Quel taux de marge viser ?",
+        "answer": "Cela dépend du métier : un taux qui couvre la marchandise mais pas vos frais fixes ne suffit pas. Partez de vos coûts complets, puis vérifiez le taux de marque qui en résulte sur le prix de vente."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "key": "margin",
+    "slug": "calcul-taux-de-marque",
+    "name": "Calcul du taux de marque",
+    "short": "Prix et coût, ou coût et taux de marque visé : vous voyez la marge et le prix de vente HT à pratiquer.",
+    "group": "Pricing and discounts",
+    "icon": "PiggyBank",
+    "title": "Calcul du taux de marque sur le prix de vente | Invoicor",
+    "meta_description": "Calculez votre taux de marque sur le prix de vente HT, ou le prix à pratiquer pour un taux visé. Avec la différence entre taux de marque et taux de marge.",
+    "h1": "Calcul du taux de marque",
+    "subtitle": "Entrez le prix de vente et le coût pour voir votre taux de marque, ou partez du coût et d'un taux visé pour trouver le bon prix HT.",
+    "sections": [
+      {
+        "title": "La formule",
+        "paragraphs": [
+          "Le taux de marque se calcule sur le prix de vente HT : marge ÷ prix de vente HT × 100. Un article vendu 100 € HT qui coûte 60 € HT laisse 40 € de marge, soit un taux de marque de 40 %. C'est la part du prix qui reste chez vous une fois le coût d'achat payé.",
+          "Pour trouver le prix qui donne un taux de marque visé : prix de vente HT = coût d'achat HT ÷ (1 − taux de marque ÷ 100). Pour un coût de 60 € et un taux de marque de 40 % : 60 ÷ 0,60 = 100 € HT. Ajouter 40 % au coût ne suffit pas : cela ferait 84 €, soit un taux de marque de 28,6 % seulement."
+        ]
+      },
+      {
+        "title": "Taux de marque ou taux de marge",
+        "paragraphs": [
+          "Le taux de marque se rapporte au prix de vente, le taux de marge au coût d'achat. Pour la même vente, le taux de marque est toujours plus bas : 40 % contre 66,67 % dans l'exemple. Les deux sont justes, mais ils ne se comparent pas entre eux.",
+          "Un taux de marque ne peut jamais atteindre 100 %, puisque cela voudrait dire un coût nul. Si votre calcul donne plus, c'est que vous avez utilisé le coût comme base : c'est alors un taux de marge. Écrivez toujours lequel des deux vous utilisez quand vous en parlez avec un associé, un banquier ou votre expert-comptable."
+        ]
+      },
+      {
+        "title": "Pourquoi suivre le taux de marque",
+        "paragraphs": [
+          "Le taux de marque se lit directement dans le chiffre d'affaires : avec 40 %, chaque tranche de 100 € facturés laisse 40 € pour payer vos frais et votre résultat. C'est aussi lui qui montre l'effet d'une remise. Une remise de 10 % sur un prix avec 40 % de taux de marque coûte un quart de votre marge. Faites le calcul avant de négocier, pas après."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Comment calculer un taux de marque ?",
+        "answer": "(Prix de vente HT − coût d'achat HT) ÷ prix de vente HT × 100. Pour 100 € de prix et 60 € de coût : 40 %."
+      },
+      {
+        "question": "Comment trouver le prix de vente pour un taux de marque donné ?",
+        "answer": "Coût d'achat HT ÷ (1 − taux de marque). Pour 60 € de coût et 40 % de taux de marque : 60 ÷ 0,6 = 100 € HT."
+      },
+      {
+        "question": "Pourquoi mon taux de marque est-il plus bas que mon taux de marge ?",
+        "answer": "Parce que la même marge est divisée par un nombre plus grand : le prix de vente au lieu du coût. 40 € de marge font 40 % de 100 €, mais 66,67 % de 60 €."
+      },
+      {
+        "question": "Un taux de marque peut-il dépasser 100 % ?",
+        "answer": "Non. Il faudrait que le coût soit négatif. Un chiffre au-dessus de 100 % est un taux de marge, calculé sur le coût."
+      },
+      {
+        "question": "Le taux de marque se calcule-t-il sur le prix HT ou TTC ?",
+        "answer": "Sur le prix HT. La TVA n'est pas à vous : elle est reversée à l'État et n'entre pas dans votre marge."
+      },
+      {
+        "question": "Quel est le lien avec le coefficient multiplicateur ?",
+        "answer": "Coefficient = 1 ÷ (1 − taux de marque). Un taux de marque de 50 % correspond à un coefficient de 2 sur le prix HT."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "key": "deposit",
+    "slug": "calcul-acompte",
+    "name": "Calcul d'acompte",
+    "short": "Montant du devis et acompte en % ou en euros : vous voyez l'acompte et le solde, prêts à facturer.",
+    "group": "Pricing and discounts",
+    "icon": "HandCoins",
+    "title": "Calcul d'acompte sur devis et facture | Invoicor",
+    "meta_description": "Calculez un acompte en pourcentage ou en euros et le solde restant, puis faites la facture d'acompte et la facture de solde. Acompte ou arrhes. Gratuit.",
+    "h1": "Calcul d'acompte",
+    "subtitle": "Entrez le montant du devis et l'acompte : vous voyez l'acompte et le solde, et vous pouvez créer la facture d'acompte puis la facture de solde.",
+    "sections": [
+      {
+        "title": "Comment le calcul fonctionne",
+        "paragraphs": [
+          "L'acompte est une part du montant total, le solde est le reste. Pour un devis de 8 000 € et un acompte de 30 %, l'acompte est de 2 400 € et le solde de 5 600 €. La facture de solde reprend le total, déduit l'acompte déjà facturé et ne demande que la différence.",
+          "Les artisans demandent souvent 20 à 30 % à la signature du devis, parfois avec un deuxième acompte en cours de chantier. Aucun pourcentage n'est fixé par la loi ; il se négocie et s'écrit dans le devis, avec la base de calcul, HT ou TTC."
+        ]
+      },
+      {
+        "title": "Acompte ou arrhes",
+        "paragraphs": [
+          "Le mot compte. Un acompte engage les deux parties : le client doit payer le solde, vous devez exécuter le travail. Des arrhes permettent à chacun de se dédire : le client perd les arrhes, le professionnel qui renonce rembourse le double. Avec un client particulier, une somme versée d'avance est présumée être des arrhes, sauf mention contraire.",
+          "Écrivez donc « acompte » noir sur blanc dans le devis et sur la facture si c'est bien ce que vous voulez. Pour un contrat signé chez le client, par exemple à son domicile, vous ne pouvez rien encaisser pendant les sept jours qui suivent la signature, sauf exceptions, comme un dépannage urgent demandé par le client."
+        ]
+      },
+      {
+        "title": "La facture d'acompte",
+        "paragraphs": [
+          "Entre professionnels, un acompte donne lieu à une facture, avec la date à laquelle il est versé. Pour une prestation de services, la TVA est due à l'encaissement de l'acompte ; pour une vente de biens, l'acompte rend aussi la TVA exigible. La facture d'acompte porte donc la TVA sur le montant versé, et la facture de solde ne reprend que ce qui reste."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Quel pourcentage d'acompte demander ?",
+        "answer": "20 à 30 % est courant dans le bâtiment et l'artisanat. La loi ne fixe pas de taux : c'est le devis qui le prévoit."
+      },
+      {
+        "question": "Quelle différence entre acompte et arrhes ?",
+        "answer": "L'acompte engage les deux parties à aller au bout du contrat. Les arrhes permettent de se dédire : le client les perd, le professionnel rembourse le double. Avec un particulier, sans précision, la somme est présumée être des arrhes."
+      },
+      {
+        "question": "Faut-il faire une facture d'acompte ?",
+        "answer": "Oui entre professionnels : l'acompte donne lieu à une facture, avec la TVA correspondante. Avec un particulier, c'est aussi la façon la plus claire de garder une trace du paiement."
+      },
+      {
+        "question": "Comment faire la facture de solde ?",
+        "answer": "Reprenez le montant total, déduisez le ou les acomptes déjà facturés, en citant leurs numéros, et facturez la différence avec sa TVA."
+      },
+      {
+        "question": "Puis-je encaisser un acompte tout de suite après un démarchage à domicile ?",
+        "answer": "Non. Pour un contrat conclu hors établissement, aucun paiement ne peut être reçu avant la fin d'un délai de sept jours après la signature, sauf exceptions, comme un dépannage urgent demandé par le client."
+      }
+    ],
+    "sources": [
+      {
+        "title": "DGCCRF : acompte, arrhes, avoir",
+        "url": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques-et-les-faq/acompte-arrhes-avoir",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Service-public : mentions obligatoires sur une facture",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31808",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "early_discount",
+    "slug": "calcul-escompte",
+    "name": "Calcul d'escompte",
+    "short": "Montant HT, taux d'escompte et délais : vous voyez la remise, le montant à payer et ce que coûte un refus.",
+    "group": "Getting paid",
+    "icon": "Timer",
+    "title": "Calcul d'escompte pour paiement anticipé | Invoicor",
+    "meta_description": "Calculez un escompte pour paiement anticipé : montant, date limite et coût annuel pour le client. Avec la mention obligatoire sur la facture. Gratuit.",
+    "h1": "Calcul d'escompte pour paiement anticipé",
+    "subtitle": "Entrez le montant HT, le taux d'escompte et les deux délais : vous voyez le montant escompté, la date limite et ce que coûte au client de payer plus tard.",
+    "sections": [
+      {
+        "title": "Comment le calcul fonctionne",
+        "paragraphs": [
+          "L'escompte se calcule sur le montant HT : montant × taux. Une facture de 1 000 € HT avec 2 % d'escompte à 10 jours, sinon 30 jours net, laisse au client le choix entre 980 € HT dans les 10 jours et 1 000 € HT au 30e jour. L'outil affiche les deux dates à partir de la date de facture.",
+          "Il montre aussi ce que coûte un refus. Payer 20 jours plus tard pour garder 980 € revient à payer 20 € d'intérêts, soit environ 37 % par an. C'est un argument fort pour un client qui a de la trésorerie, et un coût réel pour vous : comparez-le à ce que vous coûte l'attente."
+        ]
+      },
+      {
+        "title": "La mention obligatoire",
+        "paragraphs": [
+          "Toute facture entre professionnels indique les conditions d'escompte en cas de paiement anticipé. Si vous n'en accordez pas, écrivez-le : « Escompte pour paiement anticipé : néant ». Une facture à qui il manque une mention obligatoire expose à une amende administrative.",
+          "Si vous en accordez un, écrivez le taux, le délai et la date limite, par exemple « Escompte de 2 % pour paiement avant le 20 mars 2026 ». Le client qui paie après cette date doit le montant total."
+        ]
+      },
+      {
+        "title": "Escompte et TVA",
+        "paragraphs": [
+          "L'escompte réduit la base de la TVA, comme toute réduction de prix accordée au client. Si le client en profite, la TVA due baisse d'autant. Soit vous émettez un avoir après le paiement, soit la facture indique dès le départ la TVA correspondant au paiement escompté. Votre expert-comptable vous dira quelle méthode retenir pour votre activité."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Comment calculer un escompte ?",
+        "answer": "Montant HT × taux d'escompte. Pour 1 000 € HT et 2 % : 20 € d'escompte, 980 € HT à payer, puis la TVA sur ce montant."
+      },
+      {
+        "question": "Faut-il mentionner l'escompte sur la facture ?",
+        "answer": "Oui, entre professionnels. S'il n'y en a pas, la facture porte « Escompte pour paiement anticipé : néant »."
+      },
+      {
+        "question": "Quelle différence entre escompte et remise ?",
+        "answer": "La remise est acquise au moment de la vente. L'escompte dépend d'une condition future : le client ne l'obtient que s'il paie avant la date prévue."
+      },
+      {
+        "question": "Le client peut-il prendre l'escompte s'il paie en retard ?",
+        "answer": "Non. Passé le délai d'escompte, le montant total est dû. Vous pouvez accepter un geste commercial, mais vous n'y êtes pas tenu."
+      },
+      {
+        "question": "Un escompte de 2 % est-il intéressant pour le client ?",
+        "answer": "Souvent oui : 2 % pour payer 20 jours plus tôt équivaut à environ 37 % d'intérêts par an. Pour vous, c'est le prix d'un encaissement plus rapide."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Service-public : mentions obligatoires sur une facture",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31808",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Service-public : délais de paiement entre professionnels et pénalités de retard",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F33343",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "paypal_fee",
+    "slug": "calcul-frais-paypal",
+    "name": "Calcul des frais PayPal",
+    "short": "Montant facturé ou montant voulu : vous voyez les frais PayPal et ce que vous recevez, au tarif français.",
+    "group": "Getting paid",
+    "icon": "Wallet",
+    "title": "Calcul des frais PayPal pour professionnels | Invoicor",
+    "meta_description": "Calculez les frais PayPal d'un compte pro français : 2,90 % + 0,35 €, suppléments hors EEE, et le montant à facturer pour recevoir la somme voulue.",
+    "h1": "Calcul des frais PayPal",
+    "subtitle": "Entrez le montant que vous facturez, ou celui que vous voulez recevoir : l'outil calcule les frais PayPal au tarif d'un compte français.",
+    "sections": [
+      {
+        "title": "Le tarif d'un compte français",
+        "paragraphs": [
+          "Pour un paiement commercial reçu sur un compte PayPal français, les frais standard sont de 2,90 % plus 0,35 € par transaction, pour un payeur en France ou dans l'EEE. Pour un client au Royaume-Uni, comptez 1,29 % de plus ; ailleurs, 1,99 % de plus. Un paiement par carte d'un payeur sans compte PayPal coûte 1,20 % plus 0,35 €.",
+          "Sur une facture de 500 €, les frais sont de 14,85 € : vous recevez 485,15 €. Les frais fixes indiqués valent pour des paiements en euros ; dans une autre devise, ils changent, et la conversion ajoute une marge d'environ 3 à 4 %."
+        ]
+      },
+      {
+        "title": "Recevoir un montant précis",
+        "paragraphs": [
+          "Pour recevoir exactement 500 €, il ne suffit pas d'ajouter 2,90 % : PayPal prend aussi un pourcentage sur ce que vous ajoutez. Le bon calcul est (500 + 0,35) ÷ (1 − 0,029) = 515,29 €. PayPal prend 15,29 € et il vous reste 500,00 €. L'outil fait ce calcul dans le mode « Le montant que je veux recevoir »."
+        ]
+      },
+      {
+        "title": "Répercuter les frais au client ?",
+        "paragraphs": [
+          "Avec un client particulier qui paie par carte bancaire, la loi interdit d'ajouter des frais pour le moyen de paiement. Plutôt qu'une ligne « frais PayPal » sur la facture, intégrez ce coût dans vos prix, ou proposez le virement, qui ne vous coûte rien, comme moyen de paiement principal. Indiquez votre IBAN sur la facture et gardez PayPal en option."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Combien coûte PayPal pour un professionnel en France ?",
+        "answer": "2,90 % + 0,35 € par paiement commercial venant de France ou de l'EEE, avec un supplément pour les payeurs hors EEE."
+      },
+      {
+        "question": "Comment calculer les frais PayPal ?",
+        "answer": "Montant × 2,90 % + 0,35 €. Pour 500 € : 14,50 € + 0,35 € = 14,85 €, et vous recevez 485,15 €."
+      },
+      {
+        "question": "Combien facturer pour recevoir 500 € net ?",
+        "answer": "(500 + 0,35) ÷ 0,971 = 515,29 €. Après 15,29 € de frais, il vous reste 500,00 €."
+      },
+      {
+        "question": "Puis-je facturer les frais PayPal à mon client ?",
+        "answer": "Pas pour les paiements par carte des particuliers. Le plus sûr est d'inclure le coût dans vos prix ou de proposer le virement en premier."
+      }
+    ],
+    "sources": [
+      {
+        "title": "PayPal France : frais pour les professionnels",
+        "url": "https://www.paypal.com/fr/business/paypal-business-fees",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "stripe_fee",
+    "slug": "calcul-frais-stripe",
+    "name": "Calcul des frais Stripe",
+    "short": "Montant facturé ou montant voulu : vous voyez les frais Stripe et ce que vous recevez, au tarif EEE.",
+    "group": "Getting paid",
+    "icon": "CreditCard",
+    "title": "Calcul des frais Stripe en France | Invoicor",
+    "meta_description": "Calculez les frais Stripe en France : 1,5 % + 0,25 € pour une carte standard de l'EEE, cartes premium et internationales, Stripe Invoicing. Gratuit.",
+    "h1": "Calcul des frais Stripe",
+    "subtitle": "Entrez le montant facturé, ou celui que vous voulez recevoir : l'outil calcule les frais Stripe au tarif standard pour la France et l'EEE.",
+    "sections": [
+      {
+        "title": "Le tarif standard",
+        "paragraphs": [
+          "En France, Stripe facture 1,5 % plus 0,25 € pour un paiement avec une carte standard émise dans l'EEE, sans abonnement ni frais d'installation. Les cartes premium, les cartes britanniques et les cartes internationales coûtent plus cher, et une conversion de devise ajoute 2 %. L'outil affiche chaque cas.",
+          "Sur une facture de 500 € payée avec une carte standard de l'EEE, les frais sont de 7,75 € : vous recevez 492,25 €. Les frais d'un paiement remboursé ne sont pas restitués."
+        ]
+      },
+      {
+        "title": "Stripe Invoicing",
+        "paragraphs": [
+          "Si vous envoyez vos factures par Stripe Invoicing, une commission s'ajoute aux frais de carte : 0,4 % par facture payée avec l'offre Starter, 0,5 % avec l'offre Plus. Si vous créez la facture ailleurs, par exemple dans Invoicor, et ajoutez seulement un lien de paiement Stripe, seuls les frais de carte s'appliquent."
+        ]
+      },
+      {
+        "title": "Recevoir un montant précis",
+        "paragraphs": [
+          "Pour recevoir exactement 500 € avec une carte standard de l'EEE : (500 + 0,25) ÷ (1 − 0,015) = 507,87 €. Stripe garde 7,87 € et il vous reste 500,00 €. Comme pour PayPal, vous ne pouvez pas ajouter de frais pour un paiement par carte d'un particulier : intégrez plutôt le coût dans vos prix."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Combien coûte Stripe en France ?",
+        "answer": "1,5 % + 0,25 € par paiement avec une carte standard de l'EEE. Les cartes premium, britanniques et internationales sont plus chères, et la conversion de devise coûte 2 % de plus."
+      },
+      {
+        "question": "Stripe Invoicing coûte-t-il en plus ?",
+        "answer": "Oui : 0,4 % par facture payée avec Starter, 0,5 % avec Plus, en plus des frais de carte."
+      },
+      {
+        "question": "Combien facturer pour recevoir 500 € net ?",
+        "answer": "(500 + 0,25) ÷ 0,985 = 507,87 € avec une carte standard de l'EEE."
+      },
+      {
+        "question": "Les frais sont-ils remboursés si je rembourse le client ?",
+        "answer": "Non, Stripe garde les frais du paiement d'origine."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Stripe : tarifs (France)",
+        "url": "https://stripe.com/fr/pricing",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Stripe Invoicing : tarifs",
+        "url": "https://stripe.com/invoicing/pricing",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "square_fee",
+    "slug": "calcul-frais-square",
+    "name": "Calcul des frais Square",
+    "short": "Montant facturé ou montant voulu : vous voyez les frais Square et ce que vous recevez, au tarif français.",
+    "group": "Getting paid",
+    "icon": "CreditCard",
+    "title": "Calcul des frais Square en France | Invoicor",
+    "meta_description": "Calculez les frais Square en France : facture payée par carte 2,5 %, en personne, en ligne, carte étrangère +1,5 %. Et le montant à facturer. Gratuit.",
+    "h1": "Calcul des frais Square",
+    "subtitle": "Entrez le montant facturé, ou celui que vous voulez recevoir : l'outil calcule les frais Square au tarif français, selon le type de paiement.",
+    "sections": [
+      {
+        "title": "Les tarifs en France",
+        "paragraphs": [
+          "Square facture un pourcentage par paiement, sans abonnement obligatoire. Pour une facture payée par carte, c'est 2,5 %. Les paiements en personne démarrent à 1,65 %, les paiements en ligne ou par lien à 1,4 % plus 0,25 €, et une carte saisie à la main coûte 2 %. Pour une carte émise à l'étranger, 1,5 % s'ajoute.",
+          "Sur une facture de 500 € payée par carte, les frais sont de 12,50 € : vous recevez 487,50 €. Les frais sont déduits avant le virement sur votre compte bancaire."
+        ]
+      },
+      {
+        "title": "Factures Square et Factures Square Plus",
+        "paragraphs": [
+          "L'envoi de factures est inclus dans l'offre gratuite ; vous payez seulement les frais quand le client règle par carte. Factures Square Plus est une option payante, à 20 € HT par mois. Si vous créez vos factures ailleurs, par exemple dans Invoicor, et encaissez par virement, Square ne vous coûte rien."
+        ]
+      },
+      {
+        "title": "Recevoir un montant précis",
+        "paragraphs": [
+          "Pour recevoir exactement 500 € sur une facture payée par carte : 500 ÷ (1 − 0,025) = 512,82 €. Square garde 12,82 € et il vous reste 500,00 €. Avec un client particulier qui paie par carte, la loi interdit d'ajouter des frais pour le moyen de paiement : intégrez ce coût dans vos prix plutôt que sur une ligne à part."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Combien coûte Square pour une facture en France ?",
+        "answer": "2,5 % du montant quand le client paie la facture par carte, plus 1,5 % si la carte a été émise à l'étranger."
+      },
+      {
+        "question": "Square a-t-il un abonnement ?",
+        "answer": "Non pour l'offre de base. Factures Square Plus est une option à 20 € HT par mois."
+      },
+      {
+        "question": "Combien facturer pour recevoir 500 € net ?",
+        "answer": "500 ÷ 0,975 = 512,82 € pour une facture payée par carte."
+      },
+      {
+        "question": "Quel tarif s'applique en personne ?",
+        "answer": "À partir de 1,65 % par paiement par carte en personne, selon la page tarifaire française de Square. Votre contrat peut prévoir un autre taux."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Square : tarifs (France)",
+        "url": "https://squareup.com/fr/fr/pricing",
+        "checked": "2026-11-29"
+      }
+    ]
+  }
+]
