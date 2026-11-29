@@ -1888,20 +1888,56 @@
     "hash": "820a0c86b7b71570"
   },
   "/pt/ferramentas": {
-    "updated": "2026-11-18",
-    "hash": "e4d7cba8db590640"
+    "updated": "2026-11-29",
+    "hash": "bca5daec8b081f9b"
   },
   "/pt/ferramentas/calculadora-horas": {
     "updated": "2026-11-18",
     "hash": "31bdae772911aa54"
   },
+  "/pt/ferramentas/calcular-adiantamento": {
+    "updated": "2026-11-29",
+    "hash": "e169ed9663dcc107"
+  },
+  "/pt/ferramentas/calcular-comissoes-paypal": {
+    "updated": "2026-11-29",
+    "hash": "21b84999f6a8b8f7"
+  },
+  "/pt/ferramentas/calcular-comissoes-stripe": {
+    "updated": "2026-11-29",
+    "hash": "0f6da6bf87d13b62"
+  },
+  "/pt/ferramentas/calcular-data-vencimento": {
+    "updated": "2026-11-29",
+    "hash": "55875a85a9bfa4b9"
+  },
+  "/pt/ferramentas/calcular-desconto": {
+    "updated": "2026-11-29",
+    "hash": "bd3e9ad109af4f55"
+  },
   "/pt/ferramentas/calcular-iva": {
     "updated": "2026-11-18",
     "hash": "be25797b1edda64b"
   },
+  "/pt/ferramentas/calcular-margem-lucro": {
+    "updated": "2026-11-29",
+    "hash": "7e7f36e801e563c7"
+  },
+  "/pt/ferramentas/calcular-markup": {
+    "updated": "2026-11-29",
+    "hash": "e69bd679cf3bb316"
+  },
   "/pt/ferramentas/calcular-preco-hora": {
     "updated": "2026-11-18",
     "hash": "c6bec4bfbb2dc9d9"
+  },
+  "/pt/ferramentas/calculo-proporcional": {
+    "updated": "2026-11-29",
+    "hash": "43d1d264e3ad61d4"
+  },
+  "/pt/ferramentas/desconto-pronto-pagamento": {
+    "updated": "2026-11-29",
+    "hash": "900cba02de4d8bdc"
   },
   "/pt/sobre-nos": {
     "updated": "2026-11-28",
@@ -2425,7 +2461,7 @@
   },
   "/tools/paypal-fee-calculator": {
     "updated": "2026-11-29",
-    "hash": "be0502d12cf31365"
+    "hash": "d78780b4927ace56"
   },
   "/tools/profit-margin-calculator": {
     "updated": "2026-11-29",

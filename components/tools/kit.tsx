@@ -20,7 +20,10 @@ export interface CalcLocale {
   currency: string;
   /** "Currency" in the page's language. */
   currencyLabel: string;
-  /** Where "put this on an invoice" leads: the generator in this language. */
+  /**
+   * Where "put this on an invoice" leads: the generator in this language. Empty means no link:
+   * in Portugal invoices, quotes and proformas must come from AT-certified software (DL 28/2019).
+   */
   generatorHref: string;
   /**
    * Norway: no invoice with VAT before the job is delivered (bokføringsforskriften § 5-2-6), so a
@@ -112,6 +115,7 @@ export function prefill(
     note?: string;
   },
 ): string {
+  if (!l.generatorHref) return "";
   const q = new URLSearchParams({
     item: line.item,
     qty: String(Math.round(line.qty * 100) / 100),
@@ -126,6 +130,7 @@ export function prefill(
 }
 
 export function GeneratorLink({ text, href }: { text: string; href: string }) {
+  if (!href) return null;
   return (
     <Link
       href={href}

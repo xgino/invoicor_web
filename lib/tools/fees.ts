@@ -358,6 +358,49 @@ export const FEES: Record<FeeProvider, FeeMarket[]> = {
       },
     },
     {
+      code: "PT",
+      name: "Portugal",
+      currency: "EUR",
+      rates: [
+        {
+          id: "other_commercial",
+          label: "Commercial payment (goods and services)",
+          percent: 2.9,
+          fixed: 0.35,
+        },
+        {
+          id: "guest_card",
+          label: "Card payment by a payer without a PayPal account",
+          percent: 1.2,
+          fixed: 0.35,
+        },
+      ],
+      origins: [
+        {
+          id: "domestic",
+          label: "Same country or the EEA",
+          percent: 0,
+        },
+        {
+          id: "UK",
+          label: "The United Kingdom",
+          percent: 1.29,
+        },
+        {
+          id: "all_other_markets",
+          label: "Anywhere else",
+          percent: 1.99,
+        },
+      ],
+      extras: [],
+      note: "Standard rates. The fixed fee shown is for payments received in EUR; it differs per currency received, and converting a foreign-currency payment costs a further spread. PayPal's fee table for this country lists no separate invoicing rate, so the commercial rate is used.",
+      source: {
+        title: "PayPal Portugal: Comissões para comerciantes (PDF, 4 de novembro de 2026)",
+        url: "https://www.paypalobjects.com/marketing/ua/pdf/PT/pt/pt-pt-merchant-fees-4-november-2026.pdf",
+        checked: "2026-11-29",
+      },
+    },
+    {
       code: "SE",
       name: "Sweden",
       currency: "SEK",
@@ -1648,6 +1691,37 @@ export const FEE_LOCAL: Partial<Record<Locale, Partial<Record<FeeProvider, FeeLo
       },
       notes: {
         EEA: "Tariffe standard senza contratto; per volumi elevati Stripe offre prezzi personalizzati. La commissione di Stripe Invoicing si aggiunge a quella della carta. Le stesse tariffe compaiono sulle pagine dei prezzi di Stripe per Italia, Irlanda, Germania, Francia e Paesi Bassi.",
+      },
+    },
+  },
+  pt: {
+    paypal: {
+      markets: ["PT"],
+      labels: {
+        other_commercial: "Pagamento comercial (bens e serviços)",
+        guest_card: "Pagamento com cartão de quem não tem conta PayPal",
+        domestic: "Portugal ou EEE",
+        UK: "Reino Unido",
+        all_other_markets: "Outros países",
+      },
+      notes: {
+        PT: "Tarifas padrão de uma conta PayPal portuguesa. A comissão fixa indicada aplica-se a pagamentos recebidos em euros; noutras moedas é diferente, e a conversão acrescenta uma margem no câmbio. A tabela portuguesa do PayPal não tem uma tarifa própria para faturas, por isso aplica-se a tarifa comercial.",
+      },
+    },
+    stripe: {
+      markets: ["EEA"],
+      names: { EEA: "Portugal e EEE" },
+      labels: {
+        domestic: "Cartões padrão do EEE",
+        domestic_premium: "Cartões premium do EEE",
+        uk_cards: "Cartões do Reino Unido",
+        international: "Cartões internacionais",
+        conversion: "Conversão de moeda (+2%)",
+        invoicing: "Stripe Invoicing Starter (+0,4%)",
+        invoicing_plus: "Stripe Invoicing Plus (+0,5%)",
+      },
+      notes: {
+        EEA: "Tarifas padrão sem contrato; para volumes elevados a Stripe oferece preços personalizados. A comissão do Stripe Invoicing soma-se à do cartão. As mesmas tarifas aparecem nas páginas de preços da Stripe para Portugal, Irlanda, Alemanha, França e Países Baixos.",
       },
     },
   },

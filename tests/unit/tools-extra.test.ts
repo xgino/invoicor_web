@@ -113,3 +113,15 @@ describe("Norway: a forskudd without VAT (bokføringsforskriften § 5-2-6)", () 
     expect(d?.finalNote).toContain("{deposit}");
   });
 });
+
+describe("Portugal: no generator buttons (DL 28/2019)", () => {
+  it("returns no link when the generator address is empty, and a link otherwise", async () => {
+    const { prefill } = await import("@/components/tools/kit");
+    const line = { item: "Serviços", qty: 1, price: 900, from: "discount" };
+    const pt = { intl: "pt-PT", currency: "EUR", currencyLabel: "Moeda", generatorHref: "" };
+    expect(prefill(pt, line)).toBe("");
+    expect(prefill({ ...pt, generatorHref: "/es/crear-factura" }, line)).toMatch(
+      /^\/es\/crear-factura\?/,
+    );
+  });
+});

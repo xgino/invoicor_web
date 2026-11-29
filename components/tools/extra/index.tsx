@@ -72,7 +72,8 @@ export function ExtraCalculator({ tool, locale = "en" }: { tool: string; locale?
     // English pages start in US dollars; the others in their country's currency.
     currency: locale === "en" ? "USD" : LOCALE_INFO[locale].currency,
     currencyLabel: TOOLS_TEXT[locale].common.currency,
-    generatorHref: ROUTES.generator[locale] ?? "/free-invoice-generator",
+    // Portugal: no link to the generator (certified software only, DL 28/2019).
+    generatorHref: locale === "pt" ? "" : (ROUTES.generator[locale] ?? "/free-invoice-generator"),
     noVatBeforeDelivery: locale === "nb",
   };
   return <C l={l} locale={locale} />;

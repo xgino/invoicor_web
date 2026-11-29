@@ -339,6 +339,15 @@
 /it/strumenti/calcolo-commissioni-paypal
 /it/strumenti/calcolo-commissioni-stripe
 /pt/ferramentas/calcular-preco-hora
+/pt/ferramentas/calcular-data-vencimento
+/pt/ferramentas/calculo-proporcional
+/pt/ferramentas/calcular-desconto
+/pt/ferramentas/calcular-markup
+/pt/ferramentas/calcular-margem-lucro
+/pt/ferramentas/calcular-adiantamento
+/pt/ferramentas/desconto-pronto-pagamento
+/pt/ferramentas/calcular-comissoes-paypal
+/pt/ferramentas/calcular-comissoes-stripe
 /pl/narzedzia/kalkulator-stawki-godzinowej
 /sv/verktyg/rakna-ut-timpris
 /sv/verktyg/rakna-ut-forfallodatum
