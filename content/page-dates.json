@@ -304,16 +304,56 @@
     "hash": "9546f9cae448067e"
   },
   "/da/vaerktoejer": {
-    "updated": "2026-11-18",
-    "hash": "4f4c7717c0b80335"
+    "updated": "2026-11-29",
+    "hash": "7712a09f11992547"
+  },
+  "/da/vaerktoejer/beregn-daekningsgrad": {
+    "updated": "2026-11-29",
+    "hash": "ee92835deb22c958"
+  },
+  "/da/vaerktoejer/beregn-forfaldsdato": {
+    "updated": "2026-11-29",
+    "hash": "e763dbcd59256c58"
+  },
+  "/da/vaerktoejer/beregn-forholdsmaessigt-belob": {
+    "updated": "2026-11-29",
+    "hash": "0cd35ae882c89eb5"
+  },
+  "/da/vaerktoejer/beregn-forudbetaling": {
+    "updated": "2026-11-29",
+    "hash": "3b07fa020bd39355"
+  },
+  "/da/vaerktoejer/beregn-kontantrabat": {
+    "updated": "2026-11-29",
+    "hash": "3766d3b7d5f87118"
+  },
+  "/da/vaerktoejer/beregn-paaslag": {
+    "updated": "2026-11-29",
+    "hash": "ee868dc4256e3699"
+  },
+  "/da/vaerktoejer/beregn-rabat": {
+    "updated": "2026-11-29",
+    "hash": "5f57b458af52242b"
   },
   "/da/vaerktoejer/beregn-timepris": {
     "updated": "2026-11-18",
     "hash": "c5abb09c156c7fec"
   },
+  "/da/vaerktoejer/fakturanummer-generator": {
+    "updated": "2026-11-29",
+    "hash": "9200a2aba1ddbd17"
+  },
   "/da/vaerktoejer/momsberegner": {
     "updated": "2026-11-18",
     "hash": "25a8290762d7f4d1"
+  },
+  "/da/vaerktoejer/paypal-gebyrer": {
+    "updated": "2026-11-29",
+    "hash": "9804aae5deef4a3d"
+  },
+  "/da/vaerktoejer/stripe-gebyrer": {
+    "updated": "2026-11-29",
+    "hash": "397eb52736a4c67c"
   },
   "/da/vaerktoejer/timeberegner": {
     "updated": "2026-11-18",
@@ -2305,7 +2345,7 @@
   },
   "/tools/paypal-fee-calculator": {
     "updated": "2026-11-29",
-    "hash": "4ddb43264def165f"
+    "hash": "6734fe6de2829f9b"
   },
   "/tools/profit-margin-calculator": {
     "updated": "2026-11-29",
@@ -2329,7 +2369,7 @@
   },
   "/tools/stripe-fee-calculator": {
     "updated": "2026-11-29",
-    "hash": "d347f75e7adf8c85"
+    "hash": "8f7786ba24162a35"
   },
   "/tools/vat-calculator": {
     "updated": "2026-11-18",

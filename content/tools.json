@@ -706,8 +706,8 @@
       {
         "title": "Rates differ a lot by country",
         "paragraphs": [
-          "The calculator follows each country's own PayPal fee page, and they are not alike. In the UK the standard commercial rate is 2.9% + £0.30, plus 1.29% when the payer is in the EEA and 1.99% from other markets. Germany charges 2.99% + €0.39 for PayPal Checkout and nothing extra for payers in the EEA. The Netherlands lists 3.40% + €0.35, France and Spain 2.90% + €0.35, Sweden 3.40% + SEK 3.25, Australia 2.90% + A$0.30 with 1.00% for international payments, and Canada 2.90% + C$0.30 with 0.80% extra from the US and 1.00% from elsewhere.",
-          "Outside the US, those pages show no separate invoicing line, so the general commercial rate is used. Some European pages list a lower rate for a card payment from someone without a PayPal account (1.2% in the UK, France and Spain, 1.80% in the Netherlands, 1.90% in Sweden), but PayPal decides which category a payment falls into. All figures are standard rates; the UK page also offers an optional tiered plan for higher volumes."
+          "The calculator follows each country's own PayPal fee page, and they are not alike. In the UK the standard commercial rate is 2.9% + £0.30, plus 1.29% when the payer is in the EEA and 1.99% from other markets. Germany charges 2.99% + €0.39 for PayPal Checkout and nothing extra for payers in the EEA. The Netherlands lists 3.40% + €0.35, France and Spain 2.90% + €0.35, Sweden 3.40% + SEK 3.25, Denmark 3.40% + DKK 2.60, Australia 2.90% + A$0.30 with 1.00% for international payments, and Canada 2.90% + C$0.30 with 0.80% extra from the US and 1.00% from elsewhere.",
+          "Outside the US, those pages show no separate invoicing line, so the general commercial rate is used. Some European pages list a lower rate for a card payment from someone without a PayPal account (1.2% in the UK, France and Spain, 1.80% in the Netherlands, 1.90% in Sweden and Denmark), but PayPal decides which category a payment falls into. All figures are standard rates; the UK page also offers an optional tiered plan for higher volumes."
         ]
       },
       {
@@ -785,6 +785,11 @@
         "checked": "2026-11-29"
       },
       {
+        "title": "PayPal Denmark: Merchant fees (PDF, updated 4 November 2026)",
+        "url": "https://www.paypalobjects.com/marketing/ua/pdf/DK/da/dk-da-merchant-fees-04-nov-2026.pdf",
+        "checked": "2026-11-29"
+      },
+      {
         "title": "PayPal Australia: Merchant fees",
         "url": "https://www.paypal.com/au/business/paypal-business-fees",
         "checked": "2026-11-29"
@@ -829,7 +834,7 @@
         "title": "Domestic, international and conversion",
         "paragraphs": [
           "In the US and Canada the extras stack on the domestic rate. US: 2.9% + 30¢, plus 1.5% for international cards, 1% if currency conversion is needed and 0.5% for manually entered cards. Canada: 2.9% + C$0.30, plus 0.8% for international cards, 2% for conversion and 0.5% for manual entry.",
-          "Elsewhere Stripe quotes a full rate by where the card was issued. UK accounts: 1.5% + 20p for standard UK cards, 2.8% + 20p for premium UK cards, 2.5% + 20p for EEA cards, 3.15% + 20p for other international cards. EEA accounts (the Irish, German, French and Dutch pages match): 1.5% + €0.25 for standard EEA cards, 2.8% + €0.25 premium, 2.5% + €0.25 UK cards, 3.15% + €0.25 international. Sweden prices the same cards in kronor: 1.5% + SEK 1.80 standard EEA, 2.8% + SEK 1.80 premium, 2.5% + SEK 1.80 UK, 3.15% + SEK 1.80 international. Australia: 1.65% + A$0.30 domestic and 3.5% + A$0.30 international, GST included, with lower international pricing announced from 1 April 2027. Switzerland: 2.9% + CHF 0.30 for Swiss cards, 3.25% + CHF 0.30 for international ones. Outside the US, conversion adds 2%.",
+          "Elsewhere Stripe quotes a full rate by where the card was issued. UK accounts: 1.5% + 20p for standard UK cards, 2.8% + 20p for premium UK cards, 2.5% + 20p for EEA cards, 3.15% + 20p for other international cards. EEA accounts (the Irish, German, French and Dutch pages match): 1.5% + €0.25 for standard EEA cards, 2.8% + €0.25 premium, 2.5% + €0.25 UK cards, 3.15% + €0.25 international. Sweden and Denmark price the same cards in kronor: 1.5% + 1.80 kr standard EEA, 2.8% + 1.80 kr premium, 2.5% + 1.80 kr UK, 3.15% + 1.80 kr international. Australia: 1.65% + A$0.30 domestic and 3.5% + A$0.30 international, GST included, with lower international pricing announced from 1 April 2027. Switzerland: 2.9% + CHF 0.30 for Swiss cards, 3.25% + CHF 0.30 for international ones. Outside the US, conversion adds 2%.",
           "So the same €2,000 invoice on an Irish account costs €30.25 from a standard EEA card, €63.25 from a US card, and €103.25 from a US card that also needs conversion (5.15% + €0.25)."
         ]
       },
@@ -904,6 +909,11 @@
       {
         "title": "Stripe pricing (Sweden)",
         "url": "https://stripe.com/se/pricing",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Stripe pricing (Denmark)",
+        "url": "https://stripe.com/dk/pricing",
         "checked": "2026-11-29"
       },
       {

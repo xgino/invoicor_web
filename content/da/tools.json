@@ -1,1 +1,616 @@
-[]
+[
+  {
+    "key": "due_date",
+    "slug": "beregn-forfaldsdato",
+    "name": "Beregn forfaldsdato",
+    "short": "Indtast fakturadato og betalingsbetingelser: du ser forfaldsdatoen og ugedagen.",
+    "group": "Invoice basics",
+    "icon": "CalendarDays",
+    "title": "Beregn forfaldsdato for en faktura | Invoicor",
+    "meta_description": "Beregn forfaldsdatoen for en faktura: netto 8, 14 eller 30 dage, løbende måned eller selvvalgt. Med rentelovens regler mellem virksomheder. Gratis.",
+    "h1": "Beregn forfaldsdato for en faktura",
+    "subtitle": "Vælg fakturadato og betalingsbetingelser: du ser med det samme, hvilken dag fakturaen forfalder, og om det er en weekenddag.",
+    "sections": [
+      {
+        "title": "Sådan regner værktøjet",
+        "paragraphs": [
+          "Forfaldsdatoen er fakturadatoen plus antallet af dage i betalingsbetingelsen. En faktura dateret 10. marts med netto 30 dage forfalder 9. april, med netto 8 dage 18. marts. ”Løbende måned” er sidste dag i fakturamåneden, og ”løbende måned + 30 dage” lægger 30 dage til den dag: en faktura fra 10. marts forfalder så 30. april.",
+          "Værktøjet tæller kalenderdage, som det er almindeligt i betalingsbetingelser. Lander resultatet på en lørdag eller søndag, kan du se det med det samme og sætte en tydelig dato på fakturaen, før du sender den."
+        ]
+      },
+      {
+        "title": "Hvad renteloven siger",
+        "paragraphs": [
+          "Mellem virksomheder kan en aftalt betalingsfrist højst være 30 dage fra det tidspunkt, hvor du har sendt fakturaen. En længere frist gælder kun, hvis du som sælger udtrykkeligt har godkendt den, og den ikke er urimelig over for dig. Sælger du til en offentlig myndighed, er 30 dage grænsen.",
+          "Er der ikke aftalt en forfaldsdag, løber renten fra 30 dage efter, at du har sendt fakturaen. Morarenten er Nationalbankens udlånsrente med et tillæg på 8 procentpoint. Mellem virksomheder kan du desuden kræve et fast kompensationsbeløb på 310 kr., når betalingen kommer for sent, og den ret kan ikke aftales væk."
+        ]
+      },
+      {
+        "title": "Skriv datoen, ikke kun betingelsen",
+        "paragraphs": [
+          "Skriv selve datoen på fakturaen, for eksempel ”Forfaldsdato 9. april 2026”, og ikke kun ”netto 30 dage”. En dato gør det klart, hvornår fristen løber fra, og gør en rykker nemmere, hvis den bliver nødvendig. Rykkergebyret er højst 100 kr. pr. rykker, for højst tre rykkere, sendt med mindst 10 dages mellemrum."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hvor lang betalingsfrist må jeg give en anden virksomhed?",
+        "answer": "Højst 30 dage fra fakturaen, medmindre du som sælger udtrykkeligt har godkendt en længere frist, og den ikke er urimelig over for dig."
+      },
+      {
+        "question": "Hvad betyder løbende måned + 30 dage?",
+        "answer": "At fakturaen skal betales 30 dage efter udgangen af den måned, hvor den er udstedt. En faktura fra 10. marts forfalder 30. april."
+      },
+      {
+        "question": "Tæller weekender med?",
+        "answer": "Ja, betalingsbetingelser regnes i kalenderdage. Lander forfaldsdatoen i en weekend, så skriv tydeligt på fakturaen, hvad der gælder."
+      },
+      {
+        "question": "Hvad kan jeg kræve, hvis kunden betaler for sent?",
+        "answer": "Morarente, Nationalbankens udlånsrente plus 8 procentpoint, og mellem virksomheder et fast kompensationsbeløb på 310 kr. Rykkergebyret er højst 100 kr. pr. rykker."
+      },
+      {
+        "question": "Gælder 30-dagesreglen også for privatkunder?",
+        "answer": "Nej, den gælder mellem virksomheder og over for offentlige myndigheder. Over for privatkunder fastsætter du selv fristen og skriver den på fakturaen."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Renteloven (lov om renter og andre forhold ved forsinket betaling), §§ 3, 3 a, 5, 9 a og 9 b",
+        "url": "https://danskelove.dk/renteloven",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "invoice_number",
+    "slug": "fakturanummer-generator",
+    "name": "Fakturanummer-generator",
+    "short": "Vælg opbygning (præfiks, år, cifre): du får dine næste fakturanumre.",
+    "group": "Invoice basics",
+    "icon": "Hash",
+    "title": "Fakturanummer-generator: fortløbende numre | Invoicor",
+    "meta_description": "Byg dine fakturanumre op: præfiks, årstal, kundekode og antal cifre. Med momsbekendtgørelsens krav om fortløbende numre i én eller flere serier. Gratis.",
+    "h1": "Fakturanummer-generator",
+    "subtitle": "Vælg præfiks, årstal og antal cifre: værktøjet viser dine næste fem fakturanumre, klar til at kopiere.",
+    "sections": [
+      {
+        "title": "Hvad reglerne kræver",
+        "paragraphs": [
+          "En fuld faktura skal have et fortløbende nummer, der bygger på én eller flere serier og identificerer fakturaen. Samme nummer må ikke bruges to gange. Du bestemmer selv formatet: 0001 og F-2026-0001 er lige gode, så længe serien følger rækkefølgen.",
+          "Har du lavet en fejl på en faktura, sletter du den ikke. Du udsteder en kreditnota, som også har et fortløbende nummer og henviser til den faktura, den retter, og derefter om nødvendigt en ny faktura."
+        ]
+      },
+      {
+        "title": "Almindelige opbygninger",
+        "paragraphs": [
+          "Mange kombinerer årstallet med en tæller: 2026-0001, 2026-0002 og i januar 2027-0001. Fordi årstallet indgår, kan tælleren starte forfra hvert år, uden at et nummer bliver brugt to gange. Uden årstal fortsætter tælleren bare.",
+          "Flere serier er tilladt, for eksempel én pr. afdeling eller en særskilt serie til kreditnotaer. Giv hver serie sit eget præfiks, så de ikke blandes sammen. Brug ikke ordrenumre som fakturanumre: ordrer, der ikke bliver til noget, giver huller i rækken."
+        ]
+      },
+      {
+        "title": "Hvorfor det betyder noget",
+        "paragraphs": [
+          "En fortløbende nummerering viser, at bogføringen er komplet: ingen huller og ingen dubletter. Det gør det nemmere for dig, din revisor og din kunde at holde styr på fakturaerne. Vælg derfor en opbygning, du kan holde i mange år, i stedet for at skifte midt i et regnskabsår."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Skal en faktura have et fakturanummer?",
+        "answer": "Ja, en fuld faktura skal have et fortløbende nummer i én eller flere serier, som identificerer fakturaen. En kvittering skal ikke."
+      },
+      {
+        "question": "Må jeg starte forfra ved 1 hvert år?",
+        "answer": "Ja, hvis årstallet indgår i nummeret, for eksempel 2026-0001 og 2027-0001. Så bruges intet nummer to gange."
+      },
+      {
+        "question": "Må jeg have flere nummerserier?",
+        "answer": "Ja, nummeret må bygge på én eller flere serier, så længe hver serie er fortløbende og nummeret identificerer fakturaen."
+      },
+      {
+        "question": "Hvordan retter jeg en forkert faktura?",
+        "answer": "Slet den ikke. Udsted en kreditnota med eget nummer, som henviser til den oprindelige faktura, og send derefter en ny faktura."
+      },
+      {
+        "question": "Indgår tilbud i nummerserien?",
+        "answer": "Nej. Et tilbud er ikke en faktura og kan have sin egen nummerering."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Skattestyrelsen, Den juridiske vejledning: A.B.3.3.1.4 Fakturaens indhold, fuld faktura",
+        "url": "https://info.skat.dk/data.aspx?oid=2068789",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "prorated",
+    "slug": "beregn-forholdsmaessigt-belob",
+    "name": "Beregn forholdsmæssigt beløb",
+    "short": "Måneds- eller årspris og periode: du ser det præcise beløb for de dage, der bruges.",
+    "group": "Invoice basics",
+    "icon": "CalendarRange",
+    "title": "Beregn forholdsmæssigt beløb til en faktura | Invoicor",
+    "meta_description": "Beregn et forholdsmæssigt beløb: måneds- eller årspris, første og sidste dag, faktiske dage eller måneder på 30 dage. Med fakturalinjen klar. Gratis.",
+    "h1": "Beregn forholdsmæssigt beløb",
+    "subtitle": "Indtast måneds- eller årsprisen og den faktiske periode: værktøjet beregner beløbet, du skal fakturere, måned for måned.",
+    "sections": [
+      {
+        "title": "Sådan virker det",
+        "paragraphs": [
+          "At beregne forholdsmæssigt betyder, at du tilpasser en pris til de dage, der faktisk bruges. Du dividerer periodens pris med antallet af dage og ganger med de dage, du fakturerer. Et abonnement på 600 kr. om måneden, der starter den 17. i en måned med 30 dage, løber i 14 dage: 600 × 14 ÷ 30 = 280 kr.",
+          "Både første og sidste dag tæller med. Fra den 17. til og med den 30. er der 14 dage, ikke 13."
+        ]
+      },
+      {
+        "title": "Tre metoder",
+        "paragraphs": [
+          "Faktiske dage: hver måned deles med sit eget antal dage, 28, 30 eller 31. Det er den mest præcise metode og den letteste for kunden at regne efter. Måneder på 30 dage: hver måned tæller som 30 dage, så dagsprisen er den samme hele året. Dagspris: årsprisen divideret med 365, ganget med antallet af dage.",
+          "Forskellen mellem metoderne er nogle øre til nogle kroner. Ingen lov bestemmer, hvilken du skal bruge: vælg én, skriv den i aftalen eller betingelserne, og hold dig til den."
+        ]
+      },
+      {
+        "title": "På fakturaen",
+        "paragraphs": [
+          "Angiv den præcise periode, for eksempel ”Abonnement 17.–30. juni (forholdsmæssigt)”, så kunden forstår beløbet uden at spørge. Datoen for leveringen eller perioden hører også med til oplysningerne på en fuld faktura. Det forholdsmæssige beløb er ekskl. moms; momsen lægges på med den almindelige sats."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hvordan beregner man et forholdsmæssigt beløb?",
+        "answer": "Periodens pris × fakturerede dage ÷ dage i perioden. For 600 kr. om måneden og 14 dage af 30: 600 × 14 ÷ 30 = 280 kr."
+      },
+      {
+        "question": "Tæller første og sidste dag med?",
+        "answer": "Normalt begge. Fra den 17. til og med den 30. er der 14 dage."
+      },
+      {
+        "question": "Hvilken metode er bedst?",
+        "answer": "Faktiske dage er mest præcist. Måneder på 30 dage er praktisk, hvis du fakturerer mange delperioder. Brug altid den samme metode, og skriv hvilken."
+      },
+      {
+        "question": "Ændrer momsen sig, når jeg fakturerer forholdsmæssigt?",
+        "answer": "Nej. Beløbet ekskl. moms bliver lavere, og momsen beregnes af det med den samme sats som for en hel måned."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Skattestyrelsen, Den juridiske vejledning: A.B.3.3.1.4 Fakturaens indhold, fuld faktura",
+        "url": "https://info.skat.dk/data.aspx?oid=2068789",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "discount",
+    "slug": "beregn-rabat",
+    "name": "Beregn rabat",
+    "short": "Pris ekskl. moms, rabat i procent eller kroner og moms: du ser beløbet, momsen og totalen.",
+    "group": "Pricing and discounts",
+    "icon": "BadgePercent",
+    "title": "Beregn rabat på en faktura, med moms | Invoicor",
+    "meta_description": "Beregn rabat i procent eller kroner og momsen af prisen efter rabat: beløb, moms og i alt, klar til fakturaen. Gratis rabatberegner.",
+    "h1": "Beregn rabat",
+    "subtitle": "Indtast prisen ekskl. moms, rabatten og momssatsen: du ser beløbet, momsen og totalen, klar til at sætte på en faktura.",
+    "sections": [
+      {
+        "title": "Sådan regner du",
+        "paragraphs": [
+          "Du trækker rabatten fra prisen ekskl. moms og beregner derefter momsen af prisen efter rabat. For 10.000 kr. med 10 % rabat og 25 % moms: beløb 9.000 kr., moms 2.250 kr., i alt 11.250 kr. En rabat, der gives, når varen eller ydelsen faktureres, nedsætter momsgrundlaget, så der kun betales moms af det, kunden faktisk betaler.",
+          "Rabatter efter hinanden lægges ikke sammen. 10 % og derefter 5 % giver 14,5 % i alt, ikke 15 %: 10.000 × 0,90 × 0,95 = 8.550 kr. Regn dem ud én ad gangen."
+        ]
+      },
+      {
+        "title": "Rabat bagefter",
+        "paragraphs": [
+          "Giver du en rabat, efter at fakturaen er sendt, for eksempel en bonus på årets køb, nedsættes momsgrundlaget også. Det dokumenterer du med en kreditnota, der henviser til den oprindelige faktura, med rabatten og den moms, der hører til.",
+          "Vis normalpris, rabat og beløb på hver sin linje på fakturaen. Kunden ser, hvad der spares, og din revisor ser, at momsen er beregnet af det rigtige beløb."
+        ]
+      },
+      {
+        "title": "Rabat og dækningsgrad",
+        "paragraphs": [
+          "En rabat tages fra din dækningsgrad, ikke fra din omsætning. Med en dækningsgrad på 30 % koster 10 % rabat en tredjedel af din avance. Regn ud, hvad der reelt bliver tilbage, med dækningsgradsberegneren, før du giver en stor rabat."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Beregnes momsen før eller efter rabatten?",
+        "answer": "Efter. Momsen beregnes af prisen efter rabat, altså det kunden faktisk betaler."
+      },
+      {
+        "question": "Hvordan beregner jeg en pris efter rabat?",
+        "answer": "Pris × (1 − rabat ÷ 100). For 2.500 kr. med 20 % rabat: 2.500 × 0,80 = 2.000 kr."
+      },
+      {
+        "question": "Hvordan beregner jeg rabatten i procent?",
+        "answer": "(Normalpris − ny pris) ÷ normalpris × 100. Fra 1.200 til 840 kr. er 30 % rabat."
+      },
+      {
+        "question": "Hvad gør jeg med en rabat bagefter?",
+        "answer": "Udsted en kreditnota, der henviser til den oprindelige faktura, med rabatten og momsen, der hører til."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Den juridiske vejledning D.A.8.1.1.3.2: rabatter og momsgrundlaget",
+        "url": "https://tax.dk/jv/da/D_A_8_1_1_3_2.htm",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "markup",
+    "slug": "beregn-paaslag",
+    "name": "Beregn påslag",
+    "short": "Kostpris og påslag, eller kost- og salgspris: du ser salgsprisen, avancen og dækningsgraden.",
+    "group": "Pricing and discounts",
+    "icon": "Tag",
+    "title": "Beregn påslag på kostprisen | Invoicor",
+    "meta_description": "Beregn dit påslag i procent på kostprisen og salgsprisen, der følger af det. Med forskellen på påslag, avance og dækningsgrad. Gratis.",
+    "h1": "Beregn påslag",
+    "subtitle": "Start med din kostpris: læg et påslag på for at få salgsprisen, eller indtast salgsprisen for at se, hvilket påslag du tager.",
+    "sections": [
+      {
+        "title": "Formlen",
+        "paragraphs": [
+          "Påslaget beregnes af kostprisen: avance ÷ kostpris × 100. Noget, du køber for 600 kr. og sælger for 1.000 kr., giver 400 kr. i avance, et påslag på 66,67 %. Omvendt: salgspris = kostpris × (1 + påslag ÷ 100).",
+          "Med en kostpris på 600 kr. og 50 % påslag bliver prisen 900 kr. Avancen er 300 kr., men det er kun 33,3 % af salgsprisen. Derfor skal du altid vide, hvilket tal der er tale om."
+        ]
+      },
+      {
+        "title": "Påslag, avance og dækningsgrad",
+        "paragraphs": [
+          "Ordet avance bruges om begge dele i daglig tale, og det skaber misforståelser. Avancen i kroner er salgspris minus kostpris. Regnet i procent af kostprisen er det et påslag; regnet i procent af salgsprisen er det en avanceprocent eller dækningsgrad. For samme salg er påslaget altid højest: 66,67 % mod 40 % i eksemplet med 600 og 1.000 kr.",
+          "Sådan regner du om, med procenterne som decimaltal: dækningsgrad = påslag ÷ (1 + påslag), og påslag = dækningsgrad ÷ (1 − dækningsgrad). Et påslag på 25 % svarer til en dækningsgrad på 20 %, og et påslag på 60 % til 37,5 %."
+        ]
+      },
+      {
+        "title": "Sæt dine priser",
+        "paragraphs": [
+          "Et påslag er praktisk, når du prissætter noget, du køber ind: materialer, reservedele eller arbejde, du lægger ud. Det skal dække dine faste omkostninger, de timer, du ikke fakturerer, og din fortjeneste, ikke kun selve varen. Viderefakturerer du materialer, så sæt dem på en særskilt linje: kunden ser, hvad der betales, og du har styr på dit påslag. Regn altid uden moms, for momsen er ikke din omsætning."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hvordan beregner jeg påslag i procent?",
+        "answer": "(Salgspris − kostpris) ÷ kostpris × 100. Ved 600 kr. ind og 1.000 kr. ud: 400 ÷ 600 = 66,67 %."
+      },
+      {
+        "question": "Hvad er forskellen på påslag og dækningsgrad?",
+        "answer": "Påslaget regnes af kostprisen, dækningsgraden af salgsprisen. For samme salg er påslaget altid højest."
+      },
+      {
+        "question": "Hvordan beregner jeg salgsprisen med et påslag?",
+        "answer": "Kostpris × (1 + påslag). Ved 800 kr. og 25 % påslag: 800 × 1,25 = 1.000 kr. ekskl. moms."
+      },
+      {
+        "question": "Er 50 % påslag det samme som 50 % avance?",
+        "answer": "Ikke hvis avancen regnes af salgsprisen. 50 % påslag på 1.000 kr. giver en pris på 1.500 kr. og en dækningsgrad på 33,3 %."
+      },
+      {
+        "question": "Skal påslaget regnes med eller uden moms?",
+        "answer": "Uden moms. Momsen afregner du til Skattestyrelsen; den hører ikke til din omsætning eller avance."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "key": "margin",
+    "slug": "beregn-daekningsgrad",
+    "name": "Beregn dækningsgrad",
+    "short": "Salgs- og kostpris, eller kostpris og ønsket dækningsgrad: du ser avancen og prisen, du skal tage.",
+    "group": "Pricing and discounts",
+    "icon": "PiggyBank",
+    "title": "Beregn dækningsgrad og avance | Invoicor",
+    "meta_description": "Beregn din dækningsgrad på salgsprisen, eller hvilken pris der giver den dækningsgrad, du ønsker. Med forskellen på dækningsgrad og påslag. Gratis.",
+    "h1": "Beregn dækningsgrad",
+    "subtitle": "Indtast salgspris og kostpris for at se din dækningsgrad, eller start med kostprisen og en ønsket dækningsgrad for at finde den rigtige pris.",
+    "sections": [
+      {
+        "title": "Formlen",
+        "paragraphs": [
+          "Dækningsgraden beregnes af salgsprisen: (salgspris − kostpris) ÷ salgspris × 100. Noget, du sælger for 1.000 kr., og som koster 600 kr., giver 400 kr. i dækningsbidrag, en dækningsgrad på 40 %. Det er den del af hvert salg, der bliver tilbage hos dig, når varen er betalt.",
+          "For prisen, der giver en ønsket dækningsgrad: salgspris = kostpris ÷ (1 − dækningsgrad ÷ 100). Ved 600 kr. og 40 % dækningsgrad: 600 ÷ 0,60 = 1.000 kr. At lægge 40 % på kostprisen er ikke nok: så bliver prisen 840 kr., og dækningsgraden kun 28,6 %."
+        ]
+      },
+      {
+        "title": "Dækningsgrad og påslag",
+        "paragraphs": [
+          "Dækningsgraden tager udgangspunkt i salgsprisen, påslaget i kostprisen. For samme salg er dækningsgraden altid lavest: 40 % mod 66,67 % i eksemplet. Begge er rigtige, men de kan ikke sammenlignes direkte.",
+          "Strengt taget er dækningsbidraget salgsprisen minus alle variable omkostninger. Er kostprisen den eneste variable omkostning, bliver dækningsgraden den samme som avanceprocenten. En dækningsgrad kan aldrig blive 100 %, for så ville varen ikke koste noget. Får du et højere tal, har du regnet af kostprisen, og så er det et påslag."
+        ]
+      },
+      {
+        "title": "Hvorfor du skal følge dækningsgraden",
+        "paragraphs": [
+          "Dækningsgraden kan aflæses direkte i omsætningen: med 40 % bliver der 400 kr. tilbage af hver 1.000 kr., du fakturerer, til faste omkostninger og overskud. Den viser også, hvad en rabat reelt koster: 10 % rabat på en pris med 40 % dækningsgrad tager en fjerdedel af dækningsbidraget. Regn på det, før du forhandler, ikke bagefter."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hvordan beregner jeg dækningsgraden?",
+        "answer": "(Salgspris − kostpris) ÷ salgspris × 100. Ved 1.000 kr. ud og 600 kr. ind: 40 %."
+      },
+      {
+        "question": "Hvordan beregner jeg prisen for en bestemt dækningsgrad?",
+        "answer": "Kostpris ÷ (1 − dækningsgrad). Ved 600 kr. og 40 %: 600 ÷ 0,6 = 1.000 kr."
+      },
+      {
+        "question": "Hvorfor er min dækningsgrad lavere end mit påslag?",
+        "answer": "Fordi samme avance deles med et større tal: salgsprisen i stedet for kostprisen. 400 kr. er 40 % af 1.000 men 66,67 % af 600."
+      },
+      {
+        "question": "Hvad er en god dækningsgrad?",
+        "answer": "Det afhænger af branchen og dine faste omkostninger. Dækningsbidraget skal dække dem og give overskud, så regn baglæns fra dine omkostninger."
+      },
+      {
+        "question": "Skal dækningsgraden regnes med eller uden moms?",
+        "answer": "Uden moms. Momsen hører ikke til din avance."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "key": "deposit",
+    "slug": "beregn-forudbetaling",
+    "name": "Beregn forudbetaling",
+    "short": "Samlet beløb og forudbetaling i procent eller kroner: du ser forudbetalingen og restbeløbet, klar til at fakturere.",
+    "group": "Pricing and discounts",
+    "icon": "HandCoins",
+    "title": "Beregn forudbetaling og a conto-faktura | Invoicor",
+    "meta_description": "Beregn en forudbetaling i procent eller kroner og restbeløbet, og lav fakturaen for forudbetalingen og slutfakturaen. Med momsen af forudbetalingen.",
+    "h1": "Beregn forudbetaling",
+    "subtitle": "Indtast det samlede beløb og forudbetalingen: du ser forudbetalingen og restbeløbet og kan lave fakturaen for forudbetalingen og derefter slutfakturaen.",
+    "sections": [
+      {
+        "title": "Sådan regner du",
+        "paragraphs": [
+          "Forudbetalingen er en del af det samlede beløb, og resten er restbeløbet. For et nyt køkken til 80.000 kr. og 30 % forudbetaling er forudbetalingen 24.000 kr. og restbeløbet 56.000 kr. Slutfakturaen viser hele beløbet, trækker den forudbetaling fra, der allerede er faktureret, og opkræver kun forskellen.",
+          "Hvor meget du beder om, aftaler du i tilbuddet eller aftalen. Skriv, om procenten regnes af beløbet med eller uden moms, så der ikke bliver tvivl senere. Fakturerer du i rater under arbejdet, er det samme princip: hver a conto-faktura er en almindelig faktura med moms."
+        ]
+      },
+      {
+        "title": "Moms af forudbetalingen",
+        "paragraphs": [
+          "Modtager du betaling, før leveringen sker eller fakturaen udstedes, er betalingstidspunktet leveringstidspunktet. Du skal derfor afregne moms af forudbetalingen i den momsperiode, hvor du modtager pengene. Fakturaen for forudbetalingen viser momsen af det modtagne beløb: af 24.000 kr. ekskl. moms er det 6.000 kr. med 25 %.",
+          "Slutfakturaen viser hele opgaven, trækker forudbetalingen fra med henvisning til fakturanummeret og lægger kun moms på restbeløbet. Så bliver momsen hverken afregnet eller betalt to gange."
+        ]
+      },
+      {
+        "title": "Skriv det tydeligt",
+        "paragraphs": [
+          "Kald det forudbetaling eller a conto både i tilbuddet og på fakturaen, og skriv hvad der sker, hvis opgaven bliver aflyst. Jo tydeligere betingelserne er fra starten, jo mindre risiko er der for uenighed om pengene bagefter."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hvor meget må jeg bede om i forudbetaling?",
+        "answer": "Der er ingen fast procentsats i loven; I aftaler det i tilbuddet. Skriv, om procenten regnes med eller uden moms."
+      },
+      {
+        "question": "Hvornår skal momsen af en forudbetaling afregnes?",
+        "answer": "I den momsperiode, hvor du modtager betalingen, også selv om leveringen først sker senere."
+      },
+      {
+        "question": "Hvordan laver jeg slutfakturaen?",
+        "answer": "Vis hele opgaven, træk forudbetalingen fra med henvisning til fakturanummeret, og læg moms på restbeløbet."
+      },
+      {
+        "question": "Hvad er en a conto-faktura?",
+        "answer": "En faktura for en del af betalingen, sendt undervejs i en opgave. Den laves som enhver anden faktura, med moms af beløbet."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Den juridiske vejledning D.A.7.2.5: forudbetalingstidspunktet, ML § 23, stk. 3",
+        "url": "https://tax.dk/jv/da/D_A_7_2_5.htm",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Skattestyrelsen, Den juridiske vejledning: A.B.3.3.1.4 Fakturaens indhold, fuld faktura",
+        "url": "https://info.skat.dk/data.aspx?oid=2068789",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "early_discount",
+    "slug": "beregn-kontantrabat",
+    "name": "Beregn kontantrabat",
+    "short": "Fakturabeløb, rabat og frister: du ser rabatten, beløbet med rabat og hvad det koster at lade den ligge.",
+    "group": "Getting paid",
+    "icon": "Timer",
+    "title": "Beregn kontantrabat ved hurtig betaling | Invoicor",
+    "meta_description": "Beregn kontantrabat ved hurtig betaling: beløb med rabat, sidste dag og hvad det koster kunden om året at springe rabatten over. Med momsen. Gratis.",
+    "h1": "Beregn kontantrabat",
+    "subtitle": "Indtast fakturabeløbet, rabatten og de to frister: du ser beløbet med rabat, sidste dag og hvad det koster kunden at betale senere.",
+    "sections": [
+      {
+        "title": "Sådan regner du",
+        "paragraphs": [
+          "Kontantrabat er en rabat til den, der betaler hurtigt. Med 2 % kontantrabat ved betaling inden 10 dage, ellers netto 30 dage, vælger kunden mellem 9.800 kr. inden 10 dage og 10.000 kr. på dag 30. Værktøjet regner begge datoer ud fra fakturadatoen.",
+          "Det viser også, hvad det koster at lade rabatten ligge. Den, der betaler 20 dage senere, betaler 200 kr. for at beholde 9.800 kr. længere: omregnet cirka 37 % om året. Det er et stærkt argument over for en kunde med penge på kontoen, og en reel omkostning for dig: sammenlign den med, hvad det koster dig at vente."
+        ]
+      },
+      {
+        "title": "Kontantrabat og moms",
+        "paragraphs": [
+          "Bruger kunden kontantrabatten, nedsættes momsgrundlaget, og dermed momsen. Rabatten er forskellen mellem den normale pris og det beløb, du faktisk modtager. Fremgår rabatten ikke allerede af fakturaen, dokumenterer du den normalt med en kreditnota, der henviser til fakturaen.",
+          "Kunden må kun fradrage momsen af det beløb, der faktisk er betalt. Spørg din revisor, hvordan du bedst skriver kontantrabatten på fakturaen, så både du og kunden får momsen rigtigt."
+        ]
+      },
+      {
+        "title": "Skriv det på fakturaen",
+        "paragraphs": [
+          "Skriv betingelsen med datoer, ikke kun dage: ”2 % kontantrabat ved betaling senest 20. marts 2026, ellers 10.000 kr. senest 9. april 2026”. Betaler kunden efter rabatdatoen, skal hele beløbet betales. Mellem virksomheder gælder stadig, at en frist over 30 dage kun gælder, hvis du udtrykkeligt har godkendt den."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hvordan beregner jeg kontantrabat?",
+        "answer": "Fakturabeløb × rabatprocent. For 10.000 kr. og 2 %: 200 kr. i rabat, altså 9.800 kr. ved hurtig betaling."
+      },
+      {
+        "question": "Hvad betyder 2/10 netto 30?",
+        "answer": "2 % rabat ved betaling inden 10 dage; ellers skal hele beløbet betales inden 30 dage."
+      },
+      {
+        "question": "Påvirker kontantrabatten momsen?",
+        "answer": "Ja. Bruges den, nedsættes momsgrundlaget og momsen. Fremgår den ikke af fakturaen, dokumenteres den normalt med en kreditnota."
+      },
+      {
+        "question": "Må kunden trække rabatten fra ved for sen betaling?",
+        "answer": "Nej. Efter rabatdatoen skal hele beløbet betales. Du kan acceptere det som en gestus, men du skal ikke."
+      },
+      {
+        "question": "Kan 2 % kontantrabat betale sig for kunden?",
+        "answer": "Ofte: 2 % for at betale 20 dage tidligere svarer til cirka 37 % rente om året. For dig er det prisen for at få pengene tidligere."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Den juridiske vejledning D.A.8.1.1.3.2: rabatter og momsgrundlaget",
+        "url": "https://tax.dk/jv/da/D_A_8_1_1_3_2.htm",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Renteloven (lov om renter og andre forhold ved forsinket betaling), §§ 3, 3 a, 5, 9 a og 9 b",
+        "url": "https://danskelove.dk/renteloven",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "paypal_fee",
+    "slug": "paypal-gebyrer",
+    "name": "PayPal-gebyrer",
+    "short": "Beløb du tager eller vil have: du ser PayPals gebyr og hvad du får, med det danske gebyr.",
+    "group": "Getting paid",
+    "icon": "Wallet",
+    "title": "Beregn PayPal-gebyrer for virksomheder | Invoicor",
+    "meta_description": "Beregn PayPals gebyr for en dansk erhvervskonto: 3,40 % + 2,60 kr., tillæg uden for EØS, og hvad du skal fakturere for at få det ønskede beløb. Gratis.",
+    "h1": "Beregn PayPal-gebyrer",
+    "subtitle": "Indtast beløbet du tager, eller beløbet du vil have: værktøjet beregner PayPals gebyr for en dansk konto.",
+    "sections": [
+      {
+        "title": "Gebyret i Danmark",
+        "paragraphs": [
+          "For en erhvervsbetaling til en dansk PayPal-konto er standardgebyret 3,40 % plus 2,60 kr. pr. betaling, når betaleren er i Danmark eller EØS. Er betaleren i Storbritannien, kommer der 1,29 % oveni, i alle andre lande 1,99 %. En kortbetaling fra en uden PayPal-konto koster 1,90 % plus 2,60 kr.",
+          "På en faktura på 5.000 kr. er gebyret 172,60 kr.: du får 4.827,40 kr. Det faste gebyr gælder betalinger i danske kroner; i andre valutaer er det et andet, og ved valutaomregning kommer der et tillæg."
+        ]
+      },
+      {
+        "title": "Få et præcist beløb",
+        "paragraphs": [
+          "Vil du have præcis 5.000 kr., er det ikke nok at lægge 3,40 % på, for PayPal tager også procent af det, du lægger til. Den rigtige beregning er (5.000 + 2,60) ÷ (1 − 0,034) = 5.178,67 kr. PayPal beholder 178,67 kr., og du får 5.000,00 kr. Værktøjet regner det ud med ”Beløbet jeg vil have”."
+        ]
+      },
+      {
+        "title": "Lade kunden betale gebyret?",
+        "paragraphs": [
+          "En forbruger, der betaler med kort, må du ikke opkræve et gebyr for betalingsmåden. Sæt derfor ikke en linje med ”PayPal-gebyr” på fakturaen, men regn omkostningen ind i dine priser, eller tilbyd bankoverførsel eller MobilePay som første betalingsmåde. Skriv dine betalingsoplysninger på fakturaen, og hav PayPal som et ekstra valg."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hvad koster PayPal for en virksomhed i Danmark?",
+        "answer": "3,40 % + 2,60 kr. pr. erhvervsbetaling fra Danmark eller EØS, med 1,29 % ekstra fra Storbritannien og 1,99 % ekstra fra andre lande."
+      },
+      {
+        "question": "Hvordan beregner jeg PayPals gebyr?",
+        "answer": "Beløb × 3,40 % + 2,60 kr. For 5.000 kr.: 170 + 2,60 = 172,60 kr., og du får 4.827,40 kr."
+      },
+      {
+        "question": "Hvor meget skal jeg fakturere for at få 5.000 kr. netto?",
+        "answer": "(5.000 + 2,60) ÷ 0,966 = 5.178,67 kr. Efter 178,67 kr. i gebyr har du 5.000,00 kr. tilbage."
+      },
+      {
+        "question": "Må jeg lade kunden betale PayPal-gebyret?",
+        "answer": "Ikke en forbruger, der betaler med kort. Det sikreste er at regne omkostningen ind i prisen eller tilbyde en gebyrfri betalingsmåde først."
+      }
+    ],
+    "sources": [
+      {
+        "title": "PayPal Danmark: forhandlergebyrer (pdf, 4. november 2026)",
+        "url": "https://www.paypalobjects.com/marketing/ua/pdf/DK/da/dk-da-merchant-fees-04-nov-2026.pdf",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "stripe_fee",
+    "slug": "stripe-gebyrer",
+    "name": "Stripe-gebyrer",
+    "short": "Beløb du tager eller vil have: du ser Stripes gebyr og hvad du får, med danske priser.",
+    "group": "Getting paid",
+    "icon": "CreditCard",
+    "title": "Beregn Stripe-gebyrer i Danmark | Invoicor",
+    "meta_description": "Beregn Stripes gebyr i Danmark: 1,5 % + 1,80 kr. for standardkort fra EØS, premiumkort, internationale kort og Stripe Invoicing. Gratis beregner.",
+    "h1": "Beregn Stripe-gebyrer",
+    "subtitle": "Indtast beløbet du tager, eller beløbet du vil have: værktøjet beregner Stripes gebyr med standardpriserne for Danmark.",
+    "sections": [
+      {
+        "title": "Standardprisen",
+        "paragraphs": [
+          "I Danmark tager Stripe 1,5 % plus 1,80 kr. for en betaling med et standardkort fra EØS, uden oprettelsesgebyr eller månedligt gebyr. Premiumkort fra EØS koster 2,8 % plus 1,80 kr., britiske kort 2,5 % og internationale kort 3,15 %, og valutaomregning koster 2 % ekstra. Værktøjet viser hvert tilfælde.",
+          "På en faktura på 5.000 kr., der betales med et standardkort fra EØS, er gebyret 76,80 kr.: du får 4.923,20 kr."
+        ]
+      },
+      {
+        "title": "Stripe Invoicing",
+        "paragraphs": [
+          "Sender du dine fakturaer med Stripe Invoicing, kommer der et gebyr på 0,4 % pr. betalt faktura med Starter oven i kortgebyret. Laver du fakturaen et andet sted, for eksempel i Invoicor, og tilføjer et betalingslink fra Stripe, betaler du kun kortgebyret."
+        ]
+      },
+      {
+        "title": "Få et præcist beløb",
+        "paragraphs": [
+          "Vil du have præcis 5.000 kr. ved betaling med et standardkort fra EØS: (5.000 + 1,80) ÷ (1 − 0,015) = 5.077,97 kr. Stripe beholder 77,97 kr., og du får 5.000,00 kr. Ligesom med PayPal må du ikke opkræve et gebyr af en forbruger, der betaler med kort: regn hellere omkostningen ind i dine priser."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hvad koster Stripe i Danmark?",
+        "answer": "1,5 % + 1,80 kr. pr. betaling med standardkort fra EØS. Premiumkort, britiske og internationale kort koster mere, og valutaomregning 2 % ekstra."
+      },
+      {
+        "question": "Koster Stripe Invoicing ekstra?",
+        "answer": "Ja, 0,4 % pr. betalt faktura med Starter, oven i kortgebyret."
+      },
+      {
+        "question": "Hvor meget skal jeg fakturere for at få 5.000 kr. netto?",
+        "answer": "(5.000 + 1,80) ÷ 0,985 = 5.077,97 kr. med et standardkort fra EØS."
+      },
+      {
+        "question": "Får jeg gebyret tilbage, hvis jeg tilbagebetaler kunden?",
+        "answer": "Nej, Stripe beholder gebyret for den oprindelige betaling."
+      },
+      {
+        "question": "Har Stripe et månedligt gebyr?",
+        "answer": "Nej, standardprisen har hverken oprettelsesgebyr eller månedligt gebyr. Du betaler kun for de betalinger, der går igennem."
+      },
+      {
+        "question": "Hvad sker der, hvis kunden betaler i euro?",
+        "answer": "Skal betalingen omregnes til danske kroner, kommer der 2 % oven i kortgebyret. Fakturerer du i kroner, slipper både du og kunden for den omkostning."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Stripe: priser (Danmark)",
+        "url": "https://stripe.com/dk/pricing",
+        "checked": "2026-11-29"
+      }
+    ]
+  }
+]

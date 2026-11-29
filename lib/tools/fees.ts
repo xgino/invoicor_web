@@ -358,6 +358,49 @@ export const FEES: Record<FeeProvider, FeeMarket[]> = {
       },
     },
     {
+      code: "DK",
+      name: "Denmark",
+      currency: "DKK",
+      rates: [
+        {
+          id: "other_commercial",
+          label: "Commercial payment (goods and services)",
+          percent: 3.4,
+          fixed: 2.6,
+        },
+        {
+          id: "guest_card",
+          label: "Card payment by a payer without a PayPal account",
+          percent: 1.9,
+          fixed: 2.6,
+        },
+      ],
+      origins: [
+        {
+          id: "domestic",
+          label: "Same country or the EEA",
+          percent: 0,
+        },
+        {
+          id: "UK",
+          label: "The United Kingdom",
+          percent: 1.29,
+        },
+        {
+          id: "all_other_markets",
+          label: "Anywhere else",
+          percent: 1.99,
+        },
+      ],
+      extras: [],
+      note: "Standard rates. The fixed fee shown is for payments received in DKK; it differs per currency received, and converting a foreign-currency payment costs a further spread. PayPal's fee table for this country lists no separate invoicing rate, so the commercial rate is used.",
+      source: {
+        title: "PayPal Danmark: Forhandlergebyrer (PDF, 4. november 2026)",
+        url: "https://www.paypalobjects.com/marketing/ua/pdf/DK/da/dk-da-merchant-fees-04-nov-2026.pdf",
+        checked: "2026-11-29",
+      },
+    },
+    {
       code: "AU",
       name: "Australia",
       currency: "AUD",
@@ -767,6 +810,57 @@ export const FEES: Record<FeeProvider, FeeMarket[]> = {
       source: {
         title: "Stripe priser (Sverige)",
         url: "https://stripe.com/se/pricing",
+        checked: "2026-11-29",
+      },
+    },
+    {
+      code: "DK",
+      name: "Denmark",
+      currency: "DKK",
+      rates: [
+        {
+          id: "domestic",
+          label: "Standard EEA cards",
+          percent: 1.5,
+          fixed: 1.8,
+        },
+        {
+          id: "domestic_premium",
+          label: "Premium EEA cards",
+          percent: 2.8,
+          fixed: 1.8,
+        },
+        {
+          id: "uk_cards",
+          label: "UK cards",
+          percent: 2.5,
+          fixed: 1.8,
+        },
+        {
+          id: "international",
+          label: "International cards",
+          percent: 3.15,
+          fixed: 1.8,
+        },
+      ],
+      origins: [],
+      extras: [
+        {
+          id: "conversion",
+          label: "Currency conversion (+2.0%)",
+          percent: 2.0,
+        },
+        {
+          id: "invoicing",
+          label: "Stripe Invoicing Starter (+0.4%)",
+          percent: 0.4,
+          group: "invoicing",
+        },
+      ],
+      note: "Standard pay-as-you-go rates in DKK; Stripe offers custom pricing for large volumes. Stripe Invoicing's fee comes on top of the card fee.",
+      source: {
+        title: "Stripe priser (Danmark)",
+        url: "https://stripe.com/dk/pricing",
         checked: "2026-11-29",
       },
     },
@@ -1342,6 +1436,35 @@ export const FEE_LOCAL: Partial<Record<Locale, Partial<Record<FeeProvider, FeeLo
       },
       notes: {
         SE: "Standardpriser utan avtal, i svenska kronor; för stora volymer erbjuder Stripe anpassade priser. Avgiften för Stripe Invoicing läggs ovanpå kortavgiften.",
+      },
+    },
+  },
+  da: {
+    paypal: {
+      markets: ["DK"],
+      labels: {
+        other_commercial: "Erhvervsbetaling (varer og tjenesteydelser)",
+        guest_card: "Kortbetaling fra en uden PayPal-konto",
+        domestic: "Danmark eller EØS",
+        UK: "Storbritannien",
+        all_other_markets: "Øvrige lande",
+      },
+      notes: {
+        DK: "Standardgebyrer for en dansk PayPal-konto. Det faste gebyr gælder betalinger i danske kroner; i andre valutaer er det et andet, og ved valutaomregning kommer der et tillæg på vekselkursen. PayPals danske gebyrtabel har ikke et særskilt gebyr for fakturaer, så erhvervsgebyret gælder.",
+      },
+    },
+    stripe: {
+      markets: ["DK"],
+      labels: {
+        domestic: "Standardkort fra EØS",
+        domestic_premium: "Premiumkort fra EØS",
+        uk_cards: "Britiske kort",
+        international: "Internationale kort",
+        conversion: "Valutaomregning (+2 %)",
+        invoicing: "Stripe Invoicing Starter (+0,4 %)",
+      },
+      notes: {
+        DK: "Standardpriser uden aftale, i danske kroner; ved store volumener tilbyder Stripe individuelle priser. Gebyret for Stripe Invoicing lægges oven i kortgebyret.",
       },
     },
   },
