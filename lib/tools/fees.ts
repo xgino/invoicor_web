@@ -401,6 +401,49 @@ export const FEES: Record<FeeProvider, FeeMarket[]> = {
       },
     },
     {
+      code: "PL",
+      name: "Poland",
+      currency: "PLN",
+      rates: [
+        {
+          id: "other_commercial",
+          label: "Commercial payment (goods and services)",
+          percent: 2.9,
+          fixed: 1.35,
+        },
+        {
+          id: "guest_card",
+          label: "Card payment by a payer without a PayPal account",
+          percent: 1.9,
+          fixed: 1.35,
+        },
+      ],
+      origins: [
+        {
+          id: "domestic",
+          label: "Same country or the EEA",
+          percent: 0,
+        },
+        {
+          id: "UK",
+          label: "The United Kingdom",
+          percent: 1.29,
+        },
+        {
+          id: "all_other_markets",
+          label: "Anywhere else",
+          percent: 1.99,
+        },
+      ],
+      extras: [],
+      note: "Standard rates. The fixed fee shown is for payments received in PLN; it differs per currency received, and converting a foreign-currency payment costs a further spread. PayPal's fee table for this country lists no separate invoicing rate, so the commercial rate is used.",
+      source: {
+        title: "PayPal Polska: Opłaty dla handlowców (PDF, 4 listopada 2026)",
+        url: "https://www.paypalobjects.com/marketing/ua/pdf/PL/pl/pl-merchant-fees-4-november-2026.pdf",
+        checked: "2026-11-29",
+      },
+    },
+    {
       code: "SE",
       name: "Sweden",
       currency: "SEK",
@@ -1029,6 +1072,57 @@ export const FEES: Record<FeeProvider, FeeMarket[]> = {
       source: {
         title: "Stripe pricing (Norway)",
         url: "https://stripe.com/no/pricing",
+        checked: "2026-11-29",
+      },
+    },
+    {
+      code: "PL",
+      name: "Poland",
+      currency: "PLN",
+      rates: [
+        {
+          id: "domestic",
+          label: "Standard EEA cards",
+          percent: 1.5,
+          fixed: 1.0,
+        },
+        {
+          id: "domestic_premium",
+          label: "Premium EEA cards",
+          percent: 1.9,
+          fixed: 1.0,
+        },
+        {
+          id: "uk_cards",
+          label: "UK cards",
+          percent: 2.5,
+          fixed: 1.0,
+        },
+        {
+          id: "international",
+          label: "International cards",
+          percent: 3.25,
+          fixed: 1.0,
+        },
+      ],
+      origins: [],
+      extras: [
+        {
+          id: "conversion",
+          label: "Currency conversion (+2.0%)",
+          percent: 2.0,
+        },
+        {
+          id: "invoicing",
+          label: "Stripe Invoicing Starter (+0.4%)",
+          percent: 0.4,
+          group: "invoicing",
+        },
+      ],
+      note: "Standard pay-as-you-go rates in PLN; Stripe offers custom pricing for large volumes. Stripe Invoicing's fee comes on top of the card fee.",
+      source: {
+        title: "Stripe pricing (Poland)",
+        url: "https://stripe.com/pl/pricing",
         checked: "2026-11-29",
       },
     },
@@ -1722,6 +1816,35 @@ export const FEE_LOCAL: Partial<Record<Locale, Partial<Record<FeeProvider, FeeLo
       },
       notes: {
         EEA: "Tarifas padrão sem contrato; para volumes elevados a Stripe oferece preços personalizados. A comissão do Stripe Invoicing soma-se à do cartão. As mesmas tarifas aparecem nas páginas de preços da Stripe para Portugal, Irlanda, Alemanha, França e Países Baixos.",
+      },
+    },
+  },
+  pl: {
+    paypal: {
+      markets: ["PL"],
+      labels: {
+        other_commercial: "Płatność handlowa (towary i usługi)",
+        guest_card: "Płatność kartą od osoby bez konta PayPal",
+        domestic: "Polska lub EOG",
+        UK: "Wielka Brytania",
+        all_other_markets: "Pozostałe kraje",
+      },
+      notes: {
+        PL: "Standardowe stawki dla polskiego konta PayPal. Podana opłata stała dotyczy płatności w złotych; w innych walutach jest inna, a przy przewalutowaniu dochodzi marża na kursie. Polska tabela opłat PayPal nie ma osobnej stawki za faktury, więc obowiązuje stawka handlowa.",
+      },
+    },
+    stripe: {
+      markets: ["PL"],
+      labels: {
+        domestic: "Standardowe karty z EOG",
+        domestic_premium: "Karty premium z EOG",
+        uk_cards: "Karty z Wielkiej Brytanii",
+        international: "Karty międzynarodowe",
+        conversion: "Przewalutowanie (+2%)",
+        invoicing: "Stripe Invoicing Starter (+0,4%)",
+      },
+      notes: {
+        PL: "Standardowe stawki bez umowy, w złotych; przy dużych obrotach Stripe oferuje indywidualne ceny. Opłata za Stripe Invoicing dochodzi do opłaty za kartę.",
       },
     },
   },

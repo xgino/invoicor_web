@@ -3462,7 +3462,7 @@
 
 ## TL5–TL15 in Polish
 
-[ ] Free tools I · 0/9 live in pl
+[ ] Free tools I · 6/9 live in pl
 
 - **For every tool page:** The local rates and presets (number format, currency, VAT), local units (metric), the local slug in the route table.
 
@@ -3482,7 +3482,7 @@
 
 ### TL7-pl · /tools/due-date-calculator → Polish
 
-- [ ] **Live in pl**
+- [x] **Live in pl**: /pl/narzedzia/kalkulator-terminu-platnosci
 - **English page:** [invoice due date calculator](https://invoicor.com/tools/due-date-calculator) (live: use it as the source)
 - **Search words:** "kalkulator [invoice due date, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. Invoice date + terms (due on receipt, Net 7/15/30/60, end of month, end of month + 30) = the due date, with the weekday; explain each term in one line.
@@ -3490,7 +3490,7 @@
 
 ### TL8-pl · /tools/invoice-number-generator → Polish
 
-- [ ] **Live in pl**
+- [x] **Live in pl**: /pl/narzedzia/generator-numerow-faktur
 - **English page:** [invoice number generator](https://invoicor.com/tools/invoice-number-generator) (live: use it as the source)
 - **Search words:** "kalkulator [invoice number, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. Build an invoice number format (prefix, year, client code, sequence) and show the next 5 numbers; the rules in one paragraph (unique, sequential; in the EU no gaps). Copy to the generator.
@@ -3498,28 +3498,28 @@
 
 ### TL9-pl · /tools/discount-calculator → Polish
 
-- [ ] **Live in pl**
+- [x] **Live in pl**: /pl/narzedzia/kalkulator-rabatu
 - **English page:** [discount calculator](https://invoicor.com/tools/discount-calculator) (live: use it as the source)
 - **Search words:** "kalkulator [discount, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. A discount as a percentage or an amount, before or after tax, with the new total; explain early-payment discounts (e.g. 2/10 net 30).
 
 ### TL10-pl · /tools/markup-calculator → Polish
 
-- [ ] **Live in pl**
+- [x] **Live in pl**: /pl/narzedzia/kalkulator-narzutu
 - **English page:** [markup calculator](https://invoicor.com/tools/markup-calculator) (live: use it as the source)
 - **Search words:** "kalkulator [markup, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. Cost + markup % = price, and the margin that gives; the difference between markup and margin in plain words (link the margin calculator). Useful for parts and materials on trade invoices.
 
 ### TL11-pl · /tools/profit-margin-calculator → Polish
 
-- [ ] **Live in pl**
+- [x] **Live in pl**: /pl/narzedzia/kalkulator-marzy
 - **English page:** [profit margin calculator](https://invoicor.com/tools/profit-margin-calculator) (live: use it as the source)
 - **Search words:** "kalkulator [profit margin, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. Price and cost = margin % and profit; or cost and target margin = price. Link the markup calculator both ways.
 
 ### TL12-pl · /tools/deposit-calculator → Polish
 
-- [ ] **Live in pl**
+- [x] **Live in pl**: /pl/narzedzia/kalkulator-zaliczki
 - **English page:** [deposit calculator](https://invoicor.com/tools/deposit-calculator) (live: use it as the source)
 - **Search words:** "kalkulator [deposit, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The deposit (% or amount) of a job total, the balance due, and both as invoice lines: the deposit invoice and the final invoice with the deposit subtracted, each one click into the generator. Link the deposit templates.
@@ -3722,13 +3722,13 @@
 
 ## TL63–TL75 in Polish
 
-[ ] Payment fees, terms and payment details · 0/8 live in pl
+[ ] Payment fees, terms and payment details · 4/7 live in pl
 
 - **For every tool page:** The local rates and presets (number format, currency, VAT), local units (metric), the local slug in the route table.
 
 ### TL63-pl · /tools/paypal-fee-calculator → Polish
 
-- [ ] **Live in pl**
+- [x] **Live in pl**: /pl/narzedzia/kalkulator-prowizji-paypal
 - **English page:** [paypal fee calculator](https://invoicor.com/tools/paypal-fee-calculator) (live: use it as the source)
 - **Search words:** "kalkulator [paypal fee, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. PayPal's fees by country and payment type (invoices, goods and services, international, currency conversion), and the reverse: how much to invoice to receive X. Fees from PayPal's own fee page with the date.
@@ -3736,19 +3736,13 @@
 
 ### TL64-pl · /tools/stripe-fee-calculator → Polish
 
-- [ ] **Live in pl**
+- [x] **Live in pl**: /pl/narzedzia/kalkulator-prowizji-stripe
 - **English page:** [stripe fee calculator](https://invoicor.com/tools/stripe-fee-calculator) (live: use it as the source)
 - **Search words:** "kalkulator [stripe fee, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Stripe's card fees by country, international and currency surcharges, invoicing fees, the gross-up. From Stripe's pricing page, dated.
 - **Don't:** What /compare/stripe-invoices already explains (link it); rates without a source and date.
 
-### TL65-pl · /tools/square-fee-calculator → Polish
-
-- [ ] **Live in pl**
-- **English page:** [square fee calculator](https://invoicor.com/tools/square-fee-calculator) (live: use it as the source)
-- **Search words:** "kalkulator [square fee, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Square's fees for invoices, card-present and online, by country, the gross-up. From Square's pricing page, dated.
-- **Don't:** What /compare/square-invoices already explains (link it); rates without a source and date.
+- ~~**TL65-pl** /tools/square-fee-calculator~~ skipped in pl: parked 2026-11-29 (pl): Square doesn't offer its service in Poland (its markets: US, UK, CA, AU, IE, FR, ES, JP)
 
 ### TL66-pl · /tools/credit-card-surcharge-calculator → Polish
 
@@ -3760,7 +3754,7 @@
 
 ### TL67-pl · /tools/early-payment-discount-calculator → Polish
 
-- [ ] **Live in pl**
+- [x] **Live in pl**: /pl/narzedzia/kalkulator-skonta
 - **English page:** [early payment discount calculator](https://invoicor.com/tools/early-payment-discount-calculator) (live: use it as the source)
 - **Search words:** "kalkulator [early payment discount, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Terms like 2/10 net 30: the discounted amount, the last discount date, and the effective annual cost of not taking it.
@@ -3768,7 +3762,7 @@
 
 ### TL69-pl · /tools/prorated-invoice-calculator → Polish
 
-- [ ] **Live in pl**
+- [x] **Live in pl**: /pl/narzedzia/kalkulator-proporcjonalny
 - **English page:** [prorated invoice calculator](https://invoicor.com/tools/prorated-invoice-calculator) (live: use it as the source)
 - **Search words:** "kalkulator [prorated invoice, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. A monthly or yearly price for part of a period: by days in the month or a 30-day month, start and end dates, the amount to invoice.

@@ -7,7 +7,7 @@
 > Is a key taken? `npm run pages -- --check "plumbing deposit invoice"` (`--lang de` for German).
 > The site test fails when this file or the CSV is behind the site.
 
-**623 live pages** · last change 2026-11-29 · 718 more planned in [PLAN.md](PLAN.md)
+**633 live pages** · last change 2026-11-29 · 718 more planned in [PLAN.md](PLAN.md)
 
 ## Counts
 
@@ -26,7 +26,7 @@
 | /it | 24 | tool 14, generator 5, trust 2, home 1, support 1, android 1 |
 | /nb | 38 | tool 14, template (trade) 10, generator 4, template (invoice type) 3, trust 2, country 1, home 1, hub 1, support 1, android 1 |
 | /nl | 47 | tool 14, template (trade) 10, template (invoice type) 10, generator 6, trust 2, country 1, home 1, hub 1, support 1, android 1 |
-| /pl | 15 | generator 6, tool 4, trust 2, home 1, support 1, android 1 |
+| /pl | 25 | tool 14, generator 6, trust 2, home 1, support 1, android 1 |
 | /pt | 19 | tool 13, trust 2, generator 1, home 1, support 1, android 1 |
 | /sv | 36 | tool 14, template (invoice type) 10, generator 5, trust 2, country 1, home 1, hub 1, support 1, android 1 |
 
@@ -43,7 +43,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | template (invoice type) | yes, en-only | 16 | 0–12 | 75 |
 | industry | yes, en-only | 47 | 0–10 | 450 |
 | compare | en-only | 36 | 0 |  |
-| tool | yes, en-only | 17 | 4–15 | 19 |
+| tool | yes, en-only | 17 | 13–15 | 9 |
 | country | en-only, yes | 23 | 0–1 | 3 |
 | generator | yes | 9 | 1–8 | 38 |
 | guide | yes, en-only | 10 | 0 | 90 |
@@ -55,7 +55,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | android | yes | 1 | 1 |  |
 | trust | yes | 2 | 2 |  |
 
-**1367 language versions still to write** for live pages.
+**1357 language versions still to write** for live pages.
 
 ### invoicor.com: page type × language
 
@@ -66,7 +66,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | template (invoice type) | 16 | 10 | 12 | 12 | 8 | · | · | · | 10 | 10 | 3 |
 | industry | 47 | · | 10 | · | · | · | · | · | · | · | · |
 | compare | 36 | · | · | · | · | · | · | · | · | · | · |
-| tool | 17 | 14 | 14 | 15 | 15 | 14 | 13 | 4 | 14 | 14 | 14 |
+| tool | 17 | 14 | 14 | 15 | 15 | 14 | 13 | 14 | 14 | 14 | 14 |
 | country | 23 | 1 | 1 | 1 | 1 | · | · | · | 1 | 1 | 1 |
 | local topic | · | · | 2 | · | 1 | · | · | · | · | 1 | · |
 | generator | 9 | 6 | 7 | 8 | 5 | 5 | 1 | 6 | 5 | 5 | 4 |
@@ -83,7 +83,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 
 | Date | Pages | What |
 |---|---|---|
-| 2026-11-29 | 173 | country 16, tool 13, translations 144 (10 languages: tool 91, generator 42, country 7, local topic 4) |
+| 2026-11-29 | 183 | country 16, tool 13, translations 154 (10 languages: tool 101, generator 42, country 7, local topic 4) |
 | 2026-11-28 | 195 | compare 16, template 15, guide 10, generator 8, country 7, industry 4, hub 2, translations 133 (10 languages: template (invoice type) 53, template (trade) 50, trust 20, industry 10) |
 | 2026-11-27 | 48 | template (invoice type) 16, trust 2, translations 30 (7 languages: template (invoice type) 12, template 10, hub 8) |
 | 2026-11-26 | 53 | template 30, industry 23 |
@@ -722,7 +722,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /nl/tools/uurtarief-berekenen | uurtarief berekenen | tool | yes | 2026-11-18 |
 | /nl/tools/vervaldatum-berekenen | vervaldatum factuur berekenen | tool | yes | 2026-11-29 |
 
-### /pl (15)
+### /pl (25)
 
 | URL | Key | Type | Languages | Made |
 |---|---|---|---|---|
@@ -733,9 +733,19 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /pl/kontakt | invoicor kontakt | trust | yes | 2026-11-28 |
 | /pl/kosztorys | kosztorys | generator | yes | 2026-11-29 |
 | /pl/narzedzia | darmowe narzędzia: generator faktur i kalkulatory | tool | yes | 2026-11-18 |
+| /pl/narzedzia/generator-numerow-faktur | numeracja faktur | tool | yes | 2026-11-29 |
 | /pl/narzedzia/kalkulator-godzin | kalkulator godzin | tool | yes | 2026-11-18 |
+| /pl/narzedzia/kalkulator-marzy | kalkulator marży | tool | yes | 2026-11-29 |
+| /pl/narzedzia/kalkulator-narzutu | kalkulator narzutu | tool | yes | 2026-11-29 |
+| /pl/narzedzia/kalkulator-proporcjonalny | kalkulator proporcjonalny | tool | yes | 2026-11-29 |
+| /pl/narzedzia/kalkulator-prowizji-paypal | prowizja paypal | tool | yes | 2026-11-29 |
+| /pl/narzedzia/kalkulator-prowizji-stripe | prowizja stripe | tool | yes | 2026-11-29 |
+| /pl/narzedzia/kalkulator-rabatu | kalkulator rabatu | tool | yes | 2026-11-29 |
+| /pl/narzedzia/kalkulator-skonta | skonto | tool | yes | 2026-11-29 |
 | /pl/narzedzia/kalkulator-stawki-godzinowej | kalkulator stawki godzinowej | tool | yes | 2026-11-18 |
+| /pl/narzedzia/kalkulator-terminu-platnosci | termin płatności faktury | tool | yes | 2026-11-29 |
 | /pl/narzedzia/kalkulator-vat | kalkulator vat | tool | yes | 2026-11-18 |
+| /pl/narzedzia/kalkulator-zaliczki | kalkulator zaliczki | tool | yes | 2026-11-29 |
 | /pl/o-nas | invoicor o nas | trust | yes | 2026-11-28 |
 | /pl/pokwitowanie | pokwitowanie | generator | yes | 2026-11-29 |
 | /pl/pomoc | pomoc i najczęstsze pytania | support | yes | 2026-11-18 |

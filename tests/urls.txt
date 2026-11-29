@@ -349,6 +349,16 @@
 /pt/ferramentas/calcular-comissoes-paypal
 /pt/ferramentas/calcular-comissoes-stripe
 /pl/narzedzia/kalkulator-stawki-godzinowej
+/pl/narzedzia/kalkulator-terminu-platnosci
+/pl/narzedzia/generator-numerow-faktur
+/pl/narzedzia/kalkulator-proporcjonalny
+/pl/narzedzia/kalkulator-rabatu
+/pl/narzedzia/kalkulator-narzutu
+/pl/narzedzia/kalkulator-marzy
+/pl/narzedzia/kalkulator-zaliczki
+/pl/narzedzia/kalkulator-skonta
+/pl/narzedzia/kalkulator-prowizji-paypal
+/pl/narzedzia/kalkulator-prowizji-stripe
 /sv/verktyg/rakna-ut-timpris
 /sv/verktyg/rakna-ut-forfallodatum
 /sv/verktyg/fakturanummer-generator

@@ -1828,20 +1828,60 @@
     "hash": "8fd32658e9bb5134"
   },
   "/pl/narzedzia": {
-    "updated": "2026-11-18",
-    "hash": "a1c7e57f2a3a0023"
+    "updated": "2026-11-29",
+    "hash": "20af19a8a7ce991c"
+  },
+  "/pl/narzedzia/generator-numerow-faktur": {
+    "updated": "2026-11-29",
+    "hash": "d5128bab02f9b00d"
   },
   "/pl/narzedzia/kalkulator-godzin": {
     "updated": "2026-11-18",
     "hash": "e469bf3711561f7a"
   },
+  "/pl/narzedzia/kalkulator-marzy": {
+    "updated": "2026-11-29",
+    "hash": "c6167db0d52b6c1b"
+  },
+  "/pl/narzedzia/kalkulator-narzutu": {
+    "updated": "2026-11-29",
+    "hash": "840d8f45fd969f9d"
+  },
+  "/pl/narzedzia/kalkulator-proporcjonalny": {
+    "updated": "2026-11-29",
+    "hash": "0c28ac95b41d8836"
+  },
+  "/pl/narzedzia/kalkulator-prowizji-paypal": {
+    "updated": "2026-11-29",
+    "hash": "ea87604a6a5b9bf9"
+  },
+  "/pl/narzedzia/kalkulator-prowizji-stripe": {
+    "updated": "2026-11-29",
+    "hash": "493e4a30cbcff2ac"
+  },
+  "/pl/narzedzia/kalkulator-rabatu": {
+    "updated": "2026-11-29",
+    "hash": "2e5678d7d30a5d45"
+  },
+  "/pl/narzedzia/kalkulator-skonta": {
+    "updated": "2026-11-29",
+    "hash": "352a642dbb0427f7"
+  },
   "/pl/narzedzia/kalkulator-stawki-godzinowej": {
     "updated": "2026-11-18",
     "hash": "4eee2f6b4cf19bda"
   },
+  "/pl/narzedzia/kalkulator-terminu-platnosci": {
+    "updated": "2026-11-29",
+    "hash": "4bb89e5976c9ff76"
+  },
   "/pl/narzedzia/kalkulator-vat": {
     "updated": "2026-11-18",
     "hash": "2ec580c952d3a8e0"
+  },
+  "/pl/narzedzia/kalkulator-zaliczki": {
+    "updated": "2026-11-29",
+    "hash": "67c242f842d01aa4"
   },
   "/pl/o-nas": {
     "updated": "2026-11-28",
@@ -2461,7 +2501,7 @@
   },
   "/tools/paypal-fee-calculator": {
     "updated": "2026-11-29",
-    "hash": "d78780b4927ace56"
+    "hash": "c09ad5df239c96e9"
   },
   "/tools/profit-margin-calculator": {
     "updated": "2026-11-29",
@@ -2485,7 +2525,7 @@
   },
   "/tools/stripe-fee-calculator": {
     "updated": "2026-11-29",
-    "hash": "1ba3ea647b3c6a9d"
+    "hash": "2cd8903ba318a136"
   },
   "/tools/vat-calculator": {
     "updated": "2026-11-18",

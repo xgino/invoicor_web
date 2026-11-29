@@ -1,1 +1,634 @@
-[]
+[
+  {
+    "key": "due_date",
+    "slug": "kalkulator-terminu-platnosci",
+    "name": "Kalkulator terminu płatności",
+    "short": "Data faktury i termin płatności: widzisz dokładny dzień zapłaty i dzień tygodnia.",
+    "group": "Invoice basics",
+    "icon": "CalendarDays",
+    "title": "Kalkulator terminu płatności faktury | Invoicor",
+    "meta_description": "Oblicz termin płatności faktury: 7, 14, 30 lub 60 dni, koniec miesiąca albo własna liczba dni. Z limitami z ustawy o opóźnieniach. Za darmo.",
+    "h1": "Kalkulator terminu płatności faktury",
+    "subtitle": "Wybierz datę faktury i termin płatności: od razu widzisz, którego dnia mija termin i czy wypada w weekend.",
+    "sections": [
+      {
+        "title": "Jak działa kalkulator",
+        "paragraphs": [
+          "Termin płatności to data faktury plus liczba dni z warunków płatności. Faktura z 10 marca z terminem 14 dni jest płatna 24 marca, z terminem 30 dni 9 kwietnia. „Koniec miesiąca” to ostatni dzień miesiąca faktury, a „koniec miesiąca + 30 dni” dodaje 30 dni do tego dnia.",
+          "Kalkulator liczy dni kalendarzowe, tak jak zwykle w warunkach płatności. Jeśli wynik wypada w sobotę lub niedzielę, od razu to widzisz i możesz wpisać jasną datę."
+        ]
+      },
+      {
+        "title": "Co mówi ustawa o opóźnieniach",
+        "paragraphs": [
+          "W transakcjach handlowych termin zapłaty z umowy nie może przekraczać 60 dni od doręczenia faktury, chyba że strony wyraźnie ustalą inaczej i nie jest to rażąco nieuczciwe wobec wierzyciela. Gdy dłużnikiem jest duży przedsiębiorca, a wierzycielem mała lub średnia firma, 60 dni to granica bez wyjątków.",
+          "Za opóźnienie należą się odsetki ustawowe za opóźnienie w transakcjach handlowych: stopa referencyjna NBP plus dziesięć punktów procentowych. Do tego, bez wezwania, rekompensata za koszty odzyskiwania należności: równowartość 40 euro przy kwocie do 5000 zł, 70 euro powyżej 5000 zł i poniżej 50 000 zł, 100 euro od 50 000 zł."
+        ]
+      },
+      {
+        "title": "Wpisz datę, nie tylko termin",
+        "paragraphs": [
+          "Wpisz na dokumencie konkretną datę, np. „Termin płatności: 9 kwietnia 2026 r.”, a nie tylko „14 dni”. Data nie zostawia wątpliwości, od kiedy liczy się termin, i ułatwia przypomnienie o płatności. Od 2026 r. faktury VAT między firmami w Polsce wystawia się w Krajowym Systemie e-Faktur (KSeF): od 1 lutego 2026 r. największe firmy, od 1 kwietnia 2026 r. pozostałe, a najmniejsze od 2027 r. PDF z Invoicora nie jest e-fakturą w KSeF: przyda się jako faktura pro forma, faktura dla konsumenta albo czytelna kopia."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Jaki jest maksymalny termin płatności między firmami?",
+        "answer": "60 dni od doręczenia faktury. Dłuższy termin jest możliwy tylko po wyraźnym ustaleniu i gdy nie jest rażąco nieuczciwy; duży przedsiębiorca płacący małej lub średniej firmie nie może przekroczyć 60 dni."
+      },
+      {
+        "question": "Ile wynoszą odsetki za opóźnienie w transakcjach handlowych?",
+        "answer": "Stopa referencyjna NBP plus dziesięć punktów procentowych. Gdy dłużnikiem jest publiczny podmiot leczniczy, plus osiem punktów."
+      },
+      {
+        "question": "Ile wynosi rekompensata za koszty odzyskiwania należności?",
+        "answer": "Równowartość 40 euro przy kwocie do 5000 zł, 70 euro przy kwocie powyżej 5000 zł i poniżej 50 000 zł, 100 euro od 50 000 zł."
+      },
+      {
+        "question": "Czy weekendy się liczą?",
+        "answer": "Tak, terminy płatności liczy się w dniach kalendarzowych. Jeśli termin wypada w weekend, napisz na dokumencie, co obowiązuje."
+      },
+      {
+        "question": "Czy wystawię tu fakturę w KSeF?",
+        "answer": "Nie. Invoicor tworzy PDF i nie wysyła faktur do KSeF. Fakturę VAT dla firmy wystawisz w KSeF, a PDF przyda się jako pro forma lub faktura dla konsumenta."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ustawa o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych, tekst jednolity Dz.U. 2023 poz. 1790 (art. 4, 7, 8, 10)",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2023/1790/text.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Krajowy System e-Faktur (Ministerstwo Finansów)",
+        "url": "https://ksef.podatki.gov.pl/",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "invoice_number",
+    "slug": "generator-numerow-faktur",
+    "name": "Generator numerów faktur",
+    "short": "Wybierz układ (prefiks, rok, cyfry): widzisz swoje następne numery faktur.",
+    "group": "Invoice basics",
+    "icon": "Hash",
+    "title": "Generator numerów faktur: numeracja i serie | Invoicor",
+    "meta_description": "Ustal układ numerów faktur: prefiks, rok, kod klienta i liczba cyfr. Z zasadą kolejnego numeru w jednej lub więcej seriach i numerem KSeF. Za darmo.",
+    "h1": "Generator numerów faktur",
+    "subtitle": "Wybierz prefiks, rok i liczbę cyfr: narzędzie pokazuje twoje następne pięć numerów faktur, gotowych do skopiowania.",
+    "sections": [
+      {
+        "title": "Co mówi ustawa o VAT",
+        "paragraphs": [
+          "Faktura powinna zawierać kolejny numer nadany w ramach jednej lub więcej serii, który w sposób jednoznaczny identyfikuje fakturę. Numer nie może się powtórzyć, a organy podatkowe czytają słowo „kolejny” ściśle: każdy następny numer o jeden wyższy od poprzedniego.",
+          "Jeśli pomylisz się na fakturze, nie usuwaj jej i nie używaj ponownie jej numeru. Błąd poprawia się fakturą korygującą, a gdyby w numeracji powstała luka, warto sporządzić notatkę wyjaśniającą."
+        ]
+      },
+      {
+        "title": "Popularne układy",
+        "paragraphs": [
+          "Najczęściej łączy się prefiks, rok i licznik: FV/2026/0001, FV/2026/0002, a w styczniu FV/2027/0001. Rok w numerze pozwala zaczynać licznik od nowa co roku bez powtarzania numerów. Możesz też dodać miesiąc albo prowadzić osobne serie, np. dla faktur zaliczkowych.",
+          "Każdej serii daj własny prefiks, żeby się nie myliły, i dbaj o ciągłość każdej z nich. Wybierz wystarczająco dużo cyfr: przy 001 zabraknie miejsca po tysiącu faktur."
+        ]
+      },
+      {
+        "title": "Numer faktury a numer KSeF",
+        "paragraphs": [
+          "Faktura wystawiona w KSeF dostaje dodatkowo numer KSeF nadany przez system. To dwa różne numery: numer KSeF nie zastępuje twojego numeru faktury z ustawy o VAT. Jeśli część faktur wystawiasz w KSeF, a część poza nim, prowadź osobne serie, żeby dwa dokumenty nie dostały tego samego numeru. Od 2026 r. faktury VAT między firmami w Polsce wystawia się w Krajowym Systemie e-Faktur (KSeF): od 1 lutego 2026 r. największe firmy, od 1 kwietnia 2026 r. pozostałe, a najmniejsze od 2027 r. PDF z Invoicora nie jest e-fakturą w KSeF: przyda się jako faktura pro forma, faktura dla konsumenta albo czytelna kopia."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Czy numer faktury jest obowiązkowy?",
+        "answer": "Tak. Faktura musi mieć kolejny numer w ramach jednej lub więcej serii, który ją jednoznacznie identyfikuje."
+      },
+      {
+        "question": "Czy mogę zaczynać numerację od 1 co roku?",
+        "answer": "Tak, jeśli rok jest częścią numeru, np. FV/2026/0001 i FV/2027/0001. Wtedy żaden numer się nie powtarza."
+      },
+      {
+        "question": "Czy mogę mieć kilka serii numerów?",
+        "answer": "Tak, ustawa wprost dopuszcza jedną lub więcej serii, np. osobną dla faktur zaliczkowych albo dla faktur poza KSeF."
+      },
+      {
+        "question": "Czy numer KSeF zastępuje numer faktury?",
+        "answer": "Nie. Numer KSeF nadaje system, a twój kolejny numer faktury jest osobnym, obowiązkowym elementem faktury."
+      },
+      {
+        "question": "Co zrobić z błędną fakturą?",
+        "answer": "Nie usuwaj jej i nie używaj ponownie numeru. Wystaw fakturę korygującą."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ustawa o podatku od towarów i usług, tekst jednolity Dz.U. 2025 poz. 775 (art. 19a, 29a, 106e, 106i, 106j)",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2025/775/text.pdf",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "KSeF: numer KSeF i numer faktury",
+        "url": "https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/numer-ksef-i-zbiorczy-identyfikator/",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "prorated",
+    "slug": "kalkulator-proporcjonalny",
+    "name": "Kalkulator proporcjonalny",
+    "short": "Cena miesięczna lub roczna i okres: widzisz dokładną kwotę za wykorzystane dni.",
+    "group": "Invoice basics",
+    "icon": "CalendarRange",
+    "title": "Kalkulator proporcjonalny: abonament za część okresu | Invoicor",
+    "meta_description": "Oblicz kwotę proporcjonalną do dni: cena miesięczna lub roczna, pierwszy i ostatni dzień, rzeczywiste dni albo miesiące po 30 dni. Za darmo.",
+    "h1": "Kalkulator proporcjonalny",
+    "subtitle": "Wpisz cenę miesięczną lub roczną i rzeczywisty okres: kalkulator obliczy kwotę do zafakturowania, miesiąc po miesiącu.",
+    "sections": [
+      {
+        "title": "Jak to działa",
+        "paragraphs": [
+          "Rozliczenie proporcjonalne to dopasowanie ceny do dni, które faktycznie wykorzystano. Dzielisz cenę okresu przez liczbę jego dni i mnożysz przez dni, które fakturujesz. Abonament za 600 zł miesięcznie, który zaczyna się 17. dnia 30-dniowego miesiąca, obejmuje 14 dni: 600 × 14 ÷ 30 = 280 zł.",
+          "Liczy się zarówno pierwszy, jak i ostatni dzień. Od 17. do 30. dnia to 14 dni, nie 13."
+        ]
+      },
+      {
+        "title": "Trzy metody",
+        "paragraphs": [
+          "Rzeczywiste dni: każdy miesiąc dzieli się przez jego własną liczbę dni, 28, 30 lub 31. To najdokładniejsza metoda i najłatwiejsza do sprawdzenia dla klienta. Miesiące po 30 dni: każdy miesiąc liczy się jako 30 dni, więc stawka dzienna jest taka sama przez cały rok. Stawka dzienna: cena roczna podzielona przez 365, razy liczba dni.",
+          "Różnica między metodami to od kilku groszy do kilku złotych. Żaden przepis nie narzuca metody: wybierz jedną, zapisz ją w umowie lub regulaminie i trzymaj się jej."
+        ]
+      },
+      {
+        "title": "Na dokumencie",
+        "paragraphs": [
+          "Podaj dokładny okres, np. „Abonament 17–30 czerwca (proporcjonalnie)”, żeby klient zrozumiał kwotę bez pytania. Kwota proporcjonalna to wartość netto: VAT nalicza się od niej według zwykłej stawki. Od 2026 r. faktury VAT między firmami w Polsce wystawia się w Krajowym Systemie e-Faktur (KSeF): od 1 lutego 2026 r. największe firmy, od 1 kwietnia 2026 r. pozostałe, a najmniejsze od 2027 r. PDF z Invoicora nie jest e-fakturą w KSeF: przyda się jako faktura pro forma, faktura dla konsumenta albo czytelna kopia."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Jak obliczyć kwotę proporcjonalną?",
+        "answer": "Cena okresu × fakturowane dni ÷ dni okresu. Dla 600 zł miesięcznie i 14 dni z 30: 600 × 14 ÷ 30 = 280 zł."
+      },
+      {
+        "question": "Czy liczy się pierwszy i ostatni dzień?",
+        "answer": "Zwykle tak, oba. Od 17. do 30. dnia miesiąca to 14 dni."
+      },
+      {
+        "question": "Która metoda jest najlepsza?",
+        "answer": "Rzeczywiste dni są najdokładniejsze. Miesiące po 30 dni są wygodne przy wielu niepełnych okresach. Najważniejsze, by stosować zawsze tę samą metodę i ją podać."
+      },
+      {
+        "question": "Czy rozliczenie proporcjonalne zmienia VAT?",
+        "answer": "Nie. Zmniejsza wartość netto, a VAT liczy się od niej według tej samej stawki co za pełny miesiąc."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ustawa o podatku od towarów i usług, tekst jednolity Dz.U. 2025 poz. 775 (art. 19a, 29a, 106e, 106i, 106j)",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2025/775/text.pdf",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "discount",
+    "slug": "kalkulator-rabatu",
+    "name": "Kalkulator rabatu",
+    "short": "Cena netto, rabat w procentach lub złotych i VAT: widzisz wartość netto, VAT i brutto.",
+    "group": "Pricing and discounts",
+    "icon": "BadgePercent",
+    "title": "Kalkulator rabatu z VAT na fakturze | Invoicor",
+    "meta_description": "Oblicz rabat w procentach lub w złotych i VAT od ceny po rabacie: wartość netto, VAT i brutto, gotowe na fakturę. Za darmo.",
+    "h1": "Kalkulator rabatu",
+    "subtitle": "Wpisz cenę netto, rabat i stawkę VAT: widzisz wartość netto, VAT i brutto, gotowe do wpisania na fakturę.",
+    "sections": [
+      {
+        "title": "Jak liczyć",
+        "paragraphs": [
+          "Rabat odejmujesz od ceny netto, a VAT liczysz potem od ceny po rabacie. Dla 1000 zł z rabatem 10% i VAT 23%: netto 900 zł, VAT 207 zł, brutto 1107 zł. Tak mówi ustawa o VAT: podstawa opodatkowania nie obejmuje opustów i obniżek cen uwzględnionych w momencie sprzedaży.",
+          "Kolejne rabaty się nie sumują. 10%, a potem 5% to razem 14,5%, nie 15%: 1000 × 0,90 × 0,95 = 855 zł. Licz je po kolei."
+        ]
+      },
+      {
+        "title": "Rabat po wystawieniu faktury",
+        "paragraphs": [
+          "Jeśli udzielasz rabatu już po wystawieniu faktury, na przykład premii za obroty w roku, wystawiasz fakturę korygującą ze zmniejszoną wartością i podatkiem. W KSeF korekta też trafia do systemu i wskazuje numer KSeF faktury, którą koryguje.",
+          "Na fakturze pokaż cenę wyjściową, rabat i wartość po rabacie w osobnych pozycjach. Klient widzi, ile oszczędza, a księgowość, że VAT policzono od właściwej kwoty."
+        ]
+      },
+      {
+        "title": "Rabat a marża",
+        "paragraphs": [
+          "Rabat płacisz ze swojej marży, nie z przychodu. Przy marży 30% od ceny sprzedaży rabat 10% zjada jedną trzecią zysku. Zanim dasz duży rabat, sprawdź w kalkulatorze marży, ile naprawdę zostaje. Od 2026 r. faktury VAT między firmami w Polsce wystawia się w Krajowym Systemie e-Faktur (KSeF): od 1 lutego 2026 r. największe firmy, od 1 kwietnia 2026 r. pozostałe, a najmniejsze od 2027 r. PDF z Invoicora nie jest e-fakturą w KSeF: przyda się jako faktura pro forma, faktura dla konsumenta albo czytelna kopia."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Czy VAT liczy się przed rabatem czy po nim?",
+        "answer": "Po rabacie. Opusty i obniżki uwzględnione w momencie sprzedaży nie wchodzą do podstawy opodatkowania."
+      },
+      {
+        "question": "Jak obliczyć cenę po rabacie?",
+        "answer": "Cena × (1 − rabat ÷ 100). Dla 250 zł z rabatem 20%: 250 × 0,80 = 200 zł."
+      },
+      {
+        "question": "Jak obliczyć procent rabatu?",
+        "answer": "(Cena wyjściowa − cena po rabacie) ÷ cena wyjściowa × 100. Z 120 zł na 84 zł to 30% rabatu."
+      },
+      {
+        "question": "Co z rabatem udzielonym po sprzedaży?",
+        "answer": "Wystawiasz fakturę korygującą, która zmniejsza wartość netto i VAT."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ustawa o podatku od towarów i usług, tekst jednolity Dz.U. 2025 poz. 775 (art. 19a, 29a, 106e, 106i, 106j)",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2025/775/text.pdf",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "markup",
+    "slug": "kalkulator-narzutu",
+    "name": "Kalkulator narzutu",
+    "short": "Koszt i narzut albo koszt i cena: widzisz cenę sprzedaży, zysk i marżę.",
+    "group": "Pricing and discounts",
+    "icon": "Tag",
+    "title": "Kalkulator narzutu: cena sprzedaży z kosztu | Invoicor",
+    "meta_description": "Oblicz narzut procentowy na koszt i wynikającą z niego cenę sprzedaży. Z różnicą między narzutem a marżą i sposobem przeliczania. Za darmo.",
+    "h1": "Kalkulator narzutu",
+    "subtitle": "Zacznij od kosztu: dodaj narzut, żeby zobaczyć cenę sprzedaży, albo wpisz cenę, żeby sprawdzić, jaki narzut stosujesz.",
+    "sections": [
+      {
+        "title": "Wzór",
+        "paragraphs": [
+          "Narzut liczy się od kosztu: zysk ÷ koszt × 100. Towar kupiony za 600 zł i sprzedany za 1000 zł daje 400 zł zysku, czyli narzut 66,67%. W drugą stronę: cena sprzedaży = koszt × (1 + narzut ÷ 100).",
+          "Przy koszcie 600 zł i narzucie 50% cena wynosi 900 zł. Zysk to 300 zł, ale to tylko 33,3% ceny sprzedaży. Dlatego zawsze trzeba wiedzieć, o którym procencie mowa."
+        ]
+      },
+      {
+        "title": "Narzut czy marża",
+        "paragraphs": [
+          "Oba wychodzą z tego samego zysku, ale dzielą go przez co innego: narzut przez koszt, marża przez cenę sprzedaży. Przy tej samej sprzedaży narzut jest zawsze wyższy: 66,67% wobec 40% w przykładzie z 600 i 1000 zł.",
+          "Przeliczenie, z procentami jako ułamkami: marża = narzut ÷ (1 + narzut), a narzut = marża ÷ (1 − marża). Narzut 25% to marża 20%, a narzut 60% to marża 37,5%."
+        ]
+      },
+      {
+        "title": "Ustalanie cen",
+        "paragraphs": [
+          "Narzut przydaje się, gdy wyceniasz coś, co kupujesz: materiały, części, pracę podwykonawców. Musi pokryć koszty stałe, godziny, których nie fakturujesz, i twój zysk, a nie tylko sam towar. Jeśli refakturujesz materiały, pokaż je w osobnej pozycji: klient widzi, za co płaci, a ty pilnujesz narzutu. Licz zawsze netto, bo VAT nie jest twoim przychodem."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Jak obliczyć narzut procentowy?",
+        "answer": "(Cena sprzedaży − koszt) ÷ koszt × 100. Przy koszcie 600 zł i cenie 1000 zł: 400 ÷ 600 = 66,67%."
+      },
+      {
+        "question": "Czym różni się narzut od marży?",
+        "answer": "Narzut liczy się od kosztu, marżę od ceny sprzedaży. Przy tej samej sprzedaży narzut jest zawsze wyższy."
+      },
+      {
+        "question": "Jak obliczyć cenę sprzedaży z narzutu?",
+        "answer": "Koszt × (1 + narzut). Przy koszcie 800 zł i narzucie 25%: 800 × 1,25 = 1000 zł netto."
+      },
+      {
+        "question": "Czy narzut 50% to marża 50%?",
+        "answer": "Nie. Narzut 50% na koszt 1000 zł daje cenę 1500 zł i marżę 33,3%."
+      },
+      {
+        "question": "Czy narzut liczy się od netto czy od brutto?",
+        "answer": "Od netto. VAT odprowadzasz do urzędu skarbowego, nie jest twoim przychodem ani zyskiem."
+      },
+      {
+        "question": "Jaki narzut przyjąć dla materiałów w usługach?",
+        "answer": "Taki, który pokryje zakup, transport, magazyn i ryzyko reklamacji. Zapisz go w kosztorysie, żeby klient wiedział z góry, jak liczysz cenę materiałów."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "key": "margin",
+    "slug": "kalkulator-marzy",
+    "name": "Kalkulator marży",
+    "short": "Cena i koszt albo koszt i docelowa marża: widzisz zysk i cenę, którą trzeba ustalić.",
+    "group": "Pricing and discounts",
+    "icon": "PiggyBank",
+    "title": "Kalkulator marży od ceny sprzedaży | Invoicor",
+    "meta_description": "Oblicz marżę procentową od ceny sprzedaży albo cenę potrzebną do docelowej marży. Z różnicą między marżą a narzutem. Za darmo.",
+    "h1": "Kalkulator marży",
+    "subtitle": "Wpisz cenę i koszt, żeby zobaczyć marżę, albo zacznij od kosztu i docelowej marży, żeby znaleźć właściwą cenę.",
+    "sections": [
+      {
+        "title": "Wzór",
+        "paragraphs": [
+          "Marżę liczy się od ceny sprzedaży: (cena − koszt) ÷ cena × 100. Towar sprzedany za 1000 zł, który kosztował 600 zł, daje 400 zł zysku, czyli marżę 40%. To część każdej sprzedaży, która zostaje u ciebie po zapłaceniu kosztu.",
+          "Cena dla docelowej marży: cena = koszt ÷ (1 − marża ÷ 100). Przy koszcie 600 zł i marży 40%: 600 ÷ 0,60 = 1000 zł. Doliczenie 40% do kosztu nie wystarczy: wyszłoby 840 zł, a marża tylko 28,6%."
+        ]
+      },
+      {
+        "title": "Marża czy narzut",
+        "paragraphs": [
+          "Marża odnosi się do ceny sprzedaży, narzut do kosztu. Przy tej samej sprzedaży marża jest zawsze niższa: 40% wobec 66,67% w przykładzie. Obie są poprawne, ale nie można ich ze sobą porównywać.",
+          "Marża nigdy nie dojdzie do 100%, bo oznaczałoby to zerowy koszt. Jeśli wychodzi więcej, liczysz od kosztu, czyli to narzut. Rozmawiając o marżach ze wspólnikami, bankiem czy biurem rachunkowym, zawsze mów, o który wskaźnik chodzi."
+        ]
+      },
+      {
+        "title": "Dlaczego warto śledzić marżę",
+        "paragraphs": [
+          "Marżę widać od razu w przychodach: przy 40% z każdych 1000 zł faktury zostaje 400 zł na koszty i zysk. Pokazuje też prawdziwy koszt rabatu: 10% rabatu przy cenie z 40% marży zabiera jedną czwartą zysku. Policz to przed negocjacjami, nie po nich."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Jak obliczyć marżę procentową?",
+        "answer": "(Cena sprzedaży − koszt) ÷ cena sprzedaży × 100. Przy cenie 1000 zł i koszcie 600 zł: 40%."
+      },
+      {
+        "question": "Jak obliczyć cenę dla określonej marży?",
+        "answer": "Koszt ÷ (1 − marża). Przy koszcie 600 zł i marży 40%: 600 ÷ 0,6 = 1000 zł."
+      },
+      {
+        "question": "Dlaczego marża jest niższa niż narzut?",
+        "answer": "Bo ten sam zysk dzielisz przez większą liczbę: cenę zamiast kosztu. 400 zł to 40% z 1000, ale 66,67% z 600."
+      },
+      {
+        "question": "Czy marża może przekroczyć 100%?",
+        "answer": "Nie. Wymagałoby to ujemnego kosztu. Wynik powyżej 100% to narzut liczony od kosztu."
+      },
+      {
+        "question": "Czy marżę liczy się od netto czy brutto?",
+        "answer": "Od netto. VAT nie jest częścią twojego zysku."
+      },
+      {
+        "question": "Jaka marża jest dobra?",
+        "answer": "To zależy od branży i kosztów stałych. Marża musi pokryć koszty prowadzenia firmy i dać zysk, więc licz wstecz: od miesięcznych kosztów do ceny, którą musisz ustalić."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "key": "deposit",
+    "slug": "kalkulator-zaliczki",
+    "name": "Kalkulator zaliczki",
+    "short": "Wartość zlecenia i zaliczka w procentach lub złotych: widzisz zaliczkę i pozostałą kwotę.",
+    "group": "Pricing and discounts",
+    "icon": "HandCoins",
+    "title": "Kalkulator zaliczki i faktura zaliczkowa | Invoicor",
+    "meta_description": "Oblicz zaliczkę w procentach lub w złotych i kwotę, która zostaje. Z zasadami VAT od zaliczki, terminem faktury zaliczkowej i KSeF. Za darmo.",
+    "h1": "Kalkulator zaliczki",
+    "subtitle": "Wpisz wartość zlecenia i zaliczkę: widzisz zaliczkę i kwotę, która zostaje, i możesz przygotować dokumenty.",
+    "sections": [
+      {
+        "title": "Jak liczyć",
+        "paragraphs": [
+          "Zaliczka to część całej kwoty, a reszta to pozostała należność. Przy remoncie kuchni za 20 000 zł i zaliczce 30% zaliczka wynosi 6000 zł, a pozostaje 14 000 zł. Faktura końcowa pokazuje całość, odejmuje zaliczki i dolicza VAT tylko od reszty.",
+          "Procent ustalasz w umowie lub w kosztorysie, zaznaczając, czy liczy się go od kwoty netto, czy brutto. Żaden przepis nie narzuca konkretnej wysokości."
+        ]
+      },
+      {
+        "title": "VAT od zaliczki i zadatku",
+        "paragraphs": [
+          "Jeśli przed wykonaniem usługi lub dostawą otrzymujesz całość lub część zapłaty, w tym przedpłatę, zaliczkę albo zadatek, obowiązek podatkowy powstaje w dniu otrzymania pieniędzy, w otrzymanej części. Fakturę zaliczkową wystawiasz najpóźniej 15. dnia miesiąca następującego po miesiącu, w którym otrzymano zapłatę.",
+          "W KSeF faktura zaliczkowa i faktura końcowa trafiają do systemu, a faktura końcowa wskazuje numery KSeF wszystkich faktur zaliczkowych. Zadatek różni się od zaliczki skutkami przy niewykonaniu umowy: jeśli jedna strona nie wykona umowy, druga może od niej odstąpić i zatrzymać zadatek albo żądać sumy dwukrotnie wyższej. Dla VAT oba traktuje się tak samo."
+        ]
+      },
+      {
+        "title": "Dokumenty",
+        "paragraphs": [
+          "Od 2026 r. faktury VAT między firmami w Polsce wystawia się w Krajowym Systemie e-Faktur (KSeF): od 1 lutego 2026 r. największe firmy, od 1 kwietnia 2026 r. pozostałe, a najmniejsze od 2027 r. PDF z Invoicora nie jest e-fakturą w KSeF: przyda się jako faktura pro forma, faktura dla konsumenta albo czytelna kopia. Przyciski powyżej przygotują PDF z zaliczką i z rozliczeniem końcowym, na przykład jako pro formę dla klienta."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Ile wynosi zwykle zaliczka?",
+        "answer": "To zależy od zlecenia: przepisy nie określają wysokości. Ustalasz ją w umowie lub kosztorysie."
+      },
+      {
+        "question": "Kiedy powstaje VAT od zaliczki?",
+        "answer": "W dniu otrzymania zaliczki, od otrzymanej kwoty. Dotyczy to też przedpłaty i zadatku."
+      },
+      {
+        "question": "Do kiedy wystawić fakturę zaliczkową?",
+        "answer": "Najpóźniej 15. dnia miesiąca następującego po miesiącu, w którym otrzymano zapłatę."
+      },
+      {
+        "question": "Czym różni się zadatek od zaliczki?",
+        "answer": "Przy niewykonaniu umowy: zadatek można zatrzymać albo żądać jego dwukrotności, zaliczka podlega zwrotowi. Dla VAT oba traktuje się tak samo."
+      },
+      {
+        "question": "Jak wystawić fakturę końcową?",
+        "answer": "Wpisz całą wartość zlecenia, odejmij zaliczki ze wskazaniem ich faktur (w KSeF ich numerów KSeF) i nalicz VAT od pozostałej kwoty."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ustawa o podatku od towarów i usług, tekst jednolity Dz.U. 2025 poz. 775 (art. 19a, 29a, 106e, 106i, 106j)",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2025/775/text.pdf",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Krajowy System e-Faktur (Ministerstwo Finansów)",
+        "url": "https://ksef.podatki.gov.pl/",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "early_discount",
+    "slug": "kalkulator-skonta",
+    "name": "Kalkulator skonta",
+    "short": "Kwota netto, skonto i terminy: widzisz skonto, kwotę do zapłaty i koszt rezygnacji ze skonta.",
+    "group": "Getting paid",
+    "icon": "Timer",
+    "title": "Kalkulator skonta za wcześniejszą zapłatę | Invoicor",
+    "meta_description": "Oblicz skonto za wcześniejszą zapłatę: kwotę po skoncie, ostatni dzień i roczny koszt rezygnacji dla klienta. Z zasadami VAT i korekty. Za darmo.",
+    "h1": "Kalkulator skonta",
+    "subtitle": "Wpisz kwotę netto, skonto i dwa terminy: widzisz kwotę po skoncie, ostatni dzień i ile kosztuje klienta późniejsza zapłata.",
+    "sections": [
+      {
+        "title": "Jak liczyć",
+        "paragraphs": [
+          "Skonto to rabat za wcześniejszą zapłatę, liczony od kwoty netto: netto × procent. Przy fakturze na 10 000 zł netto i skoncie 2% przy zapłacie w ciągu 10 dni, a inaczej w ciągu 30 dni, klient wybiera między 9800 zł w 10 dni a 10 000 zł 30. dnia. Kalkulator wylicza obie daty od daty faktury.",
+          "Pokazuje też, ile kosztuje rezygnacja ze skonta. Zapłata 20 dni później za cenę 200 zł to w przeliczeniu około 37% rocznie. To mocny argument dla klienta z wolną gotówką i realny koszt dla ciebie: porównaj go z kosztem czekania na pieniądze."
+        ]
+      },
+      {
+        "title": "Skonto i VAT",
+        "paragraphs": [
+          "Podstawa opodatkowania nie obejmuje obniżki ceny w formie rabatu z tytułu wcześniejszej zapłaty, a kwotę skonta podaje się na fakturze. Skonto jest jednak warunkowe: jeśli klient skorzysta z niego po wystawieniu faktury, w praktyce wystawia się fakturę korygującą, która zmniejsza podstawę i VAT.",
+          "W KSeF faktura korygująca także trafia do systemu. Ustal z biurem rachunkowym, jak rozliczasz skonto w swojej firmie. Od 2026 r. faktury VAT między firmami w Polsce wystawia się w Krajowym Systemie e-Faktur (KSeF): od 1 lutego 2026 r. największe firmy, od 1 kwietnia 2026 r. pozostałe, a najmniejsze od 2027 r. PDF z Invoicora nie jest e-fakturą w KSeF: przyda się jako faktura pro forma, faktura dla konsumenta albo czytelna kopia."
+        ]
+      },
+      {
+        "title": "Jak to zapisać",
+        "paragraphs": [
+          "Zapisz warunek z datami, nie tylko z dniami: „2% skonta przy zapłacie do 20 marca 2026 r.; w przeciwnym razie 10 000 zł do 9 kwietnia 2026 r.”. Jeśli klient zapłaci po terminie skonta, należy się pełna kwota. Między firmami pamiętaj, że termin zapłaty z umowy co do zasady nie może przekraczać 60 dni."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Jak obliczyć skonto?",
+        "answer": "Kwota netto × procent skonta. Dla 10 000 zł i 2%: 200 zł skonta, czyli 9800 zł netto przy szybkiej zapłacie."
+      },
+      {
+        "question": "Co oznacza 2/10 netto 30?",
+        "answer": "2% skonta przy zapłacie w ciągu 10 dni; w przeciwnym razie pełna kwota w ciągu 30 dni."
+      },
+      {
+        "question": "Czy skonto zmniejsza VAT?",
+        "answer": "Tak. Rabat za wcześniejszą zapłatę nie wchodzi do podstawy opodatkowania; po wystawieniu faktury rozlicza się go fakturą korygującą."
+      },
+      {
+        "question": "Czy klient może odliczyć skonto, gdy zapłaci po terminie?",
+        "answer": "Nie. Po terminie skonta należy się pełna kwota. Możesz to zaakceptować w drodze wyjątku, ale nie musisz."
+      },
+      {
+        "question": "Czy skonto 2% opłaca się klientowi?",
+        "answer": "Zwykle tak: 2% za zapłatę 20 dni wcześniej to w przeliczeniu około 37% odsetek rocznie. Dla ciebie to cena szybszych pieniędzy."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ustawa o podatku od towarów i usług, tekst jednolity Dz.U. 2025 poz. 775 (art. 19a, 29a, 106e, 106i, 106j)",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2025/775/text.pdf",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Ustawa o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych, tekst jednolity Dz.U. 2023 poz. 1790 (art. 4, 7, 8, 10)",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2023/1790/text.html",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "paypal_fee",
+    "slug": "kalkulator-prowizji-paypal",
+    "name": "Kalkulator prowizji PayPal",
+    "short": "Kwota, którą pobierasz lub chcesz dostać: widzisz prowizję PayPal i ile otrzymasz, wg polskiej stawki.",
+    "group": "Getting paid",
+    "icon": "Wallet",
+    "title": "Kalkulator prowizji PayPal dla firm w Polsce | Invoicor",
+    "meta_description": "Oblicz prowizję PayPal dla polskiego konta: 2,90% + 1,35 zł, dopłaty spoza EOG i kwotę, na którą wystawić rachunek, żeby dostać tyle, ile chcesz.",
+    "h1": "Kalkulator prowizji PayPal",
+    "subtitle": "Wpisz kwotę, którą pobierasz, albo tę, którą chcesz dostać: kalkulator obliczy prowizję PayPal według stawki dla polskiego konta.",
+    "sections": [
+      {
+        "title": "Stawka w Polsce",
+        "paragraphs": [
+          "Za transakcję handlową na polskie konto PayPal standardowa stawka to 2,90% plus 1,35 zł za płatność, gdy płacący jest w Polsce lub w EOG. Gdy płacący jest w Wielkiej Brytanii, dochodzi 1,29%, w pozostałych krajach 1,99%. Płatność kartą od osoby bez konta PayPal kosztuje 1,90% plus 1,35 zł.",
+          "Przy kwocie 1000 zł prowizja wynosi 30,35 zł: otrzymujesz 969,65 zł. Podana opłata stała dotyczy płatności w złotych; w innych walutach jest inna, a przy przewalutowaniu dochodzi marża na kursie."
+        ]
+      },
+      {
+        "title": "Dokładna kwota na koncie",
+        "paragraphs": [
+          "Żeby dostać dokładnie 1000 zł, nie wystarczy doliczyć 2,90%, bo PayPal pobiera procent także od tego, co doliczysz. Prawidłowy wzór to (1000 + 1,35) ÷ (1 − 0,029) = 1031,26 zł. PayPal zatrzyma 31,26 zł, a tobie zostanie 1000,00 zł. Kalkulator liczy to w trybie „Kwota, którą chcę dostać”."
+        ]
+      },
+      {
+        "title": "Przerzucić prowizję na klienta?",
+        "paragraphs": [
+          "Konsumentowi, który płaci kartą, nie możesz doliczać opłaty za sposób płatności. Zamiast pozycji „prowizja PayPal” wlicz koszt w ceny albo zaproponuj przelew lub BLIK jako główną formę płatności, a PayPal zostaw jako opcję. Od 2026 r. faktury VAT między firmami w Polsce wystawia się w Krajowym Systemie e-Faktur (KSeF): od 1 lutego 2026 r. największe firmy, od 1 kwietnia 2026 r. pozostałe, a najmniejsze od 2027 r. PDF z Invoicora nie jest e-fakturą w KSeF: przyda się jako faktura pro forma, faktura dla konsumenta albo czytelna kopia."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Ile kosztuje PayPal dla firmy w Polsce?",
+        "answer": "2,90% + 1,35 zł za płatność handlową z Polski lub EOG, plus 1,29% z Wielkiej Brytanii i 1,99% z pozostałych krajów."
+      },
+      {
+        "question": "Jak obliczyć prowizję PayPal?",
+        "answer": "Kwota × 2,90% + 1,35 zł. Dla 1000 zł: 29,00 + 1,35 = 30,35 zł, otrzymujesz 969,65 zł."
+      },
+      {
+        "question": "Na ile wystawić, żeby dostać 1000 zł na czysto?",
+        "answer": "(1000 + 1,35) ÷ 0,971 = 1031,26 zł. Po 31,26 zł prowizji zostaje 1000,00 zł."
+      },
+      {
+        "question": "Czy mogę doliczyć prowizję PayPal klientowi?",
+        "answer": "Nie konsumentowi płacącemu kartą. Najbezpieczniej wliczyć koszt w cenę albo najpierw zaproponować płatność bez prowizji."
+      }
+    ],
+    "sources": [
+      {
+        "title": "PayPal Polska: opłaty dla handlowców (pdf, 4 listopada 2026)",
+        "url": "https://www.paypalobjects.com/marketing/ua/pdf/PL/pl/pl-merchant-fees-4-november-2026.pdf",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "stripe_fee",
+    "slug": "kalkulator-prowizji-stripe",
+    "name": "Kalkulator prowizji Stripe",
+    "short": "Kwota, którą pobierasz lub chcesz dostać: widzisz prowizję Stripe i ile otrzymasz, wg polskiego cennika.",
+    "group": "Getting paid",
+    "icon": "CreditCard",
+    "title": "Kalkulator prowizji Stripe w Polsce | Invoicor",
+    "meta_description": "Oblicz prowizję Stripe w Polsce: 1,5% + 1 zł dla standardowych kart z EOG, 1,9% dla kart premium, karty międzynarodowe i Stripe Invoicing. Za darmo.",
+    "h1": "Kalkulator prowizji Stripe",
+    "subtitle": "Wpisz kwotę, którą pobierasz, albo tę, którą chcesz dostać: kalkulator obliczy prowizję Stripe według standardowego cennika dla Polski.",
+    "sections": [
+      {
+        "title": "Standardowy cennik",
+        "paragraphs": [
+          "W Polsce Stripe pobiera 1,5% plus 1 zł za płatność standardową kartą z EOG, bez opłaty miesięcznej i bez opłaty za uruchomienie. Karty premium z EOG kosztują 1,9% plus 1 zł, karty z Wielkiej Brytanii 2,5%, a karty międzynarodowe 3,25%; przewalutowanie dodaje 2%. Kalkulator pokazuje każdy przypadek.",
+          "Przy kwocie 1000 zł zapłaconej standardową kartą z EOG prowizja wynosi 16 zł: otrzymujesz 984 zł."
+        ]
+      },
+      {
+        "title": "Stripe Invoicing",
+        "paragraphs": [
+          "Jeśli wysyłasz faktury przez Stripe Invoicing, do prowizji za kartę dochodzi 0,4% od każdej opłaconej faktury w planie Starter. Pamiętaj jednak, że fakturę VAT dla firmy w Polsce wystawia się w KSeF; link do płatności Stripe możesz dołączyć do takiej faktury i wtedy płacisz tylko prowizję za kartę."
+        ]
+      },
+      {
+        "title": "Dokładna kwota na koncie",
+        "paragraphs": [
+          "Żeby dostać dokładnie 1000 zł przy standardowej karcie z EOG: (1000 + 1) ÷ (1 − 0,015) = 1016,24 zł. Stripe zatrzyma 16,24 zł, a tobie zostanie 1000,00 zł. Tak jak przy PayPal, konsumentowi płacącemu kartą nie doliczysz opłaty za sposób płatności: lepiej wlicz koszt w ceny."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Ile kosztuje Stripe w Polsce?",
+        "answer": "1,5% + 1 zł za płatność standardową kartą z EOG, 1,9% + 1 zł za kartę premium z EOG, więcej za karty brytyjskie i międzynarodowe, plus 2% przy przewalutowaniu."
+      },
+      {
+        "question": "Czy Stripe Invoicing kosztuje dodatkowo?",
+        "answer": "Tak, 0,4% od opłaconej faktury w planie Starter, oprócz prowizji za kartę."
+      },
+      {
+        "question": "Na ile wystawić, żeby dostać 1000 zł na czysto?",
+        "answer": "(1000 + 1) ÷ 0,985 = 1016,24 zł przy standardowej karcie z EOG."
+      },
+      {
+        "question": "Czy Stripe ma opłatę miesięczną?",
+        "answer": "Nie, standardowy cennik nie ma opłaty miesięcznej ani opłaty za uruchomienie. Płacisz tylko od udanych płatności."
+      },
+      {
+        "question": "Co, jeśli klient zapłaci w euro?",
+        "answer": "Jeśli płatność trzeba przewalutować na złote, dochodzi 2% do prowizji za kartę. Fakturując w złotych, unikasz tego kosztu."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Stripe: cennik (Polska)",
+        "url": "https://stripe.com/pl/pricing",
+        "checked": "2026-11-29"
+      }
+    ]
+  }
+]
