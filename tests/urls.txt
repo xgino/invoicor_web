@@ -37,6 +37,7 @@
 /sv/vad-ska-sta-pa-en-faktura
 /sv/omvand-betalningsskyldighet-faktura
 /da/krav-til-faktura
+/da/omvendt-betalingspligt-faktura
 /da/haandvaerkerfradrag-faktura
 /nb/krav-til-faktura
 /de/rechnung-pflichtangaben

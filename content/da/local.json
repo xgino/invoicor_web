@@ -432,5 +432,186 @@
       "cta": "Lav faktura",
       "hub": "Fakturaregler"
     }
+  },
+  {
+    "slug": "omvendt-betalingspligt-faktura",
+    "kind": "topic",
+    "translation_of": "reverse-charge-invoice",
+    "country": "Danmark og EU",
+    "title": "Faktura med omvendt betalingspligt til EU-kunder | Invoicor",
+    "meta_description": "Fakturér uden moms til en virksomhed i et andet EU-land: begge momsnumre, påtegningen ”omvendt betalingspligt”, senest den 15. og EU-salg uden moms.",
+    "h1": "Faktura med omvendt betalingspligt til kunder i EU",
+    "subtitle": "Hvornår du ikke lægger moms på til en virksomhed i et andet EU-land, hvad fakturaen så skal indeholde, og hvordan du tjekker kundens momsnummer.",
+    "answer": "Sælger du ydelser til en virksomhed i et andet EU-land, eller sender du varer dertil, lægger du som regel ikke dansk moms på: kunden betaler momsen i sit eget land. Fakturaen skal være en fuld faktura med dit og kundens momsnummer, uden momsbeløb og med påtegningen ”omvendt betalingspligt” ved ydelser eller ”momsfritaget” ved varer. Den udstedes senest den 15. i måneden efter, og salget indberettes både på momsangivelsen og under EU-salg uden moms.",
+    "preset": {
+      "currency": "EUR",
+      "tax_rate": 0,
+      "label": "Ingen moms: 0 %, med påtegningen ”omvendt betalingspligt”"
+    },
+    "checklist": [
+      {
+        "title": "Dit momsnummer med DK foran",
+        "text": "Fx DK12345678 (momsbekendtgørelsens § 102)."
+      },
+      {
+        "title": "Kundens momsnummer",
+        "text": "Med landekoden foran, fx DE eller SE; tjek det i VIES."
+      },
+      {
+        "title": "Påtegningen ”omvendt betalingspligt”",
+        "text": "Ved ydelser, hvor kunden betaler momsen; ”reverse charge” eller en henvisning til reglen er også nok (momsbekendtgørelsens § 62, stk. 1)."
+      },
+      {
+        "title": "Ved varer: ”momsfritaget”",
+        "text": "Eller en henvisning til momslovens § 34, stk. 1, eller artikel 138, fx ”0-sats” (§ 62, stk. 2)."
+      },
+      {
+        "title": "Intet momsbeløb",
+        "text": "Momssats 0 %: kunden afregner momsen i sit land."
+      },
+      {
+        "title": "Udstedt senest den 15. i måneden efter",
+        "text": "Efter den måned, hvor leveringen skete (momslovens § 52 b)."
+      },
+      {
+        "title": "Alt det, en fuld faktura skal have",
+        "text": "Fakturadato, fortløbende nummer, navne og adresser, leverancen, leveringsdato og beløb."
+      }
+    ],
+    "sections": [
+      {
+        "id": "hvornaar",
+        "heading": "Hvornår omvendt betalingspligt gælder",
+        "paragraphs": [
+          "Ved de fleste ydelser til en virksomhed er leveringsstedet der, hvor kunden er etableret. Er kunden i et andet EU-land, er det kunden, der betaler momsen der, og du skriver ingen dansk moms på fakturaen. Sender du varer til en virksomhed i et andet EU-land, er leverancen momsfritaget, når kunden har et gyldigt momsnummer i et andet EU-land og varerne forlader Danmark.",
+          "Det gælder kun mellem virksomheder. Sælger du til private i andre EU-lande, gælder andre regler, ofte med Moms One Stop Shop. Har kunden ikke et gyldigt momsnummer, lægger du som regel dansk moms på som ved et salg i Danmark."
+        ]
+      },
+      {
+        "id": "tjek",
+        "heading": "Tjek kundens momsnummer",
+        "paragraphs": [
+          "Tjek kundens momsnummer i VIES, Europa-Kommissionens system, før du fakturerer uden moms. Er nummeret ugyldigt, er det ikke registreret til handel inden for EU, ikke aktiveret endnu, eller det findes ikke. Gem resultatet, så du kan vise det ved en kontrol. Mangler betingelserne for momsfritagelse, fx en korrekt faktura eller indberetningen af EU-salget, kan fritagelsen falde bort."
+        ]
+      },
+      {
+        "id": "indberetning",
+        "heading": "Frister og indberetning",
+        "paragraphs": [
+          "Fakturaen skal udstedes senest den 15. i måneden efter den måned, hvor du leverede varerne eller ydelsen. Værdien af salget indberetter du to steder i TastSelv Erhverv: på momsangivelsen i rubrik B inden for din normale frist og under EU-salg uden moms senest den 25. i hver måned. Beløbet skal være det samme begge steder, og du indberetter kun for måneder med EU-salg.",
+          "Fakturaen kan du sende som PDF: e-faktura via Nemhandel kræves kun ved salg til offentlige myndigheder. På EU-plan bliver e-faktura og digital indberetning reglen for handel mellem virksomheder i forskellige EU-lande fra den 1. juli 2030."
+        ]
+      },
+      {
+        "id": "indenlandsk",
+        "heading": "Omvendt betalingspligt inden for Danmark",
+        "paragraphs": [
+          "Omvendt betalingspligt findes også ved visse salg mellem danske virksomheder, fx investeringsguld, CO2-kvoter, metalskrot, mobiltelefoner, tablets og bærbare computere samt gas og elektricitet til videreforhandlere. Også her skal fakturaen have påtegningen ”omvendt betalingspligt”. Den her side handler om kunder i andre EU-lande."
+        ]
+      },
+      {
+        "id": "invoicor",
+        "heading": "I Invoicor og den gratis generator",
+        "paragraphs": [
+          "Skriv dit momsnummer med DK foran under dine oplysninger og kundens momsnummer under kundens, sæt momssatsen til 0 %, og skriv ”omvendt betalingspligt” (ved varer: ”momsfritaget, jf. momslovens § 34, stk. 1”) i bemærkningerne. Knappen på siden åbner generatoren med 0 % allerede valgt."
+        ]
+      }
+    ],
+    "sample": {
+      "title": "Eksempel: faktura med omvendt betalingspligt til en tysk virksomhed",
+      "intro": "En freelanceudvikler i Aarhus fakturerer en virksomhed i Berlin for app-udvikling i november 2026.",
+      "body": "Holm Udvikling\nÅboulevarden 10, 8000 Aarhus C\nCVR-nr. 12345678 · Momsnr. DK12345678\n\nTil: Nordlicht GmbH, Hauptstraße 5, 10115 Berlin, Tyskland\nMomsnr. DE123456789\n\nFaktura nr. 2026-0131\nFakturadato: 30.11.2026\nLeveringsperiode: 3.-28. november 2026\n\nApp-udvikling, november: 40 timer × 85,00 € = 3.400,00 €\n\nI alt ekskl. moms: 3.400,00 €\nMoms 0 %: 0,00 €\nAt betale: 3.400,00 €\n\nOmvendt betalingspligt.\nForfaldsdato: 30.12.2026."
+    },
+    "sources": [
+      {
+        "title": "Skattestyrelsen, Den juridiske vejledning: A.B.3.3.1.5 Leverancer til andre EU-lande og omvendt betalingspligt",
+        "url": "https://info.skat.dk/data.aspx?oid=2068790",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Skattestyrelsen, Den juridiske vejledning: A.B.3.3.1.4 Fakturaens indhold, fuld faktura",
+        "url": "https://info.skat.dk/data.aspx?oid=2068789",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Skat.dk: indberet din handel med udlandet (EU-salg uden moms)",
+        "url": "https://skat.dk/erhverv/moms/moms-ved-handel-med-udlandet/indberet-din-handel-med-udlandet",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Europa-Kommissionen: VIES, tjek momsnummer",
+        "url": "https://ec.europa.eu/taxation_customs/vies/",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Direktiv (EU) 2025/516 (moms i den digitale tidsalder)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202500516",
+        "checked": "2026-11-29"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hvornår lægger jeg ikke moms på til en kunde i EU?",
+        "answer": "Når kunden er en virksomhed i et andet EU-land med et gyldigt momsnummer: ved de fleste ydelser og ved varer, der sendes til kundens land."
+      },
+      {
+        "question": "Hvad skal der stå på fakturaen?",
+        "answer": "Begge momsnumre, intet momsbeløb og ”omvendt betalingspligt” ved ydelser eller ”momsfritaget” ved varer. Det skal være en fuld faktura."
+      },
+      {
+        "question": "Hvornår skal fakturaen udstedes?",
+        "answer": "Senest den 15. i måneden efter den måned, hvor leveringen skete."
+      },
+      {
+        "question": "Hvor indberetter jeg salget?",
+        "answer": "På momsangivelsen i rubrik B og under EU-salg uden moms i TastSelv Erhverv senest den 25. i hver måned, med samme beløb begge steder."
+      },
+      {
+        "question": "Må jeg sende fakturaen som PDF?",
+        "answer": "Ja. E-faktura via Nemhandel kræves kun ved salg til offentlige myndigheder."
+      },
+      {
+        "question": "Gælder det også kunder i Storbritannien, Norge eller Schweiz?",
+        "answer": "Nej, de er ikke med i EU's momssystem. Salget skal ikke på EU-salg uden moms, og reglerne for eksport gælder i stedet."
+      }
+    ],
+    "links": [
+      {
+        "title": "Lav faktura gratis",
+        "href": "/da/lav-faktura"
+      },
+      {
+        "title": "Krav til faktura i Danmark",
+        "href": "/da/krav-til-faktura"
+      },
+      {
+        "title": "Faktura uden moms",
+        "href": "/da/skabeloner/faktura-uden-moms"
+      },
+      {
+        "title": "Proformafaktura",
+        "href": "/da/proformafaktura"
+      },
+      {
+        "title": "Kreditnota",
+        "href": "/da/lav-kreditnota"
+      },
+      {
+        "title": "Momsberegner",
+        "href": "/da/vaerktoejer/momsberegner"
+      }
+    ],
+    "labels": {
+      "eyebrow": "Fakturaregler",
+      "short": "Kort sagt",
+      "checklist": "Det skal stå på fakturaen",
+      "sample": "Eksempel på faktura",
+      "faq": "Ofte stillede spørgsmål",
+      "sources": "Kilder",
+      "checked": "tjekket",
+      "links": "Se også",
+      "cta": "Lav faktura",
+      "hub": "Fakturaregler"
+    }
   }
 ]

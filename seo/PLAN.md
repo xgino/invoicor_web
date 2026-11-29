@@ -8,7 +8,7 @@
 > exists today: [PAGES.md](PAGES.md). Data: [pages/](pages/) (`id`, `brief`,
 > `avoid`), groups and tasks: `scripts/pages-items.mjs`. After any change: `npm run pages`.
 
-**638 / 4,000 pages live** (16%) · planned: 607 English and local pages + 4,956 language versions · **6,201 when everything is built** (fewer after the demand gate parks the weak ones)
+**639 / 4,000 pages live** (16%) · planned: 607 English and local pages + 4,955 language versions · **6,201 when everything is built** (fewer after the demand gate parks the weak ones)
 
 ## How to run
 
@@ -40,7 +40,7 @@ Say which: "do D4" (one page and its language versions), "do D4-de" (one languag
 | [Industry pages ("invoice app for …")](#industry-pages-invoice-app-for--i) | I1–I239 | 20 | 47 | 102 | 10/1289 |
 | [Compare pages ("{competitor} alternative")](#compare-pages-competitor-alternative-c) | C1–C97 | 11 | 36 | 57 | none |
 | [Free tools](#free-tools-tl) | TL1–TL113 | 10 | 17 | 71 | 141/671 |
-| [Country pages (English)](#country-pages-english-ct) | CT1–CT39 | 6 | 23 | 16 | 5/7 |
+| [Country pages (English)](#country-pages-english-ct) | CT1–CT39 | 6 | 23 | 16 | 6/7 |
 | [Local pages (in the country's own language)](#local-pages-in-the-countrys-own-language-lo) | LO1–LO74 | 8 | 4 | 60 | none |
 | [Generators](#generators-g) | G1–G10 | 3 | 9 | 0 | 52/52 |
 | [Guides](#guides-gu) | GU1–GU10 | 1 | 10 | 0 | 0/90 |
@@ -1400,7 +1400,7 @@ Rules: [RULES.md § CT · Country pages (English)](RULES.md#ct--country-pages-en
 
 ### CT1–CT7: Country pages I (English-speaking countries + EU reverse charge)
 
-- [x] **CT1–CT7** · 7/7 live · needs task S3 · [languages](#ct1ct7-in-every-language): 5/7
+- [x] **CT1–CT7** · 7/7 live · needs task S3 · [languages](#ct1ct7-in-every-language): 6/7
   - [x] **CT1** [/invoice-generator-uk](https://invoicor.com/invoice-generator-uk) uk vat invoice requirements
   - [x] **CT3** [/invoice-generator-australia](https://invoicor.com/invoice-generator-australia) tax invoice australia
   - [x] **CT5** [/invoice-generator-canada](https://invoicor.com/invoice-generator-canada) gst hst invoice canada
@@ -2519,7 +2519,7 @@ Country pages I (English-speaking countries + EU reverse charge) · 1 pages
 - [x] [**CT1–CT7 in French**](plan/languages/fr.md#ct1ct7-in-french) · 1/1
 - [x] [**CT1–CT7 in Dutch**](plan/languages/nl.md#ct1ct7-in-dutch) · 1/1
 - [x] [**CT1–CT7 in Swedish**](plan/languages/sv.md#ct1ct7-in-swedish) · 1/1
-- [ ] [**CT1–CT7 in Danish**](plan/languages/da.md#ct1ct7-in-danish) · 0/1
+- [x] [**CT1–CT7 in Danish**](plan/languages/da.md#ct1ct7-in-danish) · 1/1
 - [ ] [**CT1–CT7 in Norwegian (Bokmål)**](plan/languages/nb.md#ct1ct7-in-norwegian-bokmål) · 0/1
 - [ ] [**CT1–CT7 in Italian**](plan/languages/it.md#ct1ct7-in-italian) · 0/0
 - [ ] [**CT1–CT7 in Portuguese**](plan/languages/pt.md#ct1ct7-in-portuguese) · 0/0
