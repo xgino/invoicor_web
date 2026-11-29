@@ -179,6 +179,58 @@
     "updated": "2026-11-18",
     "hash": "fc0f2ed51d886e35"
   },
+  "/da/brancher": {
+    "updated": "2026-11-30",
+    "hash": "15ca5e0a0a362f05"
+  },
+  "/da/brancher/fakturaprogram-haandvaerker": {
+    "updated": "2026-11-30",
+    "hash": "b68af87208e76c94"
+  },
+  "/da/brancher/faktureringsprogram-elektriker": {
+    "updated": "2026-11-30",
+    "hash": "192d351bdbcf1f87"
+  },
+  "/da/brancher/faktureringsprogram-enkeltmandsvirksomhed": {
+    "updated": "2026-11-30",
+    "hash": "41ca3d3de7b8073f"
+  },
+  "/da/brancher/faktureringsprogram-fotograf": {
+    "updated": "2026-11-30",
+    "hash": "ebea1cd7cefe32a8"
+  },
+  "/da/brancher/faktureringsprogram-freelancer": {
+    "updated": "2026-11-30",
+    "hash": "fac2db1d7e524bde"
+  },
+  "/da/brancher/faktureringsprogram-grafisk-designer": {
+    "updated": "2026-11-30",
+    "hash": "08a433346219722a"
+  },
+  "/da/brancher/faktureringsprogram-konsulent": {
+    "updated": "2026-11-30",
+    "hash": "d93e3c43a13f5003"
+  },
+  "/da/brancher/faktureringsprogram-maler": {
+    "updated": "2026-11-30",
+    "hash": "c1955856c453fd44"
+  },
+  "/da/brancher/faktureringsprogram-rengoeringsfirma": {
+    "updated": "2026-11-30",
+    "hash": "fc93316b4c1f0364"
+  },
+  "/da/brancher/faktureringsprogram-toemrer": {
+    "updated": "2026-11-30",
+    "hash": "547ca68dbd599a8d"
+  },
+  "/da/brancher/faktureringsprogram-vinduespudser": {
+    "updated": "2026-11-30",
+    "hash": "909ff2070d58e2d8"
+  },
+  "/da/brancher/faktureringsprogram-vvs": {
+    "updated": "2026-11-30",
+    "hash": "33f8bc44d445263e"
+  },
   "/da/guides": {
     "updated": "2026-11-29",
     "hash": "59de32c32bb5edab"
@@ -288,16 +340,16 @@
     "hash": "a599b1a87a0da95d"
   },
   "/da/skabeloner/faktura-elektriker": {
-    "updated": "2026-11-28",
-    "hash": "6acda7101f638ea8"
+    "updated": "2026-11-30",
+    "hash": "9d6ebf4406980271"
   },
   "/da/skabeloner/faktura-konsulent": {
     "updated": "2026-11-28",
     "hash": "3a70f60215b04f13"
   },
   "/da/skabeloner/faktura-maler": {
-    "updated": "2026-11-28",
-    "hash": "bd03f8cc7f21ce1f"
+    "updated": "2026-11-30",
+    "hash": "ca688e89e89e6218"
   },
   "/da/skabeloner/faktura-murer": {
     "updated": "2026-11-28",
@@ -308,28 +360,28 @@
     "hash": "222ef5912f4dd0a7"
   },
   "/da/skabeloner/faktura-rengoering": {
-    "updated": "2026-11-28",
-    "hash": "c29e55c767fca6f0"
+    "updated": "2026-11-30",
+    "hash": "4d2f38b60cfa20dc"
   },
   "/da/skabeloner/faktura-timer": {
     "updated": "2026-11-28",
     "hash": "6dadcf6372d624b3"
   },
   "/da/skabeloner/faktura-toemrer": {
-    "updated": "2026-11-28",
-    "hash": "cfea1c7762af5bc5"
+    "updated": "2026-11-30",
+    "hash": "1f7c861c5d7b86df"
   },
   "/da/skabeloner/faktura-uden-moms": {
     "updated": "2026-11-28",
     "hash": "9278be55e86aeb17"
   },
   "/da/skabeloner/faktura-vinduespudser": {
-    "updated": "2026-11-28",
-    "hash": "5a2f151a62e5a995"
+    "updated": "2026-11-30",
+    "hash": "1fbb90135f3e154b"
   },
   "/da/skabeloner/faktura-vvs": {
-    "updated": "2026-11-28",
-    "hash": "6c52695e743444b7"
+    "updated": "2026-11-30",
+    "hash": "84fc72d42801faea"
   },
   "/da/skabeloner/faktura-ydelser": {
     "updated": "2026-11-28",

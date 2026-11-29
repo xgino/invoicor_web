@@ -24,6 +24,7 @@ P3-es,/es/sectores,es,live,2026-11-27,hub,yes,programa de facturación por secto
 P3-fr,/fr/metiers,fr,live,2026-11-27,hub,yes,logiciel de facturation par métier,,,,,key from the URL or title (npm run pages); check it,,,/industries,,
 P3-nl,/nl/branches,nl,live,2026-11-27,hub,yes,factuursoftware per branche,,,,,key from the URL or title (npm run pages); check it,,,/industries,,
 P3-sv,/sv/branscher,sv,live,2026-11-27,hub,yes,fakturering per bransch,,,,,key from the URL or title (npm run pages); check it,,,/industries,,
+P3-da,/da/brancher,da,live,2026-11-27,hub,yes,faktureringsprogram efter branche,,,,,key from the URL or title (npm run pages); check it,,,/industries,,
 P4,/compare,en,live,2026-11-18,hub,en-only,invoice app alternatives,best invoice app; invoice app comparison,compare,23,,,,,,,
 P5,/help,en,live,2026-11-18,support,yes,invoicor help,invoicor faq,support,24,,,,,,,
 P5-de,/de/hilfe,de,live,2026-11-18,support,yes,hilfe und häufige fragen,,,,,key from the URL or title (npm run pages); check it,,,/help,,

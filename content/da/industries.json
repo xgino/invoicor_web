@@ -1,1 +1,1709 @@
-[]
+[
+  {
+    "slug": "faktureringsprogram-vvs",
+    "translation_of": "plumbers-hvac",
+    "industry": "VVS-installatører",
+    "icon": "Droplets",
+    "color": "blue",
+    "title": "Faktureringsprogram til VVS-installatører | Invoicor",
+    "meta_description": "Faktureringsprogram til VVS: kørsel, arbejdsløn og dele på hver sin linje, så kunden kan bruge det grønne håndværkerfradrag. Pdf-faktura fra din iPhone.",
+    "badge_text": "VVS og varme",
+    "h1": "Faktureringsprogrammet til VVS: fakturaen klar, før du har pakket værktøjet",
+    "subtitle": "En utæt vandhane en tirsdag, service på en varmepumpe en torsdag: kunden vil kunne genkende kørslen, timerne og hver del. Med Invoicor laver VVS-installatører fakturaen på iPhonen hos kunden, med arbejdslønnen for sig, så det grønne håndværkerfradrag kan bruges. Invoicor laver pdf-fakturaer; ikke tilbud, ordrestyring, e-fakturaer til det offentlige eller bogføring.",
+    "stats_label": "VVS i korte træk",
+    "industry_stats": [
+      {
+        "label": "Moms",
+        "value": "25 % på arbejdsløn og materialer"
+      },
+      {
+        "label": "Fradrag",
+        "value": "Grønt håndværkerfradrag, 9.000 kr. pr. person i 2026"
+      },
+      {
+        "label": "Faktura",
+        "value": "Arbejdsløn for sig, betalt elektronisk"
+      }
+    ],
+    "industry_mistakes_title": "Fejl VVS-installatører laver på fakturaen",
+    "industry_mistake_1_title": "Arbejdsløn gemt i delene.",
+    "industry_mistake_1_text": "Står timerne og varmepumpens dele i én linje, kan kunden ikke se, hvor meget der giver fradrag. Skriv arbejdslønnen for sig, delene for sig og kørslen for sig, så kunden kan indberette det rigtige beløb.",
+    "industry_mistake_2_title": "Fradrag lovet på det forkerte arbejde.",
+    "industry_mistake_2_text": "Det grønne fradrag dækker blandt andet varmepumper og service på dem, kloak- og drænarbejde. En ny blandingsbatteri eller et nyt toilet står ikke på listen. Lov aldrig kunden fradraget: det er Skattestyrelsen, der afgør det.",
+    "industry_mistake_3_title": "Kontant betaling.",
+    "industry_mistake_3_text": "Fradraget kræver, at kunden betaler elektronisk. Tager du imod kontanter, mister kunden fradraget, og det er dig, der får skylden. Skriv kontonummer eller din betalingslink på fakturaen.",
+    "features_title": "Sådan fakturerer VVS-installatører med Invoicor",
+    "feature_1_title": "Dele og timepris gemt",
+    "feature_1_text": "Gem kørsel, timepris, akuttillæg og dine faste dele som produkter: blandingsbatteri, filter, ventil. Hos kunden vælger du linjerne og skriver antal; Invoicor regner subtotal, moms og total.",
+    "feature_2_title": "Adresse og dato i bemærkningerne",
+    "feature_2_text": "Der er ikke et felt til arbejdsdatoen: skriv dato og adresse i bemærkningerne sammen med arbejdslønnen inklusive moms, så kunden ved, hvilket beløb der kan indberettes. Pdf'en har dit logo på en af 31 skabeloner.",
+    "feature_3_title": "Den årlige service med ét tryk",
+    "feature_3_text": "Samme varmepumper hvert efterår: kopiér sidste års faktura, den får næste nummer, og du retter datoen. Send pdf'en på mail, iMessage eller WhatsApp, og markér den som \"Paid\", når pengene er kommet.",
+    "expert_tip_title": "Pro-tip: skriv lønnen inklusive moms i bemærkningerne",
+    "expert_tip_text": "Skattestyrelsen anbefaler arbejdslønnen uden moms på linjen, men kunden trækker lønnen inklusive moms. Skriv begge tal i bemærkningerne, så slipper kunden for at gange med 1,25, og du slipper for opkaldet.",
+    "real_scenario_title": "Service på en varmepumpe i Aarhus",
+    "real_scenario_text": "En villaejer i Aarhus har fået serviceret sin luft-til-vand-varmepumpe. Inden du kører, åbner du Invoicor: kørsel 395,00 kr., arbejdsløn 2,5 timer à 595,00 kr. (1.487,50 kr.) og filter og tætninger 340,00 kr.. Subtotal 2.222,50 kr., moms 25 % 555,63 kr., i alt 2.778,13 kr.. I bemærkningerne: dato, adresse og arbejdsløn inklusive moms 1.859,38 kr. til det grønne håndværkerfradrag. Kunden betaler med bankoverførsel samme dag.",
+    "line_items_title": "Typiske linjer på en VVS-faktura",
+    "common_line_items": [
+      {
+        "name": "Kørsel",
+        "desc": "Fast pris eller pr. zone.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Arbejdsløn",
+        "desc": "Timer og timepris, for sig.",
+        "type": "Pr. time"
+      },
+      {
+        "name": "Akuttillæg",
+        "desc": "Aften, weekend, helligdag.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Service på varmepumpe",
+        "desc": "Type og model.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Blandingsbatteri eller ventil",
+        "desc": "Mærke og model.",
+        "type": "Pr. stk."
+      },
+      {
+        "name": "Kloak og dræn",
+        "desc": "Arbejdets art og sted.",
+        "type": "Pr. time"
+      },
+      {
+        "name": "Småmaterialer",
+        "desc": "Pakninger, fittings.",
+        "type": "Materialer"
+      }
+    ],
+    "industry_glossary_title": "Ord fra VVS-faget",
+    "industry_glossary": [
+      {
+        "term": "Grønt håndværkerfradrag",
+        "definition": "Fradrag for arbejdsløn til blandt andet varmepumper, isolering og kloak, 9.000 kr. pr. person i 2026."
+      },
+      {
+        "term": "Regningsarbejde",
+        "definition": "Arbejde uden fast pris, hvor timer og materialer faktureres efter forbrug."
+      },
+      {
+        "term": "Overslag",
+        "definition": "Et skøn over prisen; det er en aftale, ikke en lovbestemt grænse."
+      },
+      {
+        "term": "Fuld faktura",
+        "definition": "Kræves for arbejde, der giver fradrag; en forenklet faktura er ikke nok."
+      },
+      {
+        "term": "EAN-nummer",
+        "definition": "Det nummer, en offentlig myndighed modtager e-fakturaer på."
+      }
+    ],
+    "tax_or_compliance_title": "Moms, håndværkerfradrag og e-faktura",
+    "tax_or_compliance_text": "Der er 25 % moms på både arbejdsløn og materialer, og Invoicor bruger én momssats pr. faktura. Det grønne håndværkerfradrag gælder arbejdsløn i en eksisterende bolig, blandt andet til varmepumper, service på dem og kloakarbejde, med et loft på 9.000 kr. pr. person i 2026. Kunden betaler elektronisk og trækker selv fradraget på skat.dk; din opgave er en fuld faktura med dato, adresse, arbejdets art, dit CVR-nummer og arbejdslønnen for sig, helst uden moms, som Skattestyrelsen anbefaler. Kun en momsregistreret virksomhed kan give kunden fradrag. Danmark har ikke omvendt betalingspligt for byggeydelser mellem danske virksomheder: som underentreprenør fakturerer du med moms. Er der ikke aftalt en frist, løber renten fra 30 dage efter, at du har sendt fakturaen (renteloven § 3); renten er Nationalbankens udlånsrente plus 8 procentpoint, over for virksomheder kan du kræve 310 kr. i kompensation én gang pr. faktura, og rykkergebyrer er højst 100 kr. pr. rykker. Til private og andre virksomheder er en pdf-faktura fin. Fakturaer til offentlige myndigheder skal sendes som e-faktura via Nemhandel til myndighedens EAN-nummer, og det kan Invoicor ikke. Invoicor er ikke et registreret bogføringssystem. Er din virksomhed omfattet af kravet om digital bogføring (personligt ejede virksomheder fra 2026, når nettoomsætningen har været over 300.000 kr. to år i træk; selskaber allerede nu), lægger du pdf'en ind som bilag i dit bogføringssystem. Fakturaer gemmer du i 5 år fra udgangen af regnskabsåret.",
+    "faq_title": "Spørgsmål fra VVS-installatører",
+    "faqs": [
+      {
+        "question": "Hvem er Invoicor til?",
+        "answer": "Til VVS-installatører og små firmaer, der fakturerer private kunder på stedet. Tilbud, ordrestyring, lager, e-faktura til det offentlige og bogføring har du i andre systemer."
+      },
+      {
+        "question": "Hvordan skal fakturaen se ud til håndværkerfradrag?",
+        "answer": "En fuld faktura med dato, adresse, arbejdets art, dit CVR-nummer og arbejdslønnen på sin egen linje, adskilt fra materialer og kørsel. Kunden betaler elektronisk og indberetter selv på skat.dk."
+      },
+      {
+        "question": "Kan jeg lave et tilbud i Invoicor?",
+        "answer": "Nej. Invoicor laver kun fakturaer. Lav tilbuddet, som du plejer, og henvis til det i fakturaens bemærkninger, så kunden kan se, at linjer og priser passer."
+      },
+      {
+        "question": "Skal jeg lægge moms på, når jeg arbejder for en anden VVS-virksomhed?",
+        "answer": "Ja. Danmark har ikke omvendt betalingspligt for byggeydelser mellem danske virksomheder, så du fakturerer med 25 % moms."
+      },
+      {
+        "question": "Kan jeg fakturere en kommune?",
+        "answer": "Ikke med Invoicor: kommuner og andre myndigheder skal have en e-faktura via Nemhandel til deres EAN-nummer. Til private og virksomheder er pdf'en fin."
+      }
+    ],
+    "cta_title": "Din næste VVS-faktura fra iPhonen.",
+    "related": [
+      {
+        "name": "Elektrikere",
+        "slug": "faktureringsprogram-elektriker"
+      },
+      {
+        "name": "Håndværkere",
+        "slug": "fakturaprogram-haandvaerker"
+      }
+    ]
+  },
+  {
+    "slug": "faktureringsprogram-elektriker",
+    "translation_of": "electricians",
+    "industry": "Elektrikere",
+    "icon": "Zap",
+    "color": "yellow",
+    "title": "Faktureringsprogram til elektrikere | Invoicor",
+    "meta_description": "Faktureringsprogram til elektrikere: arbejdsløn, materialer og kørsel adskilt, service- og grønt fradrag forklaret, pdf-faktura fra iPhonen hos kunden.",
+    "badge_text": "Elektrikere og el-installatører",
+    "h1": "Faktureringsprogrammet til elektrikere: send fakturaen, når lyset er tændt",
+    "subtitle": "En ny tavle eller en tyverialarm ses ikke, når skabslågen er lukket, men på fakturaen skal den kunne ses. Med Invoicor laver elektrikere fakturaen på iPhonen, med arbejdsløn, materialer og kørsel på hver sin linje. Invoicor laver pdf-fakturaer; ikke tilbud, ordrestyring, e-fakturaer til det offentlige eller bogføring.",
+    "stats_label": "Elektrikere i korte træk",
+    "industry_stats": [
+      {
+        "label": "Moms",
+        "value": "25 % på det hele"
+      },
+      {
+        "label": "Fradrag",
+        "value": "Solceller grønt fradrag, tyverialarm servicefradrag"
+      },
+      {
+        "label": "Ikke fradrag",
+        "value": "Nye grupper og stikkontakter"
+      }
+    ],
+    "industry_mistakes_title": "Fejl elektrikere laver på fakturaen",
+    "industry_mistake_1_title": "Fradrag på det forkerte arbejde.",
+    "industry_mistake_1_text": "Solceller giver grønt håndværkerfradrag, og siden 2025 giver en tyverialarm servicefradrag. En ny gruppe eller nye stikkontakter står ikke på listerne. Sig det til kunden, før arbejdet starter, ikke når fakturaen kommer.",
+    "industry_mistake_2_title": "Materialer og timer i én pris.",
+    "industry_mistake_2_text": "\"Ny tavle: 8.900 kr.\" kan ikke sammenlignes med et andet tilbud og viser ikke, hvad der giver fradrag. Del timer, materialer og kørsel op.",
+    "industry_mistake_3_title": "Ekstra arbejde uden spor.",
+    "industry_mistake_3_text": "\"Når du nu er her, så sæt lige en udendørs stikkontakt op.\" Få det bekræftet på sms, og fakturér det på en linje med dato, så fakturaen passer med aftalen.",
+    "features_title": "Sådan fakturerer elektrikere med Invoicor",
+    "feature_1_title": "Punkter, tavler og timer gemt",
+    "feature_1_text": "Gem timepris, kørsel, udskiftning af tavle, lampeudtag og stikkontakt som produkter. Hos kunden vælger du linjer og antal; Invoicor regner subtotal, moms og total.",
+    "feature_2_title": "Dato og fradrag i bemærkningerne",
+    "feature_2_text": "Skriv dato og adresse i bemærkningerne og, hvis arbejdet giver fradrag, arbejdslønnen inklusive moms. Pdf'en har dit logo på en af 31 skabeloner.",
+    "feature_3_title": "Ens opgaver for samme udlejer",
+    "feature_3_text": "Tre ens lejligheder for samme udlejer: kopiér fakturaen, den får næste nummer, og du retter adresse og antal. Betalte fakturaer markeres \"Paid\".",
+    "expert_tip_title": "Pro-tip: mærk tavlen",
+    "expert_tip_text": "Mærk grupperne i tavlen, og skriv i bemærkningerne, at de er mærket. Kunden ved, hvilken gruppe der slår fra i køkkenet, og dit nummer står på det papir, kunden gemmer.",
+    "real_scenario_title": "En tyverialarm i Odense",
+    "real_scenario_text": "I et rækkehus i Odense har du installeret en tyverialarm med centralenhed og sensorer. Bagefter åbner du Invoicor: arbejdsløn 4 timer à 575,00 kr. (2.300,00 kr.), alarmcentral og sensorer 3.450,00 kr. og kørsel 350,00 kr.. Subtotal 6.100,00 kr., moms 25 % 1.525,00 kr., i alt 7.625,00 kr.. I bemærkningerne: dato, adresse og arbejdsløn inklusive moms 2.875,00 kr. til servicefradraget. Kunden betaler med MobilePay eller bankoverførsel.",
+    "line_items_title": "Typiske linjer på en elektrikerfaktura",
+    "common_line_items": [
+      {
+        "name": "Arbejdsløn",
+        "desc": "Timer og timepris.",
+        "type": "Pr. time"
+      },
+      {
+        "name": "Udskiftning af tavle",
+        "desc": "HPFI- og automatsikringer.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Stikkontakt eller lampeudtag",
+        "desc": "Levering og montering.",
+        "type": "Pr. stk."
+      },
+      {
+        "name": "Fejlfinding",
+        "desc": "Varighed og årsag.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Solceller",
+        "desc": "Arbejdsløn for sig til grønt fradrag.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Kørsel",
+        "desc": "Fast pris eller pr. zone.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Kabler og materialer",
+        "desc": "Type og meter.",
+        "type": "Materialer"
+      }
+    ],
+    "industry_glossary_title": "Ord fra el-faget",
+    "industry_glossary": [
+      {
+        "term": "HPFI-relæ",
+        "definition": "Fejlstrømsafbryderen, der slår strømmen fra ved fejl til jord."
+      },
+      {
+        "term": "Gruppe",
+        "definition": "Et kredsløb i installationen med sin egen sikring."
+      },
+      {
+        "term": "Servicefradrag",
+        "definition": "Fradrag for arbejdsløn til blandt andet rengøring, havearbejde og siden 2025 tyverialarmer, 18.300 kr. pr. person i 2026."
+      },
+      {
+        "term": "Grønt håndværkerfradrag",
+        "definition": "Fradrag for blandt andet solceller og varmepumper, 9.000 kr. pr. person i 2026."
+      },
+      {
+        "term": "Autoriseret elinstallatør",
+        "definition": "Virksomhed med autorisation til elinstallationer; krævet for de fleste faste installationer."
+      }
+    ],
+    "tax_or_compliance_title": "Moms, fradrag og e-faktura for elektrikere",
+    "tax_or_compliance_text": "Der er 25 % moms på både arbejdsløn og materialer, og Invoicor bruger én momssats pr. faktura. Installation af solceller giver grønt håndværkerfradrag (9.000 kr. pr. person i 2026), og siden 2025 giver en tyverialarm servicefradrag (18.300 kr. pr. person); nye grupper og stikkontakter giver ikke fradrag. Kunden betaler elektronisk og trækker selv fradraget på skat.dk; din opgave er en fuld faktura med dato, adresse, arbejdets art, dit CVR-nummer og arbejdslønnen for sig, helst uden moms, som Skattestyrelsen anbefaler. Kun en momsregistreret virksomhed kan give kunden fradrag. Som underentreprenør for en anden dansk virksomhed fakturerer du med moms. Er der ikke aftalt en frist, løber renten fra 30 dage efter, at du har sendt fakturaen (renteloven § 3); renten er Nationalbankens udlånsrente plus 8 procentpoint, over for virksomheder kan du kræve 310 kr. i kompensation én gang pr. faktura, og rykkergebyrer er højst 100 kr. pr. rykker. Til private og andre virksomheder er en pdf-faktura fin. Fakturaer til offentlige myndigheder skal sendes som e-faktura via Nemhandel til myndighedens EAN-nummer, og det kan Invoicor ikke. Invoicor er ikke et registreret bogføringssystem. Er din virksomhed omfattet af kravet om digital bogføring (personligt ejede virksomheder fra 2026, når nettoomsætningen har været over 300.000 kr. to år i træk; selskaber allerede nu), lægger du pdf'en ind som bilag i dit bogføringssystem. Fakturaer gemmer du i 5 år fra udgangen af regnskabsåret.",
+    "faq_title": "Spørgsmål fra elektrikere",
+    "faqs": [
+      {
+        "question": "Hvem er Invoicor til?",
+        "answer": "Til elektrikere og små el-firmaer, der fakturerer private kunder på stedet. Tilbud, ordrestyring, timeregistrering og bogføring har du i andre systemer."
+      },
+      {
+        "question": "Giver nye stikkontakter fradrag?",
+        "answer": "Nej. Nye grupper og stikkontakter står ikke på listerne for 2026. Solceller giver grønt håndværkerfradrag, og en tyverialarm giver servicefradrag."
+      },
+      {
+        "question": "Kan jeg lave et tilbud i Invoicor?",
+        "answer": "Nej. Invoicor laver kun fakturaer. Lav tilbuddet, som du plejer, og henvis til det i fakturaens bemærkninger, så kunden kan se, at linjer og priser passer."
+      },
+      {
+        "question": "Kan kunden betale med MobilePay?",
+        "answer": "Invoicor tager ikke imod betalinger, men du kan skrive dit MobilePay-nummer eller indsætte dit eget betalingslink på fakturaen. Det tæller som elektronisk betaling til fradraget."
+      },
+      {
+        "question": "Kan fakturaen være på engelsk?",
+        "answer": "Ja. Invoicor laver fakturaer på 11 sprog og i 38 valutaer. Selve appen er på engelsk."
+      }
+    ],
+    "cta_title": "Din næste elektrikerfaktura fra iPhonen.",
+    "related": [
+      {
+        "name": "VVS-installatører",
+        "slug": "faktureringsprogram-vvs"
+      },
+      {
+        "name": "Malere",
+        "slug": "faktureringsprogram-maler"
+      }
+    ]
+  },
+  {
+    "slug": "faktureringsprogram-maler",
+    "translation_of": "painters",
+    "industry": "Malere",
+    "icon": "Paintbrush",
+    "color": "blue",
+    "title": "Faktureringsprogram til malere | Invoicor",
+    "meta_description": "Faktureringsprogram til malere: forarbejde, vægge pr. m² og maling på hver sin linje, uden at love fradrag, der ikke findes. Pdf-faktura fra iPhonen.",
+    "badge_text": "Malere og malerfirmaer",
+    "h1": "Faktureringsprogrammet til malere: fakturaen klar, når afdækningen er pillet ned",
+    "subtitle": "Kunden ser pæne vægge, ikke spartlingen, slibningen og afdækningen, der tog halvdelen af tiden. Med Invoicor laver malere fakturaen på iPhonen, med forarbejde, kvadratmeter og maling på hver sin linje. Invoicor laver pdf-fakturaer; ikke tilbud, e-fakturaer til det offentlige eller bogføring.",
+    "stats_label": "Malere i korte træk",
+    "industry_stats": [
+      {
+        "label": "Moms",
+        "value": "25 %"
+      },
+      {
+        "label": "Fradrag",
+        "value": "Malerarbejde giver ikke fradrag i 2026"
+      },
+      {
+        "label": "Afregning",
+        "value": "Pr. m², pr. rum eller i timer"
+      }
+    ],
+    "industry_mistakes_title": "Fejl malere laver på fakturaen",
+    "industry_mistake_1_title": "Fradrag lovet på malerarbejde.",
+    "industry_mistake_1_text": "Malerarbejde står ikke på listerne over servicefradrag eller grønt håndværkerfradrag for 2026. Siger du noget andet, er det dig, kunden ringer til, når fradraget afvises. Sig det fra start.",
+    "industry_mistake_2_title": "Forarbejdet gemt i kvadratmeterprisen.",
+    "industry_mistake_2_text": "Spartling, slibning og afdækning tager tid. Står det hele i én pris pr. m², ligner dit tilbud et dyrere tilbud end det, der springer forarbejdet over. En linje for forarbejdet viser, hvad kunden får.",
+    "industry_mistake_3_title": "Farven står ingen steder.",
+    "industry_mistake_3_text": "Om to år vil kunden reparere en skramme. Står farvekode og glans ikke på fakturaen, ringer kunden til en anden. Skriv mærke, farve og glans pr. rum.",
+    "features_title": "Sådan fakturerer malere med Invoicor",
+    "feature_1_title": "Kvadratmeter og forarbejde gemt",
+    "feature_1_text": "Gem vægge to gange pr. m², lofter, træværk pr. stk., forarbejde pr. time og afdækning. Efter opmålingen skriver du kvadratmeterne, også med decimaler, og Invoicor regner moms og total.",
+    "feature_2_title": "Farver og periode i bemærkningerne",
+    "feature_2_text": "Skriv periode, farvekoder pr. rum og din betalingsfrist i bemærkningerne. Pdf'en har dit logo på en af 31 skabeloner.",
+    "feature_3_title": "Lejligheder for samme udlejer",
+    "feature_3_text": "Samme udlejer, tre lejligheder: kopiér fakturaen, den får næste nummer, og du retter adresse og kvadratmeter. Markér betalte fakturaer \"Paid\".",
+    "expert_tip_title": "Pro-tip: efterlad en mærket spand",
+    "expert_tip_text": "Efterlad en lukket spand med rum og farvekode skrevet på, og nævn det i bemærkningerne. Pletreparationen bliver i den rigtige farve, og det næste job bliver dit.",
+    "real_scenario_title": "Stue og soveværelse i Aalborg",
+    "real_scenario_text": "I en lejlighed i Aalborg har du malet stue og soveværelse på tre dage. Ved afleveringen åbner du Invoicor: forarbejde 6 timer à 450,00 kr. (2.700,00 kr.), vægge to gange 68 m² à 85,00 kr. (5.780,00 kr.) og maling og materialer 1.240,00 kr.. Subtotal 9.720,00 kr., moms 25 % 2.430,00 kr., i alt 12.150,00 kr.. I bemærkningerne: periode, farvekoder og betalingsfrist. Kunden har pdf'en, før du har båret stigen ned.",
+    "line_items_title": "Typiske linjer på en malerfaktura",
+    "common_line_items": [
+      {
+        "name": "Forarbejde",
+        "desc": "Spartling, slibning, afdækning.",
+        "type": "Pr. time"
+      },
+      {
+        "name": "Vægge, to gange",
+        "desc": "Efter opmåling, farve pr. rum.",
+        "type": "Pr. m²"
+      },
+      {
+        "name": "Lofter",
+        "desc": "Efter opmåling.",
+        "type": "Pr. m²"
+      },
+      {
+        "name": "Døre og træværk",
+        "desc": "Slibning, grunding, lakering.",
+        "type": "Pr. stk."
+      },
+      {
+        "name": "Facade",
+        "desc": "Periode og vejrforbehold.",
+        "type": "Pr. m²"
+      },
+      {
+        "name": "Afdækning og oprydning",
+        "desc": "Plast, tape, bortskaffelse.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Maling og materialer",
+        "desc": "Mærke og mængde.",
+        "type": "Materialer"
+      }
+    ],
+    "industry_glossary_title": "Ord fra malerfaget",
+    "industry_glossary": [
+      {
+        "term": "Opmåling",
+        "definition": "Målingen af de malede flader; grundlaget for prisen pr. m²."
+      },
+      {
+        "term": "Spartling",
+        "definition": "At udfylde revner og huller, så væggen bliver plan."
+      },
+      {
+        "term": "Glans",
+        "definition": "Malingens overflade, fra helmat til blank."
+      },
+      {
+        "term": "Grunding",
+        "definition": "Det første lag, der får malingen til at hæfte."
+      },
+      {
+        "term": "Acontofaktura",
+        "definition": "En faktura for en del af prisen undervejs, fx pr. facade."
+      }
+    ],
+    "tax_or_compliance_title": "Moms og e-faktura for malere",
+    "tax_or_compliance_text": "Der er 25 % moms på både arbejdsløn og materialer, og Invoicor bruger én momssats pr. faktura. Malerarbejde giver ikke servicefradrag eller grønt håndværkerfradrag i 2026 (skat.dk), men du kan stadig dele arbejde og maling op: det gør prisen lettere at forstå. Har du under 50.000 kr. i omsætning om året, er momsregistrering frivillig; er du ikke registreret, viser fakturaen ingen moms, og du skriver, at du ikke er momsregistreret. Er der ikke aftalt en frist, løber renten fra 30 dage efter, at du har sendt fakturaen (renteloven § 3); renten er Nationalbankens udlånsrente plus 8 procentpoint, over for virksomheder kan du kræve 310 kr. i kompensation én gang pr. faktura, og rykkergebyrer er højst 100 kr. pr. rykker. Til private og andre virksomheder er en pdf-faktura fin. Fakturaer til offentlige myndigheder skal sendes som e-faktura via Nemhandel til myndighedens EAN-nummer, og det kan Invoicor ikke. Invoicor er ikke et registreret bogføringssystem. Er din virksomhed omfattet af kravet om digital bogføring (personligt ejede virksomheder fra 2026, når nettoomsætningen har været over 300.000 kr. to år i træk; selskaber allerede nu), lægger du pdf'en ind som bilag i dit bogføringssystem. Fakturaer gemmer du i 5 år fra udgangen af regnskabsåret.",
+    "faq_title": "Spørgsmål fra malere",
+    "faqs": [
+      {
+        "question": "Hvem er Invoicor til?",
+        "answer": "Til malere og små malerfirmaer, der fakturerer private og udlejere. Tilbud, planlægning og bogføring har du i andre systemer."
+      },
+      {
+        "question": "Kan min kunde få fradrag for malerarbejde?",
+        "answer": "Nej, ikke i 2026: malerarbejde står ikke på listerne over servicefradrag eller grønt håndværkerfradrag. Tjek skat.dk, hvis reglerne ændrer sig."
+      },
+      {
+        "question": "Kan jeg fakturere pr. m²?",
+        "answer": "Ja. Gem \"vægge to gange, pr. m²\" og skriv de opmålte kvadratmeter, også med decimaler. Send opmålingen med pdf'en."
+      },
+      {
+        "question": "Hvordan trækker jeg en acontobetaling fra?",
+        "answer": "Appen tager ikke negative linjer: fakturér restbeløbet, og henvis til acontofakturaen i bemærkningerne. I den gratis generator kan du trække den fra med en negativ linje."
+      },
+      {
+        "question": "Kan jeg lave et tilbud i Invoicor?",
+        "answer": "Nej. Invoicor laver kun fakturaer. Lav tilbuddet, som du plejer, og henvis til det i fakturaens bemærkninger, så kunden kan se, at linjer og priser passer."
+      }
+    ],
+    "cta_title": "Din næste malerfaktura fra iPhonen.",
+    "related": [
+      {
+        "name": "Tømrere",
+        "slug": "faktureringsprogram-toemrer"
+      },
+      {
+        "name": "Elektrikere",
+        "slug": "faktureringsprogram-elektriker"
+      }
+    ]
+  },
+  {
+    "slug": "faktureringsprogram-toemrer",
+    "translation_of": "carpenters",
+    "industry": "Tømrere",
+    "icon": "Hammer",
+    "color": "orange",
+    "title": "Faktureringsprogram til tømrere | Invoicor",
+    "meta_description": "Faktureringsprogram til tømrere: arbejdsløn, vinduer og materialer adskilt til det grønne håndværkerfradrag, acontofakturaer undervejs. Pdf fra iPhonen.",
+    "badge_text": "Tømrere og snedkere",
+    "h1": "Faktureringsprogrammet til tømrere: fakturaen afleveret sammen med de nye vinduer",
+    "subtitle": "Nye vinduer, en ny terrassedør, isolering af loftet: kunden vil have fradraget og skal kunne se arbejdslønnen. Med Invoicor laver tømrere fakturaen på iPhonen, med arbejdsløn, vinduer og materialer på hver sin linje. Invoicor laver pdf-fakturaer; ikke tilbud, timeregistrering, e-fakturaer til det offentlige eller bogføring.",
+    "stats_label": "Tømrere i korte træk",
+    "industry_stats": [
+      {
+        "label": "Moms",
+        "value": "25 % på det hele"
+      },
+      {
+        "label": "Fradrag",
+        "value": "Vinduer, døre og isolering: grønt fradrag"
+      },
+      {
+        "label": "Store opgaver",
+        "value": "Aconto undervejs"
+      }
+    ],
+    "industry_mistakes_title": "Fejl tømrere laver på fakturaen",
+    "industry_mistake_1_title": "Vinduerne og timerne i én pris.",
+    "industry_mistake_1_text": "Kunden kan kun trække arbejdslønnen fra, ikke vinduerne. Står det hele i én pris, ved kunden ikke, hvad der kan indberettes. Skriv arbejdslønnen på sin egen linje.",
+    "industry_mistake_2_title": "Fradrag lovet på et nyt køkken.",
+    "industry_mistake_2_text": "Det grønne fradrag dækker blandt andet udskiftning af vinduer, yderdøre og isolering. Et nyt køkken eller en ny terrasse står ikke på listen. Sig det, før arbejdet går i gang.",
+    "industry_mistake_3_title": "Ingen aconto på store opgaver.",
+    "industry_mistake_3_text": "Vinduer bestilles uger før monteringen. En acontofaktura ved bestillingen, med eget nummer og moms af beløbet, sikrer dig, hvis kunden fortryder.",
+    "features_title": "Sådan fakturerer tømrere med Invoicor",
+    "feature_1_title": "Timer, kørsel og materialer gemt",
+    "feature_1_text": "Gem timepris, kørsel og dine faste materialer som produkter. Prisen på vinduerne fra tilbuddet skriver du på en linje med tilbudsnummeret. Invoicor regner subtotal, rabat, moms og total.",
+    "feature_2_title": "Fradragsbeløbet i bemærkningerne",
+    "feature_2_text": "Skriv dato, adresse og arbejdslønnen inklusive moms i bemærkningerne, så kunden ved præcis, hvad der kan indberettes. Pdf'en har dit logo på en af 31 skabeloner.",
+    "feature_3_title": "Fra aconto til slutfaktura",
+    "feature_3_text": "Kopiér acontofakturaen for at lave slutfakturaen: den får næste nummer, du retter linjerne og henviser til acontoen i bemærkningerne. Markér betalte fakturaer \"Paid\".",
+    "expert_tip_title": "Pro-tip: skriv vinduernes data på fakturaen",
+    "expert_tip_text": "Skriv vinduernes mærke, model og U-værdi i beskrivelsen. Kunden har dokumentationen samlet, og når der skal købes nye ruder om ti år, står det hele på din faktura.",
+    "real_scenario_title": "Nye vinduer i Roskilde",
+    "real_scenario_text": "I en villa fra 1970'erne i Roskilde har du skiftet tre vinduer. Efter monteringen åbner du Invoicor: arbejdsløn 14 timer à 560,00 kr. (7.840,00 kr.), tre vinduer à 6.200,00 kr. (18.600,00 kr.), fugemasse og småmaterialer 480,00 kr. og kørsel 400,00 kr.. Subtotal 27.320,00 kr., moms 25 % 6.830,00 kr., i alt 34.150,00 kr.. I bemærkningerne: dato, adresse og arbejdsløn inklusive moms 9.800,00 kr.; to voksne i huset kan tilsammen trække op til 18.000 kr. Kunden betaler med bankoverførsel.",
+    "line_items_title": "Typiske linjer på en tømrerfaktura",
+    "common_line_items": [
+      {
+        "name": "Arbejdsløn",
+        "desc": "Timer og timepris, for sig.",
+        "type": "Pr. time"
+      },
+      {
+        "name": "Vinduer eller døre",
+        "desc": "Mærke, model, U-værdi.",
+        "type": "Pr. stk."
+      },
+      {
+        "name": "Isolering",
+        "desc": "Kvadratmeter og tykkelse.",
+        "type": "Pr. m²"
+      },
+      {
+        "name": "Terrasse eller carport",
+        "desc": "Efter tilbud.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Kørsel",
+        "desc": "Fast pris eller pr. dag.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Bortskaffelse",
+        "desc": "Gamle vinduer, affald.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Småmaterialer",
+        "desc": "Fugemasse, skruer, beslag.",
+        "type": "Materialer"
+      }
+    ],
+    "industry_glossary_title": "Ord fra tømrerfaget",
+    "industry_glossary": [
+      {
+        "term": "Grønt håndværkerfradrag",
+        "definition": "Fradrag for arbejdsløn til blandt andet vinduer, yderdøre og isolering, 9.000 kr. pr. person i 2026."
+      },
+      {
+        "term": "U-værdi",
+        "definition": "Hvor meget varme et vindue lader slippe ud; jo lavere, jo bedre."
+      },
+      {
+        "term": "Acontofaktura",
+        "definition": "En faktura for en del af prisen før eller under arbejdet; momsen betales, når pengene kommer."
+      },
+      {
+        "term": "Regningsarbejde",
+        "definition": "Arbejde efter forbrug af timer og materialer, uden fast pris."
+      },
+      {
+        "term": "Fuld faktura",
+        "definition": "Kræves, når arbejdet giver fradrag."
+      }
+    ],
+    "tax_or_compliance_title": "Moms, fradrag og e-faktura for tømrere",
+    "tax_or_compliance_text": "Der er 25 % moms på både arbejdsløn og materialer, og Invoicor bruger én momssats pr. faktura. Udskiftning af vinduer, ruder, terrassedøre og yderdøre og isolering af tag, loft, vægge og gulve giver grønt håndværkerfradrag for arbejdslønnen, 9.000 kr. pr. person i 2026. Kunden betaler elektronisk og trækker selv fradraget på skat.dk; din opgave er en fuld faktura med dato, adresse, arbejdets art, dit CVR-nummer og arbejdslønnen for sig, helst uden moms, som Skattestyrelsen anbefaler. Kun en momsregistreret virksomhed kan give kunden fradrag. Danmark har ikke omvendt betalingspligt for byggeydelser mellem danske virksomheder. En acontobetaling får sin egen faktura, og momsen betales, når pengene kommer. Er der ikke aftalt en frist, løber renten fra 30 dage efter, at du har sendt fakturaen (renteloven § 3); renten er Nationalbankens udlånsrente plus 8 procentpoint, over for virksomheder kan du kræve 310 kr. i kompensation én gang pr. faktura, og rykkergebyrer er højst 100 kr. pr. rykker. Til private og andre virksomheder er en pdf-faktura fin. Fakturaer til offentlige myndigheder skal sendes som e-faktura via Nemhandel til myndighedens EAN-nummer, og det kan Invoicor ikke. Invoicor er ikke et registreret bogføringssystem. Er din virksomhed omfattet af kravet om digital bogføring (personligt ejede virksomheder fra 2026, når nettoomsætningen har været over 300.000 kr. to år i træk; selskaber allerede nu), lægger du pdf'en ind som bilag i dit bogføringssystem. Fakturaer gemmer du i 5 år fra udgangen af regnskabsåret.",
+    "faq_title": "Spørgsmål fra tømrere",
+    "faqs": [
+      {
+        "question": "Hvem er Invoicor til?",
+        "answer": "Til tømrere og små tømrerfirmaer, der fakturerer private kunder. Tilbud, sagsstyring, timeregistrering og bogføring har du i andre systemer."
+      },
+      {
+        "question": "Hvilket tømrerarbejde giver fradrag?",
+        "answer": "Blandt andet udskiftning af vinduer, ruder, terrasse- og yderdøre og isolering af tag, loft, ydervægge og gulve. Kun arbejdslønnen, ikke materialerne. Tjek listen på skat.dk."
+      },
+      {
+        "question": "Hvordan laver jeg slutfakturaen efter en aconto?",
+        "answer": "Appen tager ikke negative linjer: fakturér restbeløbet, og henvis til acontofakturaen i bemærkningerne. I den gratis generator kan du trække acontoen fra med en negativ linje."
+      },
+      {
+        "question": "Kan jeg lave et tilbud i Invoicor?",
+        "answer": "Nej. Invoicor laver kun fakturaer. Lav tilbuddet, som du plejer, og henvis til det i fakturaens bemærkninger, så kunden kan se, at linjer og priser passer."
+      },
+      {
+        "question": "Kan jeg give rabat?",
+        "answer": "Ja, i procent eller som et fast beløb på fakturaen. Rabatten trækkes fra før momsen."
+      }
+    ],
+    "cta_title": "Din næste tømrerfaktura fra iPhonen.",
+    "related": [
+      {
+        "name": "Håndværkere",
+        "slug": "fakturaprogram-haandvaerker"
+      },
+      {
+        "name": "Malere",
+        "slug": "faktureringsprogram-maler"
+      }
+    ]
+  },
+  {
+    "slug": "faktureringsprogram-rengoeringsfirma",
+    "translation_of": "cleaning-services",
+    "industry": "Rengøringsfirmaer",
+    "icon": "Home",
+    "color": "teal",
+    "title": "Faktureringsprogram til rengøringsfirmaer | Invoicor",
+    "meta_description": "Faktureringsprogram til rengøring: timer og opgaver på hver sin linje, så private kunder kan bruge servicefradraget, og fakturaer kopieret hver måned.",
+    "badge_text": "Rengøring",
+    "h1": "Faktureringsprogrammet til rengøring: fakturaen klar, når gulvet er tørt",
+    "subtitle": "Private kunder vil bruge servicefradraget, og erhvervskunder vil have én faktura om måneden. Med Invoicor laver rengøringsfirmaer begge dele på iPhonen: timer og opgaver på hver sin linje, og månedens faktura kopieret fra sidste måned. Invoicor laver pdf-fakturaer; ikke planlægning, automatiske faste fakturaer, e-fakturaer til det offentlige eller bogføring.",
+    "stats_label": "Rengøring i korte træk",
+    "industry_stats": [
+      {
+        "label": "Moms",
+        "value": "25 %"
+      },
+      {
+        "label": "Fradrag",
+        "value": "Servicefradrag, 18.300 kr. pr. person i 2026"
+      },
+      {
+        "label": "Faste kunder",
+        "value": "Én faktura om måneden"
+      }
+    ],
+    "industry_mistakes_title": "Fejl rengøringsfirmaer laver på fakturaen",
+    "industry_mistake_1_title": "Fradrag lovet på et abonnement.",
+    "industry_mistake_1_text": "Skattestyrelsen undtager abonnementsydelser fra servicefradraget. Har kunden en fast aftale, kan fakturaen ikke ændre, hvordan den vurderes. Lov ikke fradrag; bed kunden spørge Skattestyrelsen.",
+    "industry_mistake_2_title": "Ikke momsregistreret og private kunder.",
+    "industry_mistake_2_text": "Servicefradrag kræver, at din virksomhed er momsregistreret. Er du under 50.000 kr. og ikke registreret, kan din kunde ikke trække din regning fra. Overvej registrering, hvis dine kunder er private.",
+    "industry_mistake_3_title": "En månedsfaktura uden datoer.",
+    "industry_mistake_3_text": "\"Rengøring november\" uden datoer gør det svært for kunden at kontrollere og for dig at tælle. Skriv hver besøgsdato, eller antal besøg på linjen og datoerne i bemærkningerne.",
+    "features_title": "Sådan fakturerer rengøringsfirmaer med Invoicor",
+    "feature_1_title": "Dine ydelser gemt",
+    "feature_1_text": "Gem timepris, hovedrengøring, flytterengøring, vinduer indvendigt og ovn og køleskab som produkter. Ved månedens udgang skriver du antal, og Invoicor regner moms og total.",
+    "feature_2_title": "Næste måned som kopi",
+    "feature_2_text": "Invoicor sender ikke faste fakturaer automatisk: kopiér sidste måneds faktura, den får næste nummer, og du retter måned og antal. En faktura pr. kunde tager et par minutter.",
+    "feature_3_title": "Udestående på et øjeblik",
+    "feature_3_text": "Markér betalte fakturaer \"Paid\", og se, hvilke kunder der mangler at betale. Send pdf'en på mail, iMessage eller WhatsApp, med dit logo på en af 31 skabeloner.",
+    "expert_tip_title": "Pro-tip: skriv lønnen inklusive moms",
+    "expert_tip_text": "Ved rengøring regnes hele prisen som arbejdsløn, når materialerne er under 2 % af prisen. Skriv i bemærkningerne, hvilket beløb inklusive moms kunden kan indberette, så slipper kunden for at regne.",
+    "real_scenario_title": "En hovedrengøring på Frederiksberg",
+    "real_scenario_text": "En familie på Frederiksberg har bestilt en hovedrengøring inden jul. Bagefter åbner du Invoicor: hovedrengøring 6 timer à 380,00 kr. (2.280,00 kr.) og rengøring af ovn og køleskab 450,00 kr.. Subtotal 2.730,00 kr., moms 25 % 682,50 kr., i alt 3.412,50 kr.. I bemærkningerne: dato, adresse og at hele beløbet er arbejdsløn til servicefradraget. Kunden betaler med MobilePay, inden du er ude af opgangen.",
+    "line_items_title": "Typiske linjer på en rengøringsfaktura",
+    "common_line_items": [
+      {
+        "name": "Rengøring pr. time",
+        "desc": "Timer og timepris.",
+        "type": "Pr. time"
+      },
+      {
+        "name": "Hovedrengøring",
+        "desc": "Fast pris eller timer.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Flytterengøring",
+        "desc": "Kvadratmeter eller timer.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Vinduer indvendigt",
+        "desc": "Antal vinduer.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Ovn og køleskab",
+        "desc": "Ekstra opgave.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Erhvervsrengøring",
+        "desc": "Måned og frekvens.",
+        "type": "Pr. måned"
+      },
+      {
+        "name": "Særlige midler",
+        "desc": "Hvis de faktureres for sig.",
+        "type": "Materialer"
+      }
+    ],
+    "industry_glossary_title": "Ord fra rengøringsbranchen",
+    "industry_glossary": [
+      {
+        "term": "Servicefradrag",
+        "definition": "Fradrag for arbejdsløn til rengøring, vinduespudsning og havearbejde i hjemmet, 18.300 kr. pr. person i 2026."
+      },
+      {
+        "term": "Abonnementsydelse",
+        "definition": "En fast løbende aftale; Skattestyrelsen undtager den fra servicefradraget."
+      },
+      {
+        "term": "Hovedrengøring",
+        "definition": "En grundig engangsrengøring af hele boligen."
+      },
+      {
+        "term": "Flytterengøring",
+        "definition": "Rengøring ved fraflytning, ofte efter en tjekliste fra udlejeren."
+      },
+      {
+        "term": "Momsregistrering",
+        "definition": "Frivillig under 50.000 kr. i omsætning, men krævet for at kunden kan få servicefradrag."
+      }
+    ],
+    "tax_or_compliance_title": "Moms, servicefradrag og e-faktura for rengøring",
+    "tax_or_compliance_text": "Der er 25 % moms på rengøring, både hos private og virksomheder. Private kunder kan trække arbejdslønnen for rengøring i hjemmet fra med op til 18.300 kr. pr. person i 2026; abonnementsydelser er undtaget. Kunden betaler elektronisk og trækker selv fradraget på skat.dk; din opgave er en fuld faktura med dato, adresse, arbejdets art, dit CVR-nummer og arbejdslønnen for sig, helst uden moms, som Skattestyrelsen anbefaler. Kun en momsregistreret virksomhed kan give kunden fradrag. Er der ikke aftalt en frist, løber renten fra 30 dage efter, at du har sendt fakturaen (renteloven § 3); renten er Nationalbankens udlånsrente plus 8 procentpoint, over for virksomheder kan du kræve 310 kr. i kompensation én gang pr. faktura, og rykkergebyrer er højst 100 kr. pr. rykker. Til private og andre virksomheder er en pdf-faktura fin. Fakturaer til offentlige myndigheder skal sendes som e-faktura via Nemhandel til myndighedens EAN-nummer, og det kan Invoicor ikke. Invoicor er ikke et registreret bogføringssystem. Er din virksomhed omfattet af kravet om digital bogføring (personligt ejede virksomheder fra 2026, når nettoomsætningen har været over 300.000 kr. to år i træk; selskaber allerede nu), lægger du pdf'en ind som bilag i dit bogføringssystem. Fakturaer gemmer du i 5 år fra udgangen af regnskabsåret.",
+    "faq_title": "Spørgsmål fra rengøringsfirmaer",
+    "faqs": [
+      {
+        "question": "Hvem er Invoicor til?",
+        "answer": "Til rengøringsfirmaer og selvstændige, der fakturerer private og små erhvervskunder. Planlægning, ruter og bogføring har du i andre systemer."
+      },
+      {
+        "question": "Kan min kunde få servicefradrag?",
+        "answer": "Ja, for rengøring i hjemmet, hvis du er momsregistreret, kunden betaler elektronisk, og det ikke er en abonnementsydelse. Kunden indberetter selv på skat.dk."
+      },
+      {
+        "question": "Sender Invoicor faste månedsfakturaer automatisk?",
+        "answer": "Nej. Kopiér sidste måneds faktura, og ret måned og antal; nummeret tæller selv op."
+      },
+      {
+        "question": "Hvilken moms er der på rengøring?",
+        "answer": "25 %, både i private hjem og hos virksomheder."
+      },
+      {
+        "question": "Kan jeg indsætte et betalingslink?",
+        "answer": "Ja, indsæt dit eget link fra fx MobilePay, PayPal eller Stripe; det står på pdf'en. Invoicor tager ingen del af beløbet."
+      }
+    ],
+    "cta_title": "Din næste rengøringsfaktura fra iPhonen.",
+    "related": [
+      {
+        "name": "Vinduespudsere",
+        "slug": "faktureringsprogram-vinduespudser"
+      },
+      {
+        "name": "Håndværkere",
+        "slug": "fakturaprogram-haandvaerker"
+      }
+    ]
+  },
+  {
+    "slug": "faktureringsprogram-vinduespudser",
+    "translation_of": "window-cleaners",
+    "industry": "Vinduespudsere",
+    "icon": "AppWindow",
+    "color": "teal",
+    "title": "Faktureringsprogram til vinduespudsere | Invoicor",
+    "meta_description": "Faktureringsprogram til vinduespudsere: villa og butik på hver sin faktura, hele prisen som arbejdsløn til servicefradrag, runder kopieret. Pdf på iPhone.",
+    "badge_text": "Vinduespudsning",
+    "h1": "Faktureringsprogrammet til vinduespudsere: fakturaen sendt fra stigen",
+    "subtitle": "En runde med villaer om formiddagen, butikker om eftermiddagen: begge vil have en faktura, men på forskellige måder. Med Invoicor laver vinduespudsere fakturaen på iPhonen ved døren, og månedens butiksfaktura kopieres fra sidste måned. Invoicor laver pdf-fakturaer; ikke ruteplanlægning, automatiske faste fakturaer, e-fakturaer til det offentlige eller bogføring.",
+    "stats_label": "Vinduespudsere i korte træk",
+    "industry_stats": [
+      {
+        "label": "Moms",
+        "value": "25 %"
+      },
+      {
+        "label": "Fradrag",
+        "value": "Servicefradrag på private boliger"
+      },
+      {
+        "label": "Arbejdsløn",
+        "value": "Hele prisen, når materialer er under 2 %"
+      }
+    ],
+    "industry_mistakes_title": "Fejl vinduespudsere laver på fakturaen",
+    "industry_mistake_1_title": "Villa og butik på samme faktura.",
+    "industry_mistake_1_text": "Villaejeren kan få servicefradrag, butikken kan ikke, og de har hver deres betalingsfrist. Lav altid en faktura pr. kunde og pr. adresse, så villaejeren kan indberette sin og butikken bogføre sin.",
+    "industry_mistake_2_title": "Ekstra ruder uden linje.",
+    "industry_mistake_2_text": "Ovenlysvinduer, udestue, karme og kældervinduer: står de ikke på en linje, bliver de ikke betalt. Gem dem som produkter, så kommer de med på hver faktura.",
+    "industry_mistake_3_title": "Fradrag lovet på en fast runde.",
+    "industry_mistake_3_text": "Abonnementsydelser er undtaget fra servicefradraget, og en fast aftale om runder vurderes efter, hvad den er. Lov ingenting; henvis kunden til Skattestyrelsen.",
+    "features_title": "Sådan fakturerer vinduespudsere med Invoicor",
+    "feature_1_title": "Ruder og tillæg gemt",
+    "feature_1_text": "Gem villa ude og inde, pris pr. rude, ovenlysvinduer, udestue og karme som produkter. Ved døren tæller du ruderne, vælger linjer og antal, og Invoicor regner moms og total.",
+    "feature_2_title": "Butikkerne én gang om måneden",
+    "feature_2_text": "Erhvervskunderne vil have én faktura om måneden med besøgsdatoerne. Invoicor sender ikke automatisk: du kopierer butikkens faktura fra sidste måned, og nummeret tæller selv op.",
+    "feature_3_title": "Betalt ved døren",
+    "feature_3_text": "Skriv dit MobilePay-nummer eller indsæt dit eget betalingslink på fakturaen. Villakunden betaler elektronisk, som fradraget kræver, og du markerer fakturaen \"Paid\".",
+    "expert_tip_title": "Pro-tip: skriv, at hele prisen er arbejdsløn",
+    "expert_tip_text": "Ved vinduespudsning regnes hele prisen som arbejdsløn, når materialerne er under 2 % af prisen. Skriv det i bemærkningerne med beløbet inklusive moms, så ved villakunden præcis, hvad der kan indberettes.",
+    "real_scenario_title": "En villa i Lyngby",
+    "real_scenario_text": "Du har pudset vinduer ude og inde i en villa i Lyngby, plus fire ovenlysvinduer. Ved døren åbner du Invoicor: vinduespudsning villa ude og inde 650,00 kr. og fire ovenlysvinduer à 45,00 kr. (180,00 kr.). Subtotal 830,00 kr., moms 25 % 207,50 kr., i alt 1.037,50 kr.. I bemærkningerne: dato, adresse og at hele beløbet inklusive moms er arbejdsløn til servicefradraget. Kunden betaler med MobilePay, mens du bærer stigen ud.",
+    "line_items_title": "Typiske linjer på en faktura fra en vinduespudser",
+    "common_line_items": [
+      {
+        "name": "Villa ude og inde",
+        "desc": "Antal ruder eller fast pris.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Kun udvendigt",
+        "desc": "Antal ruder.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Ovenlysvinduer",
+        "desc": "Antal.",
+        "type": "Pr. stk."
+      },
+      {
+        "name": "Udestue eller glastag",
+        "desc": "Kvadratmeter.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Butiksrunde",
+        "desc": "Måned og antal besøg.",
+        "type": "Pr. måned"
+      },
+      {
+        "name": "Karme og rammer",
+        "desc": "Ekstra opgave.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Kørsel",
+        "desc": "Hvis den faktureres for sig.",
+        "type": "Fast pris"
+      }
+    ],
+    "industry_glossary_title": "Ord fra vinduespudserfaget",
+    "industry_glossary": [
+      {
+        "term": "Servicefradrag",
+        "definition": "Fradrag for arbejdsløn til blandt andet vinduespudsning i hjemmet, 18.300 kr. pr. person i 2026."
+      },
+      {
+        "term": "Runde",
+        "definition": "En fast rute med kunder, der får pudset med jævne mellemrum."
+      },
+      {
+        "term": "Abonnementsydelse",
+        "definition": "En fast løbende aftale; undtaget fra servicefradraget."
+      },
+      {
+        "term": "Rentvandsanlæg",
+        "definition": "Udstyr, der pudser med afsaltet vand fra jorden, uden stige."
+      },
+      {
+        "term": "Momsregistrering",
+        "definition": "Krævet, for at kunden kan få servicefradrag."
+      }
+    ],
+    "tax_or_compliance_title": "Moms, servicefradrag og e-faktura",
+    "tax_or_compliance_text": "Vinduespudsning har 25 % moms. For en privat bolig kan kunden trække arbejdslønnen fra som servicefradrag, op til 18.300 kr. pr. person i 2026; når materialerne er under 2 % af prisen, er hele prisen arbejdsløn. Fakturaen skal være fuld, med dato, adresse og dit CVR-nummer, kunden skal betale elektronisk, og du skal være momsregistreret. Butikker, kontorer og boligforeninger får ikke fradrag. Er der ikke aftalt en frist, løber renten fra 30 dage efter, at du har sendt fakturaen (renteloven § 3); renten er Nationalbankens udlånsrente plus 8 procentpoint, over for virksomheder kan du kræve 310 kr. i kompensation én gang pr. faktura, og rykkergebyrer er højst 100 kr. pr. rykker. Til private og andre virksomheder er en pdf-faktura fin. Fakturaer til offentlige myndigheder skal sendes som e-faktura via Nemhandel til myndighedens EAN-nummer, og det kan Invoicor ikke. Invoicor er ikke et registreret bogføringssystem. Er din virksomhed omfattet af kravet om digital bogføring (personligt ejede virksomheder fra 2026, når nettoomsætningen har været over 300.000 kr. to år i træk; selskaber allerede nu), lægger du pdf'en ind som bilag i dit bogføringssystem. Fakturaer gemmer du i 5 år fra udgangen af regnskabsåret.",
+    "faq_title": "Spørgsmål fra vinduespudsere",
+    "faqs": [
+      {
+        "question": "Hvem er Invoicor til?",
+        "answer": "Til vinduespudsere, der fakturerer villaer og butikker. Ruteplanlægning, kundekartotek med runder og bogføring har du i andre systemer."
+      },
+      {
+        "question": "Hvor meget af prisen giver fradrag?",
+        "answer": "Ved vinduespudsning regnes hele prisen som arbejdsløn, når materialerne er under 2 % af prisen. Kunden kan trække op til 18.300 kr. pr. person i 2026."
+      },
+      {
+        "question": "Sender Invoicor faste fakturaer til butikkerne?",
+        "answer": "Nej. Kopiér sidste måneds faktura, og ret datoerne; nummeret tæller selv op."
+      },
+      {
+        "question": "Kan kunden betale med MobilePay?",
+        "answer": "Invoicor tager ikke imod betalinger, men du kan skrive dit MobilePay-nummer eller indsætte dit eget betalingslink på fakturaen."
+      },
+      {
+        "question": "Kan jeg fakturere en boligforening?",
+        "answer": "Ja, med en almindelig faktura med 25 % moms. Boligforeningen får ikke servicefradrag."
+      }
+    ],
+    "cta_title": "Din næste faktura fra stigen, fra iPhonen.",
+    "related": [
+      {
+        "name": "Rengøringsfirmaer",
+        "slug": "faktureringsprogram-rengoeringsfirma"
+      },
+      {
+        "name": "Håndværkere",
+        "slug": "fakturaprogram-haandvaerker"
+      }
+    ]
+  },
+  {
+    "slug": "faktureringsprogram-grafisk-designer",
+    "translation_of": "freelance-designers",
+    "industry": "Grafiske designere",
+    "icon": "Sparkles",
+    "color": "pink",
+    "title": "Faktureringsprogram til grafiske designere | Invoicor",
+    "meta_description": "Faktureringsprogram til grafiske designere: design, rettelsesrunder, brugsret og tryk på hver sin linje, dit logo på 31 skabeloner, omvendt moms til EU.",
+    "badge_text": "Grafisk design",
+    "h1": "Faktureringsprogrammet til grafiske designere: en faktura, der ligner dit arbejde",
+    "subtitle": "Du designer andres identitet; din egen faktura bør ikke ligne et regneark. Med Invoicor laver grafiske designere fakturaer med deres logo, med design, rettelsesrunder, brugsret og tryk på hver sin linje, fra iPhonen. Invoicor laver pdf-fakturaer; ikke tilbud, timeregistrering, e-fakturaer til det offentlige eller bogføring.",
+    "stats_label": "Grafiske designere i korte træk",
+    "industry_stats": [
+      {
+        "label": "Moms",
+        "value": "25 %, omvendt betalingspligt til EU-virksomheder"
+      },
+      {
+        "label": "Afregning",
+        "value": "Fast pris pr. projekt, timepris for ekstra"
+      },
+      {
+        "label": "Design",
+        "value": "Dit logo på 31 skabeloner"
+      }
+    ],
+    "industry_mistakes_title": "Fejl grafiske designere laver på fakturaen",
+    "industry_mistake_1_title": "Rettelsesrunder uden ende.",
+    "industry_mistake_1_text": "Står der ikke i tilbuddet, hvor mange runder der er med, bliver et logo et projekt uden slutning. Skriv på fakturaen, hvor mange runder prisen dækkede, og fakturér hver ekstra runde på sin egen linje med timer og dato.",
+    "industry_mistake_2_title": "Brugsretten nævnes ikke.",
+    "industry_mistake_2_text": "Hvad må kunden bruge designet til: web, tryk, for altid? En linje som \"Brugsret: ubegrænset, tryk og web\" sparer en diskussion, når dit logo dukker op på en messestand.",
+    "industry_mistake_3_title": "Tryk som en bisag.",
+    "industry_mistake_3_text": "Bestiller du tryksagerne, køber du dem i eget navn og fakturerer dem videre med moms, på en linje for sig. Ellers kan hverken du eller kunden se, hvad trykket kostede.",
+    "features_title": "Sådan fakturerer grafiske designere med Invoicor",
+    "feature_1_title": "Pakker og timepris gemt",
+    "feature_1_text": "Gem logopakke, visuel identitet, SoMe-skabeloner og din timepris som produkter. Pr. kunde vælger du det, du skal bruge, og retter beskrivelsen; Invoicor regner subtotal, rabat, moms og total.",
+    "feature_2_title": "Dit logo på en af 31 skabeloner",
+    "feature_2_text": "Vælg en skabelon, der passer til din stil, og sæt dit logo på. Rettelsesrunder, brugsret og leveringsdato skriver du i bemærkningerne. Til en kunde i Hamborg laver du fakturaen på tysk eller engelsk.",
+    "feature_3_title": "Aconto og slutfaktura",
+    "feature_3_text": "Til en større identitet beder du om en aconto ved start. Kopiér acontofakturaen til slutfakturaen; den får næste nummer, og du henviser til acontoen i bemærkningerne.",
+    "expert_tip_title": "Pro-tip: åbne filer efter betaling",
+    "expert_tip_text": "Send en preview med vandmærke sammen med fakturaen og de åbne filer, når betalingen er kommet, og skriv det i bemærkningerne: »De åbne filer sendes, når fakturaen er betalt.« Det er venligt, tydeligt og giver hurtigere betaling.",
+    "real_scenario_title": "En visuel identitet til et bageri i København",
+    "real_scenario_text": "Et bageri på Nørrebro har godkendt sit nye logo og sin visuelle identitet. Du åbner Invoicor og vælger den gemte kunde: logo og visuel identitet 14.500,00 kr., ekstra rettelsesrunde 3 timer à 750,00 kr. (2.250,00 kr.) og tryk af visitkort 1.100,00 kr.. Subtotal 17.850,00 kr., moms 25 % 4.462,50 kr., i alt 22.312,50 kr.. I bemærkningerne: brugsret, leveringsdato og at de åbne filer følger efter betaling. Ejeren har pdf'en med dit logo, før næste hold rugbrød er ude af ovnen.",
+    "line_items_title": "Typiske linjer på en designfaktura",
+    "common_line_items": [
+      {
+        "name": "Logodesign",
+        "desc": "Antal forslag og rettelsesrunder.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Visuel identitet",
+        "desc": "Farver, typografi, skabeloner.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Ekstra rettelsesrunde",
+        "desc": "Med dato for bestillingen.",
+        "type": "Pr. time"
+      },
+      {
+        "name": "Brugsret",
+        "desc": "Medier, varighed, område.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Trykklare filer",
+        "desc": "Efter trykkeriets krav.",
+        "type": "Pr. time"
+      },
+      {
+        "name": "SoMe-skabeloner",
+        "desc": "Antal og formater.",
+        "type": "Pr. stk."
+      },
+      {
+        "name": "Tryk",
+        "desc": "Købt i eget navn og faktureret videre.",
+        "type": "Udlæg"
+      }
+    ],
+    "industry_glossary_title": "Ord fra grafisk design",
+    "industry_glossary": [
+      {
+        "term": "Brugsret",
+        "definition": "Kundens ret til at bruge dit design, begrænset eller ubegrænset i medier, område og tid."
+      },
+      {
+        "term": "Rettelsesrunde",
+        "definition": "En runde ændringer fra kunden med bearbejdning; antallet hører til i tilbuddet."
+      },
+      {
+        "term": "Trykklar",
+        "definition": "Filer, der lever op til trykkeriets krav til beskæring og farver."
+      },
+      {
+        "term": "Visuel identitet",
+        "definition": "Logo, farver, skrifttyper og anvendelser samlet."
+      },
+      {
+        "term": "Omvendt betalingspligt",
+        "definition": "Ved ydelser til virksomheder i andre EU-lande afregner køberen momsen."
+      }
+    ],
+    "tax_or_compliance_title": "Moms, EU-kunder og e-faktura for designere",
+    "tax_or_compliance_text": "Der er 25 % moms på grafisk design, og Invoicor bruger én momssats pr. faktura. Sælger du en ydelse til en virksomhed i et andet EU-land, gælder som regel omvendt betalingspligt: ingen dansk moms, kundens og dit momsnummer og teksten »omvendt betalingspligt«, og fakturaen udstedes senest den 15. i måneden efter; pdf'en viser momslinjen med 0,00 kr., og din bemærkning forklarer hvorfor. Har du under 50.000 kr. i omsætning om året, er momsregistrering frivillig; er du ikke registreret, skriver du, at du ikke er momsregistreret. Er der ikke aftalt en frist, løber renten fra 30 dage efter, at du har sendt fakturaen (renteloven § 3); renten er Nationalbankens udlånsrente plus 8 procentpoint, over for virksomheder kan du kræve 310 kr. i kompensation én gang pr. faktura, og rykkergebyrer er højst 100 kr. pr. rykker. Til private og andre virksomheder er en pdf-faktura fin. Fakturaer til offentlige myndigheder skal sendes som e-faktura via Nemhandel til myndighedens EAN-nummer, og det kan Invoicor ikke. Invoicor er ikke et registreret bogføringssystem. Er din virksomhed omfattet af kravet om digital bogføring (personligt ejede virksomheder fra 2026, når nettoomsætningen har været over 300.000 kr. to år i træk; selskaber allerede nu), lægger du pdf'en ind som bilag i dit bogføringssystem. Fakturaer gemmer du i 5 år fra udgangen af regnskabsåret.",
+    "faq_title": "Spørgsmål fra grafiske designere",
+    "faqs": [
+      {
+        "question": "Hvem er Invoicor til?",
+        "answer": "Til selvstændige grafiske designere, der fakturerer et overskueligt antal projekter om måneden og vil gøre det hurtigt og pænt. Timeregistrering, projektstyring og bogføring er ikke med."
+      },
+      {
+        "question": "Hvordan fakturerer jeg en kunde i Tyskland?",
+        "answer": "Uden dansk moms: vælg 0 %, skriv »omvendt betalingspligt« og begge momsnumre i bemærkningerne, og udsted fakturaen senest den 15. i måneden efter. Fakturaen kan være på tysk."
+      },
+      {
+        "question": "Kan jeg lave et tilbud i Invoicor?",
+        "answer": "Nej. Invoicor laver kun fakturaer. Lav tilbuddet, som du plejer, og henvis til det i fakturaens bemærkninger, så kunden kan se, at linjer og priser passer."
+      },
+      {
+        "question": "Kan jeg indsætte et betalingslink?",
+        "answer": "Ja, dit eget link fra PayPal, Stripe eller MobilePay står på pdf'en. Invoicor er ikke en betalingstjeneste og tager intet af beløbet."
+      },
+      {
+        "question": "Kan jeg give rabat?",
+        "answer": "Ja, i procent eller som et fast beløb; den trækkes fra før momsen."
+      }
+    ],
+    "cta_title": "Din næste designfaktura fra iPhonen.",
+    "related": [
+      {
+        "name": "Fotografer",
+        "slug": "faktureringsprogram-fotograf"
+      },
+      {
+        "name": "Freelancere",
+        "slug": "faktureringsprogram-freelancer"
+      }
+    ]
+  },
+  {
+    "slug": "faktureringsprogram-fotograf",
+    "translation_of": "photographers-videographers",
+    "industry": "Fotografer",
+    "icon": "Camera",
+    "color": "purple",
+    "title": "Faktureringsprogram til fotografer | Invoicor",
+    "meta_description": "Faktureringsprogram til fotografer: depositum ved booking, reportage, album og brugsret på hver sin linje, pdf med dit logo fra iPhonen. Prøv det gratis.",
+    "badge_text": "Fotografer og videografer",
+    "h1": "Faktureringsprogrammet til fotografer: en faktura lige så flot som dine billeder",
+    "subtitle": "Dine kunder bedømmer dig på billederne, og fakturaen er det sidste, de får fra dig. Med Invoicor fakturerer fotografer depositummet ved booking og resten ved levering, fra iPhonen, med deres logo på en flot skabelon. Invoicor laver pdf-fakturaer med én momssats pr. faktura; ikke tilbud, gallerier, e-fakturaer til det offentlige eller bogføring.",
+    "stats_label": "Fotografer i korte træk",
+    "industry_stats": [
+      {
+        "label": "Moms",
+        "value": "25 %"
+      },
+      {
+        "label": "Booking",
+        "value": "Depositum med sin egen faktura"
+      },
+      {
+        "label": "Erhverv",
+        "value": "Brugsret på sin egen linje"
+      }
+    ],
+    "industry_mistakes_title": "Fejl fotografer laver på fakturaen",
+    "industry_mistake_1_title": "Depositum uden faktura.",
+    "industry_mistake_1_text": "Det beløb, der sikrer en bryllupsdato, er en forudbetaling: det skal have en faktura, og momsen betales, når pengene kommer. Uden faktura ved hverken du eller parret bagefter, hvad der er betalt.",
+    "industry_mistake_2_title": "Brugsret, der ikke står nogen steder.",
+    "industry_mistake_2_text": "Et privat bryllup er privat brug. En virksomhed, der bruger billederne i en kampagne, får brugsret med medier, varighed og pris. Står det ikke på fakturaen, bruges billederne overalt.",
+    "industry_mistake_3_title": "Restbeløb uden henvisning.",
+    "industry_mistake_3_text": "En slutfaktura, der bare er mindre end prisen, forvirrer parret og revisoren. Henvis til depositumfakturaens nummer og dato.",
+    "features_title": "Sådan fakturerer fotografer med Invoicor",
+    "feature_1_title": "Dine pakker gemt",
+    "feature_1_text": "Gem bryllupspakker, portrætsessioner, erhvervsopgaver, album og kørsel som produkter. Pr. kunde vælger du pakken og retter beskrivelsen; Invoicor regner subtotal, rabat, moms og total.",
+    "feature_2_title": "Dit logo på en af 31 skabeloner",
+    "feature_2_text": "Vælg en skabelon, der passer til din stil, og tilføj dit logo. Datoen for brylluppet, leveringstiden og brugsretten skriver du i bemærkningerne. Til udenlandske kunder laver du fakturaen på engelsk eller et af de andre sprog.",
+    "feature_3_title": "Depositum, rest og betalingslink",
+    "feature_3_text": "Kopiér depositumfakturaen til slutfakturaen: den får næste nummer. Indsæt dit eget betalingslink; det står på pdf'en, og Invoicor rører ikke pengene. Markér betalte fakturaer \"Paid\".",
+    "expert_tip_title": "Pro-tip: galleriet, når der er betalt",
+    "expert_tip_text": "Send et udvalg i lav opløsning med slutfakturaen og hele galleriet, når betalingen er kommet, og skriv det i bemærkningerne. Det er venligt, tydeligt, og pengene kommer hurtigere.",
+    "real_scenario_title": "Resten af et bryllup i Vejle",
+    "real_scenario_text": "Du har fotograferet et bryllup ved fjorden i Vejle; ved bookingen fakturerede du et depositum på 4.000,00 kr. plus moms. Med galleriet klar åbner du Invoicor: bryllupsreportage, rest efter depositum 12.000,00 kr., og album 30 × 30 2.400,00 kr.. Subtotal 14.400,00 kr., moms 25 % 3.600,00 kr., i alt 18.000,00 kr.. I bemærkningerne: depositumfakturaens nummer, bryllupsdatoen og privat brug af billederne. Parret får pdf'en med linket til udvalget.",
+    "line_items_title": "Typiske linjer på en fotografs faktura",
+    "common_line_items": [
+      {
+        "name": "Bryllupsreportage",
+        "desc": "Timer og antal leverede billeder.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Portrætsession",
+        "desc": "Sted og varighed.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Erhvervsopgave",
+        "desc": "Halv eller hel dag.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Ekstra redigering",
+        "desc": "Antal billeder.",
+        "type": "Pr. billede"
+      },
+      {
+        "name": "Album eller prints",
+        "desc": "Format og finish.",
+        "type": "Pr. stk."
+      },
+      {
+        "name": "Brugsret til erhverv",
+        "desc": "Medier, varighed, område.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Kørsel",
+        "desc": "Kilometer eller fast pris.",
+        "type": "Fast pris"
+      }
+    ],
+    "industry_glossary_title": "Ord fra fotografens verden",
+    "industry_glossary": [
+      {
+        "term": "Depositum",
+        "definition": "Beløbet, der sikrer datoen; det får sin egen faktura."
+      },
+      {
+        "term": "Brugsret",
+        "definition": "Kundens ret til at bruge billederne i bestemte medier og i en bestemt periode."
+      },
+      {
+        "term": "Efterbehandling",
+        "definition": "Udvælgelse, farvekorrektion og retouchering efter fotograferingen."
+      },
+      {
+        "term": "Galleri",
+        "definition": "Det online sted, hvor kunden ser og henter sine billeder."
+      },
+      {
+        "term": "Forudbetaling",
+        "definition": "Betaling før levering; momsen skal betales, når pengene kommer."
+      }
+    ],
+    "tax_or_compliance_title": "Moms, depositum og e-faktura for fotografer",
+    "tax_or_compliance_text": "Der er 25 % moms på fotografering, både til private og virksomheder, og Invoicor bruger én momssats pr. faktura. Et depositum er en forudbetaling: det får sin egen faktura, og momsen betales, når pengene kommer. Sælger du en ydelse til en virksomhed i et andet EU-land, gælder som regel omvendt betalingspligt: ingen dansk moms, kundens og dit momsnummer og teksten »omvendt betalingspligt«, og fakturaen udstedes senest den 15. i måneden efter; pdf'en viser momslinjen med 0,00 kr., og din bemærkning forklarer hvorfor. Er der ikke aftalt en frist, løber renten fra 30 dage efter, at du har sendt fakturaen (renteloven § 3); renten er Nationalbankens udlånsrente plus 8 procentpoint, over for virksomheder kan du kræve 310 kr. i kompensation én gang pr. faktura, og rykkergebyrer er højst 100 kr. pr. rykker. Til private og andre virksomheder er en pdf-faktura fin. Fakturaer til offentlige myndigheder skal sendes som e-faktura via Nemhandel til myndighedens EAN-nummer, og det kan Invoicor ikke. Invoicor er ikke et registreret bogføringssystem. Er din virksomhed omfattet af kravet om digital bogføring (personligt ejede virksomheder fra 2026, når nettoomsætningen har været over 300.000 kr. to år i træk; selskaber allerede nu), lægger du pdf'en ind som bilag i dit bogføringssystem. Fakturaer gemmer du i 5 år fra udgangen af regnskabsåret.",
+    "faq_title": "Spørgsmål fra fotografer",
+    "faqs": [
+      {
+        "question": "Hvem er Invoicor til?",
+        "answer": "Til selvstændige fotografer og videografer, der fakturerer par, familier og nogle virksomheder. Booking, gallerier og bogføring har du i andre systemer."
+      },
+      {
+        "question": "Hvordan trækker jeg depositummet fra?",
+        "answer": "Appen tager ikke negative linjer: fakturér resten, og henvis til depositumfakturaen i bemærkningerne. I den gratis generator kan du trække depositummet fra med en negativ linje."
+      },
+      {
+        "question": "Hvilken moms er der på et bryllup?",
+        "answer": "25 %, som på andre fotografopgaver."
+      },
+      {
+        "question": "Kan jeg fakturere i euro?",
+        "answer": "Ja. Invoicor har 38 valutaer og fakturaer på 11 sprog; selve appen er på engelsk."
+      },
+      {
+        "question": "Kan jeg lave et tilbud i Invoicor?",
+        "answer": "Nej. Invoicor laver kun fakturaer. Lav tilbuddet, som du plejer, og henvis til det i fakturaens bemærkninger, så kunden kan se, at linjer og priser passer."
+      }
+    ],
+    "cta_title": "Din næste fotograffaktura fra iPhonen.",
+    "related": [
+      {
+        "name": "Grafiske designere",
+        "slug": "faktureringsprogram-grafisk-designer"
+      },
+      {
+        "name": "Freelancere",
+        "slug": "faktureringsprogram-freelancer"
+      }
+    ]
+  },
+  {
+    "slug": "faktureringsprogram-konsulent",
+    "translation_of": "consultants-coaches",
+    "industry": "Konsulenter",
+    "icon": "Briefcase",
+    "color": "gray",
+    "title": "Faktureringsprogram til konsulenter | Invoicor",
+    "meta_description": "Faktureringsprogram til konsulenter: timer, fast pris og kørsel på hver sin linje, kundens reference og forfaldsdato, omvendt moms til EU. Pdf fra iPhonen.",
+    "badge_text": "Konsulenter og rådgivere",
+    "h1": "Faktureringsprogrammet til konsulenter: fakturaen sendt, før du forlader kundens kontor",
+    "subtitle": "Kundens bogholderi betaler det, der står på fakturaen: timer, periode, reference og forfaldsdato. Med Invoicor laver konsulenter fakturaen på iPhonen, med timer, fast pris og kørsel på hver sin linje, og sender pdf'en samme dag. Invoicor laver fakturaer, ikke timeregistrering eller bogføring, og sender ikke e-fakturaer til det offentlige.",
+    "stats_label": "Konsulenter i korte træk",
+    "industry_stats": [
+      {
+        "label": "Moms",
+        "value": "25 %, omvendt betalingspligt til EU"
+      },
+      {
+        "label": "Afregning",
+        "value": "Timepris, dagspris eller fast pris"
+      },
+      {
+        "label": "Offentlige kunder",
+        "value": "Kræver e-faktura via Nemhandel"
+      }
+    ],
+    "industry_mistakes_title": "Fejl konsulenter laver på fakturaen",
+    "industry_mistake_1_title": "Kundens reference mangler.",
+    "industry_mistake_1_text": "Større virksomheder matcher fakturaer med en reference eller et ordrenummer. Mangler den, havner fakturaen i en kø. Spørg efter referencen ved opstart, og skriv den på hver faktura.",
+    "industry_mistake_2_title": "Timer uden periode.",
+    "industry_mistake_2_text": "\"40 timers rådgivning\" siger ikke, hvilken uge eller hvilket delprojekt. Skriv perioden og hvad timerne gik til, så kan bestilleren godkende fakturaen med det samme.",
+    "industry_mistake_3_title": "Kørsel som udlæg.",
+    "industry_mistake_3_text": "Kørsel er normalt ikke et udlæg, men en almindelig ydelse med moms. Kun beløb, du betaler i kundens navn og for kundens regning, holdes uden for momsen.",
+    "features_title": "Sådan fakturerer konsulenter med Invoicor",
+    "feature_1_title": "Kunder og ydelser gemt",
+    "feature_1_text": "Gem dine kunder med adresse, CVR-nummer og reference, og dine ydelser med timepris, dagspris eller fast pris. En faktura er at vælge linjer og skrive antal; Invoicor regner subtotal, rabat, moms og total.",
+    "feature_2_title": "Dit logo på en af 31 skabeloner",
+    "feature_2_text": "Vælg en skabelon, og sæt dit logo på. Forfaldsdato, kontonummer og reference skriver du i bemærkningerne. Til en kunde i Stockholm laver du fakturaen på svensk eller engelsk, i en af 38 valutaer.",
+    "feature_3_title": "Månedskunder med ét tryk",
+    "feature_3_text": "Fakturerer du den samme kunde hver måned? Kopiér sidste måneds faktura: den får næste nummer, og du retter periode og timer. Betalte fakturaer markeres \"Paid\".",
+    "expert_tip_title": "Pro-tip: forfaldsdatoen i emnelinjen",
+    "expert_tip_text": "Skriv fakturanummer og forfaldsdato i mailens emnelinje, fx »Faktura 2026-041, forfalder 30. december«. Bogholderiet ser med det samme, hvad der skal ske, og fakturaen bliver ikke liggende.",
+    "real_scenario_title": "En opgave i Aarhus",
+    "real_scenario_text": "Du har kortlagt processer for en logistikvirksomhed i Aarhus i november. Fredag åbner du Invoicor og vælger den gemte kunde: rådgivning 28 timer à 1.050,00 kr. (29.400,00 kr.) og kørsel 180 km à 4,00 kr. (720,00 kr.). Subtotal 30.120,00 kr., moms 25 % 7.530,00 kr., i alt 37.650,00 kr.. I bemærkningerne: periode, kundens reference og forfaldsdato om 30 dage. Bestilleren har pdf'en, før du har lukket computeren.",
+    "line_items_title": "Typiske linjer på en konsulentfaktura",
+    "common_line_items": [
+      {
+        "name": "Rådgivning",
+        "desc": "Timer, periode og delprojekt.",
+        "type": "Pr. time"
+      },
+      {
+        "name": "Dagspris",
+        "desc": "Antal dage og periode.",
+        "type": "Pr. dag"
+      },
+      {
+        "name": "Fast pris",
+        "desc": "Det aftalte resultat.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Workshop eller kursus",
+        "desc": "Dato og deltagere.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Kørsel",
+        "desc": "Kilometer, med moms.",
+        "type": "Pr. km"
+      },
+      {
+        "name": "Udlæg",
+        "desc": "Betalt i kundens navn.",
+        "type": "Udlæg"
+      },
+      {
+        "name": "Rabat",
+        "desc": "Procent eller fast beløb.",
+        "type": "Rabat"
+      }
+    ],
+    "industry_glossary_title": "Ord for konsulenter",
+    "industry_glossary": [
+      {
+        "term": "Reference",
+        "definition": "Kundens navn eller kode, som fakturaen skal mærkes med for at nå frem."
+      },
+      {
+        "term": "Omvendt betalingspligt",
+        "definition": "Ved ydelser til virksomheder i andre EU-lande afregner køberen momsen."
+      },
+      {
+        "term": "EAN-nummer",
+        "definition": "Nummeret, en offentlig myndighed modtager e-fakturaer på via Nemhandel."
+      },
+      {
+        "term": "Udlæg",
+        "definition": "Et beløb betalt i kundens navn og for kundens regning, uden moms."
+      },
+      {
+        "term": "Kompensation",
+        "definition": "310 kr., som du kan kræve af en virksomhed, der betaler for sent."
+      }
+    ],
+    "tax_or_compliance_title": "Moms, offentlige kunder og bogføring",
+    "tax_or_compliance_text": "Der er 25 % moms på rådgivning, og Invoicor bruger én momssats pr. faktura. Sælger du en ydelse til en virksomhed i et andet EU-land, gælder som regel omvendt betalingspligt: ingen dansk moms, kundens og dit momsnummer og teksten »omvendt betalingspligt«, og fakturaen udstedes senest den 15. i måneden efter; pdf'en viser momslinjen med 0,00 kr., og din bemærkning forklarer hvorfor. Har du offentlige kunder, skal de have en e-faktura via Nemhandel til deres EAN-nummer, og det kan Invoicor ikke. Er der ikke aftalt en frist, løber renten fra 30 dage efter, at du har sendt fakturaen (renteloven § 3); renten er Nationalbankens udlånsrente plus 8 procentpoint, over for virksomheder kan du kræve 310 kr. i kompensation én gang pr. faktura, og rykkergebyrer er højst 100 kr. pr. rykker. Invoicor er ikke et registreret bogføringssystem. Er din virksomhed omfattet af kravet om digital bogføring (personligt ejede virksomheder fra 2026, når nettoomsætningen har været over 300.000 kr. to år i træk; selskaber allerede nu), lægger du pdf'en ind som bilag i dit bogføringssystem. Fakturaer gemmer du i 5 år fra udgangen af regnskabsåret.",
+    "faq_title": "Spørgsmål fra konsulenter",
+    "faqs": [
+      {
+        "question": "Hvem er Invoicor til?",
+        "answer": "Til selvstændige konsulenter, der fakturerer private virksomheder og vil gøre det hurtigt og pænt. Har du mange offentlige kunder, skal du bruge et system, der sender e-faktura via Nemhandel."
+      },
+      {
+        "question": "Kan jeg fakturere en kommune?",
+        "answer": "Ikke med Invoicor: myndigheder skal have en e-faktura via Nemhandel til deres EAN-nummer. Til private virksomheder er pdf'en fin."
+      },
+      {
+        "question": "Hvordan fakturerer jeg en kunde i Sverige?",
+        "answer": "Uden dansk moms: vælg 0 %, skriv »omvendt betalingspligt« og begge momsnumre i bemærkningerne. Fakturaen kan være på svensk eller engelsk."
+      },
+      {
+        "question": "Sender Invoicor faste månedsfakturaer automatisk?",
+        "answer": "Nej. Kopiér sidste måneds faktura, og ret periode og timer; nummeret tæller selv op."
+      },
+      {
+        "question": "Kan jeg lave et tilbud i Invoicor?",
+        "answer": "Nej. Invoicor laver kun fakturaer. Lav tilbuddet, som du plejer, og henvis til det i fakturaens bemærkninger, så kunden kan se, at linjer og priser passer."
+      }
+    ],
+    "cta_title": "Din næste konsulentfaktura fra iPhonen.",
+    "related": [
+      {
+        "name": "Freelancere",
+        "slug": "faktureringsprogram-freelancer"
+      },
+      {
+        "name": "Enkeltmandsvirksomheder",
+        "slug": "faktureringsprogram-enkeltmandsvirksomhed"
+      }
+    ]
+  },
+  {
+    "slug": "faktureringsprogram-enkeltmandsvirksomhed",
+    "translation_of": "self-employed",
+    "industry": "Enkeltmandsvirksomheder",
+    "icon": "Briefcase",
+    "color": "blue",
+    "title": "Faktureringsprogram til enkeltmandsvirksomhed | Invoicor",
+    "meta_description": "Faktureringsprogram til enkeltmandsvirksomhed: fakturaer med CVR, fortløbende numre og den rigtige momstekst, også uden momsregistrering. Pdf fra iPhonen.",
+    "badge_text": "Til enkeltmandsvirksomheder",
+    "h1": "Faktureringsprogrammet til enkeltmandsvirksomheder: kun fakturaerne, uden bøvl",
+    "subtitle": "Med en enkeltmandsvirksomhed ved siden af jobbet eller på fuld tid vil du sende fakturaer, ikke lære et helt økonomisystem. Med Invoicor laver du fakturaen på iPhonen, med CVR-nummer, momsoplysninger og forfaldsdato, og sender pdf'en med det samme. Invoicor er et faktureringsprogram, ikke et registreret bogføringssystem: ingen momsangivelse, ingen bankafstemning, ingen e-faktura til det offentlige.",
+    "stats_label": "Enkeltmandsvirksomheder i korte træk",
+    "industry_stats": [
+      {
+        "label": "Moms",
+        "value": "25 %; frivillig registrering under 50.000 kr."
+      },
+      {
+        "label": "På fakturaen",
+        "value": "CVR, fortløbende nummer, forfaldsdato"
+      },
+      {
+        "label": "Gem",
+        "value": "5 år"
+      }
+    ],
+    "industry_mistakes_title": "Fejl på fakturaer fra enkeltmandsvirksomheder",
+    "industry_mistake_1_title": "Ingen moms og ingen forklaring.",
+    "industry_mistake_1_text": "Er du ikke momsregistreret, fordi du sælger for under 50.000 kr. om året, viser fakturaen ingen moms. Skriv, at virksomheden ikke er momsregistreret, ellers ligner en momslinje på 0,00 kr. en fejl.",
+    "industry_mistake_2_title": "Numre, der springer.",
+    "industry_mistake_2_text": "Fakturaer skal have et fortløbende nummer i en eller flere serier, så hvert nummer kun findes én gang. Numre, du finder på i farten, er svære at følge for både dig og Skattestyrelsen.",
+    "industry_mistake_3_title": "Bogføringskravet glemt.",
+    "industry_mistake_3_text": "Fra 2026 skal personligt ejede virksomheder bogføre digitalt, når nettoomsætningen har været over 300.000 kr. to år i træk. Er du omfattet, lægger du dine fakturaer ind som bilag i et registreret bogføringssystem.",
+    "features_title": "Sådan fakturerer enkeltmandsvirksomheder med Invoicor",
+    "feature_1_title": "Fortløbende numre af sig selv",
+    "feature_1_text": "Invoicor nummererer fakturaerne i rækkefølge, og en sendt faktura låses. Skal noget rettes, kopierer du den: kopien får næste nummer, og den gamle markerer du som annulleret.",
+    "feature_2_title": "Kunder og varer gemt",
+    "feature_2_text": "Gem kunder og det, du sælger, med pris og momssats. En faktura er at vælge linjer og skrive antal; Invoicor regner subtotal, rabat, moms og total, eller momslinjen med 0,00 kr., når du ikke er registreret.",
+    "feature_3_title": "Pæn fra start",
+    "feature_3_text": "Vælg en af 31 skabeloner, og tilføj dit logo. Send pdf'en på mail, iMessage eller WhatsApp, og markér fakturaen \"Paid\", når pengene er kommet. Tre fakturaer er gratis, uden vandmærke i appen.",
+    "expert_tip_title": "Tip: skriv momsteksten én gang",
+    "expert_tip_text": "Er du ikke momsregistreret, så skriv »Virksomheden er ikke momsregistreret« i bemærkningerne på din første faktura. Når du kopierer den, følger teksten med, og du glemmer den aldrig igen.",
+    "real_scenario_title": "Bryllupsinvitationer fra en enkeltmandsvirksomhed",
+    "real_scenario_text": "Du har en enkeltmandsvirksomhed ved siden af jobbet og designer og trykker bryllupsinvitationer. Omsætningen er under 50.000 kr. om året, og du har valgt ikke at lade dig momsregistrere. Da invitationerne er leveret, åbner du Invoicor: design af invitation 1.200,00 kr. og 60 trykte invitationer à 28,00 kr. (1.680,00 kr.). Moms 0 %, i alt 2.880,00 kr.. I bemærkningerne: »Virksomheden er ikke momsregistreret«, dit CVR-nummer og forfaldsdato om 14 dage.",
+    "line_items_title": "Typiske linjer på en faktura fra en enkeltmandsvirksomhed",
+    "common_line_items": [
+      {
+        "name": "Ydelse til fast pris",
+        "desc": "Det aftalte resultat.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Arbejde pr. time",
+        "desc": "Timer og dato.",
+        "type": "Pr. time"
+      },
+      {
+        "name": "Varer",
+        "desc": "Antal og stykpris.",
+        "type": "Pr. stk."
+      },
+      {
+        "name": "Fragt",
+        "desc": "Samme momssats som varerne.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Udlæg",
+        "desc": "Betalt i kundens navn.",
+        "type": "Udlæg"
+      },
+      {
+        "name": "Aconto",
+        "desc": "En del af prisen, egen faktura.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Rabat",
+        "desc": "Procent eller fast beløb.",
+        "type": "Rabat"
+      }
+    ],
+    "industry_glossary_title": "Ord for enkeltmandsvirksomheder",
+    "industry_glossary": [
+      {
+        "term": "CVR-nummer",
+        "definition": "Virksomhedens registreringsnummer; det står på hver faktura."
+      },
+      {
+        "term": "Momsregistrering",
+        "definition": "Frivillig under 50.000 kr. i omsætning om året, krævet over grænsen."
+      },
+      {
+        "term": "Forenklet faktura",
+        "definition": "En faktura med færre oplysninger, tilladt under 3.000 kr."
+      },
+      {
+        "term": "Registreret bogføringssystem",
+        "definition": "Et system godkendt efter bogføringsloven; Invoicor er det ikke."
+      },
+      {
+        "term": "Fortløbende nummer",
+        "definition": "Fakturaernes nummerserie, så hvert nummer kun findes én gang."
+      }
+    ],
+    "tax_or_compliance_title": "Moms, bogføring og e-faktura for enkeltmandsvirksomheder",
+    "tax_or_compliance_text": "Der er 25 % moms på både arbejdsløn og materialer, og Invoicor bruger én momssats pr. faktura. Har du under 50.000 kr. i omsætning pr. kalenderår, er momsregistrering frivillig; er du ikke registreret, viser fakturaen ingen moms, og du skriver, at du ikke er momsregistreret. Under 3.000 kr. kan du udstede en forenklet faktura. Er der ikke aftalt en frist, løber renten fra 30 dage efter, at du har sendt fakturaen (renteloven § 3); renten er Nationalbankens udlånsrente plus 8 procentpoint, over for virksomheder kan du kræve 310 kr. i kompensation én gang pr. faktura, og rykkergebyrer er højst 100 kr. pr. rykker. Til private og andre virksomheder er en pdf-faktura fin. Fakturaer til offentlige myndigheder skal sendes som e-faktura via Nemhandel til myndighedens EAN-nummer, og det kan Invoicor ikke. Invoicor er ikke et registreret bogføringssystem. Er din virksomhed omfattet af kravet om digital bogføring (personligt ejede virksomheder fra 2026, når nettoomsætningen har været over 300.000 kr. to år i træk; selskaber allerede nu), lægger du pdf'en ind som bilag i dit bogføringssystem. Fakturaer gemmer du i 5 år fra udgangen af regnskabsåret.",
+    "faq_title": "Spørgsmål om enkeltmandsvirksomheder",
+    "faqs": [
+      {
+        "question": "Hvem er Invoicor til?",
+        "answer": "Til dig med en enkeltmandsvirksomhed, der vil lave fakturaer hurtigt, også på farten, og har bogføringen i et andet system eller hos en bogholder. Invoicor laver ikke momsangivelse, bankafstemning eller e-faktura til det offentlige."
+      },
+      {
+        "question": "Er Invoicor et registreret bogføringssystem?",
+        "answer": "Nej. Invoicor laver fakturaer. Er du omfattet af kravet om digital bogføring, lægger du pdf'en ind som bilag i dit bogføringssystem."
+      },
+      {
+        "question": "Hvordan laver jeg en faktura uden moms?",
+        "answer": "Vælg 0 % moms, og skriv »Virksomheden er ikke momsregistreret« i bemærkningerne. Pdf'en viser momslinjen med 0,00 kr., og teksten forklarer hvorfor."
+      },
+      {
+        "question": "Hvad koster det?",
+        "answer": "Tre fakturaer er gratis, uden abonnement og uden vandmærke i appen. Til flere fakturaer er der abonnementer via App Store."
+      },
+      {
+        "question": "Er appen på dansk?",
+        "answer": "Selve appen er på engelsk; fakturaerne laver du på dansk eller et af ti andre sprog. Kunder, varer og bemærkninger skriver du på dansk."
+      }
+    ],
+    "cta_title": "Din næste faktura fra iPhonen.",
+    "related": [
+      {
+        "name": "Freelancere",
+        "slug": "faktureringsprogram-freelancer"
+      },
+      {
+        "name": "Konsulenter",
+        "slug": "faktureringsprogram-konsulent"
+      }
+    ],
+    "templates": ["faktura-uden-moms", "faktura-ydelser"]
+  },
+  {
+    "slug": "faktureringsprogram-freelancer",
+    "translation_of": "freelancers",
+    "industry": "Freelancere",
+    "icon": "Laptop",
+    "color": "purple",
+    "title": "Faktureringsprogram til freelancere | Invoicor",
+    "meta_description": "Faktureringsprogram til freelancere med CVR: opgaver, timer og udlæg på hver sin linje, EU-kunder med omvendt moms, fakturaer på 11 sprog. Pdf fra iPhonen.",
+    "badge_text": "Freelancere med CVR",
+    "h1": "Faktureringsprogrammet til freelancere: fakturér på kundens sprog",
+    "subtitle": "Et bureau i Berlin, et forlag i Aarhus, en kunde i London: hver kunde har sit sprog, sin valuta og sin momsregel. Med Invoicor fakturerer freelancere med eget CVR fra iPhonen, pr. opgave, time eller ord, og fakturaen kommer på kundens sprog. Invoicor laver fakturaer, ikke bogføring, og sender ikke e-fakturaer til det offentlige.",
+    "stats_label": "Freelancere i korte træk",
+    "industry_stats": [
+      {
+        "label": "Moms",
+        "value": "25 %, omvendt betalingspligt til EU-virksomheder"
+      },
+      {
+        "label": "Afregning",
+        "value": "Pr. opgave, time, dag eller ord"
+      },
+      {
+        "label": "Krav",
+        "value": "Eget CVR-nummer"
+      }
+    ],
+    "industry_mistakes_title": "Fejl freelancere laver på fakturaen",
+    "industry_mistake_1_title": "Dansk moms til et udenlandsk bureau.",
+    "industry_mistake_1_text": "Sælger du en ydelse til en virksomhed i et andet EU-land, gælder som regel omvendt betalingspligt: ingen dansk moms, begge momsnumre og teksten »omvendt betalingspligt«. En faktura med 25 % kommer retur.",
+    "industry_mistake_2_title": "Ikke at skrive, hvad der er talt.",
+    "industry_mistake_2_text": "Ord i kildeteksten eller måltekst, timer pr. uge eller pr. opgave: siger fakturaen det ikke, regner kunden selv og får et andet tal. Skriv enheden og hvad der er med.",
+    "industry_mistake_3_title": "Fakturere uden CVR.",
+    "industry_mistake_3_text": "Egne fakturaer kræver et CVR-nummer. Uden virksomhed kan du få udbetalt honorar eller bruge en lønformidlingstjeneste, men så er det deres faktura, og så har du ikke brug for Invoicor.",
+    "features_title": "Sådan fakturerer freelancere med Invoicor",
+    "feature_1_title": "11 sprog, 38 valutaer",
+    "feature_1_text": "Fakturaen kan være på dansk, engelsk, tysk eller otte andre sprog, i kroner, euro eller pund. Selve appen er på engelsk; det er fakturaen, der skifter sprog.",
+    "feature_2_title": "Dine priser gemt",
+    "feature_2_text": "Gem dine ydelser pr. ord, pr. time, pr. dag eller til fast pris, og dine kunder med momsnummer. En faktura er at vælge linjer og skrive antal; Invoicor regner summen.",
+    "feature_3_title": "Betalingslink og status",
+    "feature_3_text": "Indsæt dit eget link fra PayPal eller Stripe; det står på pdf'en, og Invoicor tager intet gebyr. Betalte fakturaer markeres \"Paid\", så du kan se, hvilket bureau der er bagud.",
+    "expert_tip_title": "Pro-tip: send grundlaget med",
+    "expert_tip_text": "Eksportér ordtællingen, timesedlen eller leveranceoversigten som pdf, og send den i samme mail som fakturaen. Kunden afstemmer i stedet for at spørge, og du bliver betalt en betalingskørsel tidligere.",
+    "real_scenario_title": "En oversættelse til et bureau i Berlin",
+    "real_scenario_text": "Du er freelanceoversætter med eget CVR og har oversat en brugervejledning fra tysk for et bureau i Berlin. Du åbner Invoicor og vælger det gemte bureau: oversættelse 5.800 ord à 1,10 kr. (6.380,00 kr.) og korrektur 2 timer à 550,00 kr. (1.100,00 kr.). Moms 0 %, i alt 7.480,00 kr.. I bemærkningerne: »omvendt betalingspligt«, dit og bureauets momsnummer og leveringsdatoen. Fakturaen går ud på tysk, senest den 15. i måneden efter.",
+    "line_items_title": "Typiske linjer på en freelancefaktura",
+    "common_line_items": [
+      {
+        "name": "Opgave til fast pris",
+        "desc": "Det aftalte resultat.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Arbejde pr. time",
+        "desc": "Timer og periode.",
+        "type": "Pr. time"
+      },
+      {
+        "name": "Dagspris",
+        "desc": "Antal dage.",
+        "type": "Pr. dag"
+      },
+      {
+        "name": "Oversættelse eller tekst",
+        "desc": "Antal ord og hvad der er talt.",
+        "type": "Pr. ord"
+      },
+      {
+        "name": "Korrektur",
+        "desc": "Omfang og tid.",
+        "type": "Pr. time"
+      },
+      {
+        "name": "Eksprestillæg",
+        "desc": "Leveringstid.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Udlæg",
+        "desc": "Betalt i kundens navn.",
+        "type": "Udlæg"
+      }
+    ],
+    "industry_glossary_title": "Ord for freelancere",
+    "industry_glossary": [
+      {
+        "term": "CVR-nummer",
+        "definition": "Virksomhedens nummer; uden det kan du ikke sende dine egne fakturaer."
+      },
+      {
+        "term": "Honorar",
+        "definition": "Betaling for en opgave uden virksomhed, hvor kunden indberetter beløbet."
+      },
+      {
+        "term": "Lønformidling",
+        "definition": "En tjeneste, der fakturerer kunden for dig og udbetaler løn."
+      },
+      {
+        "term": "Omvendt betalingspligt",
+        "definition": "Ved ydelser til virksomheder i andre EU-lande afregner køberen momsen."
+      },
+      {
+        "term": "Momsregistrering",
+        "definition": "Frivillig under 50.000 kr. i omsætning om året."
+      }
+    ],
+    "tax_or_compliance_title": "Moms, udenlandske kunder og bogføring",
+    "tax_or_compliance_text": "Ydelser i Danmark har 25 % moms, og Invoicor bruger én momssats pr. faktura. Sælger du en ydelse til en virksomhed i et andet EU-land, gælder som regel omvendt betalingspligt: ingen dansk moms, kundens og dit momsnummer og teksten »omvendt betalingspligt«, og fakturaen udstedes senest den 15. i måneden efter; pdf'en viser momslinjen med 0,00 kr., og din bemærkning forklarer hvorfor. Til kunder uden for EU: spørg din revisor, hvilken tekst der skal stå. Har du under 50.000 kr. i omsætning om året, er momsregistrering frivillig. Er der ikke aftalt en frist, løber renten fra 30 dage efter, at du har sendt fakturaen (renteloven § 3); renten er Nationalbankens udlånsrente plus 8 procentpoint, over for virksomheder kan du kræve 310 kr. i kompensation én gang pr. faktura, og rykkergebyrer er højst 100 kr. pr. rykker. Til private og andre virksomheder er en pdf-faktura fin. Fakturaer til offentlige myndigheder skal sendes som e-faktura via Nemhandel til myndighedens EAN-nummer, og det kan Invoicor ikke. Invoicor er ikke et registreret bogføringssystem. Er din virksomhed omfattet af kravet om digital bogføring (personligt ejede virksomheder fra 2026, når nettoomsætningen har været over 300.000 kr. to år i træk; selskaber allerede nu), lægger du pdf'en ind som bilag i dit bogføringssystem. Fakturaer gemmer du i 5 år fra udgangen af regnskabsåret.",
+    "faq_title": "Spørgsmål fra freelancere",
+    "faqs": [
+      {
+        "question": "Hvem er Invoicor til?",
+        "answer": "Til freelancere med eget CVR, der fakturerer danske og udenlandske kunder og vil gøre det hurtigt, på kundens sprog. Timeregistrering, bogføring og e-faktura til det offentlige er ikke med."
+      },
+      {
+        "question": "Skal jeg have et CVR-nummer?",
+        "answer": "Ja, for at sende dine egne fakturaer. Uden virksomhed kan du få honorar eller bruge en lønformidlingstjeneste, men så er det ikke din faktura."
+      },
+      {
+        "question": "Hvordan fakturerer jeg en kunde i et andet EU-land?",
+        "answer": "Vælg 0 % moms, og skriv »omvendt betalingspligt« og begge momsnumre i bemærkningerne. Pdf'en viser momslinjen med 0,00 kr., og teksten forklarer hvorfor."
+      },
+      {
+        "question": "Kan jeg fakturere i euro?",
+        "answer": "Ja. Vælg valuta pr. faktura blandt 38. Hvordan beløbet bogføres i kroner, aftaler du med din revisor."
+      },
+      {
+        "question": "Kan jeg lave et tilbud i Invoicor?",
+        "answer": "Nej. Invoicor laver kun fakturaer. Lav tilbuddet, som du plejer, og henvis til det i fakturaens bemærkninger, så kunden kan se, at linjer og priser passer."
+      }
+    ],
+    "cta_title": "Din næste freelancefaktura fra iPhonen.",
+    "related": [
+      {
+        "name": "Konsulenter",
+        "slug": "faktureringsprogram-konsulent"
+      },
+      {
+        "name": "Grafiske designere",
+        "slug": "faktureringsprogram-grafisk-designer"
+      }
+    ],
+    "templates": ["freelance-faktura", "udlaeg-faktura"]
+  },
+  {
+    "slug": "fakturaprogram-haandvaerker",
+    "translation_of": "tradespeople",
+    "industry": "Håndværkere",
+    "icon": "Wrench",
+    "color": "orange",
+    "title": "Fakturaprogram til håndværkere | Invoicor",
+    "meta_description": "Fakturaprogram til håndværkere: arbejdsløn, materialer og kørsel adskilt til håndværker- og servicefradrag, faktura hos kunden med betalingslink.",
+    "badge_text": "Håndværkere",
+    "h1": "Fakturaprogrammet til håndværkere: fakturaen hos kunden, ikke i weekenden",
+    "subtitle": "Arbejdet tager en time, men fakturaen ligger ofte en uge. Med Invoicor laver håndværkere fakturaen på iPhonen hos kunden, med arbejdsløn, materialer og kørsel på hver sin linje, så kunden kan bruge sit fradrag og betale med det samme. Invoicor laver pdf-fakturaer; ikke tilbud, ordrestyring, timeregistrering, e-fakturaer til det offentlige eller bogføring.",
+    "stats_label": "Håndværkere i korte træk",
+    "industry_stats": [
+      {
+        "label": "Moms",
+        "value": "25 % på arbejdsløn og materialer"
+      },
+      {
+        "label": "Fradrag",
+        "value": "Grønt 9.000 kr., service 18.300 kr. pr. person (2026)"
+      },
+      {
+        "label": "Faktura",
+        "value": "Fuld faktura, arbejdsløn for sig"
+      }
+    ],
+    "industry_mistakes_title": "Fejl håndværkere laver på fakturaen",
+    "industry_mistake_1_title": "Det forkerte fradrag nævnt.",
+    "industry_mistake_1_text": "Der er to ordninger med hvert sit loft: det grønne håndværkerfradrag (9.000 kr.) til fx isolering, vinduer og varmepumper, og servicefradraget (18.300 kr.) til fx havearbejde, tagrender og rengøring. Nævner du den forkerte, indberetter kunden i det forkerte felt.",
+    "industry_mistake_2_title": "En kvittering i stedet for en faktura.",
+    "industry_mistake_2_text": "Arbejde, der giver fradrag, kræver en fuld faktura med dato, adresse, arbejdets art og dit CVR-nummer. En kassebon eller en sms med beløbet er ikke nok.",
+    "industry_mistake_3_title": "Husstanden glemt.",
+    "industry_mistake_3_text": "Bor der to voksne, kan de dele udgiften og hver trække deres del. Én faktura kan dække begge; skriv begge navne, hvis de beder om det, og lad dem selv fordele beløbet.",
+    "features_title": "Sådan fakturerer håndværkere med Invoicor",
+    "feature_1_title": "Fra jobbet til fakturaen på stedet",
+    "feature_1_text": "Gem timepris, kørsel, akuttillæg og dine faste dele som produkter. Når jobbet er færdigt, vælger du linjerne, skriver antal, og Invoicor regner subtotal, moms og total, før du har pakket bilen.",
+    "feature_2_title": "Betalingslink på fakturaen",
+    "feature_2_text": "Indsæt dit eget betalingslink eller dit MobilePay-nummer; det står på pdf'en, så kunden betaler elektronisk med det samme. Invoicor sidder ikke mellem dig og pengene og tager intet gebyr.",
+    "feature_3_title": "Samme opgave hvert år",
+    "feature_3_text": "Tagrender hvert efterår, service hvert forår: kopiér sidste års faktura, den får næste nummer, og du retter datoen. Betalte fakturaer markeres \"Paid\", så du ser, hvem der mangler.",
+    "expert_tip_title": "Pro-tip: skriv fradragsbeløbet for kunden",
+    "expert_tip_text": "Skriv arbejdslønnen inklusive moms i bemærkningerne, med en sætning om, hvilket fradrag den kan give. Kunden indberetter beløbet uden at regne, og du får færre opkald i februar.",
+    "real_scenario_title": "Tagrender i Esbjerg",
+    "real_scenario_text": "En villaejer i Esbjerg har fået renset tagrender og skiftet to beslag. Inden du kører, åbner du Invoicor: arbejdsløn 2 timer à 520,00 kr. (1.040,00 kr.), kørsel 300,00 kr. og tagrendebeslag 180,00 kr.. Subtotal 1.520,00 kr., moms 25 % 380,00 kr., i alt 1.900,00 kr.. I bemærkningerne: dato, adresse og arbejdsløn inklusive moms 1.300,00 kr. til servicefradraget. Kunden betaler med MobilePay, mens du lægger stigen på bilen.",
+    "line_items_title": "Typiske linjer på en håndværkerfaktura",
+    "common_line_items": [
+      {
+        "name": "Arbejdsløn",
+        "desc": "Timer og timepris, for sig.",
+        "type": "Pr. time"
+      },
+      {
+        "name": "Kørsel",
+        "desc": "Fast pris eller pr. zone.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Akuttillæg",
+        "desc": "Aften, weekend, helligdag.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Fejlfinding",
+        "desc": "Varighed og årsag.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Dele",
+        "desc": "Mærke og model.",
+        "type": "Pr. stk."
+      },
+      {
+        "name": "Bortskaffelse",
+        "desc": "Affald og gamle dele.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Småmaterialer",
+        "desc": "Skruer, fugemasse, pakninger.",
+        "type": "Materialer"
+      }
+    ],
+    "industry_glossary_title": "Ord for håndværkere",
+    "industry_glossary": [
+      {
+        "term": "Grønt håndværkerfradrag",
+        "definition": "Fradrag for arbejdsløn til blandt andet isolering, vinduer, varmepumper og kloak, 9.000 kr. pr. person i 2026."
+      },
+      {
+        "term": "Servicefradrag",
+        "definition": "Fradrag for arbejdsløn til blandt andet rengøring, havearbejde, rensning af tagrender og tyverialarmer, 18.300 kr. pr. person i 2026."
+      },
+      {
+        "term": "Fuld faktura",
+        "definition": "Kræves for arbejde, der giver fradrag."
+      },
+      {
+        "term": "Regningsarbejde",
+        "definition": "Arbejde efter forbrug, uden fast pris."
+      },
+      {
+        "term": "EAN-nummer",
+        "definition": "Det nummer, offentlige myndigheder modtager e-fakturaer på."
+      }
+    ],
+    "tax_or_compliance_title": "Moms, fradrag og e-faktura for håndværkere",
+    "tax_or_compliance_text": "Der er 25 % moms på både arbejdsløn og materialer, og Invoicor bruger én momssats pr. faktura. Det grønne håndværkerfradrag (9.000 kr. pr. person i 2026) dækker blandt andet isolering, vinduer og yderdøre, varmepumper, solceller og kloakarbejde; servicefradraget (18.300 kr.) blandt andet rengøring, havearbejde, rensning af tagrender og tyverialarmer. Malerarbejde og nye køkkener giver ikke fradrag. Kunden betaler elektronisk og trækker selv fradraget på skat.dk; din opgave er en fuld faktura med dato, adresse, arbejdets art, dit CVR-nummer og arbejdslønnen for sig, helst uden moms, som Skattestyrelsen anbefaler. Kun en momsregistreret virksomhed kan give kunden fradrag. Danmark har ikke omvendt betalingspligt for byggeydelser mellem danske virksomheder. Er der ikke aftalt en frist, løber renten fra 30 dage efter, at du har sendt fakturaen (renteloven § 3); renten er Nationalbankens udlånsrente plus 8 procentpoint, over for virksomheder kan du kræve 310 kr. i kompensation én gang pr. faktura, og rykkergebyrer er højst 100 kr. pr. rykker. Til private og andre virksomheder er en pdf-faktura fin. Fakturaer til offentlige myndigheder skal sendes som e-faktura via Nemhandel til myndighedens EAN-nummer, og det kan Invoicor ikke. Invoicor er ikke et registreret bogføringssystem. Er din virksomhed omfattet af kravet om digital bogføring (personligt ejede virksomheder fra 2026, når nettoomsætningen har været over 300.000 kr. to år i træk; selskaber allerede nu), lægger du pdf'en ind som bilag i dit bogføringssystem. Fakturaer gemmer du i 5 år fra udgangen af regnskabsåret.",
+    "faq_title": "Spørgsmål fra håndværkere",
+    "faqs": [
+      {
+        "question": "Hvem er Invoicor til?",
+        "answer": "Til selvstændige håndværkere og små firmaer, der fakturerer private kunder på stedet. Tilbud, ordrestyring, timeregistrering, lager og bogføring har du i andre systemer."
+      },
+      {
+        "question": "Hvad skal stå på fakturaen til håndværkerfradrag?",
+        "answer": "Dit CVR-nummer, hvad arbejdet var, hvor og hvornår det blev udført, og arbejdslønnen for sig, adskilt fra materialer og kørsel. Kunden betaler elektronisk og indberetter selv på skat.dk."
+      },
+      {
+        "question": "Kan jeg lave et tilbud eller en arbejdsseddel?",
+        "answer": "Nej, Invoicor laver kun fakturaer. Skriv arbejdet og timerne i fakturaens linjer og bemærkninger, og lav tilbud i dit eget system."
+      },
+      {
+        "question": "Skal jeg lægge moms på som underentreprenør?",
+        "answer": "Ja. Danmark har ikke omvendt betalingspligt for byggeydelser mellem danske virksomheder."
+      },
+      {
+        "question": "Kan jeg fakturere en kommune?",
+        "answer": "Ikke med Invoicor: myndigheder skal have en e-faktura via Nemhandel. Til private og virksomheder er pdf'en fin."
+      }
+    ],
+    "cta_title": "Din næste håndværkerfaktura fra iPhonen, hos kunden.",
+    "related": [
+      {
+        "name": "VVS-installatører",
+        "slug": "faktureringsprogram-vvs"
+      },
+      {
+        "name": "Tømrere",
+        "slug": "faktureringsprogram-toemrer"
+      }
+    ],
+    "templates": ["faktura-arbejdsloen-og-materialer"]
+  }
+]

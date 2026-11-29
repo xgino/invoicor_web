@@ -1371,7 +1371,8 @@
         "slug": "faktura-murer"
       }
     ],
-    "invoice_types": ["faktura-arbejdsloen-og-materialer", "acontofaktura", "faktura-timer"]
+    "invoice_types": ["faktura-arbejdsloen-og-materialer", "acontofaktura", "faktura-timer"],
+    "industry": "faktureringsprogram-vvs"
   },
   {
     "slug": "faktura-elektriker",
@@ -1511,7 +1512,8 @@
         "slug": "faktura-toemrer"
       }
     ],
-    "invoice_types": ["faktura-arbejdsloen-og-materialer", "faktura-timer", "acontofaktura"]
+    "invoice_types": ["faktura-arbejdsloen-og-materialer", "faktura-timer", "acontofaktura"],
+    "industry": "faktureringsprogram-elektriker"
   },
   {
     "slug": "faktura-toemrer",
@@ -1657,7 +1659,8 @@
         "slug": "faktura-maler"
       }
     ],
-    "invoice_types": ["acontofaktura", "delfaktura", "faktura-arbejdsloen-og-materialer"]
+    "invoice_types": ["acontofaktura", "delfaktura", "faktura-arbejdsloen-og-materialer"],
+    "industry": "faktureringsprogram-toemrer"
   },
   {
     "slug": "faktura-maler",
@@ -1797,7 +1800,8 @@
         "slug": "faktura-murer"
       }
     ],
-    "invoice_types": ["faktura-arbejdsloen-og-materialer", "acontofaktura", "delfaktura"]
+    "invoice_types": ["faktura-arbejdsloen-og-materialer", "acontofaktura", "delfaktura"],
+    "industry": "faktureringsprogram-maler"
   },
   {
     "slug": "faktura-murer",
@@ -2059,7 +2063,8 @@
         "slug": "faktura-anlaegsgartner"
       }
     ],
-    "invoice_types": ["abonnementsfaktura", "faktura-timer", "faktura-uden-moms"]
+    "invoice_types": ["abonnementsfaktura", "faktura-timer", "faktura-uden-moms"],
+    "industry": "faktureringsprogram-rengoeringsfirma"
   },
   {
     "slug": "faktura-vinduespudser",
@@ -2187,7 +2192,8 @@
         "slug": "faktura-anlaegsgartner"
       }
     ],
-    "invoice_types": ["abonnementsfaktura", "faktura-uden-moms", "faktura-ydelser"]
+    "invoice_types": ["abonnementsfaktura", "faktura-uden-moms", "faktura-ydelser"],
+    "industry": "faktureringsprogram-vinduespudser"
   },
   {
     "slug": "faktura-anlaegsgartner",

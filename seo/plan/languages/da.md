@@ -2258,322 +2258,152 @@
 
 ## I1–I20 in Danish
 
-[ ] Industry pages 1–20 (built) · 0/20 live in da
+[x] Industry pages 1–20 (built) · 7/7 live in da
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
 ### I1-da · /industries/plumbers-hvac → Danish
 
-- [ ] **Live in da**
+- [x] **Live in da**: /da/brancher/faktureringsprogram-vvs
 - **English page:** [invoice app for plumbers](https://invoicor.com/industries/plumbers-hvac) (live: use it as the source)
 - **Search words:** "faktureringsprogram til [plumbers, in Danish]"
 - **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### I2-da · /industries/freelance-designers → Danish
 
-- [ ] **Live in da**
+- [x] **Live in da**: /da/brancher/faktureringsprogram-grafisk-designer
 - **English page:** [invoicing app for freelance designers](https://invoicor.com/industries/freelance-designers) (live: use it as the source)
 - **Search words:** "faktureringsprogram til [invoicing app for freelance designers, in Danish]"
 - **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### I3-da · /industries/landscaping-lawn-care → Danish
-
-- [ ] **Live in da**
-- **English page:** [landscaping invoicing software](https://invoicor.com/industries/landscaping-lawn-care) (live: use it as the source)
-- **Search words:** "faktureringsprogram til [landscaping invoicing software, in Danish]"
-- **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I3-da** /industries/landscaping-lawn-care~~ skipped in da: parked 2026-11-30 (demand gate, da): only ERP and booking pages; tilbud and seasonal contracts
 
 ### I4-da · /industries/electricians → Danish
 
-- [ ] **Live in da**
+- [x] **Live in da**: /da/brancher/faktureringsprogram-elektriker
 - **English page:** [invoice app for electricians](https://invoicor.com/industries/electricians) (live: use it as the source)
 - **Search words:** "faktureringsprogram til [electricians, in Danish]"
 - **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### I5-da · /industries/general-contractors → Danish
-
-- [ ] **Live in da**
-- **English page:** [invoice app for contractors](https://invoicor.com/industries/general-contractors) (live: use it as the source)
-- **Search words:** "faktureringsprogram til [contractors, in Danish]"
-- **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I5-da** /industries/general-contractors~~ skipped in da: parked 2026-11-30 (demand gate, da): aconto, EAN, sagsstyring and registered systems expected; covered by the håndværker page for small jobs
 
 ### I6-da · /industries/photographers-videographers → Danish
 
-- [ ] **Live in da**
+- [x] **Live in da**: /da/brancher/faktureringsprogram-fotograf
 - **English page:** [invoicing software for photographers](https://invoicor.com/industries/photographers-videographers) (live: use it as the source)
 - **Search words:** "faktureringsprogram til [invoicing software for photographers, in Danish]"
 - **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### I7-da · /industries/consultants-coaches → Danish
 
-- [ ] **Live in da**
+- [x] **Live in da**: /da/brancher/faktureringsprogram-konsulent
 - **English page:** [invoicing software for consultants](https://invoicor.com/industries/consultants-coaches) (live: use it as the source)
 - **Search words:** "faktureringsprogram til [invoicing software for consultants, in Danish]"
 - **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### I8-da · /industries/cleaning-services → Danish
 
-- [ ] **Live in da**
+- [x] **Live in da**: /da/brancher/faktureringsprogram-rengoeringsfirma
 - **English page:** [invoice app for cleaning business](https://invoicor.com/industries/cleaning-services) (live: use it as the source)
 - **Search words:** "faktureringsprogram til [cleaning business, in Danish]"
 - **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### I9-da · /industries/personal-trainers → Danish
+- ~~**I9-da** /industries/personal-trainers~~ skipped in da: parked 2026-11-30 (demand gate, da): booking and payment platforms own the intent
 
-- [ ] **Live in da**
-- **English page:** [invoicing for personal trainers](https://invoicor.com/industries/personal-trainers) (live: use it as the source)
-- **Search words:** "faktureringsprogram til [invoicing for personal trainers, in Danish]"
-- **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I10-da** /industries/auto-detailing-mechanics~~ skipped in da: parked 2026-11-30 (demand gate, da): no Danish demand; workshop systems
 
-### I10-da · /industries/auto-detailing-mechanics → Danish
-
-- [ ] **Live in da**
-- **English page:** [invoice app for mechanics](https://invoicor.com/industries/auto-detailing-mechanics) (live: use it as the source)
-- **Search words:** "faktureringsprogram til [mechanics, in Danish]"
-- **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I11-da · /industries/roofers → Danish
-
-- [ ] **Live in da**
-- **English page:** [roofing invoice app](https://invoicor.com/industries/roofers) (live: use it as the source)
-- **Search words:** "faktureringsprogram til [roofing invoice app, in Danish]"
-- **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I11-da** /industries/roofers~~ skipped in da: parked 2026-11-30 (demand gate, da): no dedicated pages; covered by the håndværker page
 
 ### I12-da · /industries/painters → Danish
 
-- [ ] **Live in da**
+- [x] **Live in da**: /da/brancher/faktureringsprogram-maler
 - **English page:** [invoice app for painters](https://invoicor.com/industries/painters) (live: use it as the source)
 - **Search words:** "faktureringsprogram til [painters, in Danish]"
 - **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### I13-da · /industries/web-developers → Danish
+- ~~**I13-da** /industries/web-developers~~ skipped in da: parked 2026-11-30 (demand gate, da): intent is 'freelancer': the freelancer page covers it
 
-- [ ] **Live in da**
-- **English page:** [invoice app for freelance developers](https://invoicor.com/industries/web-developers) (live: use it as the source)
-- **Search words:** "faktureringsprogram til [freelance developers, in Danish]"
-- **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I14-da** /industries/tutors~~ skipped in da: parked 2026-11-30 (demand gate, da): no demand
 
-### I14-da · /industries/tutors → Danish
+- ~~**I15-da** /industries/caterers~~ skipped in da: parked 2026-11-30 (demand gate, da): no Danish results
 
-- [ ] **Live in da**
-- **English page:** [invoice app for tutors](https://invoicor.com/industries/tutors) (live: use it as the source)
-- **Search words:** "faktureringsprogram til [tutors, in Danish]"
-- **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I16-da** /industries/movers~~ skipped in da: parked 2026-11-30 (demand gate, da): no Danish demand
 
-### I15-da · /industries/caterers → Danish
+- ~~**I17-da** /industries/pest-control~~ skipped in da: parked 2026-11-30 (demand gate, da): thin; recurring contracts and EAN customers
 
-- [ ] **Live in da**
-- **English page:** [invoice app for caterers](https://invoicor.com/industries/caterers) (live: use it as the source)
-- **Search words:** "faktureringsprogram til [caterers, in Danish]"
-- **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I18-da** /industries/virtual-assistants~~ skipped in da: parked 2026-11-30 (demand gate, da): query means AI assistants; no demand
 
-### I16-da · /industries/movers → Danish
+- ~~**I19-da** /industries/pet-care~~ skipped in da: parked 2026-11-30 (demand gate, da): no Danish pages; booking
 
-- [ ] **Live in da**
-- **English page:** [invoice app for movers](https://invoicor.com/industries/movers) (live: use it as the source)
-- **Search words:** "faktureringsprogram til [movers, in Danish]"
-- **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I17-da · /industries/pest-control → Danish
-
-- [ ] **Live in da**
-- **English page:** [pest control invoicing software](https://invoicor.com/industries/pest-control) (live: use it as the source)
-- **Search words:** "faktureringsprogram til [pest control invoicing software, in Danish]"
-- **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I18-da · /industries/virtual-assistants → Danish
-
-- [ ] **Live in da**
-- **English page:** [invoice app for virtual assistants](https://invoicor.com/industries/virtual-assistants) (live: use it as the source)
-- **Search words:** "faktureringsprogram til [virtual assistants, in Danish]"
-- **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I19-da · /industries/pet-care → Danish
-
-- [ ] **Live in da**
-- **English page:** [invoice app for dog walkers](https://invoicor.com/industries/pet-care) (live: use it as the source)
-- **Search words:** "faktureringsprogram til [dog walkers, in Danish]"
-- **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I20-da · /industries/hair-makeup-artists → Danish
-
-- [ ] **Live in da**
-- **English page:** [invoice app for makeup artists](https://invoicor.com/industries/hair-makeup-artists) (live: use it as the source)
-- **Search words:** "faktureringsprogram til [makeup artists, in Danish]"
-- **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I20-da** /industries/hair-makeup-artists~~ skipped in da: parked 2026-11-30 (demand gate, da): kasse and booking expected
 
 ## I21–I32 in Danish
 
-[ ] Industry pages 21–32 (built) · 0/12 live in da
+[x] Industry pages 21–32 (built) · 2/2 live in da
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
 ### I21-da · /industries/carpenters → Danish
 
-- [ ] **Live in da**
+- [x] **Live in da**: /da/brancher/faktureringsprogram-toemrer
 - **English page:** [invoice app for carpenters](https://invoicor.com/industries/carpenters) (live: use it as the source)
 - **Search words:** "faktureringsprogram til [carpenters, in Danish]"
 - **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### I22-da · /industries/flooring-installers → Danish
+- ~~**I22-da** /industries/flooring-installers~~ skipped in da: parked 2026-11-30 (demand gate, da): no dedicated pages
 
-- [ ] **Live in da**
-- **English page:** [invoice app for flooring installers](https://invoicor.com/industries/flooring-installers) (live: use it as the source)
-- **Search words:** "faktureringsprogram til [flooring installers, in Danish]"
-- **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I23-da** /industries/tile-installers~~ skipped in da: parked 2026-11-30 (demand gate, da): no Danish dedicated pages
 
-### I23-da · /industries/tile-installers → Danish
+- ~~**I24-da** /industries/masons~~ skipped in da: parked 2026-11-30 (demand gate, da): sagsstyring tools own it; thin
 
-- [ ] **Live in da**
-- **English page:** [invoice app for tile installers](https://invoicor.com/industries/tile-installers) (live: use it as the source)
-- **Search words:** "faktureringsprogram til [tile installers, in Danish]"
-- **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I24-da · /industries/masons → Danish
-
-- [ ] **Live in da**
-- **English page:** [invoice app for masons](https://invoicor.com/industries/masons) (live: use it as the source)
-- **Search words:** "faktureringsprogram til [masons, in Danish]"
-- **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I25-da · /industries/pool-service → Danish
-
-- [ ] **Live in da**
-- **English page:** [invoice app for pool service companies](https://invoicor.com/industries/pool-service) (live: use it as the source)
-- **Search words:** "faktureringsprogram til [pool service companies, in Danish]"
-- **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I25-da** /industries/pool-service~~ skipped in da: parked 2026-11-30 (demand gate, da): no Danish demand
 
 ### I26-da · /industries/window-cleaners → Danish
 
-- [ ] **Live in da**
+- [x] **Live in da**: /da/brancher/faktureringsprogram-vinduespudser
 - **English page:** [invoice app for window cleaners](https://invoicor.com/industries/window-cleaners) (live: use it as the source)
 - **Search words:** "faktureringsprogram til [window cleaners, in Danish]"
 - **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### I27-da · /industries/pressure-washing → Danish
+- ~~**I27-da** /industries/pressure-washing~~ skipped in da: parked 2026-11-30 (demand gate, da): price and machine results only
 
-- [ ] **Live in da**
-- **English page:** [invoice app for pressure washing businesses](https://invoicor.com/industries/pressure-washing) (live: use it as the source)
-- **Search words:** "faktureringsprogram til [pressure washing businesses, in Danish]"
-- **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I28-da** /industries/tree-service~~ skipped in da: parked 2026-11-30 (demand gate, da): only ERP and booking pages
 
-### I28-da · /industries/tree-service → Danish
+- ~~**I29-da** /industries/snow-removal~~ skipped in da: parked 2026-11-30 (demand gate, da): one vendor page; recurring and routes
 
-- [ ] **Live in da**
-- **English page:** [invoice app for tree service companies](https://invoicor.com/industries/tree-service) (live: use it as the source)
-- **Search words:** "faktureringsprogram til [tree service companies, in Danish]"
-- **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I30-da** /industries/locksmiths~~ skipped in da: parked 2026-11-30 (demand gate, da): no Danish vendor pages
 
-### I29-da · /industries/snow-removal → Danish
+- ~~**I31-da** /industries/appliance-repair~~ skipped in da: parked 2026-11-30 (demand gate, da): no Danish demand
 
-- [ ] **Live in da**
-- **English page:** [invoice app for snow removal businesses](https://invoicor.com/industries/snow-removal) (live: use it as the source)
-- **Search words:** "faktureringsprogram til [snow removal businesses, in Danish]"
-- **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I30-da · /industries/locksmiths → Danish
-
-- [ ] **Live in da**
-- **English page:** [invoice app for locksmiths](https://invoicor.com/industries/locksmiths) (live: use it as the source)
-- **Search words:** "faktureringsprogram til [locksmiths, in Danish]"
-- **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I31-da · /industries/appliance-repair → Danish
-
-- [ ] **Live in da**
-- **English page:** [invoice app for appliance repair technicians](https://invoicor.com/industries/appliance-repair) (live: use it as the source)
-- **Search words:** "faktureringsprogram til [appliance repair technicians, in Danish]"
-- **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I32-da · /industries/junk-removal → Danish
-
-- [ ] **Live in da**
-- **English page:** [invoice app for junk removal businesses](https://invoicor.com/industries/junk-removal) (live: use it as the source)
-- **Search words:** "faktureringsprogram til [junk removal businesses, in Danish]"
-- **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I32-da** /industries/junk-removal~~ skipped in da: parked 2026-11-30 (demand gate, da): price results only
 
 ## I33–I43 in Danish
 
-[ ] Industry pages 33–43 (built) · 0/11 live in da
+[ ] Industry pages 33–43 (built) · 0/0 live in da
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
-### I33-da · /industries/carpet-cleaners → Danish
+- ~~**I33-da** /industries/carpet-cleaners~~ skipped in da: parked 2026-11-30 (demand gate, da): too thin; the rengøringsfirma page covers it
 
-- [ ] **Live in da**
-- **English page:** [invoice app for carpet cleaners](https://invoicor.com/industries/carpet-cleaners) (live: use it as the source)
-- **Search words:** "faktureringsprogram til [carpet cleaners, in Danish]"
-- **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I34-da** /industries/interior-designers~~ skipped in da: parked 2026-11-30 (demand gate, da): no dedicated Danish pages
 
-### I34-da · /industries/interior-designers → Danish
+- ~~**I35-da** /industries/djs~~ skipped in da: parked 2026-11-30 (demand gate, da): DJ itself has no demand; musicians are often paid by honorar or lønformidling and some performances are VAT-exempt: unclear fit
 
-- [ ] **Live in da**
-- **English page:** [invoice app for interior designers](https://invoicor.com/industries/interior-designers) (live: use it as the source)
-- **Search words:** "faktureringsprogram til [interior designers, in Danish]"
-- **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I36-da** /industries/event-planners~~ skipped in da: parked 2026-11-30 (demand gate, da): only ERP and booking pages
 
-### I35-da · /industries/djs → Danish
+- ~~**I37-da** /industries/florists~~ skipped in da: parked 2026-11-30 (demand gate, da): kasse-driven shop trade
 
-- [ ] **Live in da**
-- **English page:** [invoice app for djs](https://invoicor.com/industries/djs) (live: use it as the source)
-- **Search words:** "faktureringsprogram til [djs, in Danish]"
-- **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I38-da** /industries/massage-therapists~~ skipped in da: parked 2026-11-30 (demand gate, da): booking systems and payment at the clinic dominate; invoicing is incidental
 
-### I36-da · /industries/event-planners → Danish
+- ~~**I39-da** /industries/translators~~ skipped in da: parked 2026-11-30 (demand gate, da): weak; the freelancer page covers translators
 
-- [ ] **Live in da**
-- **English page:** [invoice app for event planners](https://invoicor.com/industries/event-planners) (live: use it as the source)
-- **Search words:** "faktureringsprogram til [event planners, in Danish]"
-- **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I40-da** /industries/copywriters~~ skipped in da: parked 2026-11-30 (demand gate, da): generic only; the freelancer page covers it
 
-### I37-da · /industries/florists → Danish
+- ~~**I41-da** /industries/social-media-managers~~ skipped in da: parked 2026-11-30 (demand gate, da): no Danish demand; recurring retainers
 
-- [ ] **Live in da**
-- **English page:** [invoice app for florists](https://invoicor.com/industries/florists) (live: use it as the source)
-- **Search words:** "faktureringsprogram til [florists, in Danish]"
-- **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I42-da** /industries/music-teachers~~ skipped in da: parked 2026-11-30 (demand gate, da): recurring lessons and VAT exemption; English tools own it
 
-### I38-da · /industries/massage-therapists → Danish
-
-- [ ] **Live in da**
-- **English page:** [invoice app for massage therapists](https://invoicor.com/industries/massage-therapists) (live: use it as the source)
-- **Search words:** "faktureringsprogram til [massage therapists, in Danish]"
-- **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I39-da · /industries/translators → Danish
-
-- [ ] **Live in da**
-- **English page:** [invoice app for translators](https://invoicor.com/industries/translators) (live: use it as the source)
-- **Search words:** "faktureringsprogram til [translators, in Danish]"
-- **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I40-da · /industries/copywriters → Danish
-
-- [ ] **Live in da**
-- **English page:** [invoice app for copywriters](https://invoicor.com/industries/copywriters) (live: use it as the source)
-- **Search words:** "faktureringsprogram til [copywriters, in Danish]"
-- **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I41-da · /industries/social-media-managers → Danish
-
-- [ ] **Live in da**
-- **English page:** [invoice app for social media managers](https://invoicor.com/industries/social-media-managers) (live: use it as the source)
-- **Search words:** "faktureringsprogram til [social media managers, in Danish]"
-- **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I42-da · /industries/music-teachers → Danish
-
-- [ ] **Live in da**
-- **English page:** [invoice app for music teachers](https://invoicor.com/industries/music-teachers) (live: use it as the source)
-- **Search words:** "faktureringsprogram til [music teachers, in Danish]"
-- **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I43-da · /industries/bookkeepers → Danish
-
-- [ ] **Live in da**
-- **English page:** [invoice app for bookkeepers](https://invoicor.com/industries/bookkeepers) (live: use it as the source)
-- **Search words:** "faktureringsprogram til [bookkeepers, in Danish]"
-- **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I43-da** /industries/bookkeepers~~ skipped in da: parked 2026-11-30 (demand gate, da): bookkeepers use or sell registered systems; no fit
 
 ## I44–I53 in Danish
 
@@ -3126,13 +2956,13 @@
 
 ## I144–I152 in Danish
 
-[ ] Who invoices: self-employed, freelancers, sellers · 0/3 live in da
+[x] Who invoices: self-employed, freelancers, sellers · 3/3 live in da
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
 ### I144-da · /industries/self-employed → Danish
 
-- [ ] **Live in da**
+- [x] **Live in da**: /da/brancher/faktureringsprogram-enkeltmandsvirksomhed
 - **English page:** [invoice app for self employed](https://invoicor.com/industries/self-employed) (live: use it as the source)
 - **Search words:** "faktureringsprogram til [self employed, in Danish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The self-employed and UK/AU sole traders in any trade: a professional invoice from the phone, the no-VAT note below the threshold, numbering that survives a tax inspection, invoices in the client's currency. Honest: no bookkeeping or tax returns (link accounting compares).
@@ -3140,7 +2970,7 @@
 
 ### I145-da · /industries/freelancers → Danish
 
-- [ ] **Live in da**
+- [x] **Live in da**: /da/brancher/faktureringsprogram-freelancer
 - **English page:** [invoice app for freelancers](https://invoicor.com/industries/freelancers) (live: use it as the source)
 - **Search words:** "faktureringsprogram til [freelancers, in Danish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Freelancers across fields: foreign clients (currencies, languages, reverse charge), project, hourly and day-rate invoices, chasing payment by re-sending the PDF. Parent of the field pages (designers, developers, writers): link them.
@@ -3148,7 +2978,7 @@
 
 ### I147-da · /industries/tradespeople → Danish
 
-- [ ] **Live in da**
+- [x] **Live in da**: /da/brancher/fakturaprogram-haandvaerker
 - **English page:** [invoice app for tradespeople](https://invoicor.com/industries/tradespeople) (live: use it as the source)
 - **Search words:** "faktureringsprogram til [tradespeople, in Danish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): UK, Irish, Australian and NZ tradespeople (the word they search): labour and materials, CIS or GST notes (hedge, link the country pages), invoicing on site before leaving. Link the trade pages (plumbers, electricians, carpenters).
@@ -4643,7 +4473,7 @@
 
 ## P1–P9 in Danish
 
-[ ] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 4/8 live in da
+[ ] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 5/8 live in da
 
 - **For every home page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every hub page:** The same facts (BRAND.md §10), written naturally in that language.
@@ -4668,7 +4498,7 @@
 
 ### P3-da · /industries → Danish
 
-- [ ] **Live in da**
+- [x] **Live in da**: /da/brancher
 - **English page:** [invoicing software by industry](https://invoicor.com/industries) (live: use it as the source)
 - **Search words:** the Danish term for "invoicing software by industry"
 - **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
