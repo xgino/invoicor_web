@@ -8,7 +8,7 @@
 > exists today: [PAGES.md](PAGES.md). Data: [pages/](pages/) (`id`, `brief`,
 > `avoid`), groups and tasks: `scripts/pages-items.mjs`. After any change: `npm run pages`.
 
-**512 / 4,000 pages live** (13%) · planned: 607 English and local pages + 5,124 language versions · **6,243 when everything is built** (fewer after the demand gate parks the weak ones)
+**521 / 4,000 pages live** (13%) · planned: 607 English and local pages + 5,110 language versions · **6,238 when everything is built** (fewer after the demand gate parks the weak ones)
 
 ## How to run
 
@@ -42,7 +42,7 @@ Say which: "do D4" (one page and its language versions), "do D4-de" (one languag
 | [Free tools](#free-tools-tl) | TL1–TL113 | 10 | 17 | 71 | 40/680 |
 | [Country pages (English)](#country-pages-english-ct) | CT1–CT39 | 6 | 23 | 16 | 0/10 |
 | [Local pages (in the country's own language)](#local-pages-in-the-countrys-own-language-lo) | LO1–LO74 | 8 | 4 | 60 | none |
-| [Generators](#generators-g) | G1–G10 | 3 | 9 | 0 | 32/82 |
+| [Generators](#generators-g) | G1–G10 | 3 | 9 | 0 | 41/77 |
 | [Guides](#guides-gu) | GU1–GU10 | 1 | 10 | 0 | 0/90 |
 | [Core pages, hubs, trust and legal](#core-pages-hubs-trust-and-legal-p) | P1–P20 | 5 | 13 | 7 | 58/130 |
 
@@ -1572,7 +1572,7 @@ Rules: [RULES.md § G · Generators](RULES.md#g--generators) · every brief: [pl
 
 ### G2–G5: Document generators (receipt, estimate, proforma, credit note)
 
-- [x] **G2–G5** · 4/4 live · needs task S6 · [languages](#g2g5-in-every-language): 15/39
+- [x] **G2–G5** · 4/4 live · needs task S6 · [languages](#g2g5-in-every-language): 24/37
   - [x] **G2** [/free-receipt-generator](https://invoicor.com/free-receipt-generator) free receipt generator
   - [x] **G3** [/free-estimate-generator](https://invoicor.com/free-estimate-generator) free estimate generator
   - [x] **G4** [/free-proforma-invoice-generator](https://invoicor.com/free-proforma-invoice-generator) proforma invoice generator
@@ -1580,7 +1580,7 @@ Rules: [RULES.md § G · Generators](RULES.md#g--generators) · every brief: [pl
 
 ### G6–G10: Document generators II (purchase order, delivery note, statement, debit note, work order)
 
-- [x] **G6–G10** · 4/4 live · 1 parked · needs task S8 · [languages](#g6g10-in-every-language): 7/33
+- [x] **G6–G10** · 4/4 live · 1 parked · needs task S8 · [languages](#g6g10-in-every-language): 7/30
   - [x] **G6** [/free-purchase-order-generator](https://invoicor.com/free-purchase-order-generator) purchase order generator
   - [x] **G7** [/free-delivery-note-generator](https://invoicor.com/free-delivery-note-generator) delivery note generator
   - [x] **G10** [/free-work-order-generator](https://invoicor.com/free-work-order-generator) work order generator
@@ -2473,9 +2473,9 @@ Document generators (receipt, estimate, proforma, credit note) · 4 pages
 - [x] [**G2–G5 in Spanish**](plan/languages/es.md#g2g5-in-spanish) · 3/3
 - [x] [**G2–G5 in French**](plan/languages/fr.md#g2g5-in-french) · 4/4
 - [x] [**G2–G5 in Dutch**](plan/languages/nl.md#g2g5-in-dutch) · 4/4
-- [ ] [**G2–G5 in Swedish**](plan/languages/sv.md#g2g5-in-swedish) · 0/4
-- [ ] [**G2–G5 in Danish**](plan/languages/da.md#g2g5-in-danish) · 0/4
-- [ ] [**G2–G5 in Norwegian (Bokmål)**](plan/languages/nb.md#g2g5-in-norwegian-bokmål) · 0/4
+- [x] [**G2–G5 in Swedish**](plan/languages/sv.md#g2g5-in-swedish) · 3/3
+- [ ] [**G2–G5 in Danish**](plan/languages/da.md#g2g5-in-danish) · 3/4
+- [x] [**G2–G5 in Norwegian (Bokmål)**](plan/languages/nb.md#g2g5-in-norwegian-bokmål) · 3/3
 - [ ] [**G2–G5 in Italian**](plan/languages/it.md#g2g5-in-italian) · 0/4
 - [ ] [**G2–G5 in Portuguese**](plan/languages/pt.md#g2g5-in-portuguese) · 0/4
 - [ ] [**G2–G5 in Polish**](plan/languages/pl.md#g2g5-in-polish) · 0/4
@@ -2488,9 +2488,9 @@ Document generators II (purchase order, delivery note, statement, debit note, wo
 - [ ] [**G6–G10 in Spanish**](plan/languages/es.md#g6g10-in-spanish) · 1/2
 - [x] [**G6–G10 in French**](plan/languages/fr.md#g6g10-in-french) · 3/3
 - [ ] [**G6–G10 in Dutch**](plan/languages/nl.md#g6g10-in-dutch) · 1/2
-- [ ] [**G6–G10 in Swedish**](plan/languages/sv.md#g6g10-in-swedish) · 0/4
-- [ ] [**G6–G10 in Danish**](plan/languages/da.md#g6g10-in-danish) · 0/4
-- [ ] [**G6–G10 in Norwegian (Bokmål)**](plan/languages/nb.md#g6g10-in-norwegian-bokmål) · 0/4
+- [ ] [**G6–G10 in Swedish**](plan/languages/sv.md#g6g10-in-swedish) · 0/3
+- [ ] [**G6–G10 in Danish**](plan/languages/da.md#g6g10-in-danish) · 0/3
+- [ ] [**G6–G10 in Norwegian (Bokmål)**](plan/languages/nb.md#g6g10-in-norwegian-bokmål) · 0/3
 - [ ] [**G6–G10 in Italian**](plan/languages/it.md#g6g10-in-italian) · 0/4
 - [ ] [**G6–G10 in Portuguese**](plan/languages/pt.md#g6g10-in-portuguese) · 0/4
 - [ ] [**G6–G10 in Polish**](plan/languages/pl.md#g6g10-in-polish) · 0/4

@@ -229,8 +229,17 @@
 /pt/criar-fatura
 /pl/wystaw-fakture
 /sv/skapa-faktura
+/sv/skapa-kvitto
+/sv/skriva-offert
+/sv/kreditfaktura
 /da/lav-faktura
+/da/lav-kvittering
+/da/lav-tilbud
+/da/lav-kreditnota
 /nb/lag-faktura
+/nb/lage-tilbud
+/nb/proformafaktura
+/nb/lage-kreditnota
 /nl/tools
 /de/tools
 /fr/outils

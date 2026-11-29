@@ -36,6 +36,8 @@ export const ROUTES: Record<PageKey, Partial<Record<Locale, string>>> = {
     fr: "/fr/creer-un-recu",
     nl: "/nl/kwitantie-maken",
     es: "/es/hacer-recibo",
+    sv: "/sv/skapa-kvitto",
+    da: "/da/lav-kvittering",
   },
   estimate: {
     en: "/free-estimate-generator",
@@ -43,6 +45,9 @@ export const ROUTES: Record<PageKey, Partial<Record<Locale, string>>> = {
     fr: "/fr/faire-un-devis",
     nl: "/nl/offerte-maken",
     es: "/es/hacer-presupuesto",
+    sv: "/sv/skriva-offert",
+    da: "/da/lav-tilbud",
+    nb: "/nb/lage-tilbud",
   },
   proforma: {
     en: "/free-proforma-invoice-generator",
@@ -50,12 +55,16 @@ export const ROUTES: Record<PageKey, Partial<Record<Locale, string>>> = {
     fr: "/fr/facture-proforma",
     nl: "/nl/proforma-factuur-maken",
     es: "/es/factura-proforma",
+    nb: "/nb/proformafaktura",
   },
   credit_note: {
     en: "/free-credit-note-generator",
     de: "/de/gutschrift-erstellen",
     fr: "/fr/facture-d-avoir",
     nl: "/nl/creditnota-maken",
+    sv: "/sv/kreditfaktura",
+    da: "/da/lav-kreditnota",
+    nb: "/nb/lage-kreditnota",
   },
   purchase_order: { en: "/free-purchase-order-generator", fr: "/fr/bon-de-commande" },
   delivery_note: {

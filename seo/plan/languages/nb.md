@@ -4581,27 +4581,22 @@
 
 ## G2–G5 in Norwegian (Bokmål)
 
-[ ] Document generators (receipt, estimate, proforma, credit note) · 0/4 live in nb
+[x] Document generators (receipt, estimate, proforma, credit note) · 3/3 live in nb
 
 - **For every generator page:** The local document name and its rules there; the local generator presets.
 
-### G2-nb · /free-receipt-generator → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [free receipt generator](https://invoicor.com/free-receipt-generator) (live: use it as the source)
-- **Search words:** the Norwegian (Bokmål) term for "free receipt generator"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The generator's receipt mode exists (task S6, lib/generator/documents.ts): the page's tool opens /free-invoice-generator?doc=receipt (or embeds the generator in that mode). The page says plainly that the app itself makes invoices, not receipts.
+- ~~**G2-nb** /free-receipt-generator~~ skipped in nb: parked 2026-11-29 at the demand gate (nb): weak: results are WPS templates and Danish pages
 
 ### G3-nb · /free-estimate-generator → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [x] **Live in nb**: /nb/lage-tilbud
 - **English page:** [free estimate generator](https://invoicor.com/free-estimate-generator) (live: use it as the source)
 - **Search words:** the Norwegian (Bokmål) term for "free estimate generator"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The generator's estimate mode exists (task S6, lib/generator/documents.ts): the page's tool opens /free-invoice-generator?doc=estimate (or embeds the generator in that mode). The page says plainly that the app has no estimates or quotes.
 
 ### G4-nb · /free-proforma-invoice-generator → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [x] **Live in nb**: /nb/proformafaktura
 - **English page:** [proforma invoice generator](https://invoicor.com/free-proforma-invoice-generator) (live: use it as the source)
 - **Search words:** the Norwegian (Bokmål) term for "proforma invoice generator"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Explain when a proforma is used (prepayment, customs, quotes for imports). The app itself makes invoices only.
@@ -4609,7 +4604,7 @@
 
 ### G5-nb · /free-credit-note-generator → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [x] **Live in nb**: /nb/lage-kreditnota
 - **English page:** [credit note generator](https://invoicor.com/free-credit-note-generator) (live: use it as the source)
 - **Search words:** the Norwegian (Bokmål) term for "credit note generator"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The app has no credit notes: say so; in the app you cancel and duplicate.
@@ -4617,7 +4612,7 @@
 
 ## G6–G10 in Norwegian (Bokmål)
 
-[ ] Document generators II (purchase order, delivery note, statement, debit note, work order) · 0/4 live in nb
+[ ] Document generators II (purchase order, delivery note, statement, debit note, work order) · 0/3 live in nb
 
 - **For every generator page:** The local document name and its rules there; the local generator presets.
 
@@ -4629,13 +4624,7 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The generator's purchase order mode exists (task S8, lib/generator/documents.ts: the supplier box replaces Bill to, a delivery date replaces the due date, no pay-online button); the page opens /free-invoice-generator in it like G2–G5 (GeneratorPage doc prop, lib/i18n/pages/generator/documents-en.ts). Same blueprint as the invoice generator page. The page says plainly that the app itself makes invoices only. A PO a small business sends to a supplier: PO number, supplier and ship-to address, items with quantities and agreed prices, delivery date, terms; no tax invoice wording. Show how the supplier's invoice then quotes the PO number (link /templates/purchase-order-invoice).
 - **Don't:** Invoicing against a PO (/templates/purchase-order-invoice: link it both ways).
 
-### G7-nb · /free-delivery-note-generator → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [delivery note generator](https://invoicor.com/free-delivery-note-generator) (live: use it as the source)
-- **Search words:** the Norwegian (Bokmål) term for "delivery note generator"; known local terms: Lieferschein (de), bon de livraison (fr), pakbon (nl), albarán (es): big local searches
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The generator's delivery note mode exists (task S8, lib/generator/documents.ts: prices and totals are hidden, Deliver to replaces Bill to, a delivery date replaces the due date); the page opens /free-invoice-generator in it like G2–G5 (GeneratorPage doc prop, lib/i18n/pages/generator/documents-en.ts). Same blueprint as the invoice generator page. The page says plainly that the app itself makes invoices only. A delivery note or packing slip: what was delivered, quantities, the order or PO number, no prices (or an option to show them), a line for the receiver's signature and date (printed, not e-signed: the generator has no e-signatures). How it differs from the invoice that follows.
-- **Don't:** Customs documents (/templates/commercial-invoice: link it).
+- ~~**G7-nb** /free-delivery-note-generator~~ skipped in nb: parked 2026-11-29 at the demand gate (nb): none: no Norwegian følgeseddel templates found
 
 ### G8-nb · /free-statement-of-account-generator → Norwegian (Bokmål)
 

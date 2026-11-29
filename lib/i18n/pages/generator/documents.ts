@@ -1,8 +1,11 @@
 import type { Locale } from "../../config";
+import { DOC_PAGES_DA } from "./documents-da";
 import { DOC_PAGES_DE } from "./documents-de";
 import { DOC_PAGES_ES } from "./documents-es";
 import { DOC_PAGES_FR } from "./documents-fr";
+import { DOC_PAGES_NB } from "./documents-nb";
 import { DOC_PAGES_NL } from "./documents-nl";
+import { DOC_PAGES_SV } from "./documents-sv";
 import { DOC_PAGES, type DocPageKey } from "./documents-en";
 import type { GeneratorDict } from "./en";
 
@@ -18,6 +21,9 @@ export const DOC_TEXT: Partial<Record<Locale, Partial<Record<DocPageKey, Generat
     fr: DOC_PAGES_FR,
     nl: DOC_PAGES_NL,
     es: DOC_PAGES_ES,
+    sv: DOC_PAGES_SV,
+    da: DOC_PAGES_DA,
+    nb: DOC_PAGES_NB,
   };
 
 export const DOC_KEYS = Object.keys(DOC_PAGES) as DocPageKey[];

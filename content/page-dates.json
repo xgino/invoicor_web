@@ -199,6 +199,18 @@
     "updated": "2026-11-28",
     "hash": "2b4b0be06312d40e"
   },
+  "/da/lav-kreditnota": {
+    "updated": "2026-11-29",
+    "hash": "424a67c29999935e"
+  },
+  "/da/lav-kvittering": {
+    "updated": "2026-11-29",
+    "hash": "d2787ec9c29a0ef1"
+  },
+  "/da/lav-tilbud": {
+    "updated": "2026-11-29",
+    "hash": "576a6c8bf2c53dfc"
+  },
   "/da/om-os": {
     "updated": "2026-11-28",
     "hash": "daa7834f4cb21108"
@@ -1247,6 +1259,14 @@
     "updated": "2026-11-28",
     "hash": "34f041cc13c75e2b"
   },
+  "/nb/lage-kreditnota": {
+    "updated": "2026-11-29",
+    "hash": "f92707841d53545b"
+  },
+  "/nb/lage-tilbud": {
+    "updated": "2026-11-29",
+    "hash": "4dfd9e215dece831"
+  },
   "/nb/maler": {
     "updated": "2026-11-28",
     "hash": "b72f24c598aff1cb"
@@ -1306,6 +1326,10 @@
   "/nb/om-oss": {
     "updated": "2026-11-28",
     "hash": "fcf87eb960e93b8e"
+  },
+  "/nb/proformafaktura": {
+    "updated": "2026-11-29",
+    "hash": "528c379d1ec39e47"
   },
   "/nb/verktoy": {
     "updated": "2026-11-18",
@@ -1575,6 +1599,10 @@
     "updated": "2026-11-28",
     "hash": "066e8520b9e5061d"
   },
+  "/sv/kreditfaktura": {
+    "updated": "2026-11-29",
+    "hash": "79e1dea98ea3a9e7"
+  },
   "/sv/mallar": {
     "updated": "2026-11-28",
     "hash": "5937f56dc10e4196"
@@ -1626,6 +1654,14 @@
   "/sv/skapa-faktura": {
     "updated": "2026-11-28",
     "hash": "f61e7c4368849d92"
+  },
+  "/sv/skapa-kvitto": {
+    "updated": "2026-11-29",
+    "hash": "e7b19552d0096132"
+  },
+  "/sv/skriva-offert": {
+    "updated": "2026-11-29",
+    "hash": "55f3db8b24b612a5"
   },
   "/sv/vad-ska-sta-pa-en-faktura": {
     "updated": "2026-11-29",

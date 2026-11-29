@@ -7,7 +7,7 @@
 > Is a key taken? `npm run pages -- --check "plumbing deposit invoice"` (`--lang de` for German).
 > The site test fails when this file or the CSV is behind the site.
 
-**512 live pages** · last change 2026-11-29 · 718 more planned in [PLAN.md](PLAN.md)
+**521 live pages** · last change 2026-11-29 · 719 more planned in [PLAN.md](PLAN.md)
 
 ## Counts
 
@@ -19,16 +19,16 @@
 | /industries | 48 | industry 47, hub 1 |
 | /templates | 82 | template 65, template (invoice type) 16, hub 1 |
 | /tools | 17 | tool 17 |
-| /da | 33 | template (trade) 10, template (invoice type) 10, tool 4, trust 2, country 1, local topic 1, generator 1, home 1, hub 1, support 1, android 1 |
+| /da | 36 | template (trade) 10, template (invoice type) 10, tool 4, generator 4, trust 2, country 1, local topic 1, home 1, hub 1, support 1, android 1 |
 | /de | 53 | template (invoice type) 12, template 10, industry 10, generator 7, tool 4, local topic 2, hub 2, trust 2, country 1, home 1, support 1, android 1 |
 | /es | 35 | template (trade) 10, template (invoice type) 8, generator 5, tool 4, trust 2, country 1, local topic 1, home 1, hub 1, support 1, android 1 |
 | /fr | 41 | template (invoice type) 12, template (trade) 10, generator 8, tool 4, trust 2, country 1, home 1, hub 1, support 1, android 1 |
 | /it | 10 | tool 4, trust 2, generator 1, home 1, support 1, android 1 |
-| /nb | 25 | template (trade) 10, tool 4, template (invoice type) 3, trust 2, country 1, generator 1, home 1, hub 1, support 1, android 1 |
+| /nb | 28 | template (trade) 10, tool 4, generator 4, template (invoice type) 3, trust 2, country 1, home 1, hub 1, support 1, android 1 |
 | /nl | 37 | template (trade) 10, template (invoice type) 10, generator 6, tool 4, trust 2, country 1, home 1, hub 1, support 1, android 1 |
 | /pl | 10 | tool 4, trust 2, generator 1, home 1, support 1, android 1 |
 | /pt | 10 | tool 4, trust 2, generator 1, home 1, support 1, android 1 |
-| /sv | 22 | template (invoice type) 10, tool 4, trust 2, country 1, generator 1, home 1, hub 1, support 1, android 1 |
+| /sv | 25 | template (invoice type) 10, tool 4, generator 4, trust 2, country 1, home 1, hub 1, support 1, android 1 |
 
 ## Languages
 
@@ -45,7 +45,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | compare | en-only | 36 | 0 |  |
 | tool | yes, en-only | 17 | 4 | 110 |
 | country | en-only, yes | 23 | 0–1 | 3 |
-| generator | yes | 9 | 1–8 | 58 |
+| generator | yes | 9 | 1–8 | 49 |
 | guide | yes, en-only | 10 | 0 | 90 |
 | home | yes | 1 | 1 |  |
 | hub | yes, en-only | 5 | 0–2 | 22 |
@@ -55,7 +55,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | android | yes | 1 | 1 |  |
 | trust | yes | 2 | 2 |  |
 
-**1478 language versions still to write** for live pages.
+**1469 language versions still to write** for live pages.
 
 ### invoicor.com: page type × language
 
@@ -69,7 +69,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | tool | 17 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
 | country | 23 | 1 | 1 | 1 | 1 | · | · | · | 1 | 1 | 1 |
 | local topic | · | · | 2 | · | 1 | · | · | · | · | 1 | · |
-| generator | 9 | 6 | 7 | 8 | 5 | 1 | 1 | 1 | 1 | 1 | 1 |
+| generator | 9 | 6 | 7 | 8 | 5 | 1 | 1 | 1 | 4 | 4 | 4 |
 | guide | 10 | · | · | · | · | · | · | · | · | · | · |
 | home | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 | hub | 5 | 1 | 2 | 1 | 1 | · | · | · | 1 | 1 | 1 |
@@ -83,7 +83,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 
 | Date | Pages | What |
 |---|---|---|
-| 2026-11-29 | 62 | country 16, tool 13, translations 33 (7 languages: generator 22, country 7, local topic 4) |
+| 2026-11-29 | 71 | country 16, tool 13, translations 42 (7 languages: generator 31, country 7, local topic 4) |
 | 2026-11-28 | 195 | compare 16, template 15, guide 10, generator 8, country 7, industry 4, hub 2, translations 133 (10 languages: template (invoice type) 53, template (trade) 50, trust 20, industry 10) |
 | 2026-11-27 | 48 | template (invoice type) 16, trust 2, translations 30 (7 languages: template (invoice type) 12, template 10, hub 8) |
 | 2026-11-26 | 53 | template 30, industry 23 |
@@ -369,7 +369,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /tools/stripe-fee-calculator | stripe fee calculator | tool | yes | 2026-11-29 |
 | /tools/vat-calculator | vat calculator | tool | yes | 2026-11-18 |
 
-### /da (33)
+### /da (36)
 
 | URL | Key | Type | Languages | Made |
 |---|---|---|---|---|
@@ -380,6 +380,9 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /da/kontakt | kontakt invoicor | trust | yes | 2026-11-28 |
 | /da/krav-til-faktura | krav til faktura | country | local | 2026-11-29 |
 | /da/lav-faktura | lav faktura | generator | yes | 2026-11-18 |
+| /da/lav-kreditnota | kreditnota | generator | yes | 2026-11-29 |
+| /da/lav-kvittering | lav kvittering | generator | yes | 2026-11-29 |
+| /da/lav-tilbud | lav et tilbud | generator | yes | 2026-11-29 |
 | /da/om-os | om invoicor | trust | yes | 2026-11-28 |
 | /da/skabeloner | fakturaskabelon | hub | yes | 2026-11-27 |
 | /da/skabeloner/abonnementsfaktura | abonnementsfaktura | template (invoice type) | yes | 2026-11-28 |
@@ -566,7 +569,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /it/strumenti/calcolo-ore | calcolo ore | tool | yes | 2026-11-18 |
 | /it/strumenti/calcolo-tariffa-oraria | calcolo tariffa oraria | tool | yes | 2026-11-18 |
 
-### /nb (25)
+### /nb (28)
 
 | URL | Key | Type | Languages | Made |
 |---|---|---|---|---|
@@ -576,6 +579,8 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /nb/kontakt | kontakt invoicor | trust | yes | 2026-11-28 |
 | /nb/krav-til-faktura | krav til faktura | country | local | 2026-11-29 |
 | /nb/lag-faktura | lag faktura | generator | yes | 2026-11-18 |
+| /nb/lage-kreditnota | kreditnota | generator | yes | 2026-11-29 |
+| /nb/lage-tilbud | lage tilbud | generator | yes | 2026-11-29 |
 | /nb/maler | fakturamal | hub | yes | 2026-11-27 |
 | /nb/maler/faktura-arbeid-og-materialer | faktura arbeid og materialer | template (invoice type) | yes | 2026-11-28 |
 | /nb/maler/faktura-bilverksted | faktura bilverksted | template (trade) | yes | 2026-11-28 |
@@ -591,6 +596,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /nb/maler/faktura-vaskehjelp | faktura vaskehjelp | template (trade) | yes | 2026-11-28 |
 | /nb/maler/handelsfaktura | handelsfaktura | template (invoice type) | yes | 2026-11-28 |
 | /nb/om-oss | om invoicor | trust | yes | 2026-11-28 |
+| /nb/proformafaktura | proformafaktura | generator | yes | 2026-11-29 |
 | /nb/verktoy | gratis verktøy: faktura, mva og timepris | tool | yes | 2026-11-18 |
 | /nb/verktoy/beregn-timepris | beregn timepris | tool | yes | 2026-11-18 |
 | /nb/verktoy/mva-kalkulator | mva kalkulator | tool | yes | 2026-11-18 |
@@ -668,7 +674,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /pt/ferramentas/calcular-preco-hora | calcular preco hora | tool | yes | 2026-11-18 |
 | /pt/sobre-nos | sobre o invoicor | trust | yes | 2026-11-28 |
 
-### /sv (22)
+### /sv (25)
 
 | URL | Key | Type | Languages | Made |
 |---|---|---|---|---|
@@ -676,6 +682,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /sv/android | invoicor för android: kommer snart | android | yes | 2026-11-18 |
 | /sv/hjalp | hjälp och vanliga frågor | support | yes | 2026-11-18 |
 | /sv/kontakt | kontakta invoicor | trust | yes | 2026-11-28 |
+| /sv/kreditfaktura | kreditfaktura | generator | yes | 2026-11-29 |
 | /sv/mallar | fakturamall | hub | yes | 2026-11-27 |
 | /sv/mallar/aterkommande-faktura | återkommande faktura | template (invoice type) | yes | 2026-11-28 |
 | /sv/mallar/delfaktura | delfaktura | template (invoice type) | yes | 2026-11-28 |
@@ -689,6 +696,8 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /sv/mallar/vidarefakturering-utlagg | utlägg och vidarefakturering | template (invoice type) | yes | 2026-11-28 |
 | /sv/om-oss | om invoicor | trust | yes | 2026-11-28 |
 | /sv/skapa-faktura | skapa faktura | generator | yes | 2026-11-18 |
+| /sv/skapa-kvitto | skapa kvitto | generator | yes | 2026-11-29 |
+| /sv/skriva-offert | skriva offert | generator | yes | 2026-11-29 |
 | /sv/vad-ska-sta-pa-en-faktura | vad ska stå på en faktura | country | local | 2026-11-29 |
 | /sv/verktyg | gratis verktyg: faktura, momsräknare, timpris | tool | yes | 2026-11-18 |
 | /sv/verktyg/momsraknare | momsräknare: räkna ut moms online gratis | tool | yes | 2026-11-18 |
