@@ -7,7 +7,7 @@
 > Is a key taken? `npm run pages -- --check "plumbing deposit invoice"` (`--lang de` for German).
 > The site test fails when this file or the CSV is behind the site.
 
-**662 live pages** · last change 2026-11-29 · 716 more planned in [PLAN.md](PLAN.md)
+**671 live pages** · last change 2026-11-29 · 717 more planned in [PLAN.md](PLAN.md)
 
 ## Counts
 
@@ -21,7 +21,7 @@
 | /tools | 17 | tool 17 |
 | /da | 49 | tool 14, template (invoice type) 11, template (trade) 10, generator 5, country 2, trust 2, local topic 1, home 1, hub 1, support 1, android 1 |
 | /de | 74 | tool 14, template (invoice type) 12, template 10, industry 10, guide 9, generator 7, hub 3, country 2, local topic 2, trust 2, home 1, support 1, android 1 |
-| /es | 47 | tool 15, template (trade) 10, template (invoice type) 8, generator 5, country 2, trust 2, local topic 1, home 1, hub 1, support 1, android 1 |
+| /es | 56 | tool 15, template (trade) 10, template (invoice type) 8, guide 8, generator 5, country 2, hub 2, trust 2, local topic 1, home 1, support 1, android 1 |
 | /fr | 63 | tool 15, template (invoice type) 12, template (trade) 10, guide 9, generator 8, country 2, hub 2, trust 2, home 1, support 1, android 1 |
 | /it | 24 | tool 14, generator 5, trust 2, home 1, support 1, android 1 |
 | /nb | 39 | tool 14, template (trade) 10, generator 4, template (invoice type) 3, country 2, trust 2, home 1, hub 1, support 1, android 1 |
@@ -46,16 +46,16 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | tool | yes, en-only | 17 | 13–15 | 9 |
 | country | en-only, yes | 23 | 0–2 | 3 |
 | generator | yes | 9 | 1–8 | 38 |
-| guide | yes, en-only | 10 | 0–9 | 72 |
+| guide | yes, en-only | 10 | 0–9 | 64 |
 | home | yes | 1 | 1 |  |
-| hub | yes, en-only | 5 | 0–3 | 20 |
+| hub | yes, en-only | 5 | 0–3 | 19 |
 | support | yes | 1 | 1 |  |
 | program | yes | 1 | 0 | 10 |
 | legal | yes | 2 | 0 | 20 |
 | android | yes | 1 | 1 |  |
 | trust | yes | 2 | 2 |  |
 
-**1335 language versions still to write** for live pages.
+**1326 language versions still to write** for live pages.
 
 ### invoicor.com: page type × language
 
@@ -70,9 +70,9 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | country | 23 | 2 | 2 | 2 | 2 | · | · | · | 2 | 2 | 2 |
 | local topic | · | · | 2 | · | 1 | · | · | · | · | 1 | · |
 | generator | 9 | 6 | 7 | 8 | 5 | 5 | 1 | 6 | 5 | 5 | 4 |
-| guide | 10 | · | 9 | 9 | · | · | · | · | · | · | · |
+| guide | 10 | · | 9 | 9 | 8 | · | · | · | · | · | · |
 | home | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
-| hub | 5 | 1 | 3 | 2 | 1 | · | · | · | 1 | 1 | 1 |
+| hub | 5 | 1 | 3 | 2 | 2 | · | · | · | 1 | 1 | 1 |
 | support | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 | program | 1 | · | · | · | · | · | · | · | · | · | · |
 | legal | 2 | · | · | · | · | · | · | · | · | · | · |
@@ -83,7 +83,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 
 | Date | Pages | What |
 |---|---|---|
-| 2026-11-29 | 212 | country 16, tool 13, translations 183 (10 languages: tool 101, generator 42, guide 18, country 14, local topic 4, template (invoice type) 2, hub 2) |
+| 2026-11-29 | 221 | country 16, tool 13, translations 192 (10 languages: tool 101, generator 42, guide 26, country 14, local topic 4, hub 3, template (invoice type) 2) |
 | 2026-11-28 | 195 | compare 16, template 15, guide 10, generator 8, country 7, industry 4, hub 2, translations 133 (10 languages: template (invoice type) 53, template (trade) 50, trust 20, industry 10) |
 | 2026-11-27 | 48 | template (invoice type) 16, trust 2, translations 30 (7 languages: template (invoice type) 12, template 10, hub 8) |
 | 2026-11-26 | 53 | template 30, industry 23 |
@@ -98,6 +98,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 | Alike | Page | Key | Page | Key |
 |---|---|---|---|---|
 | 68% | /free-invoice-generator | free invoice generator | /free-estimate-generator | free estimate generator |
+| 62% | /es/guias/factura-o-recibo | diferencia entre factura y recibo | /es/guias/presupuesto-o-factura | diferencia entre presupuesto y factura |
 | 62% | /templates/cleaning-services | cleaning invoice template | /templates/window-cleaning | window cleaning invoice template |
 | 62% | /templates/cleaning-services | cleaning invoice template | /templates/carpet-cleaning | carpet cleaning invoice template |
 | 60% | /fr/outils/calcul-taux-de-marge | calcul taux de marge | /fr/outils/calcul-taux-de-marque | calcul taux de marque |
@@ -503,7 +504,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /de/vorlagen/subunternehmer-rechnung | subunternehmer rechnung | template (invoice type) | yes | 2026-11-27 |
 | /de/vorlagen/teilrechnung | teilrechnung | template (invoice type) | yes | 2026-11-27 |
 
-### /es (47)
+### /es (56)
 
 | URL | Key | Type | Languages | Made |
 |---|---|---|---|---|
@@ -515,6 +516,15 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /es/factura-inversion-sujeto-pasivo | factura intracomunitaria | country | local | 2026-11-29 |
 | /es/factura-proforma | factura proforma | generator | yes | 2026-11-29 |
 | /es/factura-simplificada | factura simplificada | local topic | local | 2026-11-29 |
+| /es/guias | guía de facturación | hub | yes | 2026-11-29 |
+| /es/guias/como-hacer-una-factura | cómo hacer una factura | guide | yes | 2026-11-29 |
+| /es/guias/control-de-facturas | control de facturas | guide | yes | 2026-11-29 |
+| /es/guias/enviar-una-factura | enviar factura por email | guide | yes | 2026-11-29 |
+| /es/guias/factura-o-recibo | diferencia entre factura y recibo | guide | yes | 2026-11-29 |
+| /es/guias/hacer-facturas-desde-el-iphone | hacer facturas desde el iphone | guide | yes | 2026-11-29 |
+| /es/guias/pago-a-30-dias | pago a 30 días | guide | yes | 2026-11-29 |
+| /es/guias/presupuesto-o-factura | diferencia entre presupuesto y factura | guide | yes | 2026-11-29 |
+| /es/guias/que-es-una-factura | qué es una factura | guide | yes | 2026-11-29 |
 | /es/hacer-albaran | hacer albaran | generator | yes | 2026-11-29 |
 | /es/hacer-presupuesto | hacer presupuesto | generator | yes | 2026-11-29 |
 | /es/hacer-recibo | hacer recibo de pago | generator | yes | 2026-11-29 |

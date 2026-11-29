@@ -8,7 +8,7 @@
 > exists today: [PAGES.md](PAGES.md). Data: [pages/](pages/) (`id`, `brief`,
 > `avoid`), groups and tasks: `scripts/pages-items.mjs`. After any change: `npm run pages`.
 
-**662 / 4,000 pages live** (17%) · planned: 607 English and local pages + 4,905 language versions · **6,174 when everything is built** (fewer after the demand gate parks the weak ones)
+**671 / 4,000 pages live** (17%) · planned: 607 English and local pages + 4,896 language versions · **6,174 when everything is built** (fewer after the demand gate parks the weak ones)
 
 ## How to run
 
@@ -43,8 +43,8 @@ Say which: "do D4" (one page and its language versions), "do D4-de" (one languag
 | [Country pages (English)](#country-pages-english-ct) | CT1–CT39 | 6 | 23 | 16 | 7/7 |
 | [Local pages (in the country's own language)](#local-pages-in-the-countrys-own-language-lo) | LO1–LO74 | 8 | 4 | 60 | none |
 | [Generators](#generators-g) | G1–G10 | 3 | 9 | 0 | 52/52 |
-| [Guides](#guides-gu) | GU1–GU10 | 1 | 10 | 0 | 18/63 |
-| [Core pages, hubs, trust and legal](#core-pages-hubs-trust-and-legal-p) | P1–P20 | 5 | 13 | 7 | 60/130 |
+| [Guides](#guides-gu) | GU1–GU10 | 1 | 10 | 0 | 26/63 |
+| [Core pages, hubs, trust and legal](#core-pages-hubs-trust-and-legal-p) | P1–P20 | 5 | 13 | 7 | 61/130 |
 
 ## Best next (by score)
 
@@ -1593,7 +1593,7 @@ Rules: [RULES.md § GU · Guides](RULES.md#gu--guides) · every brief: [plan/gui
 
 ### GU1–GU10: Guides I: writing, sending and getting paid for an invoice
 
-- [x] **GU1–GU10** · 10/10 live · needs task S7 · a new page type: one group, then wait for it to index (RULES.md §2) · [languages](#gu1gu10-in-every-language): 18/63
+- [x] **GU1–GU10** · 10/10 live · needs task S7 · a new page type: one group, then wait for it to index (RULES.md §2) · [languages](#gu1gu10-in-every-language): 26/63
   - [x] **GU1** [/guides/how-to-write-an-invoice](https://invoicor.com/guides/how-to-write-an-invoice) how to write an invoice
   - [x] **GU2** [/guides/what-is-an-invoice](https://invoicor.com/guides/what-is-an-invoice) what is an invoice
   - [x] **GU3** [/guides/invoice-vs-receipt](https://invoicor.com/guides/invoice-vs-receipt) invoice vs receipt
@@ -1646,7 +1646,7 @@ Rules: [RULES.md § P · Core pages, hubs, trust and legal](RULES.md#p--core-pag
 
 ### P20–P20: The guides hub
 
-- [x] **P20–P20** · 1/1 live · needs task S7 · [languages](#p20p20-in-every-language): 2/10
+- [x] **P20–P20** · 1/1 live · needs task S7 · [languages](#p20p20-in-every-language): 3/10
   - [x] **P20** [/guides](https://invoicor.com/guides) invoicing guides
 
 ## Languages
@@ -2500,7 +2500,7 @@ Document generators II (purchase order, delivery note, statement, debit note, wo
 Guides I: writing, sending and getting paid for an invoice · 9 pages
 
 - [x] [**GU1–GU10 in German**](plan/languages/de.md#gu1gu10-in-german) · 9/9
-- [ ] [**GU1–GU10 in Spanish**](plan/languages/es.md#gu1gu10-in-spanish) · 0/9
+- [ ] [**GU1–GU10 in Spanish**](plan/languages/es.md#gu1gu10-in-spanish) · 8/9
 - [x] [**GU1–GU10 in French**](plan/languages/fr.md#gu1gu10-in-french) · 9/9
 - [ ] [**GU1–GU10 in Dutch**](plan/languages/nl.md#gu1gu10-in-dutch) · 0/9
 - [ ] [**GU1–GU10 in Swedish**](plan/languages/sv.md#gu1gu10-in-swedish) · 0/9
@@ -2575,7 +2575,7 @@ Features, security, the countries hub and the German Impressum · 2 pages
 The guides hub · 1 pages
 
 - [x] [**P20–P20 in German**](plan/languages/de.md#p20p20-in-german) · 1/1
-- [ ] [**P20–P20 in Spanish**](plan/languages/es.md#p20p20-in-spanish) · 0/1
+- [x] [**P20–P20 in Spanish**](plan/languages/es.md#p20p20-in-spanish) · 1/1
 - [x] [**P20–P20 in French**](plan/languages/fr.md#p20p20-in-french) · 1/1
 - [ ] [**P20–P20 in Dutch**](plan/languages/nl.md#p20p20-in-dutch) · 0/1
 - [ ] [**P20–P20 in Swedish**](plan/languages/sv.md#p20p20-in-swedish) · 0/1

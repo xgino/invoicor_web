@@ -189,6 +189,15 @@
 /fr/guides/facturer-en-freelance
 /fr/guides/faire-une-facture-sur-iphone
 /fr/guides/suivi-des-factures
+/es/guias
+/es/guias/como-hacer-una-factura
+/es/guias/que-es-una-factura
+/es/guias/factura-o-recibo
+/es/guias/presupuesto-o-factura
+/es/guias/pago-a-30-dias
+/es/guias/enviar-una-factura
+/es/guias/hacer-facturas-desde-el-iphone
+/es/guias/control-de-facturas
 /nl/android
 /de/android
 /fr/android

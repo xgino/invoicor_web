@@ -4607,13 +4607,13 @@
 
 ## GU1–GU10 in Spanish
 
-[ ] Guides I: writing, sending and getting paid for an invoice · 0/9 live in es
+[ ] Guides I: writing, sending and getting paid for an invoice · 8/9 live in es
 
 - **For every guide page:** The question as people in that country ask it (their search words), answered under that country's rules and habits (payment terms, reminders, the documents they use), with the local sources and dates; local templates and tools linked.
 
 ### GU1-es · /guides/how-to-write-an-invoice → Spanish
 
-- [ ] **Live in es**
+- [x] **Live in es**: /es/guias/como-hacer-una-factura
 - **English page:** [how to write an invoice](https://invoicor.com/guides/how-to-write-an-invoice) (live: use it as the source)
 - **Search words:** the Spanish term for "how to write an invoice"; known local terms: rechnung schreiben (de), factuur maken (nl), comment faire une facture (fr), cómo hacer una factura (es)
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). The parent guide: the things every invoice needs (seller and buyer details, invoice number, issue and due date, line items with qty × rate, subtotal, tax, total, payment details, terms), in order, with a worked example (math checked); the extra fields some clients or countries require (PO number, VAT or tax ID, supply date), hedged, linking the country pages once they exist; three ways to make one (the free generator, a template, the app on iPhone), honest about each. FAQ: can I write an invoice by hand, do I need a business to invoice, what if I make a mistake (credit note, revised invoice).
@@ -4621,7 +4621,7 @@
 
 ### GU2-es · /guides/what-is-an-invoice → Spanish
 
-- [ ] **Live in es**
+- [x] **Live in es**: /es/guias/que-es-una-factura
 - **English page:** [what is an invoice](https://invoicor.com/guides/what-is-an-invoice) (live: use it as the source)
 - **Search words:** the Spanish term for "what is an invoice"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). The definition in two sentences, then: who sends one and when (after the work, before payment), how it differs from a quote, a receipt and a bill (one line each, linking the two comparison guides), the kinds of invoices (a short list linking the D pages: deposit, final, hourly, commercial …), an annotated real sample, and why it matters (the record for tax, getting paid). FAQ: is an invoice a legal document, is an invoice the same as a bill, who keeps the invoice.
@@ -4629,7 +4629,7 @@
 
 ### GU3-es · /guides/invoice-vs-receipt → Spanish
 
-- [ ] **Live in es**
+- [x] **Live in es**: /es/guias/factura-o-recibo
 - **English page:** [invoice vs receipt](https://invoicor.com/guides/invoice-vs-receipt) (live: use it as the source)
 - **Search words:** the Spanish term for "invoice vs receipt"; known local terms: Rechnung oder Quittung (de), factuur of kwitantie (nl), facture ou reçu (fr), factura o recibo (es)
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). A side-by-side table (when it's sent, what it asks for or proves, the fields, who keeps it), the order in a real sale (quote → invoice → payment → receipt), when you need both and when a paid invoice is enough (marking an invoice paid: the app does that), the same job as an invoice and as a receipt. FAQ: can an invoice be a receipt, does a receipt need a number, which one do I need for taxes (hedged).
@@ -4637,7 +4637,7 @@
 
 ### GU4-es · /guides/quote-vs-invoice → Spanish
 
-- [ ] **Live in es**
+- [x] **Live in es**: /es/guias/presupuesto-o-factura
 - **English page:** [quote vs invoice](https://invoicor.com/guides/quote-vs-invoice) (live: use it as the source)
 - **Search words:** the Spanish term for "quote vs invoice"; known local terms: Angebot vs Rechnung (de), offerte vs factuur (nl), devis vs facture (fr), presupuesto vs factura (es)
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). A table (before or after the work, binding or not, what it asks for), quote vs estimate in one paragraph (a fixed price vs a best guess), how a quote turns into an invoice (the same lines, the deposit, changes as change orders), the same job as a quote and as the final invoice. Honest: the app makes invoices, not quotes; the free estimate generator once it exists (G3). FAQ: is a quote binding (hedged), can I invoice more than the quote, does a quote need a number.
@@ -4645,7 +4645,7 @@
 
 ### GU5-es · /guides/net-30 → Spanish
 
-- [ ] **Live in es**
+- [x] **Live in es**: /es/guias/pago-a-30-dias
 - **English page:** [net 30 payment terms](https://invoicor.com/guides/net-30) (live: use it as the source)
 - **Search words:** the Spanish term for "net 30 payment terms"; known local terms: Zahlungsziel (de), betalingstermijn (nl), délai de paiement (fr: LO60–LO66 has a local page, run the key check), plazo de pago (es)
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). Net 30 in one sentence (due 30 days after the invoice date), then the other terms (due on receipt, net 7/15/60/90, EOM, 2/10 net 30) in a table with what each means and who uses it; how to write terms on the invoice (the wording plus a real due date); choosing terms for small jobs vs business clients; legal limits where they exist (EU Late Payment Directive, sourced and dated); a worked example with dates. FAQ: does net 30 include weekends, when does it start, can I charge a late fee after it.
@@ -4653,7 +4653,7 @@
 
 ### GU6-es · /guides/how-to-send-an-invoice → Spanish
 
-- [ ] **Live in es**
+- [x] **Live in es**: /es/guias/enviar-una-factura
 - **English page:** [how to send an invoice](https://invoicor.com/guides/how-to-send-an-invoice) (live: use it as the source)
 - **Search words:** the Spanish term for "how to send an invoice"; known local terms: Rechnung per E-Mail versenden (de), factuur versturen (nl), envoyer une facture (fr), enviar una factura (es)
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). The ways (email with a PDF, a link, a message app, post) and when each fits; three sample invoice emails with subject lines (a new client, a regular client, a large job with a deposit already paid); naming the PDF; when to send. One hedged paragraph on B2B e-invoicing coming in Europe. Honest app facts: the app shares the PDF by email or any app from the iPhone share sheet (BRAND.md §10). FAQ: should the invoice be in the email body, how do I know they got it, can I send it by WhatsApp.
@@ -4661,7 +4661,7 @@
 
 ### GU8-es · /guides/how-to-invoice-as-a-freelancer → Spanish
 
-- [ ] **Live in es**
+- [ ] **Live in es**: /es/guias/como-facturar-como-autonomo
 - **English page:** [how to invoice as a freelancer](https://invoicor.com/guides/how-to-invoice-as-a-freelancer) (live: use it as the source)
 - **Search words:** the Spanish term for "how to invoice as a freelancer"; known local terms: als Freiberufler Rechnung schreiben (de), factureren als zzp'er (nl), facturer en freelance (fr), cómo facturar como autónomo (es)
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). The process from the first client: agree the rate and terms in writing, what to ask the client for (legal name, billing email, PO number, tax ID), how to bill (per project, hourly, day rate, deposit then final: link the D pages), send and track, set money aside for tax (hedged per country), foreign clients (currency, reverse charge: link). A worked first freelance invoice. Only what BRAND.md §10 backs up. FAQ: do I need a business to invoice, a client asks for a W-9 or a tax number, how much to charge (link /tools/hourly-rate-calculator).
@@ -4669,7 +4669,7 @@
 
 ### GU9-es · /guides/how-to-make-an-invoice-on-iphone → Spanish
 
-- [ ] **Live in es**
+- [x] **Live in es**: /es/guias/hacer-facturas-desde-el-iphone
 - **English page:** [how to make an invoice on iphone](https://invoicor.com/guides/how-to-make-an-invoice-on-iphone) (live: use it as the source)
 - **Search words:** the Spanish term for "how to make an invoice on iphone"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). The honest options on an iPhone: a Pages or Numbers template, a web generator in Safari (ours, free), an invoice app (Invoicor: the steps with real app screens, from a new client to sending the PDF). A comparison table (time, look, saved clients, numbering, paid status). Only what BRAND.md §10 backs up; say what the app doesn't do (no estimates, reminders or recurring invoices). FAQ: is it free, can I add my logo, can I send it by WhatsApp.
@@ -4677,7 +4677,7 @@
 
 ### GU10-es · /guides/how-to-track-invoices → Spanish
 
-- [ ] **Live in es**
+- [x] **Live in es**: /es/guias/control-de-facturas
 - **English page:** [how to track invoices](https://invoicor.com/guides/how-to-track-invoices) (live: use it as the source)
 - **Search words:** the Spanish term for "how to track invoices"; known local terms: Rechnungen im Blick behalten / offene Posten (de), facturen bijhouden (nl), suivi des factures (fr), control de facturas (es)
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). Seller's side: the statuses an invoice goes through (draft, sent, paid, overdue, cancelled), three ways to keep track (a spreadsheet with the columns to use, accounting software, an invoice app) with what each costs in time, a weekly 10-minute routine (what's due, what's late, who to chase), numbering so nothing goes missing, what to keep for tax and for how long (hedged, link the country rules). Honest app facts: the app shows each invoice's paid status and keeps the history (BRAND.md §10); it doesn't sync with a bank or send reminders. FAQ: how long to keep invoices, spreadsheet or app, what counts as overdue.
@@ -4809,13 +4809,13 @@
 
 ## P20–P20 in Spanish
 
-[ ] The guides hub · 0/1 live in es
+[x] The guides hub · 1/1 live in es
 
 - **For every hub page:** The same facts (BRAND.md §10), written naturally in that language.
 
 ### P20-es · /guides → Spanish
 
-- [ ] **Live in es**
+- [x] **Live in es**: /es/guias
 - **English page:** [invoicing guides](https://invoicor.com/guides) (live: use it as the source)
 - **Search words:** the Spanish term for "invoicing guides"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). The hub of the GU guides (RULES.md §5 P, hubs): H1, a 2–3 sentence intro, a card per guide (from the data), a short explainer that walks an invoice from quote to payment and links each guide at its step, FAQ (3–5), one CTA. JSON-LD CollectionPage with an ItemList.

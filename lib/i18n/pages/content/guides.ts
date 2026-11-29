@@ -121,9 +121,47 @@ const guideTextFr: GuideText = {
   },
 };
 
+/** Spanish, for Spain, in "tú". */
+const guideTextEs: GuideText = {
+  hubName: "Guías",
+  footer: "Guías de facturación",
+  eyebrow: "Guía",
+  hub: {
+    meta: {
+      title: "Guías de facturación: hacer, enviar y cobrar facturas | Invoicor",
+      description:
+        "Respuestas claras sobre facturas: qué deben llevar, cómo enviarlas, plazos de pago, factura, recibo y presupuesto comparados y el control de las facturas.",
+    },
+    title: "La facturación, explicada sin rodeos.",
+    subtitle:
+      "Respuestas breves y honestas a las preguntas que se hacen autónomos y pequeñas empresas sobre las facturas: qué deben llevar, cómo enviarlas y cómo cobrarlas.",
+    explainerTitle: "Del presupuesto al cobro",
+    explainer: [
+      "Una factura es un paso de una cadena corta: acuerdas el trabajo y el precio, lo haces, envías la factura con un vencimiento claro y reclamas si no te pagan a tiempo. Cada guía trata un paso, con un ejemplo con cifras y los errores que retrasan el cobro.",
+      "Cuando una norma viene del Reglamento de facturación o de la Ley 3/2004, la guía lo dice y enlaza la página que la explica. Cada guía incluye además las plantillas y herramientas gratuitas que la acompañan.",
+    ],
+    cta: "Leer la guía",
+  },
+  shortAnswer: "La respuesta corta",
+  mistakes: "Errores que conviene evitar",
+  faqToc: "Preguntas",
+  faqTitle: "Preguntas frecuentes",
+  makeOneNow: "Hazla ahora",
+  templates: "Plantillas para esto",
+  tools: "Herramientas gratis",
+  more: "Más guías",
+  makeFree: "Crear una factura gratis",
+  closing: {
+    title: "Tu próxima factura",
+    gradient: "en segundos.",
+    text: "Clientes y servicios guardados, totales automáticos y un PDF limpio que envías desde tu iPhone.",
+  },
+};
+
 /** Filled per language as its guides are written. */
 export const GUIDE_TEXT: Partial<Record<Locale, GuideText>> = {
   en: guideTextEn,
   de: guideTextDe,
   fr: guideTextFr,
+  es: guideTextEs,
 };
