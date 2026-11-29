@@ -17,9 +17,10 @@ import { DOC_PAGES } from "@/lib/i18n/pages/generator/documents-en";
 import { HELP } from "@/lib/i18n/pages/help";
 import { HOME } from "@/lib/i18n/pages/home";
 import { TOOLS_TEXT } from "@/lib/i18n/pages/tools";
+import { ROUTES } from "@/lib/i18n/routes";
 import { DOC_KEYS, docText } from "@/lib/i18n/pages/generator/documents";
 import type { DocPageKey } from "@/lib/i18n/pages/generator/documents-en";
-import { getExtraTools } from "@/lib/tools/extra";
+import { getExtraTools, getLocalTools, toolPath } from "@/lib/tools/extra";
 import { TRUST } from "@/lib/i18n/pages/trust";
 import { type PageKey, pageForPath } from "@/lib/i18n/routes";
 import type { PageDates } from "@/lib/page-dates";
@@ -78,6 +79,11 @@ export function pageSources(root = process.cwd()): Record<string, unknown> {
   for (const l of LOCALES) for (const p of getLocalPages(l)) sources[`/${l}/${p.slug}`] = p;
   // The TL tools (English): their own text; the hub changes with their cards.
   for (const t of getExtraTools()) sources[`/tools/${t.slug}`] = t;
+  for (const l of LOCALES)
+    if (l !== "en" && getLocalTools(l).length) {
+      for (const t of getLocalTools(l)) sources[toolPath(l, t)] = t;
+      sources[ROUTES.tools[l]!] = [TOOLS_TEXT[l].hub, getLocalTools(l).map(card)];
+    }
   if (getExtraTools().length) sources["/tools"] = [TOOLS_TEXT.en.hub, getExtraTools().map(card)];
   sources["/free-receipt-generator"] = DOC_PAGES.receipt;
   sources["/free-estimate-generator"] = DOC_PAGES.estimate;

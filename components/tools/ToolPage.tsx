@@ -35,7 +35,8 @@ import { TOOLS_TEXT } from "@/lib/i18n/pages/tools";
 import { ROUTES } from "@/lib/i18n/routes";
 import { webAppLd } from "@/lib/jsonld";
 import { FREE_INVOICES } from "@/lib/pricing";
-import { TOOL_GROUPS, getExtraTool } from "@/lib/tools/extra";
+import { EXTRA_UI } from "@/lib/i18n/pages/tools/extra-ui";
+import { TOOL_GROUPS, getLocalTool } from "@/lib/tools/extra";
 import { type Tool, type ToolKey, toolsFor } from "@/lib/tools/registry";
 import { ExtraCalculator } from "./extra";
 import { HoursCalculator, RateCalculator, VatCalculator } from "./Calculators";
@@ -252,17 +253,17 @@ export function ToolPage({ tool, locale }: { tool: CalcKey; locale: Locale }) {
   );
 }
 
-/** A TL tool's page (English, content/tools.json; its calculator in ./extra). */
-export function ExtraToolPage({ slug }: { slug: string }) {
-  const d = getExtraTool(slug);
+/** A TL tool's page in a language (content/tools.json or content/{locale}/tools.json). */
+export function ExtraToolPage({ slug, locale = "en" }: { slug: string; locale?: Locale }) {
+  const d = getLocalTool(locale, slug);
   if (!d) notFound();
-  const me = toolsFor("en").find((x) => x.key === d.key)!;
+  const me = toolsFor(locale).find((x) => x.key === d.key)!;
   return (
     <ToolFrame
-      locale="en"
+      locale={locale}
       me={me}
       page={{ ...d, title: d.h1 }}
-      calculator={<ExtraCalculator tool={d.key} />}
+      calculator={<ExtraCalculator tool={d.key} locale={locale} />}
       campaign={`tool-${d.key}`}
     />
   );
@@ -290,7 +291,7 @@ export function ToolsHub({ locale }: { locale: Locale }) {
             <section key={g.name ?? "main"} className={cx(g.name && "mt-14")}>
               {g.name && (
                 <Heading size="h3" className="mb-6">
-                  {g.name}
+                  {EXTRA_UI[locale]?.groups[g.name] ?? g.name}
                 </Heading>
               )}
               <ul className="grid gap-5 md:grid-cols-2">

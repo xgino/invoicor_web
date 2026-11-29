@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getExtraTool } from "@/lib/tools/extra";
+import { extraToolVersions, getExtraTool } from "@/lib/tools/extra";
 import { buildMetadata } from "@/lib/seo";
 
 export { ExtraToolPage } from "./ToolPage";
@@ -16,5 +16,6 @@ export function extraToolMetadata(slug: string): Metadata {
     title: t.title,
     description: t.meta_description,
     path: `/tools/${t.slug}`,
+    languages: extraToolVersions(t.key),
   });
 }

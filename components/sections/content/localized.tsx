@@ -4,6 +4,8 @@ import { IndustryView } from "@/components/sections/content/IndustryView";
 import { TemplateView, firstSentence } from "@/components/sections/content/TemplateView";
 import { text } from "@/lib/content";
 import { getLocalPage, getLocalPages, localVersions } from "@/lib/content-countries";
+import { ExtraToolPage } from "@/components/tools/ToolPage";
+import { extraToolVersions, getLocalTool, getLocalTools, toolPath } from "@/lib/tools/extra";
 import { pageUpdated } from "@/lib/page-dates";
 import {
   contentPath,
@@ -33,7 +35,9 @@ export type ContentRoute =
   | { kind: "industryHub" }
   | { kind: "industry"; slug: string }
   /** A local page (task S3): a country's rules or a local topic, at /{locale}/{slug}. */
-  | { kind: "local"; slug: string };
+  | { kind: "local"; slug: string }
+  /** A TL tool in this language, under the language's tools hub (/de/tools/skonto-rechner). */
+  | { kind: "tool"; slug: string };
 
 const segmentsOf = (path: string) => path.split("/").filter(Boolean).slice(1);
 
@@ -58,6 +62,9 @@ export function contentRoutes(l: Locale): Array<{ route: ContentRoute; segments:
   }
   for (const p of getLocalPages(l))
     out.push({ route: { kind: "local", slug: p.slug }, segments: [p.slug] });
+  if (l !== "en")
+    for (const t of getLocalTools(l))
+      out.push({ route: { kind: "tool", slug: t.slug }, segments: segmentsOf(toolPath(l, t)) });
   return out;
 }
 
@@ -113,11 +120,21 @@ export function contentMeta(l: Locale, route: ContentRoute) {
         languages: localVersions(l, d.slug),
       };
     }
+    case "tool": {
+      const d = getLocalTool(l, route.slug)!;
+      return {
+        title: d.title,
+        description: d.meta_description,
+        path: toolPath(l, d),
+        languages: extraToolVersions(d.key),
+      };
+    }
   }
 }
 
 /** The page for a content route. */
 export function ContentRoutePage({ locale: l, route }: { locale: Locale; route: ContentRoute }) {
+  if (route.kind === "tool") return <ExtraToolPage slug={route.slug} locale={l} />;
   const t = CONTENT_TEXT[l];
   const home = { name: t.home, href: ROUTES.home[l] ?? "/" };
   const page = (s: string) => contentPath("templates", l, s);

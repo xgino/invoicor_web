@@ -3,6 +3,7 @@
  * read on its own pricing page (the source and date with each market). Re-check every 6 months.
  * Generated from the research of 2026-11-29; percent values are percentages (3.49 = 3.49%).
  */
+import type { Locale } from "@/lib/i18n/config";
 import type { FeeRule } from "./finance";
 
 export interface FeeRate extends FeeRule {
@@ -1009,4 +1010,51 @@ export const FEES: Record<FeeProvider, FeeMarket[]> = {
       },
     },
   ],
+};
+
+/**
+ * A local fee page (TL63–TL65 in another language): only the markets of that language's country,
+ * with the market names, payment-type labels (by id) and notes written in that language. The
+ * numbers and sources stay the ones above.
+ */
+export interface FeeLocal {
+  markets: string[];
+  names?: Record<string, string>;
+  labels?: Record<string, string>;
+  notes?: Record<string, string>;
+}
+
+export const FEE_LOCAL: Partial<Record<Locale, Partial<Record<FeeProvider, FeeLocal>>>> = {
+  de: {
+    paypal: {
+      markets: ["DE"],
+      labels: {
+        checkout: "PayPal Checkout",
+        goods_services: "Geld für Waren und Dienstleistungen empfangen",
+        other_commercial: "Andere gewerbliche Zahlungen",
+        domestic: "Deutschland oder EWR",
+        UK: "Vereinigtes Königreich",
+        all_other_markets: "Andere Länder",
+      },
+      notes: {
+        DE: "Standardgebühren für ein deutsches PayPal-Konto. Die Festgebühr gilt für Zahlungen in Euro; in anderen Währungen ist sie anders, und für die Umrechnung kommt ein Aufschlag von rund 3 % hinzu. Die deutsche Gebührenseite nennt keinen eigenen Satz für Rechnungen, daher gilt der gewerbliche Satz.",
+      },
+    },
+    stripe: {
+      markets: ["EEA"],
+      names: { EEA: "Deutschland und EWR" },
+      labels: {
+        domestic: "Standard-Karten aus dem EWR",
+        domestic_premium: "Premium-Karten aus dem EWR",
+        uk_cards: "Karten aus dem Vereinigten Königreich",
+        international: "Internationale Karten",
+        conversion: "Währungsumrechnung (+2 %)",
+        invoicing: "Stripe Invoicing Starter (+0,4 %)",
+        invoicing_plus: "Stripe Invoicing Plus (+0,5 %)",
+      },
+      notes: {
+        EEA: "Standardpreise ohne Vertrag; für große Volumen bietet Stripe individuelle Preise an. Die Stripe-Invoicing-Gebühr kommt zur Kartengebühr hinzu. Die gleichen Sätze stehen auf Stripes deutscher, irischer, französischer und niederländischer Preisseite.",
+      },
+    },
+  },
 };

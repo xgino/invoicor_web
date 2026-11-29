@@ -6,7 +6,19 @@
  * The first four tools (generator, VAT, hours, rate) are translated and live in registry.ts.
  */
 import { z } from "zod";
+import daTools from "@/content/da/tools.json";
+import deTools from "@/content/de/tools.json";
+import esTools from "@/content/es/tools.json";
+import frTools from "@/content/fr/tools.json";
+import itTools from "@/content/it/tools.json";
+import nbTools from "@/content/nb/tools.json";
+import nlTools from "@/content/nl/tools.json";
+import plTools from "@/content/pl/tools.json";
+import ptTools from "@/content/pt/tools.json";
+import svTools from "@/content/sv/tools.json";
 import toolsJson from "@/content/tools.json";
+import type { Locale } from "@/lib/i18n/config";
+import { ROUTES } from "@/lib/i18n/routes";
 
 const kebab = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
@@ -65,14 +77,13 @@ const extraToolSchema = z.object({
 
 export type ExtraTool = z.infer<typeof extraToolSchema>;
 
-function parse(): ExtraTool[] {
-  const result = z.array(extraToolSchema).safeParse(toolsJson);
-  if (!result.success)
-    throw new Error(`content/tools.json is invalid:\n${z.prettifyError(result.error)}`);
+function parse(raw: unknown = toolsJson, file = "content/tools.json"): ExtraTool[] {
+  const result = z.array(extraToolSchema).safeParse(raw);
+  if (!result.success) throw new Error(`${file} is invalid:\n${z.prettifyError(result.error)}`);
   const seen = new Set<string>();
   for (const t of result.data) {
     for (const k of [t.key, t.slug]) {
-      if (seen.has(k)) throw new Error(`content/tools.json: duplicate ${k}`);
+      if (seen.has(k)) throw new Error(`${file}: duplicate ${k}`);
       seen.add(k);
     }
   }
@@ -85,3 +96,44 @@ const tools = parse();
 export const getExtraTools = () => tools;
 export const getExtraTool = (slug: string) => tools.find((t) => t.slug === slug);
 export const extraPath = (t: Pick<ExtraTool, "slug">) => `/tools/${t.slug}`;
+
+/**
+ * The TL tools in other languages (content/{locale}/tools.json): the same format, written for that
+ * country. An entry's `key` is its English tool's key, which pairs the two pages (hreflang) and
+ * picks the calculator. Its URL: the language's tools hub + its own slug (/de/tools/skonto-rechner).
+ */
+const LOCAL: Record<Exclude<Locale, "en">, ExtraTool[]> = {
+  de: parse(deTools, "content/de/tools.json"),
+  es: parse(esTools, "content/es/tools.json"),
+  fr: parse(frTools, "content/fr/tools.json"),
+  nl: parse(nlTools, "content/nl/tools.json"),
+  sv: parse(svTools, "content/sv/tools.json"),
+  da: parse(daTools, "content/da/tools.json"),
+  nb: parse(nbTools, "content/nb/tools.json"),
+  it: parse(itTools, "content/it/tools.json"),
+  pt: parse(ptTools, "content/pt/tools.json"),
+  pl: parse(plTools, "content/pl/tools.json"),
+};
+for (const [l, list] of Object.entries(LOCAL))
+  for (const t of list)
+    if (!tools.some((e) => e.key === t.key))
+      throw new Error(`content/${l}/tools.json ${t.slug}: key "${t.key}" isn't an English tool`);
+
+export const getLocalTools = (l: Locale): ExtraTool[] =>
+  l === "en" ? tools : (LOCAL[l as Exclude<Locale, "en">] ?? []);
+export const getLocalTool = (l: Locale, slug: string) =>
+  getLocalTools(l).find((t) => t.slug === slug);
+
+/** A TL tool's URL in a language. */
+export const toolPath = (l: Locale, t: Pick<ExtraTool, "slug">) =>
+  l === "en" ? extraPath(t) : `${ROUTES.tools[l]}/${t.slug}`;
+
+/** A TL tool in every language it exists in, by its English key (hreflang, sitemap, switcher). */
+export function extraToolVersions(key: string): Partial<Record<Locale, string>> {
+  const out: Partial<Record<Locale, string>> = {};
+  for (const l of ["en", ...Object.keys(LOCAL)] as Locale[]) {
+    const t = getLocalTools(l).find((x) => x.key === key);
+    if (t) out[l] = toolPath(l, t);
+  }
+  return out;
+}

@@ -16,6 +16,7 @@ import {
 } from "@/lib/content-i18n";
 import { DEFAULT_LOCALE, PREFIXED_LOCALES, type Locale } from "@/lib/i18n/config";
 import { ROUTES, type PageKey } from "@/lib/i18n/routes";
+import { extraToolVersions, getLocalTools, toolPath } from "@/lib/tools/extra";
 import { TOOLS } from "@/lib/tools/registry";
 
 /**
@@ -116,7 +117,13 @@ export function sitemapEntries(): Record<SitemapType, SitemapEntry[]> {
     compare: [entry("/compare"), ...getComparisons().map((c) => entry(`/compare/${c.slug}`))],
     tools: [
       entry("/tools"),
-      ...TOOLS.filter((t) => t.href.startsWith("/tools/")).map((t) => entry(t.href)),
+      ...TOOLS.filter((t) => t.href.startsWith("/tools/")).map((t) =>
+        entry(t.href, t.group ? extraToolVersions(t.key) : undefined),
+      ),
+      // The TL tools written in other languages (content/{locale}/tools.json).
+      ...PREFIXED_LOCALES.flatMap((l) =>
+        getLocalTools(l).map((t) => entry(toolPath(l, t), extraToolVersions(t.key))),
+      ),
       ...translated((k) => TOOL_KEYS.includes(k)),
     ],
     // Task S7: empty (and left out of the index) until the first guide exists.

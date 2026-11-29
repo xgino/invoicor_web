@@ -315,16 +315,40 @@ export const longDate = (iso: string, intl: string) =>
 
 /** A percentage with up to two decimals. */
 export const pct = (n: number, intl: string) =>
-  `${new Intl.NumberFormat(intl, { maximumFractionDigits: 2 }).format(n)}%`;
+  new Intl.NumberFormat(intl, { style: "percent", maximumFractionDigits: 2 }).format(n / 100);
+
+/** The decimal separator of a language ("." in English, "," in German). */
+const decimalOf = (intl: string) =>
+  new Intl.NumberFormat(intl).formatToParts(1.5).find((p) => p.type === "decimal")?.value ?? ".";
 
 /**
- * A typed amount: "1,250.50" (English thousands) and "1250,50" (decimal comma) both work; empty,
- * negative or unreadable input counts as 0.
+ * A typed amount in the page's language: "1,250.50" in English and "1.250,50" in German both read
+ * as 1250.5; a lone comma in English thousands position ("1,200") is a thousands separator, and a
+ * decimal comma works everywhere ("12,5"). Empty, negative or unreadable input counts as 0.
  */
-export function amount(v: string): number {
-  const t = v.replace(/\s/g, "");
-  const n = /^\d{1,3}(,\d{3})+(\.\d+)?$/.test(t)
-    ? Number(t.replace(/,/g, ""))
-    : Number(t.replace(",", "."));
+export function amount(v: string, intl = "en-US"): number {
+  const t = v.replace(/[\s\u00a0\u202f']/g, "");
+  if (!t) return 0;
+  const dec = decimalOf(intl);
+  let norm: string;
+  if (t.includes(".") && t.includes(",")) {
+    // Both: the last one is the decimal separator.
+    const last = Math.max(t.lastIndexOf("."), t.lastIndexOf(","));
+    norm = t.slice(0, last).replace(/[.,]/g, "") + "." + t.slice(last + 1);
+  } else if (dec === ",") {
+    // Decimal-comma languages: dots group thousands ("1.200"), a comma is the decimal.
+    norm = /^\d{1,3}(\.\d{3})+$/.test(t) ? t.replace(/\./g, "") : t.replace(",", ".");
+  } else {
+    norm = /^\d{1,3}(,\d{3})+(\.\d+)?$/.test(t) ? t.replace(/,/g, "") : t.replace(",", ".");
+  }
+  const n = Number(norm);
   return Number.isFinite(n) && n > 0 ? n : 0;
 }
+
+/** A starting value for a number field, written the language's way (1,200 / 1.200 / 1 200). */
+export const startValue = (n: number, intl: string) =>
+  new Intl.NumberFormat(intl, { maximumFractionDigits: 2 }).format(n);
+
+/** Fills {placeholders} in a label. */
+export const fill = (text: string, values: Record<string, string | number>) =>
+  text.replace(/\{(\w+)\}/g, (m, k: string) => (k in values ? String(values[k]) : m));

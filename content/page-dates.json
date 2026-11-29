@@ -420,12 +420,48 @@
     "hash": "7562e4148c728c32"
   },
   "/de/tools": {
-    "updated": "2026-11-18",
-    "hash": "4e7f06d66bb80a1d"
+    "updated": "2026-11-29",
+    "hash": "d1903802567e585e"
+  },
+  "/de/tools/anteilig-berechnen": {
+    "updated": "2026-11-29",
+    "hash": "b3fe5c3d09bb7411"
+  },
+  "/de/tools/anzahlung-berechnen": {
+    "updated": "2026-11-29",
+    "hash": "90749ccdf1c8a9c9"
+  },
+  "/de/tools/aufschlag-rechner": {
+    "updated": "2026-11-29",
+    "hash": "e498f653a7e6468d"
+  },
+  "/de/tools/margenrechner": {
+    "updated": "2026-11-29",
+    "hash": "2967b11a40e25161"
   },
   "/de/tools/mehrwertsteuer-rechner": {
     "updated": "2026-11-18",
     "hash": "70ca3534c8a20288"
+  },
+  "/de/tools/paypal-gebuehrenrechner": {
+    "updated": "2026-11-29",
+    "hash": "3a4c5cb91412cac0"
+  },
+  "/de/tools/rabattrechner": {
+    "updated": "2026-11-29",
+    "hash": "ad6d885fe9dda676"
+  },
+  "/de/tools/rechnungsnummer-generator": {
+    "updated": "2026-11-29",
+    "hash": "b9de3305888583b5"
+  },
+  "/de/tools/skonto-rechner": {
+    "updated": "2026-11-29",
+    "hash": "d60f057663f0efac"
+  },
+  "/de/tools/stripe-gebuehrenrechner": {
+    "updated": "2026-11-29",
+    "hash": "32a931b413cff461"
   },
   "/de/tools/stundenrechner": {
     "updated": "2026-11-18",
@@ -434,6 +470,10 @@
   "/de/tools/stundensatz-rechner": {
     "updated": "2026-11-18",
     "hash": "cdff072cd8c2e012"
+  },
+  "/de/tools/zahlungsziel-rechner": {
+    "updated": "2026-11-29",
+    "hash": "cb56b74c3e4b50b4"
   },
   "/de/ueber-uns": {
     "updated": "2026-11-28",

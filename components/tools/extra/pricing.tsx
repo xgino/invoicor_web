@@ -20,10 +20,13 @@ import {
   Segmented,
   TextField,
   amount,
+  fill,
   money,
   pct,
   prefill,
+  startValue,
 } from "../kit";
+import type { ExtraUi } from "@/lib/i18n/pages/tools/extra-ui-en";
 
 /**
  * The pricing calculators (TL9–TL14): discount, markup, margin, deposit, retainage and US sales
@@ -45,73 +48,72 @@ const Grid = ({ children }: { children: React.ReactNode }) => (
 
 // ── TL9 Discount ──────────────────────────────────────────────────────────────
 
-export function DiscountCalculator({ l }: { l: CalcLocale }) {
-  const [price, setPrice] = useState("1,200");
+export function DiscountCalculator({ l, t }: { l: CalcLocale; t: ExtraUi }) {
+  const d = t.discount;
+  const n = (v: string) => amount(v, l.intl);
+  const [price, setPrice] = useState(() => startValue(1200, l.intl));
   const [mode, setMode] = useState<"percent" | "amount">("percent");
   const [value, setValue] = useState("10");
   const [tax, setTax] = useState("0");
   const [currency, setCurrency] = useState(l.currency);
-  const p = amount(price);
-  const r = discount(p, mode, amount(value), amount(tax));
+  const p = n(price);
+  const r = discount(p, mode, n(value), n(tax));
   // The same discount taken off the tax-inclusive total instead (for comparison).
-  const gross = p * (1 + amount(tax) / 100);
-  const m = (n: number) => money(n, currency, l.intl);
-  const label = mode === "percent" ? `Discount (${pct(amount(value), l.intl)})` : "Discount";
+  const gross = p * (1 + n(tax) / 100);
+  const m = (x: number) => money(x, currency, l.intl);
+  const label =
+    mode === "percent" ? fill(d.discountRow, { pct: pct(n(value), l.intl) }) : d.discount;
+  const left = m(Math.max(0, mode === "percent" ? gross * (1 - n(value) / 100) : gross - n(value)));
   return (
-    <Paper label="Discount calculator">
+    <Paper label={d.label}>
       <Segmented
-        label="Discount as"
+        label={d.as}
         value={mode}
         onChange={setMode}
         options={[
-          ["percent", "Percentage"],
-          ["amount", "Fixed amount"],
+          ["percent", t.common.percentage],
+          ["amount", t.common.fixedAmount],
         ]}
       />
       <Grid>
-        <NumField label="Price before tax" value={price} onChange={setPrice} />
+        <NumField label={d.price} value={price} onChange={setPrice} />
         <CurrencySelect value={currency} onChange={setCurrency} label={l.currencyLabel} />
         <NumField
-          label={mode === "percent" ? "Discount" : "Discount amount"}
+          label={mode === "percent" ? d.discount : d.discountAmount}
           value={value}
           onChange={setValue}
           suffix={mode === "percent" ? "%" : undefined}
         />
-        <NumField
-          label="Tax rate (VAT, GST or sales tax)"
-          value={tax}
-          onChange={setTax}
-          suffix="%"
-        />
+        <NumField label={d.taxRate} value={tax} onChange={setTax} suffix="%" />
       </Grid>
       <div className="mt-6">
         <Result
           rows={[
-            { label: "Price", value: m(p) },
+            { label: d.priceRow, value: m(p) },
             { label, value: `− ${m(r.off)}` },
-            { label: "Subtotal after discount", value: m(r.subtotal) },
-            { label: `Tax (${pct(amount(tax), l.intl)})`, value: m(r.tax) },
+            { label: d.subtotal, value: m(r.subtotal) },
+            { label: fill(d.taxRow, { pct: pct(n(tax), l.intl) }), value: m(r.tax) },
           ]}
-          total={{ label: "Total", value: m(r.total) }}
+          total={{ label: t.common.total, value: m(r.total) }}
           note={
-            amount(tax) > 0
-              ? `Taken off the tax-inclusive total instead, the same ${mode === "percent" ? "percentage" : "amount"} would leave ${m(Math.max(0, mode === "percent" ? gross * (1 - amount(value) / 100) : gross - amount(value)))}. Tax is normally worked out on the discounted price, as above.`
+            n(tax) > 0
+              ? fill(mode === "percent" ? d.notePercent : d.noteAmount, { amount: left })
               : undefined
           }
         />
       </div>
       <GeneratorLink
-        text="Put on an invoice"
+        text={t.common.putOnInvoice}
         href={prefill(
           { ...l, currency },
           {
             item:
               mode === "percent"
-                ? `Services (${pct(amount(value), l.intl)} discount applied)`
-                : `Services (discount of ${m(r.off)} applied)`,
+                ? fill(d.itemPercent, { pct: pct(n(value), l.intl) })
+                : fill(d.itemAmount, { amount: m(r.off) }),
             qty: 1,
             price: r.subtotal,
-            tax: amount(tax),
+            tax: n(tax),
             from: "discount",
           },
         )}
@@ -122,63 +124,68 @@ export function DiscountCalculator({ l }: { l: CalcLocale }) {
 
 // ── TL10 Markup ───────────────────────────────────────────────────────────────
 
-export function MarkupCalculator({ l }: { l: CalcLocale }) {
+export function MarkupCalculator({ l, t }: { l: CalcLocale; t: ExtraUi }) {
+  const c0 = t.common;
+  const n = (v: string) => amount(v, l.intl);
   const [mode, setMode] = useState<"markup" | "price">("markup");
   const [cost, setCost] = useState("80");
   const [markup, setMarkup] = useState("25");
   const [price, setPrice] = useState("100");
   const [currency, setCurrency] = useState(l.currency);
-  const m = (n: number) => money(n, currency, l.intl);
-  const c = amount(cost);
-  const a = mode === "markup" ? fromMarkup(c, amount(markup)) : null;
-  const b = mode === "price" ? fromPrice(c, amount(price)) : null;
-  const finalPrice = a ? a.price : amount(price);
+  const m = (x: number) => money(x, currency, l.intl);
+  const c = n(cost);
+  const a = mode === "markup" ? fromMarkup(c, n(markup)) : null;
+  const b = mode === "price" ? fromPrice(c, n(price)) : null;
+  const finalPrice = a ? a.price : n(price);
   return (
-    <Paper label="Markup calculator">
+    <Paper label={t.markup.label}>
       <Segmented
-        label="What do you know?"
+        label={c0.whatDoYouKnow}
         value={mode}
         onChange={setMode}
         options={[
-          ["markup", "Cost and markup"],
-          ["price", "Cost and price"],
+          ["markup", t.markup.costAndMarkup],
+          ["price", t.markup.costAndPrice],
         ]}
       />
       <Grid>
-        <NumField label="Cost" value={cost} onChange={setCost} />
+        <NumField label={c0.cost} value={cost} onChange={setCost} />
         <CurrencySelect value={currency} onChange={setCurrency} label={l.currencyLabel} />
         {mode === "markup" ? (
-          <NumField label="Markup" value={markup} onChange={setMarkup} suffix="%" />
+          <NumField label={t.markup.markup} value={markup} onChange={setMarkup} suffix="%" />
         ) : (
-          <NumField label="Selling price" value={price} onChange={setPrice} />
+          <NumField label={c0.sellingPrice} value={price} onChange={setPrice} />
         )}
       </Grid>
       <div className="mt-6">
         {a && (
           <Result
             rows={[
-              { label: "Cost", value: m(c) },
-              { label: `Markup (${pct(amount(markup), l.intl)})`, value: m(a.profit) },
-              { label: "Margin on the price", value: pct(a.marginPct, l.intl) },
+              { label: c0.cost, value: m(c) },
+              {
+                label: fill(t.markup.markupRow, { pct: pct(n(markup), l.intl) }),
+                value: m(a.profit),
+              },
+              { label: c0.marginOnPrice, value: pct(a.marginPct, l.intl) },
             ]}
-            total={{ label: "Selling price", value: m(a.price) }}
+            total={{ label: c0.sellingPrice, value: m(a.price) }}
           />
         )}
         {b && (
           <Result
             rows={[
-              { label: "Profit", value: m(b.profit) },
-              { label: "Margin on the price", value: pct(b.marginPct, l.intl) },
+              { label: c0.profit, value: m(b.profit) },
+              { label: c0.marginOnPrice, value: pct(b.marginPct, l.intl) },
             ]}
-            total={{ label: "Markup on cost", value: pct(b.markupPct, l.intl) }}
+            total={{ label: c0.markupOnCost, value: pct(b.markupPct, l.intl) }}
           />
         )}
       </div>
       <GeneratorLink
-        text="Put on an invoice"
+        text={c0.putOnInvoice}
         href={prefill(
           { ...l, currency },
-          { item: "Materials", qty: 1, price: finalPrice, from: "markup" },
+          { item: t.markup.item, qty: 1, price: finalPrice, from: "markup" },
         )}
       />
     </Paper>
@@ -187,67 +194,70 @@ export function MarkupCalculator({ l }: { l: CalcLocale }) {
 
 // ── TL11 Margin ───────────────────────────────────────────────────────────────
 
-export function MarginCalculator({ l }: { l: CalcLocale }) {
+export function MarginCalculator({ l, t }: { l: CalcLocale; t: ExtraUi }) {
+  const c0 = t.common;
+  const g = t.margin;
+  const n = (v: string) => amount(v, l.intl);
   const [mode, setMode] = useState<"price" | "target">("price");
   const [cost, setCost] = useState("650");
-  const [price, setPrice] = useState("1,000");
+  const [price, setPrice] = useState(() => startValue(1000, l.intl));
   const [target, setTarget] = useState("35");
   const [currency, setCurrency] = useState(l.currency);
-  const m = (n: number) => money(n, currency, l.intl);
-  const c = amount(cost);
-  const a = mode === "price" ? fromPrice(c, amount(price)) : null;
-  const b = mode === "target" ? fromMargin(c, amount(target)) : null;
-  const finalPrice = a ? amount(price) : (b?.price ?? 0);
+  const m = (x: number) => money(x, currency, l.intl);
+  const c = n(cost);
+  const a = mode === "price" ? fromPrice(c, n(price)) : null;
+  const b = mode === "target" ? fromMargin(c, n(target)) : null;
+  const finalPrice = a ? n(price) : (b?.price ?? 0);
   return (
-    <Paper label="Profit margin calculator">
+    <Paper label={g.label}>
       <Segmented
-        label="What do you know?"
+        label={c0.whatDoYouKnow}
         value={mode}
         onChange={setMode}
         options={[
-          ["price", "Price and cost"],
-          ["target", "Cost and target margin"],
+          ["price", g.priceAndCost],
+          ["target", g.costAndTarget],
         ]}
       />
       <Grid>
-        <NumField label="Cost" value={cost} onChange={setCost} />
+        <NumField label={c0.cost} value={cost} onChange={setCost} />
         <CurrencySelect value={currency} onChange={setCurrency} label={l.currencyLabel} />
         {mode === "price" ? (
-          <NumField label="Selling price" value={price} onChange={setPrice} />
+          <NumField label={c0.sellingPrice} value={price} onChange={setPrice} />
         ) : (
-          <NumField label="Target margin" value={target} onChange={setTarget} suffix="%" />
+          <NumField label={g.target} value={target} onChange={setTarget} suffix="%" />
         )}
       </Grid>
       <div className="mt-6">
         {a && (
           <Result
             rows={[
-              { label: "Profit", value: m(a.profit) },
-              { label: "Markup on cost", value: pct(a.markupPct, l.intl) },
+              { label: c0.profit, value: m(a.profit) },
+              { label: c0.markupOnCost, value: pct(a.markupPct, l.intl) },
             ]}
-            total={{ label: "Profit margin", value: pct(a.marginPct, l.intl) }}
+            total={{ label: g.margin, value: pct(a.marginPct, l.intl) }}
           />
         )}
         {mode === "target" &&
           (b ? (
             <Result
               rows={[
-                { label: "Profit", value: m(b.profit) },
-                { label: "Markup on cost", value: pct(b.markupPct, l.intl) },
+                { label: c0.profit, value: m(b.profit) },
+                { label: c0.markupOnCost, value: pct(b.markupPct, l.intl) },
               ]}
-              total={{ label: "Price to charge", value: m(b.price) }}
+              total={{ label: g.priceToCharge, value: m(b.price) }}
             />
           ) : (
             <p className="text-small text-danger font-medium" role="alert">
-              A margin is a share of the price, so it has to stay below 100%.
+              {g.over100}
             </p>
           ))}
       </div>
       <GeneratorLink
-        text="Put on an invoice"
+        text={c0.putOnInvoice}
         href={prefill(
           { ...l, currency },
-          { item: "Services", qty: 1, price: finalPrice, from: "margin" },
+          { item: c0.services, qty: 1, price: finalPrice, from: "margin" },
         )}
       />
     </Paper>
@@ -256,33 +266,35 @@ export function MarginCalculator({ l }: { l: CalcLocale }) {
 
 // ── TL12 Deposit ──────────────────────────────────────────────────────────────
 
-export function DepositCalculator({ l }: { l: CalcLocale }) {
-  const [job, setJob] = useState("Kitchen renovation");
-  const [total, setTotal] = useState("4,800");
+export function DepositCalculator({ l, t }: { l: CalcLocale; t: ExtraUi }) {
+  const d = t.deposit;
+  const n = (v: string) => amount(v, l.intl);
+  const [job, setJob] = useState(d.jobDefault);
+  const [total, setTotal] = useState(() => startValue(4800, l.intl));
   const [mode, setMode] = useState<"percent" | "amount">("percent");
   const [value, setValue] = useState("30");
   const [currency, setCurrency] = useState(l.currency);
-  const m = (n: number) => money(n, currency, l.intl);
-  const t = amount(total);
-  const r = deposit(t, mode, amount(value));
-  const what = job.trim() || "the job";
+  const m = (x: number) => money(x, currency, l.intl);
+  const sum = n(total);
+  const r = deposit(sum, mode, n(value));
+  const what = job.trim() || d.jobFallback;
   return (
-    <Paper label="Deposit calculator">
+    <Paper label={d.label}>
       <Segmented
-        label="Deposit as"
+        label={d.as}
         value={mode}
         onChange={setMode}
         options={[
-          ["percent", "Percentage"],
-          ["amount", "Fixed amount"],
+          ["percent", t.common.percentage],
+          ["amount", t.common.fixedAmount],
         ]}
       />
       <Grid>
-        <TextField label="The job" value={job} onChange={setJob} maxLength={80} />
+        <TextField label={d.job} value={job} onChange={setJob} maxLength={80} />
         <CurrencySelect value={currency} onChange={setCurrency} label={l.currencyLabel} />
-        <NumField label="Job total" value={total} onChange={setTotal} />
+        <NumField label={d.jobTotal} value={total} onChange={setTotal} />
         <NumField
-          label={mode === "percent" ? "Deposit" : "Deposit amount"}
+          label={mode === "percent" ? d.deposit : d.depositAmount}
           value={value}
           onChange={setValue}
           suffix={mode === "percent" ? "%" : undefined}
@@ -291,19 +303,19 @@ export function DepositCalculator({ l }: { l: CalcLocale }) {
       <div className="mt-6">
         <Result
           rows={[
-            { label: "Job total", value: m(t) },
-            { label: `Deposit (${pct(r.percent, l.intl)})`, value: m(r.deposit) },
+            { label: d.jobTotal, value: m(sum) },
+            { label: fill(d.depositRow, { pct: pct(r.percent, l.intl) }), value: m(r.deposit) },
           ]}
-          total={{ label: "Balance after the deposit", value: m(r.balance) }}
+          total={{ label: d.balance, value: m(r.balance) }}
         />
       </div>
       <div className="grid gap-3 sm:grid-cols-2">
         <GeneratorLink
-          text="Make the deposit invoice"
+          text={d.depositInvoice}
           href={prefill(
             { ...l, currency },
             {
-              item: `Deposit (${pct(r.percent, l.intl)}) for ${what}`,
+              item: fill(d.depositItem, { pct: pct(r.percent, l.intl), what }),
               qty: 1,
               price: r.deposit,
               from: "deposit",
@@ -311,11 +323,11 @@ export function DepositCalculator({ l }: { l: CalcLocale }) {
           )}
         />
         <GeneratorLink
-          text="Make the final invoice"
+          text={d.finalInvoice}
           href={prefill(
             { ...l, currency },
             {
-              item: `Balance for ${what}: total ${m(t)} less deposit ${m(r.deposit)}`,
+              item: fill(d.finalItem, { what, total: m(sum), deposit: m(r.deposit) }),
               qty: 1,
               price: r.balance,
               from: "deposit_final",

@@ -1,12 +1,16 @@
-import { LOCALE_INFO } from "@/lib/i18n/config";
+import { LOCALE_INFO, type Locale } from "@/lib/i18n/config";
+import { EXTRA_UI } from "@/lib/i18n/pages/tools/extra-ui";
+import { TOOLS_TEXT } from "@/lib/i18n/pages/tools";
+import { ROUTES } from "@/lib/i18n/routes";
+import { FEE_LOCAL } from "@/lib/tools/fees";
 import type { CalcLocale } from "../kit";
-import { FeeCalculator } from "./fees";
 import {
   DueDateCalculator,
   EarlyDiscountCalculator,
   InvoiceNumberGenerator,
   ProratedCalculator,
 } from "./dates";
+import { FeeCalculator } from "./fees";
 import {
   DepositCalculator,
   DiscountCalculator,
@@ -16,34 +20,59 @@ import {
   SalesTaxCalculator,
 } from "./pricing";
 
-/** English pages: US dollars to start with (each calculator lets you pick another currency). */
-const EN: CalcLocale = {
-  intl: LOCALE_INFO.en.intl,
-  currency: "USD",
-  currencyLabel: "Currency",
-  generatorHref: "/free-invoice-generator",
-};
+type Props = { l: CalcLocale; locale: Locale };
 
 /** Every TL tool's calculator by its key in content/tools.json (tests/unit/tools-extra.test.ts). */
-export const EXTRA_CALCULATORS: Record<string, () => React.ReactElement> = {
-  due_date: () => <DueDateCalculator l={EN} />,
-  invoice_number: () => <InvoiceNumberGenerator />,
-  discount: () => <DiscountCalculator l={EN} />,
-  markup: () => <MarkupCalculator l={EN} />,
-  margin: () => <MarginCalculator l={EN} />,
-  deposit: () => <DepositCalculator l={EN} />,
-  retainage: () => <RetainageCalculator l={EN} />,
-  sales_tax: () => <SalesTaxCalculator l={EN} />,
-  early_discount: () => <EarlyDiscountCalculator l={EN} />,
-  prorated: () => <ProratedCalculator l={EN} />,
-  paypal_fee: () => <FeeCalculator provider="paypal" l={EN} />,
-  stripe_fee: () => <FeeCalculator provider="stripe" l={EN} />,
-  square_fee: () => <FeeCalculator provider="square" l={EN} />,
+export const EXTRA_CALCULATORS: Record<string, (p: Props) => React.ReactElement> = {
+  due_date: ({ l, locale }) => <DueDateCalculator l={l} t={EXTRA_UI[locale]!} />,
+  invoice_number: ({ l, locale }) => <InvoiceNumberGenerator l={l} t={EXTRA_UI[locale]!} />,
+  discount: ({ l, locale }) => <DiscountCalculator l={l} t={EXTRA_UI[locale]!} />,
+  markup: ({ l, locale }) => <MarkupCalculator l={l} t={EXTRA_UI[locale]!} />,
+  margin: ({ l, locale }) => <MarginCalculator l={l} t={EXTRA_UI[locale]!} />,
+  deposit: ({ l, locale }) => <DepositCalculator l={l} t={EXTRA_UI[locale]!} />,
+  retainage: ({ l }) => <RetainageCalculator l={l} />,
+  sales_tax: ({ l }) => <SalesTaxCalculator l={l} />,
+  early_discount: ({ l, locale }) => <EarlyDiscountCalculator l={l} t={EXTRA_UI[locale]!} />,
+  prorated: ({ l, locale }) => <ProratedCalculator l={l} t={EXTRA_UI[locale]!} />,
+  paypal_fee: ({ l, locale }) => (
+    <FeeCalculator
+      provider="paypal"
+      l={l}
+      t={EXTRA_UI[locale]!}
+      local={FEE_LOCAL[locale]?.paypal}
+    />
+  ),
+  stripe_fee: ({ l, locale }) => (
+    <FeeCalculator
+      provider="stripe"
+      l={l}
+      t={EXTRA_UI[locale]!}
+      local={FEE_LOCAL[locale]?.stripe}
+    />
+  ),
+  square_fee: ({ l, locale }) => (
+    <FeeCalculator
+      provider="square"
+      l={l}
+      t={EXTRA_UI[locale]!}
+      local={FEE_LOCAL[locale]?.square}
+    />
+  ),
 };
 
-export function ExtraCalculator({ tool }: { tool: string }) {
+/** A TL tool's calculator in the page's language: its labels, number format and currency. */
+export function ExtraCalculator({ tool, locale = "en" }: { tool: string; locale?: Locale }) {
   const C = EXTRA_CALCULATORS[tool];
   if (!C)
     throw new Error(`No calculator for the tool "${tool}" (components/tools/extra/index.tsx)`);
-  return <C />;
+  if (!EXTRA_UI[locale])
+    throw new Error(`No TL tool labels for "${locale}" (lib/i18n/pages/tools/extra-ui.ts)`);
+  const l: CalcLocale = {
+    intl: LOCALE_INFO[locale].intl,
+    // English pages start in US dollars; the others in their country's currency.
+    currency: locale === "en" ? "USD" : LOCALE_INFO[locale].currency,
+    currencyLabel: TOOLS_TEXT[locale].common.currency,
+    generatorHref: ROUTES.generator[locale] ?? "/free-invoice-generator",
+  };
+  return <C l={l} locale={locale} />;
 }

@@ -1,7 +1,7 @@
 import type { Locale } from "@/lib/i18n/config";
 import { TOOLS_TEXT } from "@/lib/i18n/pages/tools";
 import { ROUTES } from "@/lib/i18n/routes";
-import { type ExtraTool, TOOL_ICON_NAMES, extraPath, getExtraTools } from "./extra";
+import { type ExtraTool, TOOL_ICON_NAMES, getLocalTools, toolPath } from "./extra";
 
 /**
  * Every free tool (ROADMAP T1, HL2), in the order the /tools hub shows them. Used by the hub, the
@@ -31,19 +31,18 @@ const LIST: Array<{ key: ToolKey; icon: Tool["icon"]; featured?: boolean }> = [
 
 /**
  * The tools that exist in this language, with their local URL, name and description: the
- * translated ones, then (English only, for now) the TL tools.
+ * translated ones, then the TL tools written in this language (content/{locale}/tools.json).
  */
 export function toolsFor(locale: Locale): Tool[] {
   const core = LIST.flatMap((t) => {
     const href = ROUTES[t.key][locale];
     return href ? [{ ...t, href, ...TOOLS_TEXT[locale].tools[t.key] }] : [];
   });
-  if (locale !== "en") return core;
   return [
     ...core,
-    ...getExtraTools().map((t) => ({
+    ...getLocalTools(locale).map((t) => ({
       key: t.key,
-      href: extraPath(t),
+      href: toolPath(locale, t),
       name: t.name,
       short: t.short,
       icon: t.icon,

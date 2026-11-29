@@ -140,3 +140,17 @@ describe("fees with a minimum or a cap", () => {
     }
   });
 });
+
+describe("typed amounts per language (components/tools/kit.tsx)", () => {
+  it("reads English and German number formats", async () => {
+    const { amount } = await import("@/components/tools/kit");
+    expect(amount("1,250.50")).toBe(1250.5);
+    expect(amount("1,200")).toBe(1200);
+    expect(amount("12,5")).toBe(12.5);
+    expect(amount("1.250,50", "de-DE")).toBe(1250.5);
+    expect(amount("1.200", "de-DE")).toBe(1200);
+    expect(amount("12,5", "de-DE")).toBe(12.5);
+    expect(amount("1 200,5", "fr-FR")).toBe(1200.5);
+    expect(amount("-5", "de-DE")).toBe(0);
+  });
+});

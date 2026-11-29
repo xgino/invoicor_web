@@ -3,7 +3,9 @@ import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { EXTRA_CALCULATORS } from "@/components/tools/extra";
 import { relatedTools } from "@/components/tools/ToolPage";
-import { getExtraTools } from "@/lib/tools/extra";
+import { PREFIXED_LOCALES } from "@/lib/i18n/config";
+import { EXTRA_UI } from "@/lib/i18n/pages/tools/extra-ui";
+import { getExtraTools, getLocalTools } from "@/lib/tools/extra";
 import { toolsFor } from "@/lib/tools/registry";
 
 /**
@@ -36,11 +38,23 @@ describe("TL tools", () => {
     expect(orphans).toEqual([]);
   });
 
-  it("lists the TL tools in English only, after the translated ones", () => {
+  it("lists the TL tools after the translated ones, in each language only where they're written", () => {
     const en = toolsFor("en");
     expect(en.slice(0, 4).map((t) => t.key)).toEqual(["generator", "vat", "hours", "rate"]);
     expect(en.length).toBe(4 + getExtraTools().length);
-    expect(toolsFor("de").every((t) => !t.group)).toBe(true);
+    for (const l of PREFIXED_LOCALES) {
+      const keys = toolsFor(l)
+        .filter((t) => t.group)
+        .map((t) => t.key)
+        .sort();
+      expect(keys).toEqual(
+        getLocalTools(l)
+          .map((t) => t.key)
+          .sort(),
+      );
+      // Each local tool has its calculator and the language's labels.
+      if (keys.length) expect(EXTRA_UI[l]).toBeDefined();
+    }
   });
 
   it("suggests at most four related tools, its own section first", () => {

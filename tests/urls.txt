@@ -283,6 +283,16 @@
 /nb/verktoy/timekalkulator
 /nl/tools/uurtarief-berekenen
 /de/tools/stundensatz-rechner
+/de/tools/zahlungsziel-rechner
+/de/tools/rechnungsnummer-generator
+/de/tools/anteilig-berechnen
+/de/tools/rabattrechner
+/de/tools/aufschlag-rechner
+/de/tools/margenrechner
+/de/tools/anzahlung-berechnen
+/de/tools/skonto-rechner
+/de/tools/paypal-gebuehrenrechner
+/de/tools/stripe-gebuehrenrechner
 /fr/outils/calcul-taux-horaire
 /es/herramientas/calcular-precio-hora
 /it/strumenti/calcolo-tariffa-oraria

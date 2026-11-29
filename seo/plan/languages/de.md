@@ -3811,7 +3811,7 @@
 
 ## TL5–TL15 in German
 
-[ ] Free tools I · 0/9 live in de
+[ ] Free tools I · 6/9 live in de
 
 - **For every tool page:** The local rates and presets (number format, currency, VAT), local units (metric), the local slug in the route table.
 
@@ -3831,7 +3831,7 @@
 
 ### TL7-de · /tools/due-date-calculator → German
 
-- [ ] **Live in de**
+- [x] **Live in de**: /de/tools/zahlungsziel-rechner
 - **English page:** [invoice due date calculator](https://invoicor.com/tools/due-date-calculator) (live: use it as the source)
 - **Search words:** "[invoice due date, in German] Rechner"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. Invoice date + terms (due on receipt, Net 7/15/30/60, end of month, end of month + 30) = the due date, with the weekday; explain each term in one line.
@@ -3839,7 +3839,7 @@
 
 ### TL8-de · /tools/invoice-number-generator → German
 
-- [ ] **Live in de**
+- [x] **Live in de**: /de/tools/rechnungsnummer-generator
 - **English page:** [invoice number generator](https://invoicor.com/tools/invoice-number-generator) (live: use it as the source)
 - **Search words:** "[invoice number, in German] Rechner"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. Build an invoice number format (prefix, year, client code, sequence) and show the next 5 numbers; the rules in one paragraph (unique, sequential; in the EU no gaps). Copy to the generator.
@@ -3847,28 +3847,28 @@
 
 ### TL9-de · /tools/discount-calculator → German
 
-- [ ] **Live in de**
+- [x] **Live in de**: /de/tools/rabattrechner
 - **English page:** [discount calculator](https://invoicor.com/tools/discount-calculator) (live: use it as the source)
 - **Search words:** "[discount, in German] Rechner"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. A discount as a percentage or an amount, before or after tax, with the new total; explain early-payment discounts (e.g. 2/10 net 30).
 
 ### TL10-de · /tools/markup-calculator → German
 
-- [ ] **Live in de**
+- [x] **Live in de**: /de/tools/aufschlag-rechner
 - **English page:** [markup calculator](https://invoicor.com/tools/markup-calculator) (live: use it as the source)
 - **Search words:** "[markup, in German] Rechner"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. Cost + markup % = price, and the margin that gives; the difference between markup and margin in plain words (link the margin calculator). Useful for parts and materials on trade invoices.
 
 ### TL11-de · /tools/profit-margin-calculator → German
 
-- [ ] **Live in de**
+- [x] **Live in de**: /de/tools/margenrechner
 - **English page:** [profit margin calculator](https://invoicor.com/tools/profit-margin-calculator) (live: use it as the source)
 - **Search words:** "[profit margin, in German] Rechner"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. Price and cost = margin % and profit; or cost and target margin = price. Link the markup calculator both ways.
 
 ### TL12-de · /tools/deposit-calculator → German
 
-- [ ] **Live in de**
+- [x] **Live in de**: /de/tools/anzahlung-berechnen
 - **English page:** [deposit calculator](https://invoicor.com/tools/deposit-calculator) (live: use it as the source)
 - **Search words:** "[deposit, in German] Rechner"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The deposit (% or amount) of a job total, the balance due, and both as invoice lines: the deposit invoice and the final invoice with the deposit subtracted, each one click into the generator. Link the deposit templates.
@@ -4071,13 +4071,13 @@
 
 ## TL63–TL75 in German
 
-[ ] Payment fees, terms and payment details · 0/8 live in de
+[ ] Payment fees, terms and payment details · 4/7 live in de
 
 - **For every tool page:** The local rates and presets (number format, currency, VAT), local units (metric), the local slug in the route table.
 
 ### TL63-de · /tools/paypal-fee-calculator → German
 
-- [ ] **Live in de**
+- [x] **Live in de**: /de/tools/paypal-gebuehrenrechner
 - **English page:** [paypal fee calculator](https://invoicor.com/tools/paypal-fee-calculator) (live: use it as the source)
 - **Search words:** "[paypal fee, in German] Rechner"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. PayPal's fees by country and payment type (invoices, goods and services, international, currency conversion), and the reverse: how much to invoice to receive X. Fees from PayPal's own fee page with the date.
@@ -4085,19 +4085,13 @@
 
 ### TL64-de · /tools/stripe-fee-calculator → German
 
-- [ ] **Live in de**
+- [x] **Live in de**: /de/tools/stripe-gebuehrenrechner
 - **English page:** [stripe fee calculator](https://invoicor.com/tools/stripe-fee-calculator) (live: use it as the source)
 - **Search words:** "[stripe fee, in German] Rechner"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Stripe's card fees by country, international and currency surcharges, invoicing fees, the gross-up. From Stripe's pricing page, dated.
 - **Don't:** What /compare/stripe-invoices already explains (link it); rates without a source and date.
 
-### TL65-de · /tools/square-fee-calculator → German
-
-- [ ] **Live in de**
-- **English page:** [square fee calculator](https://invoicor.com/tools/square-fee-calculator) (live: use it as the source)
-- **Search words:** "[square fee, in German] Rechner"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Square's fees for invoices, card-present and online, by country, the gross-up. From Square's pricing page, dated.
-- **Don't:** What /compare/square-invoices already explains (link it); rates without a source and date.
+- ~~**TL65-de** /tools/square-fee-calculator~~ skipped in de: parked 2026-11-29 (de): Square doesn't offer its service in Germany (its markets: US, UK, CA, AU, IE, FR, ES, JP)
 
 ### TL66-de · /tools/credit-card-surcharge-calculator → German
 
@@ -4109,7 +4103,7 @@
 
 ### TL67-de · /tools/early-payment-discount-calculator → German
 
-- [ ] **Live in de**
+- [x] **Live in de**: /de/tools/skonto-rechner
 - **English page:** [early payment discount calculator](https://invoicor.com/tools/early-payment-discount-calculator) (live: use it as the source)
 - **Search words:** "[early payment discount, in German] Rechner"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Terms like 2/10 net 30: the discounted amount, the last discount date, and the effective annual cost of not taking it.
@@ -4117,7 +4111,7 @@
 
 ### TL69-de · /tools/prorated-invoice-calculator → German
 
-- [ ] **Live in de**
+- [x] **Live in de**: /de/tools/anteilig-berechnen
 - **English page:** [prorated invoice calculator](https://invoicor.com/tools/prorated-invoice-calculator) (live: use it as the source)
 - **Search words:** "[prorated invoice, in German] Rechner"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. A monthly or yearly price for part of a period: by days in the month or a 30-day month, start and end dates, the amount to invoice.
