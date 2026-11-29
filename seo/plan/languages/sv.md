@@ -2163,322 +2163,112 @@
 
 ## I1–I20 in Swedish
 
-[ ] Industry pages 1–20 (built) · 0/20 live in sv
+[x] Industry pages 1–20 (built) · 1/1 live in sv
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
-### I1-sv · /industries/plumbers-hvac → Swedish
+- ~~**I1-sv** /industries/plumbers-hvac~~ skipped in sv: parked 2026-11-30 (demand gate, sv): household work here is ROT or RUT: the invoice must show the tax reduction and the company claims it from Skatteverket, which Invoicor can't do (no negative lines, no claim); omvänd byggmoms and work orders also expected
 
-- [ ] **Live in sv**
-- **English page:** [invoice app for plumbers](https://invoicor.com/industries/plumbers-hvac) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [plumbers, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I2-sv** /industries/freelance-designers~~ skipped in sv: parked 2026-11-30 (demand gate, sv): no dedicated Swedish demand; the frilansare page covers designers
 
-### I2-sv · /industries/freelance-designers → Swedish
+- ~~**I3-sv** /industries/landscaping-lawn-care~~ skipped in sv: parked 2026-11-30 (demand gate, sv): weak, and garden care is RUT: household work here is ROT or RUT: the invoice must show the tax reduction and the company claims it from Skatteverket, which Invoicor can't do (no negative lines, no claim)
 
-- [ ] **Live in sv**
-- **English page:** [invoicing app for freelance designers](https://invoicor.com/industries/freelance-designers) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [invoicing app for freelance designers, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I4-sv** /industries/electricians~~ skipped in sv: parked 2026-11-30 (demand gate, sv): weak and Danish-led results; ROT and grönt avdrag
 
-### I3-sv · /industries/landscaping-lawn-care → Swedish
+- ~~**I5-sv** /industries/general-contractors~~ skipped in sv: parked 2026-11-30 (demand gate, sv): ROT, omvänd byggmoms, offerter and personalliggare are core; covered with I147
 
-- [ ] **Live in sv**
-- **English page:** [landscaping invoicing software](https://invoicor.com/industries/landscaping-lawn-care) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [landscaping invoicing software, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I4-sv · /industries/electricians → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [invoice app for electricians](https://invoicor.com/industries/electricians) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [electricians, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I5-sv · /industries/general-contractors → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [invoice app for contractors](https://invoicor.com/industries/general-contractors) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [contractors, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I6-sv · /industries/photographers-videographers → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [invoicing software for photographers](https://invoicor.com/industries/photographers-videographers) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [invoicing software for photographers, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I6-sv** /industries/photographers-videographers~~ skipped in sv: parked 2026-11-30 (demand gate, sv): no Swedish dedicated pages; 25/6/12 % mix
 
 ### I7-sv · /industries/consultants-coaches → Swedish
 
-- [ ] **Live in sv**
+- [x] **Live in sv**: /sv/branscher/faktureringsprogram-konsult
 - **English page:** [invoicing software for consultants](https://invoicor.com/industries/consultants-coaches) (live: use it as the source)
 - **Search words:** "faktureringsprogram för [invoicing software for consultants, in Swedish]"
 - **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### I8-sv · /industries/cleaning-services → Swedish
+- ~~**I8-sv** /industries/cleaning-services~~ skipped in sv: parked 2026-11-30 (demand gate, sv): home cleaning is RUT by default: household work here is ROT or RUT: the invoice must show the tax reduction and the company claims it from Skatteverket, which Invoicor can't do (no negative lines, no claim)
 
-- [ ] **Live in sv**
-- **English page:** [invoice app for cleaning business](https://invoicor.com/industries/cleaning-services) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [cleaning business, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I9-sv** /industries/personal-trainers~~ skipped in sv: parked 2026-11-30 (demand gate, sv): booking and subscription platforms, not invoicing
 
-### I9-sv · /industries/personal-trainers → Swedish
+- ~~**I10-sv** /industries/auto-detailing-mechanics~~ skipped in sv: parked 2026-11-30 (demand gate, sv): workshop systems, personalliggare and kassaregister
 
-- [ ] **Live in sv**
-- **English page:** [invoicing for personal trainers](https://invoicor.com/industries/personal-trainers) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [invoicing for personal trainers, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I11-sv** /industries/roofers~~ skipped in sv: parked 2026-11-30 (demand gate, sv): no demand; ROT
 
-### I10-sv · /industries/auto-detailing-mechanics → Swedish
+- ~~**I12-sv** /industries/painters~~ skipped in sv: parked 2026-11-30 (demand gate, sv): weak; ROT and omvänd byggmoms
 
-- [ ] **Live in sv**
-- **English page:** [invoice app for mechanics](https://invoicor.com/industries/auto-detailing-mechanics) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [mechanics, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I13-sv** /industries/web-developers~~ skipped in sv: parked 2026-11-30 (demand gate, sv): no dedicated demand; the frilansare page covers it
 
-### I11-sv · /industries/roofers → Swedish
+- ~~**I14-sv** /industries/tutors~~ skipped in sv: parked 2026-11-30 (demand gate, sv): no Swedish demand; platforms and egenanställning
 
-- [ ] **Live in sv**
-- **English page:** [roofing invoice app](https://invoicor.com/industries/roofers) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [roofing invoice app, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I15-sv** /industries/caterers~~ skipped in sv: parked 2026-11-30 (demand gate, sv): no Swedish demand; 12/25 % mix and kassaregister
 
-### I12-sv · /industries/painters → Swedish
+- ~~**I16-sv** /industries/movers~~ skipped in sv: parked 2026-11-30 (demand gate, sv): moving for households is RUT: household work here is ROT or RUT: the invoice must show the tax reduction and the company claims it from Skatteverket, which Invoicor can't do (no negative lines, no claim)
 
-- [ ] **Live in sv**
-- **English page:** [invoice app for painters](https://invoicor.com/industries/painters) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [painters, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I17-sv** /industries/pest-control~~ skipped in sv: parked 2026-11-30 (demand gate, sv): no demand; recurring contracts
 
-### I13-sv · /industries/web-developers → Swedish
+- ~~**I18-sv** /industries/virtual-assistants~~ skipped in sv: parked 2026-11-30 (demand gate, sv): query means AI assistants; no demand
 
-- [ ] **Live in sv**
-- **English page:** [invoice app for freelance developers](https://invoicor.com/industries/web-developers) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [freelance developers, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I19-sv** /industries/pet-care~~ skipped in sv: parked 2026-11-30 (demand gate, sv): no Swedish demand; booking
 
-### I14-sv · /industries/tutors → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [invoice app for tutors](https://invoicor.com/industries/tutors) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [tutors, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I15-sv · /industries/caterers → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [invoice app for caterers](https://invoicor.com/industries/caterers) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [caterers, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I16-sv · /industries/movers → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [invoice app for movers](https://invoicor.com/industries/movers) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [movers, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I17-sv · /industries/pest-control → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [pest control invoicing software](https://invoicor.com/industries/pest-control) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [pest control invoicing software, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I18-sv · /industries/virtual-assistants → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [invoice app for virtual assistants](https://invoicor.com/industries/virtual-assistants) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [virtual assistants, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I19-sv · /industries/pet-care → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [invoice app for dog walkers](https://invoicor.com/industries/pet-care) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [dog walkers, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I20-sv · /industries/hair-makeup-artists → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [invoice app for makeup artists](https://invoicor.com/industries/hair-makeup-artists) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [makeup artists, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I20-sv** /industries/hair-makeup-artists~~ skipped in sv: parked 2026-11-30 (demand gate, sv): kassaregister, personalliggare and booking expected
 
 ## I21–I32 in Swedish
 
-[ ] Industry pages 21–32 (built) · 0/12 live in sv
+[ ] Industry pages 21–32 (built) · 0/0 live in sv
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
-### I21-sv · /industries/carpenters → Swedish
+- ~~**I21-sv** /industries/carpenters~~ skipped in sv: parked 2026-11-30 (demand gate, sv): ROT on nearly every private job: household work here is ROT or RUT: the invoice must show the tax reduction and the company claims it from Skatteverket, which Invoicor can't do (no negative lines, no claim)
 
-- [ ] **Live in sv**
-- **English page:** [invoice app for carpenters](https://invoicor.com/industries/carpenters) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [carpenters, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I22-sv** /industries/flooring-installers~~ skipped in sv: parked 2026-11-30 (demand gate, sv): no demand; ROT
 
-### I22-sv · /industries/flooring-installers → Swedish
+- ~~**I23-sv** /industries/tile-installers~~ skipped in sv: parked 2026-11-30 (demand gate, sv): no demand; ROT
 
-- [ ] **Live in sv**
-- **English page:** [invoice app for flooring installers](https://invoicor.com/industries/flooring-installers) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [flooring installers, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I24-sv** /industries/masons~~ skipped in sv: parked 2026-11-30 (demand gate, sv): ROT and omvänd byggmoms are core; thin
 
-### I23-sv · /industries/tile-installers → Swedish
+- ~~**I25-sv** /industries/pool-service~~ skipped in sv: parked 2026-11-30 (demand gate, sv): no Swedish market
 
-- [ ] **Live in sv**
-- **English page:** [invoice app for tile installers](https://invoicor.com/industries/tile-installers) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [tile installers, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I26-sv** /industries/window-cleaners~~ skipped in sv: parked 2026-11-30 (demand gate, sv): window cleaning is RUT: household work here is ROT or RUT: the invoice must show the tax reduction and the company claims it from Skatteverket, which Invoicor can't do (no negative lines, no claim)
 
-### I24-sv · /industries/masons → Swedish
+- ~~**I27-sv** /industries/pressure-washing~~ skipped in sv: parked 2026-11-30 (demand gate, sv): no Swedish demand
 
-- [ ] **Live in sv**
-- **English page:** [invoice app for masons](https://invoicor.com/industries/masons) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [masons, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I28-sv** /industries/tree-service~~ skipped in sv: parked 2026-11-30 (demand gate, sv): no Swedish results; RUT
 
-### I25-sv · /industries/pool-service → Swedish
+- ~~**I29-sv** /industries/snow-removal~~ skipped in sv: parked 2026-11-30 (demand gate, sv): no demand; RUT and recurring
 
-- [ ] **Live in sv**
-- **English page:** [invoice app for pool service companies](https://invoicor.com/industries/pool-service) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [pool service companies, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I30-sv** /industries/locksmiths~~ skipped in sv: parked 2026-11-30 (demand gate, sv): thin; some home jobs are ROT
 
-### I26-sv · /industries/window-cleaners → Swedish
+- ~~**I31-sv** /industries/appliance-repair~~ skipped in sv: parked 2026-11-30 (demand gate, sv): no demand; RUT and work-order software
 
-- [ ] **Live in sv**
-- **English page:** [invoice app for window cleaners](https://invoicor.com/industries/window-cleaners) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [window cleaners, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I27-sv · /industries/pressure-washing → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [invoice app for pressure washing businesses](https://invoicor.com/industries/pressure-washing) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [pressure washing businesses, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I28-sv · /industries/tree-service → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [invoice app for tree service companies](https://invoicor.com/industries/tree-service) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [tree service companies, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I29-sv · /industries/snow-removal → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [invoice app for snow removal businesses](https://invoicor.com/industries/snow-removal) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [snow removal businesses, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I30-sv · /industries/locksmiths → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [invoice app for locksmiths](https://invoicor.com/industries/locksmiths) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [locksmiths, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I31-sv · /industries/appliance-repair → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [invoice app for appliance repair technicians](https://invoicor.com/industries/appliance-repair) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [appliance repair technicians, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I32-sv · /industries/junk-removal → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [invoice app for junk removal businesses](https://invoicor.com/industries/junk-removal) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [junk removal businesses, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I32-sv** /industries/junk-removal~~ skipped in sv: parked 2026-11-30 (demand gate, sv): query is about paying an estate's bills
 
 ## I33–I43 in Swedish
 
-[ ] Industry pages 33–43 (built) · 0/11 live in sv
+[ ] Industry pages 33–43 (built) · 0/0 live in sv
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
-### I33-sv · /industries/carpet-cleaners → Swedish
+- ~~**I33-sv** /industries/carpet-cleaners~~ skipped in sv: parked 2026-11-30 (demand gate, sv): no demand
 
-- [ ] **Live in sv**
-- **English page:** [invoice app for carpet cleaners](https://invoicor.com/industries/carpet-cleaners) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [carpet cleaners, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I34-sv** /industries/interior-designers~~ skipped in sv: parked 2026-11-30 (demand gate, sv): thin Swedish demand
 
-### I34-sv · /industries/interior-designers → Swedish
+- ~~**I35-sv** /industries/djs~~ skipped in sv: parked 2026-11-30 (demand gate, sv): weak; booking tools and egenanställning cover it
 
-- [ ] **Live in sv**
-- **English page:** [invoice app for interior designers](https://invoicor.com/industries/interior-designers) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [interior designers, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I36-sv** /industries/event-planners~~ skipped in sv: parked 2026-11-30 (demand gate, sv): no Swedish demand
 
-### I35-sv · /industries/djs → Swedish
+- ~~**I37-sv** /industries/florists~~ skipped in sv: parked 2026-11-30 (demand gate, sv): kassaregister and POS dominate
 
-- [ ] **Live in sv**
-- **English page:** [invoice app for djs](https://invoicor.com/industries/djs) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [djs, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I38-sv** /industries/massage-therapists~~ skipped in sv: parked 2026-11-30 (demand gate, sv): booking and kassaregister expected
 
-### I36-sv · /industries/event-planners → Swedish
+- ~~**I39-sv** /industries/translators~~ skipped in sv: parked 2026-11-30 (demand gate, sv): no Swedish dedicated demand; the frilansare page covers it
 
-- [ ] **Live in sv**
-- **English page:** [invoice app for event planners](https://invoicor.com/industries/event-planners) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [event planners, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I40-sv** /industries/copywriters~~ skipped in sv: parked 2026-11-30 (demand gate, sv): thin; the frilansare page covers it
 
-### I37-sv · /industries/florists → Swedish
+- ~~**I41-sv** /industries/social-media-managers~~ skipped in sv: parked 2026-11-30 (demand gate, sv): thin; recurring retainers
 
-- [ ] **Live in sv**
-- **English page:** [invoice app for florists](https://invoicor.com/industries/florists) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [florists, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I42-sv** /industries/music-teachers~~ skipped in sv: parked 2026-11-30 (demand gate, sv): no demand; recurring billing; kulturskola market
 
-### I38-sv · /industries/massage-therapists → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [invoice app for massage therapists](https://invoicor.com/industries/massage-therapists) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [massage therapists, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I39-sv · /industries/translators → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [invoice app for translators](https://invoicor.com/industries/translators) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [translators, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I40-sv · /industries/copywriters → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [invoice app for copywriters](https://invoicor.com/industries/copywriters) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [copywriters, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I41-sv · /industries/social-media-managers → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [invoice app for social media managers](https://invoicor.com/industries/social-media-managers) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [social media managers, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I42-sv · /industries/music-teachers → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [invoice app for music teachers](https://invoicor.com/industries/music-teachers) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [music teachers, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I43-sv · /industries/bookkeepers → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [invoice app for bookkeepers](https://invoicor.com/industries/bookkeepers) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [bookkeepers, in Swedish]"
-- **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I43-sv** /industries/bookkeepers~~ skipped in sv: parked 2026-11-30 (demand gate, sv): byrå software owns the term
 
 ## I44–I53 in Swedish
 
@@ -3031,13 +2821,13 @@
 
 ## I144–I152 in Swedish
 
-[ ] Who invoices: self-employed, freelancers, sellers · 0/3 live in sv
+[x] Who invoices: self-employed, freelancers, sellers · 2/2 live in sv
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
 ### I144-sv · /industries/self-employed → Swedish
 
-- [ ] **Live in sv**
+- [x] **Live in sv**: /sv/branscher/faktureringsprogram-enskild-firma
 - **English page:** [invoice app for self employed](https://invoicor.com/industries/self-employed) (live: use it as the source)
 - **Search words:** "faktureringsprogram för [self employed, in Swedish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The self-employed and UK/AU sole traders in any trade: a professional invoice from the phone, the no-VAT note below the threshold, numbering that survives a tax inspection, invoices in the client's currency. Honest: no bookkeeping or tax returns (link accounting compares).
@@ -3045,19 +2835,13 @@
 
 ### I145-sv · /industries/freelancers → Swedish
 
-- [ ] **Live in sv**
+- [x] **Live in sv**: /sv/branscher/faktureringsprogram-frilansare
 - **English page:** [invoice app for freelancers](https://invoicor.com/industries/freelancers) (live: use it as the source)
 - **Search words:** "faktureringsprogram för [freelancers, in Swedish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Freelancers across fields: foreign clients (currencies, languages, reverse charge), project, hourly and day-rate invoices, chasing payment by re-sending the PDF. Parent of the field pages (designers, developers, writers): link them.
 - **Don't:** The template's content (/templates/freelance-invoice, /templates/hourly-invoice, /templates/day-rate-invoice): link it, don't repeat it; features outside BRAND.md §10.
 
-### I147-sv · /industries/tradespeople → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [invoice app for tradespeople](https://invoicor.com/industries/tradespeople) (live: use it as the source)
-- **Search words:** "faktureringsprogram för [tradespeople, in Swedish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): UK, Irish, Australian and NZ tradespeople (the word they search): labour and materials, CIS or GST notes (hedge, link the country pages), invoicing on site before leaving. Link the trade pages (plumbers, electricians, carpenters).
-- **Don't:** The template's content (/templates/labor-and-materials-invoice): link it, don't repeat it; features outside BRAND.md §10.
+- ~~**I147-sv** /industries/tradespeople~~ skipped in sv: parked 2026-11-30 (demand gate, sv): strong demand, but every result sells ROT/RUT, omvänd byggmoms and offerter: without ROT the page would mislead the core buyer; revisit if Invoicor gets a ROT/RUT line
 
 ## I153–I162 in Swedish
 
@@ -4548,7 +4332,7 @@
 
 ## P1–P9 in Swedish
 
-[ ] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 4/8 live in sv
+[ ] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 5/8 live in sv
 
 - **For every home page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every hub page:** The same facts (BRAND.md §10), written naturally in that language.
@@ -4573,7 +4357,7 @@
 
 ### P3-sv · /industries → Swedish
 
-- [ ] **Live in sv**
+- [x] **Live in sv**: /sv/branscher
 - **English page:** [invoicing software by industry](https://invoicor.com/industries) (live: use it as the source)
 - **Search words:** the Swedish term for "invoicing software by industry"
 - **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.

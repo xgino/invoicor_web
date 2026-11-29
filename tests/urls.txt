@@ -563,6 +563,10 @@
 /nl/branches/factuurprogramma-grafisch-ontwerper
 /nl/branches/factuurprogramma-aannemer
 /nl/branches/factuur-app-vakman
+/sv/branscher
+/sv/branscher/faktureringsprogram-konsult
+/sv/branscher/faktureringsprogram-enskild-firma
+/sv/branscher/faktureringsprogram-frilansare
 /fr/aide
 /fr/modeles
 /fr/modeles/facture-acompte

@@ -11,381 +11,334 @@ order,version_id,page_id,english_url,lang,state,suggested,local_url,local_keywor
 10,D16-nb,D16,/templates/freelance-invoice,nb,planned,write,/nb/maler/faktura-frilanser,fakturere uten firma,8/10
 11,GU8-es,GU8,/guides/how-to-invoice-as-a-freelancer,es,planned,write,/es/guias/como-facturar-como-autonomo,cómo facturar como autónomo,8/10
 12,GU8-nb,GU8,/guides/how-to-invoice-as-a-freelancer,nb,planned,write,/nb/guider/fakturere-som-frilanser,fakturere som frilanser,8/10
-13,I1-sv,I1,/industries/plumbers-hvac,sv,missing,write,,,7/10
-14,I1-da,I1,/industries/plumbers-hvac,da,missing,write,,,7/10
-15,I1-nb,I1,/industries/plumbers-hvac,nb,missing,write,,,7/10
-16,I2-es,I2,/industries/freelance-designers,es,planned,write,/es/sectores/programa-facturacion-disenadores-graficos,programa facturación diseñador gráfico,6/10
-17,I2-sv,I2,/industries/freelance-designers,sv,missing,write,,,6/10
-18,I2-da,I2,/industries/freelance-designers,da,missing,write,,,6/10
-19,I2-nb,I2,/industries/freelance-designers,nb,missing,write,,,6/10
-20,I3-sv,I3,/industries/landscaping-lawn-care,sv,missing,write,,,7/10
-21,I3-da,I3,/industries/landscaping-lawn-care,da,missing,write,,,7/10
-22,I3-nb,I3,/industries/landscaping-lawn-care,nb,missing,write,,,7/10
-23,I4-sv,I4,/industries/electricians,sv,missing,write,,,7/10
-24,I4-da,I4,/industries/electricians,da,missing,write,,,7/10
-25,I4-nb,I4,/industries/electricians,nb,missing,write,,,7/10
-26,I5-sv,I5,/industries/general-contractors,sv,missing,write,,,7/10
-27,I5-da,I5,/industries/general-contractors,da,missing,write,,,7/10
-28,I5-nb,I5,/industries/general-contractors,nb,missing,write,,,7/10
-29,I6-sv,I6,/industries/photographers-videographers,sv,missing,write,,,7/10
-30,I6-da,I6,/industries/photographers-videographers,da,missing,write,,,7/10
-31,I6-nb,I6,/industries/photographers-videographers,nb,missing,write,,,7/10
-32,I7-es,I7,/industries/consultants-coaches,es,planned,write,/es/sectores/programa-facturacion-consultores,programa facturación consultores,6/10
-33,I7-sv,I7,/industries/consultants-coaches,sv,missing,write,,,6/10
-34,I7-da,I7,/industries/consultants-coaches,da,missing,write,,,6/10
-35,I7-nb,I7,/industries/consultants-coaches,nb,missing,write,,,6/10
-36,I8-sv,I8,/industries/cleaning-services,sv,missing,write,,,7/10
-37,I8-da,I8,/industries/cleaning-services,da,missing,write,,,7/10
-38,I8-nb,I8,/industries/cleaning-services,nb,missing,write,,,7/10
-39,I9-es,I9,/industries/personal-trainers,es,planned,write,/es/sectores/programa-facturacion-entrenadores-personales,programa facturación entrenador personal,6/10
-40,I9-sv,I9,/industries/personal-trainers,sv,missing,write,,,6/10
-41,I9-da,I9,/industries/personal-trainers,da,missing,write,,,6/10
-42,I9-nb,I9,/industries/personal-trainers,nb,missing,write,,,6/10
-43,I10-sv,I10,/industries/auto-detailing-mechanics,sv,missing,write,,,7/10
-44,I10-da,I10,/industries/auto-detailing-mechanics,da,missing,write,,,7/10
-45,I10-nb,I10,/industries/auto-detailing-mechanics,nb,missing,write,,,7/10
-46,I11-sv,I11,/industries/roofers,sv,missing,write,,,7/10
-47,I11-da,I11,/industries/roofers,da,missing,write,,,7/10
-48,I11-nb,I11,/industries/roofers,nb,missing,write,,,7/10
-49,I12-sv,I12,/industries/painters,sv,missing,write,,,7/10
-50,I12-da,I12,/industries/painters,da,missing,write,,,7/10
-51,I12-nb,I12,/industries/painters,nb,missing,write,,,7/10
-52,I13-sv,I13,/industries/web-developers,sv,missing,write,,,7/10
-53,I13-da,I13,/industries/web-developers,da,missing,write,,,7/10
-54,I13-nb,I13,/industries/web-developers,nb,missing,write,,,7/10
-55,I14-sv,I14,/industries/tutors,sv,missing,write,,,7/10
-56,I14-da,I14,/industries/tutors,da,missing,write,,,7/10
-57,I14-nb,I14,/industries/tutors,nb,missing,write,,,7/10
-58,I15-sv,I15,/industries/caterers,sv,missing,write,,,7/10
-59,I15-da,I15,/industries/caterers,da,missing,write,,,7/10
-60,I15-nb,I15,/industries/caterers,nb,missing,write,,,7/10
-61,I16-sv,I16,/industries/movers,sv,missing,write,,,7/10
-62,I16-da,I16,/industries/movers,da,missing,write,,,7/10
-63,I16-nb,I16,/industries/movers,nb,missing,write,,,7/10
-64,I17-sv,I17,/industries/pest-control,sv,missing,write,,,7/10
-65,I17-da,I17,/industries/pest-control,da,missing,write,,,7/10
-66,I17-nb,I17,/industries/pest-control,nb,missing,write,,,7/10
-67,I18-sv,I18,/industries/virtual-assistants,sv,missing,write,,,7/10
-68,I18-da,I18,/industries/virtual-assistants,da,missing,write,,,7/10
-69,I18-nb,I18,/industries/virtual-assistants,nb,missing,write,,,7/10
-70,I19-sv,I19,/industries/pet-care,sv,missing,write,,,7/10
-71,I19-da,I19,/industries/pet-care,da,missing,write,,,7/10
-72,I19-nb,I19,/industries/pet-care,nb,missing,write,,,7/10
-73,I20-sv,I20,/industries/hair-makeup-artists,sv,missing,write,,,7/10
-74,I20-da,I20,/industries/hair-makeup-artists,da,missing,write,,,7/10
-75,I20-nb,I20,/industries/hair-makeup-artists,nb,missing,write,,,7/10
-76,I21-sv,I21,/industries/carpenters,sv,missing,write,,,7/10
-77,I21-da,I21,/industries/carpenters,da,missing,write,,,7/10
-78,I21-nb,I21,/industries/carpenters,nb,missing,write,,,7/10
-79,I22-sv,I22,/industries/flooring-installers,sv,missing,write,,,7/10
-80,I22-da,I22,/industries/flooring-installers,da,missing,write,,,7/10
-81,I22-nb,I22,/industries/flooring-installers,nb,missing,write,,,7/10
-82,I23-sv,I23,/industries/tile-installers,sv,missing,write,,,7/10
-83,I23-da,I23,/industries/tile-installers,da,missing,write,,,7/10
-84,I23-nb,I23,/industries/tile-installers,nb,missing,write,,,7/10
-85,I24-sv,I24,/industries/masons,sv,missing,write,,,7/10
-86,I24-da,I24,/industries/masons,da,missing,write,,,7/10
-87,I24-nb,I24,/industries/masons,nb,missing,write,,,7/10
-88,I25-sv,I25,/industries/pool-service,sv,missing,write,,,7/10
-89,I25-da,I25,/industries/pool-service,da,missing,write,,,7/10
-90,I25-nb,I25,/industries/pool-service,nb,missing,write,,,7/10
-91,I26-sv,I26,/industries/window-cleaners,sv,missing,write,,,7/10
-92,I26-da,I26,/industries/window-cleaners,da,missing,write,,,7/10
-93,I26-nb,I26,/industries/window-cleaners,nb,missing,write,,,7/10
-94,I27-sv,I27,/industries/pressure-washing,sv,missing,write,,,7/10
-95,I27-da,I27,/industries/pressure-washing,da,missing,write,,,7/10
-96,I27-nb,I27,/industries/pressure-washing,nb,missing,write,,,7/10
-97,I28-sv,I28,/industries/tree-service,sv,missing,write,,,7/10
-98,I28-da,I28,/industries/tree-service,da,missing,write,,,7/10
-99,I28-nb,I28,/industries/tree-service,nb,missing,write,,,7/10
-100,I29-sv,I29,/industries/snow-removal,sv,missing,write,,,7/10
-101,I29-da,I29,/industries/snow-removal,da,missing,write,,,7/10
-102,I29-nb,I29,/industries/snow-removal,nb,missing,write,,,7/10
-103,I30-sv,I30,/industries/locksmiths,sv,missing,write,,,7/10
-104,I30-da,I30,/industries/locksmiths,da,missing,write,,,7/10
-105,I30-nb,I30,/industries/locksmiths,nb,missing,write,,,7/10
-106,I31-sv,I31,/industries/appliance-repair,sv,missing,write,,,7/10
-107,I31-da,I31,/industries/appliance-repair,da,missing,write,,,7/10
-108,I31-nb,I31,/industries/appliance-repair,nb,missing,write,,,7/10
-109,I32-sv,I32,/industries/junk-removal,sv,missing,write,,,7/10
-110,I32-da,I32,/industries/junk-removal,da,missing,write,,,7/10
-111,I32-nb,I32,/industries/junk-removal,nb,missing,write,,,7/10
-112,I33-sv,I33,/industries/carpet-cleaners,sv,missing,write,,,7/10
-113,I33-da,I33,/industries/carpet-cleaners,da,missing,write,,,7/10
-114,I33-nb,I33,/industries/carpet-cleaners,nb,missing,write,,,7/10
-115,I34-sv,I34,/industries/interior-designers,sv,missing,write,,,7/10
-116,I34-da,I34,/industries/interior-designers,da,missing,write,,,7/10
-117,I34-nb,I34,/industries/interior-designers,nb,missing,write,,,7/10
-118,I35-es,I35,/industries/djs,es,planned,write,/es/sectores/programa-facturacion-djs,programa facturación DJ,6/10
-119,I35-sv,I35,/industries/djs,sv,missing,write,,,6/10
-120,I35-da,I35,/industries/djs,da,missing,write,,,6/10
-121,I35-nb,I35,/industries/djs,nb,missing,write,,,6/10
-122,I36-sv,I36,/industries/event-planners,sv,missing,write,,,7/10
-123,I36-da,I36,/industries/event-planners,da,missing,write,,,7/10
-124,I36-nb,I36,/industries/event-planners,nb,missing,write,,,7/10
-125,I37-sv,I37,/industries/florists,sv,missing,write,,,7/10
-126,I37-da,I37,/industries/florists,da,missing,write,,,7/10
-127,I37-nb,I37,/industries/florists,nb,missing,write,,,7/10
-128,I38-sv,I38,/industries/massage-therapists,sv,missing,write,,,7/10
-129,I38-da,I38,/industries/massage-therapists,da,missing,write,,,7/10
-130,I38-nb,I38,/industries/massage-therapists,nb,missing,write,,,7/10
-131,I39-es,I39,/industries/translators,es,planned,write,/es/sectores/programa-facturacion-traductores,programa facturación traductor,6/10
-132,I39-sv,I39,/industries/translators,sv,missing,write,,,6/10
-133,I39-da,I39,/industries/translators,da,missing,write,,,6/10
-134,I39-nb,I39,/industries/translators,nb,missing,write,,,6/10
-135,I40-es,I40,/industries/copywriters,es,planned,write,/es/sectores/programa-facturacion-redactores,programa facturación redactor freelance,6/10
-136,I40-sv,I40,/industries/copywriters,sv,missing,write,,,6/10
-137,I40-da,I40,/industries/copywriters,da,missing,write,,,6/10
-138,I40-nb,I40,/industries/copywriters,nb,missing,write,,,6/10
-139,I41-sv,I41,/industries/social-media-managers,sv,missing,write,,,7/10
-140,I41-da,I41,/industries/social-media-managers,da,missing,write,,,7/10
-141,I41-nb,I41,/industries/social-media-managers,nb,missing,write,,,7/10
-142,I42-sv,I42,/industries/music-teachers,sv,missing,write,,,7/10
-143,I42-da,I42,/industries/music-teachers,da,missing,write,,,7/10
-144,I42-nb,I42,/industries/music-teachers,nb,missing,write,,,7/10
-145,I43-sv,I43,/industries/bookkeepers,sv,missing,write,,,7/10
-146,I43-da,I43,/industries/bookkeepers,da,missing,write,,,7/10
-147,I43-nb,I43,/industries/bookkeepers,nb,missing,write,,,7/10
-148,I144-sv,I144,/industries/self-employed,sv,missing,write,,,7/10
-149,I144-da,I144,/industries/self-employed,da,missing,write,,,7/10
-150,I144-nb,I144,/industries/self-employed,nb,missing,write,,,7/10
-151,I145-sv,I145,/industries/freelancers,sv,missing,write,,,7/10
-152,I145-da,I145,/industries/freelancers,da,missing,write,,,7/10
-153,I145-nb,I145,/industries/freelancers,nb,missing,write,,,7/10
-154,I147-sv,I147,/industries/tradespeople,sv,missing,write,,,7/10
-155,I147-da,I147,/industries/tradespeople,da,missing,write,,,7/10
-156,I147-nb,I147,/industries/tradespeople,nb,missing,write,,,7/10
-157,T1-fr,T1,/templates/photography,fr,planned,write,/fr/modeles/facture-photographe,facture photographe,8/10
-158,T1-da,T1,/templates/photography,da,planned,write,/da/skabeloner/faktura-fotograf,faktura fotograf,8/10
-159,T3-es,T3,/templates/hvac,es,planned,write,/es/plantillas/factura-instalador-climatizacion,factura instalador aire acondicionado,7/10
-160,T3-fr,T3,/templates/hvac,fr,planned,write,/fr/modeles/facture-chauffagiste,facture chauffagiste,7/10
-161,T3-nl,T3,/templates/hvac,nl,planned,write,/nl/templates/factuur-installateur,factuur installateur,7/10
-162,T4-es,T4,/templates/freelance-design,es,planned,write,/es/plantillas/factura-disenador-grafico,factura diseñador gráfico,7/10
-163,T4-da,T4,/templates/freelance-design,da,planned,write,/da/skabeloner/faktura-grafisk-designer,faktura grafisk designer,7/10
-164,T4-nb,T4,/templates/freelance-design,nb,planned,write,/nb/maler/faktura-grafisk-designer,faktura grafisk designer,7/10
-165,T5-de,T5,/templates/handyman,de,planned,write,/de/vorlagen/rechnung-hausmeisterservice,rechnung hausmeisterservice,7/10
-166,T5-fr,T5,/templates/handyman,fr,planned,write,/fr/modeles/facture-multiservices,facture petit bricolage,7/10
-167,T5-nb,T5,/templates/handyman,nb,planned,write,/nb/maler/faktura-altmuligmann,faktura altmuligmann,7/10
-168,T6-nb,T6,/templates/videography,nb,planned,write,/nb/maler/faktura-videograf,faktura videograf,9/10
-169,T7-fr,T7,/templates/landscaping,fr,planned,write,/fr/modeles/facture-paysagiste,facture paysagiste,8/10
-170,T7-nb,T7,/templates/landscaping,nb,planned,write,/nb/maler/faktura-anleggsgartner,faktura anleggsgartner,8/10
-171,T8-es,T8,/templates/consulting,es,planned,write,/es/plantillas/factura-consultor,factura consultor,7/10
-172,T8-nl,T8,/templates/consulting,nl,planned,write,/nl/templates/factuur-consultant,factuur consultant,7/10
-173,T8-nb,T8,/templates/consulting,nb,planned,write,/nb/maler/faktura-konsulent,faktura konsulent,7/10
-174,T10-fr,T10,/templates/auto-detailing,fr,planned,write,/fr/modeles/facture-garage,facture garage,8/10
-175,T10-nl,T10,/templates/auto-detailing,nl,planned,write,/nl/templates/factuur-garage,factuur garage,8/10
-176,T11-nl,T11,/templates/electrician,nl,planned,write,/nl/templates/factuur-elektricien,factuur elektricien,9/10
-177,T12-es,T12,/templates/construction,es,planned,write,/es/plantillas/factura-construccion,factura construcción,7/10
-178,T12-da,T12,/templates/construction,da,planned,write,/da/skabeloner/faktura-entreprenoer,faktura entreprenør,7/10
-179,T12-nb,T12,/templates/construction,nb,planned,write,/nb/maler/faktura-byggmester,faktura byggmester,7/10
-180,T13-fr,T13,/templates/roofing,fr,planned,write,/fr/modeles/facture-couvreur,facture couvreur,8/10
-181,T13-nb,T13,/templates/roofing,nb,planned,write,/nb/maler/faktura-taktekker,faktura taktekker,8/10
-182,T15-es,T15,/templates/web-development,es,planned,write,/es/plantillas/factura-desarrollador-web,factura desarrollador web,5/10
-183,T15-fr,T15,/templates/web-development,fr,planned,write,/fr/modeles/facture-developpeur-web,facture développeur web,5/10
-184,T15-nl,T15,/templates/web-development,nl,planned,write,/nl/templates/factuur-webdesigner,factuur webdesigner,5/10
-185,T15-da,T15,/templates/web-development,da,planned,write,/da/skabeloner/faktura-webudvikler,faktura webudvikler,5/10
-186,T15-nb,T15,/templates/web-development,nb,planned,write,/nb/maler/faktura-webutvikler,faktura webutvikler,5/10
-187,T16-es,T16,/templates/personal-training,es,planned,write,/es/plantillas/factura-entrenador-personal,factura entrenador personal,8/10
-188,T16-fr,T16,/templates/personal-training,fr,planned,write,/fr/modeles/facture-coach-sportif,facture coach sportif,8/10
-189,T17-da,T17,/templates/tutoring,da,planned,write,/da/skabeloner/faktura-privatundervisning,faktura privatundervisning,9/10
-190,T18-de,T18,/templates/catering,de,planned,write,/de/vorlagen/rechnung-catering,rechnung catering,5/10
-191,T18-es,T18,/templates/catering,es,planned,write,/es/plantillas/factura-catering,factura catering,5/10
-192,T18-fr,T18,/templates/catering,fr,planned,write,/fr/modeles/facture-traiteur,facture traiteur,5/10
-193,T18-nl,T18,/templates/catering,nl,planned,write,/nl/templates/factuur-catering,factuur catering,5/10
-194,T18-nb,T18,/templates/catering,nb,planned,write,/nb/maler/faktura-catering,faktura catering,5/10
-195,T19-es,T19,/templates/moving,es,planned,write,/es/plantillas/factura-mudanza,factura mudanza,8/10
-196,T19-nb,T19,/templates/moving,nb,planned,write,/nb/maler/faktura-flyttebyra,faktura flyttebyrå,8/10
-197,T22-nb,T22,/templates/pet-sitting,nb,planned,write,/nb/maler/faktura-hundepass,faktura hundepass,9/10
-198,T23-es,T23,/templates/makeup-artist,es,planned,write,/es/plantillas/factura-maquilladora,factura maquilladora,8/10
-199,T23-nb,T23,/templates/makeup-artist,nb,planned,write,/nb/maler/faktura-sminkor,faktura sminkør,8/10
-200,T25-nb,T25,/templates/flooring,nb,planned,write,/nb/maler/faktura-gulvlegger,faktura gulvlegger,9/10
-201,T27-de,T27,/templates/drywall,de,planned,write,/de/vorlagen/rechnung-trockenbau,rechnung trockenbau,7/10
-202,T27-fr,T27,/templates/drywall,fr,planned,write,/fr/modeles/facture-plaquiste,facture plaquiste,7/10
-203,T27-nl,T27,/templates/drywall,nl,planned,write,/nl/templates/factuur-stukadoor,factuur stukadoor,7/10
-204,T28-de,T28,/templates/masonry,de,planned,write,/de/vorlagen/rechnung-maurer,rechnung maurer,6/10
-205,T28-es,T28,/templates/masonry,es,planned,write,/es/plantillas/factura-albanil,factura albañil,6/10
-206,T28-fr,T28,/templates/masonry,fr,missing,write,,,6/10
-207,T28-nb,T28,/templates/masonry,nb,planned,write,/nb/maler/faktura-murer,faktura murer,6/10
-208,T31-nl,T31,/templates/window-cleaning,nl,planned,write,/nl/templates/factuur-glazenwasser,factuur glazenwasser,9/10
-209,T33-nb,T33,/templates/tree-service,nb,planned,write,/nb/maler/faktura-trefelling,faktura trefelling,9/10
-210,T34-nb,T34,/templates/snow-removal,nb,planned,write,/nb/maler/faktura-snomaking,faktura snømåking,9/10
-211,T35-es,T35,/templates/locksmith,es,planned,write,/es/plantillas/factura-cerrajero,factura cerrajero,7/10
-212,T35-fr,T35,/templates/locksmith,fr,planned,write,/fr/modeles/facture-serrurier,facture serrurier,7/10
-213,T35-nb,T35,/templates/locksmith,nb,planned,write,/nb/maler/faktura-lasesmed,faktura låsesmed,7/10
-214,T36-es,T36,/templates/appliance-repair,es,planned,write,/es/plantillas/factura-reparacion-electrodomesticos,factura reparación electrodomésticos,8/10
-215,T36-da,T36,/templates/appliance-repair,da,planned,write,/da/skabeloner/faktura-hvidevarereparation,faktura hvidevarereparation,8/10
-216,T37-nb,T37,/templates/junk-removal,nb,planned,write,/nb/maler/faktura-dodsbo-rydding,faktura dødsbo rydding,9/10
-217,T39-es,T39,/templates/interior-design,es,planned,write,/es/plantillas/factura-interiorista,factura interiorista,7/10
-218,T39-fr,T39,/templates/interior-design,fr,planned,write,/fr/modeles/facture-architecte-interieur,facture architecte d'intérieur,7/10
-219,T39-nb,T39,/templates/interior-design,nb,planned,write,/nb/maler/faktura-interiordesigner,faktura interiørdesigner,7/10
-220,T42-de,T42,/templates/dj,de,planned,write,/de/vorlagen/rechnung-dj,rechnung dj,5/10
-221,T42-es,T42,/templates/dj,es,planned,write,/es/plantillas/factura-dj,factura dj,5/10
-222,T42-nl,T42,/templates/dj,nl,planned,write,/nl/templates/factuur-dj,factuur dj,5/10
-223,T42-da,T42,/templates/dj,da,planned,write,/da/skabeloner/faktura-dj,faktura dj,5/10
-224,T42-nb,T42,/templates/dj,nb,planned,write,/nb/maler/faktura-dj,faktura dj,5/10
-225,T43-nb,T43,/templates/event-planning,nb,planned,write,/nb/maler/faktura-eventplanlegger,faktura eventplanlegger,9/10
-226,T44-fr,T44,/templates/florist,fr,planned,write,/fr/modeles/facture-fleuriste,facture fleuriste,8/10
-227,T44-nl,T44,/templates/florist,nl,planned,write,/nl/templates/factuur-bloemist,factuur bloemist,8/10
-228,T45-es,T45,/templates/massage-therapy,es,planned,write,/es/plantillas/factura-masajista,factura masajista,5/10
-229,T45-fr,T45,/templates/massage-therapy,fr,planned,write,/fr/modeles/facture-praticien-bien-etre,facture praticien bien-être,5/10
-230,T45-nl,T45,/templates/massage-therapy,nl,planned,write,/nl/templates/factuur-masseur,factuur masseur,5/10
-231,T45-da,T45,/templates/massage-therapy,da,planned,write,/da/skabeloner/faktura-massoer,faktura massør,5/10
-232,T45-nb,T45,/templates/massage-therapy,nb,planned,write,/nb/maler/faktura-massor,faktura massør,5/10
-233,T46-es,T46,/templates/translation,es,planned,write,/es/plantillas/factura-traductor,factura traducción,7/10
-234,T46-fr,T46,/templates/translation,fr,planned,write,/fr/modeles/facture-traducteur,facture traducteur,7/10
-235,T46-nb,T46,/templates/translation,nb,planned,write,/nb/maler/faktura-oversetter,faktura oversetter,7/10
-236,T47-es,T47,/templates/copywriting,es,planned,write,/es/plantillas/factura-redactor,factura redactor,7/10
-237,T47-fr,T47,/templates/copywriting,fr,planned,write,/fr/modeles/facture-redacteur-web,facture rédacteur web,7/10
-238,T47-nb,T47,/templates/copywriting,nb,planned,write,/nb/maler/faktura-tekstforfatter,faktura tekstforfatter,7/10
-239,T48-es,T48,/templates/social-media-management,es,planned,write,/es/plantillas/factura-community-manager,factura community manager,8/10
-240,T48-fr,T48,/templates/social-media-management,fr,planned,write,/fr/modeles/facture-community-manager,facture community manager,8/10
-241,T49-es,T49,/templates/music-lessons,es,planned,write,/es/plantillas/factura-clases-de-musica,factura clases de música,8/10
-242,T49-da,T49,/templates/music-lessons,da,planned,write,/da/skabeloner/faktura-musiklaerer,faktura musiklærer,8/10
-243,T50-nb,T50,/templates/bookkeeping,nb,planned,write,/nb/maler/faktura-regnskapsforer,faktura regnskapsfører,9/10
-244,T141-de,T141,/templates/auto-repair,de,missing,write,,,3/10
-245,T141-es,T141,/templates/auto-repair,es,missing,write,,,3/10
-246,T141-fr,T141,/templates/auto-repair,fr,missing,write,,,3/10
-247,T141-nl,T141,/templates/auto-repair,nl,missing,write,,,3/10
-248,T141-sv,T141,/templates/auto-repair,sv,missing,write,,,3/10
-249,T141-da,T141,/templates/auto-repair,da,missing,write,,,3/10
-250,T141-nb,T141,/templates/auto-repair,nb,missing,write,,,3/10
-251,T142-de,T142,/templates/auto-body,de,missing,write,,,3/10
-252,T142-es,T142,/templates/auto-body,es,missing,write,,,3/10
-253,T142-fr,T142,/templates/auto-body,fr,missing,write,,,3/10
-254,T142-nl,T142,/templates/auto-body,nl,missing,write,,,3/10
-255,T142-sv,T142,/templates/auto-body,sv,missing,write,,,3/10
-256,T142-da,T142,/templates/auto-body,da,missing,write,,,3/10
-257,T142-nb,T142,/templates/auto-body,nb,missing,write,,,3/10
-258,T143-de,T143,/templates/dog-grooming,de,missing,write,,,3/10
-259,T143-es,T143,/templates/dog-grooming,es,missing,write,,,3/10
-260,T143-fr,T143,/templates/dog-grooming,fr,missing,write,,,3/10
-261,T143-nl,T143,/templates/dog-grooming,nl,missing,write,,,3/10
-262,T143-sv,T143,/templates/dog-grooming,sv,missing,write,,,3/10
-263,T143-da,T143,/templates/dog-grooming,da,missing,write,,,3/10
-264,T143-nb,T143,/templates/dog-grooming,nb,missing,write,,,3/10
-265,T144-de,T144,/templates/hair-salon,de,missing,write,,,3/10
-266,T144-es,T144,/templates/hair-salon,es,missing,write,,,3/10
-267,T144-fr,T144,/templates/hair-salon,fr,missing,write,,,3/10
-268,T144-nl,T144,/templates/hair-salon,nl,missing,write,,,3/10
-269,T144-sv,T144,/templates/hair-salon,sv,missing,write,,,3/10
-270,T144-da,T144,/templates/hair-salon,da,missing,write,,,3/10
-271,T144-nb,T144,/templates/hair-salon,nb,missing,write,,,3/10
-272,T145-de,T145,/templates/architect,de,missing,write,,,3/10
-273,T145-es,T145,/templates/architect,es,missing,write,,,3/10
-274,T145-fr,T145,/templates/architect,fr,missing,write,,,3/10
-275,T145-nl,T145,/templates/architect,nl,missing,write,,,3/10
-276,T145-sv,T145,/templates/architect,sv,missing,write,,,3/10
-277,T145-da,T145,/templates/architect,da,missing,write,,,3/10
-278,T145-nb,T145,/templates/architect,nb,missing,write,,,3/10
-279,T146-de,T146,/templates/real-estate,de,missing,write,,,3/10
-280,T146-es,T146,/templates/real-estate,es,missing,write,,,3/10
-281,T146-fr,T146,/templates/real-estate,fr,missing,write,,,3/10
-282,T146-nl,T146,/templates/real-estate,nl,missing,write,,,3/10
-283,T146-sv,T146,/templates/real-estate,sv,missing,write,,,3/10
-284,T146-da,T146,/templates/real-estate,da,missing,write,,,3/10
-285,T146-nb,T146,/templates/real-estate,nb,missing,write,,,3/10
-286,T147-de,T147,/templates/equipment-rental,de,missing,write,,,3/10
-287,T147-es,T147,/templates/equipment-rental,es,missing,write,,,3/10
-288,T147-fr,T147,/templates/equipment-rental,fr,missing,write,,,3/10
-289,T147-nl,T147,/templates/equipment-rental,nl,missing,write,,,3/10
-290,T147-sv,T147,/templates/equipment-rental,sv,missing,write,,,3/10
-291,T147-da,T147,/templates/equipment-rental,da,missing,write,,,3/10
-292,T147-nb,T147,/templates/equipment-rental,nb,missing,write,,,3/10
-293,T148-de,T148,/templates/private-investigator,de,missing,write,,,3/10
-294,T148-es,T148,/templates/private-investigator,es,missing,write,,,3/10
-295,T148-fr,T148,/templates/private-investigator,fr,missing,write,,,3/10
-296,T148-nl,T148,/templates/private-investigator,nl,missing,write,,,3/10
-297,T148-sv,T148,/templates/private-investigator,sv,missing,write,,,3/10
-298,T148-da,T148,/templates/private-investigator,da,missing,write,,,3/10
-299,T148-nb,T148,/templates/private-investigator,nb,missing,write,,,3/10
-300,T149-de,T149,/templates/phone-repair,de,missing,write,,,3/10
-301,T149-es,T149,/templates/phone-repair,es,missing,write,,,3/10
-302,T149-fr,T149,/templates/phone-repair,fr,missing,write,,,3/10
-303,T149-nl,T149,/templates/phone-repair,nl,missing,write,,,3/10
-304,T149-sv,T149,/templates/phone-repair,sv,missing,write,,,3/10
-305,T149-da,T149,/templates/phone-repair,da,missing,write,,,3/10
-306,T149-nb,T149,/templates/phone-repair,nb,missing,write,,,3/10
-307,T151-de,T151,/templates/upholstery,de,missing,write,,,3/10
-308,T151-es,T151,/templates/upholstery,es,missing,write,,,3/10
-309,T151-fr,T151,/templates/upholstery,fr,missing,write,,,3/10
-310,T151-nl,T151,/templates/upholstery,nl,missing,write,,,3/10
-311,T151-sv,T151,/templates/upholstery,sv,missing,write,,,3/10
-312,T151-da,T151,/templates/upholstery,da,missing,write,,,3/10
-313,T151-nb,T151,/templates/upholstery,nb,missing,write,,,3/10
-314,T152-de,T152,/templates/life-coaching,de,missing,write,,,3/10
-315,T152-es,T152,/templates/life-coaching,es,missing,write,,,3/10
-316,T152-fr,T152,/templates/life-coaching,fr,missing,write,,,3/10
-317,T152-nl,T152,/templates/life-coaching,nl,missing,write,,,3/10
-318,T152-sv,T152,/templates/life-coaching,sv,missing,write,,,3/10
-319,T152-da,T152,/templates/life-coaching,da,missing,write,,,3/10
-320,T152-nb,T152,/templates/life-coaching,nb,missing,write,,,3/10
-321,T153-de,T153,/templates/bartending,de,missing,write,,,3/10
-322,T153-es,T153,/templates/bartending,es,missing,write,,,3/10
-323,T153-fr,T153,/templates/bartending,fr,missing,write,,,3/10
-324,T153-nl,T153,/templates/bartending,nl,missing,write,,,3/10
-325,T153-sv,T153,/templates/bartending,sv,missing,write,,,3/10
-326,T153-da,T153,/templates/bartending,da,missing,write,,,3/10
-327,T153-nb,T153,/templates/bartending,nb,missing,write,,,3/10
-328,T154-de,T154,/templates/plastering,de,missing,write,,,3/10
-329,T154-es,T154,/templates/plastering,es,missing,write,,,3/10
-330,T154-fr,T154,/templates/plastering,fr,missing,write,,,3/10
-331,T154-nl,T154,/templates/plastering,nl,missing,write,,,3/10
-332,T154-sv,T154,/templates/plastering,sv,missing,write,,,3/10
-333,T154-da,T154,/templates/plastering,da,missing,write,,,3/10
-334,T154-nb,T154,/templates/plastering,nb,missing,write,,,3/10
-335,T155-de,T155,/templates/concrete,de,missing,write,,,3/10
-336,T155-es,T155,/templates/concrete,es,missing,write,,,3/10
-337,T155-fr,T155,/templates/concrete,fr,missing,write,,,3/10
-338,T155-nl,T155,/templates/concrete,nl,missing,write,,,3/10
-339,T155-sv,T155,/templates/concrete,sv,missing,write,,,3/10
-340,T155-da,T155,/templates/concrete,da,missing,write,,,3/10
-341,T155-nb,T155,/templates/concrete,nb,missing,write,,,3/10
-342,T156-de,T156,/templates/event-venue,de,missing,write,,,3/10
-343,T156-es,T156,/templates/event-venue,es,missing,write,,,3/10
-344,T156-fr,T156,/templates/event-venue,fr,missing,write,,,3/10
-345,T156-nl,T156,/templates/event-venue,nl,missing,write,,,3/10
-346,T156-sv,T156,/templates/event-venue,sv,missing,write,,,3/10
-347,T156-da,T156,/templates/event-venue,da,missing,write,,,3/10
-348,T156-nb,T156,/templates/event-venue,nb,missing,write,,,3/10
-349,P2-it,P2,/templates,it,missing,write,,,7/10
-350,P2-pt,P2,/templates,pt,missing,write,,,7/10
-351,P2-pl,P2,/templates,pl,missing,write,,,7/10
-352,P3-sv,P3,/industries,sv,missing,write,,,4/10
-353,P3-da,P3,/industries,da,missing,write,,,4/10
-354,P3-nb,P3,/industries,nb,missing,write,,,4/10
-355,P3-it,P3,/industries,it,missing,write,,,4/10
-356,P3-pt,P3,/industries,pt,missing,write,,,4/10
-357,P3-pl,P3,/industries,pl,missing,write,,,4/10
-358,P6-de,P6,/affiliate,de,missing,write,,,0/10
-359,P6-es,P6,/affiliate,es,missing,write,,,0/10
-360,P6-fr,P6,/affiliate,fr,missing,write,,,0/10
-361,P6-nl,P6,/affiliate,nl,missing,write,,,0/10
-362,P6-sv,P6,/affiliate,sv,missing,write,,,0/10
-363,P6-da,P6,/affiliate,da,missing,write,,,0/10
-364,P6-nb,P6,/affiliate,nb,missing,write,,,0/10
-365,P6-it,P6,/affiliate,it,missing,write,,,0/10
-366,P6-pt,P6,/affiliate,pt,missing,write,,,0/10
-367,P6-pl,P6,/affiliate,pl,missing,write,,,0/10
-368,P7-de,P7,/terms,de,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-369,P7-es,P7,/terms,es,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-370,P7-fr,P7,/terms,fr,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-371,P7-nl,P7,/terms,nl,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-372,P7-sv,P7,/terms,sv,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-373,P7-da,P7,/terms,da,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-374,P7-nb,P7,/terms,nb,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-375,P7-it,P7,/terms,it,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-376,P7-pt,P7,/terms,pt,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-377,P7-pl,P7,/terms,pl,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-378,P8-de,P8,/privacy,de,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-379,P8-es,P8,/privacy,es,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-380,P8-fr,P8,/privacy,fr,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-381,P8-nl,P8,/privacy,nl,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-382,P8-sv,P8,/privacy,sv,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-383,P8-da,P8,/privacy,da,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-384,P8-nb,P8,/privacy,nb,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-385,P8-it,P8,/privacy,it,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-386,P8-pt,P8,/privacy,pt,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-387,P8-pl,P8,/privacy,pl,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-388,P20-it,P20,/guides,it,missing,write,,,7/10
-389,P20-pt,P20,/guides,pt,missing,write,,,7/10
-390,P20-pl,P20,/guides,pl,missing,write,,,7/10
+13,I1-da,I1,/industries/plumbers-hvac,da,missing,write,,,8/10
+14,I1-nb,I1,/industries/plumbers-hvac,nb,missing,write,,,8/10
+15,I2-es,I2,/industries/freelance-designers,es,planned,write,/es/sectores/programa-facturacion-disenadores-graficos,programa facturación diseñador gráfico,7/10
+16,I2-da,I2,/industries/freelance-designers,da,missing,write,,,7/10
+17,I2-nb,I2,/industries/freelance-designers,nb,missing,write,,,7/10
+18,I3-da,I3,/industries/landscaping-lawn-care,da,missing,write,,,8/10
+19,I3-nb,I3,/industries/landscaping-lawn-care,nb,missing,write,,,8/10
+20,I4-da,I4,/industries/electricians,da,missing,write,,,8/10
+21,I4-nb,I4,/industries/electricians,nb,missing,write,,,8/10
+22,I5-da,I5,/industries/general-contractors,da,missing,write,,,8/10
+23,I5-nb,I5,/industries/general-contractors,nb,missing,write,,,8/10
+24,I6-da,I6,/industries/photographers-videographers,da,missing,write,,,8/10
+25,I6-nb,I6,/industries/photographers-videographers,nb,missing,write,,,8/10
+26,I7-es,I7,/industries/consultants-coaches,es,planned,write,/es/sectores/programa-facturacion-consultores,programa facturación consultores,7/10
+27,I7-da,I7,/industries/consultants-coaches,da,missing,write,,,7/10
+28,I7-nb,I7,/industries/consultants-coaches,nb,missing,write,,,7/10
+29,I8-da,I8,/industries/cleaning-services,da,missing,write,,,8/10
+30,I8-nb,I8,/industries/cleaning-services,nb,missing,write,,,8/10
+31,I9-es,I9,/industries/personal-trainers,es,planned,write,/es/sectores/programa-facturacion-entrenadores-personales,programa facturación entrenador personal,7/10
+32,I9-da,I9,/industries/personal-trainers,da,missing,write,,,7/10
+33,I9-nb,I9,/industries/personal-trainers,nb,missing,write,,,7/10
+34,I10-da,I10,/industries/auto-detailing-mechanics,da,missing,write,,,8/10
+35,I10-nb,I10,/industries/auto-detailing-mechanics,nb,missing,write,,,8/10
+36,I11-da,I11,/industries/roofers,da,missing,write,,,8/10
+37,I11-nb,I11,/industries/roofers,nb,missing,write,,,8/10
+38,I12-da,I12,/industries/painters,da,missing,write,,,8/10
+39,I12-nb,I12,/industries/painters,nb,missing,write,,,8/10
+40,I13-da,I13,/industries/web-developers,da,missing,write,,,8/10
+41,I13-nb,I13,/industries/web-developers,nb,missing,write,,,8/10
+42,I14-da,I14,/industries/tutors,da,missing,write,,,8/10
+43,I14-nb,I14,/industries/tutors,nb,missing,write,,,8/10
+44,I15-da,I15,/industries/caterers,da,missing,write,,,8/10
+45,I15-nb,I15,/industries/caterers,nb,missing,write,,,8/10
+46,I16-da,I16,/industries/movers,da,missing,write,,,8/10
+47,I16-nb,I16,/industries/movers,nb,missing,write,,,8/10
+48,I17-da,I17,/industries/pest-control,da,missing,write,,,8/10
+49,I17-nb,I17,/industries/pest-control,nb,missing,write,,,8/10
+50,I18-da,I18,/industries/virtual-assistants,da,missing,write,,,8/10
+51,I18-nb,I18,/industries/virtual-assistants,nb,missing,write,,,8/10
+52,I19-da,I19,/industries/pet-care,da,missing,write,,,8/10
+53,I19-nb,I19,/industries/pet-care,nb,missing,write,,,8/10
+54,I20-da,I20,/industries/hair-makeup-artists,da,missing,write,,,8/10
+55,I20-nb,I20,/industries/hair-makeup-artists,nb,missing,write,,,8/10
+56,I21-da,I21,/industries/carpenters,da,missing,write,,,8/10
+57,I21-nb,I21,/industries/carpenters,nb,missing,write,,,8/10
+58,I22-da,I22,/industries/flooring-installers,da,missing,write,,,8/10
+59,I22-nb,I22,/industries/flooring-installers,nb,missing,write,,,8/10
+60,I23-da,I23,/industries/tile-installers,da,missing,write,,,8/10
+61,I23-nb,I23,/industries/tile-installers,nb,missing,write,,,8/10
+62,I24-da,I24,/industries/masons,da,missing,write,,,8/10
+63,I24-nb,I24,/industries/masons,nb,missing,write,,,8/10
+64,I25-da,I25,/industries/pool-service,da,missing,write,,,8/10
+65,I25-nb,I25,/industries/pool-service,nb,missing,write,,,8/10
+66,I26-da,I26,/industries/window-cleaners,da,missing,write,,,8/10
+67,I26-nb,I26,/industries/window-cleaners,nb,missing,write,,,8/10
+68,I27-da,I27,/industries/pressure-washing,da,missing,write,,,8/10
+69,I27-nb,I27,/industries/pressure-washing,nb,missing,write,,,8/10
+70,I28-da,I28,/industries/tree-service,da,missing,write,,,8/10
+71,I28-nb,I28,/industries/tree-service,nb,missing,write,,,8/10
+72,I29-da,I29,/industries/snow-removal,da,missing,write,,,8/10
+73,I29-nb,I29,/industries/snow-removal,nb,missing,write,,,8/10
+74,I30-da,I30,/industries/locksmiths,da,missing,write,,,8/10
+75,I30-nb,I30,/industries/locksmiths,nb,missing,write,,,8/10
+76,I31-da,I31,/industries/appliance-repair,da,missing,write,,,8/10
+77,I31-nb,I31,/industries/appliance-repair,nb,missing,write,,,8/10
+78,I32-da,I32,/industries/junk-removal,da,missing,write,,,8/10
+79,I32-nb,I32,/industries/junk-removal,nb,missing,write,,,8/10
+80,I33-da,I33,/industries/carpet-cleaners,da,missing,write,,,8/10
+81,I33-nb,I33,/industries/carpet-cleaners,nb,missing,write,,,8/10
+82,I34-da,I34,/industries/interior-designers,da,missing,write,,,8/10
+83,I34-nb,I34,/industries/interior-designers,nb,missing,write,,,8/10
+84,I35-es,I35,/industries/djs,es,planned,write,/es/sectores/programa-facturacion-djs,programa facturación DJ,7/10
+85,I35-da,I35,/industries/djs,da,missing,write,,,7/10
+86,I35-nb,I35,/industries/djs,nb,missing,write,,,7/10
+87,I36-da,I36,/industries/event-planners,da,missing,write,,,8/10
+88,I36-nb,I36,/industries/event-planners,nb,missing,write,,,8/10
+89,I37-da,I37,/industries/florists,da,missing,write,,,8/10
+90,I37-nb,I37,/industries/florists,nb,missing,write,,,8/10
+91,I38-da,I38,/industries/massage-therapists,da,missing,write,,,8/10
+92,I38-nb,I38,/industries/massage-therapists,nb,missing,write,,,8/10
+93,I39-es,I39,/industries/translators,es,planned,write,/es/sectores/programa-facturacion-traductores,programa facturación traductor,7/10
+94,I39-da,I39,/industries/translators,da,missing,write,,,7/10
+95,I39-nb,I39,/industries/translators,nb,missing,write,,,7/10
+96,I40-es,I40,/industries/copywriters,es,planned,write,/es/sectores/programa-facturacion-redactores,programa facturación redactor freelance,7/10
+97,I40-da,I40,/industries/copywriters,da,missing,write,,,7/10
+98,I40-nb,I40,/industries/copywriters,nb,missing,write,,,7/10
+99,I41-da,I41,/industries/social-media-managers,da,missing,write,,,8/10
+100,I41-nb,I41,/industries/social-media-managers,nb,missing,write,,,8/10
+101,I42-da,I42,/industries/music-teachers,da,missing,write,,,8/10
+102,I42-nb,I42,/industries/music-teachers,nb,missing,write,,,8/10
+103,I43-da,I43,/industries/bookkeepers,da,missing,write,,,8/10
+104,I43-nb,I43,/industries/bookkeepers,nb,missing,write,,,8/10
+105,I144-da,I144,/industries/self-employed,da,missing,write,,,8/10
+106,I144-nb,I144,/industries/self-employed,nb,missing,write,,,8/10
+107,I145-da,I145,/industries/freelancers,da,missing,write,,,8/10
+108,I145-nb,I145,/industries/freelancers,nb,missing,write,,,8/10
+109,I147-da,I147,/industries/tradespeople,da,missing,write,,,8/10
+110,I147-nb,I147,/industries/tradespeople,nb,missing,write,,,8/10
+111,T1-fr,T1,/templates/photography,fr,planned,write,/fr/modeles/facture-photographe,facture photographe,8/10
+112,T1-da,T1,/templates/photography,da,planned,write,/da/skabeloner/faktura-fotograf,faktura fotograf,8/10
+113,T3-es,T3,/templates/hvac,es,planned,write,/es/plantillas/factura-instalador-climatizacion,factura instalador aire acondicionado,7/10
+114,T3-fr,T3,/templates/hvac,fr,planned,write,/fr/modeles/facture-chauffagiste,facture chauffagiste,7/10
+115,T3-nl,T3,/templates/hvac,nl,planned,write,/nl/templates/factuur-installateur,factuur installateur,7/10
+116,T4-es,T4,/templates/freelance-design,es,planned,write,/es/plantillas/factura-disenador-grafico,factura diseñador gráfico,7/10
+117,T4-da,T4,/templates/freelance-design,da,planned,write,/da/skabeloner/faktura-grafisk-designer,faktura grafisk designer,7/10
+118,T4-nb,T4,/templates/freelance-design,nb,planned,write,/nb/maler/faktura-grafisk-designer,faktura grafisk designer,7/10
+119,T5-de,T5,/templates/handyman,de,planned,write,/de/vorlagen/rechnung-hausmeisterservice,rechnung hausmeisterservice,7/10
+120,T5-fr,T5,/templates/handyman,fr,planned,write,/fr/modeles/facture-multiservices,facture petit bricolage,7/10
+121,T5-nb,T5,/templates/handyman,nb,planned,write,/nb/maler/faktura-altmuligmann,faktura altmuligmann,7/10
+122,T6-nb,T6,/templates/videography,nb,planned,write,/nb/maler/faktura-videograf,faktura videograf,9/10
+123,T7-fr,T7,/templates/landscaping,fr,planned,write,/fr/modeles/facture-paysagiste,facture paysagiste,8/10
+124,T7-nb,T7,/templates/landscaping,nb,planned,write,/nb/maler/faktura-anleggsgartner,faktura anleggsgartner,8/10
+125,T8-es,T8,/templates/consulting,es,planned,write,/es/plantillas/factura-consultor,factura consultor,7/10
+126,T8-nl,T8,/templates/consulting,nl,planned,write,/nl/templates/factuur-consultant,factuur consultant,7/10
+127,T8-nb,T8,/templates/consulting,nb,planned,write,/nb/maler/faktura-konsulent,faktura konsulent,7/10
+128,T10-fr,T10,/templates/auto-detailing,fr,planned,write,/fr/modeles/facture-garage,facture garage,8/10
+129,T10-nl,T10,/templates/auto-detailing,nl,planned,write,/nl/templates/factuur-garage,factuur garage,8/10
+130,T11-nl,T11,/templates/electrician,nl,planned,write,/nl/templates/factuur-elektricien,factuur elektricien,9/10
+131,T12-es,T12,/templates/construction,es,planned,write,/es/plantillas/factura-construccion,factura construcción,7/10
+132,T12-da,T12,/templates/construction,da,planned,write,/da/skabeloner/faktura-entreprenoer,faktura entreprenør,7/10
+133,T12-nb,T12,/templates/construction,nb,planned,write,/nb/maler/faktura-byggmester,faktura byggmester,7/10
+134,T13-fr,T13,/templates/roofing,fr,planned,write,/fr/modeles/facture-couvreur,facture couvreur,8/10
+135,T13-nb,T13,/templates/roofing,nb,planned,write,/nb/maler/faktura-taktekker,faktura taktekker,8/10
+136,T15-es,T15,/templates/web-development,es,planned,write,/es/plantillas/factura-desarrollador-web,factura desarrollador web,5/10
+137,T15-fr,T15,/templates/web-development,fr,planned,write,/fr/modeles/facture-developpeur-web,facture développeur web,5/10
+138,T15-nl,T15,/templates/web-development,nl,planned,write,/nl/templates/factuur-webdesigner,factuur webdesigner,5/10
+139,T15-da,T15,/templates/web-development,da,planned,write,/da/skabeloner/faktura-webudvikler,faktura webudvikler,5/10
+140,T15-nb,T15,/templates/web-development,nb,planned,write,/nb/maler/faktura-webutvikler,faktura webutvikler,5/10
+141,T16-es,T16,/templates/personal-training,es,planned,write,/es/plantillas/factura-entrenador-personal,factura entrenador personal,8/10
+142,T16-fr,T16,/templates/personal-training,fr,planned,write,/fr/modeles/facture-coach-sportif,facture coach sportif,8/10
+143,T17-da,T17,/templates/tutoring,da,planned,write,/da/skabeloner/faktura-privatundervisning,faktura privatundervisning,9/10
+144,T18-de,T18,/templates/catering,de,planned,write,/de/vorlagen/rechnung-catering,rechnung catering,5/10
+145,T18-es,T18,/templates/catering,es,planned,write,/es/plantillas/factura-catering,factura catering,5/10
+146,T18-fr,T18,/templates/catering,fr,planned,write,/fr/modeles/facture-traiteur,facture traiteur,5/10
+147,T18-nl,T18,/templates/catering,nl,planned,write,/nl/templates/factuur-catering,factuur catering,5/10
+148,T18-nb,T18,/templates/catering,nb,planned,write,/nb/maler/faktura-catering,faktura catering,5/10
+149,T19-es,T19,/templates/moving,es,planned,write,/es/plantillas/factura-mudanza,factura mudanza,8/10
+150,T19-nb,T19,/templates/moving,nb,planned,write,/nb/maler/faktura-flyttebyra,faktura flyttebyrå,8/10
+151,T22-nb,T22,/templates/pet-sitting,nb,planned,write,/nb/maler/faktura-hundepass,faktura hundepass,9/10
+152,T23-es,T23,/templates/makeup-artist,es,planned,write,/es/plantillas/factura-maquilladora,factura maquilladora,8/10
+153,T23-nb,T23,/templates/makeup-artist,nb,planned,write,/nb/maler/faktura-sminkor,faktura sminkør,8/10
+154,T25-nb,T25,/templates/flooring,nb,planned,write,/nb/maler/faktura-gulvlegger,faktura gulvlegger,9/10
+155,T27-de,T27,/templates/drywall,de,planned,write,/de/vorlagen/rechnung-trockenbau,rechnung trockenbau,7/10
+156,T27-fr,T27,/templates/drywall,fr,planned,write,/fr/modeles/facture-plaquiste,facture plaquiste,7/10
+157,T27-nl,T27,/templates/drywall,nl,planned,write,/nl/templates/factuur-stukadoor,factuur stukadoor,7/10
+158,T28-de,T28,/templates/masonry,de,planned,write,/de/vorlagen/rechnung-maurer,rechnung maurer,6/10
+159,T28-es,T28,/templates/masonry,es,planned,write,/es/plantillas/factura-albanil,factura albañil,6/10
+160,T28-fr,T28,/templates/masonry,fr,missing,write,,,6/10
+161,T28-nb,T28,/templates/masonry,nb,planned,write,/nb/maler/faktura-murer,faktura murer,6/10
+162,T31-nl,T31,/templates/window-cleaning,nl,planned,write,/nl/templates/factuur-glazenwasser,factuur glazenwasser,9/10
+163,T33-nb,T33,/templates/tree-service,nb,planned,write,/nb/maler/faktura-trefelling,faktura trefelling,9/10
+164,T34-nb,T34,/templates/snow-removal,nb,planned,write,/nb/maler/faktura-snomaking,faktura snømåking,9/10
+165,T35-es,T35,/templates/locksmith,es,planned,write,/es/plantillas/factura-cerrajero,factura cerrajero,7/10
+166,T35-fr,T35,/templates/locksmith,fr,planned,write,/fr/modeles/facture-serrurier,facture serrurier,7/10
+167,T35-nb,T35,/templates/locksmith,nb,planned,write,/nb/maler/faktura-lasesmed,faktura låsesmed,7/10
+168,T36-es,T36,/templates/appliance-repair,es,planned,write,/es/plantillas/factura-reparacion-electrodomesticos,factura reparación electrodomésticos,8/10
+169,T36-da,T36,/templates/appliance-repair,da,planned,write,/da/skabeloner/faktura-hvidevarereparation,faktura hvidevarereparation,8/10
+170,T37-nb,T37,/templates/junk-removal,nb,planned,write,/nb/maler/faktura-dodsbo-rydding,faktura dødsbo rydding,9/10
+171,T39-es,T39,/templates/interior-design,es,planned,write,/es/plantillas/factura-interiorista,factura interiorista,7/10
+172,T39-fr,T39,/templates/interior-design,fr,planned,write,/fr/modeles/facture-architecte-interieur,facture architecte d'intérieur,7/10
+173,T39-nb,T39,/templates/interior-design,nb,planned,write,/nb/maler/faktura-interiordesigner,faktura interiørdesigner,7/10
+174,T42-de,T42,/templates/dj,de,planned,write,/de/vorlagen/rechnung-dj,rechnung dj,5/10
+175,T42-es,T42,/templates/dj,es,planned,write,/es/plantillas/factura-dj,factura dj,5/10
+176,T42-nl,T42,/templates/dj,nl,planned,write,/nl/templates/factuur-dj,factuur dj,5/10
+177,T42-da,T42,/templates/dj,da,planned,write,/da/skabeloner/faktura-dj,faktura dj,5/10
+178,T42-nb,T42,/templates/dj,nb,planned,write,/nb/maler/faktura-dj,faktura dj,5/10
+179,T43-nb,T43,/templates/event-planning,nb,planned,write,/nb/maler/faktura-eventplanlegger,faktura eventplanlegger,9/10
+180,T44-fr,T44,/templates/florist,fr,planned,write,/fr/modeles/facture-fleuriste,facture fleuriste,8/10
+181,T44-nl,T44,/templates/florist,nl,planned,write,/nl/templates/factuur-bloemist,factuur bloemist,8/10
+182,T45-es,T45,/templates/massage-therapy,es,planned,write,/es/plantillas/factura-masajista,factura masajista,5/10
+183,T45-fr,T45,/templates/massage-therapy,fr,planned,write,/fr/modeles/facture-praticien-bien-etre,facture praticien bien-être,5/10
+184,T45-nl,T45,/templates/massage-therapy,nl,planned,write,/nl/templates/factuur-masseur,factuur masseur,5/10
+185,T45-da,T45,/templates/massage-therapy,da,planned,write,/da/skabeloner/faktura-massoer,faktura massør,5/10
+186,T45-nb,T45,/templates/massage-therapy,nb,planned,write,/nb/maler/faktura-massor,faktura massør,5/10
+187,T46-es,T46,/templates/translation,es,planned,write,/es/plantillas/factura-traductor,factura traducción,7/10
+188,T46-fr,T46,/templates/translation,fr,planned,write,/fr/modeles/facture-traducteur,facture traducteur,7/10
+189,T46-nb,T46,/templates/translation,nb,planned,write,/nb/maler/faktura-oversetter,faktura oversetter,7/10
+190,T47-es,T47,/templates/copywriting,es,planned,write,/es/plantillas/factura-redactor,factura redactor,7/10
+191,T47-fr,T47,/templates/copywriting,fr,planned,write,/fr/modeles/facture-redacteur-web,facture rédacteur web,7/10
+192,T47-nb,T47,/templates/copywriting,nb,planned,write,/nb/maler/faktura-tekstforfatter,faktura tekstforfatter,7/10
+193,T48-es,T48,/templates/social-media-management,es,planned,write,/es/plantillas/factura-community-manager,factura community manager,8/10
+194,T48-fr,T48,/templates/social-media-management,fr,planned,write,/fr/modeles/facture-community-manager,facture community manager,8/10
+195,T49-es,T49,/templates/music-lessons,es,planned,write,/es/plantillas/factura-clases-de-musica,factura clases de música,8/10
+196,T49-da,T49,/templates/music-lessons,da,planned,write,/da/skabeloner/faktura-musiklaerer,faktura musiklærer,8/10
+197,T50-nb,T50,/templates/bookkeeping,nb,planned,write,/nb/maler/faktura-regnskapsforer,faktura regnskapsfører,9/10
+198,T141-de,T141,/templates/auto-repair,de,missing,write,,,3/10
+199,T141-es,T141,/templates/auto-repair,es,missing,write,,,3/10
+200,T141-fr,T141,/templates/auto-repair,fr,missing,write,,,3/10
+201,T141-nl,T141,/templates/auto-repair,nl,missing,write,,,3/10
+202,T141-sv,T141,/templates/auto-repair,sv,missing,write,,,3/10
+203,T141-da,T141,/templates/auto-repair,da,missing,write,,,3/10
+204,T141-nb,T141,/templates/auto-repair,nb,missing,write,,,3/10
+205,T142-de,T142,/templates/auto-body,de,missing,write,,,3/10
+206,T142-es,T142,/templates/auto-body,es,missing,write,,,3/10
+207,T142-fr,T142,/templates/auto-body,fr,missing,write,,,3/10
+208,T142-nl,T142,/templates/auto-body,nl,missing,write,,,3/10
+209,T142-sv,T142,/templates/auto-body,sv,missing,write,,,3/10
+210,T142-da,T142,/templates/auto-body,da,missing,write,,,3/10
+211,T142-nb,T142,/templates/auto-body,nb,missing,write,,,3/10
+212,T143-de,T143,/templates/dog-grooming,de,missing,write,,,3/10
+213,T143-es,T143,/templates/dog-grooming,es,missing,write,,,3/10
+214,T143-fr,T143,/templates/dog-grooming,fr,missing,write,,,3/10
+215,T143-nl,T143,/templates/dog-grooming,nl,missing,write,,,3/10
+216,T143-sv,T143,/templates/dog-grooming,sv,missing,write,,,3/10
+217,T143-da,T143,/templates/dog-grooming,da,missing,write,,,3/10
+218,T143-nb,T143,/templates/dog-grooming,nb,missing,write,,,3/10
+219,T144-de,T144,/templates/hair-salon,de,missing,write,,,3/10
+220,T144-es,T144,/templates/hair-salon,es,missing,write,,,3/10
+221,T144-fr,T144,/templates/hair-salon,fr,missing,write,,,3/10
+222,T144-nl,T144,/templates/hair-salon,nl,missing,write,,,3/10
+223,T144-sv,T144,/templates/hair-salon,sv,missing,write,,,3/10
+224,T144-da,T144,/templates/hair-salon,da,missing,write,,,3/10
+225,T144-nb,T144,/templates/hair-salon,nb,missing,write,,,3/10
+226,T145-de,T145,/templates/architect,de,missing,write,,,3/10
+227,T145-es,T145,/templates/architect,es,missing,write,,,3/10
+228,T145-fr,T145,/templates/architect,fr,missing,write,,,3/10
+229,T145-nl,T145,/templates/architect,nl,missing,write,,,3/10
+230,T145-sv,T145,/templates/architect,sv,missing,write,,,3/10
+231,T145-da,T145,/templates/architect,da,missing,write,,,3/10
+232,T145-nb,T145,/templates/architect,nb,missing,write,,,3/10
+233,T146-de,T146,/templates/real-estate,de,missing,write,,,3/10
+234,T146-es,T146,/templates/real-estate,es,missing,write,,,3/10
+235,T146-fr,T146,/templates/real-estate,fr,missing,write,,,3/10
+236,T146-nl,T146,/templates/real-estate,nl,missing,write,,,3/10
+237,T146-sv,T146,/templates/real-estate,sv,missing,write,,,3/10
+238,T146-da,T146,/templates/real-estate,da,missing,write,,,3/10
+239,T146-nb,T146,/templates/real-estate,nb,missing,write,,,3/10
+240,T147-de,T147,/templates/equipment-rental,de,missing,write,,,3/10
+241,T147-es,T147,/templates/equipment-rental,es,missing,write,,,3/10
+242,T147-fr,T147,/templates/equipment-rental,fr,missing,write,,,3/10
+243,T147-nl,T147,/templates/equipment-rental,nl,missing,write,,,3/10
+244,T147-sv,T147,/templates/equipment-rental,sv,missing,write,,,3/10
+245,T147-da,T147,/templates/equipment-rental,da,missing,write,,,3/10
+246,T147-nb,T147,/templates/equipment-rental,nb,missing,write,,,3/10
+247,T148-de,T148,/templates/private-investigator,de,missing,write,,,3/10
+248,T148-es,T148,/templates/private-investigator,es,missing,write,,,3/10
+249,T148-fr,T148,/templates/private-investigator,fr,missing,write,,,3/10
+250,T148-nl,T148,/templates/private-investigator,nl,missing,write,,,3/10
+251,T148-sv,T148,/templates/private-investigator,sv,missing,write,,,3/10
+252,T148-da,T148,/templates/private-investigator,da,missing,write,,,3/10
+253,T148-nb,T148,/templates/private-investigator,nb,missing,write,,,3/10
+254,T149-de,T149,/templates/phone-repair,de,missing,write,,,3/10
+255,T149-es,T149,/templates/phone-repair,es,missing,write,,,3/10
+256,T149-fr,T149,/templates/phone-repair,fr,missing,write,,,3/10
+257,T149-nl,T149,/templates/phone-repair,nl,missing,write,,,3/10
+258,T149-sv,T149,/templates/phone-repair,sv,missing,write,,,3/10
+259,T149-da,T149,/templates/phone-repair,da,missing,write,,,3/10
+260,T149-nb,T149,/templates/phone-repair,nb,missing,write,,,3/10
+261,T151-de,T151,/templates/upholstery,de,missing,write,,,3/10
+262,T151-es,T151,/templates/upholstery,es,missing,write,,,3/10
+263,T151-fr,T151,/templates/upholstery,fr,missing,write,,,3/10
+264,T151-nl,T151,/templates/upholstery,nl,missing,write,,,3/10
+265,T151-sv,T151,/templates/upholstery,sv,missing,write,,,3/10
+266,T151-da,T151,/templates/upholstery,da,missing,write,,,3/10
+267,T151-nb,T151,/templates/upholstery,nb,missing,write,,,3/10
+268,T152-de,T152,/templates/life-coaching,de,missing,write,,,3/10
+269,T152-es,T152,/templates/life-coaching,es,missing,write,,,3/10
+270,T152-fr,T152,/templates/life-coaching,fr,missing,write,,,3/10
+271,T152-nl,T152,/templates/life-coaching,nl,missing,write,,,3/10
+272,T152-sv,T152,/templates/life-coaching,sv,missing,write,,,3/10
+273,T152-da,T152,/templates/life-coaching,da,missing,write,,,3/10
+274,T152-nb,T152,/templates/life-coaching,nb,missing,write,,,3/10
+275,T153-de,T153,/templates/bartending,de,missing,write,,,3/10
+276,T153-es,T153,/templates/bartending,es,missing,write,,,3/10
+277,T153-fr,T153,/templates/bartending,fr,missing,write,,,3/10
+278,T153-nl,T153,/templates/bartending,nl,missing,write,,,3/10
+279,T153-sv,T153,/templates/bartending,sv,missing,write,,,3/10
+280,T153-da,T153,/templates/bartending,da,missing,write,,,3/10
+281,T153-nb,T153,/templates/bartending,nb,missing,write,,,3/10
+282,T154-de,T154,/templates/plastering,de,missing,write,,,3/10
+283,T154-es,T154,/templates/plastering,es,missing,write,,,3/10
+284,T154-fr,T154,/templates/plastering,fr,missing,write,,,3/10
+285,T154-nl,T154,/templates/plastering,nl,missing,write,,,3/10
+286,T154-sv,T154,/templates/plastering,sv,missing,write,,,3/10
+287,T154-da,T154,/templates/plastering,da,missing,write,,,3/10
+288,T154-nb,T154,/templates/plastering,nb,missing,write,,,3/10
+289,T155-de,T155,/templates/concrete,de,missing,write,,,3/10
+290,T155-es,T155,/templates/concrete,es,missing,write,,,3/10
+291,T155-fr,T155,/templates/concrete,fr,missing,write,,,3/10
+292,T155-nl,T155,/templates/concrete,nl,missing,write,,,3/10
+293,T155-sv,T155,/templates/concrete,sv,missing,write,,,3/10
+294,T155-da,T155,/templates/concrete,da,missing,write,,,3/10
+295,T155-nb,T155,/templates/concrete,nb,missing,write,,,3/10
+296,T156-de,T156,/templates/event-venue,de,missing,write,,,3/10
+297,T156-es,T156,/templates/event-venue,es,missing,write,,,3/10
+298,T156-fr,T156,/templates/event-venue,fr,missing,write,,,3/10
+299,T156-nl,T156,/templates/event-venue,nl,missing,write,,,3/10
+300,T156-sv,T156,/templates/event-venue,sv,missing,write,,,3/10
+301,T156-da,T156,/templates/event-venue,da,missing,write,,,3/10
+302,T156-nb,T156,/templates/event-venue,nb,missing,write,,,3/10
+303,P2-it,P2,/templates,it,missing,write,,,7/10
+304,P2-pt,P2,/templates,pt,missing,write,,,7/10
+305,P2-pl,P2,/templates,pl,missing,write,,,7/10
+306,P3-da,P3,/industries,da,missing,write,,,5/10
+307,P3-nb,P3,/industries,nb,missing,write,,,5/10
+308,P3-it,P3,/industries,it,missing,write,,,5/10
+309,P3-pt,P3,/industries,pt,missing,write,,,5/10
+310,P3-pl,P3,/industries,pl,missing,write,,,5/10
+311,P6-de,P6,/affiliate,de,missing,write,,,0/10
+312,P6-es,P6,/affiliate,es,missing,write,,,0/10
+313,P6-fr,P6,/affiliate,fr,missing,write,,,0/10
+314,P6-nl,P6,/affiliate,nl,missing,write,,,0/10
+315,P6-sv,P6,/affiliate,sv,missing,write,,,0/10
+316,P6-da,P6,/affiliate,da,missing,write,,,0/10
+317,P6-nb,P6,/affiliate,nb,missing,write,,,0/10
+318,P6-it,P6,/affiliate,it,missing,write,,,0/10
+319,P6-pt,P6,/affiliate,pt,missing,write,,,0/10
+320,P6-pl,P6,/affiliate,pl,missing,write,,,0/10
+321,P7-de,P7,/terms,de,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+322,P7-es,P7,/terms,es,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+323,P7-fr,P7,/terms,fr,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+324,P7-nl,P7,/terms,nl,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+325,P7-sv,P7,/terms,sv,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+326,P7-da,P7,/terms,da,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+327,P7-nb,P7,/terms,nb,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+328,P7-it,P7,/terms,it,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+329,P7-pt,P7,/terms,pt,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+330,P7-pl,P7,/terms,pl,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+331,P8-de,P8,/privacy,de,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+332,P8-es,P8,/privacy,es,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+333,P8-fr,P8,/privacy,fr,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+334,P8-nl,P8,/privacy,nl,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+335,P8-sv,P8,/privacy,sv,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+336,P8-da,P8,/privacy,da,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+337,P8-nb,P8,/privacy,nb,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+338,P8-it,P8,/privacy,it,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+339,P8-pt,P8,/privacy,pt,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+340,P8-pl,P8,/privacy,pl,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+341,P20-it,P20,/guides,it,missing,write,,,7/10
+342,P20-pt,P20,/guides,pt,missing,write,,,7/10
+343,P20-pl,P20,/guides,pl,missing,write,,,7/10

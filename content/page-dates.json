@@ -2415,6 +2415,22 @@
     "updated": "2026-11-29",
     "hash": "f243118023ef2cd2"
   },
+  "/sv/branscher": {
+    "updated": "2026-11-30",
+    "hash": "f06f02b2bd5e9005"
+  },
+  "/sv/branscher/faktureringsprogram-enskild-firma": {
+    "updated": "2026-11-30",
+    "hash": "58ba46f17b536695"
+  },
+  "/sv/branscher/faktureringsprogram-frilansare": {
+    "updated": "2026-11-30",
+    "hash": "f5211d48e97d98bc"
+  },
+  "/sv/branscher/faktureringsprogram-konsult": {
+    "updated": "2026-11-30",
+    "hash": "22396a6dea115982"
+  },
   "/sv/guider": {
     "updated": "2026-11-29",
     "hash": "b525432626a79119"

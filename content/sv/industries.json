@@ -1,1 +1,431 @@
-[]
+[
+  {
+    "slug": "faktureringsprogram-konsult",
+    "translation_of": "consultants-coaches",
+    "industry": "Konsulter",
+    "icon": "Briefcase",
+    "color": "gray",
+    "title": "Faktureringsprogram för konsulter | Invoicor",
+    "meta_description": "Faktureringsprogram för konsulter: timmar, fast pris och utlägg på egna rader, F-skatt och kundens referens, 25 % moms eller omvänd moms. Pdf från iPhone.",
+    "badge_text": "Konsulter och rådgivare",
+    "h1": "Faktureringsprogrammet för konsulter: fakturan klar innan du lämnar kundens kontor",
+    "subtitle": "Kundens ekonomiavdelning betalar det som står på fakturan och inget annat: timmar, period, referens och F-skatt. Med Invoicor skriver konsulter fakturan i iPhonen, med timmar, fast pris och utlägg på egna rader, och skickar pdf:en samma dag. Invoicor gör fakturor, inte bokföring eller tidrapportering, och skickar inga e-fakturor.",
+    "stats_label": "Konsulter i korthet",
+    "industry_stats": [
+      {
+        "label": "Moms",
+        "value": "25 %, omvänd moms till EU-företag"
+      },
+      {
+        "label": "Fakturering",
+        "value": "Timpris, dagpris eller fast pris"
+      },
+      {
+        "label": "På fakturan",
+        "value": "F-skatt, referens, förfallodatum"
+      }
+    ],
+    "industry_mistakes_title": "Misstag konsulter gör på fakturan",
+    "industry_mistake_1_title": "Kundens referens saknas.",
+    "industry_mistake_1_text": "Stora företag skannar sina leverantörsfakturor och matchar dem mot en referens eller ett inköpsordernummer. Saknas den hamnar fakturan i en kö hos någon som inte vet vem du är. Fråga efter referensen när uppdraget börjar och skriv den på varje faktura.",
+    "industry_mistake_2_title": "Timmar utan period.",
+    "industry_mistake_2_text": "\"40 timmar konsultarbete\" säger inte vilken vecka eller vilket delprojekt. Skriv perioden och vad timmarna gällde, så kan beställaren godkänna fakturan utan att leta i mejlen.",
+    "industry_mistake_3_title": "Utlägg som försvinner.",
+    "industry_mistake_3_text": "Tågbiljetter, hotell och licenser du lagt ut för kundens räkning glöms lätt när fakturan skrivs i slutet av månaden. Lägg in dem samma dag, på egna rader, och spara kvittona.",
+    "features_title": "Så fakturerar konsulter med Invoicor",
+    "feature_1_title": "Kunder och tjänster sparade",
+    "feature_1_text": "Spara dina kunder med adress, organisationsnummer, momsregistreringsnummer och referens, och dina tjänster med timpris, dagpris eller fast pris. En faktura blir att välja rader och fylla i antal; Invoicor räknar summa, rabatt, moms och totalt.",
+    "feature_2_title": "Din logga på en av 31 mallar",
+    "feature_2_text": "Välj en mall som passar och lägg till din logga. Godkänd för F-skatt, bankgiro och förfallodatum skriver du i anteckningarna eller villkoren. För en kund utomlands skapar du fakturan på engelska eller ett annat av de 11 språken, i en av 38 valutor.",
+    "feature_3_title": "Månadskunder med ett tryck",
+    "feature_3_text": "Fakturerar du samma kund varje månad? Duplicera förra månadens faktura: den får nästa nummer och du ändrar period och timmar. Betalda fakturor markerar du som \"Paid\", så ser du vad som är obetalt.",
+    "expert_tip_title": "Tips från en konsult: förfallodatum i ämnesraden",
+    "expert_tip_text": "Skriv fakturanummer och förfallodatum i mejlets ämnesrad, till exempel \"Faktura 2026-041, förfaller 30 december\". Ekonomiavdelningen ser direkt vad som ska göras, och fakturan blir inte liggande i en inkorg.",
+    "real_scenario_title": "Ett uppdrag i Göteborg",
+    "real_scenario_text": "Du har gjort en processkartläggning åt ett logistikföretag i Göteborg under november. På fredagen öppnar du Invoicor och väljer den sparade kunden: konsulttjänster 32 timmar à 1 150,00 kr (36 800,00 kr) och utlägg för två tågresor à 198,00 kr (396,00 kr). Summa 37 196,00 kr, moms 25 % 9 299,00 kr, att betala 46 495,00 kr. I anteckningarna: period, kundens referens, Godkänd för F-skatt och förfallodatum om 30 dagar. Beställaren har pdf:en innan du stängt datorn.",
+    "line_items_title": "Vanliga rader på en konsultfaktura",
+    "common_line_items": [
+      {
+        "name": "Konsulttjänster",
+        "desc": "Timmar, period och delprojekt.",
+        "type": "Per timme"
+      },
+      {
+        "name": "Dagpris",
+        "desc": "Antal dagar och period.",
+        "type": "Per dag"
+      },
+      {
+        "name": "Fast pris",
+        "desc": "Det avtalade resultatet.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Workshop eller utbildning",
+        "desc": "Datum och deltagare.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Resor",
+        "desc": "Biljetter eller milersättning.",
+        "type": "Utlägg"
+      },
+      {
+        "name": "Licenser och material",
+        "desc": "Köpt för kundens räkning.",
+        "type": "Utlägg"
+      },
+      {
+        "name": "Rabatt",
+        "desc": "Procent eller fast belopp.",
+        "type": "Rabatt"
+      }
+    ],
+    "industry_glossary_title": "Begrepp för konsulter",
+    "industry_glossary": [
+      {
+        "term": "F-skatt",
+        "definition": "Skatteverkets godkännande som visar att du själv betalar din skatt; kunden ska då inte dra skatt."
+      },
+      {
+        "term": "Referens",
+        "definition": "Kundens namn eller kod som fakturan ska märkas med för att komma rätt."
+      },
+      {
+        "term": "Omvänd betalningsskyldighet",
+        "definition": "Vid tjänster till ett företag i ett annat EU-land redovisar köparen momsen."
+      },
+      {
+        "term": "Periodisk sammanställning",
+        "definition": "Rapporten till Skatteverket om tjänster till företag i andra EU-länder."
+      },
+      {
+        "term": "Förseningsersättning",
+        "definition": "450 kr som du får ta ut av ett företag som betalar för sent."
+      }
+    ],
+    "tax_or_compliance_title": "Moms, betalningstid och e-faktura för konsulter",
+    "tax_or_compliance_text": "Konsulttjänster har 25 % moms. Säljer du en tjänst till ett företag i ett annat EU-land gäller oftast omvänd betalningsskyldighet: ingen svensk moms, båda momsregistreringsnumren och texten \"Omvänd betalningsskyldighet\", och tjänsten tas med i den periodiska sammanställningen. Invoicor räknar med en momssats per faktura och skriver momsraden även med 0,00 kr. Mellan företag ska betalning enligt räntelagen ske senast 30 dagar efter kravet, om du inte uttryckligen har gått med på en senare dag. Betalar kunden sent får du ta ut dröjsmålsränta, referensräntan plus 8 procentenheter, och 450 kr i förseningsersättning. En pdf-faktura går bra mellan svenska företag och till privatpersoner. Till offentlig sektor måste fakturan vara en e-faktura (lag 2018:1277, i regel Peppol BIS Billing 3), och Invoicor skapar pdf:er, inte e-fakturor. Fakturorna sparar du i sju år enligt bokföringslagen. Invoicor gör fakturor, inte bokföring: momsdeklaration, NE-bilaga och bokslut sköter du i ett bokföringsprogram eller med en redovisningskonsult.",
+    "faq_title": "Frågor från konsulter",
+    "faqs": [
+      {
+        "question": "Vem är Invoicor till för?",
+        "answer": "För konsulter med egen firma som vill skriva fakturor snabbt och snyggt, även på språng, och har ett bokföringsprogram eller en redovisningskonsult för resten. Tidrapportering, projektstyrning och bokföring ingår inte."
+      },
+      {
+        "question": "Kan jag fakturera ett företag i Tyskland?",
+        "answer": "Ja: välj 0 % moms och skriv \"Omvänd betalningsskyldighet\" och båda momsregistreringsnumren i anteckningarna. Fakturan kan vara på engelska eller tyska."
+      },
+      {
+        "question": "Kan jag göra en offert?",
+        "answer": "Nej. Invoicor gör bara fakturor. Skriv offerten som vanligt och hänvisa till den i fakturans anteckningar, så ser kunden att rader och priser stämmer."
+      },
+      {
+        "question": "Skickar Invoicor fakturan automatiskt varje månad?",
+        "answer": "Nej, återkommande fakturor finns inte. Duplicera förra månadens faktura och ändra period och timmar; numret räknas upp automatiskt."
+      },
+      {
+        "question": "Kan jag lägga in en betallänk?",
+        "answer": "Ja. Klistra in din egen länk från PayPal, Stripe eller liknande, så syns den på pdf:en. Invoicor är ingen betaltjänst och tar ingen avgift av beloppet."
+      }
+    ],
+    "cta_title": "Din nästa konsultfaktura från iPhone.",
+    "related": [
+      {
+        "name": "Frilansare",
+        "slug": "faktureringsprogram-frilansare"
+      },
+      {
+        "name": "Enskild firma",
+        "slug": "faktureringsprogram-enskild-firma"
+      }
+    ],
+    "templates": ["faktura-tjanster", "aterkommande-faktura"]
+  },
+  {
+    "slug": "faktureringsprogram-enskild-firma",
+    "translation_of": "self-employed",
+    "industry": "Enskild firma",
+    "icon": "Briefcase",
+    "color": "blue",
+    "title": "Faktureringsprogram för enskild firma | Invoicor",
+    "meta_description": "Faktureringsprogram för enskild firma: fakturor med F-skatt, momsbefrielse upp till 120 000 kr med rätt text och kunder sparade. Pdf från din iPhone.",
+    "badge_text": "För enskild firma",
+    "h1": "Faktureringsprogrammet för enskild firma: bara fakturorna, utan krångel",
+    "subtitle": "Med en enskild firma vid sidan av jobbet eller på heltid vill du skicka fakturor, inte lära dig ett helt affärssystem. Med Invoicor skriver du fakturan i iPhonen, med F-skatt, momsuppgifter och förfallodatum, och skickar pdf:en direkt. Invoicor är ett faktureringsprogram, inget bokföringsprogram: ingen momsdeklaration, ingen NE-bilaga och inga rot- eller rutavdrag.",
+    "stats_label": "Enskild firma i korthet",
+    "industry_stats": [
+      {
+        "label": "Moms",
+        "value": "25 %, 12 % eller 6 %; befrielse upp till 120 000 kr"
+      },
+      {
+        "label": "På fakturan",
+        "value": "F-skatt, löpnummer, förfallodatum"
+      },
+      {
+        "label": "Spara",
+        "value": "Sju år"
+      }
+    ],
+    "industry_mistakes_title": "Misstag på fakturor från enskilda firmor",
+    "industry_mistake_1_title": "Ingen moms och ingen förklaring.",
+    "industry_mistake_1_text": "Har du valt momsbefrielse tar du inte ut moms, men fakturan måste säga att försäljningen är undantagen från momsplikt. Utan den texten ser en momsrad på 0,00 kr ut som ett misstag.",
+    "industry_mistake_2_title": "Hoppande fakturanummer.",
+    "industry_mistake_2_text": "Fakturor ska ha löpnummer i en eller flera serier så att varje faktura kan identifieras. Nummer som du hittar på i stunden blir svåra att följa, både för dig och för Skatteverket.",
+    "industry_mistake_3_title": "F-skatten glömd.",
+    "industry_mistake_3_text": "Skriv \"Godkänd för F-skatt\" på fakturan. Utan den kan en företagskund tro att den ska dra skatt på din ersättning, och betalningen dröjer medan ni reder ut det.",
+    "features_title": "Så fakturerar enskilda firmor med Invoicor",
+    "feature_1_title": "Löpnummer av sig själv",
+    "feature_1_text": "Invoicor numrerar fakturorna i följd, och en skickad faktura låses. Behöver du ändra något duplicerar du den: kopian får nästa nummer och den gamla markerar du som makulerad.",
+    "feature_2_title": "Kunder och varor sparade",
+    "feature_2_text": "Spara kunder och det du säljer, med pris och momssats. En faktura blir att välja rader och fylla i antal; Invoicor räknar summa, rabatt, moms och totalt, eller momsraden på 0,00 kr när du är momsbefriad.",
+    "feature_3_title": "Snyggt från början",
+    "feature_3_text": "Välj en av 31 mallar och lägg till din logga. Skicka pdf:en med mejl, iMessage eller WhatsApp och markera fakturan som \"Paid\" när pengarna kommit. Upp till tre fakturor är gratis, utan vattenmärke i appen.",
+    "expert_tip_title": "Tips: skriv momstexten en gång",
+    "expert_tip_text": "Är du momsbefriad, skriv \"Undantag från momsplikt\" i anteckningarna på din första faktura. När du duplicerar den följer texten med, och du glömmer den aldrig igen.",
+    "real_scenario_title": "En hemsida åt ett café",
+    "real_scenario_text": "Du har en enskild firma vid sidan av jobbet och bygger hemsidor åt småföretag. Omsättningen ligger under 120 000 kr om året och du har valt momsbefrielse. När caféets nya sida är publicerad öppnar du Invoicor: hemsida enligt överenskommelse 8 500,00 kr och domännamn ett år 199,00 kr. Moms 0 %, att betala 8 699,00 kr. I anteckningarna: \"Undantag från momsplikt\", Godkänd för F-skatt och förfallodatum om 30 dagar. Ägaren har pdf:en innan du har loggat ut från publiceringsverktyget.",
+    "line_items_title": "Vanliga rader på en faktura från en enskild firma",
+    "common_line_items": [
+      {
+        "name": "Tjänst till fast pris",
+        "desc": "Det avtalade resultatet.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Arbete per timme",
+        "desc": "Timmar och datum.",
+        "type": "Per timme"
+      },
+      {
+        "name": "Varor",
+        "desc": "Antal och styckpris.",
+        "type": "Per styck"
+      },
+      {
+        "name": "Frakt",
+        "desc": "Samma momssats som varorna.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Utlägg",
+        "desc": "Köpt för kundens räkning.",
+        "type": "Utlägg"
+      },
+      {
+        "name": "Förskott",
+        "desc": "Del av priset, egen faktura.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Rabatt",
+        "desc": "Procent eller fast belopp.",
+        "type": "Rabatt"
+      }
+    ],
+    "industry_glossary_title": "Begrepp för enskild firma",
+    "industry_glossary": [
+      {
+        "term": "Momsbefrielse",
+        "definition": "Om omsättningen är högst 120 000 kr om året kan du slippa moms; fakturan ska då säga att försäljningen är undantagen från momsplikt."
+      },
+      {
+        "term": "F-skatt",
+        "definition": "Visar att du själv betalar din skatt; skriv \"Godkänd för F-skatt\" på fakturan."
+      },
+      {
+        "term": "Förenklad faktura",
+        "definition": "En faktura med färre uppgifter, tillåten upp till 4 000 kr inklusive moms."
+      },
+      {
+        "term": "NE-bilaga",
+        "definition": "Bilagan till inkomstdeklarationen för enskild näringsverksamhet; den gör du i ditt bokföringsprogram."
+      },
+      {
+        "term": "Löpnummer",
+        "definition": "Fakturornas nummerserie, så att varje faktura kan identifieras."
+      }
+    ],
+    "tax_or_compliance_title": "Moms, rot och rut och e-faktura för enskild firma",
+    "tax_or_compliance_text": "De flesta varor och tjänster har 25 % moms, vissa 12 % eller 6 %. Invoicor räknar med en momssats per faktura: säljer du med två satser blir det två fakturor. Säljer du för högst 120 000 kr om året exklusive moms kan du vara befriad från moms; då väljer du 0 % och skriver att försäljningen är undantagen från momsplikt. Gör du rot- eller rutarbete åt privatpersoner ska fakturan visa skattereduktionen och vad kunden själv betalar, och du begär resten från Skatteverket; det kan Invoicor inte, så för de jobben behöver du ett annat program. Mellan företag ska betalning enligt räntelagen ske senast 30 dagar efter kravet, om du inte uttryckligen har gått med på en senare dag. Betalar kunden sent får du ta ut dröjsmålsränta, referensräntan plus 8 procentenheter, och 450 kr i förseningsersättning. En pdf-faktura går bra mellan svenska företag och till privatpersoner. Till offentlig sektor måste fakturan vara en e-faktura (lag 2018:1277, i regel Peppol BIS Billing 3), och Invoicor skapar pdf:er, inte e-fakturor. Fakturorna sparar du i sju år enligt bokföringslagen. Invoicor gör fakturor, inte bokföring: momsdeklaration, NE-bilaga och bokslut sköter du i ett bokföringsprogram eller med en redovisningskonsult.",
+    "faq_title": "Frågor om enskild firma",
+    "faqs": [
+      {
+        "question": "Vem är Invoicor till för?",
+        "answer": "För dig med enskild firma som vill skriva fakturor snabbt, även på språng, och sköter bokföringen i ett annat program eller med en redovisningskonsult. Invoicor gör inte momsdeklaration, NE-bilaga eller rot- och rutavdrag."
+      },
+      {
+        "question": "Hur skriver jag en faktura utan moms?",
+        "answer": "Välj 0 % moms och skriv \"Undantag från momsplikt\" i anteckningarna. Pdf:en skriver ut momsraden med 0,00 kr, och texten förklarar varför."
+      },
+      {
+        "question": "Kan jag fakturera rotarbete?",
+        "answer": "Inte med skattereduktionen: Invoicors faktura kan inte visa rotavdraget och vad kunden själv ska betala, och skickar ingen begäran till Skatteverket. För rot- och rutjobb behöver du ett program som gör det."
+      },
+      {
+        "question": "Kostar det något?",
+        "answer": "Tre fakturor är gratis, utan prenumeration och utan vattenmärke i appen. För fler fakturor finns abonnemang via App Store."
+      },
+      {
+        "question": "Är appen på svenska?",
+        "answer": "Själva appen är på engelska; fakturorna skapar du på svenska eller ett av tio andra språk. Kunder, tjänster och anteckningar skriver du på svenska."
+      }
+    ],
+    "cta_title": "Din nästa faktura från iPhone.",
+    "related": [
+      {
+        "name": "Frilansare",
+        "slug": "faktureringsprogram-frilansare"
+      },
+      {
+        "name": "Konsulter",
+        "slug": "faktureringsprogram-konsult"
+      }
+    ],
+    "templates": ["faktura-utan-moms", "faktura-tjanster"]
+  },
+  {
+    "slug": "faktureringsprogram-frilansare",
+    "translation_of": "freelancers",
+    "industry": "Frilansare",
+    "icon": "Laptop",
+    "color": "purple",
+    "title": "Faktureringsprogram för frilansare | Invoicor",
+    "meta_description": "Faktureringsprogram för frilansare med egen firma: uppdrag, timmar och utlägg på egna rader, EU-kunder med omvänd moms, fakturor på 11 språk. Pdf i iPhone.",
+    "badge_text": "Frilansare med egen firma",
+    "h1": "Faktureringsprogrammet för frilansare: fakturera på kundens språk",
+    "subtitle": "En byrå i Berlin, ett förlag i Malmö, en kund i London: varje kund har sitt språk, sin valuta och sin momsregel. Med Invoicor fakturerar frilansare med egen firma från iPhonen, per uppdrag, timme eller ord, och fakturan kommer på kundens språk. Invoicor gör fakturor, inte bokföring, och skickar inga e-fakturor.",
+    "stats_label": "Frilansare i korthet",
+    "industry_stats": [
+      {
+        "label": "Moms",
+        "value": "25 %, omvänd moms till EU-företag"
+      },
+      {
+        "label": "Fakturering",
+        "value": "Per uppdrag, timme, dag eller ord"
+      },
+      {
+        "label": "Krav",
+        "value": "Egen firma med F-skatt"
+      }
+    ],
+    "industry_mistakes_title": "Misstag frilansare gör på fakturan",
+    "industry_mistake_1_title": "Svensk moms till en utländsk byrå.",
+    "industry_mistake_1_text": "Säljer du en tjänst till ett företag i ett annat EU-land gäller oftast omvänd betalningsskyldighet: ingen svensk moms, båda momsnumren och texten \"Omvänd betalningsskyldighet\". En faktura med 25 % kommer tillbaka.",
+    "industry_mistake_2_title": "Inte säga vad som räknats.",
+    "industry_mistake_2_text": "Ord i källtexten eller måltexten, timmar per vecka eller per moment: säger fakturan inte det, räknar kunden själv och kommer fram till ett annat tal. Skriv enheten och vad som ingår.",
+    "industry_mistake_3_title": "Fakturera utan företag.",
+    "industry_mistake_3_text": "Fakturor skickar du från ett eget företag med F-skatt. Har du inget, går det att fakturera via ett egenanställningsföretag, men då är det deras faktura och inte din, och Invoicor behövs inte.",
+    "features_title": "Så fakturerar frilansare med Invoicor",
+    "feature_1_title": "11 språk, 38 valutor",
+    "feature_1_text": "Fakturan kan vara på svenska, engelska, tyska eller åtta andra språk, i kronor, euro eller pund. Appen själv är på engelska; det är fakturan som byter språk.",
+    "feature_2_title": "Dina priser sparade",
+    "feature_2_text": "Spara dina tjänster per ord, per timme, per dag eller till fast pris, och dina kunder med momsregistreringsnummer. En faktura blir att välja rader och fylla i antal; Invoicor räknar summan.",
+    "feature_3_title": "Betallänk och status",
+    "feature_3_text": "Klistra in din egen PayPal- eller Stripe-länk så syns den på pdf:en; Invoicor tar ingen avgift. Betalda fakturor markerar du som \"Paid\", så ser du vilken byrå som är sen.",
+    "expert_tip_title": "Tips från en frilansare: skicka underlaget med",
+    "expert_tip_text": "Exportera ordräkningen, tidrapporten eller leveranslistan som pdf och skicka den i samma mejl som fakturan. Kunden stämmer av i stället för att fråga, och du får betalt en betalningsomgång tidigare.",
+    "real_scenario_title": "En översättning till en byrå i Berlin",
+    "real_scenario_text": "Du är frilansande översättare med enskild firma och har översatt en användarmanual från tyska för en byrå i Berlin. Du öppnar Invoicor och väljer den sparade byrån: översättning 6 200 ord à 1,40 kr (8 680,00 kr) och korrektur 2 timmar à 650,00 kr (1 300,00 kr). Moms 0 %, att betala 9 980,00 kr. I anteckningarna: \"Omvänd betalningsskyldighet\", ditt och byråns momsregistreringsnummer och leveransdatum. Fakturan går ut på tyska, och tjänsten tar du med i den periodiska sammanställningen.",
+    "line_items_title": "Vanliga rader på en frilansfaktura",
+    "common_line_items": [
+      {
+        "name": "Uppdrag till fast pris",
+        "desc": "Det avtalade resultatet.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Arbete per timme",
+        "desc": "Timmar och period.",
+        "type": "Per timme"
+      },
+      {
+        "name": "Dagpris",
+        "desc": "Antal dagar.",
+        "type": "Per dag"
+      },
+      {
+        "name": "Översättning eller text",
+        "desc": "Antal ord och vad som räknats.",
+        "type": "Per ord"
+      },
+      {
+        "name": "Korrektur eller revidering",
+        "desc": "Omfattning och tid.",
+        "type": "Per timme"
+      },
+      {
+        "name": "Expresstillägg",
+        "desc": "Leveranstid.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Utlägg",
+        "desc": "Köpt för kundens räkning.",
+        "type": "Utlägg"
+      }
+    ],
+    "industry_glossary_title": "Begrepp för frilansare",
+    "industry_glossary": [
+      {
+        "term": "F-skatt",
+        "definition": "Visar att du själv betalar din skatt; kunden ska då inte dra skatt på din ersättning."
+      },
+      {
+        "term": "Egenanställning",
+        "definition": "Att fakturera via ett företag som anställer dig per uppdrag, i stället för att ha en egen firma."
+      },
+      {
+        "term": "Omvänd betalningsskyldighet",
+        "definition": "Vid tjänster till ett företag i ett annat EU-land redovisar köparen momsen."
+      },
+      {
+        "term": "Periodisk sammanställning",
+        "definition": "Rapporten till Skatteverket om tjänster till företag i andra EU-länder."
+      },
+      {
+        "term": "Momsbefrielse",
+        "definition": "Med en omsättning på högst 120 000 kr om året kan du slippa moms."
+      }
+    ],
+    "tax_or_compliance_title": "Moms, utländska kunder och e-faktura",
+    "tax_or_compliance_text": "Tjänster i Sverige har normalt 25 % moms. Till ett företag i ett annat EU-land gäller oftast omvänd betalningsskyldighet: ingen svensk moms, båda momsregistreringsnumren och texten \"Omvänd betalningsskyldighet\", och tjänsten tas med i den periodiska sammanställningen. För kunder utanför EU, fråga din redovisningskonsult vilken text som ska stå. Säljer du för högst 120 000 kr om året kan du vara befriad från moms. Invoicor räknar med en momssats per faktura. Mellan företag ska betalning enligt räntelagen ske senast 30 dagar efter kravet, om du inte uttryckligen har gått med på en senare dag. Betalar kunden sent får du ta ut dröjsmålsränta, referensräntan plus 8 procentenheter, och 450 kr i förseningsersättning. En pdf-faktura går bra mellan svenska företag och till privatpersoner. Till offentlig sektor måste fakturan vara en e-faktura (lag 2018:1277, i regel Peppol BIS Billing 3), och Invoicor skapar pdf:er, inte e-fakturor. Fakturorna sparar du i sju år enligt bokföringslagen. Invoicor gör fakturor, inte bokföring: momsdeklaration, NE-bilaga och bokslut sköter du i ett bokföringsprogram eller med en redovisningskonsult.",
+    "faq_title": "Frågor från frilansare",
+    "faqs": [
+      {
+        "question": "Vem är Invoicor till för?",
+        "answer": "För frilansare med egen firma som fakturerar svenska och utländska kunder och vill göra det snabbt, på kundens språk. Tidrapportering, bokföring och e-fakturor ingår inte."
+      },
+      {
+        "question": "Behöver jag ett eget företag?",
+        "answer": "Ja, för att skicka egna fakturor behöver du ett företag, ofta en enskild firma med F-skatt. Utan företag kan du fakturera via ett egenanställningsföretag, men då står deras namn på fakturan."
+      },
+      {
+        "question": "Hur fakturerar jag en kund i ett annat EU-land?",
+        "answer": "Välj 0 % moms och skriv \"Omvänd betalningsskyldighet\" och båda momsregistreringsnumren i anteckningarna. Pdf:en skriver ut momsraden med 0,00 kr, och texten förklarar varför."
+      },
+      {
+        "question": "Kan jag fakturera i euro?",
+        "answer": "Ja. Välj valuta per faktura bland 38. Hur du bokför beloppet i kronor tar du med din redovisningskonsult."
+      },
+      {
+        "question": "Kan jag göra en offert?",
+        "answer": "Nej. Invoicor gör bara fakturor. Skriv offerten som vanligt och hänvisa till den i fakturans anteckningar, så ser kunden att rader och priser stämmer."
+      }
+    ],
+    "cta_title": "Din nästa frilansfaktura från iPhone.",
+    "related": [
+      {
+        "name": "Konsulter",
+        "slug": "faktureringsprogram-konsult"
+      },
+      {
+        "name": "Enskild firma",
+        "slug": "faktureringsprogram-enskild-firma"
+      }
+    ],
+    "templates": ["faktura-frilans", "vidarefakturering-utlagg"]
+  }
+]
