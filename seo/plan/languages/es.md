@@ -2308,322 +2308,192 @@
 
 ## I1–I20 in Spanish
 
-[ ] Industry pages 1–20 (built) · 0/20 live in es
+[ ] Industry pages 1–20 (built) · 8/11 live in es
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
 ### I1-es · /industries/plumbers-hvac → Spanish
 
-- [ ] **Live in es**
+- [x] **Live in es**: /es/sectores/programa-facturacion-fontaneros
 - **English page:** [invoice app for plumbers](https://invoicor.com/industries/plumbers-hvac) (live: use it as the source)
 - **Search words:** "programa de facturación para [plumbers, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### I2-es · /industries/freelance-designers → Spanish
 
-- [ ] **Live in es**
+- [ ] **Live in es**: /es/sectores/programa-facturacion-disenadores-graficos
 - **English page:** [invoicing app for freelance designers](https://invoicor.com/industries/freelance-designers) (live: use it as the source)
 - **Search words:** "programa de facturación para [invoicing app for freelance designers, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### I3-es · /industries/landscaping-lawn-care → Spanish
 
-- [ ] **Live in es**
+- [x] **Live in es**: /es/sectores/programa-facturacion-jardineros
 - **English page:** [landscaping invoicing software](https://invoicor.com/industries/landscaping-lawn-care) (live: use it as the source)
 - **Search words:** "programa de facturación para [landscaping invoicing software, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### I4-es · /industries/electricians → Spanish
 
-- [ ] **Live in es**
+- [x] **Live in es**: /es/sectores/programa-facturacion-electricistas
 - **English page:** [invoice app for electricians](https://invoicor.com/industries/electricians) (live: use it as the source)
 - **Search words:** "programa de facturación para [electricians, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### I5-es · /industries/general-contractors → Spanish
 
-- [ ] **Live in es**
+- [x] **Live in es**: /es/sectores/programa-facturacion-reformas
 - **English page:** [invoice app for contractors](https://invoicor.com/industries/general-contractors) (live: use it as the source)
 - **Search words:** "programa de facturación para [contractors, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### I6-es · /industries/photographers-videographers → Spanish
 
-- [ ] **Live in es**
+- [x] **Live in es**: /es/sectores/programa-facturacion-fotografos
 - **English page:** [invoicing software for photographers](https://invoicor.com/industries/photographers-videographers) (live: use it as the source)
 - **Search words:** "programa de facturación para [invoicing software for photographers, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### I7-es · /industries/consultants-coaches → Spanish
 
-- [ ] **Live in es**
+- [ ] **Live in es**: /es/sectores/programa-facturacion-consultores
 - **English page:** [invoicing software for consultants](https://invoicor.com/industries/consultants-coaches) (live: use it as the source)
 - **Search words:** "programa de facturación para [invoicing software for consultants, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### I8-es · /industries/cleaning-services → Spanish
 
-- [ ] **Live in es**
+- [x] **Live in es**: /es/sectores/programa-facturacion-empresas-limpieza
 - **English page:** [invoice app for cleaning business](https://invoicor.com/industries/cleaning-services) (live: use it as the source)
 - **Search words:** "programa de facturación para [cleaning business, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### I9-es · /industries/personal-trainers → Spanish
 
-- [ ] **Live in es**
+- [ ] **Live in es**: /es/sectores/programa-facturacion-entrenadores-personales
 - **English page:** [invoicing for personal trainers](https://invoicor.com/industries/personal-trainers) (live: use it as the source)
 - **Search words:** "programa de facturación para [invoicing for personal trainers, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### I10-es · /industries/auto-detailing-mechanics → Spanish
+- ~~**I10-es** /industries/auto-detailing-mechanics~~ skipped in es: parked 2026-11-30 (demand gate, es): specialist DMS expected (vehicle file, orden de reparación, resguardo de depósito under RD 1457/1986); the template factura-taller-mecanico serves the document
 
-- [ ] **Live in es**
-- **English page:** [invoice app for mechanics](https://invoicor.com/industries/auto-detailing-mechanics) (live: use it as the source)
-- **Search words:** "programa de facturación para [mechanics, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I11-es · /industries/roofers → Spanish
-
-- [ ] **Live in es**
-- **English page:** [roofing invoice app](https://invoicor.com/industries/roofers) (live: use it as the source)
-- **Search words:** "programa de facturación para [roofing invoice app, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I11-es** /industries/roofers~~ skipped in es: parked 2026-11-30 (demand gate, es): weak: consumer price guides, few software pages
 
 ### I12-es · /industries/painters → Spanish
 
-- [ ] **Live in es**
+- [x] **Live in es**: /es/sectores/programa-facturacion-pintores
 - **English page:** [invoice app for painters](https://invoicor.com/industries/painters) (live: use it as the source)
 - **Search words:** "programa de facturación para [painters, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### I13-es · /industries/web-developers → Spanish
-
-- [ ] **Live in es**
-- **English page:** [invoice app for freelance developers](https://invoicor.com/industries/web-developers) (live: use it as the source)
-- **Search words:** "programa de facturación para [freelance developers, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I13-es** /industries/web-developers~~ skipped in es: parked 2026-11-30 (demand gate, es): weak dedicated demand, and B2B with 15 % retention, which Invoicor lacks
 
 ### I14-es · /industries/tutors → Spanish
 
-- [ ] **Live in es**
+- [x] **Live in es**: /es/sectores/programa-facturacion-clases-particulares
 - **English page:** [invoice app for tutors](https://invoicor.com/industries/tutors) (live: use it as the source)
 - **Search words:** "programa de facturación para [tutors, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### I15-es · /industries/caterers → Spanish
+- ~~**I15-es** /industries/caterers~~ skipped in es: parked 2026-11-30 (demand gate, es): weak and Latin American results; event software expected and mixed 10/21 % rates
 
-- [ ] **Live in es**
-- **English page:** [invoice app for caterers](https://invoicor.com/industries/caterers) (live: use it as the source)
-- **Search words:** "programa de facturación para [caterers, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I16-es** /industries/movers~~ skipped in es: parked 2026-11-30 (demand gate, es): no Spanish vendor pages
 
-### I16-es · /industries/movers → Spanish
+- ~~**I17-es** /industries/pest-control~~ skipped in es: parked 2026-11-30 (demand gate, es): regulated treatment certificates (ROESB) and recurring contracts; weak demand
 
-- [ ] **Live in es**
-- **English page:** [invoice app for movers](https://invoicor.com/industries/movers) (live: use it as the source)
-- **Search words:** "programa de facturación para [movers, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I18-es** /industries/virtual-assistants~~ skipped in es: parked 2026-11-30 (demand gate, es): no Spanish demand; B2B with possible retention
 
-### I17-es · /industries/pest-control → Spanish
+- ~~**I19-es** /industries/pet-care~~ skipped in es: parked 2026-11-30 (demand gate, es): booking and TPV expected; thin demand
 
-- [ ] **Live in es**
-- **English page:** [pest control invoicing software](https://invoicor.com/industries/pest-control) (live: use it as the source)
-- **Search words:** "programa de facturación para [pest control invoicing software, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I18-es · /industries/virtual-assistants → Spanish
-
-- [ ] **Live in es**
-- **English page:** [invoice app for virtual assistants](https://invoicor.com/industries/virtual-assistants) (live: use it as the source)
-- **Search words:** "programa de facturación para [virtual assistants, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I19-es · /industries/pet-care → Spanish
-
-- [ ] **Live in es**
-- **English page:** [invoice app for dog walkers](https://invoicor.com/industries/pet-care) (live: use it as the source)
-- **Search words:** "programa de facturación para [dog walkers, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I20-es · /industries/hair-makeup-artists → Spanish
-
-- [ ] **Live in es**
-- **English page:** [invoice app for makeup artists](https://invoicor.com/industries/hair-makeup-artists) (live: use it as the source)
-- **Search words:** "programa de facturación para [makeup artists, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I20-es** /industries/hair-makeup-artists~~ skipped in es: parked 2026-11-30 (demand gate, es): salons run on booking and TPV tickets (Booksy, Treatwell, Flowww)
 
 ## I21–I32 in Spanish
 
-[ ] Industry pages 21–32 (built) · 0/12 live in es
+[x] Industry pages 21–32 (built) · 2/2 live in es
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
 ### I21-es · /industries/carpenters → Spanish
 
-- [ ] **Live in es**
+- [x] **Live in es**: /es/sectores/programa-facturacion-carpinteros
 - **English page:** [invoice app for carpenters](https://invoicor.com/industries/carpenters) (live: use it as the source)
 - **Search words:** "programa de facturación para [carpenters, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### I22-es · /industries/flooring-installers → Spanish
+- ~~**I22-es** /industries/flooring-installers~~ skipped in es: parked 2026-11-30 (demand gate, es): no software demand
 
-- [ ] **Live in es**
-- **English page:** [invoice app for flooring installers](https://invoicor.com/industries/flooring-installers) (live: use it as the source)
-- **Search words:** "programa de facturación para [flooring installers, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I23-es** /industries/tile-installers~~ skipped in es: parked 2026-11-30 (demand gate, es): no trade-specific demand; covered by the reformas page
 
-### I23-es · /industries/tile-installers → Spanish
+- ~~**I24-es** /industries/masons~~ skipped in es: parked 2026-11-30 (demand gate, es): generic construction results; small homeowner work is covered by the reformas page
 
-- [ ] **Live in es**
-- **English page:** [invoice app for tile installers](https://invoicor.com/industries/tile-installers) (live: use it as the source)
-- **Search words:** "programa de facturación para [tile installers, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I25-es** /industries/pool-service~~ skipped in es: parked 2026-11-30 (demand gate, es): field-service suites with routes and recurring billing expected
 
-### I24-es · /industries/masons → Spanish
+- ~~**I26-es** /industries/window-cleaners~~ skipped in es: parked 2026-11-30 (demand gate, es): generic cleaning results; covered by the limpieza page
 
-- [ ] **Live in es**
-- **English page:** [invoice app for masons](https://invoicor.com/industries/masons) (live: use it as the source)
-- **Search words:** "programa de facturación para [masons, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I27-es** /industries/pressure-washing~~ skipped in es: parked 2026-11-30 (demand gate, es): no software demand
 
-### I25-es · /industries/pool-service → Spanish
+- ~~**I28-es** /industries/tree-service~~ skipped in es: parked 2026-11-30 (demand gate, es): thin; covered by the jardineros page
 
-- [ ] **Live in es**
-- **English page:** [invoice app for pool service companies](https://invoicor.com/industries/pool-service) (live: use it as the source)
-- **Search words:** "programa de facturación para [pool service companies, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I26-es · /industries/window-cleaners → Spanish
-
-- [ ] **Live in es**
-- **English page:** [invoice app for window cleaners](https://invoicor.com/industries/window-cleaners) (live: use it as the source)
-- **Search words:** "programa de facturación para [window cleaners, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I27-es · /industries/pressure-washing → Spanish
-
-- [ ] **Live in es**
-- **English page:** [invoice app for pressure washing businesses](https://invoicor.com/industries/pressure-washing) (live: use it as the source)
-- **Search words:** "programa de facturación para [pressure washing businesses, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I28-es · /industries/tree-service → Spanish
-
-- [ ] **Live in es**
-- **English page:** [invoice app for tree service companies](https://invoicor.com/industries/tree-service) (live: use it as the source)
-- **Search words:** "programa de facturación para [tree service companies, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I29-es · /industries/snow-removal → Spanish
-
-- [ ] **Live in es**
-- **English page:** [invoice app for snow removal businesses](https://invoicor.com/industries/snow-removal) (live: use it as the source)
-- **Search words:** "programa de facturación para [snow removal businesses, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I29-es** /industries/snow-removal~~ skipped in es: parked 2026-11-30 (demand gate, es): no Spanish market
 
 ### I30-es · /industries/locksmiths → Spanish
 
-- [ ] **Live in es**
+- [x] **Live in es**: /es/sectores/programa-facturacion-cerrajeros
 - **English page:** [invoice app for locksmiths](https://invoicor.com/industries/locksmiths) (live: use it as the source)
 - **Search words:** "programa de facturación para [locksmiths, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### I31-es · /industries/appliance-repair → Spanish
+- ~~**I31-es** /industries/appliance-repair~~ skipped in es: parked 2026-11-30 (demand gate, es): SAT software with work orders expected; consumer repair rules
 
-- [ ] **Live in es**
-- **English page:** [invoice app for appliance repair technicians](https://invoicor.com/industries/appliance-repair) (live: use it as the source)
-- **Search words:** "programa de facturación para [appliance repair technicians, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I32-es · /industries/junk-removal → Spanish
-
-- [ ] **Live in es**
-- **English page:** [invoice app for junk removal businesses](https://invoicor.com/industries/junk-removal) (live: use it as the source)
-- **Search words:** "programa de facturación para [junk removal businesses, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I32-es** /industries/junk-removal~~ skipped in es: parked 2026-11-30 (demand gate, es): no software demand
 
 ## I33–I43 in Spanish
 
-[ ] Industry pages 33–43 (built) · 0/11 live in es
+[ ] Industry pages 33–43 (built) · 1/4 live in es
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
-### I33-es · /industries/carpet-cleaners → Spanish
-
-- [ ] **Live in es**
-- **English page:** [invoice app for carpet cleaners](https://invoicor.com/industries/carpet-cleaners) (live: use it as the source)
-- **Search words:** "programa de facturación para [carpet cleaners, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I33-es** /industries/carpet-cleaners~~ skipped in es: parked 2026-11-30 (demand gate, es): no dedicated demand; covered by the limpieza page
 
 ### I34-es · /industries/interior-designers → Spanish
 
-- [ ] **Live in es**
+- [x] **Live in es**: /es/sectores/programa-facturacion-interioristas
 - **English page:** [invoice app for interior designers](https://invoicor.com/industries/interior-designers) (live: use it as the source)
 - **Search words:** "programa de facturación para [interior designers, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### I35-es · /industries/djs → Spanish
 
-- [ ] **Live in es**
+- [ ] **Live in es**: /es/sectores/programa-facturacion-djs
 - **English page:** [invoice app for djs](https://invoicor.com/industries/djs) (live: use it as the source)
 - **Search words:** "programa de facturación para [djs, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### I36-es · /industries/event-planners → Spanish
+- ~~**I36-es** /industries/event-planners~~ skipped in es: parked 2026-11-30 (demand gate, es): thin Spanish pages; the template was parked too (retention when billing businesses)
 
-- [ ] **Live in es**
-- **English page:** [invoice app for event planners](https://invoicor.com/industries/event-planners) (live: use it as the source)
-- **Search words:** "programa de facturación para [event planners, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I37-es** /industries/florists~~ skipped in es: parked 2026-11-30 (demand gate, es): retail: TPV, tickets and specialist POS expected
 
-### I37-es · /industries/florists → Spanish
-
-- [ ] **Live in es**
-- **English page:** [invoice app for florists](https://invoicor.com/industries/florists) (live: use it as the source)
-- **Search words:** "programa de facturación para [florists, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I38-es · /industries/massage-therapists → Spanish
-
-- [ ] **Live in es**
-- **English page:** [invoice app for massage therapists](https://invoicor.com/industries/massage-therapists) (live: use it as the source)
-- **Search words:** "programa de facturación para [massage therapists, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I38-es** /industries/massage-therapists~~ skipped in es: parked 2026-11-30 (demand gate, es): masajista has no demand; fisio is healthcare (IVA exempt) with clinic software
 
 ### I39-es · /industries/translators → Spanish
 
-- [ ] **Live in es**
+- [ ] **Live in es**: /es/sectores/programa-facturacion-traductores
 - **English page:** [invoice app for translators](https://invoicor.com/industries/translators) (live: use it as the source)
 - **Search words:** "programa de facturación para [translators, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### I40-es · /industries/copywriters → Spanish
 
-- [ ] **Live in es**
+- [ ] **Live in es**: /es/sectores/programa-facturacion-redactores
 - **English page:** [invoice app for copywriters](https://invoicor.com/industries/copywriters) (live: use it as the source)
 - **Search words:** "programa de facturación para [copywriters, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### I41-es · /industries/social-media-managers → Spanish
+- ~~**I41-es** /industries/social-media-managers~~ skipped in es: parked 2026-11-30 (demand gate, es): weak; B2B retainers with retention and recurring billing
 
-- [ ] **Live in es**
-- **English page:** [invoice app for social media managers](https://invoicor.com/industries/social-media-managers) (live: use it as the source)
-- **Search words:** "programa de facturación para [social media managers, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I42-es** /industries/music-teachers~~ skipped in es: parked 2026-11-30 (demand gate, es): unclear IVA exemption and school software; recurring tuition
 
-### I42-es · /industries/music-teachers → Spanish
-
-- [ ] **Live in es**
-- **English page:** [invoice app for music teachers](https://invoicor.com/industries/music-teachers) (live: use it as the source)
-- **Search words:** "programa de facturación para [music teachers, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I43-es · /industries/bookkeepers → Spanish
-
-- [ ] **Live in es**
-- **English page:** [invoice app for bookkeepers](https://invoicor.com/industries/bookkeepers) (live: use it as the source)
-- **Search words:** "programa de facturación para [bookkeepers, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I43-es** /industries/bookkeepers~~ skipped in es: parked 2026-11-30 (demand gate, es): wrong intent: practice software for advisers; professionals with retention
 
 ## I44–I53 in Spanish
 
@@ -3176,33 +3046,15 @@
 
 ## I144–I152 in Spanish
 
-[ ] Who invoices: self-employed, freelancers, sellers · 0/3 live in es
+[ ] Who invoices: self-employed, freelancers, sellers · 0/0 live in es
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
-### I144-es · /industries/self-employed → Spanish
+- ~~**I144-es** /industries/self-employed~~ skipped in es: parked 2026-11-30 (demand gate, es): head term owned by big brands, leading with Verifactu; many autónomos need the IRPF line
 
-- [ ] **Live in es**
-- **English page:** [invoice app for self employed](https://invoicor.com/industries/self-employed) (live: use it as the source)
-- **Search words:** "programa de facturación para [self employed, in Spanish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The self-employed and UK/AU sole traders in any trade: a professional invoice from the phone, the no-VAT note below the threshold, numbering that survives a tax inspection, invoices in the client's currency. Honest: no bookkeeping or tax returns (link accounting compares).
-- **Don't:** The template's content (/templates/freelance-invoice, /templates/no-vat-invoice): link it, don't repeat it; features outside BRAND.md §10.
+- ~~**I145-es** /industries/freelancers~~ skipped in es: parked 2026-11-30 (demand gate, es): head term; freelancers mostly bill businesses with retention
 
-### I145-es · /industries/freelancers → Spanish
-
-- [ ] **Live in es**
-- **English page:** [invoice app for freelancers](https://invoicor.com/industries/freelancers) (live: use it as the source)
-- **Search words:** "programa de facturación para [freelancers, in Spanish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Freelancers across fields: foreign clients (currencies, languages, reverse charge), project, hourly and day-rate invoices, chasing payment by re-sending the PDF. Parent of the field pages (designers, developers, writers): link them.
-- **Don't:** The template's content (/templates/freelance-invoice, /templates/hourly-invoice, /templates/day-rate-invoice): link it, don't repeat it; features outside BRAND.md §10.
-
-### I147-es · /industries/tradespeople → Spanish
-
-- [ ] **Live in es**
-- **English page:** [invoice app for tradespeople](https://invoicor.com/industries/tradespeople) (live: use it as the source)
-- **Search words:** "programa de facturación para [tradespeople, in Spanish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): UK, Irish, Australian and NZ tradespeople (the word they search): labour and materials, CIS or GST notes (hedge, link the country pages), invoicing on site before leaving. Link the trade pages (plumbers, electricians, carpenters).
-- **Don't:** The template's content (/templates/labor-and-materials-invoice): link it, don't repeat it; features outside BRAND.md §10.
+- ~~**I147-es** /industries/tradespeople~~ skipped in es: parked 2026-11-30 (demand gate, es): head term with the same intent as reformas; the trade pages cover it trade by trade
 
 ## I153–I162 in Spanish
 
@@ -4699,7 +4551,7 @@
 
 ## P1–P9 in Spanish
 
-[ ] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 4/8 live in es
+[ ] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 5/8 live in es
 
 - **For every home page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every hub page:** The same facts (BRAND.md §10), written naturally in that language.
@@ -4724,7 +4576,7 @@
 
 ### P3-es · /industries → Spanish
 
-- [ ] **Live in es**
+- [x] **Live in es**: /es/sectores
 - **English page:** [invoicing software by industry](https://invoicor.com/industries) (live: use it as the source)
 - **Search words:** the Spanish term for "invoicing software by industry"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.

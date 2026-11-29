@@ -884,12 +884,12 @@
     "hash": "c440c7d523423aa3"
   },
   "/es/plantillas/factura-carpintero": {
-    "updated": "2026-11-28",
-    "hash": "47097d7c222c4d51"
+    "updated": "2026-11-30",
+    "hash": "6b9a75a25d198db8"
   },
   "/es/plantillas/factura-clases-particulares": {
-    "updated": "2026-11-28",
-    "hash": "0ea516655eda9490"
+    "updated": "2026-11-30",
+    "hash": "bc96234c57e8cacd"
   },
   "/es/plantillas/factura-comercial-exportacion": {
     "updated": "2026-11-28",
@@ -908,40 +908,40 @@
     "hash": "0f225fbbf7e765b4"
   },
   "/es/plantillas/factura-electricista": {
-    "updated": "2026-11-28",
-    "hash": "4ca957ae4bfcb6ef"
+    "updated": "2026-11-30",
+    "hash": "b65f0fc20ce45a02"
   },
   "/es/plantillas/factura-fontanero": {
-    "updated": "2026-11-28",
-    "hash": "3f94a9a6e59644b4"
+    "updated": "2026-11-30",
+    "hash": "f4515bdb7465ee0c"
   },
   "/es/plantillas/factura-fotografo": {
-    "updated": "2026-11-28",
-    "hash": "2374339a87c1e8bd"
+    "updated": "2026-11-30",
+    "hash": "68d8dfa028a6127a"
   },
   "/es/plantillas/factura-jardinero": {
-    "updated": "2026-11-28",
-    "hash": "63498fc353a1759e"
+    "updated": "2026-11-30",
+    "hash": "eb0c5a85b4c996ba"
   },
   "/es/plantillas/factura-limpieza": {
-    "updated": "2026-11-28",
-    "hash": "60821da7983ec069"
+    "updated": "2026-11-30",
+    "hash": "a39fc89cce572e46"
   },
   "/es/plantillas/factura-mano-de-obra-y-materiales": {
     "updated": "2026-11-28",
     "hash": "a24535751384ce27"
   },
   "/es/plantillas/factura-pintor": {
-    "updated": "2026-11-28",
-    "hash": "f5b882fc9dd41c65"
+    "updated": "2026-11-30",
+    "hash": "bb2eda7fc165ac8a"
   },
   "/es/plantillas/factura-recurrente": {
     "updated": "2026-11-28",
     "hash": "0eab0f60c3894544"
   },
   "/es/plantillas/factura-reformas": {
-    "updated": "2026-11-28",
-    "hash": "0306c8f4da425595"
+    "updated": "2026-11-30",
+    "hash": "88a2ef2390466f47"
   },
   "/es/plantillas/factura-sin-iva": {
     "updated": "2026-11-28",
@@ -958,6 +958,54 @@
   "/es/requisitos-factura": {
     "updated": "2026-11-29",
     "hash": "1f041851c5b8da62"
+  },
+  "/es/sectores": {
+    "updated": "2026-11-30",
+    "hash": "d70cfec7b8887419"
+  },
+  "/es/sectores/programa-facturacion-carpinteros": {
+    "updated": "2026-11-30",
+    "hash": "dc6788439d648370"
+  },
+  "/es/sectores/programa-facturacion-cerrajeros": {
+    "updated": "2026-11-30",
+    "hash": "e4b0ea57ed0fbba0"
+  },
+  "/es/sectores/programa-facturacion-clases-particulares": {
+    "updated": "2026-11-30",
+    "hash": "af1671b8b40370fd"
+  },
+  "/es/sectores/programa-facturacion-electricistas": {
+    "updated": "2026-11-30",
+    "hash": "58df9f0a69f75bbb"
+  },
+  "/es/sectores/programa-facturacion-empresas-limpieza": {
+    "updated": "2026-11-30",
+    "hash": "5e38b681a7c44cad"
+  },
+  "/es/sectores/programa-facturacion-fontaneros": {
+    "updated": "2026-11-30",
+    "hash": "260d0644c1218cf3"
+  },
+  "/es/sectores/programa-facturacion-fotografos": {
+    "updated": "2026-11-30",
+    "hash": "cb4a84b61b494466"
+  },
+  "/es/sectores/programa-facturacion-interioristas": {
+    "updated": "2026-11-30",
+    "hash": "838b4adaf3159721"
+  },
+  "/es/sectores/programa-facturacion-jardineros": {
+    "updated": "2026-11-30",
+    "hash": "08a3eca16c13dec9"
+  },
+  "/es/sectores/programa-facturacion-pintores": {
+    "updated": "2026-11-30",
+    "hash": "9073fb6a67dbd3ba"
+  },
+  "/es/sectores/programa-facturacion-reformas": {
+    "updated": "2026-11-30",
+    "hash": "7344845ee4355748"
   },
   "/es/sobre-nosotros": {
     "updated": "2026-11-28",

@@ -1145,7 +1145,8 @@
       "factura-mano-de-obra-y-materiales",
       "factura-de-anticipo",
       "factura-con-suplidos"
-    ]
+    ],
+    "industry": "programa-facturacion-fontaneros"
   },
   {
     "slug": "factura-electricista",
@@ -1301,7 +1302,8 @@
       "factura-mano-de-obra-y-materiales",
       "factura-de-anticipo",
       "factura-subcontratista"
-    ]
+    ],
+    "industry": "programa-facturacion-electricistas"
   },
   {
     "slug": "factura-pintor",
@@ -1457,7 +1459,8 @@
       "factura-mano-de-obra-y-materiales",
       "factura-de-anticipo",
       "factura-subcontratista"
-    ]
+    ],
+    "industry": "programa-facturacion-pintores"
   },
   {
     "slug": "factura-carpintero",
@@ -1613,7 +1616,8 @@
       "factura-mano-de-obra-y-materiales",
       "factura-de-anticipo",
       "factura-de-venta"
-    ]
+    ],
+    "industry": "programa-facturacion-carpinteros"
   },
   {
     "slug": "factura-reformas",
@@ -1781,7 +1785,8 @@
       "factura-mano-de-obra-y-materiales",
       "factura-de-anticipo",
       "factura-subcontratista"
-    ]
+    ],
+    "industry": "programa-facturacion-reformas"
   },
   {
     "slug": "factura-jardinero",
@@ -1911,7 +1916,12 @@
         "slug": "factura-limpieza"
       }
     ],
-    "invoice_types": ["factura-recurrente", "factura-mano-de-obra-y-materiales", "factura-de-venta"]
+    "invoice_types": [
+      "factura-recurrente",
+      "factura-mano-de-obra-y-materiales",
+      "factura-de-venta"
+    ],
+    "industry": "programa-facturacion-jardineros"
   },
   {
     "slug": "factura-limpieza",
@@ -2035,7 +2045,8 @@
         "slug": "factura-jardinero"
       }
     ],
-    "invoice_types": ["factura-recurrente", "factura-con-suplidos", "factura-sin-iva"]
+    "invoice_types": ["factura-recurrente", "factura-con-suplidos", "factura-sin-iva"],
+    "industry": "programa-facturacion-empresas-limpieza"
   },
   {
     "slug": "factura-taller-mecanico",
@@ -2311,7 +2322,8 @@
         "slug": "factura-clases-particulares"
       }
     ],
-    "invoice_types": ["factura-de-anticipo", "factura-con-suplidos", "factura-sin-iva"]
+    "invoice_types": ["factura-de-anticipo", "factura-con-suplidos", "factura-sin-iva"],
+    "industry": "programa-facturacion-fotografos"
   },
   {
     "slug": "factura-clases-particulares",
@@ -2429,6 +2441,7 @@
         "slug": "factura-fotografo"
       }
     ],
-    "invoice_types": ["factura-recurrente", "factura-sin-iva", "factura-de-anticipo"]
+    "invoice_types": ["factura-recurrente", "factura-sin-iva", "factura-de-anticipo"],
+    "industry": "programa-facturacion-clases-particulares"
   }
 ]
