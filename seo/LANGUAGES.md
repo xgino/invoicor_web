@@ -7,7 +7,7 @@
 > `npm run pages:gaps -- de` (a language), `-- de D` (and a letter). Data: [pages/](pages/);
 > then `npm run pages`.
 
-**538 language versions missing** for 113 of 170 live pages · 538 can be written now, 0 wait for a task (the **Needs** column).
+**525 language versions missing** for 113 of 170 live pages · 525 can be written now, 0 wait for a task (the **Needs** column).
 
 Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet), **–** parked on purpose (no local demand; the reason is in its row).
 
@@ -17,7 +17,7 @@ Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | [T · Trade templates](#t-trade-templates) | 65 | 13 | 192 | none | 20 | 34 | 33 | 26 | 15 | 24 | 40 |  |  |  |
 | [D · Invoice types (general documents)](#d-invoice-types-general-documents) | 14 | 6 | 10 | none |  | 3 |  |  |  |  | 7 |  |  |  |
-| [I · Industry pages ("invoice app for …")](#i-industry-pages-invoice-app-for-) | 46 | 0 | 289 | none | 13 | 46 | 46 | 46 | 46 | 46 | 46 |  |  |  |
+| [I · Industry pages ("invoice app for …")](#i-industry-pages-invoice-app-for-) | 46 | 0 | 276 | none |  | 46 | 46 | 46 | 46 | 46 | 46 |  |  |  |
 | [TL · Free tools](#tl-free-tools) | 15 | 15 | 0 | none |  |  |  |  |  |  |  |  |  |  |
 | [CT · Country pages (English)](#ct-country-pages-english) | 1 | 1 | 0 | none |  |  |  |  |  |  |  |  |  |  |
 | [G · Generators](#g-generators) | 9 | 9 | 0 | none |  |  |  |  |  |  |  |  |  |  |
@@ -118,7 +118,7 @@ Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet
 | ID | Page | Needs | de | es | fr | nl | sv | da | nb | it | pt | pl |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | I1 | /industries/plumbers-hvac |  | ✓ | · | · | · | · | · | · | – | – | – |
-| I2 | /industries/freelance-designers |  | ◦ | · | · | · | · | · | · | – | – | – |
+| I2 | /industries/freelance-designers |  | ✓ | · | · | · | · | · | · | – | – | – |
 | I3 | /industries/landscaping-lawn-care |  | ✓ | · | · | · | · | · | · | – | – | – |
 | I4 | /industries/electricians |  | ✓ | · | · | · | · | · | · | – | – | – |
 | I5 | /industries/general-contractors |  | – | · | · | · | · | · | · | – | – | – |
@@ -127,20 +127,20 @@ Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet
 | I8 | /industries/cleaning-services |  | ✓ | · | · | · | · | · | · | – | – | – |
 | I9 | /industries/personal-trainers |  | ✓ | · | · | · | · | · | · | – | – | – |
 | I10 | /industries/auto-detailing-mechanics |  | – | · | · | · | · | · | · | – | – | – |
-| I11 | /industries/roofers |  | ◦ | · | · | · | · | · | · | – | – | – |
+| I11 | /industries/roofers |  | ✓ | · | · | · | · | · | · | – | – | – |
 | I12 | /industries/painters |  | ✓ | · | · | · | · | · | · | – | – | – |
-| I13 | /industries/web-developers |  | ◦ | · | · | · | · | · | · | – | – | – |
+| I13 | /industries/web-developers |  | ✓ | · | · | · | · | · | · | – | – | – |
 | I14 | /industries/tutors |  | – | · | · | · | · | · | · | – | – | – |
-| I15 | /industries/caterers |  | ◦ | · | · | · | · | · | · | – | – | – |
+| I15 | /industries/caterers |  | – | · | · | · | · | · | · | – | – | – |
 | I16 | /industries/movers |  | – | · | · | · | · | · | · | – | – | – |
 | I17 | /industries/pest-control |  | – | · | · | · | · | · | · | – | – | – |
 | I18 | /industries/virtual-assistants |  | – | · | · | · | · | · | · | – | – | – |
 | I19 | /industries/pet-care |  | – | · | · | · | · | · | · | – | – | – |
 | I20 | /industries/hair-makeup-artists |  | – | · | · | · | · | · | · | – | – | – |
-| I21 | /industries/carpenters |  | ◦ | · | · | · | · | · | · | – | – | – |
-| I22 | /industries/flooring-installers |  | ◦ | · | · | · | · | · | · | – | – | – |
+| I21 | /industries/carpenters |  | ✓ | · | · | · | · | · | · | – | – | – |
+| I22 | /industries/flooring-installers |  | ✓ | · | · | · | · | · | · | – | – | – |
 | I23 | /industries/tile-installers |  | ✓ | · | · | · | · | · | · | – | – | – |
-| I24 | /industries/masons |  | ◦ | · | · | · | · | · | · | – | – | – |
+| I24 | /industries/masons |  | ✓ | · | · | · | · | · | · | – | – | – |
 | I25 | /industries/pool-service |  | – | · | · | · | · | · | · | – | – | – |
 | I26 | /industries/window-cleaners |  | – | · | · | · | · | · | · | – | – | – |
 | I27 | /industries/pressure-washing |  | – | · | · | · | · | · | · | – | – | – |
@@ -154,15 +154,15 @@ Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet
 | I35 | /industries/djs |  | ✓ | · | · | · | · | · | · | – | – | – |
 | I36 | /industries/event-planners |  | – | · | · | · | · | · | · | – | – | – |
 | I37 | /industries/florists |  | – | · | · | · | · | · | · | – | – | – |
-| I38 | /industries/massage-therapists |  | ◦ | · | · | · | · | · | · | – | – | – |
-| I39 | /industries/translators |  | ◦ | · | · | · | · | · | · | – | – | – |
-| I40 | /industries/copywriters |  | ◦ | · | · | · | · | · | · | – | – | – |
+| I38 | /industries/massage-therapists |  | ✓ | · | · | · | · | · | · | – | – | – |
+| I39 | /industries/translators |  | ✓ | · | · | · | · | · | · | – | – | – |
+| I40 | /industries/copywriters |  | ✓ | · | · | · | · | · | · | – | – | – |
 | I41 | /industries/social-media-managers |  | – | · | · | · | · | · | · | – | – | – |
 | I42 | /industries/music-teachers |  | – | · | · | · | · | · | · | – | – | – |
 | I43 | /industries/bookkeepers |  | – | · | · | · | · | · | · | – | – | – |
-| I144 | /industries/self-employed |  | · | · | · | · | · | · | · | – | – | – |
-| I145 | /industries/freelancers |  | · | · | · | · | · | · | · | – | – | – |
-| I147 | /industries/tradespeople |  | · | · | · | · | · | · | · | – | – | – |
+| I144 | /industries/self-employed |  | – | · | · | · | · | · | · | – | – | – |
+| I145 | /industries/freelancers |  | – | · | · | · | · | · | · | – | – | – |
+| I147 | /industries/tradespeople |  | – | · | · | · | · | · | · | – | – | – |
 
 ## TL Free tools
 

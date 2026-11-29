@@ -420,12 +420,20 @@
     "hash": "82b4b2f325ece50e"
   },
   "/de/branchen": {
-    "updated": "2026-11-28",
-    "hash": "4050b4375a2ead33"
+    "updated": "2026-11-29",
+    "hash": "d8829e30c2256d85"
   },
   "/de/branchen/rechnungsprogramm-berater-coaches": {
     "updated": "2026-11-28",
     "hash": "27492f1f6d5edc88"
+  },
+  "/de/branchen/rechnungsprogramm-bodenleger": {
+    "updated": "2026-11-29",
+    "hash": "7f906913c901687a"
+  },
+  "/de/branchen/rechnungsprogramm-dachdecker": {
+    "updated": "2026-11-29",
+    "hash": "f0386a999170b20b"
   },
   "/de/branchen/rechnungsprogramm-dj": {
     "updated": "2026-11-28",
@@ -447,9 +455,21 @@
     "updated": "2026-11-28",
     "hash": "e5fb8e45655140a4"
   },
+  "/de/branchen/rechnungsprogramm-grafikdesigner": {
+    "updated": "2026-11-29",
+    "hash": "85999a31060ded2b"
+  },
   "/de/branchen/rechnungsprogramm-maler": {
     "updated": "2026-11-28",
     "hash": "302e9e247a5e4b9a"
+  },
+  "/de/branchen/rechnungsprogramm-massage": {
+    "updated": "2026-11-29",
+    "hash": "0af7fad07df27dce"
+  },
+  "/de/branchen/rechnungsprogramm-maurer": {
+    "updated": "2026-11-29",
+    "hash": "a105a280d4de1fad"
   },
   "/de/branchen/rechnungsprogramm-personal-trainer": {
     "updated": "2026-11-28",
@@ -462,6 +482,22 @@
   "/de/branchen/rechnungsprogramm-shk": {
     "updated": "2026-11-28",
     "hash": "1e88dadd4e6deb03"
+  },
+  "/de/branchen/rechnungsprogramm-texter": {
+    "updated": "2026-11-29",
+    "hash": "f2f3b492b1137620"
+  },
+  "/de/branchen/rechnungsprogramm-tischler": {
+    "updated": "2026-11-29",
+    "hash": "41bf1ed394881d46"
+  },
+  "/de/branchen/rechnungsprogramm-uebersetzer": {
+    "updated": "2026-11-29",
+    "hash": "b634944044d79f59"
+  },
+  "/de/branchen/rechnungsprogramm-webdesigner": {
+    "updated": "2026-11-29",
+    "hash": "02925318218c9e32"
   },
   "/de/gutschrift-erstellen": {
     "updated": "2026-11-29",
@@ -656,8 +692,8 @@
     "hash": "7866e5ca14adc371"
   },
   "/de/vorlagen/rechnung-grafikdesigner": {
-    "updated": "2026-11-28",
-    "hash": "a284e47c8c26853b"
+    "updated": "2026-11-29",
+    "hash": "dd36f079739f025c"
   },
   "/de/vorlagen/rechnung-heizung-sanitaer": {
     "updated": "2026-11-28",
@@ -676,16 +712,16 @@
     "hash": "7554a377840b075a"
   },
   "/de/vorlagen/rechnung-uebersetzer": {
-    "updated": "2026-11-28",
-    "hash": "6d3f4583eda085dc"
+    "updated": "2026-11-29",
+    "hash": "5e4b146c82c2d473"
   },
   "/de/vorlagen/rechnung-unternehmensberatung": {
     "updated": "2026-11-28",
     "hash": "7ad393db37e0b9bc"
   },
   "/de/vorlagen/rechnung-webdesigner": {
-    "updated": "2026-11-28",
-    "hash": "6b9b476bcb8bcf37"
+    "updated": "2026-11-29",
+    "hash": "0542f0f625139511"
   },
   "/de/vorlagen/schlussrechnung": {
     "updated": "2026-11-28",

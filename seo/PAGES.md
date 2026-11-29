@@ -7,7 +7,7 @@
 > Is a key taken? `npm run pages -- --check "plumbing deposit invoice"` (`--lang de` for German).
 > The site test fails when this file or the CSV is behind the site.
 
-**710 live pages** · last change 2026-11-29 · 718 more planned in [PLAN.md](PLAN.md)
+**719 live pages** · last change 2026-11-29 · 708 more planned in [PLAN.md](PLAN.md)
 
 ## Counts
 
@@ -20,7 +20,7 @@
 | /templates | 82 | template 65, template (invoice type) 16, hub 1 |
 | /tools | 17 | tool 17 |
 | /da | 59 | tool 14, template (invoice type) 11, template (trade) 10, guide 9, generator 5, country 2, hub 2, trust 2, local topic 1, home 1, support 1, android 1 |
-| /de | 74 | tool 14, template (invoice type) 12, template 10, industry 10, guide 9, generator 7, hub 3, country 2, local topic 2, trust 2, home 1, support 1, android 1 |
+| /de | 83 | industry 19, tool 14, template (invoice type) 12, template 10, guide 9, generator 7, hub 3, country 2, local topic 2, trust 2, home 1, support 1, android 1 |
 | /es | 56 | tool 15, template (trade) 10, template (invoice type) 8, guide 8, generator 5, country 2, hub 2, trust 2, local topic 1, home 1, support 1, android 1 |
 | /fr | 63 | tool 15, template (invoice type) 12, template (trade) 10, guide 9, generator 8, country 2, hub 2, trust 2, home 1, support 1, android 1 |
 | /it | 24 | tool 14, generator 5, trust 2, home 1, support 1, android 1 |
@@ -41,7 +41,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 |---|---|---|---|---|
 | template | yes | 65 | 0–10 | 640 |
 | template (invoice type) | yes, en-only | 16 | 0–12 | 73 |
-| industry | yes, en-only | 47 | 0–10 | 450 |
+| industry | yes, en-only | 47 | 0–19 | 441 |
 | compare | en-only | 36 | 0 |  |
 | tool | yes, en-only | 17 | 13–15 | 9 |
 | country | en-only, yes | 23 | 0–2 | 3 |
@@ -55,7 +55,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | android | yes | 1 | 1 |  |
 | trust | yes | 2 | 2 |  |
 
-**1287 language versions still to write** for live pages.
+**1278 language versions still to write** for live pages.
 
 ### invoicor.com: page type × language
 
@@ -64,7 +64,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | template | 65 | · | 10 | · | · | · | · | · | · | · | · |
 | template (trade) | · | 10 | · | 10 | 10 | · | · | · | · | 10 | 10 |
 | template (invoice type) | 16 | 10 | 12 | 12 | 8 | · | · | · | 11 | 11 | 3 |
-| industry | 47 | · | 10 | · | · | · | · | · | · | · | · |
+| industry | 47 | · | 19 | · | · | · | · | · | · | · | · |
 | compare | 36 | · | · | · | · | · | · | · | · | · | · |
 | tool | 17 | 14 | 14 | 15 | 15 | 14 | 13 | 14 | 14 | 14 | 14 |
 | country | 23 | 2 | 2 | 2 | 2 | · | · | · | 2 | 2 | 2 |
@@ -83,7 +83,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 
 | Date | Pages | What |
 |---|---|---|
-| 2026-11-29 | 260 | country 16, tool 13, translations 231 (10 languages: tool 101, guide 61, generator 42, country 14, hub 7, local topic 4, template (invoice type) 2) |
+| 2026-11-29 | 269 | country 16, tool 13, translations 240 (10 languages: tool 101, guide 61, generator 42, country 14, industry 9, hub 7, local topic 4, template (invoice type) 2) |
 | 2026-11-28 | 195 | compare 16, template 15, guide 10, generator 8, country 7, industry 4, hub 2, translations 133 (10 languages: template (invoice type) 53, template (trade) 50, trust 20, industry 10) |
 | 2026-11-27 | 48 | template (invoice type) 16, trust 2, translations 30 (7 languages: template (invoice type) 12, template 10, hub 8) |
 | 2026-11-26 | 53 | template 30, industry 23 |
@@ -438,7 +438,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /da/vaerktoejer/stripe-gebyrer | stripe gebyrer | tool | yes | 2026-11-29 |
 | /da/vaerktoejer/timeberegner | timeberegner: beregn timer til fakturaen | tool | yes | 2026-11-18 |
 
-### /de (74)
+### /de (83)
 
 | URL | Key | Type | Languages | Made |
 |---|---|---|---|---|
@@ -447,15 +447,24 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /de/arbeitsauftrag-erstellen | arbeitsauftrag erstellen | generator | yes | 2026-11-29 |
 | /de/branchen | rechnungsprogramm branchen | hub | yes | 2026-11-27 |
 | /de/branchen/rechnungsprogramm-berater-coaches | rechnungsprogramm für coaches | industry | yes | 2026-11-28 |
+| /de/branchen/rechnungsprogramm-bodenleger | Rechnungsprogramm Bodenleger | industry | yes | 2026-11-29 |
+| /de/branchen/rechnungsprogramm-dachdecker | Rechnungsprogramm Dachdecker | industry | yes | 2026-11-29 |
 | /de/branchen/rechnungsprogramm-dj | dj rechnungsprogramm | industry | yes | 2026-11-28 |
 | /de/branchen/rechnungsprogramm-elektriker | rechnungsprogramm elektriker | industry | yes | 2026-11-28 |
 | /de/branchen/rechnungsprogramm-fliesenleger | rechnungsprogramm fliesenleger | industry | yes | 2026-11-28 |
 | /de/branchen/rechnungsprogramm-fotografen | rechnungsprogramm für fotografen | industry | yes | 2026-11-28 |
 | /de/branchen/rechnungsprogramm-garten-landschaftsbau | rechnungsprogramm garten- und landschaftsbau | industry | yes | 2026-11-28 |
+| /de/branchen/rechnungsprogramm-grafikdesigner | Rechnungsprogramm Grafikdesigner | industry | yes | 2026-11-29 |
 | /de/branchen/rechnungsprogramm-maler | rechnungsprogramm für maler | industry | yes | 2026-11-28 |
+| /de/branchen/rechnungsprogramm-massage | Rechnungsprogramm Massage | industry | yes | 2026-11-29 |
+| /de/branchen/rechnungsprogramm-maurer | Rechnungsprogramm Maurer | industry | yes | 2026-11-29 |
 | /de/branchen/rechnungsprogramm-personal-trainer | rechnungsprogramm personal trainer | industry | yes | 2026-11-28 |
 | /de/branchen/rechnungsprogramm-reinigungsfirma | rechnungsprogramm reinigungsfirma | industry | yes | 2026-11-28 |
 | /de/branchen/rechnungsprogramm-shk | rechnungsprogramm shk | industry | yes | 2026-11-28 |
+| /de/branchen/rechnungsprogramm-texter | Rechnungsprogramm Texter | industry | yes | 2026-11-29 |
+| /de/branchen/rechnungsprogramm-tischler | Rechnungsprogramm Tischler | industry | yes | 2026-11-29 |
+| /de/branchen/rechnungsprogramm-uebersetzer | Rechnungsprogramm Übersetzer | industry | yes | 2026-11-29 |
+| /de/branchen/rechnungsprogramm-webdesigner | Rechnungsprogramm Webdesigner | industry | yes | 2026-11-29 |
 | /de/gutschrift-erstellen | gutschrift erstellen | generator | yes | 2026-11-29 |
 | /de/handwerkerrechnung | handwerkerrechnung steuer absetzen | local topic | local | 2026-11-29 |
 | /de/hilfe | hilfe und häufige fragen | support | yes | 2026-11-18 |

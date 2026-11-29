@@ -524,6 +524,15 @@
 /de/branchen/rechnungsprogramm-personal-trainer
 /de/branchen/rechnungsprogramm-dj
 /de/branchen/rechnungsprogramm-berater-coaches
+/de/branchen/rechnungsprogramm-dachdecker
+/de/branchen/rechnungsprogramm-tischler
+/de/branchen/rechnungsprogramm-grafikdesigner
+/de/branchen/rechnungsprogramm-bodenleger
+/de/branchen/rechnungsprogramm-maurer
+/de/branchen/rechnungsprogramm-webdesigner
+/de/branchen/rechnungsprogramm-uebersetzer
+/de/branchen/rechnungsprogramm-massage
+/de/branchen/rechnungsprogramm-texter
 /fr/aide
 /fr/modeles
 /fr/modeles/facture-acompte

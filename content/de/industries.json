@@ -1422,5 +1422,1315 @@
         "slug": "rechnungsprogramm-fotografen"
       }
     ]
+  },
+  {
+    "slug": "rechnungsprogramm-dachdecker",
+    "translation_of": "roofers",
+    "industry": "Dachdecker",
+    "icon": "Home",
+    "color": "orange",
+    "title": "Rechnungsprogramm Dachdecker: Rechnung vom Dach | Invoicor",
+    "meta_description": "Rechnungsprogramm für Dachdecker: Aufmaß in m² und lfm, Gerüst und Entsorgung als Positionen, Abschläge als eigene Rechnung, PDF vom iPhone.",
+    "badge_text": "Für Dachdecker und Spengler",
+    "h1": "Das Rechnungsprogramm für Dachdecker: die Rechnung, bevor das Gerüst abgebaut ist",
+    "subtitle": "Vom Boden aus sieht der Kunde nur ein dichtes Dach, nicht die Lattung, die Anschlüsse und den Hubsteiger. Mit Invoicor schreiben Dachdecker die Rechnung auf dem iPhone, mit Aufmaß, Material und Arbeitsanteil, solange die Baustelle noch läuft. Gedacht für kleine Betriebe mit Privatkunden und Reparaturen: Invoicor erstellt PDF-Rechnungen, keine XRechnung oder ZUGFeRD, und verwaltet keine Abschlagspläne.",
+    "stats_label": "Dachdecker auf einen Blick",
+    "industry_stats": [
+      {
+        "label": "Umsatzsteuer",
+        "value": "19 % (Kleinunternehmer: keine)"
+      },
+      {
+        "label": "Abrechnung",
+        "value": "Aufmaß in m² und lfm, Stunden, Pauschale"
+      },
+      {
+        "label": "§35a-Anteil",
+        "value": "Lohn, Anfahrt und Hubsteiger getrennt vom Material"
+      }
+    ],
+    "industry_mistakes_title": "Fehler, die Dachdecker bei der Abrechnung machen",
+    "industry_mistake_1_title": "Gerüst und Entsorgung im m²-Preis versteckt.",
+    "industry_mistake_1_text": "Gerüst, Hubsteiger, Container und die Entsorgung alter Ziegel sind oft ein großer Teil des Auftrags. Stecken sie im Preis pro Quadratmeter, wirkt Ihr Angebot teurer als eines, das sie einfach weglässt. Eigene Zeilen zeigen dem Kunden und seiner Versicherung, wofür er zahlt.",
+    "industry_mistake_2_title": "Den Sturmschaden ohne Einzelheiten abgerechnet.",
+    "industry_mistake_2_text": "Nach einem Sturm reicht der Kunde Ihre Rechnung bei seiner Gebäudeversicherung ein. „Reparatur Dach, pauschal“ führt dort zu Rückfragen und verzögert die Zahlung. Nennen Sie Schadensdatum, Dachseite, getauschte Ziegel und Stunden, dann kann der Sachbearbeiter die Rechnung prüfen, ohne Sie anzurufen.",
+    "industry_mistake_3_title": "Abschläge nicht als eigene Rechnungen gestellt.",
+    "industry_mistake_3_text": "Bei einer Neueindeckung über mehrere Wochen tragen Sie das Material vor. Ein Abschlag nach §632a BGB ist eine eigene Rechnung mit Nummer und Datum, keine Zeile auf einer Nachricht. Bei Verbraucherbauverträgen dürfen die Abschläge zusammen höchstens 90 % der Gesamtvergütung betragen (§650m BGB).",
+    "features_title": "So rechnen Dachdecker mit Invoicor ab",
+    "feature_1_title": "Ihre Preise als gespeicherte Positionen",
+    "feature_1_text": "Speichern Sie Eindeckung pro m², Dachrinne pro lfm, Arbeitsstunde, Anfahrt und Hubsteiger pro Tag einmal als Produkte. Beim nächsten Auftrag wählen Sie die Positionen aus, tragen die Mengen aus dem Aufmaß ein, und Invoicor rechnet Zwischensumme, Rabatt und Steuer.",
+    "feature_2_title": "Schadensdatum und Leistungszeitraum in den Hinweisen",
+    "feature_2_text": "Ein eigenes Feld für das Leistungsdatum gibt es nicht, also schreiben Sie „Leistungszeitraum: 16.–18. November 2026“ in die Hinweise, bei Sturmschäden auch Schadensdatum und Schadennummer der Versicherung. Das PDF trägt die Überschrift „Rechnung“ und die Zeile „MwSt.“, Ihr Logo steht auf einer von 31 Vorlagen.",
+    "feature_3_title": "Abschlag und Schlussrechnung per Duplikat",
+    "feature_3_text": "Duplizieren Sie die Abschlagsrechnung für die nächste, sie bekommt die nächste Nummer, und Sie ändern nur Betrag und Bautenstand. Bezahlte Rechnungen markieren Sie als „Paid“, so sehen Sie auf einen Blick, welcher Abschlag noch offen ist.",
+    "expert_tip_title": "Tipp vom Profi: Fotos vor und nach der Reparatur",
+    "expert_tip_text": "Machen Sie vom Dach aus je ein Foto vor und nach der Arbeit und schicken Sie beide in derselben E-Mail wie das Rechnungs-PDF. Der Kunde sieht, was er oben nie sehen wird, und seine Versicherung hat den Nachweis, den sie bei Sturmschäden fast immer verlangt.",
+    "real_scenario_title": "Sturmschaden am Montagmorgen",
+    "real_scenario_text": "Nach dem Sturm am Wochenende fehlen auf einem Einfamilienhaus in Göttingen Ziegel auf der Wetterseite, und der First ist gelockert. Mit einem Kollegen und dem Hubsteiger sind Sie bis zum Nachmittag fertig. Noch im Transporter öffnen Sie Invoicor und wählen den gespeicherten Kunden. Sie tippen Ihre Positionen an: Anfahrt pauschal 45,00 €, Arbeitszeit 7,5 Std. zu 62,00 € (465,00 €), Firstanschluss neu eingemörtelt 4 lfm zu 38,00 € (152,00 €), Hubsteiger 1 Tag zu 190,00 €, 24 Dachziegel zu 3,80 € (91,20 €) und Mörtel und Kleinmaterial mit 28,50 €. Das sind 971,70 € netto, 184,62 € USt und 1.156,32 € brutto. In die Hinweise kommen Schadensdatum, Leistungszeitraum, der Arbeitsanteil von 852,00 € netto und der Satz zur Aufbewahrungspflicht. Der Eigentümer hat das PDF für seine Versicherung, bevor Sie zurück auf dem Hof sind.",
+    "line_items_title": "Typische Positionen auf einer Dachdeckerrechnung",
+    "common_line_items": [
+      {
+        "name": "Dacheindeckung mit Tondachziegeln",
+        "desc": "Nach Aufmaß, mit Lattung und Unterspannbahn in der Beschreibung.",
+        "type": "pro m²"
+      },
+      {
+        "name": "Dachrinne oder Fallrohr erneuern",
+        "desc": "Material und Länge, z. B. Titanzink.",
+        "type": "pro lfm"
+      },
+      {
+        "name": "Reparatur, Ziegel tauschen",
+        "desc": "Schadstelle und Dachseite in der Beschreibung.",
+        "type": "Stundensatz"
+      },
+      {
+        "name": "Hubsteiger oder Gerüst",
+        "desc": "Einsatztage, bei Fremdgerüst mit Standzeit.",
+        "type": "pro Tag"
+      },
+      {
+        "name": "Abbruch und Entsorgung Altdeckung",
+        "desc": "Menge, Container und Entsorgungsnachweis.",
+        "type": "Pauschale"
+      },
+      {
+        "name": "Anfahrt",
+        "desc": "Pauschal oder nach Kilometern.",
+        "type": "Pauschale"
+      },
+      {
+        "name": "Ziegel, Lattung und Kleinmaterial",
+        "desc": "Getrennt vom Lohn, wichtig für §35a.",
+        "type": "Material"
+      }
+    ],
+    "industry_glossary_title": "Begriffe aus dem Dachdeckerhandwerk",
+    "industry_glossary": [
+      {
+        "term": "Aufmaß",
+        "definition": "Die gemessenen Dachflächen und Längen nach der Arbeit; Grundlage der Abrechnung nach m² und lfm."
+      },
+      {
+        "term": "Lattung und Konterlattung",
+        "definition": "Die Holzlatten, auf denen die Ziegel liegen, und die Latten darunter, die für Hinterlüftung sorgen."
+      },
+      {
+        "term": "Unterspannbahn",
+        "definition": "Folie unter der Eindeckung, die Flugschnee und Regen ableitet, der durch die Ziegel dringt."
+      },
+      {
+        "term": "Abschlagszahlung",
+        "definition": "Eine Zahlung für bereits erbrachte Leistungen während des Auftrags (§632a BGB), die in der Schlussrechnung verrechnet wird."
+      },
+      {
+        "term": "Verbraucherbauvertrag",
+        "definition": "Ein Vertrag mit einem Privatkunden über einen Neubau oder erhebliche Umbauten (§650i BGB); Abschläge sind dort auf 90 % begrenzt."
+      }
+    ],
+    "tax_or_compliance_title": "Umsatzsteuer, §35a und E-Rechnung für Dachdecker",
+    "tax_or_compliance_text": "Dacharbeiten tragen 19 % USt; als Kleinunternehmer nach §19 UStG (höchstens 25.000 € Umsatz im Vorjahr und 100.000 € im laufenden Jahr) weisen Sie keine aus und nennen die Befreiung. Privatkunden können nach §35a EStG 20 % der Arbeitskosten für Handwerkerleistungen absetzen (höchstens 1.200 € im Jahr), nur für Lohn, Fahrt- und Maschinenkosten, nicht für Material, und nur bei Überweisung statt Barzahlung. Der Hubsteiger zählt als Maschinenkosten zum Arbeitsanteil. Bei Arbeiten an einem Grundstück müssen Sie auch Privatkunden innerhalb von sechs Monaten eine Rechnung ausstellen (§14 Abs. 2 UStG) und darauf hinweisen, dass sie die Rechnung zwei Jahre aufbewahren müssen; der Satz kommt in die Hinweise. Arbeiten Sie als Nachunternehmer für ein Bauunternehmen, das selbst Bauleistungen erbringt, kann nach §13b UStG der Auftraggeber die Steuer schulden; dann steht auf der Rechnung keine Umsatzsteuer, sondern der Hinweis „Steuerschuldnerschaft des Leistungsempfängers“. Klären Sie Ihren Fall mit Ihrem Steuerberater. Für Privatkunden bleibt das PDF in Ordnung. An Unternehmen ist ein PDF bis 31. Dezember 2026 mit deren Zustimmung erlaubt, bis Ende 2027 bei höchstens 800.000 € Vorjahresumsatz; ab 2028 braucht es dort E-Rechnungen. Ausgenommen sind Kleinunternehmer und Rechnungen bis 250 € brutto. Invoicor erstellt PDFs, keine XRechnung oder ZUGFeRD. Asbesthaltige Altdeckungen dürfen nur Betriebe mit Sachkunde nach TRGS 519 entfernen; das gehört ins Angebot, nicht erst auf die Rechnung. Rechnungen bewahren Sie 8 Jahre auf.",
+    "faq_title": "Fragen von Dachdeckern",
+    "faqs": [
+      {
+        "question": "Für wen ist Invoicor als Rechnungsprogramm gedacht?",
+        "answer": "Für Solo-Dachdecker und kleine Betriebe, die Reparaturen und Sanierungen für Privatkunden abrechnen, oft direkt nach der Arbeit. Wer viel für Bauträger und Firmen arbeitet, braucht ab 2028 E-Rechnungen, die Invoicor nicht erstellt; Abschlagspläne, Aufmaßprogramme und Buchhaltung ersetzt Invoicor nicht."
+      },
+      {
+        "question": "Wie rechne ich eine Abschlagszahlung ab?",
+        "answer": "Als eigene Rechnung vor oder während der Arbeit. In der Schlussrechnung führen Sie in der App den Restbetrag als Position auf und nennen die bereits gestellten Rechnungen in den Hinweisen, denn negative Positionen nimmt die App nicht an; im kostenlosen Online-Generator können Sie den Abschlag als Minusbetrag abziehen. Wie Sie die Steuer auf Abschläge verrechnen, klären Sie mit Ihrem Steuerberater."
+      },
+      {
+        "question": "Was braucht die Versicherung nach einem Sturmschaden?",
+        "answer": "In der Regel eine Rechnung mit Schadensdatum, Ort am Dach, Menge und Art des Materials, Stunden und Hubsteiger oder Gerüst. Schreiben Sie das Schadensdatum und, wenn bekannt, die Schadennummer in die Hinweise und legen Sie Fotos bei. Was die Versicherung genau bezahlt, klärt der Kunde mit ihr."
+      },
+      {
+        "question": "Kann ich mit Invoicor ein Angebot schreiben?",
+        "answer": "Nein. Invoicor erstellt nur Rechnungen. Schreiben Sie Ihr Angebot wie bisher und nehmen Sie die Angebotsnummer in die Rechnung auf, dann sieht der Kunde, dass Positionen und Preise übereinstimmen."
+      },
+      {
+        "question": "Wie weise ich den Arbeitsanteil für §35a aus?",
+        "answer": "Trennen Sie Lohn, Anfahrt und Maschinen wie den Hubsteiger vom Material, jeweils als eigene Positionen, und nennen Sie die Summe des Arbeitsanteils in den Hinweisen. Bezahlt der Kunde bar, kann er nichts absetzen; bitten Sie um Überweisung."
+      }
+    ],
+    "cta_title": "Ihre nächste Dachdeckerrechnung vom iPhone.",
+    "related": [
+      {
+        "name": "Maurer",
+        "slug": "rechnungsprogramm-maurer"
+      },
+      {
+        "name": "Maler",
+        "slug": "rechnungsprogramm-maler"
+      },
+      {
+        "name": "Elektriker",
+        "slug": "rechnungsprogramm-elektriker"
+      }
+    ]
+  },
+  {
+    "slug": "rechnungsprogramm-tischler",
+    "translation_of": "carpenters",
+    "industry": "Tischler und Schreiner",
+    "icon": "Hammer",
+    "color": "orange",
+    "title": "Rechnungsprogramm Tischler und Schreiner | Invoicor",
+    "meta_description": "Rechnungsprogramm für Tischler und Schreiner: Werkstatt und Montage getrennt, Anzahlung als eigene Rechnung, Material als Position. PDF vom iPhone.",
+    "badge_text": "Für Tischler, Schreiner und Zimmerer",
+    "h1": "Das Rechnungsprogramm für Tischler: Werkstatt und Montage sauber getrennt",
+    "subtitle": "Ein Einbauschrank entsteht zum größten Teil in der Werkstatt und wird an einem Tag beim Kunden eingebaut. Mit Invoicor schreiben Tischler und Schreiner die Rechnung auf dem iPhone, mit Fertigung, Montage und Material als eigenen Positionen, direkt nach dem Einbau. Gedacht für kleine Betriebe mit Privatkunden: Invoicor erstellt PDF-Rechnungen, keine XRechnung oder ZUGFeRD.",
+    "stats_label": "Tischler auf einen Blick",
+    "industry_stats": [
+      {
+        "label": "Umsatzsteuer",
+        "value": "19 % (Kleinunternehmer: keine)"
+      },
+      {
+        "label": "Abrechnung",
+        "value": "Festpreis laut Angebot, Montage nach Stunden"
+      },
+      {
+        "label": "§35a-Anteil",
+        "value": "Nur die Arbeit beim Kunden, nicht die Werkstatt"
+      }
+    ],
+    "industry_mistakes_title": "Fehler, die Tischler bei der Abrechnung machen",
+    "industry_mistake_1_title": "Werkstatt und Montage in einer Zeile.",
+    "industry_mistake_1_text": "Der Kunde kann nur den Lohn für Arbeiten in seinem Haushalt nach §35a absetzen, nicht die Fertigung in Ihrer Werkstatt (BFH, VI R 4/18). Steht alles in einer Pauschale, kann er gar nichts zuordnen. Eine eigene Zeile für Montage und Anfahrt vor Ort hilft ihm und erspart Ihnen die Rückfrage.",
+    "industry_mistake_2_title": "Ohne Anzahlung ins Material gegangen.",
+    "industry_mistake_2_text": "Massivholz, Platten und Beschläge für eine Küche kaufen Sie Wochen vor dem Einbau. Eine Anzahlungsrechnung bei Auftrag sichert Sie ab, wenn der Kunde es sich anders überlegt. Sie ist eine eigene Rechnung mit Nummer und allen Pflichtangaben.",
+    "industry_mistake_3_title": "Änderungswünsche nur mündlich abgestimmt.",
+    "industry_mistake_3_text": "„Machen Sie die Fronten doch in Eiche statt weiß.“ Kommt das nach der Bestellung, kostet es Material und Zeit. Bestätigen Sie die Änderung kurz per Nachricht und rechnen Sie sie als eigene Position mit Datum ab, dann bleibt der Festpreis nachvollziehbar.",
+    "features_title": "So rechnen Tischler mit Invoicor ab",
+    "feature_1_title": "Festpreis, Montage und Material als Produkte",
+    "feature_1_text": "Speichern Sie Montagestunde, Anfahrt, Aufmaß vor Ort und Ihre häufigsten Teile wie Einlegeböden oder Beschläge einmal als Produkte. Den Festpreis aus dem Angebot tippen Sie als eigene Position ein, mit der Angebotsnummer in der Beschreibung. Invoicor rechnet Zwischensumme, Rabatt und Steuer.",
+    "feature_2_title": "Holzart und Leistungszeitraum in den Hinweisen",
+    "feature_2_text": "Ein eigenes Feld für das Leistungsdatum gibt es nicht, also schreiben Sie „Montage am 20. November 2026“ in die Hinweise, dazu Holzart, Oberfläche und Pflegehinweis. Das PDF trägt die Überschrift „Rechnung“ und die Zeile „MwSt.“, Ihr Logo steht auf einer von 31 Vorlagen.",
+    "feature_3_title": "Anzahlung und Schlussrechnung per Duplikat",
+    "feature_3_text": "Duplizieren Sie die Anzahlungsrechnung für die Schlussrechnung, sie bekommt die nächste Nummer, und Sie ändern Positionen und Betrag. Bezahlte Rechnungen markieren Sie als „Paid“, so sehen Sie, welcher Kunde noch offen ist.",
+    "expert_tip_title": "Tipp vom Profi: Pflegehinweis auf die Rechnung",
+    "expert_tip_text": "Schreiben Sie in die Hinweise, wie die Oberfläche gepflegt wird, etwa „geölt, einmal im Jahr nachölen“. Die Rechnung ist das eine Papier, das der Kunde aufhebt; in zwei Jahren findet er dort Pflege, Holzart und Ihre Nummer für den nächsten Auftrag.",
+    "real_scenario_title": "Einbauschrank unter der Dachschräge",
+    "real_scenario_text": "Sie bauen in einer Dachgeschosswohnung in Hamburg einen Einbauschrank in die Schräge, gefertigt in Ihrer Werkstatt nach Aufmaß. Nach dem Einbau öffnen Sie Invoicor auf dem iPhone und wählen den gespeicherten Kunden. Die Positionen: Einbauschrank Dachschräge laut Angebot 2026-118, gefertigt in der Werkstatt, 2.480,00 €; Montage vor Ort 6 Std. zu 58,00 € (348,00 €); Anfahrt 35,00 €. Das sind 2.863,00 € netto, 543,97 € USt und 3.406,97 € brutto. Die Anzahlung über 1.000,00 € haben Sie bei Auftrag berechnet; die Schlussrechnung nennt sie in den Hinweisen und führt den Restbetrag. Dazu kommen der Arbeitsanteil vor Ort von 383,00 € netto, Holzart und Pflegehinweis. Die Kundin hat das PDF, bevor Sie die Werkzeugkiste im Wagen haben.",
+    "line_items_title": "Typische Positionen auf einer Tischlerrechnung",
+    "common_line_items": [
+      {
+        "name": "Einbaumöbel laut Angebot",
+        "desc": "Fertigung in der Werkstatt, mit Angebotsnummer.",
+        "type": "Pauschale"
+      },
+      {
+        "name": "Montage vor Ort",
+        "desc": "Einbau, Anpassen an Wände und Schrägen.",
+        "type": "Stundensatz"
+      },
+      {
+        "name": "Aufmaß beim Kunden",
+        "desc": "Ausmessen und Beratung vor der Fertigung.",
+        "type": "Pauschale"
+      },
+      {
+        "name": "Türen oder Fenster einstellen",
+        "desc": "Reparatur und Wartung beim Kunden.",
+        "type": "Stundensatz"
+      },
+      {
+        "name": "Arbeitsplatte zuschneiden und einbauen",
+        "desc": "Material und Ausschnitte in der Beschreibung.",
+        "type": "pro lfm"
+      },
+      {
+        "name": "Anfahrt",
+        "desc": "Pauschal oder nach Kilometern.",
+        "type": "Pauschale"
+      },
+      {
+        "name": "Holz, Platten und Beschläge",
+        "desc": "Getrennt vom Lohn, wenn nicht im Festpreis.",
+        "type": "Material"
+      }
+    ],
+    "industry_glossary_title": "Begriffe aus der Tischlerei",
+    "industry_glossary": [
+      {
+        "term": "Korpus",
+        "definition": "Der Grundkörper eines Schranks ohne Fronten und Türen."
+      },
+      {
+        "term": "Fronten",
+        "definition": "Türen, Klappen und Schubkastenblenden; oft der teuerste Teil eines Möbels."
+      },
+      {
+        "term": "Aufmaß",
+        "definition": "Das Ausmessen beim Kunden vor der Fertigung, bei Einbauten mit Wänden, Schrägen und Nischen."
+      },
+      {
+        "term": "Werklieferung",
+        "definition": "Ein Auftrag, bei dem Sie ein Werk aus eigenem Material herstellen und einbauen, etwa eine Einbauküche."
+      },
+      {
+        "term": "Anzahlung",
+        "definition": "Eine Zahlung vor der Fertigung, mit eigener Rechnung; die Steuer entsteht mit dem Zahlungseingang."
+      }
+    ],
+    "tax_or_compliance_title": "Umsatzsteuer, §35a und E-Rechnung für Tischler",
+    "tax_or_compliance_text": "Tischlerarbeiten tragen 19 % USt; als Kleinunternehmer nach §19 UStG (höchstens 25.000 € Umsatz im Vorjahr und 100.000 € im laufenden Jahr) weisen Sie keine aus und nennen die Befreiung. Privatkunden können nach §35a EStG 20 % der Arbeitskosten für Handwerkerleistungen absetzen (höchstens 1.200 € im Jahr), nur für Lohn, Fahrt- und Maschinenkosten, nicht für Material, und nur bei Überweisung statt Barzahlung. Nach dem BFH (VI R 4/18) zählt nur die Arbeit im Haushalt des Kunden, also Montage, Reparatur vor Ort und Anfahrt, nicht die Fertigung in der Werkstatt; trennen Sie beides auf der Rechnung. Bauen Sie Möbel fest ein oder arbeiten an Fenstern, Türen und Treppen, ist das eine Leistung an einem Grundstück: Dann müssen Sie auch Privatkunden innerhalb von sechs Monaten eine Rechnung ausstellen (§14 Abs. 2 UStG) und darauf hinweisen, dass sie die Rechnung zwei Jahre aufbewahren müssen. Arbeiten Sie als Nachunternehmer für ein Bauunternehmen, das selbst Bauleistungen erbringt, kann nach §13b UStG der Auftraggeber die Steuer schulden; dann steht auf der Rechnung keine Umsatzsteuer, sondern der Hinweis „Steuerschuldnerschaft des Leistungsempfängers“. Klären Sie Ihren Fall mit Ihrem Steuerberater. Für Privatkunden bleibt das PDF in Ordnung. An Unternehmen ist ein PDF bis 31. Dezember 2026 mit deren Zustimmung erlaubt, bis Ende 2027 bei höchstens 800.000 € Vorjahresumsatz; ab 2028 braucht es dort E-Rechnungen. Ausgenommen sind Kleinunternehmer und Rechnungen bis 250 € brutto. Invoicor erstellt PDFs, keine XRechnung oder ZUGFeRD. Rechnungen bewahren Sie 8 Jahre auf.",
+    "faq_title": "Fragen von Tischlern",
+    "faqs": [
+      {
+        "question": "Für wen ist Invoicor als Rechnungsprogramm gedacht?",
+        "answer": "Für Solo-Tischler und kleine Werkstätten, die Möbel, Einbauten und Reparaturen für Privatkunden abrechnen. Kalkulation, Zuschnittlisten und Buchhaltung ersetzt Invoicor nicht, und wer viel an Firmen liefert, braucht ab 2028 E-Rechnungen, die Invoicor nicht erstellt."
+      },
+      {
+        "question": "Wie rechne ich die Anzahlung ab?",
+        "answer": "Als eigene Anzahlungsrechnung bei Auftrag. In der Schlussrechnung führen Sie in der App den Restbetrag als Position auf und nennen die Anzahlungsrechnung in den Hinweisen, denn negative Positionen nimmt die App nicht an; im kostenlosen Online-Generator können Sie die Anzahlung als Minusbetrag abziehen. Wie Sie die Steuer verrechnen, klären Sie mit Ihrem Steuerberater."
+      },
+      {
+        "question": "Kann mein Kunde die Rechnung nach §35a absetzen?",
+        "answer": "Nur den Anteil für Arbeiten in seinem Haushalt: Montage, Anpassungen und Reparaturen vor Ort und die Anfahrt. Die Fertigung in Ihrer Werkstatt zählt nach dem BFH nicht. Weisen Sie den Arbeitsanteil vor Ort getrennt aus und bitten Sie um Überweisung."
+      },
+      {
+        "question": "Kann ich mit Invoicor ein Angebot schreiben?",
+        "answer": "Nein. Invoicor erstellt nur Rechnungen. Schreiben Sie Ihr Angebot wie bisher und nehmen Sie die Angebotsnummer in die Rechnung auf, dann sieht der Kunde, dass Positionen und Preise übereinstimmen."
+      },
+      {
+        "question": "Wie schreibe ich die Rechnung, wenn ich nur eine Steuernummer habe?",
+        "answer": "Das Feld in Invoicor druckt „USt-IdNr.“. Haben Sie keine, lassen Sie es leer und schreiben Sie Ihre Steuernummer in die Hinweise. Als Kleinunternehmer gehört dort auch der Satz „Steuerbefreiung für Kleinunternehmer gemäß § 19 UStG“ hin."
+      }
+    ],
+    "cta_title": "Ihre nächste Tischlerrechnung vom iPhone.",
+    "related": [
+      {
+        "name": "Bodenleger",
+        "slug": "rechnungsprogramm-bodenleger"
+      },
+      {
+        "name": "Fliesenleger",
+        "slug": "rechnungsprogramm-fliesenleger"
+      },
+      {
+        "name": "Maler",
+        "slug": "rechnungsprogramm-maler"
+      }
+    ]
+  },
+  {
+    "slug": "rechnungsprogramm-grafikdesigner",
+    "translation_of": "freelance-designers",
+    "industry": "Grafikdesigner",
+    "icon": "Sparkles",
+    "color": "pink",
+    "title": "Rechnungsprogramm für Grafikdesigner | Invoicor",
+    "meta_description": "Rechnungsprogramm für Grafikdesigner: Entwürfe, Korrekturen und Nutzungsrechte getrennt, 7 % oder 19 %, Logo auf der Rechnung. PDF vom iPhone.",
+    "badge_text": "Für Grafik- und Kommunikationsdesigner",
+    "h1": "Das Rechnungsprogramm für Grafikdesigner: Ihre Rechnung so klar wie Ihr Entwurf",
+    "subtitle": "Sie gestalten den Auftritt anderer; Ihre eigene Rechnung sollte nicht nach Tabellenkalkulation aussehen. Mit Invoicor schreiben Grafikdesigner Rechnungen mit Logo, Entwürfen, Korrekturrunden und Nutzungsrechten als eigenen Positionen, auf dem iPhone, auch unterwegs. Ihre Kunden sind meist Unternehmen: Invoicor erstellt PDF-Rechnungen, keine XRechnung oder ZUGFeRD, die Geschäftskunden ab 2028 verlangen können.",
+    "stats_label": "Grafikdesigner auf einen Blick",
+    "industry_stats": [
+      {
+        "label": "Umsatzsteuer",
+        "value": "19 %, bei Nutzungsrechten oft 7 %"
+      },
+      {
+        "label": "Abrechnung",
+        "value": "Pauschale je Projekt, Stundensatz für Extras"
+      },
+      {
+        "label": "Künstlersozialabgabe",
+        "value": "4,9 % (2026), zahlt der Auftraggeber"
+      }
+    ],
+    "industry_mistakes_title": "Fehler, die Grafikdesigner bei der Abrechnung machen",
+    "industry_mistake_1_title": "Korrekturen ohne Grenze.",
+    "industry_mistake_1_text": "Steht im Angebot nicht, wie viele Korrekturrunden enthalten sind, wird aus einem Logo schnell ein Projekt ohne Ende. Nennen Sie die enthaltenen Runden auf der Rechnung und rechnen Sie jede weitere als eigene Position mit Stunden und Datum ab.",
+    "industry_mistake_2_title": "Nutzungsrechte nicht erwähnt.",
+    "industry_mistake_2_text": "Was der Kunde mit dem Entwurf tun darf, bestimmt oft den Wert und manchmal den Steuersatz. Eine eigene Zeile wie „Nutzungsrecht: unbeschränkt, zeitlich unbegrenzt, Print und Online“ beantwortet die Frage, bevor der Kunde Ihr Logo auf einer Messewand sieht, für die er nie bezahlt hat.",
+    "industry_mistake_3_title": "Das Projekt am Ende in einer Summe abgerechnet.",
+    "industry_mistake_3_text": "„Designleistungen pauschal“ sagt der Buchhaltung des Kunden nichts und lädt zu Rabattwünschen ein. Schreiben Sie Ergebnisse: Logo mit drei Entwürfen, Visitenkarte, Briefbogen, Dateien für Druck und Web.",
+    "features_title": "So rechnen Grafikdesigner mit Invoicor ab",
+    "feature_1_title": "Pakete und Stundensatz als gespeicherte Positionen",
+    "feature_1_text": "Speichern Sie Logo-Paket, Geschäftsausstattung, Social-Media-Vorlagen und Ihren Stundensatz einmal als Produkte. Beim nächsten Auftrag wählen Sie aus, passen die Beschreibung an, und Invoicor rechnet Zwischensumme, Rabatt und Steuer.",
+    "feature_2_title": "Ihr Logo auf einer von 31 Vorlagen",
+    "feature_2_text": "Wählen Sie eine Vorlage, die zu Ihrem Stil passt, und setzen Sie Ihr Logo darauf. Das PDF trägt die Überschrift „Rechnung“ und die Zeile „MwSt.“; Leistungszeitraum, enthaltene Korrekturen und Nutzungsrechte schreiben Sie in die Hinweise. Für internationale Kunden erstellen Sie die Rechnung auf Englisch.",
+    "feature_3_title": "Zahlungslink und Status",
+    "feature_3_text": "Fügen Sie Ihren eigenen PayPal- oder Stripe-Link ein, er steht auf dem PDF. Invoicor ist kein Zahlungsdienst und bekommt nichts vom Betrag. Bezahlte Rechnungen markieren Sie als „Paid“, so sehen Sie, welcher Kunde noch offen ist.",
+    "expert_tip_title": "Tipp vom Profi: Dateien erst nach Zahlung",
+    "expert_tip_text": "Schicken Sie zur Rechnung Vorschauen als PDF mit Wasserzeichen und die offenen Dateien erst, wenn die Zahlung da ist. Schreiben Sie das in die Hinweise: „Die Druckdaten und offenen Dateien erhalten Sie nach Zahlungseingang.“ Das ist freundlich und beschleunigt die Überweisung.",
+    "real_scenario_title": "Logo für eine Bäckerei",
+    "real_scenario_text": "Eine Bäckerei in Leipzig hat ihr neues Logo und die Geschäftsausstattung abgenommen. Sie öffnen Invoicor im Café gegenüber und wählen den gespeicherten Kunden. Die Positionen: Logo-Entwicklung mit drei Entwürfen und zwei Korrekturrunden, pauschal 1.200,00 €; zusätzliche Korrekturrunde 2 Std. zu 75,00 € (150,00 €); Visitenkarte und Briefbogen 380,00 €. Das sind 1.730,00 € netto, 328,70 € USt zu 19 % und 2.058,70 € brutto. In die Hinweise kommen Leistungszeitraum, das vereinbarte Nutzungsrecht und der Satz, dass die offenen Dateien nach Zahlungseingang folgen. Die Inhaberin hat das PDF mit Ihrem Logo, bevor ihr Kaffee kalt ist.",
+    "line_items_title": "Typische Positionen auf einer Designrechnung",
+    "common_line_items": [
+      {
+        "name": "Logo-Entwicklung",
+        "desc": "Anzahl der Entwürfe und enthaltene Korrekturen.",
+        "type": "Pauschale"
+      },
+      {
+        "name": "Geschäftsausstattung",
+        "desc": "Visitenkarte, Briefbogen, E-Mail-Signatur.",
+        "type": "Pauschale"
+      },
+      {
+        "name": "Zusätzliche Korrekturrunde",
+        "desc": "Mit Datum der Beauftragung.",
+        "type": "Stundensatz"
+      },
+      {
+        "name": "Nutzungsrecht",
+        "desc": "Umfang, Dauer, Medien, wie im Vertrag.",
+        "type": "Pauschale"
+      },
+      {
+        "name": "Reinzeichnung und Druckdaten",
+        "desc": "Druckfertige Dateien nach Vorgaben der Druckerei.",
+        "type": "Stundensatz"
+      },
+      {
+        "name": "Social-Media-Vorlagen",
+        "desc": "Anzahl und Formate.",
+        "type": "pro Stück"
+      },
+      {
+        "name": "Druck, Bildlizenzen, Schriften",
+        "desc": "In eigenem Namen gekauft und weiterberechnet.",
+        "type": "Auslage"
+      }
+    ],
+    "industry_glossary_title": "Begriffe aus dem Grafikdesign",
+    "industry_glossary": [
+      {
+        "term": "Nutzungsrecht",
+        "definition": "Das Recht des Kunden, Ihren Entwurf zu verwenden, beschränkt nach Medien, Gebiet und Dauer oder unbeschränkt."
+      },
+      {
+        "term": "Reinzeichnung",
+        "definition": "Die druckfertige Ausarbeitung eines abgenommenen Entwurfs."
+      },
+      {
+        "term": "Korrekturschleife",
+        "definition": "Eine Runde Änderungswünsche des Kunden mit Überarbeitung; die Zahl der enthaltenen Runden gehört ins Angebot."
+      },
+      {
+        "term": "Künstlersozialkasse (KSK)",
+        "definition": "Die Sozialversicherung für selbstständige Künstler und Publizisten; Designer können dort versichert sein."
+      },
+      {
+        "term": "Künstlersozialabgabe",
+        "definition": "Eine Abgabe, die Auftraggeber auf Honorare an Selbstständige für künstlerische Leistungen zahlen, 2026 4,9 %. Sie steht nicht auf Ihrer Rechnung."
+      }
+    ],
+    "tax_or_compliance_title": "Umsatzsteuer, KSK und E-Rechnung für Grafikdesigner",
+    "tax_or_compliance_text": "Gestaltungsarbeit trägt 19 % USt. Steht die Einräumung von Nutzungsrechten an einem Entwurf im Vordergrund, etwa bei einer Illustration, die ein Verlag lizenziert, kann 7 % gelten (§12 Abs. 2 Nr. 7c UStG, UStAE 12.7 Abs. 17); lassen Sie Ihre Verträge von Ihrem Steuerberater einordnen. Invoicor nimmt einen Steuersatz pro Rechnung; brauchen Sie beide, schreiben Sie zwei Rechnungen. Als Kleinunternehmer nach §19 UStG (höchstens 25.000 € Umsatz im Vorjahr und 100.000 € im laufenden Jahr) weisen Sie keine aus und nennen die Befreiung. Unternehmen mit USt-IdNr. in einem anderen EU-Land berechnen Sie keine deutsche Steuer: beide USt-IdNrn. und „Steuerschuldnerschaft des Leistungsempfängers“, die Steuerzeile zeigt 0 %. Die Künstlersozialabgabe (2026: 4,9 %) zahlt Ihr Auftraggeber an die KSK, sie gehört nicht auf Ihre Rechnung. An Unternehmen ist ein PDF bis 31. Dezember 2026 mit deren Zustimmung erlaubt, bis Ende 2027 bei höchstens 800.000 € Vorjahresumsatz; ab 2028 braucht es dort E-Rechnungen. Ausgenommen sind Kleinunternehmer und Rechnungen bis 250 € brutto. Invoicor erstellt PDFs, keine XRechnung oder ZUGFeRD. Rechnungen bewahren Sie 8 Jahre auf.",
+    "faq_title": "Fragen von Grafikdesignern",
+    "faqs": [
+      {
+        "question": "Für wen ist Invoicor als Rechnungsprogramm gedacht?",
+        "answer": "Für selbstständige Designer, die eine überschaubare Zahl von Projekten im Monat abrechnen und das schnell und ordentlich tun wollen. Zeiterfassung, Projektplanung und Buchhaltung ersetzt Invoicor nicht. Wer viel an Firmen fakturiert, braucht ab 2028 E-Rechnungen, die Invoicor nicht erstellt; bis dahin genügt das PDF unter den genannten Bedingungen."
+      },
+      {
+        "question": "Berechne ich 7 % oder 19 % Umsatzsteuer?",
+        "answer": "Bei den meisten Auftragsarbeiten wie Logos und Geschäftsausstattung steht die Gestaltung im Vordergrund: 19 %. 7 % kommt in Frage, wenn die Einräumung von Nutzungsrechten Hauptinhalt des Vertrags ist (UStAE 12.7 Abs. 17). Klären Sie die Einordnung Ihrer Verträge mit Ihrem Steuerberater."
+      },
+      {
+        "question": "Muss die Künstlersozialabgabe auf die Rechnung?",
+        "answer": "Nein. Die Abgabe zahlt der Auftraggeber selbst an die Künstlersozialkasse, wenn er abgabepflichtig ist; 2026 sind es 4,9 % auf die Honorare. Auf Ihre Rechnung gehören nur Ihr Honorar, die Umsatzsteuer und die Pflichtangaben."
+      },
+      {
+        "question": "Wie rechne ich eine Anzahlung ab?",
+        "answer": "Als eigene Anzahlungsrechnung bei Auftrag, üblich sind 30 bis 50 %. In der Schlussrechnung führen Sie in der App den Restbetrag als Position auf und nennen die Anzahlungsrechnung in den Hinweisen, denn negative Positionen nimmt die App nicht an; im kostenlosen Online-Generator können Sie die Anzahlung als Minusbetrag abziehen."
+      },
+      {
+        "question": "Kann ich Rechnungen auf Englisch schreiben?",
+        "answer": "Ja. Invoicor erstellt Rechnungen in 11 Sprachen, darunter Deutsch und Englisch, in 38 Währungen. Die App selbst ist auf Englisch; die Rechnung erscheint in der Sprache, die Sie für den Kunden wählen."
+      }
+    ],
+    "cta_title": "Ihre nächste Designrechnung vom iPhone.",
+    "related": [
+      {
+        "name": "Webdesigner",
+        "slug": "rechnungsprogramm-webdesigner"
+      },
+      {
+        "name": "Fotografen",
+        "slug": "rechnungsprogramm-fotografen"
+      },
+      {
+        "name": "Texter",
+        "slug": "rechnungsprogramm-texter"
+      }
+    ]
+  },
+  {
+    "slug": "rechnungsprogramm-bodenleger",
+    "translation_of": "flooring-installers",
+    "industry": "Bodenleger",
+    "icon": "Layers",
+    "color": "yellow",
+    "title": "Rechnungsprogramm Bodenleger: m², lfm, Material | Invoicor",
+    "meta_description": "Rechnungsprogramm für Bodenleger: Altbelag, Untergrund, Verlegung und Sockelleisten als Positionen, Verschnitt im Material, PDF vom iPhone. Jetzt testen.",
+    "badge_text": "Für Bodenleger und Parkettleger",
+    "h1": "Das Rechnungsprogramm für Bodenleger: von der Abnahme direkt zur Rechnung",
+    "subtitle": "Der Kunde sieht den neuen Boden, nicht den alten Teppich, den Kleber darunter und die Spachtelmasse. Mit Invoicor schreiben Bodenleger die Rechnung auf dem iPhone, mit Untergrund, Verlegung, Sockelleisten und Material als eigenen Positionen, noch in der Wohnung. Gedacht für kleine Betriebe mit vielen Privatkunden: Invoicor erstellt PDF-Rechnungen, keine XRechnung oder ZUGFeRD.",
+    "stats_label": "Bodenleger auf einen Blick",
+    "industry_stats": [
+      {
+        "label": "Umsatzsteuer",
+        "value": "19 % (Kleinunternehmer: keine)"
+      },
+      {
+        "label": "Abrechnung",
+        "value": "Fläche in m², Leisten in lfm, Stunden"
+      },
+      {
+        "label": "§35a-Anteil",
+        "value": "Verlegung und Vorarbeiten getrennt vom Belag"
+      }
+    ],
+    "industry_mistakes_title": "Fehler, die Bodenleger bei der Abrechnung machen",
+    "industry_mistake_1_title": "Die Untergrundvorbereitung im Verlegepreis.",
+    "industry_mistake_1_text": "Altbelag entfernen, Kleberreste schleifen und spachteln kosten oft so viel wie die Verlegung. Stecken sie im m²-Preis, ist Ihr Angebot schwer zu vergleichen. Eigene Zeilen zeigen, warum der Boden hält.",
+    "industry_mistake_2_title": "Verschnitt nicht erklärt.",
+    "industry_mistake_2_text": "Der Kunde misst 42 m² und sieht 44 m² Vinyl auf der Rechnung. Ohne Erklärung wirkt das wie ein Fehler. Schreiben Sie „inkl. Verschnitt“ in die Beschreibung und lassen Sie angebrochene Pakete beim Kunden.",
+    "industry_mistake_3_title": "Feuchte und Untergrund nicht dokumentiert.",
+    "industry_mistake_3_text": "Ein Estrich, der beim Verlegen zu feucht war, wird später Ihr Problem. Notieren Sie die Messung (CM-Messung) und den Zustand in den Hinweisen der Rechnung oder im Abnahmeprotokoll, dann ist er festgehalten.",
+    "features_title": "So rechnen Bodenleger mit Invoicor ab",
+    "feature_1_title": "Ihre Preise als gespeicherte Positionen",
+    "feature_1_text": "Speichern Sie Altbelag entfernen, Spachteln, Verlegen pro m², Sockelleisten pro lfm und Ihre häufigsten Beläge einmal als Produkte. Beim nächsten Auftrag tragen Sie nur die Flächen ein, auch mit Komma wie 23,4, und Invoicor rechnet Zwischensumme, Rabatt und Steuer.",
+    "feature_2_title": "Belag und Leistungszeitraum in den Hinweisen",
+    "feature_2_text": "Ein eigenes Feld für das Leistungsdatum gibt es nicht, also schreiben Sie „Leistungszeitraum: 23.–24. November 2026“ in die Hinweise, dazu Belag, Dekor und Chargennummer für spätere Nachbestellungen. Das PDF trägt die Überschrift „Rechnung“ und die Zeile „MwSt.“, Ihr Logo steht auf einer von 31 Vorlagen.",
+    "feature_3_title": "Ähnliche Wohnungen per Duplikat",
+    "feature_3_text": "Drei Wohnungen in einem Haus für dieselbe Hausverwaltung? Duplizieren Sie die letzte Rechnung, sie bekommt die nächste Nummer, und Sie ändern nur Wohnung und Flächen. Bezahlte Rechnungen markieren Sie als „Paid“.",
+    "expert_tip_title": "Tipp vom Profi: die Chargennummer notieren",
+    "expert_tip_text": "Schreiben Sie Dekor und Chargennummer des Belags in die Hinweise. Muss in drei Jahren eine beschädigte Diele ersetzt werden, findet der Kunde die Angaben auf Ihrer Rechnung, und Sie bekommen den Anruf statt eines Baumarkts.",
+    "real_scenario_title": "Klick-Vinyl in einer Mietwohnung",
+    "real_scenario_text": "In einer Wohnung in Dortmund haben Sie zwei Tage lang den alten Teppich entfernt, den Estrich gespachtelt und Klick-Vinyl verlegt. Bei der Abnahme öffnen Sie Invoicor und wählen den gespeicherten Kunden. Die Positionen: Teppich entfernen 42 m² zu 4,50 € (189,00 €), Untergrund spachteln 42 m² zu 8,00 € (336,00 €), Klick-Vinyl verlegen 42 m² zu 16,00 € (672,00 €), Sockelleisten montieren 48 lfm zu 7,50 € (360,00 €), Vinyl inkl. Verschnitt 44 m² zu 29,90 € (1.315,60 €) und Entsorgung Altbelag 65,00 €. Das sind 2.937,60 € netto, 558,14 € USt und 3.495,74 € brutto. In die Hinweise kommen Leistungszeitraum, Dekor und Charge, der Arbeitsanteil von 1.557,00 € netto und der Satz zur Aufbewahrungspflicht. Die Mieterin hat das PDF, bevor Sie die Restpakete in ihren Keller getragen haben.",
+    "line_items_title": "Typische Positionen auf einer Bodenlegerrechnung",
+    "common_line_items": [
+      {
+        "name": "Altbelag entfernen",
+        "desc": "Teppich, PVC oder Laminat, mit Kleberresten.",
+        "type": "pro m²"
+      },
+      {
+        "name": "Untergrund spachteln oder schleifen",
+        "desc": "Ausgleichsmasse, Schichtdicke in der Beschreibung.",
+        "type": "pro m²"
+      },
+      {
+        "name": "Belag verlegen",
+        "desc": "Art des Belags und Verlegemuster.",
+        "type": "pro m²"
+      },
+      {
+        "name": "Sockelleisten montieren",
+        "desc": "Material und Befestigung.",
+        "type": "pro lfm"
+      },
+      {
+        "name": "Übergangsprofile und Türen kürzen",
+        "desc": "Anzahl der Türen und Profile.",
+        "type": "pro Stück"
+      },
+      {
+        "name": "Entsorgung Altbelag",
+        "desc": "Menge oder Container.",
+        "type": "Pauschale"
+      },
+      {
+        "name": "Belag und Zubehör",
+        "desc": "Inklusive Verschnitt, Trittschalldämmung, Kleber.",
+        "type": "Material"
+      }
+    ],
+    "industry_glossary_title": "Begriffe aus dem Bodenlegerhandwerk",
+    "industry_glossary": [
+      {
+        "term": "Verschnitt",
+        "definition": "Material, das beim Zuschneiden an Wänden und Ecken übrig bleibt; meist 5 bis 10 % der Fläche."
+      },
+      {
+        "term": "CM-Messung",
+        "definition": "Messung der Restfeuchte im Estrich vor dem Verlegen."
+      },
+      {
+        "term": "Ausgleichsmasse",
+        "definition": "Spachtelmasse, die Unebenheiten im Untergrund ausgleicht."
+      },
+      {
+        "term": "Trittschalldämmung",
+        "definition": "Unterlage, die Gehgeräusche zur Wohnung darunter dämpft."
+      },
+      {
+        "term": "Schwimmende Verlegung",
+        "definition": "Der Belag wird nicht verklebt, sondern liegt lose auf der Dämmung, wie bei Klick-Vinyl und Laminat."
+      }
+    ],
+    "tax_or_compliance_title": "Umsatzsteuer, §35a und E-Rechnung für Bodenleger",
+    "tax_or_compliance_text": "Bodenarbeiten tragen 19 % USt; als Kleinunternehmer nach §19 UStG (höchstens 25.000 € Umsatz im Vorjahr und 100.000 € im laufenden Jahr) weisen Sie keine aus und nennen die Befreiung. Privatkunden können nach §35a EStG 20 % der Arbeitskosten für Handwerkerleistungen absetzen (höchstens 1.200 € im Jahr), nur für Lohn, Fahrt- und Maschinenkosten, nicht für Material, und nur bei Überweisung statt Barzahlung. Bei Arbeiten an einem Grundstück müssen Sie auch Privatkunden innerhalb von sechs Monaten eine Rechnung ausstellen (§14 Abs. 2 UStG) und darauf hinweisen, dass sie die Rechnung zwei Jahre aufbewahren müssen; der Satz kommt in die Hinweise. Arbeiten Sie als Nachunternehmer für ein Bauunternehmen, das selbst Bauleistungen erbringt, kann nach §13b UStG der Auftraggeber die Steuer schulden; dann steht auf der Rechnung keine Umsatzsteuer, sondern der Hinweis „Steuerschuldnerschaft des Leistungsempfängers“. Klären Sie Ihren Fall mit Ihrem Steuerberater. Für Privatkunden bleibt das PDF in Ordnung. An Unternehmen ist ein PDF bis 31. Dezember 2026 mit deren Zustimmung erlaubt, bis Ende 2027 bei höchstens 800.000 € Vorjahresumsatz; ab 2028 braucht es dort E-Rechnungen. Ausgenommen sind Kleinunternehmer und Rechnungen bis 250 € brutto. Invoicor erstellt PDFs, keine XRechnung oder ZUGFeRD. Rechnungen bewahren Sie 8 Jahre auf.",
+    "faq_title": "Fragen von Bodenlegern",
+    "faqs": [
+      {
+        "question": "Für wen ist Invoicor als Rechnungsprogramm gedacht?",
+        "answer": "Für Solo-Bodenleger und kleine Betriebe, die ihre Rechnungen nach der Abnahme schreiben, oft an Privatkunden, Mieter und Vermieter. Wer viel für Bauträger und Firmen arbeitet, braucht ab 2028 E-Rechnungen, die Invoicor nicht erstellt; Aufmaß- und Lagerprogramme ersetzt Invoicor nicht."
+      },
+      {
+        "question": "Kann ich nach m² und lfm abrechnen?",
+        "answer": "Ja. Speichern Sie Positionen wie „Vinyl verlegen, pro m²“ und „Sockelleisten, pro lfm“ und tragen Sie die gemessene Menge ein, auch mit Komma. Den Betrag rechnet Invoicor aus. Das Aufmaß schicken Sie mit dem PDF in derselben E-Mail."
+      },
+      {
+        "question": "Wie weise ich den Verschnitt aus?",
+        "answer": "Am einfachsten in der Materialposition: „Vinyl, 44 m² inkl. Verschnitt“. So sieht der Kunde, warum die Materialmenge größer ist als die Fläche, und Sie müssen den Verschnitt nicht als eigene Zeile verteidigen."
+      },
+      {
+        "question": "Kann ich mit Invoicor ein Angebot schreiben?",
+        "answer": "Nein. Invoicor erstellt nur Rechnungen. Schreiben Sie Ihr Angebot wie bisher und nehmen Sie die Angebotsnummer in die Rechnung auf, dann sieht der Kunde, dass Positionen und Preise übereinstimmen."
+      },
+      {
+        "question": "Wie weise ich den Arbeitsanteil für §35a aus?",
+        "answer": "Trennen Sie Entfernen, Spachteln, Verlegen und Leisten vom Belag, jeweils als eigene Positionen, und nennen Sie die Summe des Arbeitsanteils in den Hinweisen. Bezahlt der Kunde bar, kann er nichts absetzen; bitten Sie um Überweisung."
+      }
+    ],
+    "cta_title": "Ihre nächste Bodenlegerrechnung vom iPhone.",
+    "related": [
+      {
+        "name": "Fliesenleger",
+        "slug": "rechnungsprogramm-fliesenleger"
+      },
+      {
+        "name": "Tischler",
+        "slug": "rechnungsprogramm-tischler"
+      },
+      {
+        "name": "Maler",
+        "slug": "rechnungsprogramm-maler"
+      }
+    ]
+  },
+  {
+    "slug": "rechnungsprogramm-maurer",
+    "translation_of": "masons",
+    "industry": "Maurer",
+    "icon": "BrickWall",
+    "color": "red",
+    "title": "Rechnungsprogramm Maurer: Mauerwerk und Fundament | Invoicor",
+    "meta_description": "Rechnungsprogramm für Maurer: Mauerwerk, Fundament, Minibagger und Container als Positionen, Mehrmengen mit Datum, Stundenlohn belegt. PDF vom iPhone.",
+    "badge_text": "Für Maurer und Betonbauer",
+    "h1": "Das Rechnungsprogramm für Maurer: abrechnen, was im Boden steckt",
+    "subtitle": "Am Ende steht eine Mauer, doch bezahlt werden auch Aushub, Fundament, Maschinen, Bauschutt und das, was erst beim Graben auffällt. Mit Invoicor schreiben Maurer die Rechnung auf dem iPhone, mit Mengen, Maschinen und Stundenlohnarbeiten als eigenen Positionen, bevor der Container abgeholt wird. Gedacht für kleine Betriebe, die für Privatkunden mauern, sanieren und reparieren: Invoicor erstellt PDF-Rechnungen, keine XRechnung oder ZUGFeRD.",
+    "stats_label": "Maurer auf einen Blick",
+    "industry_stats": [
+      {
+        "label": "Umsatzsteuer",
+        "value": "19 % (Kleinunternehmer: keine)"
+      },
+      {
+        "label": "Abrechnung",
+        "value": "Mauerwerk in m², Fundament in lfm, Stundenlohn"
+      },
+      {
+        "label": "Maschinen",
+        "value": "Minibagger, Rüttelplatte, Container als Positionen"
+      }
+    ],
+    "industry_mistakes_title": "Fehler, die Maurer bei der Abrechnung machen",
+    "industry_mistake_1_title": "Maschinen und Container vergessen.",
+    "industry_mistake_1_text": "Minibagger, Rüttelplatte und Bauschuttcontainer kosten Sie Miete, auch wenn sie nur einen Tag da sind. Fehlen sie auf der Rechnung, zahlen Sie sie selbst. Speichern Sie sie als Positionen, dann stehen sie bei jedem Auftrag zur Auswahl.",
+    "industry_mistake_2_title": "Stundenlohnarbeiten ohne Nachweis.",
+    "industry_mistake_2_text": "„Noch schnell den Kellerdurchbruch verputzen“ wird nach Stunden bezahlt, und Stunden werden angezweifelt. Lassen Sie den Kunden die Stunden am Tag der Arbeit bestätigen und nennen Sie Datum und Arbeiten auf der Rechnung.",
+    "industry_mistake_3_title": "Mehrmengen im Boden nicht festgehalten.",
+    "industry_mistake_3_text": "Beim Ausheben zeigt sich alter Bauschutt oder weicher Boden, und das Fundament muss tiefer. Wer weitergräbt, ohne es dem Kunden zu zeigen, streitet später über die Mehrkosten. Ein Foto, eine kurze Nachricht mit der Zusage des Kunden und eine eigene Zeile mit Datum lösen das.",
+    "features_title": "So rechnen Maurer mit Invoicor ab",
+    "feature_1_title": "Mengen, Maschinen und Stunden als Produkte",
+    "feature_1_text": "Speichern Sie Mauerwerk pro m², Fundament pro lfm, Arbeitsstunde, Minibagger pro Tag und Container einmal als Produkte. Auf der Baustelle tragen Sie nur die Mengen ein, auch mit Komma wie 9,6, und Invoicor rechnet Zwischensumme, Rabatt und Steuer.",
+    "feature_2_title": "Mehrarbeit mit Datum in der Beschreibung",
+    "feature_2_text": "Jede Position hat eine Beschreibung: Schreiben Sie dort Datum und Grund einer Mehrarbeit, etwa „12.11., Fundament 30 cm tiefer wegen Auffüllung, mit Kunde abgestimmt“. Leistungszeitraum und den Aufbewahrungshinweis für Privatkunden setzen Sie in die Hinweise; das PDF trägt die Überschrift „Rechnung“ und die Zeile „MwSt.“.",
+    "feature_3_title": "Folgeaufträge in einer Minute",
+    "feature_3_text": "Die Hausverwaltung schickt Sie nach der Gartenmauer noch an den Kellerabgang? Duplizieren Sie die letzte Rechnung, sie bekommt die nächste Nummer, und Sie ändern nur Objekt und Mengen. Senden Sie das PDF per E-Mail oder WhatsApp und markieren Sie bezahlte Rechnungen als „Paid“.",
+    "expert_tip_title": "Tipp vom Profi: das Aufmaß gemeinsam nehmen",
+    "expert_tip_text": "Messen Sie bei der Abnahme zusammen mit dem Kunden, schreiben Sie die Maße auf und schicken Sie ein Foto davon mit dem Rechnungs-PDF. Ein Aufmaß, bei dem der Kunde dabei war, wird selten angezweifelt.",
+    "real_scenario_title": "Gartenmauer in Freiburg",
+    "real_scenario_text": "Für ein Einfamilienhaus in Freiburg haben Sie eine Gartenmauer aus Klinker gesetzt, mit Streifenfundament. Beim Ausheben kam alte Auffüllung zum Vorschein; nach einem Foto und der Zusage des Eigentümers haben Sie tiefer gegraben. Am Freitag ist die Abdeckung drauf, und Sie öffnen Invoicor. Die Positionen: Fundament ausheben und betonieren 8 lfm zu 85,00 € (680,00 €), Mehraushub wegen Auffüllung 2,5 Std. zu 58,00 € (145,00 €), Mauerwerk Klinker 9,6 m² zu 95,00 € (912,00 €), Minibagger 1 Tag 180,00 €, Klinker, Mörtel und Abdeckplatten 486,40 € und Container Bauschutt 260,00 €. Das sind 2.663,40 € netto, 506,05 € USt und 3.169,45 € brutto. Der Eigentümer hat das PDF, bevor der Container abgeholt wird.",
+    "line_items_title": "Typische Positionen auf einer Maurerrechnung",
+    "common_line_items": [
+      {
+        "name": "Mauerwerk erstellen",
+        "desc": "Steinart und Wandstärke in der Beschreibung.",
+        "type": "pro m²"
+      },
+      {
+        "name": "Fundament ausheben und betonieren",
+        "desc": "Tiefe und Breite des Fundaments.",
+        "type": "pro lfm"
+      },
+      {
+        "name": "Wanddurchbruch",
+        "desc": "Größe, mit oder ohne Sturz.",
+        "type": "Pauschale"
+      },
+      {
+        "name": "Verputzen oder Ausbessern",
+        "desc": "Nach Stunden, mit Datum.",
+        "type": "Stundensatz"
+      },
+      {
+        "name": "Minibagger oder Rüttelplatte",
+        "desc": "Einsatztage.",
+        "type": "pro Tag"
+      },
+      {
+        "name": "Container Bauschutt",
+        "desc": "Größe und Abholung.",
+        "type": "Pauschale"
+      },
+      {
+        "name": "Steine, Mörtel, Beton",
+        "desc": "Getrennt vom Lohn, wichtig für §35a.",
+        "type": "Material"
+      }
+    ],
+    "industry_glossary_title": "Begriffe aus dem Maurerhandwerk",
+    "industry_glossary": [
+      {
+        "term": "Streifenfundament",
+        "definition": "Ein durchgehendes Fundament unter einer Mauer oder Wand."
+      },
+      {
+        "term": "Frosttiefe",
+        "definition": "Die Tiefe, bis zu der der Boden im Winter gefriert; Fundamente reichen darunter, meist 80 cm."
+      },
+      {
+        "term": "Sturz",
+        "definition": "Der tragende Balken über einer Öffnung in der Wand, etwa über einem Durchbruch."
+      },
+      {
+        "term": "Stundenlohnarbeiten",
+        "definition": "Arbeiten, die nach Zeit statt nach Aufmaß abgerechnet werden, belegt mit Stundenzetteln."
+      },
+      {
+        "term": "Nachtrag",
+        "definition": "Eine zusätzliche oder geänderte Leistung, die nicht im ursprünglichen Auftrag stand und gesondert vergütet wird."
+      }
+    ],
+    "tax_or_compliance_title": "Umsatzsteuer, §35a und E-Rechnung für Maurer",
+    "tax_or_compliance_text": "Maurerarbeiten tragen 19 % USt; als Kleinunternehmer nach §19 UStG (höchstens 25.000 € Umsatz im Vorjahr und 100.000 € im laufenden Jahr) weisen Sie keine aus und nennen die Befreiung. Privatkunden können nach §35a EStG 20 % der Arbeitskosten für Handwerkerleistungen absetzen (höchstens 1.200 € im Jahr), nur für Lohn, Fahrt- und Maschinenkosten, nicht für Material, und nur bei Überweisung statt Barzahlung; Minibagger und andere Maschinen zählen zum Arbeitsanteil. Bei Neubauten gilt §35a nach Auffassung der Finanzverwaltung nicht, für Arbeiten an einem bestehenden Haus und Grundstück schon. Bei Arbeiten an einem Grundstück müssen Sie auch Privatkunden innerhalb von sechs Monaten eine Rechnung ausstellen (§14 Abs. 2 UStG) und darauf hinweisen, dass sie die Rechnung zwei Jahre aufbewahren müssen; der Satz kommt in die Hinweise. Arbeiten Sie als Nachunternehmer für ein Bauunternehmen, das selbst Bauleistungen erbringt, kann nach §13b UStG der Auftraggeber die Steuer schulden; dann steht auf der Rechnung keine Umsatzsteuer, sondern der Hinweis „Steuerschuldnerschaft des Leistungsempfängers“. Klären Sie Ihren Fall mit Ihrem Steuerberater. Für Privatkunden bleibt das PDF in Ordnung. An Unternehmen ist ein PDF bis 31. Dezember 2026 mit deren Zustimmung erlaubt, bis Ende 2027 bei höchstens 800.000 € Vorjahresumsatz; ab 2028 braucht es dort E-Rechnungen. Ausgenommen sind Kleinunternehmer und Rechnungen bis 250 € brutto. Invoicor erstellt PDFs, keine XRechnung oder ZUGFeRD. Rechnungen bewahren Sie 8 Jahre auf.",
+    "faq_title": "Fragen von Maurern",
+    "faqs": [
+      {
+        "question": "Für wen ist Invoicor als Rechnungsprogramm gedacht?",
+        "answer": "Für Solo-Maurer und kleine Betriebe, die Reparaturen, Sanierungen und kleinere Bauten für Privatkunden abrechnen. Wer viel für Bauträger und Generalunternehmer arbeitet, braucht ab 2028 E-Rechnungen und meist ein Programm für Abschlagspläne und Aufmaß, das Invoicor nicht ersetzt."
+      },
+      {
+        "question": "Wie rechne ich Mehrarbeit ab, die erst auf der Baustelle auffällt?",
+        "answer": "Als eigene Position mit Datum, Grund und Menge oder Stunden, etwa „Mehraushub wegen Auffüllung, 2,5 Std.“. Holen Sie die Zusage des Kunden vorher ein, per Nachricht reicht, und schicken Sie ein Foto mit der Rechnung."
+      },
+      {
+        "question": "Ich arbeite als Nachunternehmer: Muss ich Umsatzsteuer berechnen?",
+        "answer": "Erbringt Ihr Auftraggeber selbst Bauleistungen, schuldet in der Regel er die Steuer (§13b UStG). Dann stellen Sie in Invoicor keinen Steuersatz ein, die Zeile zeigt 0 %, und Sie schreiben „Steuerschuldnerschaft des Leistungsempfängers“ in die Hinweise. Klären Sie Ihren Fall mit Ihrem Steuerberater."
+      },
+      {
+        "question": "Kann ich mit Invoicor ein Angebot schreiben?",
+        "answer": "Nein. Invoicor erstellt nur Rechnungen. Schreiben Sie Ihr Angebot wie bisher und nehmen Sie die Angebotsnummer in die Rechnung auf, dann sieht der Kunde, dass Positionen und Preise übereinstimmen."
+      },
+      {
+        "question": "Zählt der Minibagger für §35a?",
+        "answer": "Ja, Maschinenkosten zählen wie Lohn und Anfahrt zum Arbeitsanteil, Steine, Beton und Container-Entsorgung als Material in der Regel nicht. Nennen Sie die Summe des Arbeitsanteils in den Hinweisen; Ihr Kunde kann ihn nur absetzen, wenn er überweist."
+      }
+    ],
+    "cta_title": "Ihre nächste Maurerrechnung vom iPhone.",
+    "related": [
+      {
+        "name": "Dachdecker",
+        "slug": "rechnungsprogramm-dachdecker"
+      },
+      {
+        "name": "Garten- und Landschaftsbau",
+        "slug": "rechnungsprogramm-garten-landschaftsbau"
+      },
+      {
+        "name": "Fliesenleger",
+        "slug": "rechnungsprogramm-fliesenleger"
+      }
+    ]
+  },
+  {
+    "slug": "rechnungsprogramm-webdesigner",
+    "translation_of": "web-developers",
+    "industry": "Webdesigner und Webentwickler",
+    "icon": "Code",
+    "color": "purple",
+    "title": "Rechnungsprogramm für Webdesigner | Invoicor",
+    "meta_description": "Rechnungsprogramm für Webdesigner und Webentwickler: Projektabschnitte, Zusatzstunden, Hosting und Wartung als Positionen, EU-Kunden. PDF vom iPhone.",
+    "badge_text": "Für Webdesigner und Webentwickler",
+    "h1": "Das Rechnungsprogramm für Webdesigner: Abschnitt abgenommen, Rechnung raus",
+    "subtitle": "Eine Website wird in Abschnitten gebaut und sollte in Abschnitten bezahlt werden. Mit Invoicor schreiben Webdesigner und Entwickler die Rechnung zum abgenommenen Abschnitt auf dem iPhone, mit Zusatzstunden, Hosting und Wartung als eigenen Positionen. Ihre Kunden sind Unternehmen: Invoicor erstellt PDF-Rechnungen, keine XRechnung oder ZUGFeRD, und hat keine Zeiterfassung.",
+    "stats_label": "Webdesigner auf einen Blick",
+    "industry_stats": [
+      {
+        "label": "Umsatzsteuer",
+        "value": "19 % (EU-Firmen: Reverse Charge)"
+      },
+      {
+        "label": "Abrechnung",
+        "value": "Festpreis pro Abschnitt, Stundensatz für Extras"
+      },
+      {
+        "label": "Nach dem Livegang",
+        "value": "Wartung monatlich, Hosting jährlich"
+      }
+    ],
+    "industry_mistakes_title": "Fehler, die Webdesigner bei der Abrechnung machen",
+    "industry_mistake_1_title": "Alles erst nach dem Livegang abgerechnet.",
+    "industry_mistake_1_text": "Hängt die Bezahlung am Livegang und der Kunde liefert die Texte nicht, warten Sie Monate auf Ihr Geld. Legen Sie im Angebot Abschnitte fest und rechnen Sie jeden nach der Abnahme ab.",
+    "industry_mistake_2_title": "Mehraufwand im Festpreis untergegangen.",
+    "industry_mistake_2_text": "Die Anbindung an das Buchungssystem stand nicht im Angebot, ist aber jetzt drin. Bestätigen Sie solche Wünsche kurz schriftlich und rechnen Sie sie mit Stunden, Satz und Datum als eigene Position ab.",
+    "industry_mistake_3_title": "Hosting und Domain nebenbei bezahlt.",
+    "industry_mistake_3_text": "Läuft der Hostingvertrag auf Ihren Namen und Sie vergessen die Weiterberechnung, zahlen Sie jedes Jahr für den Kunden. Nennen Sie Hosting und Domain mit Zeitraum auf der Rechnung, und setzen Sie sich eine Erinnerung für die Verlängerung.",
+    "features_title": "So rechnen Webdesigner mit Invoicor ab",
+    "feature_1_title": "Abschnitte und Stundensatz als Positionen",
+    "feature_1_text": "Speichern Sie Konzept, Design, Umsetzung, Ihren Stundensatz, Hosting pro Monat und das Wartungspaket einmal als Produkte. Pro Rechnung wählen Sie aus und passen die Beschreibung an; Invoicor rechnet Zwischensumme, Rabatt und Steuer.",
+    "feature_2_title": "Monatliche Wartung per Duplikat",
+    "feature_2_text": "Invoicor verschickt keine wiederkehrenden Rechnungen. Duplizieren Sie die Wartungsrechnung des Vormonats, sie bekommt die nächste Nummer, und Sie ändern nur den Zeitraum. Das dauert unter einer Minute.",
+    "feature_3_title": "EU-Kunden und Englisch",
+    "feature_3_text": "Für eine Agentur in Wien oder Amsterdam stellen Sie keinen Steuersatz ein, die Zeile zeigt 0 %, und Sie schreiben „Steuerschuldnerschaft des Leistungsempfängers“ und beide USt-IdNrn. auf die Rechnung. Die Rechnung gibt es in 11 Sprachen, auch auf Englisch.",
+    "expert_tip_title": "Tipp vom Profi: Link zur Testumgebung mitschicken",
+    "expert_tip_text": "Schicken Sie zur Rechnung eines Abschnitts den Link zur Testumgebung oder ein kurzes Bildschirmvideo. Der Kunde sieht, wofür er zahlt, und Sie haben festgehalten, welchen Stand er abgenommen hat.",
+    "real_scenario_title": "Design-Abschnitt für eine Weinhandlung",
+    "real_scenario_text": "Eine Weinhandlung in Münster hat das Design ihrer neuen Website abgenommen. Sie öffnen Invoicor auf dem iPhone und wählen den gespeicherten Kunden. Die Positionen: Abschnitt 2, Design Startseite und fünf Unterseiten laut Angebot, 1.800,00 €; zusätzlich Terminbuchung für Weinproben eingebunden, 3 Std. zu 85,00 € (255,00 €); Hosting 12 Monate zu 9,90 € (118,80 €). Das sind 2.173,80 € netto, 413,02 € USt und 2.586,82 € brutto. In die Hinweise kommen Angebotsnummer, Abnahmedatum, Hostingzeitraum und die bisher gestellten Rechnungen. Der Inhaber hat das PDF, bevor Sie die Umsetzung starten.",
+    "line_items_title": "Typische Positionen auf einer Webdesign-Rechnung",
+    "common_line_items": [
+      {
+        "name": "Konzept und Sitemap",
+        "desc": "Abschnitt laut Angebot, mit Abnahmedatum.",
+        "type": "Pauschale"
+      },
+      {
+        "name": "Design",
+        "desc": "Anzahl der Seiten und Entwürfe.",
+        "type": "Pauschale"
+      },
+      {
+        "name": "Umsetzung",
+        "desc": "CMS und Funktionen in der Beschreibung.",
+        "type": "Pauschale"
+      },
+      {
+        "name": "Zusätzliche Arbeiten",
+        "desc": "Mit Datum der Beauftragung.",
+        "type": "Stundensatz"
+      },
+      {
+        "name": "Wartung und Updates",
+        "desc": "Backups, Updates, kleine Änderungen.",
+        "type": "pro Monat"
+      },
+      {
+        "name": "Hosting und Domain",
+        "desc": "In eigenem Namen gekauft, mit Zeitraum.",
+        "type": "pro Monat"
+      },
+      {
+        "name": "Lizenzen für Themes und Plugins",
+        "desc": "Weiterberechnet, mit Laufzeit.",
+        "type": "Auslage"
+      }
+    ],
+    "industry_glossary_title": "Begriffe aus dem Webdesign",
+    "industry_glossary": [
+      {
+        "term": "Abnahme",
+        "definition": "Die Bestätigung des Kunden, dass ein Abschnitt so in Ordnung ist; danach rechnen Sie ihn ab."
+      },
+      {
+        "term": "Teilrechnung",
+        "definition": "Rechnet einen abgeschlossenen und abgenommenen Abschnitt endgültig ab."
+      },
+      {
+        "term": "Staging",
+        "definition": "Die Testumgebung, auf der der Kunde die Website vor dem Livegang sieht."
+      },
+      {
+        "term": "Reverse Charge",
+        "definition": "Bei Unternehmen in anderen EU-Ländern schuldet der Kunde die Steuer; Sie berechnen keine deutsche Umsatzsteuer."
+      },
+      {
+        "term": "Auslage",
+        "definition": "Kosten, die Sie in eigenem Namen bezahlen und an den Kunden weiterberechnen, etwa Plugin-Lizenzen."
+      }
+    ],
+    "tax_or_compliance_title": "Umsatzsteuer und E-Rechnung für Webdesigner",
+    "tax_or_compliance_text": "Webdesign und Programmierung tragen in der Regel 19 % USt; der ermäßigte Satz für Nutzungsrechte greift hier meist nicht. Als Kleinunternehmer nach §19 UStG (höchstens 25.000 € Umsatz im Vorjahr und 100.000 € im laufenden Jahr) weisen Sie keine aus und nennen die Befreiung. Für Unternehmen mit USt-IdNr. in einem anderen EU-Land liegt der Ort der Leistung beim Kunden (§3a Abs. 2 UStG): keine deutsche Steuer, beide USt-IdNrn. und „Steuerschuldnerschaft des Leistungsempfängers“ (§14a Abs. 1 UStG); die Steuerzeile zeigt 0 %. Hosting und Domain, die Sie in eigenem Namen kaufen, sind Teil Ihres Preises; zahlen Sie im Namen des Kunden, sind es durchlaufende Posten ohne Steuer. An Unternehmen ist ein PDF bis 31. Dezember 2026 mit deren Zustimmung erlaubt, bis Ende 2027 bei höchstens 800.000 € Vorjahresumsatz; ab 2028 braucht es dort E-Rechnungen. Ausgenommen sind Kleinunternehmer und Rechnungen bis 250 € brutto. Invoicor erstellt PDFs, keine XRechnung oder ZUGFeRD. Ihre Kunden sind fast immer Unternehmen: Planen Sie den Wechsel rechtzeitig. Rechnungen bewahren Sie 8 Jahre auf.",
+    "faq_title": "Fragen von Webdesignern",
+    "faqs": [
+      {
+        "question": "Für wen ist Invoicor als Rechnungsprogramm gedacht?",
+        "answer": "Für selbstständige Webdesigner mit wenigen Projekten im Monat, die Rechnungen schnell und ordentlich schreiben wollen, auch unterwegs. Zeiterfassung, Projektverwaltung und Buchhaltung hat Invoicor nicht. Da Ihre Kunden Unternehmen sind, brauchen Sie spätestens ab 2028 E-Rechnungen, die Invoicor nicht erstellt."
+      },
+      {
+        "question": "Kann ich Wartung jeden Monat automatisch abrechnen?",
+        "answer": "Nein, Invoicor verschickt keine wiederkehrenden Rechnungen. Duplizieren Sie die Rechnung des Vormonats und ändern Sie den Zeitraum; die nächste Nummer vergibt Invoicor. Alternativ stellen Sie eine Rechnung über das ganze Jahr aus."
+      },
+      {
+        "question": "Wie rechne ich eine Website in Raten ab?",
+        "answer": "Nach Abschnitten, die Sie im Angebot festlegen: eine Anzahlung zum Start und eine Teilrechnung nach jeder Abnahme. Jede Rechnung bekommt eine eigene Nummer; in den Hinweisen nennen Sie die bisherigen Rechnungen."
+      },
+      {
+        "question": "Kann ich einen Zahlungslink auf die Rechnung setzen?",
+        "answer": "Ja. Fügen Sie Ihren eigenen PayPal- oder Stripe-Link ein, er steht auf dem PDF. Invoicor ist kein Zahlungsdienst und nimmt keine Gebühren vom Betrag."
+      },
+      {
+        "question": "Kann Invoicor eine XRechnung erstellen?",
+        "answer": "Nein. Invoicor erstellt PDF-Rechnungen. Bis Ende 2026 reicht das an Unternehmen mit deren Zustimmung, bis Ende 2027 bei bis zu 800.000 € Vorjahresumsatz. Ab 2028 brauchen Ihre Geschäftskunden E-Rechnungen; als Kleinunternehmer sind Sie davon ausgenommen."
+      }
+    ],
+    "cta_title": "Ihre nächste Webdesign-Rechnung vom iPhone.",
+    "related": [
+      {
+        "name": "Grafikdesigner",
+        "slug": "rechnungsprogramm-grafikdesigner"
+      },
+      {
+        "name": "Texter",
+        "slug": "rechnungsprogramm-texter"
+      },
+      {
+        "name": "Berater und Coaches",
+        "slug": "rechnungsprogramm-berater-coaches"
+      }
+    ]
+  },
+  {
+    "slug": "rechnungsprogramm-uebersetzer",
+    "translation_of": "translators",
+    "industry": "Übersetzer und Dolmetscher",
+    "icon": "Languages",
+    "color": "cyan",
+    "title": "Rechnungsprogramm für Übersetzer | Invoicor",
+    "meta_description": "Rechnungsprogramm für Übersetzer: Normzeile, Wort oder Seite, beglaubigte Übersetzungen, EU-Agenturen mit Reverse Charge, Rechnungen in 11 Sprachen.",
+    "badge_text": "Für Übersetzer und Dolmetscher",
+    "h1": "Das Rechnungsprogramm für Übersetzer: Normzeilen zählen, nicht Formulare",
+    "subtitle": "Sie übersetzen für Privatkunden, Agenturen und Gerichte, in Normzeilen, Wörtern oder Seiten. Mit Invoicor schreiben Übersetzer und Dolmetscher Rechnungen auf dem iPhone, mit der Einheit, die der Auftrag verlangt, und auf Wunsch in der Sprache des Kunden. Invoicor erstellt PDF-Rechnungen, keine XRechnung oder ZUGFeRD, und zählt keine Zeilen für Sie.",
+    "stats_label": "Übersetzer auf einen Blick",
+    "industry_stats": [
+      {
+        "label": "Umsatzsteuer",
+        "value": "19 % (EU-Agenturen: Reverse Charge)"
+      },
+      {
+        "label": "Abrechnung",
+        "value": "Normzeile à 55 Anschläge, Wort oder Seite"
+      },
+      {
+        "label": "Gerichte",
+        "value": "Nach §11 JVEG, pro 55 Anschläge"
+      }
+    ],
+    "industry_mistakes_title": "Fehler, die Übersetzer bei der Abrechnung machen",
+    "industry_mistake_1_title": "Nicht gesagt, welcher Text gezählt wurde.",
+    "industry_mistake_1_text": "Ausgangs- oder Zieltext? Deutsch ist oft länger als Englisch. Fehlt die Angabe, rechnet der Kunde nach und kommt auf eine andere Zahl. „312 Normzeilen à 55 Anschläge, Zieltext“ beantwortet die Frage, bevor sie kommt.",
+    "industry_mistake_2_title": "Die Beglaubigung in der Seitenzahl versteckt.",
+    "industry_mistake_2_text": "Privatkunden vergleichen Preise pro Urkunde. Weisen Sie Übersetzung, Beglaubigung, weitere Ausfertigungen und den Versand des Originals getrennt aus, dann ist klar, was die Beglaubigung kostet.",
+    "industry_mistake_3_title": "Agentur im Ausland mit deutscher Steuer.",
+    "industry_mistake_3_text": "Für eine Agentur mit USt-IdNr. in einem anderen EU-Land berechnen Sie keine deutsche Umsatzsteuer. Wer trotzdem 19 % ausweist, schuldet sie dem Finanzamt und bekommt eine korrigierte Rechnung zurück.",
+    "features_title": "So rechnen Übersetzer mit Invoicor ab",
+    "feature_1_title": "Ihre Einheiten als gespeicherte Positionen",
+    "feature_1_text": "Speichern Sie Fachübersetzung pro Normzeile, pro Wort, beglaubigte Übersetzung pro Seite, Eilzuschlag und Dolmetschstunde einmal als Produkte. Pro Auftrag tragen Sie nur die Menge ein, und Invoicor rechnet Zwischensumme, Rabatt und Steuer.",
+    "feature_2_title": "Rechnungen in der Sprache des Kunden",
+    "feature_2_text": "Invoicor erstellt Rechnungen in 11 Sprachen, in 38 Währungen. Die Agentur in Lyon bekommt sie auf Französisch, der Kunde in London auf Englisch und in Pfund. Die App selbst ist auf Englisch; die Rechnung erscheint in der gewählten Sprache.",
+    "feature_3_title": "Sprachpaar und Aktenzeichen in den Hinweisen",
+    "feature_3_text": "Ein eigenes Feld für das Leistungsdatum gibt es nicht, also schreiben Sie Lieferdatum, Sprachpaar, Dokument und bei Gerichtsaufträgen das Aktenzeichen in die Hinweise. Bezahlte Rechnungen markieren Sie als „Paid“.",
+    "expert_tip_title": "Tipp vom Profi: die Zählung mitschicken",
+    "expert_tip_text": "Exportieren Sie die Zählung aus Ihrem CAT-Tool oder Textprogramm als PDF und schicken Sie sie mit der Rechnung in derselben E-Mail. Die Agentur gleicht ab, statt nachzufragen, und Sie bekommen Ihr Geld einen Zahlungslauf früher.",
+    "real_scenario_title": "Urkunden für einen Umzug",
+    "real_scenario_text": "Eine Kundin in Köln braucht ihre Heiratsurkunde und ihr Abiturzeugnis beglaubigt aus dem Polnischen. Nach dem Ausdrucken und Stempeln öffnen Sie Invoicor und legen die Kundin an. Die Positionen: beglaubigte Übersetzung Heiratsurkunde, 1 Seite, 55,00 €; Abiturzeugnis, 2 Seiten zu 48,00 € (96,00 €); weitere beglaubigte Ausfertigung 10,00 €; Versand per Einschreiben 3,95 €. Das sind 164,95 € netto, 31,34 € USt und 196,29 € brutto, also eine Kleinbetragsrechnung unter 250 € mit weniger Pflichtangaben. In die Hinweise kommen Sprachpaar und Lieferdatum. Die Kundin hat das PDF, bevor die Umschläge im Briefkasten sind.",
+    "line_items_title": "Typische Positionen auf einer Übersetzerrechnung",
+    "common_line_items": [
+      {
+        "name": "Fachübersetzung",
+        "desc": "Sprachpaar, Dokument, gezählter Text.",
+        "type": "pro Normzeile"
+      },
+      {
+        "name": "Übersetzung nach Wörtern",
+        "desc": "Für Agenturen, mit CAT-Analyse.",
+        "type": "pro Wort"
+      },
+      {
+        "name": "Beglaubigte Übersetzung",
+        "desc": "Urkunde und Seitenzahl.",
+        "type": "pro Seite"
+      },
+      {
+        "name": "Weitere Ausfertigung",
+        "desc": "Zusätzliches beglaubigtes Exemplar.",
+        "type": "pro Stück"
+      },
+      {
+        "name": "Eilzuschlag",
+        "desc": "Lieferung in 24 oder 48 Stunden.",
+        "type": "Pauschale"
+      },
+      {
+        "name": "Dolmetscheinsatz",
+        "desc": "Datum, Ort, Beginn und Ende.",
+        "type": "Stundensatz"
+      },
+      {
+        "name": "Versand",
+        "desc": "Einschreiben für Originale.",
+        "type": "Auslage"
+      }
+    ],
+    "industry_glossary_title": "Begriffe aus der Übersetzungsbranche",
+    "industry_glossary": [
+      {
+        "term": "Normzeile",
+        "definition": "Eine Zeile mit 55 Anschlägen einschließlich Leerzeichen; in Deutschland die übliche Abrechnungseinheit."
+      },
+      {
+        "term": "Beglaubigte Übersetzung",
+        "definition": "Eine Übersetzung mit Bestätigungsvermerk eines gerichtlich ermächtigten oder beeidigten Übersetzers."
+      },
+      {
+        "term": "JVEG",
+        "definition": "Das Justizvergütungs- und -entschädigungsgesetz; es regelt die Vergütung für Übersetzungen und Dolmetschen für Gerichte."
+      },
+      {
+        "term": "CAT-Tool",
+        "definition": "Übersetzungssoftware mit Translation Memory; zählt Wörter und Wiederholungen."
+      },
+      {
+        "term": "Reverse Charge",
+        "definition": "Bei Unternehmen in anderen EU-Ländern schuldet der Kunde die Steuer; Sie berechnen keine deutsche Umsatzsteuer."
+      }
+    ],
+    "tax_or_compliance_title": "Umsatzsteuer, JVEG und E-Rechnung für Übersetzer",
+    "tax_or_compliance_text": "Übersetzungen tragen 19 % USt; als Kleinunternehmer nach §19 UStG (höchstens 25.000 € Umsatz im Vorjahr und 100.000 € im laufenden Jahr) weisen Sie keine aus und nennen die Befreiung. Für Agenturen und Unternehmen mit USt-IdNr. in einem anderen EU-Land liegt der Ort der Leistung beim Kunden (§3a Abs. 2 UStG): keine deutsche Steuer, beide USt-IdNrn. und „Steuerschuldnerschaft des Leistungsempfängers“ (§14a Abs. 1 UStG); die Steuerzeile zeigt 0 %. Gerichte vergüten Übersetzungen nach §11 JVEG je angefangene 55 Anschläge, 1,95 € bei bearbeitbarer elektronischer Vorlage, sonst 2,15 €, die Umsatzsteuer erstatten sie zusätzlich. Rechnungen bis 250 € brutto brauchen weniger Angaben (§33 UStDV). An Unternehmen ist ein PDF bis 31. Dezember 2026 mit deren Zustimmung erlaubt, bis Ende 2027 bei höchstens 800.000 € Vorjahresumsatz; ab 2028 braucht es dort E-Rechnungen. Ausgenommen sind Kleinunternehmer und Rechnungen bis 250 € brutto. Invoicor erstellt PDFs, keine XRechnung oder ZUGFeRD. Rechnungen bewahren Sie 8 Jahre auf.",
+    "faq_title": "Fragen von Übersetzern",
+    "faqs": [
+      {
+        "question": "Für wen ist Invoicor als Rechnungsprogramm gedacht?",
+        "answer": "Für freiberufliche Übersetzer und Dolmetscher, die Privatkunden, Agenturen und Gerichte abrechnen und dabei verschiedene Sprachen und Währungen brauchen. Zählung, Projektverwaltung und Buchhaltung ersetzt Invoicor nicht; für deutsche Geschäftskunden brauchen Sie ab 2028 E-Rechnungen, die Invoicor nicht erstellt."
+      },
+      {
+        "question": "Kann Invoicor Normzeilen zählen?",
+        "answer": "Nein. Sie zählen in Ihrem CAT-Tool oder Textprogramm und tragen die Zahl als Menge ein, auch mit Komma. Den Betrag rechnet Invoicor aus. Die Zählung schicken Sie als Nachweis mit."
+      },
+      {
+        "question": "Wie stelle ich einem Gericht eine Rechnung?",
+        "answer": "Nach §11 JVEG: je angefangene 55 Anschläge 1,95 € bei bearbeitbarer elektronischer Vorlage, sonst 2,15 €, plus Umsatzsteuer, die das Gericht erstattet. Nennen Sie das Aktenzeichen und die Zahl der Anschläge in der Rechnung."
+      },
+      {
+        "question": "Wie rechne ich eine Agentur in Frankreich oder den Niederlanden ab?",
+        "answer": "Ohne deutsche Umsatzsteuer: Stellen Sie in Invoicor keinen Steuersatz ein, die Zeile zeigt 0 %, und schreiben Sie beide USt-IdNrn. und „Steuerschuldnerschaft des Leistungsempfängers“ auf die Rechnung. Auf Wunsch in der Sprache der Agentur."
+      },
+      {
+        "question": "Kann ich in Pfund oder Franken abrechnen?",
+        "answer": "Ja. Invoicor kennt 38 Währungen; wählen Sie die Währung pro Rechnung. Wie Sie den Betrag in Euro verbuchen, klären Sie mit Ihrem Steuerberater."
+      }
+    ],
+    "cta_title": "Ihre nächste Übersetzerrechnung vom iPhone.",
+    "related": [
+      {
+        "name": "Texter",
+        "slug": "rechnungsprogramm-texter"
+      },
+      {
+        "name": "Berater und Coaches",
+        "slug": "rechnungsprogramm-berater-coaches"
+      },
+      {
+        "name": "Webdesigner",
+        "slug": "rechnungsprogramm-webdesigner"
+      }
+    ]
+  },
+  {
+    "slug": "rechnungsprogramm-massage",
+    "translation_of": "massage-therapists",
+    "industry": "Masseure",
+    "icon": "HandHeart",
+    "color": "teal",
+    "title": "Rechnungsprogramm Massage: Wellness und Hausbesuch | Invoicor",
+    "meta_description": "Rechnungsprogramm für Massage: Behandlungen und Hausbesuche gespeichert, Bruttopreise, Wellness mit 19 % oder steuerfreie Heilbehandlung. PDF vom iPhone.",
+    "badge_text": "Für Masseure und Massagepraxen",
+    "h1": "Das Rechnungsprogramm für Massage: die Rechnung, während der Tee zieht",
+    "subtitle": "Nach einer Massage will niemand Formulare ausfüllen, weder Sie noch Ihr Kunde. Mit Invoicor schreiben Masseure die Rechnung auf dem iPhone, mit gespeicherten Behandlungen zu Bruttopreisen, direkt nach dem Termin oder Hausbesuch. Gedacht für Wellness-Massagen und private Selbstzahler: Die Abrechnung von Heilmittelverordnungen mit Krankenkassen übernimmt Invoicor nicht.",
+    "stats_label": "Masseure auf einen Blick",
+    "industry_stats": [
+      {
+        "label": "Umsatzsteuer",
+        "value": "Wellness 19 %, Heilbehandlung steuerfrei"
+      },
+      {
+        "label": "Abrechnung",
+        "value": "Pro Behandlung, nach Minuten"
+      },
+      {
+        "label": "Preise",
+        "value": "Für Privatkunden als Bruttopreise"
+      }
+    ],
+    "industry_mistakes_title": "Fehler, die Masseure bei der Abrechnung machen",
+    "industry_mistake_1_title": "Wellness und Heilbehandlung vermischt.",
+    "industry_mistake_1_text": "Eine Massage auf ärztliche Verordnung durch einen Masseur und medizinischen Bademeister kann steuerfrei sein, eine Wellnessmassage trägt 19 %. Stehen beide auf einer Rechnung, stimmt die Steuer nicht. Schreiben Sie getrennte Rechnungen und nennen Sie bei der steuerfreien die Befreiung.",
+    "industry_mistake_2_title": "Keine Rechnung für Gutscheine.",
+    "industry_mistake_2_text": "Ein Gutschein für eine bestimmte Massage ist ein Einzweckgutschein: Die Umsatzsteuer entsteht schon beim Verkauf, nicht erst beim Einlösen. Schreiben Sie beim Verkauf eine Rechnung mit Gutscheinnummer und notieren Sie die Nummer beim Einlösen.",
+    "industry_mistake_3_title": "Hausbesuche ohne Anfahrt.",
+    "industry_mistake_3_text": "Mobile Masseure verlieren auf jeder Fahrt Zeit. Eine feste Anfahrtspauschale als eigene Position ist üblich und wird selten diskutiert, wenn sie vorher genannt wurde.",
+    "features_title": "So rechnen Masseure mit Invoicor ab",
+    "feature_1_title": "Behandlungen als gespeicherte Positionen",
+    "feature_1_text": "Speichern Sie Ganzkörpermassage 60 Minuten, Rückenmassage 30 Minuten, Hot Stone und Anfahrtspauschale einmal als Produkte. Nach dem Termin wählen Sie aus, und Invoicor rechnet die Summe.",
+    "feature_2_title": "Bruttopreise wie auf Ihrer Preisliste",
+    "feature_2_text": "Stellen Sie die Steuer auf inklusive: Sie tippen 75 € wie auf Ihrer Preisliste, und das PDF zeigt Nettobetrag, Umsatzsteuer und Gesamtbetrag. Bei steuerfreien Heilbehandlungen stellen Sie 0 % ein und nennen die Befreiung in den Hinweisen.",
+    "feature_3_title": "Stammkunden per Duplikat",
+    "feature_3_text": "Kommt eine Kundin jeden Monat, duplizieren Sie die letzte Rechnung, sie bekommt die nächste Nummer, und Sie ändern nur das Datum. Senden Sie das PDF per E-Mail, iMessage oder WhatsApp und markieren Sie bezahlte Rechnungen als „Paid“.",
+    "expert_tip_title": "Tipp vom Profi: das Datum der Behandlung nennen",
+    "expert_tip_text": "Schreiben Sie das Datum jeder Behandlung in die Beschreibung, nicht nur das Rechnungsdatum. Kunden reichen Rechnungen bei Zusatzversicherungen oder beim Arbeitgeber für Gesundheitsleistungen ein, und dort wird nach dem Behandlungstag gefragt.",
+    "real_scenario_title": "Hausbesuch am Samstag",
+    "real_scenario_text": "Ein Paar in Wiesbaden hat Sie für zwei Wellnessmassagen nach Hause gebucht. Nach dem zweiten Termin packen Sie die Liege zusammen und öffnen Invoicor. Die Positionen zu Bruttopreisen: Ganzkörpermassage 60 Min. inkl. Anfahrt 90,00 € und Rückenmassage 45 Min. 60,00 €. Das sind 150,00 € brutto, darin 126,05 € netto und 23,95 € USt zu 19 %, also eine Kleinbetragsrechnung unter 250 € mit weniger Pflichtangaben. In die Beschreibung kommen Datum und Dauer. Das PDF ist per WhatsApp angekommen, bevor Sie die Liege im Auto haben.",
+    "line_items_title": "Typische Positionen auf einer Massagerechnung",
+    "common_line_items": [
+      {
+        "name": "Ganzkörpermassage",
+        "desc": "Dauer und Datum.",
+        "type": "pro Behandlung"
+      },
+      {
+        "name": "Rücken- und Nackenmassage",
+        "desc": "Dauer und Datum.",
+        "type": "pro Behandlung"
+      },
+      {
+        "name": "Hot-Stone- oder Aromaölmassage",
+        "desc": "Mit Zusatz in der Beschreibung.",
+        "type": "pro Behandlung"
+      },
+      {
+        "name": "Anfahrt für Hausbesuche",
+        "desc": "Pauschal oder nach Kilometern.",
+        "type": "Pauschale"
+      },
+      {
+        "name": "Firmenmassage am Arbeitsplatz",
+        "desc": "Anzahl der Termine und Stunden.",
+        "type": "Stundensatz"
+      },
+      {
+        "name": "Gutschein",
+        "desc": "Mit Gutscheinnummer, beim Verkauf.",
+        "type": "pro Stück"
+      },
+      {
+        "name": "Massageöl zum Mitnehmen",
+        "desc": "Verkauf von Produkten.",
+        "type": "pro Stück"
+      }
+    ],
+    "industry_glossary_title": "Begriffe aus der Massage",
+    "industry_glossary": [
+      {
+        "term": "Masseur und medizinischer Bademeister",
+        "definition": "Staatlich anerkannter Gesundheitsfachberuf; Heilbehandlungen dieses Berufs können umsatzsteuerfrei sein."
+      },
+      {
+        "term": "Heilmittelverordnung",
+        "definition": "Die ärztliche Verordnung für Massagen auf Kosten der Krankenkasse; abgerechnet über die Kasse, nicht mit einer Privatrechnung."
+      },
+      {
+        "term": "Wellnessmassage",
+        "definition": "Eine Massage zur Entspannung ohne therapeutisches Ziel; sie trägt 19 % Umsatzsteuer."
+      },
+      {
+        "term": "Einzweckgutschein",
+        "definition": "Ein Gutschein für eine bestimmte Leistung; die Umsatzsteuer entsteht beim Verkauf."
+      },
+      {
+        "term": "Kleinbetragsrechnung",
+        "definition": "Eine Rechnung bis 250 € brutto mit weniger Pflichtangaben (§33 UStDV)."
+      }
+    ],
+    "tax_or_compliance_title": "Umsatzsteuer und Rechnungen für Masseure",
+    "tax_or_compliance_text": "Wellnessmassagen tragen 19 % USt; als Kleinunternehmer nach §19 UStG (höchstens 25.000 € Umsatz im Vorjahr und 100.000 € im laufenden Jahr) weisen Sie keine aus und nennen die Befreiung. Heilbehandlungen durch Masseure und medizinische Bademeister können nach §4 Nr. 14 Buchst. a UStG steuerfrei sein, wenn sie einem therapeutischen Ziel dienen, etwa auf ärztliche Verordnung; dann stellen Sie 0 % ein und nennen die Befreiung in den Hinweisen. Wo die Grenze in Ihrem Fall liegt, klären Sie mit Ihrem Steuerberater. Invoicor nimmt einen Steuersatz pro Rechnung, also getrennte Rechnungen für Wellness und Heilbehandlung. Verordnungen auf Kosten der Krankenkasse rechnen Sie über die Kasse oder ein Abrechnungszentrum ab, nicht mit Invoicor. Rechnungen bis 250 € brutto brauchen weniger Angaben (§33 UStDV). An Privatkunden bleibt das PDF in Ordnung, auch nach 2027. Für Firmenmassagen an Unternehmen gilt: An Unternehmen ist ein PDF bis 31. Dezember 2026 mit deren Zustimmung erlaubt, bis Ende 2027 bei höchstens 800.000 € Vorjahresumsatz; ab 2028 braucht es dort E-Rechnungen. Ausgenommen sind Kleinunternehmer und Rechnungen bis 250 € brutto. Invoicor erstellt PDFs, keine XRechnung oder ZUGFeRD. Rechnungen bewahren Sie 8 Jahre auf.",
+    "faq_title": "Fragen von Masseuren",
+    "faqs": [
+      {
+        "question": "Für wen ist Invoicor als Rechnungsprogramm gedacht?",
+        "answer": "Für selbstständige und mobile Masseure, die Selbstzahler, Wellnesskunden und Firmen abrechnen. Terminbuchung, Kasse und die Abrechnung mit Krankenkassen hat Invoicor nicht."
+      },
+      {
+        "question": "Muss ich auf Massagen Umsatzsteuer berechnen?",
+        "answer": "Auf Wellnessmassagen 19 %, wenn Sie nicht Kleinunternehmer sind. Heilbehandlungen mit therapeutischem Ziel, etwa auf ärztliche Verordnung durch einen Masseur und medizinischen Bademeister, können steuerfrei sein (§4 Nr. 14 Buchst. a UStG). Klären Sie die Einordnung mit Ihrem Steuerberater."
+      },
+      {
+        "question": "Kann ich Bruttopreise eingeben?",
+        "answer": "Ja. Stellen Sie die Steuer auf inklusive und tippen Sie die Preise wie auf Ihrer Preisliste. Das PDF zeigt Nettobetrag, Umsatzsteuer und Gesamtbetrag."
+      },
+      {
+        "question": "Kann ich Kassenrezepte mit Invoicor abrechnen?",
+        "answer": "Nein. Heilmittelverordnungen auf Kosten der gesetzlichen Krankenkasse rechnen Sie nach deren Vorgaben ab, meist über ein Abrechnungszentrum. Invoicor schreibt Rechnungen an Ihre Kunden, etwa an Selbstzahler und Privatpatienten."
+      },
+      {
+        "question": "Wie rechne ich einen Gutschein ab?",
+        "answer": "Beim Verkauf: eine Rechnung mit der Behandlung und der Gutscheinnummer. Bei einem Gutschein für eine bestimmte Massage entsteht die Steuer schon dann. Beim Einlösen schreiben Sie keine zweite Rechnung mit Steuer, sondern notieren die Gutscheinnummer."
+      }
+    ],
+    "cta_title": "Ihre nächste Massagerechnung vom iPhone.",
+    "related": [
+      {
+        "name": "Personal Trainer",
+        "slug": "rechnungsprogramm-personal-trainer"
+      },
+      {
+        "name": "Berater und Coaches",
+        "slug": "rechnungsprogramm-berater-coaches"
+      }
+    ]
+  },
+  {
+    "slug": "rechnungsprogramm-texter",
+    "translation_of": "copywriters",
+    "industry": "Texter",
+    "icon": "PenLine",
+    "color": "orange",
+    "title": "Rechnungsprogramm für Texter und Autoren | Invoicor",
+    "meta_description": "Rechnungsprogramm für Texter: pro Text, Wort oder Stunde, Korrekturen und Nutzungsrechte als Positionen, KSK und 7 % erklärt. PDF vom iPhone.",
+    "badge_text": "Für Texter, Autoren und Redakteure",
+    "h1": "Das Rechnungsprogramm für Texter: weniger schreiben, wenn es um die Rechnung geht",
+    "subtitle": "Sie schreiben den ganzen Tag; die Rechnung sollte in einer Minute fertig sein. Mit Invoicor schreiben Texter Rechnungen auf dem iPhone, mit Texten, Recherche, Korrekturrunden und Nutzungsrechten als eigenen Positionen. Ihre Kunden sind meist Unternehmen und Agenturen: Invoicor erstellt PDF-Rechnungen, keine XRechnung oder ZUGFeRD.",
+    "stats_label": "Texter auf einen Blick",
+    "industry_stats": [
+      {
+        "label": "Umsatzsteuer",
+        "value": "19 %, bei Nutzungsrechten oft 7 %"
+      },
+      {
+        "label": "Abrechnung",
+        "value": "Pro Text, pro Wort, Tagessatz"
+      },
+      {
+        "label": "Künstlersozialabgabe",
+        "value": "4,9 % (2026), zahlt der Auftraggeber"
+      }
+    ],
+    "industry_mistakes_title": "Fehler, die Texter bei der Abrechnung machen",
+    "industry_mistake_1_title": "Recherche und Briefing nicht berechnet.",
+    "industry_mistake_1_text": "Ein Fachartikel braucht Interviews, Quellen und ein Briefinggespräch. Stecken diese Stunden nicht im Preis und nicht auf der Rechnung, schreiben Sie zum halben Satz. Nennen Sie Recherche als eigene Position oder im Paketpreis.",
+    "industry_mistake_2_title": "Korrekturrunden ohne Grenze.",
+    "industry_mistake_2_text": "„Können Sie den Einstieg noch etwas knackiger machen?“ in der vierten Runde. Nennen Sie die enthaltenen Korrekturen auf der Rechnung und rechnen Sie weitere als eigene Position ab.",
+    "industry_mistake_3_title": "Nutzungsrechte offen gelassen.",
+    "industry_mistake_3_text": "Darf der Kunde den Blogtext auch in die Broschüre übernehmen? Eine Zeile zu den Nutzungsrechten beantwortet das, und je nach Vertrag hängt daran auch der Steuersatz.",
+    "features_title": "So rechnen Texter mit Invoicor ab",
+    "feature_1_title": "Pakete und Sätze als gespeicherte Positionen",
+    "feature_1_text": "Speichern Sie Blogartikel, Produkttext, Wortpreis, Stundensatz und Korrekturrunde einmal als Produkte. Pro Rechnung wählen Sie aus, passen Titel und Umfang an, und Invoicor rechnet Zwischensumme, Rabatt und Steuer.",
+    "feature_2_title": "Titel und Lieferdatum in den Hinweisen",
+    "feature_2_text": "Ein eigenes Feld für das Leistungsdatum gibt es nicht, also schreiben Sie Lieferdatum, Titel der Texte und das vereinbarte Nutzungsrecht in die Hinweise. Das PDF trägt die Überschrift „Rechnung“, Ihr Logo steht auf einer von 31 Vorlagen.",
+    "feature_3_title": "Monatskunden per Duplikat",
+    "feature_3_text": "Schreiben Sie jeden Monat vier Artikel für dieselbe Kanzlei? Duplizieren Sie die Rechnung des Vormonats, sie bekommt die nächste Nummer, und Sie ändern nur Titel und Monat. Bezahlte Rechnungen markieren Sie als „Paid“.",
+    "expert_tip_title": "Tipp vom Profi: Titel statt „Texterstellung“",
+    "expert_tip_text": "Nennen Sie jeden Text mit Titel auf der Rechnung. Die Buchhaltung des Kunden ordnet die Rechnung schneller zu, und wenn Sie in einem Jahr eine Referenz brauchen, finden Sie sie in Ihren eigenen Rechnungen.",
+    "real_scenario_title": "Vier Blogartikel für eine Kanzlei",
+    "real_scenario_text": "Für eine Steuerkanzlei in Nürnberg haben Sie im November vier Blogartikel geliefert, je etwa 1.200 Wörter. Sie öffnen Invoicor auf dem iPhone und wählen die gespeicherte Kanzlei. Die Positionen: 4 Blogartikel zu 350,00 € (1.400,00 €), Keyword-Recherche 2 Std. zu 70,00 € (140,00 €) und eine zusätzliche Korrekturrunde 70,00 €. Das sind 1.610,00 € netto, 305,90 € USt zu 19 % und 1.915,90 € brutto. In die Hinweise kommen die vier Titel, die Lieferdaten und das Nutzungsrecht für Website und Newsletter. Die Kanzlei hat das PDF, bevor Sie den nächsten Text öffnen.",
+    "line_items_title": "Typische Positionen auf einer Texterrechnung",
+    "common_line_items": [
+      {
+        "name": "Blogartikel",
+        "desc": "Titel und Umfang.",
+        "type": "pro Text"
+      },
+      {
+        "name": "Produkttexte",
+        "desc": "Anzahl und Länge.",
+        "type": "pro Stück"
+      },
+      {
+        "name": "Text nach Wortpreis",
+        "desc": "Wortzahl des fertigen Texts.",
+        "type": "pro Wort"
+      },
+      {
+        "name": "Recherche und Interviews",
+        "desc": "Mit Datum und Thema.",
+        "type": "Stundensatz"
+      },
+      {
+        "name": "Zusätzliche Korrekturrunde",
+        "desc": "Über die enthaltenen Runden hinaus.",
+        "type": "Pauschale"
+      },
+      {
+        "name": "Lektorat",
+        "desc": "Umfang des geprüften Texts.",
+        "type": "Stundensatz"
+      },
+      {
+        "name": "Nutzungsrecht",
+        "desc": "Medien und Dauer, wie im Vertrag.",
+        "type": "Pauschale"
+      }
+    ],
+    "industry_glossary_title": "Begriffe für Texter",
+    "industry_glossary": [
+      {
+        "term": "Briefing",
+        "definition": "Die Vorgaben des Kunden zu Ziel, Zielgruppe, Länge und Ton eines Texts."
+      },
+      {
+        "term": "Normseite",
+        "definition": "Eine Seite mit 30 Zeilen à 60 Anschlägen, eine ältere Abrechnungseinheit für Texte."
+      },
+      {
+        "term": "Nutzungsrecht",
+        "definition": "Das Recht des Kunden, Ihren Text in bestimmten Medien und für eine bestimmte Dauer zu verwenden."
+      },
+      {
+        "term": "Künstlersozialkasse (KSK)",
+        "definition": "Die Sozialversicherung für selbstständige Künstler und Publizisten; Texter können dort versichert sein."
+      },
+      {
+        "term": "Künstlersozialabgabe",
+        "definition": "Eine Abgabe, die Auftraggeber auf Honorare für publizistische Leistungen zahlen, 2026 4,9 %. Sie steht nicht auf Ihrer Rechnung."
+      }
+    ],
+    "tax_or_compliance_title": "Umsatzsteuer, KSK und E-Rechnung für Texter",
+    "tax_or_compliance_text": "Texte tragen in der Regel 19 % USt. Steht die Einräumung urheberrechtlicher Nutzungsrechte im Vordergrund, etwa wenn Sie einen Artikel einer Zeitung zur Veröffentlichung überlassen, kann 7 % gelten (§12 Abs. 2 Nr. 7c UStG); lassen Sie Ihre Verträge von Ihrem Steuerberater einordnen. Invoicor nimmt einen Steuersatz pro Rechnung. Als Kleinunternehmer nach §19 UStG (höchstens 25.000 € Umsatz im Vorjahr und 100.000 € im laufenden Jahr) weisen Sie keine aus und nennen die Befreiung. Unternehmen mit USt-IdNr. in einem anderen EU-Land berechnen Sie keine deutsche Steuer: beide USt-IdNrn. und „Steuerschuldnerschaft des Leistungsempfängers“, die Steuerzeile zeigt 0 %. Die Künstlersozialabgabe (2026: 4,9 %) zahlt Ihr Auftraggeber an die KSK, sie gehört nicht auf Ihre Rechnung. An Unternehmen ist ein PDF bis 31. Dezember 2026 mit deren Zustimmung erlaubt, bis Ende 2027 bei höchstens 800.000 € Vorjahresumsatz; ab 2028 braucht es dort E-Rechnungen. Ausgenommen sind Kleinunternehmer und Rechnungen bis 250 € brutto. Invoicor erstellt PDFs, keine XRechnung oder ZUGFeRD. Rechnungen bewahren Sie 8 Jahre auf.",
+    "faq_title": "Fragen von Textern",
+    "faqs": [
+      {
+        "question": "Für wen ist Invoicor als Rechnungsprogramm gedacht?",
+        "answer": "Für selbstständige Texter mit einer überschaubaren Zahl von Kunden, die ihre Rechnungen schnell und ordentlich schreiben wollen. Zeiterfassung und Buchhaltung ersetzt Invoicor nicht. Da Ihre Kunden meist Unternehmen sind, brauchen Sie ab 2028 E-Rechnungen, die Invoicor nicht erstellt."
+      },
+      {
+        "question": "Berechne ich 7 % oder 19 % Umsatzsteuer?",
+        "answer": "Für die meisten Werbe- und Webtexte 19 %. 7 % kommt in Frage, wenn die Einräumung urheberrechtlicher Nutzungsrechte Hauptinhalt des Vertrags ist, etwa bei Artikeln für Verlage. Klären Sie das für Ihre Verträge mit Ihrem Steuerberater."
+      },
+      {
+        "question": "Muss die Künstlersozialabgabe auf die Rechnung?",
+        "answer": "Nein. Die Abgabe zahlt der Auftraggeber selbst an die Künstlersozialkasse, wenn er abgabepflichtig ist; 2026 sind es 4,9 % auf die Honorare. Auf Ihre Rechnung gehören Ihr Honorar, die Umsatzsteuer und die Pflichtangaben."
+      },
+      {
+        "question": "Kann ich nach Wörtern abrechnen?",
+        "answer": "Ja. Speichern Sie eine Position „Text, pro Wort“ und tragen Sie die Wortzahl als Menge ein; den Betrag rechnet Invoicor aus. Nennen Sie, ob Sie den fertigen Text gezählt haben."
+      },
+      {
+        "question": "Kann ich einem Kunden jeden Monat dieselbe Rechnung schicken?",
+        "answer": "Nicht automatisch: Invoicor verschickt keine wiederkehrenden Rechnungen. Duplizieren Sie die Rechnung des Vormonats, ändern Sie Titel und Monat, und die nächste Nummer vergibt Invoicor."
+      }
+    ],
+    "cta_title": "Ihre nächste Texterrechnung vom iPhone.",
+    "related": [
+      {
+        "name": "Grafikdesigner",
+        "slug": "rechnungsprogramm-grafikdesigner"
+      },
+      {
+        "name": "Übersetzer",
+        "slug": "rechnungsprogramm-uebersetzer"
+      },
+      {
+        "name": "Webdesigner",
+        "slug": "rechnungsprogramm-webdesigner"
+      }
+    ]
   }
 ]

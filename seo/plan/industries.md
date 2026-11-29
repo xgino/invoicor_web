@@ -3,96 +3,17 @@
 > **Generated, don't edit by hand.** Rules: [RULES.md](../RULES.md); pages and briefs:
 > `seo/pages/`; then `npm run pages`. Back to the [plan](../PLAN.md).
 
-**57 done · 112 planned**
+**66 done · 102 planned**
 
 ## Direction
 
 URL, key, sections, what these pages can and can't do, links and languages: [RULES.md § I · Industry pages ("invoice app for …")](../RULES.md#i--industry-pages-invoice-app-for-).
 
-## Done (57): don't build these again
+## Done (66): don't build these again
 
-**I1** `plumbers-hvac` invoice app for plumbers · **I1-de** `/de/branchen/rechnungsprogramm-shk` rechnungsprogramm shk · **I2** `freelance-designers` invoicing app for freelance designers · **I3** `landscaping-lawn-care` landscaping invoicing software · **I3-de** `/de/branchen/rechnungsprogramm-garten-landschaftsbau` rechnungsprogramm garten- und landschaftsbau · **I4** `electricians` invoice app for electricians · **I4-de** `/de/branchen/rechnungsprogramm-elektriker` rechnungsprogramm elektriker · **I5** `general-contractors` invoice app for contractors · **I6** `photographers-videographers` invoicing software for photographers · **I6-de** `/de/branchen/rechnungsprogramm-fotografen` rechnungsprogramm für fotografen · **I7** `consultants-coaches` invoicing software for consultants · **I7-de** `/de/branchen/rechnungsprogramm-berater-coaches` rechnungsprogramm für coaches · **I8** `cleaning-services` invoice app for cleaning business · **I8-de** `/de/branchen/rechnungsprogramm-reinigungsfirma` rechnungsprogramm reinigungsfirma · **I9** `personal-trainers` invoicing for personal trainers · **I9-de** `/de/branchen/rechnungsprogramm-personal-trainer` rechnungsprogramm personal trainer · **I10** `auto-detailing-mechanics` invoice app for mechanics · **I11** `roofers` roofing invoice app · **I12** `painters` invoice app for painters · **I12-de** `/de/branchen/rechnungsprogramm-maler` rechnungsprogramm für maler · **I13** `web-developers` invoice app for freelance developers · **I14** `tutors` invoice app for tutors · **I15** `caterers` invoice app for caterers · **I16** `movers` invoice app for movers · **I17** `pest-control` pest control invoicing software · **I18** `virtual-assistants` invoice app for virtual assistants · **I19** `pet-care` invoice app for dog walkers · **I20** `hair-makeup-artists` invoice app for makeup artists · **I21** `carpenters` invoice app for carpenters · **I22** `flooring-installers` invoice app for flooring installers · **I23** `tile-installers` invoice app for tile installers · **I23-de** `/de/branchen/rechnungsprogramm-fliesenleger` rechnungsprogramm fliesenleger · **I24** `masons` invoice app for masons · **I25** `pool-service` invoice app for pool service companies · **I26** `window-cleaners` invoice app for window cleaners · **I27** `pressure-washing` invoice app for pressure washing businesses · **I28** `tree-service` invoice app for tree service companies · **I29** `snow-removal` invoice app for snow removal businesses · **I30** `locksmiths` invoice app for locksmiths · **I31** `appliance-repair` invoice app for appliance repair technicians · **I32** `junk-removal` invoice app for junk removal businesses · **I33** `carpet-cleaners` invoice app for carpet cleaners · **I34** `interior-designers` invoice app for interior designers · **I35** `djs` invoice app for djs · **I35-de** `/de/branchen/rechnungsprogramm-dj` dj rechnungsprogramm · **I36** `event-planners` invoice app for event planners · **I37** `florists` invoice app for florists · **I38** `massage-therapists` invoice app for massage therapists · **I39** `translators` invoice app for translators · **I40** `copywriters` invoice app for copywriters · **I41** `social-media-managers` invoice app for social media managers · **I42** `music-teachers` invoice app for music teachers · **I43** `bookkeepers` invoice app for bookkeepers · **I144** `self-employed` invoice app for self employed · **I145** `freelancers` invoice app for freelancers · **I147** `tradespeople` invoice app for tradespeople · **I148** `home-service-businesses` invoice app for home service businesses
+**I1** `plumbers-hvac` invoice app for plumbers · **I1-de** `/de/branchen/rechnungsprogramm-shk` rechnungsprogramm shk · **I2** `freelance-designers` invoicing app for freelance designers · **I2-de** `/de/branchen/rechnungsprogramm-grafikdesigner` Rechnungsprogramm Grafikdesigner · **I3** `landscaping-lawn-care` landscaping invoicing software · **I3-de** `/de/branchen/rechnungsprogramm-garten-landschaftsbau` rechnungsprogramm garten- und landschaftsbau · **I4** `electricians` invoice app for electricians · **I4-de** `/de/branchen/rechnungsprogramm-elektriker` rechnungsprogramm elektriker · **I5** `general-contractors` invoice app for contractors · **I6** `photographers-videographers` invoicing software for photographers · **I6-de** `/de/branchen/rechnungsprogramm-fotografen` rechnungsprogramm für fotografen · **I7** `consultants-coaches` invoicing software for consultants · **I7-de** `/de/branchen/rechnungsprogramm-berater-coaches` rechnungsprogramm für coaches · **I8** `cleaning-services` invoice app for cleaning business · **I8-de** `/de/branchen/rechnungsprogramm-reinigungsfirma` rechnungsprogramm reinigungsfirma · **I9** `personal-trainers` invoicing for personal trainers · **I9-de** `/de/branchen/rechnungsprogramm-personal-trainer` rechnungsprogramm personal trainer · **I10** `auto-detailing-mechanics` invoice app for mechanics · **I11** `roofers` roofing invoice app · **I11-de** `/de/branchen/rechnungsprogramm-dachdecker` Rechnungsprogramm Dachdecker · **I12** `painters` invoice app for painters · **I12-de** `/de/branchen/rechnungsprogramm-maler` rechnungsprogramm für maler · **I13** `web-developers` invoice app for freelance developers · **I13-de** `/de/branchen/rechnungsprogramm-webdesigner` Rechnungsprogramm Webdesigner · **I14** `tutors` invoice app for tutors · **I15** `caterers` invoice app for caterers · **I16** `movers` invoice app for movers · **I17** `pest-control` pest control invoicing software · **I18** `virtual-assistants` invoice app for virtual assistants · **I19** `pet-care` invoice app for dog walkers · **I20** `hair-makeup-artists` invoice app for makeup artists · **I21** `carpenters` invoice app for carpenters · **I21-de** `/de/branchen/rechnungsprogramm-tischler` Rechnungsprogramm Tischler · **I22** `flooring-installers` invoice app for flooring installers · **I22-de** `/de/branchen/rechnungsprogramm-bodenleger` Rechnungsprogramm Bodenleger · **I23** `tile-installers` invoice app for tile installers · **I23-de** `/de/branchen/rechnungsprogramm-fliesenleger` rechnungsprogramm fliesenleger · **I24** `masons` invoice app for masons · **I24-de** `/de/branchen/rechnungsprogramm-maurer` Rechnungsprogramm Maurer · **I25** `pool-service` invoice app for pool service companies · **I26** `window-cleaners` invoice app for window cleaners · **I27** `pressure-washing` invoice app for pressure washing businesses · **I28** `tree-service` invoice app for tree service companies · **I29** `snow-removal` invoice app for snow removal businesses · **I30** `locksmiths` invoice app for locksmiths · **I31** `appliance-repair` invoice app for appliance repair technicians · **I32** `junk-removal` invoice app for junk removal businesses · **I33** `carpet-cleaners` invoice app for carpet cleaners · **I34** `interior-designers` invoice app for interior designers · **I35** `djs` invoice app for djs · **I35-de** `/de/branchen/rechnungsprogramm-dj` dj rechnungsprogramm · **I36** `event-planners` invoice app for event planners · **I37** `florists` invoice app for florists · **I38** `massage-therapists` invoice app for massage therapists · **I38-de** `/de/branchen/rechnungsprogramm-massage` Rechnungsprogramm Massage · **I39** `translators` invoice app for translators · **I39-de** `/de/branchen/rechnungsprogramm-uebersetzer` Rechnungsprogramm Übersetzer · **I40** `copywriters` invoice app for copywriters · **I40-de** `/de/branchen/rechnungsprogramm-texter` Rechnungsprogramm Texter · **I41** `social-media-managers` invoice app for social media managers · **I42** `music-teachers` invoice app for music teachers · **I43** `bookkeepers` invoice app for bookkeepers · **I144** `self-employed` invoice app for self employed · **I145** `freelancers` invoice app for freelancers · **I147** `tradespeople` invoice app for tradespeople · **I148** `home-service-businesses` invoice app for home service businesses
 
-## Planned (112)
-
-### I1–I20: Industry pages 1–20 (built) (4)
-
-#### I2-de · /de/branchen/rechnungsprogramm-grafikdesigner
-
-- **Key:** Rechnungsprogramm Grafikdesigner
-- **Group:** I1–I20 · **Score:** 3 (search results 2026-11-28 (de): some to strong (sevdesk, papierkram); desk work, weaker mobile angle) · **Intent:** software (commercial) · **Languages:** yes (written in de)
-- **Write about:** Written for Germany (RULES.md §4) like the first 10 German industry pages (scratchpad de-industry-brief): honest about no XRechnung/ZUGFeRD, practice-based stats only.
-- **Already covered (link, don't repeat):** /de/vorlagen/rechnung-grafikdesigner (“rechnung grafikdesigner”)
-- **Notes:** planned 2026-11-28 (de, next round after the first 10 index): some to strong (sevdesk, papierkram); desk work, weaker mobile angle
-
-#### I11-de · /de/branchen/rechnungsprogramm-dachdecker
-
-- **Key:** Rechnungsprogramm Dachdecker
-- **Group:** I1–I20 · **Score:** 3 (search results 2026-11-28 (de): strong (lexware, sevdesk, streit); Abschlagsrechnungen are central and Invoicor doesn't track them, so a careful page) · **Intent:** software (commercial) · **Languages:** yes (written in de)
-- **Write about:** Written for Germany (RULES.md §4) like the first 10 German industry pages (scratchpad de-industry-brief): honest about no XRechnung/ZUGFeRD, practice-based stats only.
-- **Notes:** planned 2026-11-28 (de, next round after the first 10 index): strong (lexware, sevdesk, streit); Abschlagsrechnungen are central and Invoicor doesn't track them, so a careful page
-
-#### I13-de · /de/branchen/rechnungsprogramm-webdesigner
-
-- **Key:** Rechnungsprogramm Webdesigner
-- **Group:** I1–I20 · **Score:** 2 (search results 2026-11-28 (de): some (sevdesk); B2B and time tracking expected, weak fit) · **Intent:** software (commercial) · **Languages:** yes (written in de)
-- **Write about:** Written for Germany (RULES.md §4) like the first 10 German industry pages (scratchpad de-industry-brief): honest about no XRechnung/ZUGFeRD, practice-based stats only.
-- **Already covered (link, don't repeat):** /de/vorlagen/rechnung-webdesigner (“rechnung webdesigner”)
-- **Notes:** planned 2026-11-28 (de, next round after the first 10 index): some (sevdesk); B2B and time tracking expected, weak fit
-
-#### I15-de · /de/branchen/rechnungsprogramm-catering
-
-- **Key:** Rechnungsprogramm Catering
-- **Group:** I1–I20 · **Score:** 2 (search results 2026-11-28 (de): some (sevdesk, lexware gastronomie); 7/19 % rules need a fresh check) · **Intent:** software (commercial) · **Languages:** yes (written in de)
-- **Write about:** Written for Germany (RULES.md §4) like the first 10 German industry pages (scratchpad de-industry-brief): honest about no XRechnung/ZUGFeRD, practice-based stats only.
-- **Notes:** planned 2026-11-28 (de, next round after the first 10 index): some (sevdesk, lexware gastronomie); 7/19 % rules need a fresh check
-
-### I21–I32: Industry pages 21–32 (built) (3)
-
-#### I21-de · /de/branchen/rechnungsprogramm-tischler
-
-- **Key:** Rechnungsprogramm Tischler
-- **Group:** I21–I32 · **Score:** 3 (search results 2026-11-28 (de): some to strong (sevdesk holzbau, lexware zimmerei, sage, streit)) · **Intent:** software (commercial) · **Languages:** yes (written in de)
-- **Write about:** Written for Germany (RULES.md §4) like the first 10 German industry pages (scratchpad de-industry-brief): honest about no XRechnung/ZUGFeRD, practice-based stats only.
-- **Notes:** planned 2026-11-28 (de, next round after the first 10 index): some to strong (sevdesk holzbau, lexware zimmerei, sage, streit)
-
-#### I22-de · /de/branchen/rechnungsprogramm-bodenleger
-
-- **Key:** Rechnungsprogramm Bodenleger
-- **Group:** I21–I32 · **Score:** 2 (search results 2026-11-28 (de): some (sevdesk, sage); solo trade) · **Intent:** software (commercial) · **Languages:** yes (written in de)
-- **Write about:** Written for Germany (RULES.md §4) like the first 10 German industry pages (scratchpad de-industry-brief): honest about no XRechnung/ZUGFeRD, practice-based stats only.
-- **Notes:** planned 2026-11-28 (de, next round after the first 10 index): some (sevdesk, sage); solo trade
-
-#### I24-de · /de/branchen/rechnungsprogramm-maurer
-
-- **Key:** Rechnungsprogramm Maurer
-- **Group:** I21–I32 · **Score:** 2 (search results 2026-11-28 (de): some (sevdesk only)) · **Intent:** software (commercial) · **Languages:** yes (written in de)
-- **Write about:** Written for Germany (RULES.md §4) like the first 10 German industry pages (scratchpad de-industry-brief): honest about no XRechnung/ZUGFeRD, practice-based stats only.
-- **Notes:** planned 2026-11-28 (de, next round after the first 10 index): some (sevdesk only)
-
-### I33–I43: Industry pages 33–43 (built) (3)
-
-#### I38-de · /de/branchen/rechnungsprogramm-massage
-
-- **Key:** Rechnungsprogramm Massage
-- **Group:** I33–I43 · **Score:** 2 (search results 2026-11-28 (de): some (sevdesk wellness-massage)) · **Intent:** software (commercial) · **Languages:** yes (written in de)
-- **Write about:** Written for Germany (RULES.md §4) like the first 10 German industry pages (scratchpad de-industry-brief): honest about no XRechnung/ZUGFeRD, practice-based stats only.
-- **Notes:** planned 2026-11-28 (de, next round after the first 10 index): some (sevdesk wellness-massage)
-
-#### I39-de · /de/branchen/rechnungsprogramm-uebersetzer
-
-- **Key:** Rechnungsprogramm Übersetzer
-- **Group:** I33–I43 · **Score:** 2 (search results 2026-11-28 (de): some (sevdesk dolmetscher); B2B-heavy) · **Intent:** software (commercial) · **Languages:** yes (written in de)
-- **Write about:** Written for Germany (RULES.md §4) like the first 10 German industry pages (scratchpad de-industry-brief): honest about no XRechnung/ZUGFeRD, practice-based stats only.
-- **Already covered (link, don't repeat):** /de/vorlagen/rechnung-uebersetzer (“rechnung übersetzer”)
-- **Notes:** planned 2026-11-28 (de, next round after the first 10 index): some (sevdesk dolmetscher); B2B-heavy
-
-#### I40-de · /de/branchen/rechnungsprogramm-texter
-
-- **Key:** Rechnungsprogramm Texter
-- **Group:** I33–I43 · **Score:** 2 (search results 2026-11-28 (de): some (sevdesk texter)) · **Intent:** software (commercial) · **Languages:** yes (written in de)
-- **Write about:** Written for Germany (RULES.md §4) like the first 10 German industry pages (scratchpad de-industry-brief): honest about no XRechnung/ZUGFeRD, practice-based stats only.
-- **Notes:** planned 2026-11-28 (de, next round after the first 10 index): some (sevdesk texter)
+## Planned (102)
 
 ### I44–I53: Industry pages for T51–T60's trades (10)
 
@@ -900,7 +821,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Already covered (link, don't repeat):** /industries/pet-care (“invoice app for dog walkers”)
 - **Notes:** template: dog-grooming
 
-## Parked (251): not built, key reserved
+## Parked (255): not built, key reserved
 
 No proven demand, or the parent page covers it. Unpark (`status: planned`) only with new evidence.
 
@@ -949,6 +870,7 @@ No proven demand, or the parent page covers it. Unpark (`status: planned`) only 
 - **I14-it** `/it/settori/software-fatturazione-tutors` software fatturazione tutors: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 - **I14-pt** `/pt/setores/software-faturacao-tutors` software faturacao tutors: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 - **I14-pl** `/pl/branze/program-do-faktur-tutors` program do faktur tutors: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
+- **I15-de** `/de/branchen/rechnungsprogramm-catering` Rechnungsprogramm Catering: parked 2026-11-29 (demand gate, de): since 1 January 2026 food is 7 % and drinks 19 % (Steueränderungsgesetz 2025), so nearly every event-catering invoice needs two rates, and Invoicor has one tax rate per invoice: two invoices per event is no honest pitch; revisit if per-line tax ships
 - **I15-it** `/it/settori/software-fatturazione-caterers` software fatturazione caterers: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 - **I15-pt** `/pt/setores/software-faturacao-caterers` software faturacao caterers: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 - **I15-pl** `/pl/branze/program-do-faktur-caterers` program do faktur caterers: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
@@ -1083,13 +1005,16 @@ No proven demand, or the parent page covers it. Unpark (`status: planned`) only 
 - **I130** `/industries/wildlife-removal-companies` invoice app for wildlife removal companies: template: wildlife-removal; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
 - **I131** `/industries/aquarium-services` invoice app for aquarium services: template: aquarium-maintenance; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
 - **I133** `/industries/professional-organizers` invoice app for professional organizers: template: professional-organizing; parked in the plan review 2026-11-28: no 'invoice app / software for …' search expected for this niche; the app's features are the same for every trade, so the page would differ only by the trade (doorway risk, RULES.md §5 I). The trade's template covers it; unpark only with Search Console or keyword-tool evidence
+- **I144-de** `/de/branchen/rechnungsprogramm-selbststaendige` Rechnungsprogramm Selbstständige: parked 2026-11-29 (demand gate, de): head term owned by comparison sites and big bookkeeping brands, all leading with e-invoicing; like I5-de, a general German page (LO) should own it, not an industry page
 - **I144-it** `/it/settori/software-fatturazione-self-employed` software fatturazione self employed: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 - **I144-pt** `/pt/setores/software-faturacao-self-employed` software faturacao self employed: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 - **I144-pl** `/pl/branze/program-do-faktur-self-employed` program do faktur self employed: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
+- **I145-de** `/de/branchen/rechnungsprogramm-freiberufler` Rechnungsprogramm Freiberufler: parked 2026-11-29 (demand gate, de): head term owned by big bookkeeping brands and comparison sites; freelancers mostly bill businesses, who need e-invoices from 2028; the German freelance template and guide already serve the honest angle
 - **I145-it** `/it/settori/software-fatturazione-freelancers` software fatturazione freelancers: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 - **I145-pt** `/pt/setores/software-faturacao-freelancers` software faturacao freelancers: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 - **I145-pl** `/pl/branze/program-do-faktur-freelancers` program do faktur freelancers: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 - **I146** `/industries/independent-contractors` invoice app for independent contractors: template: independent-contractor-invoice; demand gate 2026-11-28: the results drift to trade-contractor apps, App Store listings and how-to guides (getharvest.com, expensify.com only); the invoice document (/templates/independent-contractor-invoice) and /industries/freelancers cover the intent
+- **I147-de** `/de/branchen/rechnungsprogramm-handwerksbetriebe` Rechnungsprogramm Handwerksbetriebe: parked 2026-11-29 (demand gate, de): German 'Handwerker' is one head term for general contractors and tradespeople, already parked as I5-de; the 14 German trade pages cover the trades one by one
 - **I147-it** `/it/settori/software-fatturazione-tradespeople` software fatturazione tradespeople: parked 2026-11-29 (same decision as the it invoice types, applied to industry pages): in Italy every invoice, B2B and B2C and for forfettari too, must be an electronic invoice (XML) sent through the SdI; a PDF is only a courtesy copy, and Invoicor makes PDFs and doesn't send to the SdI. Revisit if Invoicor ever sends FatturaPA through the SdI.
 - **I147-pt** `/pt/setores/software-faturacao-tradespeople` software faturacao tradespeople: parked 2026-11-29 (same decision as the pt invoice types, applied to industry pages): in Portugal invoices must be issued by tax-authority-certified invoicing software (Portaria 363/2010) with an ATCUD code and a QR code, or on the Portal das Finanças; Invoicor isn't certified, so its PDF isn't a valid Portuguese invoice (Brazil requires NF-e/NFS-e). Revisit if Invoicor is ever certified.
 - **I147-pl** `/pl/branze/program-do-faktur-tradespeople` program do faktur tradespeople: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.

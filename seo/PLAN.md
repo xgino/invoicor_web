@@ -8,7 +8,7 @@
 > exists today: [PAGES.md](PAGES.md). Data: [pages/](pages/) (`id`, `brief`,
 > `avoid`), groups and tasks: `scripts/pages-items.mjs`. After any change: `npm run pages`.
 
-**710 / 4,000 pages live** (18%) · planned: 607 English and local pages + 4,857 language versions · **6,174 when everything is built** (fewer after the demand gate parks the weak ones)
+**719 / 4,000 pages live** (18%) · planned: 607 English and local pages + 4,844 language versions · **6,170 when everything is built** (fewer after the demand gate parks the weak ones)
 
 ## How to run
 
@@ -37,7 +37,7 @@ Say which: "do D4" (one page and its language versions), "do D4-de" (one languag
 | [Trade templates](#trade-templates-t) | T1–T313 | 20 | 65 | 247 | 60/2582 |
 | [Billing-type templates](#billing-type-templates-b) | B1–B178 | 15 | 0 | 37 | 0/370 |
 | [Invoice types (general documents)](#invoice-types-general-documents-d) | D1–D30 | 2 | 16 | 10 | 67/156 |
-| [Industry pages ("invoice app for …")](#industry-pages-invoice-app-for--i) | I1–I239 | 20 | 47 | 102 | 10/1289 |
+| [Industry pages ("invoice app for …")](#industry-pages-invoice-app-for--i) | I1–I239 | 20 | 47 | 102 | 19/1285 |
 | [Compare pages ("{competitor} alternative")](#compare-pages-competitor-alternative-c) | C1–C97 | 11 | 36 | 57 | none |
 | [Free tools](#free-tools-tl) | TL1–TL113 | 10 | 17 | 71 | 141/671 |
 | [Country pages (English)](#country-pages-english-ct) | CT1–CT39 | 6 | 23 | 16 | 7/7 |
@@ -775,7 +775,7 @@ Rules: [RULES.md § I · Industry pages ("invoice app for …")](RULES.md#i--ind
 
 ### I1–I20: Industry pages 1–20 (built)
 
-- [x] **I1–I20** · 20/20 live · [languages](#i1i20-in-every-language): 8/132
+- [x] **I1–I20** · 20/20 live · [languages](#i1i20-in-every-language): 11/131
   - [x] **I1** [/industries/plumbers-hvac](https://invoicor.com/industries/plumbers-hvac) invoice app for plumbers
   - [x] **I2** [/industries/freelance-designers](https://invoicor.com/industries/freelance-designers) invoicing app for freelance designers
   - [x] **I3** [/industries/landscaping-lawn-care](https://invoicor.com/industries/landscaping-lawn-care) landscaping invoicing software
@@ -799,7 +799,7 @@ Rules: [RULES.md § I · Industry pages ("invoice app for …")](RULES.md#i--ind
 
 ### I21–I32: Industry pages 21–32 (built)
 
-- [x] **I21–I32** · 12/12 live · [languages](#i21i32-in-every-language): 1/76
+- [x] **I21–I32** · 12/12 live · [languages](#i21i32-in-every-language): 4/76
   - [x] **I21** [/industries/carpenters](https://invoicor.com/industries/carpenters) invoice app for carpenters
   - [x] **I22** [/industries/flooring-installers](https://invoicor.com/industries/flooring-installers) invoice app for flooring installers
   - [x] **I23** [/industries/tile-installers](https://invoicor.com/industries/tile-installers) invoice app for tile installers
@@ -815,7 +815,7 @@ Rules: [RULES.md § I · Industry pages ("invoice app for …")](RULES.md#i--ind
 
 ### I33–I43: Industry pages 33–43 (built)
 
-- [x] **I33–I43** · 11/11 live · [languages](#i33i43-in-every-language): 1/70
+- [x] **I33–I43** · 11/11 live · [languages](#i33i43-in-every-language): 4/70
   - [x] **I33** [/industries/carpet-cleaners](https://invoicor.com/industries/carpet-cleaners) invoice app for carpet cleaners
   - [x] **I34** [/industries/interior-designers](https://invoicor.com/industries/interior-designers) invoice app for interior designers
   - [x] **I35** [/industries/djs](https://invoicor.com/industries/djs) invoice app for djs
@@ -958,7 +958,7 @@ Rules: [RULES.md § I · Industry pages ("invoice app for …")](RULES.md#i--ind
 
 ### I144–I152: Who invoices: self-employed, freelancers, sellers
 
-- [x] **I144–I152** · 4/4 live · 5 parked · [languages](#i144i152-in-every-language): 0/21
+- [x] **I144–I152** · 4/4 live · 5 parked · [languages](#i144i152-in-every-language): 0/18
   - [x] **I148** [/industries/home-service-businesses](https://invoicor.com/industries/home-service-businesses) invoice app for home service businesses
   - [x] **I144** [/industries/self-employed](https://invoicor.com/industries/self-employed) invoice app for self employed
   - [x] **I145** [/industries/freelancers](https://invoicor.com/industries/freelancers) invoice app for freelancers
@@ -1959,7 +1959,7 @@ Animals, farms and outdoors · 12 pages
 
 Industry pages 1–20 (built) · 20 pages
 
-- [ ] [**I1–I20 in German**](plan/languages/de.md#i1i20-in-german) · 8/12
+- [x] [**I1–I20 in German**](plan/languages/de.md#i1i20-in-german) · 11/11
 - [ ] [**I1–I20 in Spanish**](plan/languages/es.md#i1i20-in-spanish) · 0/20
 - [ ] [**I1–I20 in French**](plan/languages/fr.md#i1i20-in-french) · 0/20
 - [ ] [**I1–I20 in Dutch**](plan/languages/nl.md#i1i20-in-dutch) · 0/20
@@ -1974,7 +1974,7 @@ Industry pages 1–20 (built) · 20 pages
 
 Industry pages 21–32 (built) · 12 pages
 
-- [ ] [**I21–I32 in German**](plan/languages/de.md#i21i32-in-german) · 1/4
+- [x] [**I21–I32 in German**](plan/languages/de.md#i21i32-in-german) · 4/4
 - [ ] [**I21–I32 in Spanish**](plan/languages/es.md#i21i32-in-spanish) · 0/12
 - [ ] [**I21–I32 in French**](plan/languages/fr.md#i21i32-in-french) · 0/12
 - [ ] [**I21–I32 in Dutch**](plan/languages/nl.md#i21i32-in-dutch) · 0/12
@@ -1989,7 +1989,7 @@ Industry pages 21–32 (built) · 12 pages
 
 Industry pages 33–43 (built) · 11 pages
 
-- [ ] [**I33–I43 in German**](plan/languages/de.md#i33i43-in-german) · 1/4
+- [x] [**I33–I43 in German**](plan/languages/de.md#i33i43-in-german) · 4/4
 - [ ] [**I33–I43 in Spanish**](plan/languages/es.md#i33i43-in-spanish) · 0/11
 - [ ] [**I33–I43 in French**](plan/languages/fr.md#i33i43-in-french) · 0/11
 - [ ] [**I33–I43 in Dutch**](plan/languages/nl.md#i33i43-in-dutch) · 0/11
@@ -2109,7 +2109,7 @@ One trade per page: split the combined industry pages · 6 pages
 
 Who invoices: self-employed, freelancers, sellers · 3 pages
 
-- [ ] [**I144–I152 in German**](plan/languages/de.md#i144i152-in-german) · 0/3
+- [ ] [**I144–I152 in German**](plan/languages/de.md#i144i152-in-german) · 0/0
 - [ ] [**I144–I152 in Spanish**](plan/languages/es.md#i144i152-in-spanish) · 0/3
 - [ ] [**I144–I152 in French**](plan/languages/fr.md#i144i152-in-french) · 0/3
 - [ ] [**I144–I152 in Dutch**](plan/languages/nl.md#i144i152-in-dutch) · 0/3

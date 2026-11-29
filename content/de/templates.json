@@ -1748,7 +1748,8 @@
         "slug": "rechnung-fotograf"
       }
     ],
-    "invoice_types": ["rechnung-freiberufler", "anzahlungsrechnung", "teilrechnung"]
+    "invoice_types": ["rechnung-freiberufler", "anzahlungsrechnung", "teilrechnung"],
+    "industry": "rechnungsprogramm-grafikdesigner"
   },
   {
     "slug": "rechnung-webdesigner",
@@ -1882,7 +1883,8 @@
         "slug": "rechnung-unternehmensberatung"
       }
     ],
-    "invoice_types": ["teilrechnung", "rechnung-freiberufler"]
+    "invoice_types": ["teilrechnung", "rechnung-freiberufler"],
+    "industry": "rechnungsprogramm-webdesigner"
   },
   {
     "slug": "rechnung-heizung-sanitaer",
@@ -2701,7 +2703,8 @@
         "slug": "rechnung-grafikdesigner"
       }
     ],
-    "invoice_types": ["rechnung-freiberufler", "kleinunternehmer-rechnung", "stundenrechnung"]
+    "invoice_types": ["rechnung-freiberufler", "kleinunternehmer-rechnung", "stundenrechnung"],
+    "industry": "rechnungsprogramm-uebersetzer"
   },
   {
     "slug": "rechnung-musikunterricht",

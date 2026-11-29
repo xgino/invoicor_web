@@ -2238,7 +2238,7 @@
 
 ## I1–I20 in German
 
-[ ] Industry pages 1–20 (built) · 8/12 live in de
+[x] Industry pages 1–20 (built) · 11/11 live in de
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -2251,7 +2251,7 @@
 
 ### I2-de · /industries/freelance-designers → German
 
-- [ ] **Live in de**: /de/branchen/rechnungsprogramm-grafikdesigner
+- [x] **Live in de**: /de/branchen/rechnungsprogramm-grafikdesigner
 - **English page:** [invoicing app for freelance designers](https://invoicor.com/industries/freelance-designers) (live: use it as the source)
 - **Search words:** "Rechnungsprogramm für [invoicing app for freelance designers, in German]"
 - **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -2304,7 +2304,7 @@
 
 ### I11-de · /industries/roofers → German
 
-- [ ] **Live in de**: /de/branchen/rechnungsprogramm-dachdecker
+- [x] **Live in de**: /de/branchen/rechnungsprogramm-dachdecker
 - **English page:** [roofing invoice app](https://invoicor.com/industries/roofers) (live: use it as the source)
 - **Search words:** "Rechnungsprogramm für [roofing invoice app, in German]"
 - **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -2318,19 +2318,14 @@
 
 ### I13-de · /industries/web-developers → German
 
-- [ ] **Live in de**: /de/branchen/rechnungsprogramm-webdesigner
+- [x] **Live in de**: /de/branchen/rechnungsprogramm-webdesigner
 - **English page:** [invoice app for freelance developers](https://invoicor.com/industries/web-developers) (live: use it as the source)
 - **Search words:** "Rechnungsprogramm für [freelance developers, in German]"
 - **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 - ~~**I14-de** /industries/tutors~~ skipped in de: parked 2026-11-28 (demand gate, de): weak: no dedicated German brand pages, only auto-generated sites
 
-### I15-de · /industries/caterers → German
-
-- [ ] **Live in de**: /de/branchen/rechnungsprogramm-catering
-- **English page:** [invoice app for caterers](https://invoicor.com/industries/caterers) (live: use it as the source)
-- **Search words:** "Rechnungsprogramm für [caterers, in German]"
-- **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I15-de** /industries/caterers~~ skipped in de: parked 2026-11-29 (demand gate, de): since 1 January 2026 food is 7 % and drinks 19 % (Steueränderungsgesetz 2025), so nearly every event-catering invoice needs two rates, and Invoicor has one tax rate per invoice: two invoices per event is no honest pitch; revisit if per-line tax ships
 
 - ~~**I16-de** /industries/movers~~ skipped in de: parked 2026-11-28 (demand gate, de): weak: no dedicated German brand pages, only auto-generated sites
 
@@ -2344,20 +2339,20 @@
 
 ## I21–I32 in German
 
-[ ] Industry pages 21–32 (built) · 1/4 live in de
+[x] Industry pages 21–32 (built) · 4/4 live in de
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
 ### I21-de · /industries/carpenters → German
 
-- [ ] **Live in de**: /de/branchen/rechnungsprogramm-tischler
+- [x] **Live in de**: /de/branchen/rechnungsprogramm-tischler
 - **English page:** [invoice app for carpenters](https://invoicor.com/industries/carpenters) (live: use it as the source)
 - **Search words:** "Rechnungsprogramm für [carpenters, in German]"
 - **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### I22-de · /industries/flooring-installers → German
 
-- [ ] **Live in de**: /de/branchen/rechnungsprogramm-bodenleger
+- [x] **Live in de**: /de/branchen/rechnungsprogramm-bodenleger
 - **English page:** [invoice app for flooring installers](https://invoicor.com/industries/flooring-installers) (live: use it as the source)
 - **Search words:** "Rechnungsprogramm für [flooring installers, in German]"
 - **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -2371,7 +2366,7 @@
 
 ### I24-de · /industries/masons → German
 
-- [ ] **Live in de**: /de/branchen/rechnungsprogramm-maurer
+- [x] **Live in de**: /de/branchen/rechnungsprogramm-maurer
 - **English page:** [invoice app for masons](https://invoicor.com/industries/masons) (live: use it as the source)
 - **Search words:** "Rechnungsprogramm für [masons, in German]"
 - **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -2394,7 +2389,7 @@
 
 ## I33–I43 in German
 
-[ ] Industry pages 33–43 (built) · 1/4 live in de
+[x] Industry pages 33–43 (built) · 4/4 live in de
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -2415,21 +2410,21 @@
 
 ### I38-de · /industries/massage-therapists → German
 
-- [ ] **Live in de**: /de/branchen/rechnungsprogramm-massage
+- [x] **Live in de**: /de/branchen/rechnungsprogramm-massage
 - **English page:** [invoice app for massage therapists](https://invoicor.com/industries/massage-therapists) (live: use it as the source)
 - **Search words:** "Rechnungsprogramm für [massage therapists, in German]"
 - **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### I39-de · /industries/translators → German
 
-- [ ] **Live in de**: /de/branchen/rechnungsprogramm-uebersetzer
+- [x] **Live in de**: /de/branchen/rechnungsprogramm-uebersetzer
 - **English page:** [invoice app for translators](https://invoicor.com/industries/translators) (live: use it as the source)
 - **Search words:** "Rechnungsprogramm für [translators, in German]"
 - **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### I40-de · /industries/copywriters → German
 
-- [ ] **Live in de**: /de/branchen/rechnungsprogramm-texter
+- [x] **Live in de**: /de/branchen/rechnungsprogramm-texter
 - **English page:** [invoice app for copywriters](https://invoicor.com/industries/copywriters) (live: use it as the source)
 - **Search words:** "Rechnungsprogramm für [copywriters, in German]"
 - **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -2991,33 +2986,15 @@
 
 ## I144–I152 in German
 
-[ ] Who invoices: self-employed, freelancers, sellers · 0/3 live in de
+[ ] Who invoices: self-employed, freelancers, sellers · 0/0 live in de
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
-### I144-de · /industries/self-employed → German
+- ~~**I144-de** /industries/self-employed~~ skipped in de: parked 2026-11-29 (demand gate, de): head term owned by comparison sites and big bookkeeping brands, all leading with e-invoicing; like I5-de, a general German page (LO) should own it, not an industry page
 
-- [ ] **Live in de**
-- **English page:** [invoice app for self employed](https://invoicor.com/industries/self-employed) (live: use it as the source)
-- **Search words:** "Rechnungsprogramm für [self employed, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The self-employed and UK/AU sole traders in any trade: a professional invoice from the phone, the no-VAT note below the threshold, numbering that survives a tax inspection, invoices in the client's currency. Honest: no bookkeeping or tax returns (link accounting compares).
-- **Don't:** The template's content (/templates/freelance-invoice, /templates/no-vat-invoice): link it, don't repeat it; features outside BRAND.md §10.
+- ~~**I145-de** /industries/freelancers~~ skipped in de: parked 2026-11-29 (demand gate, de): head term owned by big bookkeeping brands and comparison sites; freelancers mostly bill businesses, who need e-invoices from 2028; the German freelance template and guide already serve the honest angle
 
-### I145-de · /industries/freelancers → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for freelancers](https://invoicor.com/industries/freelancers) (live: use it as the source)
-- **Search words:** "Rechnungsprogramm für [freelancers, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Freelancers across fields: foreign clients (currencies, languages, reverse charge), project, hourly and day-rate invoices, chasing payment by re-sending the PDF. Parent of the field pages (designers, developers, writers): link them.
-- **Don't:** The template's content (/templates/freelance-invoice, /templates/hourly-invoice, /templates/day-rate-invoice): link it, don't repeat it; features outside BRAND.md §10.
-
-### I147-de · /industries/tradespeople → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for tradespeople](https://invoicor.com/industries/tradespeople) (live: use it as the source)
-- **Search words:** "Rechnungsprogramm für [tradespeople, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): UK, Irish, Australian and NZ tradespeople (the word they search): labour and materials, CIS or GST notes (hedge, link the country pages), invoicing on site before leaving. Link the trade pages (plumbers, electricians, carpenters).
-- **Don't:** The template's content (/templates/labor-and-materials-invoice): link it, don't repeat it; features outside BRAND.md §10.
+- ~~**I147-de** /industries/tradespeople~~ skipped in de: parked 2026-11-29 (demand gate, de): German 'Handwerker' is one head term for general contractors and tradespeople, already parked as I5-de; the 14 German trade pages cover the trades one by one
 
 ## I153–I162 in German
 
