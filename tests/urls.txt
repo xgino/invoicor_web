@@ -46,6 +46,7 @@
 /fr/mentions-obligatoires-facture
 /fr/facture-autoliquidation
 /es/requisitos-factura
+/es/factura-inversion-sujeto-pasivo
 /es/factura-simplificada
 /templates
 /templates/photography

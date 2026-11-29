@@ -635,6 +635,10 @@
     "updated": "2026-11-28",
     "hash": "36ae51c9e401f469"
   },
+  "/es/factura-inversion-sujeto-pasivo": {
+    "updated": "2026-11-29",
+    "hash": "f6ab81ce53d5b0fb"
+  },
   "/es/factura-proforma": {
     "updated": "2026-11-29",
     "hash": "5d0e7423b928c161"

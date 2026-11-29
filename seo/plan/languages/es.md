@@ -4685,13 +4685,13 @@
 
 ## CT1–CT7 in Spanish
 
-[ ] Country pages I (English-speaking countries + EU reverse charge) · 0/1 live in es
+[x] Country pages I (English-speaking countries + EU reverse charge) · 1/1 live in es
 
 - **For every country page:** That country's own terms for the rule (the local terms list), with the local official source.
 
 ### CT7-es · /reverse-charge-invoice → Spanish
 
-- [ ] **Live in es**
+- [x] **Live in es**: /es/factura-inversion-sujeto-pasivo
 - **English page:** [eu reverse charge invoice](https://invoicor.com/reverse-charge-invoice) (live: use it as the source)
 - **Search words:** the Spanish term for "eu reverse charge invoice"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S3): write it in content/countries.json (countrySchema in lib/content-countries.ts, a dated source for every rule) and add its route file (tests/unit/countries.test.ts says what goes in it; the first one also adds the /countries hub): EU business-to-business invoices across borders: when the reverse charge applies (services and goods between VAT-registered businesses in different EU countries), both VAT numbers, no VAT charged, the reverse-charge note (VAT Directive art. 196), checking the client's VAT number in VIES. A generator preset with 0% and the note filled in. Sources: the EU's Your Europe pages, dated.

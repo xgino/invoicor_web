@@ -465,5 +465,196 @@
       "cta": "Crear factura",
       "hub": "Normas de facturación"
     }
+  },
+  {
+    "slug": "factura-inversion-sujeto-pasivo",
+    "kind": "topic",
+    "translation_of": "reverse-charge-invoice",
+    "country": "España y UE",
+    "title": "Factura con inversión del sujeto pasivo a la UE | Invoicor",
+    "meta_description": "Cómo facturar sin IVA a una empresa de otro país de la UE: NIF-IVA de ambos, la mención «inversión del sujeto pasivo», el plazo del día 16 y el modelo 349.",
+    "h1": "Factura con inversión del sujeto pasivo a clientes de la UE",
+    "subtitle": "Cuándo no cobras IVA a una empresa de otro Estado miembro, qué debe decir la factura y cómo comprobar su NIF-IVA.",
+    "answer": "Cuando prestas un servicio a una empresa establecida en otro país de la UE, o le envías mercancías, normalmente no repercutes IVA español: tu cliente lo declara en su país. La factura debe llevar tu NIF-IVA y el del cliente, no mostrar cuota de IVA y, en servicios, la mención «inversión del sujeto pasivo»; en entregas de bienes, la referencia a la exención. Se expide antes del día 16 del mes siguiente, y tú debes estar dado de alta en el ROI.",
+    "preset": {
+      "currency": "EUR",
+      "tax_rate": 0,
+      "label": "Sin IVA: 0 %, con la mención «inversión del sujeto pasivo»"
+    },
+    "checklist": [
+      {
+        "title": "Tu NIF-IVA",
+        "text": "El número con el que realizas la operación, con el prefijo ES (RD 1619/2012, art. 6.1.d)."
+      },
+      {
+        "title": "El NIF-IVA del cliente",
+        "text": "Obligatorio en las entregas intracomunitarias exentas y cuando el cliente es el sujeto pasivo; compruébalo en VIES."
+      },
+      {
+        "title": "La mención «inversión del sujeto pasivo»",
+        "text": "Cuando el sujeto pasivo del impuesto es el destinatario de la operación (art. 6.1.m)."
+      },
+      {
+        "title": "En bienes: la referencia a la exención",
+        "text": "Por ejemplo «Entrega intracomunitaria exenta, art. 25 Ley 37/1992» (art. 6.1.j)."
+      },
+      {
+        "title": "Sin cuota de IVA",
+        "text": "Tipo al 0 %: el cliente declara el IVA en su país."
+      },
+      {
+        "title": "Expedición antes del día 16 del mes siguiente",
+        "text": "Para clientes empresarios; en entregas intracomunitarias, contado desde el inicio del transporte (art. 11)."
+      },
+      {
+        "title": "El resto de datos de una factura completa",
+        "text": "Número y serie, fecha, nombres y domicilios, descripción, base imponible y total."
+      }
+    ],
+    "sections": [
+      {
+        "id": "cuando",
+        "heading": "Cuándo se aplica la inversión del sujeto pasivo",
+        "paragraphs": [
+          "En los servicios a empresarios, el lugar de la prestación es por regla general donde el cliente tiene la sede de su actividad. Si está en otro Estado miembro, es él quien declara el IVA en su país y tu factura no lleva IVA español. Si envías mercancías a una empresa de otro Estado miembro, la entrega intracomunitaria está exenta cuando el cliente te da un NIF-IVA válido de otro país y los bienes salen de España.",
+          "La inversión del sujeto pasivo es solo para ventas entre empresas. Las ventas a particulares de otros países de la UE siguen otras reglas, a menudo con la ventanilla única (OSS). Si el cliente no tiene un NIF-IVA válido, en general repercutes IVA español como en una venta nacional."
+        ]
+      },
+      {
+        "id": "roi-vies",
+        "heading": "El ROI y la comprobación en VIES",
+        "paragraphs": [
+          "Para operar sin IVA con empresas de otros países de la UE, tú también necesitas un NIF-IVA válido: te das de alta en el Registro de Operadores Intracomunitarios (ROI) con el modelo 036. Mientras no estés en el ROI, tu número no aparece como válido en VIES y tu cliente puede negarse a aceptar una factura sin IVA.",
+          "Antes de facturar, comprueba el NIF-IVA de tu cliente en VIES, la herramienta de la Comisión Europea. Un resultado no válido significa que no está registrado para operaciones intracomunitarias. Guarda la comprobación por si hay una inspección."
+        ]
+      },
+      {
+        "id": "plazos",
+        "heading": "Plazos y modelo 349",
+        "paragraphs": [
+          "Si tu cliente es un empresario, la factura debe expedirse antes del día 16 del mes siguiente a la operación; en las entregas intracomunitarias, del mes siguiente al inicio del transporte. Estas operaciones se declaran además en el modelo 349, la declaración recapitulativa de operaciones intracomunitarias: cada mes, o cada trimestre si no superas los 50.000 € en el trimestre ni en los cuatro anteriores. No supone ningún pago.",
+          "Hoy una factura en PDF con estos datos es válida. Con las normas actuales, a partir del 6 de octubre de 2028 quien facture con un programa deberá usar un sistema adaptado a Verifactu; lo explicamos en la página de requisitos de una factura. A nivel europeo, el paquete «IVA en la era digital» prevé la factura electrónica y la declaración digital de las operaciones intracomunitarias entre empresas a partir del 1 de julio de 2030."
+        ]
+      },
+      {
+        "id": "nacional",
+        "heading": "Inversión del sujeto pasivo dentro de España",
+        "paragraphs": [
+          "La misma mención aparece también en algunas operaciones entre empresas españolas, por ejemplo en las ejecuciones de obra de construcción entre un contratista y un subcontratista (art. 84.Uno.2.º de la Ley del IVA). Ese caso tiene sus propias condiciones y lo explicamos en la plantilla de factura de subcontratista; esta página trata de los clientes de otros países de la UE."
+        ]
+      },
+      {
+        "id": "invoicor",
+        "heading": "En Invoicor y el generador gratuito",
+        "paragraphs": [
+          "Añade tu NIF-IVA a tus datos y el de tu cliente a los suyos, pon el tipo de IVA al 0 % y escribe «inversión del sujeto pasivo» (en bienes: «Entrega intracomunitaria exenta, art. 25 Ley 37/1992») en las notas. Si aplicas retención de IRPF, recuerda que solo procede con clientes que deban retener en España. El botón de esta página abre el generador con el 0 % ya puesto."
+        ]
+      }
+    ],
+    "sample": {
+      "title": "Ejemplo: factura con inversión del sujeto pasivo a una empresa francesa",
+      "intro": "Un desarrollador autónomo de Valencia factura a una empresa de Lyon el desarrollo de una web en noviembre de 2026.",
+      "body": "Javier López Martín\nCalle de Colón 15, 46004 Valencia\nNIF-IVA: ES12345678Z\n\nCliente: Atelier Rhône SAS, 12 rue de la République, 69002 Lyon, Francia\nNIF-IVA: FR12123456789\n\nFactura n.º 2026-0094\nFecha de expedición: 30/11/2026\nFecha de la operación: noviembre de 2026\n\nDesarrollo web, noviembre: 40 h × 60,00 € = 2.400,00 €\n\nBase imponible: 2.400,00 €\nIVA 0 %: 0,00 €\nTotal: 2.400,00 €\n\nInversión del sujeto pasivo.\nVencimiento: 30/12/2026."
+    },
+    "sources": [
+      {
+        "title": "Real Decreto 1619/2012, Reglamento de facturación: arts. 6.1 (menciones) y 11 (plazo), BOE",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-14696",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Ley 37/1992 del IVA: arts. 25 (entregas intracomunitarias), 69 (lugar de los servicios) y 84 (sujeto pasivo), BOE",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Agencia Tributaria: ROI, VIES, NIF-IVA y NVAT",
+        "url": "https://sede.agenciatributaria.gob.es/Sede/iva/iva-operaciones-comercio-exterior/identificacion-realizar-operaciones-otros-empresarios-ue.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Agencia Tributaria: operaciones intracomunitarias y modelo 349",
+        "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/folleto-actividades-economicas/5-impuesto-sobre-valor-anadido/5_9-operaciones-intracomunitarias.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Comisión Europea: VIES, comprobación del NIF-IVA",
+        "url": "https://ec.europa.eu/taxation_customs/vies/",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Directiva (UE) 2025/516 (IVA en la era digital)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202500516",
+        "checked": "2026-11-29"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Cuándo no cobro IVA a un cliente de la UE?",
+        "answer": "Cuando tu cliente es una empresa establecida en otro Estado miembro y te da un NIF-IVA válido: en la mayoría de los servicios y en las mercancías que le envías a su país."
+      },
+      {
+        "question": "¿Qué mención pongo en la factura?",
+        "answer": "«Inversión del sujeto pasivo» en los servicios; en las entregas intracomunitarias de bienes, la referencia a la exención. Incluye los NIF-IVA de ambos."
+      },
+      {
+        "question": "¿Tengo que estar en el ROI?",
+        "answer": "Sí. Sin el alta en el Registro de Operadores Intracomunitarios (modelo 036) tu NIF-IVA no aparece como válido en VIES."
+      },
+      {
+        "question": "¿Cuándo tengo que expedir la factura?",
+        "answer": "Antes del día 16 del mes siguiente a la operación cuando el cliente es un empresario; en entregas intracomunitarias, del mes siguiente al inicio del transporte."
+      },
+      {
+        "question": "¿Tengo que declarar estas operaciones?",
+        "answer": "Sí, en el modelo 349, mensual o trimestral según el importe, y también en tu declaración de IVA."
+      },
+      {
+        "question": "¿Y si el cliente está en Reino Unido o Suiza?",
+        "answer": "No forman parte del sistema de IVA de la UE, así que no van al modelo 349 ni llevan esta mención tal cual. Consulta las reglas de exportación de servicios de la Agencia Tributaria."
+      }
+    ],
+    "links": [
+      {
+        "title": "Crear factura gratis",
+        "href": "/es/crear-factura"
+      },
+      {
+        "title": "Requisitos de una factura en España",
+        "href": "/es/requisitos-factura"
+      },
+      {
+        "title": "Factura proforma",
+        "href": "/es/factura-proforma"
+      },
+      {
+        "title": "Plantilla de factura sin IVA",
+        "href": "/es/plantillas/factura-sin-iva"
+      },
+      {
+        "title": "Factura de subcontratista con inversión del sujeto pasivo",
+        "href": "/es/plantillas/factura-subcontratista"
+      },
+      {
+        "title": "Calculadora de IVA",
+        "href": "/es/herramientas/calculadora-iva"
+      },
+      {
+        "title": "Calcular el vencimiento de una factura",
+        "href": "/es/herramientas/calcular-vencimiento-factura"
+      }
+    ],
+    "labels": {
+      "eyebrow": "Normas de facturación",
+      "short": "En resumen",
+      "checklist": "Qué debe incluir la factura",
+      "sample": "Factura de ejemplo",
+      "faq": "Preguntas frecuentes",
+      "sources": "Fuentes",
+      "checked": "comprobado el",
+      "links": "Relacionado",
+      "cta": "Crear factura",
+      "hub": "Normas de facturación"
+    }
   }
 ]
