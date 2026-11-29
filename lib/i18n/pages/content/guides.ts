@@ -158,10 +158,48 @@ const guideTextEs: GuideText = {
   },
 };
 
+/** Dutch, for the Netherlands, in "je". */
+const guideTextNl: GuideText = {
+  hubName: "Gidsen",
+  footer: "Gidsen over factureren",
+  eyebrow: "Gids",
+  hub: {
+    meta: {
+      title: "Gidsen over factureren: maken, versturen en betaald worden | Invoicor",
+      description:
+        "Heldere antwoorden over facturen: wat erop moet, hoe je ze verstuurt, betalingstermijnen, factuur, kwitantie en offerte vergeleken en je facturen bijhouden.",
+    },
+    title: "Factureren, helder uitgelegd.",
+    subtitle:
+      "Korte, eerlijke antwoorden op de vragen die zzp'ers en kleine bedrijven over facturen hebben: wat erop moet, hoe je ze verstuurt en hoe je betaald wordt.",
+    explainerTitle: "Van offerte tot betaling",
+    explainer: [
+      "Een factuur is één stap in een korte keten: je spreekt werk en prijs af, doet de klus, stuurt de factuur met een duidelijke vervaldatum en herinnert als er niet op tijd betaald wordt. Elke gids behandelt één stap, met een voorbeeld en de fouten die een betaling vertragen.",
+      "Komt een regel van de Belastingdienst of uit het Burgerlijk Wetboek, dan zegt de gids dat en linkt hij naar de pagina met de details. Bij elke gids horen de templates en gratis tools die erbij passen.",
+    ],
+    cta: "Lees de gids",
+  },
+  shortAnswer: "Het korte antwoord",
+  mistakes: "Fouten om te vermijden",
+  faqToc: "Vragen",
+  faqTitle: "Veelgestelde vragen",
+  makeOneNow: "Zelf aan de slag",
+  templates: "Templates hierbij",
+  tools: "Gratis tools",
+  more: "Meer gidsen",
+  makeFree: "Gratis een factuur maken",
+  closing: {
+    title: "Je volgende factuur",
+    gradient: "in seconden.",
+    text: "Klanten en producten opgeslagen, totalen automatisch en een nette pdf die je vanaf je iPhone verstuurt.",
+  },
+};
+
 /** Filled per language as its guides are written. */
 export const GUIDE_TEXT: Partial<Record<Locale, GuideText>> = {
   en: guideTextEn,
   de: guideTextDe,
   fr: guideTextFr,
   es: guideTextEs,
+  nl: guideTextNl,
 };

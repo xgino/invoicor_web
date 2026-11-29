@@ -198,6 +198,16 @@
 /es/guias/enviar-una-factura
 /es/guias/hacer-facturas-desde-el-iphone
 /es/guias/control-de-facturas
+/nl/gidsen
+/nl/gidsen/hoe-maak-je-een-factuur
+/nl/gidsen/wat-is-een-factuur
+/nl/gidsen/factuur-of-kwitantie
+/nl/gidsen/offerte-of-factuur
+/nl/gidsen/betalingstermijn-30-dagen
+/nl/gidsen/factuur-versturen
+/nl/gidsen/factureren-als-zzper
+/nl/gidsen/factuur-maken-op-iphone
+/nl/gidsen/facturen-bijhouden
 /nl/android
 /de/android
 /fr/android
