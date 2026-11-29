@@ -612,8 +612,24 @@
     "hash": "da4594242ae41999"
   },
   "/es/herramientas": {
-    "updated": "2026-11-18",
-    "hash": "75a2498636dc32a4"
+    "updated": "2026-11-29",
+    "hash": "177beb3f61b16f1a"
+  },
+  "/es/herramientas/calculadora-comisiones-paypal": {
+    "updated": "2026-11-29",
+    "hash": "73c5afd7e6b316d6"
+  },
+  "/es/herramientas/calculadora-comisiones-square": {
+    "updated": "2026-11-29",
+    "hash": "13f37b3d5c0c5856"
+  },
+  "/es/herramientas/calculadora-comisiones-stripe": {
+    "updated": "2026-11-29",
+    "hash": "a84925e52e0903ad"
+  },
+  "/es/herramientas/calculadora-descuento": {
+    "updated": "2026-11-29",
+    "hash": "af98440eac5bcbf5"
   },
   "/es/herramientas/calculadora-horas": {
     "updated": "2026-11-18",
@@ -623,9 +639,37 @@
     "updated": "2026-11-18",
     "hash": "72dd1c105cb11276"
   },
+  "/es/herramientas/calcular-anticipo": {
+    "updated": "2026-11-29",
+    "hash": "a5a3d48e62c8b4f9"
+  },
+  "/es/herramientas/calcular-margen-beneficio": {
+    "updated": "2026-11-29",
+    "hash": "3ecee48d91058a0b"
+  },
+  "/es/herramientas/calcular-margen-sobre-coste": {
+    "updated": "2026-11-29",
+    "hash": "132550f29e0cc612"
+  },
   "/es/herramientas/calcular-precio-hora": {
     "updated": "2026-11-18",
     "hash": "b9a4abf781ba8c84"
+  },
+  "/es/herramientas/calcular-prorrateo": {
+    "updated": "2026-11-29",
+    "hash": "2d4566d584875be2"
+  },
+  "/es/herramientas/calcular-vencimiento-factura": {
+    "updated": "2026-11-29",
+    "hash": "2ae222da4f1ff836"
+  },
+  "/es/herramientas/descuento-pronto-pago": {
+    "updated": "2026-11-29",
+    "hash": "84fc119025e57fde"
+  },
+  "/es/herramientas/generador-numero-factura": {
+    "updated": "2026-11-29",
+    "hash": "602003cdc877d533"
   },
   "/es/plantillas": {
     "updated": "2026-11-28",
@@ -2181,7 +2225,7 @@
   },
   "/tools/paypal-fee-calculator": {
     "updated": "2026-11-29",
-    "hash": "4bbaa75dae7165ab"
+    "hash": "b3d0a9a2f632755d"
   },
   "/tools/profit-margin-calculator": {
     "updated": "2026-11-29",

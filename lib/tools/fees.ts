@@ -271,6 +271,50 @@ export const FEES: Record<FeeProvider, FeeMarket[]> = {
       },
     },
     {
+      code: "ES",
+      name: "Spain",
+      currency: "EUR",
+      rates: [
+        {
+          id: "other_commercial",
+          label: "Commercial payment (goods and services)",
+          percent: 2.9,
+          fixed: 0.35,
+        },
+        {
+          id: "guest_card",
+          label: "Card payment by a payer without a PayPal account",
+          percent: 1.2,
+          fixed: 0.35,
+        },
+      ],
+      origins: [
+        {
+          id: "domestic",
+          label: "Same country or the EEA",
+          percent: 0,
+        },
+        {
+          id: "UK",
+          label: "The United Kingdom",
+          percent: 1.29,
+        },
+        {
+          id: "all_other_markets",
+          label: "Anywhere else",
+          percent: 1.99,
+        },
+      ],
+      extras: [],
+      note: "Standard rates. The fixed fee shown is for payments received in EUR; it differs per currency received, and converting a foreign-currency payment costs a further spread (about 3 to 4%). PayPal's fee table for this country lists no separate invoicing rate, so the commercial rate is used.",
+      source: {
+        title:
+          "PayPal España: Tarifas para vendedores (Última actualización: 4 de noviembre de 2026)",
+        url: "https://www.paypalobjects.com/marketing/ua/pdf/ES/es/es-merchant-fees-04-nov-2026.pdf",
+        checked: "2026-11-29",
+      },
+    },
+    {
       code: "AU",
       name: "Australia",
       currency: "AUD",
@@ -1099,6 +1143,51 @@ export const FEE_LOCAL: Partial<Record<Locale, Partial<Record<FeeProvider, FeeLo
       },
       notes: {
         FR: "Taux de la page tarifaire française de Square ; en personne et en ligne sont des taux « à partir de ». Factures Square Plus est en option à 20 € HT par mois.",
+      },
+    },
+  },
+  es: {
+    paypal: {
+      markets: ["ES"],
+      labels: {
+        other_commercial: "Pago comercial (bienes y servicios)",
+        guest_card: "Pago con tarjeta de alguien sin cuenta PayPal",
+        domestic: "España o EEE",
+        UK: "Reino Unido",
+        all_other_markets: "Resto de países",
+      },
+      notes: {
+        ES: "Tarifas estándar de una cuenta PayPal española. La tarifa fija indicada vale para pagos recibidos en euros; cambia en otras divisas, y la conversión añade un margen de un 3 a 4 %. La tabla de PayPal para España no tiene una tarifa propia para facturas, así que se aplica la tarifa comercial.",
+      },
+    },
+    stripe: {
+      markets: ["EEA"],
+      names: { EEA: "España y EEE" },
+      labels: {
+        domestic: "Tarjetas estándar del EEE",
+        domestic_premium: "Tarjetas premium del EEE",
+        uk_cards: "Tarjetas del Reino Unido",
+        international: "Tarjetas internacionales",
+        conversion: "Conversión de divisa (+2 %)",
+        invoicing: "Stripe Invoicing Starter (+0,4 %)",
+        invoicing_plus: "Stripe Invoicing Plus (+0,5 %)",
+      },
+      notes: {
+        EEA: "Tarifas estándar sin contrato; Stripe ofrece precios personalizados para volúmenes grandes. La comisión de Stripe Invoicing se suma a la de la tarjeta. Las mismas tarifas aparecen en las páginas de precios de Stripe para España, Irlanda, Alemania, Francia y Países Bajos.",
+      },
+    },
+    square: {
+      markets: ["ES"],
+      labels: {
+        invoice: "Factura pagada con tarjeta",
+        present: "Tarjeta presente (en persona)",
+        online: "Pago online o enlace de pago",
+        manual: "Introducida a mano",
+        card_on_file: "Tarjeta guardada",
+        international: "Tarjeta emitida fuera de España (+1,5 %)",
+      },
+      notes: {
+        ES: "Tarifas de la página española de Square; en persona y online son tarifas «desde». Comprueba la tarifa que tienes en tu panel de Square antes de fijar precios.",
       },
     },
   },

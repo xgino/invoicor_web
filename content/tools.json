@@ -706,8 +706,8 @@
       {
         "title": "Rates differ a lot by country",
         "paragraphs": [
-          "The calculator follows each country's own PayPal fee page, and they are not alike. In the UK the standard commercial rate is 2.9% + £0.30, plus 1.29% when the payer is in the EEA and 1.99% from other markets. Germany charges 2.99% + €0.39 for PayPal Checkout and nothing extra for payers in the EEA. The Netherlands lists 3.40% + €0.35, France 2.90% + €0.35, Australia 2.90% + A$0.30 with 1.00% for international payments, and Canada 2.90% + C$0.30 with 0.80% extra from the US and 1.00% from elsewhere.",
-          "Outside the US, those pages show no separate invoicing line, so the general commercial rate is used. Some European pages list a lower rate for a card payment from someone without a PayPal account (1.2% in the UK and France, 1.80% in the Netherlands), but PayPal decides which category a payment falls into. All figures are standard rates; the UK page also offers an optional tiered plan for higher volumes."
+          "The calculator follows each country's own PayPal fee page, and they are not alike. In the UK the standard commercial rate is 2.9% + £0.30, plus 1.29% when the payer is in the EEA and 1.99% from other markets. Germany charges 2.99% + €0.39 for PayPal Checkout and nothing extra for payers in the EEA. The Netherlands lists 3.40% + €0.35, France and Spain 2.90% + €0.35, Australia 2.90% + A$0.30 with 1.00% for international payments, and Canada 2.90% + C$0.30 with 0.80% extra from the US and 1.00% from elsewhere.",
+          "Outside the US, those pages show no separate invoicing line, so the general commercial rate is used. Some European pages list a lower rate for a card payment from someone without a PayPal account (1.2% in the UK, France and Spain, 1.80% in the Netherlands), but PayPal decides which category a payment falls into. All figures are standard rates; the UK page also offers an optional tiered plan for higher volumes."
         ]
       },
       {
@@ -772,6 +772,11 @@
       {
         "title": "PayPal France: Fees",
         "url": "https://www.paypal.com/fr/business/paypal-business-fees",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "PayPal Spain: Merchant fees (PDF, updated 4 November 2026)",
+        "url": "https://www.paypalobjects.com/marketing/ua/pdf/ES/es/es-merchant-fees-04-nov-2026.pdf",
         "checked": "2026-11-29"
       },
       {

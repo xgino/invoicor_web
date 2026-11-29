@@ -306,6 +306,17 @@
 /fr/outils/calcul-frais-stripe
 /fr/outils/calcul-frais-square
 /es/herramientas/calcular-precio-hora
+/es/herramientas/calcular-vencimiento-factura
+/es/herramientas/generador-numero-factura
+/es/herramientas/calcular-prorrateo
+/es/herramientas/calculadora-descuento
+/es/herramientas/calcular-margen-sobre-coste
+/es/herramientas/calcular-margen-beneficio
+/es/herramientas/calcular-anticipo
+/es/herramientas/descuento-pronto-pago
+/es/herramientas/calculadora-comisiones-paypal
+/es/herramientas/calculadora-comisiones-stripe
+/es/herramientas/calculadora-comisiones-square
 /it/strumenti/calcolo-tariffa-oraria
 /pt/ferramentas/calcular-preco-hora
 /pl/narzedzia/kalkulator-stawki-godzinowej
