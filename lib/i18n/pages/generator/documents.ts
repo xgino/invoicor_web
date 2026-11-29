@@ -1,6 +1,7 @@
 import type { Locale } from "../../config";
 import { DOC_PAGES_DE } from "./documents-de";
 import { DOC_PAGES_FR } from "./documents-fr";
+import { DOC_PAGES_NL } from "./documents-nl";
 import { DOC_PAGES, type DocPageKey } from "./documents-en";
 import type { GeneratorDict } from "./en";
 
@@ -14,6 +15,7 @@ export const DOC_TEXT: Partial<Record<Locale, Partial<Record<DocPageKey, Generat
     en: DOC_PAGES,
     de: DOC_PAGES_DE,
     fr: DOC_PAGES_FR,
+    nl: DOC_PAGES_NL,
   };
 
 export const DOC_KEYS = Object.keys(DOC_PAGES) as DocPageKey[];

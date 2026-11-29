@@ -200,6 +200,11 @@
 /tools/stripe-fee-calculator
 /tools/square-fee-calculator
 /nl/gratis-factuur-maken
+/nl/kwitantie-maken
+/nl/offerte-maken
+/nl/proforma-factuur-maken
+/nl/creditnota-maken
+/nl/pakbon-maken
 /de/rechnung-erstellen
 /de/quittung-erstellen
 /de/kostenvoranschlag-erstellen

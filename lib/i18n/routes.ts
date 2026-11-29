@@ -30,27 +30,36 @@ export type PageKey =
   | "work_order";
 
 export const ROUTES: Record<PageKey, Partial<Record<Locale, string>>> = {
-  receipt: { en: "/free-receipt-generator", de: "/de/quittung-erstellen", fr: "/fr/creer-un-recu" },
+  receipt: {
+    en: "/free-receipt-generator",
+    de: "/de/quittung-erstellen",
+    fr: "/fr/creer-un-recu",
+    nl: "/nl/kwitantie-maken",
+  },
   estimate: {
     en: "/free-estimate-generator",
     de: "/de/kostenvoranschlag-erstellen",
     fr: "/fr/faire-un-devis",
+    nl: "/nl/offerte-maken",
   },
   proforma: {
     en: "/free-proforma-invoice-generator",
     de: "/de/proforma-rechnung-erstellen",
     fr: "/fr/facture-proforma",
+    nl: "/nl/proforma-factuur-maken",
   },
   credit_note: {
     en: "/free-credit-note-generator",
     de: "/de/gutschrift-erstellen",
     fr: "/fr/facture-d-avoir",
+    nl: "/nl/creditnota-maken",
   },
   purchase_order: { en: "/free-purchase-order-generator", fr: "/fr/bon-de-commande" },
   delivery_note: {
     en: "/free-delivery-note-generator",
     de: "/de/lieferschein-erstellen",
     fr: "/fr/bon-de-livraison",
+    nl: "/nl/pakbon-maken",
   },
   statement: { en: "/free-statement-of-account-generator" },
   work_order: {

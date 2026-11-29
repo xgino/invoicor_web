@@ -1319,6 +1319,10 @@
     "updated": "2026-11-28",
     "hash": "d624c8ef9e757fee"
   },
+  "/nl/creditnota-maken": {
+    "updated": "2026-11-29",
+    "hash": "757e36fcc9256a06"
+  },
   "/nl/factuureisen": {
     "updated": "2026-11-29",
     "hash": "ef3b8fcbc42ad81f"
@@ -1331,9 +1335,25 @@
     "updated": "2026-11-18",
     "hash": "049de06283df06bc"
   },
+  "/nl/kwitantie-maken": {
+    "updated": "2026-11-29",
+    "hash": "34b3ec8e30c7354e"
+  },
+  "/nl/offerte-maken": {
+    "updated": "2026-11-29",
+    "hash": "fe3ed84dcaab45a2"
+  },
   "/nl/over-ons": {
     "updated": "2026-11-28",
     "hash": "9d39bad276903559"
+  },
+  "/nl/pakbon-maken": {
+    "updated": "2026-11-29",
+    "hash": "ca83b8cd73687d1c"
+  },
+  "/nl/proforma-factuur-maken": {
+    "updated": "2026-11-29",
+    "hash": "e7368bae4716b0bf"
   },
   "/nl/templates": {
     "updated": "2026-11-28",
