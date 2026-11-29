@@ -4558,27 +4558,27 @@
 
 ## G2–G5 in French
 
-[ ] Document generators (receipt, estimate, proforma, credit note) · 0/4 live in fr
+[x] Document generators (receipt, estimate, proforma, credit note) · 4/4 live in fr
 
 - **For every generator page:** The local document name and its rules there; the local generator presets.
 
 ### G2-fr · /free-receipt-generator → French
 
-- [ ] **Live in fr**
+- [x] **Live in fr**: /fr/creer-un-recu
 - **English page:** [free receipt generator](https://invoicor.com/free-receipt-generator) (live: use it as the source)
 - **Search words:** the French term for "free receipt generator"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The generator's receipt mode exists (task S6, lib/generator/documents.ts): the page's tool opens /free-invoice-generator?doc=receipt (or embeds the generator in that mode). The page says plainly that the app itself makes invoices, not receipts.
 
 ### G3-fr · /free-estimate-generator → French
 
-- [ ] **Live in fr**
+- [x] **Live in fr**: /fr/faire-un-devis
 - **English page:** [free estimate generator](https://invoicor.com/free-estimate-generator) (live: use it as the source)
 - **Search words:** the French term for "free estimate generator"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The generator's estimate mode exists (task S6, lib/generator/documents.ts): the page's tool opens /free-invoice-generator?doc=estimate (or embeds the generator in that mode). The page says plainly that the app has no estimates or quotes.
 
 ### G4-fr · /free-proforma-invoice-generator → French
 
-- [ ] **Live in fr**
+- [x] **Live in fr**: /fr/facture-proforma
 - **English page:** [proforma invoice generator](https://invoicor.com/free-proforma-invoice-generator) (live: use it as the source)
 - **Search words:** the French term for "proforma invoice generator"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Explain when a proforma is used (prepayment, customs, quotes for imports). The app itself makes invoices only.
@@ -4586,7 +4586,7 @@
 
 ### G5-fr · /free-credit-note-generator → French
 
-- [ ] **Live in fr**
+- [x] **Live in fr**: /fr/facture-d-avoir
 - **English page:** [credit note generator](https://invoicor.com/free-credit-note-generator) (live: use it as the source)
 - **Search words:** the French term for "credit note generator"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The app has no credit notes: say so; in the app you cancel and duplicate.
@@ -4594,13 +4594,13 @@
 
 ## G6–G10 in French
 
-[ ] Document generators II (purchase order, delivery note, statement, debit note, work order) · 0/4 live in fr
+[x] Document generators II (purchase order, delivery note, statement, debit note, work order) · 3/3 live in fr
 
 - **For every generator page:** The local document name and its rules there; the local generator presets.
 
 ### G6-fr · /free-purchase-order-generator → French
 
-- [ ] **Live in fr**
+- [x] **Live in fr**: /fr/bon-de-commande
 - **English page:** [purchase order generator](https://invoicor.com/free-purchase-order-generator) (live: use it as the source)
 - **Search words:** the French term for "purchase order generator"; known local terms: Bestellung (de), bon de commande (fr), inkooporder (nl): check the local word
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The generator's purchase order mode exists (task S8, lib/generator/documents.ts: the supplier box replaces Bill to, a delivery date replaces the due date, no pay-online button); the page opens /free-invoice-generator in it like G2–G5 (GeneratorPage doc prop, lib/i18n/pages/generator/documents-en.ts). Same blueprint as the invoice generator page. The page says plainly that the app itself makes invoices only. A PO a small business sends to a supplier: PO number, supplier and ship-to address, items with quantities and agreed prices, delivery date, terms; no tax invoice wording. Show how the supplier's invoice then quotes the PO number (link /templates/purchase-order-invoice).
@@ -4608,23 +4608,17 @@
 
 ### G7-fr · /free-delivery-note-generator → French
 
-- [ ] **Live in fr**
+- [x] **Live in fr**: /fr/bon-de-livraison
 - **English page:** [delivery note generator](https://invoicor.com/free-delivery-note-generator) (live: use it as the source)
 - **Search words:** the French term for "delivery note generator"; known local terms: Lieferschein (de), bon de livraison (fr), pakbon (nl), albarán (es): big local searches
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The generator's delivery note mode exists (task S8, lib/generator/documents.ts: prices and totals are hidden, Deliver to replaces Bill to, a delivery date replaces the due date); the page opens /free-invoice-generator in it like G2–G5 (GeneratorPage doc prop, lib/i18n/pages/generator/documents-en.ts). Same blueprint as the invoice generator page. The page says plainly that the app itself makes invoices only. A delivery note or packing slip: what was delivered, quantities, the order or PO number, no prices (or an option to show them), a line for the receiver's signature and date (printed, not e-signed: the generator has no e-signatures). How it differs from the invoice that follows.
 - **Don't:** Customs documents (/templates/commercial-invoice: link it).
 
-### G8-fr · /free-statement-of-account-generator → French
-
-- [ ] **Live in fr**
-- **English page:** [statement of account generator](https://invoicor.com/free-statement-of-account-generator) (live: use it as the source)
-- **Search words:** the French term for "statement of account generator"; known local terms: Kontoauszug means a bank statement in German: use Offene-Posten-Liste / Saldenbestätigung (check)
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The generator's statement mode exists (task S8, lib/generator/documents.ts: list each invoice and each payment (as a negative line) and the total reads Balance Due); the page opens /free-invoice-generator in it like G2–G5 (GeneratorPage doc prop, lib/i18n/pages/generator/documents-en.ts). Same blueprint as the invoice generator page. The page says plainly that the app itself makes invoices only. A statement for one client over a period: opening balance, each invoice and payment by date and number, the balance due, an ageing line (current, 30, 60, 90+ days). The user types the invoices in (no link to the app's data: say so). When to send one (month end, before chasing).
-- **Don't:** Re-sending one overdue invoice (/templates/past-due-invoice: link it); DSO math (/tools/dso-calculator).
+- ~~**G8-fr** /free-statement-of-account-generator~~ skipped in fr: parked 2026-11-29 at the demand gate (fr): weak: mostly reminder letters (modele-lettre-gratuit.com, juristique.org) and software help (quickbooks)
 
 ### G10-fr · /free-work-order-generator → French
 
-- [ ] **Live in fr**
+- [x] **Live in fr**: /fr/bon-d-intervention
 - **English page:** [work order generator](https://invoicor.com/free-work-order-generator) (live: use it as the source)
 - **Search words:** the French term for "work order generator"; known local terms: Arbeitsauftrag / Auftragszettel (de), bon d'intervention (fr), werkbon (nl): check
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The generator's work order mode exists (task S8, lib/generator/documents.ts: a completion date replaces the due date, no pay-online button; switch the same draft to Invoice when the job is done); the page opens /free-invoice-generator in it like G2–G5 (GeneratorPage doc prop, lib/i18n/pages/generator/documents-en.ts). Same blueprint as the invoice generator page. The page says plainly that the app itself makes invoices only. A work order for a job: client and site, the work to do, parts and hours used, the technician, a line for the client's signature on paper; then turn it into an invoice in one click (prefill the invoice generator with the lines). For trades: plumbing, HVAC, repairs.

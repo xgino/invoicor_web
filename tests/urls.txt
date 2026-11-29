@@ -208,6 +208,13 @@
 /de/lieferschein-erstellen
 /de/arbeitsauftrag-erstellen
 /fr/creer-une-facture
+/fr/creer-un-recu
+/fr/faire-un-devis
+/fr/facture-proforma
+/fr/facture-d-avoir
+/fr/bon-de-commande
+/fr/bon-de-livraison
+/fr/bon-d-intervention
 /es/crear-factura
 /it/crea-fattura
 /pt/criar-fatura

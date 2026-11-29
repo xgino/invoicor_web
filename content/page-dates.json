@@ -655,13 +655,41 @@
     "updated": "2026-11-18",
     "hash": "935c1d918d9fda54"
   },
+  "/fr/bon-d-intervention": {
+    "updated": "2026-11-29",
+    "hash": "d2cd23e9a129bb75"
+  },
+  "/fr/bon-de-commande": {
+    "updated": "2026-11-29",
+    "hash": "586dfd8e01560e61"
+  },
+  "/fr/bon-de-livraison": {
+    "updated": "2026-11-29",
+    "hash": "5f23f1975858c412"
+  },
   "/fr/contact": {
     "updated": "2026-11-28",
     "hash": "b57f7bf3b8b9d7c6"
   },
+  "/fr/creer-un-recu": {
+    "updated": "2026-11-29",
+    "hash": "a304a551c10e4565"
+  },
   "/fr/creer-une-facture": {
     "updated": "2026-11-28",
     "hash": "a6308c14323abe93"
+  },
+  "/fr/facture-d-avoir": {
+    "updated": "2026-11-29",
+    "hash": "5aca064eb3ed4d16"
+  },
+  "/fr/facture-proforma": {
+    "updated": "2026-11-29",
+    "hash": "54b69afbb2b18e56"
+  },
+  "/fr/faire-un-devis": {
+    "updated": "2026-11-29",
+    "hash": "727ed551fa07511f"
   },
   "/fr/mentions-obligatoires-facture": {
     "updated": "2026-11-29",
