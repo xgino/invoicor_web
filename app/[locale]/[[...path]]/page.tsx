@@ -17,6 +17,8 @@ import { HOME } from "@/lib/i18n/pages/home";
 import { isLocale, type Locale } from "@/lib/i18n/config";
 import { ANDROID } from "@/lib/i18n/pages/android";
 import { GENERATOR } from "@/lib/i18n/pages/generator";
+import { DOC_KEYS, docText } from "@/lib/i18n/pages/generator/documents";
+import type { DocPageKey } from "@/lib/i18n/pages/generator/documents-en";
 import { HELP } from "@/lib/i18n/pages/help";
 import { TOOLS_TEXT } from "@/lib/i18n/pages/tools";
 import { TRUST } from "@/lib/i18n/pages/trust";
@@ -102,6 +104,22 @@ const PAGES: Record<
     render: (l) => <AndroidPage locale={l} />,
     meta: (l) => ({ title: ANDROID[l].metaTitle, description: ANDROID[l].metaDescription }),
   },
+  // The document generator pages (G2–G10) in the languages they're written in.
+  ...(Object.fromEntries(
+    DOC_KEYS.map((k) => [
+      k,
+      {
+        render: (l: Locale) => <GeneratorPage locale={l} doc={k} />,
+        meta: (l: Locale) => docText(l, k)!.meta,
+      },
+    ]),
+  ) as Record<
+    DocPageKey,
+    {
+      render: (l: Locale) => React.ReactNode;
+      meta: (l: Locale) => { title: string; description: string };
+    }
+  >),
 };
 
 export async function generateMetadata(props: Props): Promise<Metadata> {

@@ -311,6 +311,10 @@
     "updated": "2026-11-18",
     "hash": "3ba604c3cf109040"
   },
+  "/de/arbeitsauftrag-erstellen": {
+    "updated": "2026-11-29",
+    "hash": "82b4b2f325ece50e"
+  },
   "/de/branchen": {
     "updated": "2026-11-28",
     "hash": "4050b4375a2ead33"
@@ -355,6 +359,10 @@
     "updated": "2026-11-28",
     "hash": "1e88dadd4e6deb03"
   },
+  "/de/gutschrift-erstellen": {
+    "updated": "2026-11-29",
+    "hash": "986e31ba9f51ab80"
+  },
   "/de/handwerkerrechnung": {
     "updated": "2026-11-29",
     "hash": "312ddc3d79f5dad6"
@@ -370,6 +378,22 @@
   "/de/kontakt": {
     "updated": "2026-11-28",
     "hash": "c79061714e36e2d4"
+  },
+  "/de/kostenvoranschlag-erstellen": {
+    "updated": "2026-11-29",
+    "hash": "a0d113f49a5cbbea"
+  },
+  "/de/lieferschein-erstellen": {
+    "updated": "2026-11-29",
+    "hash": "e862b5fd312c485d"
+  },
+  "/de/proforma-rechnung-erstellen": {
+    "updated": "2026-11-29",
+    "hash": "811bd370dae824eb"
+  },
+  "/de/quittung-erstellen": {
+    "updated": "2026-11-29",
+    "hash": "0bf2f7eacb052b7c"
   },
   "/de/rechnung-erstellen": {
     "updated": "2026-11-28",

@@ -201,6 +201,12 @@
 /tools/square-fee-calculator
 /nl/gratis-factuur-maken
 /de/rechnung-erstellen
+/de/quittung-erstellen
+/de/kostenvoranschlag-erstellen
+/de/proforma-rechnung-erstellen
+/de/gutschrift-erstellen
+/de/lieferschein-erstellen
+/de/arbeitsauftrag-erstellen
 /fr/creer-une-facture
 /es/crear-factura
 /it/crea-fattura

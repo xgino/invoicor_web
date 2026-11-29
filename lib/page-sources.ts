@@ -17,6 +17,8 @@ import { DOC_PAGES } from "@/lib/i18n/pages/generator/documents-en";
 import { HELP } from "@/lib/i18n/pages/help";
 import { HOME } from "@/lib/i18n/pages/home";
 import { TOOLS_TEXT } from "@/lib/i18n/pages/tools";
+import { DOC_KEYS, docText } from "@/lib/i18n/pages/generator/documents";
+import type { DocPageKey } from "@/lib/i18n/pages/generator/documents-en";
 import { getExtraTools } from "@/lib/tools/extra";
 import { TRUST } from "@/lib/i18n/pages/trust";
 import { type PageKey, pageForPath } from "@/lib/i18n/routes";
@@ -37,6 +39,8 @@ const card = (e: {
 }) => [e.slug, e.niche ?? e.industry ?? e.h1, e.subtitle];
 
 function fromRoute(key: PageKey, l: Locale): unknown {
+  // The document generator pages in other languages (G2–G10): their own text.
+  if ((DOC_KEYS as string[]).includes(key)) return docText(l, key as DocPageKey);
   switch (key) {
     case "home":
       return HOME[l];

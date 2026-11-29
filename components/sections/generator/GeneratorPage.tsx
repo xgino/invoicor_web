@@ -7,11 +7,12 @@ import { QrDownload } from "@/components/ui/QrDownload";
 import { getApiCurrencies, getApiLanguages, getApiTemplates } from "@/lib/api";
 import { getTemplates } from "@/lib/content";
 import { getCountries, getLocalPages } from "@/lib/content-countries";
-import { getLocalTemplates } from "@/lib/content-i18n";
+import { getLocalTemplates, hubPath } from "@/lib/content-i18n";
 import { examplesBySlug } from "@/lib/generator/examples";
 import { CHROME } from "@/lib/i18n/chrome";
 import { LOCALE_INFO, type Locale } from "@/lib/i18n/config";
 import { GENERATOR } from "@/lib/i18n/pages/generator";
+import { DOC_KEYS, docText } from "@/lib/i18n/pages/generator/documents";
 import { DOC_PAGES, type DocPageKey } from "@/lib/i18n/pages/generator/documents-en";
 import { ROUTES } from "@/lib/i18n/routes";
 import { howToLd, webAppLd } from "@/lib/jsonld";
@@ -55,19 +56,26 @@ const DOC_LABELS: Record<DocPageKey | "invoice", string> = {
 
 export async function GeneratorPage({ locale, doc }: { locale: Locale; doc?: DocPageKey }) {
   const base = GENERATOR[locale];
-  const t = doc ? { ...base, page: DOC_PAGES[doc] } : base;
+  const t = doc ? { ...base, page: docText(locale, doc) ?? DOC_PAGES[doc] } : base;
   const info = LOCALE_INFO[locale];
-  const path = doc ? DOC_PATHS[doc] : ROUTES.generator[locale]!;
-  // English only for now: the other document generators, linked from each generator page.
-  const docLinks =
-    locale === "en"
-      ? (["invoice", ...Object.keys(DOC_PATHS)] as Array<DocPageKey | "invoice">)
-          .filter((k) => k !== (doc ?? "invoice"))
-          .map((k) => ({
-            href: k === "invoice" ? "/free-invoice-generator" : DOC_PATHS[k],
-            label: DOC_LABELS[k],
-          }))
-      : [];
+  const path = doc ? (ROUTES[doc][locale] ?? DOC_PATHS[doc]) : ROUTES.generator[locale]!;
+  // The other document generators in this language, linked from each generator page.
+  const docLinks = (["invoice", ...DOC_KEYS] as Array<DocPageKey | "invoice">)
+    .filter((k) => k !== (doc ?? "invoice"))
+    .flatMap((k) => {
+      if (k === "invoice")
+        return locale === "en" || doc
+          ? [
+              {
+                href: ROUTES.generator[locale]!,
+                label: locale === "en" ? DOC_LABELS.invoice : base.page.crumb,
+              },
+            ]
+          : [];
+      const href = ROUTES[k][locale];
+      const text = docText(locale, k);
+      return href && text ? [{ href, label: locale === "en" ? DOC_LABELS[k] : text.crumb }] : [];
+    });
   // The invoice rules pages of this language (task S3, LO1–LO12), linked under "what an invoice
   // must show"; the English invoice generator links the country hub instead.
   const ruleLinks = doc
@@ -135,7 +143,12 @@ export async function GeneratorPage({ locale, doc }: { locale: Locale; doc?: Doc
           />
         </Container>
       </section>
-      <GeneratorGuide t={t.page} docLinks={docLinks} ruleLinks={ruleLinks} />
+      <GeneratorGuide
+        t={t.page}
+        docLinks={docLinks}
+        ruleLinks={ruleLinks}
+        templatesHref={hubPath("templates", locale) ?? "/templates"}
+      />
     </>
   );
 }

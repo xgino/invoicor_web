@@ -18,9 +18,26 @@ export type PageKey =
   | "rate"
   | "help"
   | "about"
-  | "contact";
+  | "contact"
+  // The document generator pages (G2–G10), English at /free-…-generator, local where written.
+  | "receipt"
+  | "estimate"
+  | "proforma"
+  | "credit_note"
+  | "purchase_order"
+  | "delivery_note"
+  | "statement"
+  | "work_order";
 
 export const ROUTES: Record<PageKey, Partial<Record<Locale, string>>> = {
+  receipt: { en: "/free-receipt-generator", de: "/de/quittung-erstellen" },
+  estimate: { en: "/free-estimate-generator", de: "/de/kostenvoranschlag-erstellen" },
+  proforma: { en: "/free-proforma-invoice-generator", de: "/de/proforma-rechnung-erstellen" },
+  credit_note: { en: "/free-credit-note-generator", de: "/de/gutschrift-erstellen" },
+  purchase_order: { en: "/free-purchase-order-generator" },
+  delivery_note: { en: "/free-delivery-note-generator", de: "/de/lieferschein-erstellen" },
+  statement: { en: "/free-statement-of-account-generator" },
+  work_order: { en: "/free-work-order-generator", de: "/de/arbeitsauftrag-erstellen" },
   home: {
     en: "/",
     nl: "/nl",

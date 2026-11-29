@@ -7,7 +7,7 @@
 > Is a key taken? `npm run pages -- --check "plumbing deposit invoice"` (`--lang de` for German).
 > The site test fails when this file or the CSV is behind the site.
 
-**490 live pages** · last change 2026-11-29 · 718 more planned in [PLAN.md](PLAN.md)
+**496 live pages** · last change 2026-11-29 · 718 more planned in [PLAN.md](PLAN.md)
 
 ## Counts
 
@@ -20,7 +20,7 @@
 | /templates | 82 | template 65, template (invoice type) 16, hub 1 |
 | /tools | 17 | tool 17 |
 | /da | 33 | template (trade) 10, template (invoice type) 10, tool 4, trust 2, country 1, local topic 1, generator 1, home 1, hub 1, support 1, android 1 |
-| /de | 47 | template (invoice type) 12, template 10, industry 10, tool 4, local topic 2, hub 2, trust 2, country 1, generator 1, home 1, support 1, android 1 |
+| /de | 53 | template (invoice type) 12, template 10, industry 10, generator 7, tool 4, local topic 2, hub 2, trust 2, country 1, home 1, support 1, android 1 |
 | /es | 31 | template (trade) 10, template (invoice type) 8, tool 4, trust 2, country 1, local topic 1, generator 1, home 1, hub 1, support 1, android 1 |
 | /fr | 34 | template (invoice type) 12, template (trade) 10, tool 4, trust 2, country 1, generator 1, home 1, hub 1, support 1, android 1 |
 | /it | 10 | tool 4, trust 2, generator 1, home 1, support 1, android 1 |
@@ -45,7 +45,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | compare | en-only | 36 | 0 |  |
 | tool | yes, en-only | 17 | 4 | 110 |
 | country | en-only, yes | 23 | 0–1 | 3 |
-| generator | yes | 9 | 1 | 80 |
+| generator | yes | 9 | 1–7 | 74 |
 | guide | yes, en-only | 10 | 0 | 90 |
 | home | yes | 1 | 1 |  |
 | hub | yes, en-only | 5 | 0–2 | 22 |
@@ -55,7 +55,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | android | yes | 1 | 1 |  |
 | trust | yes | 2 | 2 |  |
 
-**1500 language versions still to write** for live pages.
+**1494 language versions still to write** for live pages.
 
 ### invoicor.com: page type × language
 
@@ -69,7 +69,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | tool | 17 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
 | country | 23 | 1 | 1 | 1 | 1 | · | · | · | 1 | 1 | 1 |
 | local topic | · | · | 2 | · | 1 | · | · | · | · | 1 | · |
-| generator | 9 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| generator | 9 | 1 | 7 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 | guide | 10 | · | · | · | · | · | · | · | · | · | · |
 | home | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 | hub | 5 | 1 | 2 | 1 | 1 | · | · | · | 1 | 1 | 1 |
@@ -83,7 +83,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 
 | Date | Pages | What |
 |---|---|---|
-| 2026-11-29 | 40 | country 16, tool 13, translations 11 (7 languages: country 7, local topic 4) |
+| 2026-11-29 | 46 | country 16, tool 13, translations 17 (7 languages: country 7, generator 6, local topic 4) |
 | 2026-11-28 | 195 | compare 16, template 15, guide 10, generator 8, country 7, industry 4, hub 2, translations 133 (10 languages: template (invoice type) 53, template (trade) 50, trust 20, industry 10) |
 | 2026-11-27 | 48 | template (invoice type) 16, trust 2, translations 30 (7 languages: template (invoice type) 12, template 10, hub 8) |
 | 2026-11-26 | 53 | template 30, industry 23 |
@@ -407,12 +407,13 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /da/vaerktoejer/momsberegner | momsberegner: beregn moms online (gratis) | tool | yes | 2026-11-18 |
 | /da/vaerktoejer/timeberegner | timeberegner: beregn timer til fakturaen | tool | yes | 2026-11-18 |
 
-### /de (47)
+### /de (53)
 
 | URL | Key | Type | Languages | Made |
 |---|---|---|---|---|
 | /de | rechnungs-app für iphone | home | yes | 2026-11-18 |
 | /de/android | invoicor für android: bald verfügbar | android | yes | 2026-11-18 |
+| /de/arbeitsauftrag-erstellen | arbeitsauftrag erstellen | generator | yes | 2026-11-29 |
 | /de/branchen | rechnungsprogramm branchen | hub | yes | 2026-11-27 |
 | /de/branchen/rechnungsprogramm-berater-coaches | rechnungsprogramm für coaches | industry | yes | 2026-11-28 |
 | /de/branchen/rechnungsprogramm-dj | dj rechnungsprogramm | industry | yes | 2026-11-28 |
@@ -424,10 +425,15 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /de/branchen/rechnungsprogramm-personal-trainer | rechnungsprogramm personal trainer | industry | yes | 2026-11-28 |
 | /de/branchen/rechnungsprogramm-reinigungsfirma | rechnungsprogramm reinigungsfirma | industry | yes | 2026-11-28 |
 | /de/branchen/rechnungsprogramm-shk | rechnungsprogramm shk | industry | yes | 2026-11-28 |
+| /de/gutschrift-erstellen | gutschrift erstellen | generator | yes | 2026-11-29 |
 | /de/handwerkerrechnung | handwerkerrechnung steuer absetzen | local topic | local | 2026-11-29 |
 | /de/hilfe | hilfe und häufige fragen | support | yes | 2026-11-18 |
 | /de/kleinbetragsrechnung | kleinbetragsrechnung | local topic | local | 2026-11-29 |
 | /de/kontakt | invoicor kontakt | trust | yes | 2026-11-28 |
+| /de/kostenvoranschlag-erstellen | kostenvoranschlag erstellen | generator | yes | 2026-11-29 |
+| /de/lieferschein-erstellen | lieferschein erstellen | generator | yes | 2026-11-29 |
+| /de/proforma-rechnung-erstellen | proforma rechnung erstellen | generator | yes | 2026-11-29 |
+| /de/quittung-erstellen | quittung erstellen | generator | yes | 2026-11-29 |
 | /de/rechnung-erstellen | rechnung erstellen | generator | yes | 2026-11-18 |
 | /de/rechnung-pflichtangaben | pflichtangaben rechnung | country | local | 2026-11-29 |
 | /de/tools | kostenlose tools: rechnung, mwst-rechner & mehr | tool | yes | 2026-11-18 |

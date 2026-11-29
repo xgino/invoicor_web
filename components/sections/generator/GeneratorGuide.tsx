@@ -14,12 +14,15 @@ export function GeneratorGuide({
   t,
   docLinks = [],
   ruleLinks = [],
+  templatesHref = "/templates",
 }: {
   t: GeneratorDict["page"];
   /** The other document generators (receipt, estimate …; English pages only, task G2–G5). */
   docLinks?: Array<{ href: string; label: string }>;
   /** The invoice rules pages of the page's language (task S3), under "what it must show". */
   ruleLinks?: Array<{ href: string; label: string }>;
+  /** The templates hub in the page's language (/de/vorlagen), English if it has none. */
+  templatesHref?: string;
 }) {
   const n = { n: FREE_INVOICES };
   const faqs = t.faqs.map((f) => ({ question: f.question, answer: fill(f.answer, n) }));
@@ -163,8 +166,8 @@ export function GeneratorGuide({
           <Text className="text-muted mt-4">
             {t.moreBefore}{" "}
             <Link
-              href="/templates"
-              hrefLang={t.moreEnglishNote ? "en" : undefined}
+              href={templatesHref}
+              hrefLang={templatesHref === "/templates" && t.moreEnglishNote ? "en" : undefined}
               className="text-brand-700 font-medium underline underline-offset-2"
             >
               {t.moreLink}
@@ -176,7 +179,7 @@ export function GeneratorGuide({
               <li key={u.href}>
                 <Link
                   href={u.href}
-                  hrefLang={t.moreEnglishNote ? "en" : undefined}
+                  hrefLang={!u.href.match(/^\/[a-z]{2}\//) && t.moreEnglishNote ? "en" : undefined}
                   className="text-small text-brand-700 hover:bg-brand-50 focus-visible:focus-ring ring-brand-200 rounded-full px-3 py-1 font-bold ring-1"
                 >
                   {u.label}

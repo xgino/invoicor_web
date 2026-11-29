@@ -7,7 +7,7 @@
 > `npm run pages:gaps -- de` (a language), `-- de D` (and a letter). Data: [pages/](pages/);
 > then `npm run pages`.
 
-**835 language versions missing** for 142 of 170 live pages · 835 can be written now, 0 wait for a task (the **Needs** column).
+**827 language versions missing** for 142 of 170 live pages · 827 can be written now, 0 wait for a task (the **Needs** column).
 
 Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet), **–** parked on purpose (no local demand; the reason is in its row).
 
@@ -20,7 +20,7 @@ Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet
 | [I · Industry pages ("invoice app for …")](#i-industry-pages-invoice-app-for-) | 46 | 0 | 289 | none | 13 | 46 | 46 | 46 | 46 | 46 | 46 |  |  |  |
 | [TL · Free tools](#tl-free-tools) | 15 | 4 | 110 | none | 11 | 11 | 11 | 11 | 11 | 11 | 11 | 11 | 11 | 11 |
 | [CT · Country pages (English)](#ct-country-pages-english) | 1 | 0 | 10 | none | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
-| [G · Generators](#g-generators) | 9 | 1 | 80 | none | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 |
+| [G · Generators](#g-generators) | 9 | 1 | 72 | none |  | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 |
 | [GU · Guides](#gu-guides) | 9 | 0 | 90 | none | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 |
 | [P · Core pages, hubs, trust and legal](#p-core-pages-hubs-trust-and-legal) | 11 | 5 | 52 | none | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 6 | 6 | 6 |
 
@@ -195,14 +195,14 @@ Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet
 | ID | Page | Needs | de | es | fr | nl | sv | da | nb | it | pt | pl |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | G1 | /free-invoice-generator | complete | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| G2 | /free-receipt-generator |  | · | · | · | · | · | · | · | · | · | · |
-| G3 | /free-estimate-generator |  | · | · | · | · | · | · | · | · | · | · |
-| G4 | /free-proforma-invoice-generator |  | · | · | · | · | · | · | · | · | · | · |
-| G5 | /free-credit-note-generator |  | · | · | · | · | · | · | · | · | · | · |
-| G6 | /free-purchase-order-generator |  | · | · | · | · | · | · | · | · | · | · |
-| G7 | /free-delivery-note-generator |  | · | · | · | · | · | · | · | · | · | · |
-| G8 | /free-statement-of-account-generator |  | · | · | · | · | · | · | · | · | · | · |
-| G10 | /free-work-order-generator |  | · | · | · | · | · | · | · | · | · | · |
+| G2 | /free-receipt-generator |  | ✓ | · | · | · | · | · | · | · | · | · |
+| G3 | /free-estimate-generator |  | ✓ | · | · | · | · | · | · | · | · | · |
+| G4 | /free-proforma-invoice-generator |  | ✓ | · | · | · | · | · | · | · | · | · |
+| G5 | /free-credit-note-generator |  | ✓ | · | · | · | · | · | · | · | · | · |
+| G6 | /free-purchase-order-generator |  | – | · | · | · | · | · | · | · | · | · |
+| G7 | /free-delivery-note-generator |  | ✓ | · | · | · | · | · | · | · | · | · |
+| G8 | /free-statement-of-account-generator |  | – | · | · | · | · | · | · | · | · | · |
+| G10 | /free-work-order-generator |  | ✓ | · | · | · | · | · | · | · | · | · |
 
 ## GU Guides
 

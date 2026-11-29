@@ -1,0 +1,20 @@
+import type { Locale } from "../../config";
+import { DOC_PAGES_DE } from "./documents-de";
+import { DOC_PAGES, type DocPageKey } from "./documents-en";
+import type { GeneratorDict } from "./en";
+
+/**
+ * The document generator pages' text per language (G2–G10): English for every document, other
+ * languages for the documents written there. A local page exists exactly when its text is here
+ * and its URL is in ROUTES (tests/unit/generator-docs.test.ts).
+ */
+export const DOC_TEXT: Partial<Record<Locale, Partial<Record<DocPageKey, GeneratorDict["page"]>>>> =
+  {
+    en: DOC_PAGES,
+    de: DOC_PAGES_DE,
+  };
+
+export const DOC_KEYS = Object.keys(DOC_PAGES) as DocPageKey[];
+
+/** A document page's text in a language, if it's written there. */
+export const docText = (l: Locale, k: DocPageKey) => DOC_TEXT[l]?.[k];
