@@ -83,3 +83,4 @@ P20-fr,/fr/guides,fr,live,2026-11-29,hub,yes,guide facturation,,,,,"the French g
 P20-nl,/nl/gidsen,nl,live,2026-11-29,hub,yes,factureren uitgelegd,,,,,"the Dutch guides hub (2026-11-29), lists the 9 Dutch guides; labels in lib/i18n/pages/content/guides.ts",,,/guides,,
 P20-sv,/sv/guider,sv,live,2026-11-29,hub,yes,guide fakturering,,,,,"the Swedish guides hub (2026-11-29), lists the 9 Swedish guides; labels in lib/i18n/pages/content/guides.ts",,,/guides,,
 P20-da,/da/guides,da,live,2026-11-29,hub,yes,guide til fakturering,,,,,"the Danish guides hub (2026-11-29), lists the 9 Danish guides; labels in lib/i18n/pages/content/guides.ts",,,/guides,,
+P20-nb,/nb/guider,nb,live,2026-11-29,hub,yes,guide fakturering,,,,,"the Norwegian guides hub (2026-11-29), lists the 8 Norwegian guides (the frilanser guide is held for EHF, R28); labels in lib/i18n/pages/content/guides.ts",,,/guides,,

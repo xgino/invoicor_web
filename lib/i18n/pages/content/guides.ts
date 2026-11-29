@@ -269,6 +269,43 @@ const guideTextDa: GuideText = {
   },
 };
 
+/** Norwegian (bokmål), for Norway, in "du". */
+const guideTextNb: GuideText = {
+  hubName: "Guider",
+  footer: "Guider om fakturering",
+  eyebrow: "Guide",
+  hub: {
+    meta: {
+      title: "Guider om fakturering: lag, send og få betalt | Invoicor",
+      description:
+        "Klare svar om fakturaer: hva som skal stå på dem, hvordan du sender dem, betalingsfrist, faktura, kvittering og tilbud, og hva EHF fra 2027 betyr.",
+    },
+    title: "Fakturering, forklart enkelt.",
+    subtitle:
+      "Korte, ærlige svar på spørsmålene små bedrifter og enkeltpersonforetak har om fakturaer: hva som skal stå på dem, hvordan du sender dem og hvordan du får betalt.",
+    explainerTitle: "Fra tilbud til betaling",
+    explainer: [
+      "En faktura er ett ledd i en kort kjede: dere avtaler jobb og pris, du gjør jobben, sender fakturaen med tydelig forfallsdato og purrer hvis betalingen uteblir. Hver guide handler om ett ledd, med et regnet eksempel og feilene som forsinker betalingen.",
+      "Når en regel kommer fra bokføringsforskriften, avtaleloven eller håndverkertjenesteloven, sier guiden det og lenker til siden med detaljene. Fra 1. januar 2027 må fakturaer til bedrifter i ELMA være EHF, og guidene sier tydelig når en PDF fortsatt holder.",
+    ],
+    cta: "Les guiden",
+  },
+  shortAnswer: "Det korte svaret",
+  mistakes: "Feil du bør unngå",
+  faqToc: "Spørsmål",
+  faqTitle: "Vanlige spørsmål",
+  makeOneNow: "Lag en nå",
+  templates: "Maler til dette",
+  tools: "Gratis verktøy",
+  more: "Flere guider",
+  makeFree: "Lag faktura gratis",
+  closing: {
+    title: "Din neste faktura",
+    gradient: "på sekunder.",
+    text: "Lagrede kunder og varer, automatiske summer og en pen PDF du sender fra iPhonen, til privatkunder og alle som ikke krever EHF.",
+  },
+};
+
 /** Filled per language as its guides are written. */
 export const GUIDE_TEXT: Partial<Record<Locale, GuideText>> = {
   en: guideTextEn,
@@ -278,4 +315,5 @@ export const GUIDE_TEXT: Partial<Record<Locale, GuideText>> = {
   nl: guideTextNl,
   sv: guideTextSv,
   da: guideTextDa,
+  nb: guideTextNb,
 };

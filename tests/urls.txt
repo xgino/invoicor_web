@@ -228,6 +228,15 @@
 /da/guides/fakturere-som-freelancer
 /da/guides/lav-faktura-paa-iphone
 /da/guides/hold-styr-paa-fakturaer
+/nb/guider
+/nb/guider/hvordan-lage-en-faktura
+/nb/guider/hva-er-en-faktura
+/nb/guider/faktura-eller-kvittering
+/nb/guider/tilbud-eller-faktura
+/nb/guider/betalingsfrist-faktura
+/nb/guider/sende-faktura
+/nb/guider/lage-faktura-pa-iphone
+/nb/guider/hold-oversikt-over-fakturaer
 /nl/android
 /de/android
 /fr/android
