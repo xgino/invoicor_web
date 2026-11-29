@@ -1880,16 +1880,56 @@
     "hash": "ae0d7ee13efb2f62"
   },
   "/sv/verktyg": {
-    "updated": "2026-11-18",
-    "hash": "889d21c4a42c4ffd"
+    "updated": "2026-11-29",
+    "hash": "14ce9f316827bf61"
+  },
+  "/sv/verktyg/fakturanummer-generator": {
+    "updated": "2026-11-29",
+    "hash": "5e7af6455aadcb0d"
   },
   "/sv/verktyg/momsraknare": {
     "updated": "2026-11-18",
     "hash": "bca5c0b61e0c2664"
   },
+  "/sv/verktyg/paypal-avgifter": {
+    "updated": "2026-11-29",
+    "hash": "385ced45957f8da3"
+  },
+  "/sv/verktyg/rakna-ut-forfallodatum": {
+    "updated": "2026-11-29",
+    "hash": "14b456922030d3fc"
+  },
+  "/sv/verktyg/rakna-ut-forskott": {
+    "updated": "2026-11-29",
+    "hash": "ee82fa685eaf5231"
+  },
+  "/sv/verktyg/rakna-ut-kassarabatt": {
+    "updated": "2026-11-29",
+    "hash": "37102b8e20f4334d"
+  },
+  "/sv/verktyg/rakna-ut-marginal": {
+    "updated": "2026-11-29",
+    "hash": "423c26c7ccda0bd0"
+  },
+  "/sv/verktyg/rakna-ut-paslag": {
+    "updated": "2026-11-29",
+    "hash": "7c36101301eda3e9"
+  },
+  "/sv/verktyg/rakna-ut-pro-rata": {
+    "updated": "2026-11-29",
+    "hash": "776785235150f1a2"
+  },
+  "/sv/verktyg/rakna-ut-rabatt": {
+    "updated": "2026-11-29",
+    "hash": "e9a9b18c4820a65a"
+  },
   "/sv/verktyg/rakna-ut-timpris": {
     "updated": "2026-11-18",
     "hash": "c3a27939c101f433"
+  },
+  "/sv/verktyg/stripe-avgifter": {
+    "updated": "2026-11-29",
+    "hash": "42da569d91e77183"
   },
   "/sv/verktyg/timraknare": {
     "updated": "2026-11-18",
@@ -2265,7 +2305,7 @@
   },
   "/tools/paypal-fee-calculator": {
     "updated": "2026-11-29",
-    "hash": "b3d0a9a2f632755d"
+    "hash": "4ddb43264def165f"
   },
   "/tools/profit-margin-calculator": {
     "updated": "2026-11-29",
@@ -2289,7 +2329,7 @@
   },
   "/tools/stripe-fee-calculator": {
     "updated": "2026-11-29",
-    "hash": "6ee47b2325e6ed7d"
+    "hash": "d347f75e7adf8c85"
   },
   "/tools/vat-calculator": {
     "updated": "2026-11-18",

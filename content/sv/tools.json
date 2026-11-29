@@ -1,1 +1,621 @@
-[]
+[
+  {
+    "key": "due_date",
+    "slug": "rakna-ut-forfallodatum",
+    "name": "Räkna ut förfallodatum",
+    "short": "Fyll i fakturadatum och betalningsvillkor: du ser förfallodatumet och vilken veckodag det är.",
+    "group": "Invoice basics",
+    "icon": "CalendarDays",
+    "title": "Räkna ut förfallodatum för en faktura | Invoicor",
+    "meta_description": "Räkna ut förfallodatum för en faktura: 10, 30 eller 60 dagar netto, månadens slut eller valfritt antal dagar. Med räntelagens regler mellan företag.",
+    "h1": "Räkna ut förfallodatum för en faktura",
+    "subtitle": "Välj fakturadatum och betalningsvillkor: du ser direkt vilken dag fakturan förfaller och om det är en helgdag.",
+    "sections": [
+      {
+        "title": "Så räknar verktyget",
+        "paragraphs": [
+          "Förfallodatumet är fakturadatumet plus antalet dagar i betalningsvillkoret. En faktura daterad den 10 mars med 30 dagar netto förfaller den 9 april, med 10 dagar netto den 20 mars. ”Sista dagen i månaden” är fakturamånadens sista dag, och ”månadens slut + 30 dagar” lägger till 30 dagar efter den.",
+          "Verktyget räknar kalenderdagar, som i vanliga betalningsvillkor. Hamnar resultatet på en lördag eller söndag ser du det direkt, så att du kan sätta ett tydligt datum på fakturan innan du skickar den."
+        ]
+      },
+      {
+        "title": "Vad räntelagen säger",
+        "paragraphs": [
+          "Mellan företag förfaller en fordran senast 30 dagar efter att du har krävt betalning, alltså normalt efter att fakturan skickats. En längre betalningstid gäller bara om du som säljare uttryckligen har godkänt den. Säljer du till en myndighet är 30 dagar gränsen.",
+          "Har du inte angett något förfallodatum kan du ta ut dröjsmålsränta från 30 dagar efter att du skickade fakturan. Räntan är referensräntan plus åtta procentenheter. Mellan företag har du också rätt till en förseningsersättning på 450 kronor när betalningen kommer för sent."
+        ]
+      },
+      {
+        "title": "Skriv datumet, inte bara villkoret",
+        "paragraphs": [
+          "Skriv själva datumet på fakturan, till exempel ”Förfallodatum 9 april 2026”, och inte bara ”30 dagar netto”. Ett datum gör det tydligt från när tiden räknas och gör en påminnelse enklare om den behövs. Till privatpersoner finns ingen lagstadgad betalningstid, så det datum du anger på fakturan är det som gäller."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hur lång betalningstid får jag ge ett annat företag?",
+        "answer": "Utan särskild överenskommelse förfaller fakturan senast 30 dagar efter att du krävt betalning. Längre betalningstid gäller bara om du som säljare uttryckligen har godkänt den."
+      },
+      {
+        "question": "Vad betyder 30 dagar netto?",
+        "answer": "Att hela beloppet ska vara betalt senast 30 dagar efter fakturadatumet, utan avdrag för rabatt."
+      },
+      {
+        "question": "Räknas helgdagar med?",
+        "answer": "Ja, betalningsvillkor räknas i kalenderdagar. Hamnar förfallodagen på en helg, skriv tydligt på fakturan vad som gäller."
+      },
+      {
+        "question": "Vad kan jag ta ut om kunden betalar för sent?",
+        "answer": "Dröjsmålsränta, referensräntan plus åtta procentenheter, och mellan företag en förseningsersättning på 450 kronor."
+      },
+      {
+        "question": "Gäller samma regler för privatpersoner?",
+        "answer": "Nej, 30-dagarsregeln gäller mellan företag och mot myndigheter. Till privatpersoner bestämmer du betalningstiden själv, och skriver den på fakturan."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Räntelag (1975:635), 2 a, 4 och 6 §§",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/rantelag-1975635_sfs-1975-635/",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Lag (1981:739) om ersättning för inkassokostnader m.m., 4 a §",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1981739-om-ersattning-for-inkassokostnader_sfs-1981-739/",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "invoice_number",
+    "slug": "fakturanummer-generator",
+    "name": "Fakturanummer-generator",
+    "short": "Välj upplägg (prefix, år, siffror): du får dina nästa fakturanummer.",
+    "group": "Invoice basics",
+    "icon": "Hash",
+    "title": "Fakturanummer-generator: löpnummer och serier | Invoicor",
+    "meta_description": "Bygg upp dina fakturanummer: prefix, årtal, kundkod och antal siffror. Med momslagens krav på löpnummer i en eller flera serier. Gratis.",
+    "h1": "Fakturanummer-generator",
+    "subtitle": "Välj prefix, årtal och antal siffror: verktyget visar dina fem nästa fakturanummer, klara att kopiera.",
+    "sections": [
+      {
+        "title": "Vad momslagen kräver",
+        "paragraphs": [
+          "En fullständig faktura ska ha ett löpnummer, baserat på en eller flera serier, som unikt identifierar fakturan. Varje nummer får alltså bara användas en gång. Skatteverket bestämmer inte hur numret ska se ut, så du kan själv välja prefix, årtal och antal siffror.",
+          "En systematisk serie gör det lätt att se att inga fakturor saknas. Har du gjort fel på en faktura raderar du den inte: du ställer ut en kreditnota som hänvisar till den ursprungliga fakturans nummer, och vid behov en ny faktura."
+        ]
+      },
+      {
+        "title": "Vanliga upplägg",
+        "paragraphs": [
+          "Många kombinerar årtalet med en räknare: 2026-0001, 2026-0002 och i januari 2027-0001. Eftersom årtalet ingår kan räknaren börja om varje år utan att något nummer upprepas. Utan årtal fortsätter räknaren bara uppåt.",
+          "Flera serier är tillåtna, till exempel en per kassa eller verksamhetsgren, eller en egen serie för kreditnotor. Ge varje serie ett eget prefix så att de inte blandas ihop. Välj tillräckligt många siffror: med 001 tar det slut efter tusen fakturor."
+        ]
+      },
+      {
+        "title": "Förenklad faktura",
+        "paragraphs": [
+          "En förenklad faktura, som du i vissa fall får använda för mindre belopp, behöver inget löpnummer. Använder du ändå nummer på alla fakturor blir din administration enklare att följa och kontrollera, både för dig och för din redovisningskonsult."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Måste en faktura ha fakturanummer?",
+        "answer": "Ja, en fullständig faktura ska ha ett löpnummer som unikt identifierar den. En förenklad faktura behöver det inte."
+      },
+      {
+        "question": "Får jag börja om på 1 varje år?",
+        "answer": "Ja, om årtalet ingår i numret, till exempel 2026-0001 och 2027-0001. Då används inget nummer två gånger."
+      },
+      {
+        "question": "Får jag ha flera nummerserier?",
+        "answer": "Ja, löpnumret får baseras på en eller flera serier, så länge varje nummer unikt identifierar fakturan."
+      },
+      {
+        "question": "Hur rättar jag en felaktig faktura?",
+        "answer": "Radera den inte. Ställ ut en kreditnota som hänvisar till den ursprungliga fakturans nummer, och skicka vid behov en ny faktura."
+      },
+      {
+        "question": "Ingår offerter i nummerserien?",
+        "answer": "Nej. En offert är ingen faktura och kan ha en egen numrering."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Skatteverket: momslagens regler om fakturering",
+        "url": "https://www.skatteverket.se/foretag/moms/saljavarorochtjanster/momslagensregleromfakturering.4.58d555751259e4d66168000403.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Skatteverket: krav på uppgift om löpnummer i en faktura (ställningstagande 2023)",
+        "url": "https://www.faronline.se/dokument/skatteverket/stallningstaganden2/2023/skvst20230626c/",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "prorated",
+    "slug": "rakna-ut-pro-rata",
+    "name": "Räkna ut pro rata",
+    "short": "Månads- eller årspris och period: du ser det exakta beloppet för de dagar som används.",
+    "group": "Invoice basics",
+    "icon": "CalendarRange",
+    "title": "Räkna ut pro rata för en faktura | Invoicor",
+    "meta_description": "Räkna ut ett belopp pro rata: månads- eller årspris, första och sista dagen, faktiska dagar eller 30-dagarsmånader. Med fakturaraden klar. Gratis.",
+    "h1": "Räkna ut pro rata",
+    "subtitle": "Fyll i månads- eller årspriset och den faktiska perioden: verktyget räknar ut beloppet att fakturera, månad för månad.",
+    "sections": [
+      {
+        "title": "Så fungerar det",
+        "paragraphs": [
+          "Att räkna pro rata betyder att du anpassar ett pris till de dagar som faktiskt används. Du delar periodens pris med antalet dagar och multiplicerar med de dagar du fakturerar. Ett abonnemang på 600 kronor i månaden som börjar den 17:e i en månad med 30 dagar gäller i 14 dagar: 600 × 14 ÷ 30 = 280 kronor.",
+          "Både första och sista dagen räknas med. Från den 17:e till och med den 30:e är det 14 dagar, inte 13."
+        ]
+      },
+      {
+        "title": "Tre metoder",
+        "paragraphs": [
+          "Faktiska dagar: varje månad delas med sitt eget antal dagar, 28, 30 eller 31. Det är den mest exakta metoden och lättast för kunden att räkna efter. Månader med 30 dagar: varje månad räknas som 30 dagar, så dagspriset blir detsamma hela året. Dagspris: årspriset delat med 365, gånger antalet dagar.",
+          "Skillnaden mellan metoderna är några ören till några kronor. Ingen lag bestämmer vilken du ska använda: välj en, skriv den i avtalet eller villkoren och håll fast vid den."
+        ]
+      },
+      {
+        "title": "På fakturan",
+        "paragraphs": [
+          "Ange den exakta perioden, till exempel ”Abonnemang 17–30 juni (pro rata)”, så att kunden förstår beloppet utan att behöva fråga. Datum för leveransen eller perioden hör också till uppgifterna på en faktura. Beloppet pro rata är exklusive moms; momsen läggs på med den vanliga momssatsen."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hur räknar man ut pro rata?",
+        "answer": "Periodens pris × fakturerade dagar ÷ dagar i perioden. För 600 kronor i månaden och 14 dagar av 30: 600 × 14 ÷ 30 = 280 kronor."
+      },
+      {
+        "question": "Räknas första och sista dagen med?",
+        "answer": "Oftast båda. Från den 17:e till och med den 30:e är det 14 dagar."
+      },
+      {
+        "question": "Vilken metod är bäst?",
+        "answer": "Faktiska dagar är mest exakt. Månader med 30 dagar är praktiskt om du fakturerar många delperioder. Använd alltid samma metod och skriv vilken."
+      },
+      {
+        "question": "Ändras momsen när jag fakturerar pro rata?",
+        "answer": "Nej. Beloppet exklusive moms blir lägre, och momsen räknas på det med samma momssats som för en hel månad."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Skatteverket: momslagens regler om fakturering",
+        "url": "https://www.skatteverket.se/foretag/moms/saljavarorochtjanster/momslagensregleromfakturering.4.58d555751259e4d66168000403.html",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "discount",
+    "slug": "rakna-ut-rabatt",
+    "name": "Räkna ut rabatt",
+    "short": "Pris exklusive moms, rabatt i procent eller kronor och moms: du ser summan, momsen och totalen.",
+    "group": "Pricing and discounts",
+    "icon": "BadgePercent",
+    "title": "Räkna ut rabatt på en faktura, med moms | Invoicor",
+    "meta_description": "Räkna ut rabatt i procent eller kronor och momsen på priset efter rabatt: summa, moms och totalt, klart för fakturan. Gratis kalkylator.",
+    "h1": "Räkna ut rabatt",
+    "subtitle": "Fyll i priset exklusive moms, rabatten och momssatsen: du ser summan, momsen och totalen, klart att lägga på en faktura.",
+    "sections": [
+      {
+        "title": "Så räknar du",
+        "paragraphs": [
+          "Du drar rabatten från priset exklusive moms och räknar sedan momsen på priset efter rabatt. För 10 000 kronor med 10 % rabatt och 25 % moms: summa 9 000 kronor, moms 2 250 kronor, totalt 11 250 kronor. Momsen räknas på det kunden faktiskt betalar, så en rabatt som ges vid försäljningen sänker också momsen.",
+          "Rabatter efter varandra läggs inte ihop. 10 % och sedan 5 % blir 14,5 % totalt, inte 15 %: 10 000 × 0,90 × 0,95 = 8 550 kronor. Räkna dem en i taget."
+        ]
+      },
+      {
+        "title": "Rabatt i efterhand",
+        "paragraphs": [
+          "Ger du en rabatt efter att fakturan har skickats, till exempel en bonus på årets köp, sänks beskattningsunderlaget för momsen. Det dokumenterar du med en kreditnota som hänvisar till den ursprungliga fakturan, med rabatten och den moms som hör till den.",
+          "Visa ordinarie pris, rabatt och summa på egna rader på fakturan. Kunden ser vad hen sparar, och din redovisningskonsult ser att momsen är räknad på rätt belopp."
+        ]
+      },
+      {
+        "title": "Rabatt och marginal",
+        "paragraphs": [
+          "En rabatt tas från din marginal, inte från din omsättning. Med 30 % marginal på försäljningspriset kostar 10 % rabatt en tredjedel av vinsten. Räkna ut vad som verkligen blir kvar med marginalkalkylatorn innan du ger en stor rabatt."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Räknas momsen före eller efter rabatten?",
+        "answer": "Efter. Momsen räknas på priset efter rabatt, det vill säga det kunden faktiskt betalar."
+      },
+      {
+        "question": "Hur räknar jag ut ett pris efter rabatt?",
+        "answer": "Pris × (1 − rabatt ÷ 100). För 2 500 kronor med 20 % rabatt: 2 500 × 0,80 = 2 000 kronor."
+      },
+      {
+        "question": "Hur räknar jag ut rabatten i procent?",
+        "answer": "(Ordinarie pris − nytt pris) ÷ ordinarie pris × 100. Från 1 200 till 840 kronor är 30 % rabatt."
+      },
+      {
+        "question": "Hur gör jag med en rabatt i efterhand?",
+        "answer": "Ställ ut en kreditnota som hänvisar till den ursprungliga fakturan, med rabatten och momsen som hör till den."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Skatteverket: momslagens regler om fakturering",
+        "url": "https://www.skatteverket.se/foretag/moms/saljavarorochtjanster/momslagensregleromfakturering.4.58d555751259e4d66168000403.html",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "markup",
+    "slug": "rakna-ut-paslag",
+    "name": "Räkna ut påslag",
+    "short": "Inköpspris och påslag, eller inköps- och försäljningspris: du ser priset, vinsten och marginalen.",
+    "group": "Pricing and discounts",
+    "icon": "Tag",
+    "title": "Räkna ut påslag på inköpspriset | Invoicor",
+    "meta_description": "Räkna ut påslag i procent på inköpspriset och försäljningspriset som följer. Med skillnaden mellan påslag och marginal och hur du räknar om. Gratis.",
+    "h1": "Räkna ut påslag",
+    "subtitle": "Börja med ditt inköpspris: lägg på ett påslag för att få försäljningspriset, eller fyll i priset för att se vilket påslag du tar.",
+    "sections": [
+      {
+        "title": "Formeln",
+        "paragraphs": [
+          "Påslaget räknas på inköpspriset: vinst ÷ inköpspris × 100. Något du köper in för 600 kronor och säljer för 1 000 kronor ger 400 kronor i vinst, ett påslag på 66,67 %. Omvänt: försäljningspris = inköpspris × (1 + påslag ÷ 100).",
+          "Med ett inköpspris på 600 kronor och 50 % påslag blir priset 900 kronor. Vinsten är 300 kronor, men det är bara 33,3 % av försäljningspriset. Därför behöver du alltid veta vilket tal någon menar."
+        ]
+      },
+      {
+        "title": "Påslag eller marginal",
+        "paragraphs": [
+          "Båda utgår från samma vinst men delar med olika tal. Påslaget delar med inköpspriset, marginalen med försäljningspriset. För samma försäljning är påslaget alltid högre: 66,67 % mot 40 % i exemplet med 600 och 1 000 kronor.",
+          "Så räknar du om, med procenten som decimaler: marginal = påslag ÷ (1 + påslag), och påslag = marginal ÷ (1 − marginal). Ett påslag på 25 % är en marginal på 20 %, och ett påslag på 60 % en marginal på 37,5 %."
+        ]
+      },
+      {
+        "title": "Sätta dina priser",
+        "paragraphs": [
+          "Påslag är praktiskt när du prissätter något du köper in: material, delar eller arbete du lägger ut. Det ska täcka dina fasta kostnader, de timmar du inte fakturerar och din vinst, inte bara själva varan. Fakturerar du vidare material, lägg det på en egen rad: kunden ser vad hen betalar och du har koll på ditt påslag. Räkna alltid utan moms, eftersom momsen inte är din intäkt."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hur räknar jag ut påslag i procent?",
+        "answer": "(Försäljningspris − inköpspris) ÷ inköpspris × 100. Vid 600 kronor in och 1 000 kronor ut: 400 ÷ 600 = 66,67 %."
+      },
+      {
+        "question": "Vad är skillnaden mellan påslag och marginal?",
+        "answer": "Påslaget räknas på inköpspriset, marginalen på försäljningspriset. För samma försäljning är påslaget alltid högre."
+      },
+      {
+        "question": "Hur räknar jag ut priset med ett påslag?",
+        "answer": "Inköpspris × (1 + påslag). Vid 800 kronor och 25 % påslag: 800 × 1,25 = 1 000 kronor exklusive moms."
+      },
+      {
+        "question": "Är 50 % påslag samma sak som 50 % marginal?",
+        "answer": "Nej. 50 % påslag på 1 000 kronor ger ett pris på 1 500 kronor och en marginal på 33,3 %."
+      },
+      {
+        "question": "Ska påslaget räknas med eller utan moms?",
+        "answer": "Utan moms. Momsen betalar du vidare till Skatteverket, den hör inte till din omsättning eller vinst."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "key": "margin",
+    "slug": "rakna-ut-marginal",
+    "name": "Räkna ut marginal",
+    "short": "Försäljnings- och inköpspris, eller inköpspris och önskad marginal: du ser vinsten och priset att ta.",
+    "group": "Pricing and discounts",
+    "icon": "PiggyBank",
+    "title": "Räkna ut marginal på försäljningspriset | Invoicor",
+    "meta_description": "Räkna ut din marginal på försäljningspriset, eller vilket pris som ger önskad marginal. Med skillnaden mellan marginal, påslag och täckningsgrad. Gratis.",
+    "h1": "Räkna ut marginal",
+    "subtitle": "Fyll i försäljningspris och inköpspris för att se din marginal, eller börja med inköpspriset och en önskad marginal för att hitta rätt pris.",
+    "sections": [
+      {
+        "title": "Formeln",
+        "paragraphs": [
+          "Marginalen räknas på försäljningspriset: (försäljningspris − inköpspris) ÷ försäljningspris × 100. Något du säljer för 1 000 kronor som kostar 600 kronor ger 400 kronor i vinst, en marginal på 40 %. Det är den del av varje försäljning som blir kvar hos dig när inköpet är betalt.",
+          "För priset som ger en önskad marginal: försäljningspris = inköpspris ÷ (1 − marginal ÷ 100). Vid 600 kronor och 40 % marginal: 600 ÷ 0,60 = 1 000 kronor. Att lägga 40 % på inköpspriset räcker inte: då blir priset 840 kronor och marginalen bara 28,6 %."
+        ]
+      },
+      {
+        "title": "Marginal, påslag och täckningsgrad",
+        "paragraphs": [
+          "Marginalen utgår från försäljningspriset, påslaget från inköpspriset. För samma försäljning är marginalen alltid lägre: 40 % mot 66,67 % i exemplet. Båda stämmer, men de går inte att jämföra med varandra.",
+          "Täckningsgraden är en nära släkting: täckningsbidraget, alltså priset minus de rörliga kostnaderna, i procent av priset. Räknar du bara inköpspriset som rörlig kostnad blir den samma som marginalen. En marginal kan aldrig bli 100 %, för då skulle inköpet inte kosta något. Får du ett högre tal har du räknat på inköpspriset, och då är det ett påslag."
+        ]
+      },
+      {
+        "title": "Varför du följer marginalen",
+        "paragraphs": [
+          "Marginalen syns direkt i omsättningen: med 40 % blir 400 kronor kvar av varje 1 000 kronor du fakturerar, till kostnader och vinst. Den visar också vad en rabatt verkligen kostar: 10 % rabatt på ett pris med 40 % marginal tar en fjärdedel av vinsten. Räkna på det innan du förhandlar, inte efteråt."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hur räknar jag ut min marginal?",
+        "answer": "(Försäljningspris − inköpspris) ÷ försäljningspris × 100. Vid 1 000 kronor ut och 600 kronor in: 40 %."
+      },
+      {
+        "question": "Hur räknar jag ut priset för en viss marginal?",
+        "answer": "Inköpspris ÷ (1 − marginal). Vid 600 kronor och 40 % marginal: 600 ÷ 0,6 = 1 000 kronor."
+      },
+      {
+        "question": "Varför är min marginal lägre än mitt påslag?",
+        "answer": "För att samma vinst delas med ett större tal: försäljningspriset i stället för inköpspriset. 400 kronor är 40 % av 1 000 men 66,67 % av 600."
+      },
+      {
+        "question": "Vad är täckningsgrad?",
+        "answer": "Täckningsbidraget, priset minus rörliga kostnader, i procent av priset. Är inköpet den enda rörliga kostnaden blir täckningsgraden samma som marginalen."
+      },
+      {
+        "question": "Ska marginalen räknas med eller utan moms?",
+        "answer": "Utan moms. Momsen hör inte till din vinst."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "key": "deposit",
+    "slug": "rakna-ut-forskott",
+    "name": "Räkna ut förskott",
+    "short": "Totalbelopp och förskott i procent eller kronor: du ser förskottet och resten, klart att fakturera.",
+    "group": "Pricing and discounts",
+    "icon": "HandCoins",
+    "title": "Räkna ut förskott och förskottsfaktura | Invoicor",
+    "meta_description": "Räkna ut ett förskott i procent eller kronor och det som återstår, och gör förskottsfakturan och slutfakturan. Med momsen på förskottet. Gratis.",
+    "h1": "Räkna ut förskott",
+    "subtitle": "Fyll i totalbeloppet och förskottet: du ser förskottet och vad som återstår, och kan göra förskottsfakturan och sedan slutfakturan.",
+    "sections": [
+      {
+        "title": "Så räknar du",
+        "paragraphs": [
+          "Förskottet är en del av totalbeloppet, och resten är det som återstår. För en köksrenovering på 80 000 kronor och 30 % i förskott blir förskottet 24 000 kronor och resten 56 000 kronor. Slutfakturan tar upp hela beloppet, drar av förskottet som redan fakturerats och tar bara betalt för skillnaden.",
+          "Hur mycket du begär kommer du överens om i offerten eller avtalet. Skriv där om procenten räknas på beloppet med eller utan moms, så att det inte blir oklart senare."
+        ]
+      },
+      {
+        "title": "Förskottsfakturan och momsen",
+        "paragraphs": [
+          "Får du ett förskott ska momsen redovisas när du tar emot betalningen, inte först när jobbet är klart. Förskottsfakturan tar därför upp momsen på det belopp du får, med datum för förskottet. På 24 000 kronor exklusive moms blir det 6 000 kronor i moms med 25 %.",
+          "Slutfakturan tar upp hela uppdraget, drar av förskottet med hänvisning till förskottsfakturans nummer och lägger moms bara på det som återstår. Då blir varken du eller kunden dubbelt debiterad för momsen."
+        ]
+      },
+      {
+        "title": "Förskott eller handpenning",
+        "paragraphs": [
+          "Ett förskott är en del av priset som betalas i förväg och räknas av mot slutbeloppet. Kalla det förskott både i offerten och på fakturan, och skriv vad som händer om uppdraget avbryts. Ju tydligare villkoren är från början, desto mindre risk för diskussion om pengarna senare."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hur mycket förskott kan jag begära?",
+        "answer": "Det finns ingen fast procentsats i lagen; ni kommer överens i offerten eller avtalet. Skriv om procenten räknas med eller utan moms."
+      },
+      {
+        "question": "När ska momsen på ett förskott redovisas?",
+        "answer": "När du tar emot förskottet. Förskottsfakturan tar därför upp momsen på det belopp du får."
+      },
+      {
+        "question": "Hur gör jag slutfakturan?",
+        "answer": "Ta upp hela uppdraget, dra av förskottet med hänvisning till förskottsfakturans nummer och lägg moms på det som återstår."
+      },
+      {
+        "question": "Måste jag skicka en faktura för förskottet?",
+        "answer": "Till ett företag ska du fakturera förskottet med moms. Även till privatpersoner är en förskottsfaktura det tydligaste sättet att dokumentera betalningen."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Skatteverket: momslagens regler om fakturering",
+        "url": "https://www.skatteverket.se/foretag/moms/saljavarorochtjanster/momslagensregleromfakturering.4.58d555751259e4d66168000403.html",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "early_discount",
+    "slug": "rakna-ut-kassarabatt",
+    "name": "Räkna ut kassarabatt",
+    "short": "Fakturabelopp, rabatt och villkor: du ser rabatten, beloppet med rabatt och vad det kostar att avstå.",
+    "group": "Getting paid",
+    "icon": "Timer",
+    "title": "Räkna ut kassarabatt (2/10 netto 30) | Invoicor",
+    "meta_description": "Räkna ut kassarabatt vid snabb betalning: belopp med rabatt, sista dag och vad det kostar kunden per år att avstå. Med momsen och kreditnotan. Gratis.",
+    "h1": "Räkna ut kassarabatt",
+    "subtitle": "Fyll i fakturabeloppet, rabatten och de två tiderna: du ser beloppet med rabatt, sista dagen och vad det kostar kunden att betala senare.",
+    "sections": [
+      {
+        "title": "Så räknar du",
+        "paragraphs": [
+          "Kassarabatt är en rabatt för den som betalar snabbt. Med 2 % kassarabatt inom 10 dagar, annars 30 dagar netto, väljer kunden mellan 9 800 kronor inom 10 dagar och 10 000 kronor dag 30. Verktyget räknar ut båda datumen från fakturadatumet.",
+          "Det visar också vad det kostar att avstå rabatten. Den som betalar 20 dagar senare betalar 200 kronor för att behålla 9 800 kronor längre: omräknat ungefär 37 % per år. Det är ett starkt argument för en kund med pengar på kontot, och en verklig kostnad för dig: jämför den med vad det kostar dig att vänta."
+        ]
+      },
+      {
+        "title": "Kassarabatt och moms",
+        "paragraphs": [
+          "Utnyttjar kunden kassarabatten sänks beskattningsunderlaget, och därmed momsen. Huvudregeln är att du dokumenterar det med en kreditnota som hänvisar till fakturan, och kunden får bara dra av momsen på det hen faktiskt betalat.",
+          "Skatteverket har i vissa fall godtagit att fakturan redan från början anger hur underlaget och momsen sänks om rabatten utnyttjas, så att ingen separat kreditnota behövs. Fråga din redovisningskonsult vilken metod som passar ditt företag."
+        ]
+      },
+      {
+        "title": "Skriv det på fakturan",
+        "paragraphs": [
+          "Skriv villkoret med datum, inte bara dagar: ”2 % kassarabatt vid betalning senast 20 mars 2026, annars 10 000 kronor senast 9 april 2026”. Betalar kunden efter rabattdatumet ska hela beloppet betalas. Mellan företag gäller fortfarande att betalningstider över 30 dagar bara gäller om du uttryckligen godkänt dem."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hur räknar jag ut kassarabatt?",
+        "answer": "Fakturabelopp × rabattprocent. För 10 000 kronor och 2 %: 200 kronor i rabatt, alltså 9 800 kronor vid snabb betalning."
+      },
+      {
+        "question": "Vad betyder 2/10 netto 30?",
+        "answer": "2 % rabatt vid betalning inom 10 dagar, annars ska hela beloppet betalas inom 30 dagar."
+      },
+      {
+        "question": "Påverkar kassarabatten momsen?",
+        "answer": "Ja, utnyttjas den sänks beskattningsunderlaget och momsen. Det dokumenteras normalt med en kreditnota."
+      },
+      {
+        "question": "Får kunden dra av rabatten om hen betalar för sent?",
+        "answer": "Nej. Efter rabattdatumet ska hela beloppet betalas. Du kan godta det som en gest, men du måste inte."
+      },
+      {
+        "question": "Lönar sig 2 % kassarabatt för kunden?",
+        "answer": "Oftast: 2 % för att betala 20 dagar tidigare motsvarar ungefär 37 % ränta per år. För dig är det priset för att få pengarna tidigare."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Skatteverket: momslagens regler om fakturering",
+        "url": "https://www.skatteverket.se/foretag/moms/saljavarorochtjanster/momslagensregleromfakturering.4.58d555751259e4d66168000403.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Räntelag (1975:635), 2 a, 4 och 6 §§",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/rantelag-1975635_sfs-1975-635/",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "paypal_fee",
+    "slug": "paypal-avgifter",
+    "name": "PayPal-avgifter",
+    "short": "Belopp du tar betalt eller vill få: du ser PayPals avgift och vad du får, med den svenska avgiften.",
+    "group": "Getting paid",
+    "icon": "Wallet",
+    "title": "Räkna ut PayPal-avgifter för företag | Invoicor",
+    "meta_description": "Räkna ut PayPals avgift för ett svenskt företagskonto: 3,40 % + 3,25 kr, tillägg utanför EES, och vad du ska fakturera för att få önskat belopp. Gratis.",
+    "h1": "Räkna ut PayPal-avgifter",
+    "subtitle": "Fyll i beloppet du tar betalt, eller beloppet du vill få: verktyget räknar ut PayPals avgift för ett svenskt konto.",
+    "sections": [
+      {
+        "title": "Avgiften i Sverige",
+        "paragraphs": [
+          "För en kommersiell betalning till ett svenskt PayPal-konto är standardavgiften 3,40 % plus 3,25 kronor per transaktion, när betalaren finns i Sverige eller EES. Finns betalaren i Storbritannien tillkommer 1,29 %, i övriga länder 1,99 %. En kortbetalning från någon utan PayPal-konto kostar 1,90 % plus 3,25 kronor.",
+          "På en faktura på 5 000 kronor blir avgiften 173,25 kronor: du får 4 826,75 kronor. Den fasta avgiften gäller betalningar i svenska kronor; i andra valutor är den en annan, och vid valutaväxling tillkommer ett påslag."
+        ]
+      },
+      {
+        "title": "Få ett exakt belopp",
+        "paragraphs": [
+          "Vill du få exakt 5 000 kronor räcker det inte att lägga på 3,40 %, eftersom PayPal tar procent även på det du lägger till. Rätt uträkning är (5 000 + 3,25) ÷ (1 − 0,034) = 5 179,35 kronor. PayPal behåller 179,35 kronor och du får 5 000,00 kronor. Verktyget räknar ut det med ”Beloppet jag vill få”."
+        ]
+      },
+      {
+        "title": "Ta ut avgiften av kunden?",
+        "paragraphs": [
+          "En konsument som betalar med kort får du inte ta ut en avgift av för betalsättet. Lägg därför inte en rad ”PayPal-avgift” på fakturan, utan räkna in kostnaden i dina priser, eller erbjud bankgiro eller Swish som första betalsätt. Skriv dina betaluppgifter på fakturan och ha PayPal som ett extra alternativ."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vad kostar PayPal för ett företag i Sverige?",
+        "answer": "3,40 % + 3,25 kronor per kommersiell betalning från Sverige eller EES, med 1,29 % extra från Storbritannien och 1,99 % extra från övriga länder."
+      },
+      {
+        "question": "Hur räknar jag ut PayPals avgift?",
+        "answer": "Belopp × 3,40 % + 3,25 kronor. För 5 000 kronor: 170 + 3,25 = 173,25 kronor, och du får 4 826,75 kronor."
+      },
+      {
+        "question": "Hur mycket ska jag fakturera för att få 5 000 kronor netto?",
+        "answer": "(5 000 + 3,25) ÷ 0,966 = 5 179,35 kronor. Efter 179,35 kronor i avgift har du 5 000,00 kronor kvar."
+      },
+      {
+        "question": "Får jag ta ut PayPal-avgiften av kunden?",
+        "answer": "Inte av en konsument som betalar med kort. Säkrast är att räkna in kostnaden i priset eller erbjuda ett avgiftsfritt betalsätt först."
+      }
+    ],
+    "sources": [
+      {
+        "title": "PayPal Sverige: avgifter för handlare (pdf, 4 november 2026)",
+        "url": "https://www.paypalobjects.com/marketing/ua/pdf/SE/sv/se-sv-merchant-fees-4-november-2026.pdf",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "stripe_fee",
+    "slug": "stripe-avgifter",
+    "name": "Stripe-avgifter",
+    "short": "Belopp du tar betalt eller vill få: du ser Stripes avgift och vad du får, med svenska priser.",
+    "group": "Getting paid",
+    "icon": "CreditCard",
+    "title": "Räkna ut Stripe-avgifter i Sverige | Invoicor",
+    "meta_description": "Räkna ut Stripes avgift i Sverige: 1,5 % + 1,80 kr för standardkort från EES, premiumkort, internationella kort och Stripe Invoicing. Gratis kalkylator.",
+    "h1": "Räkna ut Stripe-avgifter",
+    "subtitle": "Fyll i beloppet du tar betalt, eller beloppet du vill få: verktyget räknar ut Stripes avgift med standardpriserna för Sverige.",
+    "sections": [
+      {
+        "title": "Standardpriset",
+        "paragraphs": [
+          "I Sverige tar Stripe 1,5 % plus 1,80 kronor för en betalning med ett standardkort från EES, utan startavgift eller månadsavgift. Premiumkort från EES kostar 2,8 % plus 1,80 kronor, brittiska kort 2,5 % och internationella kort 3,15 %, och valutaväxling kostar 2 % extra. Verktyget visar varje fall.",
+          "På en faktura på 5 000 kronor som betalas med ett standardkort från EES blir avgiften 76,80 kronor: du får 4 923,20 kronor."
+        ]
+      },
+      {
+        "title": "Stripe Invoicing",
+        "paragraphs": [
+          "Skickar du dina fakturor med Stripe Invoicing tillkommer en avgift på 0,4 % per betald faktura med Starter, ovanpå kortavgiften. Gör du fakturan någon annanstans, till exempel i Invoicor, och lägger till en betallänk från Stripe, betalar du bara kortavgiften."
+        ]
+      },
+      {
+        "title": "Få ett exakt belopp",
+        "paragraphs": [
+          "Vill du få exakt 5 000 kronor vid betalning med ett standardkort från EES: (5 000 + 1,80) ÷ (1 − 0,015) = 5 077,97 kronor. Stripe behåller 77,97 kronor och du får 5 000,00 kronor. Precis som med PayPal får du inte ta ut en avgift av en konsument som betalar med kort: räkna hellre in kostnaden i dina priser."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vad kostar Stripe i Sverige?",
+        "answer": "1,5 % + 1,80 kronor per betalning med standardkort från EES. Premiumkort, brittiska och internationella kort kostar mer, och valutaväxling 2 % extra."
+      },
+      {
+        "question": "Kostar Stripe Invoicing extra?",
+        "answer": "Ja, 0,4 % per betald faktura med Starter, ovanpå kortavgiften."
+      },
+      {
+        "question": "Hur mycket ska jag fakturera för att få 5 000 kronor netto?",
+        "answer": "(5 000 + 1,80) ÷ 0,985 = 5 077,97 kronor med ett standardkort från EES."
+      },
+      {
+        "question": "Får jag tillbaka avgiften om jag återbetalar kunden?",
+        "answer": "Nej, Stripe behåller avgiften för den ursprungliga betalningen."
+      },
+      {
+        "question": "Har Stripe någon månadsavgift?",
+        "answer": "Nej, standardpriset har ingen startavgift och ingen månadsavgift. Du betalar bara för de betalningar som går igenom."
+      },
+      {
+        "question": "Vad händer om kunden betalar i euro?",
+        "answer": "Om betalningen måste växlas till kronor tillkommer 2 % på kortavgiften. Fakturerar du i kronor slipper kunden och du den kostnaden."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Stripe: priser (Sverige)",
+        "url": "https://stripe.com/se/pricing",
+        "checked": "2026-11-29"
+      }
+    ]
+  }
+]

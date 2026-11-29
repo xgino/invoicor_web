@@ -315,6 +315,49 @@ export const FEES: Record<FeeProvider, FeeMarket[]> = {
       },
     },
     {
+      code: "SE",
+      name: "Sweden",
+      currency: "SEK",
+      rates: [
+        {
+          id: "other_commercial",
+          label: "Commercial payment (goods and services)",
+          percent: 3.4,
+          fixed: 3.25,
+        },
+        {
+          id: "guest_card",
+          label: "Card payment by a payer without a PayPal account",
+          percent: 1.9,
+          fixed: 3.25,
+        },
+      ],
+      origins: [
+        {
+          id: "domestic",
+          label: "Same country or the EEA",
+          percent: 0,
+        },
+        {
+          id: "UK",
+          label: "The United Kingdom",
+          percent: 1.29,
+        },
+        {
+          id: "all_other_markets",
+          label: "Anywhere else",
+          percent: 1.99,
+        },
+      ],
+      extras: [],
+      note: "Standard rates. The fixed fee shown is for payments received in SEK; it differs per currency received, and converting a foreign-currency payment costs a further spread. PayPal's fee table for this country lists no separate invoicing rate, so the commercial rate is used.",
+      source: {
+        title: "PayPal Sverige: Avgifter för handlare (PDF, 4 november 2026)",
+        url: "https://www.paypalobjects.com/marketing/ua/pdf/SE/sv/se-sv-merchant-fees-4-november-2026.pdf",
+        checked: "2026-11-29",
+      },
+    },
+    {
       code: "AU",
       name: "Australia",
       currency: "AUD",
@@ -673,6 +716,57 @@ export const FEES: Record<FeeProvider, FeeMarket[]> = {
       source: {
         title: "Stripe pricing (Switzerland, English)",
         url: "https://stripe.com/ch/pricing",
+        checked: "2026-11-29",
+      },
+    },
+    {
+      code: "SE",
+      name: "Sweden",
+      currency: "SEK",
+      rates: [
+        {
+          id: "domestic",
+          label: "Standard EEA cards",
+          percent: 1.5,
+          fixed: 1.8,
+        },
+        {
+          id: "domestic_premium",
+          label: "Premium EEA cards",
+          percent: 2.8,
+          fixed: 1.8,
+        },
+        {
+          id: "uk_cards",
+          label: "UK cards",
+          percent: 2.5,
+          fixed: 1.8,
+        },
+        {
+          id: "international",
+          label: "International cards",
+          percent: 3.15,
+          fixed: 1.8,
+        },
+      ],
+      origins: [],
+      extras: [
+        {
+          id: "conversion",
+          label: "Currency conversion (+2.0%)",
+          percent: 2.0,
+        },
+        {
+          id: "invoicing",
+          label: "Stripe Invoicing Starter (+0.4%)",
+          percent: 0.4,
+          group: "invoicing",
+        },
+      ],
+      note: "Standard pay-as-you-go rates in SEK; Stripe offers custom pricing for large volumes. Stripe Invoicing's fee comes on top of the card fee.",
+      source: {
+        title: "Stripe priser (Sverige)",
+        url: "https://stripe.com/se/pricing",
         checked: "2026-11-29",
       },
     },
@@ -1219,6 +1313,35 @@ export const FEE_LOCAL: Partial<Record<Locale, Partial<Record<FeeProvider, FeeLo
       },
       notes: {
         EEA: "Standaardtarieven zonder contract; voor grote volumes biedt Stripe tarieven op maat. De kosten van Stripe Invoicing komen bovenop de kaartkosten. Dezelfde tarieven staan op de prijspagina's van Stripe voor Nederland, Ierland, Duitsland en Frankrijk.",
+      },
+    },
+  },
+  sv: {
+    paypal: {
+      markets: ["SE"],
+      labels: {
+        other_commercial: "Kommersiell betalning (varor och tjänster)",
+        guest_card: "Kortbetalning från någon utan PayPal-konto",
+        domestic: "Sverige eller EES",
+        UK: "Storbritannien",
+        all_other_markets: "Övriga länder",
+      },
+      notes: {
+        SE: "Standardavgifter för ett svenskt PayPal-konto. Den fasta avgiften gäller betalningar i svenska kronor; i andra valutor är den en annan, och vid valutaväxling tillkommer ett påslag på växelkursen. PayPals svenska avgiftstabell har ingen egen avgift för fakturor, så den kommersiella avgiften gäller.",
+      },
+    },
+    stripe: {
+      markets: ["SE"],
+      labels: {
+        domestic: "Standardkort från EES",
+        domestic_premium: "Premiumkort från EES",
+        uk_cards: "Brittiska kort",
+        international: "Internationella kort",
+        conversion: "Valutaväxling (+2 %)",
+        invoicing: "Stripe Invoicing Starter (+0,4 %)",
+      },
+      notes: {
+        SE: "Standardpriser utan avtal, i svenska kronor; för stora volymer erbjuder Stripe anpassade priser. Avgiften för Stripe Invoicing läggs ovanpå kortavgiften.",
       },
     },
   },

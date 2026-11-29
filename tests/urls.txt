@@ -331,6 +331,16 @@
 /pt/ferramentas/calcular-preco-hora
 /pl/narzedzia/kalkulator-stawki-godzinowej
 /sv/verktyg/rakna-ut-timpris
+/sv/verktyg/rakna-ut-forfallodatum
+/sv/verktyg/fakturanummer-generator
+/sv/verktyg/rakna-ut-pro-rata
+/sv/verktyg/rakna-ut-rabatt
+/sv/verktyg/rakna-ut-paslag
+/sv/verktyg/rakna-ut-marginal
+/sv/verktyg/rakna-ut-forskott
+/sv/verktyg/rakna-ut-kassarabatt
+/sv/verktyg/paypal-avgifter
+/sv/verktyg/stripe-avgifter
 /da/vaerktoejer/beregn-timepris
 /nb/verktoy/beregn-timepris
 /nl/help

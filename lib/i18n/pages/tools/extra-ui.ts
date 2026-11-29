@@ -4,6 +4,7 @@ import { extraUiEn, type ExtraUi } from "./extra-ui-en";
 import { extraUiEs } from "./extra-ui-es";
 import { extraUiFr } from "./extra-ui-fr";
 import { extraUiNl } from "./extra-ui-nl";
+import { extraUiSv } from "./extra-ui-sv";
 
 /** The TL tools' calculator labels per language: English, and every language with local tools. */
 export const EXTRA_UI: Partial<Record<Locale, ExtraUi>> = {
@@ -12,6 +13,7 @@ export const EXTRA_UI: Partial<Record<Locale, ExtraUi>> = {
   fr: extraUiFr,
   es: extraUiEs,
   nl: extraUiNl,
+  sv: extraUiSv,
 };
 
 export type { ExtraUi };
