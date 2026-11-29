@@ -558,6 +558,11 @@
 /es/sectores/programa-facturacion-fotografos
 /es/sectores/programa-facturacion-clases-particulares
 /es/sectores/programa-facturacion-interioristas
+/nl/branches
+/nl/branches/factuur-app-zzp
+/nl/branches/factuurprogramma-grafisch-ontwerper
+/nl/branches/factuurprogramma-aannemer
+/nl/branches/factuur-app-vakman
 /fr/aide
 /fr/modeles
 /fr/modeles/facture-acompte

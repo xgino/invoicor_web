@@ -130,6 +130,10 @@ const DATA = Object.fromEntries(
       if (t.pro_tip && !t.tip_title)
         throw new Error(`${tFile} ${t.slug}: pro_tip without tip_title`);
     }
+    for (const i of industries)
+      for (const slug of i.templates)
+        if (!templateSlugs.has(slug))
+          throw new Error(`${iFile} ${i.slug}: template "${slug}" isn't in ${tFile}`);
     // Links to pages that don't exist in this language yet are left out, like in English.
     return [
       locale,
@@ -198,6 +202,13 @@ export function contentVersions(
 /** The trade pages in a language that link this invoice-type page (its "by trade" list). */
 export const getLocalTradesForInvoiceType = (l: Locale, slug: string) =>
   getLocalTemplates(l).filter((t) => t.invoice_types.includes(slug));
-/** The template pages in a language that belong to an industry page. */
-export const getLocalTemplatesForIndustry = (l: Locale, slug: string) =>
-  getLocalTemplates(l).filter((t) => t.industry === slug);
+/** The template pages in a language that belong to an industry page, then the ones the industry
+ * page lists itself (`templates`), like getTemplatesForIndustry in English. */
+export const getLocalTemplatesForIndustry = (l: Locale, slug: string) => {
+  const all = getLocalTemplates(l);
+  const own = all.filter((t) => t.industry === slug);
+  const listed = (getLocalIndustry(l, slug)?.templates ?? [])
+    .map((s) => all.find((t) => t.slug === s))
+    .filter((t): t is LocalTemplate => !!t && !own.includes(t));
+  return [...own, ...listed];
+};

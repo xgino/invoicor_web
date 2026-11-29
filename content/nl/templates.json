@@ -1365,7 +1365,8 @@
         "slug": "factuur-loodgieter"
       }
     ],
-    "invoice_types": ["termijnfactuur", "aanbetalingsfactuur", "factuur-onderaannemer"]
+    "invoice_types": ["termijnfactuur", "aanbetalingsfactuur", "factuur-onderaannemer"],
+    "industry": "factuurprogramma-aannemer"
   },
   {
     "slug": "factuur-grafisch-ontwerper",
@@ -1489,7 +1490,8 @@
         "slug": "factuur-fotograaf"
       }
     ],
-    "invoice_types": ["zzp-factuur", "aanbetalingsfactuur", "factuur-zonder-btw"]
+    "invoice_types": ["zzp-factuur", "aanbetalingsfactuur", "factuur-zonder-btw"],
+    "industry": "factuurprogramma-grafisch-ontwerper"
   },
   {
     "slug": "factuur-schilder",
@@ -2395,7 +2397,8 @@
         "slug": "factuur-aannemer"
       }
     ],
-    "invoice_types": ["kosten-doorberekenen", "aanbetalingsfactuur", "factuur-onderaannemer"]
+    "invoice_types": ["kosten-doorberekenen", "aanbetalingsfactuur", "factuur-onderaannemer"],
+    "industry": "factuur-app-vakman"
   },
   {
     "slug": "factuur-muziekles",

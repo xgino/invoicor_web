@@ -5,6 +5,7 @@ import {
   contentVersions,
   getLocalIndustries,
   getLocalTemplates,
+  getLocalTemplatesForIndustry,
   hubPath,
   hubVersions,
 } from "@/lib/content-i18n";
@@ -63,5 +64,20 @@ describe("templates and industry pages in other languages (task S1)", () => {
       expect(CONTENT_TEXT[l].templateHub.meta.title.length, l).toBeLessThanOrEqual(60);
       expect(CONTENT_TEXT[l].templateHub.meta.description.length, l).toBeLessThanOrEqual(155);
     }
+  });
+
+  it("links an industry page to its trade templates and to the templates it lists itself", () => {
+    for (const l of PREFIXED_LOCALES)
+      for (const i of getLocalIndustries(l)) {
+        const linked = getLocalTemplatesForIndustry(l, i.slug).map((t) => t.slug);
+        for (const t of getLocalTemplates(l).filter((x) => x.industry === i.slug))
+          expect(linked, `${l} ${i.slug}`).toContain(t.slug);
+        for (const slug of i.templates) expect(linked, `${l} ${i.slug}`).toContain(slug);
+        expect(new Set(linked).size, `${l} ${i.slug}`).toBe(linked.length);
+      }
+    expect(getLocalTemplatesForIndustry("nl", "factuur-app-zzp").map((t) => t.slug)).toEqual([
+      "zzp-factuur",
+      "factuur-zonder-btw",
+    ]);
   });
 });

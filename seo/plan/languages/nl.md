@@ -2268,322 +2268,117 @@
 
 ## I1–I20 in Dutch
 
-[ ] Industry pages 1–20 (built) · 0/20 live in nl
+[x] Industry pages 1–20 (built) · 2/2 live in nl
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
-### I1-nl · /industries/plumbers-hvac → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for plumbers](https://invoicor.com/industries/plumbers-hvac) (live: use it as the source)
-- **Search words:** "facturatie app voor [plumbers, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I1-nl** /industries/plumbers-hvac~~ skipped in nl: parked 2026-11-30 (demand gate, nl): thin (programmatic pages only); the vakman page covers plumbers and the loodgieter template links it
 
 ### I2-nl · /industries/freelance-designers → Dutch
 
-- [ ] **Live in nl**
+- [x] **Live in nl**: /nl/branches/factuurprogramma-grafisch-ontwerper
 - **English page:** [invoicing app for freelance designers](https://invoicor.com/industries/freelance-designers) (live: use it as the source)
 - **Search words:** "facturatie app voor [invoicing app for freelance designers, in Dutch]"
 - **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### I3-nl · /industries/landscaping-lawn-care → Dutch
+- ~~**I3-nl** /industries/landscaping-lawn-care~~ skipped in nl: parked 2026-11-30 (demand gate, nl): thin; plants at 9 % next to 21 % work and a specialist calculation tool
 
-- [ ] **Live in nl**
-- **English page:** [landscaping invoicing software](https://invoicor.com/industries/landscaping-lawn-care) (live: use it as the source)
-- **Search words:** "facturatie app voor [landscaping invoicing software, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I4-nl · /industries/electricians → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for electricians](https://invoicor.com/industries/electricians) (live: use it as the source)
-- **Search words:** "facturatie app voor [electricians, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I4-nl** /industries/electricians~~ skipped in nl: parked 2026-11-30 (demand gate, nl): thin; covered by the vakman page
 
 ### I5-nl · /industries/general-contractors → Dutch
 
-- [ ] **Live in nl**
+- [x] **Live in nl**: /nl/branches/factuurprogramma-aannemer
 - **English page:** [invoice app for contractors](https://invoicor.com/industries/general-contractors) (live: use it as the source)
 - **Search words:** "facturatie app voor [contractors, in Dutch]"
 - **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### I6-nl · /industries/photographers-videographers → Dutch
+- ~~**I6-nl** /industries/photographers-videographers~~ skipped in nl: parked 2026-11-30 (demand gate, nl): template/generic intent; the fotograaf template serves it
 
-- [ ] **Live in nl**
-- **English page:** [invoicing software for photographers](https://invoicor.com/industries/photographers-videographers) (live: use it as the source)
-- **Search words:** "facturatie app voor [invoicing software for photographers, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I7-nl** /industries/consultants-coaches~~ skipped in nl: parked 2026-11-30 (demand gate, nl): no vendor pages; CRKBO exemption and recurring trajects
 
-### I7-nl · /industries/consultants-coaches → Dutch
+- ~~**I8-nl** /industries/cleaning-services~~ skipped in nl: parked 2026-11-30 (demand gate, nl): recurring contracts and planning software expected
 
-- [ ] **Live in nl**
-- **English page:** [invoicing software for consultants](https://invoicor.com/industries/consultants-coaches) (live: use it as the source)
-- **Search words:** "facturatie app voor [invoicing software for consultants, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I9-nl** /industries/personal-trainers~~ skipped in nl: parked 2026-11-30 (demand gate, nl): subscriptions and booking expected
 
-### I8-nl · /industries/cleaning-services → Dutch
+- ~~**I10-nl** /industries/auto-detailing-mechanics~~ skipped in nl: parked 2026-11-30 (demand gate, nl): garage software owns it (werkorders, parts, APK)
 
-- [ ] **Live in nl**
-- **English page:** [invoice app for cleaning business](https://invoicor.com/industries/cleaning-services) (live: use it as the source)
-- **Search words:** "facturatie app voor [cleaning business, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I11-nl** /industries/roofers~~ skipped in nl: parked 2026-11-30 (demand gate, nl): thin; covered by the aannemer page
 
-### I9-nl · /industries/personal-trainers → Dutch
+- ~~**I12-nl** /industries/painters~~ skipped in nl: parked 2026-11-30 (demand gate, nl): thin (programmatic pages only); 9 % painting incl. material fits one rate, but demand is too low; the schilder template serves it
 
-- [ ] **Live in nl**
-- **English page:** [invoicing for personal trainers](https://invoicor.com/industries/personal-trainers) (live: use it as the source)
-- **Search words:** "facturatie app voor [invoicing for personal trainers, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I13-nl** /industries/web-developers~~ skipped in nl: parked 2026-11-30 (demand gate, nl): recurring hosting and retainers; covered by the zzp page
 
-### I10-nl · /industries/auto-detailing-mechanics → Dutch
+- ~~**I14-nl** /industries/tutors~~ skipped in nl: parked 2026-11-30 (demand gate, nl): no tool intent; the bijles template serves it
 
-- [ ] **Live in nl**
-- **English page:** [invoice app for mechanics](https://invoicor.com/industries/auto-detailing-mechanics) (live: use it as the source)
-- **Search words:** "facturatie app voor [mechanics, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I15-nl** /industries/caterers~~ skipped in nl: parked 2026-11-30 (demand gate, nl): mixed 9/21 % on one invoice and specialist software
 
-### I11-nl · /industries/roofers → Dutch
+- ~~**I16-nl** /industries/movers~~ skipped in nl: parked 2026-11-30 (demand gate, nl): no Dutch demand; quote-driven
 
-- [ ] **Live in nl**
-- **English page:** [roofing invoice app](https://invoicor.com/industries/roofers) (live: use it as the source)
-- **Search words:** "facturatie app voor [roofing invoice app, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I17-nl** /industries/pest-control~~ skipped in nl: parked 2026-11-30 (demand gate, nl): no demand; recurring contracts
 
-### I12-nl · /industries/painters → Dutch
+- ~~**I18-nl** /industries/virtual-assistants~~ skipped in nl: parked 2026-11-30 (demand gate, nl): programmatic results; recurring retainers; covered by the zzp page
 
-- [ ] **Live in nl**
-- **English page:** [invoice app for painters](https://invoicor.com/industries/painters) (live: use it as the source)
-- **Search words:** "facturatie app voor [painters, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I19-nl** /industries/pet-care~~ skipped in nl: parked 2026-11-30 (demand gate, nl): tiny demand; recurring walks and strippenkaarten
 
-### I13-nl · /industries/web-developers → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for freelance developers](https://invoicor.com/industries/web-developers) (live: use it as the source)
-- **Search words:** "facturatie app voor [freelance developers, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I14-nl · /industries/tutors → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for tutors](https://invoicor.com/industries/tutors) (live: use it as the source)
-- **Search words:** "facturatie app voor [tutors, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I15-nl · /industries/caterers → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for caterers](https://invoicor.com/industries/caterers) (live: use it as the source)
-- **Search words:** "facturatie app voor [caterers, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I16-nl · /industries/movers → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for movers](https://invoicor.com/industries/movers) (live: use it as the source)
-- **Search words:** "facturatie app voor [movers, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I17-nl · /industries/pest-control → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [pest control invoicing software](https://invoicor.com/industries/pest-control) (live: use it as the source)
-- **Search words:** "facturatie app voor [pest control invoicing software, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I18-nl · /industries/virtual-assistants → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for virtual assistants](https://invoicor.com/industries/virtual-assistants) (live: use it as the source)
-- **Search words:** "facturatie app voor [virtual assistants, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I19-nl · /industries/pet-care → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for dog walkers](https://invoicor.com/industries/pet-care) (live: use it as the source)
-- **Search words:** "facturatie app voor [dog walkers, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I20-nl · /industries/hair-makeup-artists → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for makeup artists](https://invoicor.com/industries/hair-makeup-artists) (live: use it as the source)
-- **Search words:** "facturatie app voor [makeup artists, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I20-nl** /industries/hair-makeup-artists~~ skipped in nl: parked 2026-11-30 (demand gate, nl): kassa and booking systems (Salonized) expected
 
 ## I21–I32 in Dutch
 
-[ ] Industry pages 21–32 (built) · 0/12 live in nl
+[ ] Industry pages 21–32 (built) · 0/0 live in nl
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
-### I21-nl · /industries/carpenters → Dutch
+- ~~**I21-nl** /industries/carpenters~~ skipped in nl: parked 2026-11-30 (demand gate, nl): thin; covered by the vakman and aannemer pages
 
-- [ ] **Live in nl**
-- **English page:** [invoice app for carpenters](https://invoicor.com/industries/carpenters) (live: use it as the source)
-- **Search words:** "facturatie app voor [carpenters, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I22-nl** /industries/flooring-installers~~ skipped in nl: parked 2026-11-30 (demand gate, nl): programmatic pages only; covered by the aannemer page
 
-### I22-nl · /industries/flooring-installers → Dutch
+- ~~**I23-nl** /industries/tile-installers~~ skipped in nl: parked 2026-11-30 (demand gate, nl): no demand; covered by the aannemer page
 
-- [ ] **Live in nl**
-- **English page:** [invoice app for flooring installers](https://invoicor.com/industries/flooring-installers) (live: use it as the source)
-- **Search words:** "facturatie app voor [flooring installers, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I24-nl** /industries/masons~~ skipped in nl: parked 2026-11-30 (demand gate, nl): weak; covered by the aannemer page
 
-### I23-nl · /industries/tile-installers → Dutch
+- ~~**I25-nl** /industries/pool-service~~ skipped in nl: parked 2026-11-30 (demand gate, nl): no Dutch demand
 
-- [ ] **Live in nl**
-- **English page:** [invoice app for tile installers](https://invoicor.com/industries/tile-installers) (live: use it as the source)
-- **Search words:** "facturatie app voor [tile installers, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I26-nl** /industries/window-cleaners~~ skipped in nl: parked 2026-11-30 (demand gate, nl): rounds need recurring billing and route planning (Schoonsoft)
 
-### I24-nl · /industries/masons → Dutch
+- ~~**I27-nl** /industries/pressure-washing~~ skipped in nl: parked 2026-11-30 (demand gate, nl): no software demand
 
-- [ ] **Live in nl**
-- **English page:** [invoice app for masons](https://invoicor.com/industries/masons) (live: use it as the source)
-- **Search words:** "facturatie app voor [masons, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I28-nl** /industries/tree-service~~ skipped in nl: parked 2026-11-30 (demand gate, nl): thin; specialist green-sector software
 
-### I25-nl · /industries/pool-service → Dutch
+- ~~**I29-nl** /industries/snow-removal~~ skipped in nl: parked 2026-11-30 (demand gate, nl): only tenders for governments (Peppol); no zzp market
 
-- [ ] **Live in nl**
-- **English page:** [invoice app for pool service companies](https://invoicor.com/industries/pool-service) (live: use it as the source)
-- **Search words:** "facturatie app voor [pool service companies, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I30-nl** /industries/locksmiths~~ skipped in nl: parked 2026-11-30 (demand gate, nl): programmatic pages only; covered by the vakman page
 
-### I26-nl · /industries/window-cleaners → Dutch
+- ~~**I31-nl** /industries/appliance-repair~~ skipped in nl: parked 2026-11-30 (demand gate, nl): consumer repair results, no software intent
 
-- [ ] **Live in nl**
-- **English page:** [invoice app for window cleaners](https://invoicor.com/industries/window-cleaners) (live: use it as the source)
-- **Search words:** "facturatie app voor [window cleaners, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I27-nl · /industries/pressure-washing → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for pressure washing businesses](https://invoicor.com/industries/pressure-washing) (live: use it as the source)
-- **Search words:** "facturatie app voor [pressure washing businesses, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I28-nl · /industries/tree-service → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for tree service companies](https://invoicor.com/industries/tree-service) (live: use it as the source)
-- **Search words:** "facturatie app voor [tree service companies, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I29-nl · /industries/snow-removal → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for snow removal businesses](https://invoicor.com/industries/snow-removal) (live: use it as the source)
-- **Search words:** "facturatie app voor [snow removal businesses, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I30-nl · /industries/locksmiths → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for locksmiths](https://invoicor.com/industries/locksmiths) (live: use it as the source)
-- **Search words:** "facturatie app voor [locksmiths, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I31-nl · /industries/appliance-repair → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for appliance repair technicians](https://invoicor.com/industries/appliance-repair) (live: use it as the source)
-- **Search words:** "facturatie app voor [appliance repair technicians, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I32-nl · /industries/junk-removal → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for junk removal businesses](https://invoicor.com/industries/junk-removal) (live: use it as the source)
-- **Search words:** "facturatie app voor [junk removal businesses, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I32-nl** /industries/junk-removal~~ skipped in nl: parked 2026-11-30 (demand gate, nl): the query means evictions; no software intent
 
 ## I33–I43 in Dutch
 
-[ ] Industry pages 33–43 (built) · 0/11 live in nl
+[ ] Industry pages 33–43 (built) · 0/0 live in nl
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
-### I33-nl · /industries/carpet-cleaners → Dutch
+- ~~**I33-nl** /industries/carpet-cleaners~~ skipped in nl: parked 2026-11-30 (demand gate, nl): no dedicated demand
 
-- [ ] **Live in nl**
-- **English page:** [invoice app for carpet cleaners](https://invoicor.com/industries/carpet-cleaners) (live: use it as the source)
-- **Search words:** "facturatie app voor [carpet cleaners, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I34-nl** /industries/interior-designers~~ skipped in nl: parked 2026-11-30 (demand gate, nl): weak Dutch demand
 
-### I34-nl · /industries/interior-designers → Dutch
+- ~~**I35-nl** /industries/djs~~ skipped in nl: parked 2026-11-30 (demand gate, nl): thin, one mijnzzp page
 
-- [ ] **Live in nl**
-- **English page:** [invoice app for interior designers](https://invoicor.com/industries/interior-designers) (live: use it as the source)
-- **Search words:** "facturatie app voor [interior designers, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I36-nl** /industries/event-planners~~ skipped in nl: parked 2026-11-30 (demand gate, nl): weak; deposits and payment requests expected
 
-### I35-nl · /industries/djs → Dutch
+- ~~**I37-nl** /industries/florists~~ skipped in nl: parked 2026-11-30 (demand gate, nl): shop trade on a till; 9 % flowers next to 21 %
 
-- [ ] **Live in nl**
-- **English page:** [invoice app for djs](https://invoicor.com/industries/djs) (live: use it as the source)
-- **Search words:** "facturatie app voor [djs, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I38-nl** /industries/massage-therapists~~ skipped in nl: parked 2026-11-30 (demand gate, nl): exemption only for registered therapists; booking software expected
 
-### I36-nl · /industries/event-planners → Dutch
+- ~~**I39-nl** /industries/translators~~ skipped in nl: parked 2026-11-30 (demand gate, nl): thin Dutch demand; the zzp page covers it
 
-- [ ] **Live in nl**
-- **English page:** [invoice app for event planners](https://invoicor.com/industries/event-planners) (live: use it as the source)
-- **Search words:** "facturatie app voor [event planners, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I40-nl** /industries/copywriters~~ skipped in nl: parked 2026-11-30 (demand gate, nl): thin; covered by the zzp page
 
-### I37-nl · /industries/florists → Dutch
+- ~~**I41-nl** /industries/social-media-managers~~ skipped in nl: parked 2026-11-30 (demand gate, nl): thin; recurring retainers
 
-- [ ] **Live in nl**
-- **English page:** [invoice app for florists](https://invoicor.com/industries/florists) (live: use it as the source)
-- **Search words:** "facturatie app voor [florists, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I42-nl** /industries/music-teachers~~ skipped in nl: parked 2026-11-30 (demand gate, nl): no software demand; the muziekles template serves it
 
-### I38-nl · /industries/massage-therapists → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for massage therapists](https://invoicor.com/industries/massage-therapists) (live: use it as the source)
-- **Search words:** "facturatie app voor [massage therapists, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I39-nl · /industries/translators → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for translators](https://invoicor.com/industries/translators) (live: use it as the source)
-- **Search words:** "facturatie app voor [translators, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I40-nl · /industries/copywriters → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for copywriters](https://invoicor.com/industries/copywriters) (live: use it as the source)
-- **Search words:** "facturatie app voor [copywriters, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I41-nl · /industries/social-media-managers → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for social media managers](https://invoicor.com/industries/social-media-managers) (live: use it as the source)
-- **Search words:** "facturatie app voor [social media managers, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I42-nl · /industries/music-teachers → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for music teachers](https://invoicor.com/industries/music-teachers) (live: use it as the source)
-- **Search words:** "facturatie app voor [music teachers, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I43-nl · /industries/bookkeepers → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for bookkeepers](https://invoicor.com/industries/bookkeepers) (live: use it as the source)
-- **Search words:** "facturatie app voor [bookkeepers, in Dutch]"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I43-nl** /industries/bookkeepers~~ skipped in nl: parked 2026-11-30 (demand gate, nl): wrong intent (software to work with a bookkeeper); big brands own it
 
 ## I44–I53 in Dutch
 
@@ -3136,29 +2931,23 @@
 
 ## I144–I152 in Dutch
 
-[ ] Who invoices: self-employed, freelancers, sellers · 0/3 live in nl
+[x] Who invoices: self-employed, freelancers, sellers · 2/2 live in nl
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
 ### I144-nl · /industries/self-employed → Dutch
 
-- [ ] **Live in nl**
+- [x] **Live in nl**: /nl/branches/factuur-app-zzp
 - **English page:** [invoice app for self employed](https://invoicor.com/industries/self-employed) (live: use it as the source)
 - **Search words:** "facturatie app voor [self employed, in Dutch]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The self-employed and UK/AU sole traders in any trade: a professional invoice from the phone, the no-VAT note below the threshold, numbering that survives a tax inspection, invoices in the client's currency. Honest: no bookkeeping or tax returns (link accounting compares).
 - **Don't:** The template's content (/templates/freelance-invoice, /templates/no-vat-invoice): link it, don't repeat it; features outside BRAND.md §10.
 
-### I145-nl · /industries/freelancers → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoice app for freelancers](https://invoicor.com/industries/freelancers) (live: use it as the source)
-- **Search words:** "facturatie app voor [freelancers, in Dutch]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Freelancers across fields: foreign clients (currencies, languages, reverse charge), project, hourly and day-rate invoices, chasing payment by re-sending the PDF. Parent of the field pages (designers, developers, writers): link them.
-- **Don't:** The template's content (/templates/freelance-invoice, /templates/hourly-invoice, /templates/day-rate-invoice): link it, don't repeat it; features outside BRAND.md §10.
+- ~~**I145-nl** /industries/freelancers~~ skipped in nl: parked 2026-11-30 (demand gate, nl): Dutch freelancers search 'zzp': the zzp page covers this intent; Belgian pages bleed in
 
 ### I147-nl · /industries/tradespeople → Dutch
 
-- [ ] **Live in nl**
+- [x] **Live in nl**: /nl/branches/factuur-app-vakman
 - **English page:** [invoice app for tradespeople](https://invoicor.com/industries/tradespeople) (live: use it as the source)
 - **Search words:** "facturatie app voor [tradespeople, in Dutch]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): UK, Irish, Australian and NZ tradespeople (the word they search): labour and materials, CIS or GST notes (hedge, link the country pages), invoicing on site before leaving. Link the trade pages (plumbers, electricians, carpenters).
@@ -4653,7 +4442,7 @@
 
 ## P1–P9 in Dutch
 
-[ ] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 4/8 live in nl
+[ ] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 5/8 live in nl
 
 - **For every home page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every hub page:** The same facts (BRAND.md §10), written naturally in that language.
@@ -4678,7 +4467,7 @@
 
 ### P3-nl · /industries → Dutch
 
-- [ ] **Live in nl**
+- [x] **Live in nl**: /nl/branches
 - **English page:** [invoicing software by industry](https://invoicor.com/industries) (live: use it as the source)
 - **Search words:** the Dutch term for "invoicing software by industry"
 - **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.

@@ -7,7 +7,7 @@
 > Is a key taken? `npm run pages -- --check "plumbing deposit invoice"` (`--lang de` for German).
 > The site test fails when this file or the CSV is behind the site.
 
-**744 live pages** · last change 2026-11-29 · 714 more planned in [PLAN.md](PLAN.md)
+**749 live pages** · last change 2026-11-29 · 714 more planned in [PLAN.md](PLAN.md)
 
 ## Counts
 
@@ -25,7 +25,7 @@
 | /fr | 76 | tool 15, template (invoice type) 12, industry 12, template (trade) 10, guide 9, generator 8, hub 3, country 2, trust 2, home 1, support 1, android 1 |
 | /it | 24 | tool 14, generator 5, trust 2, home 1, support 1, android 1 |
 | /nb | 48 | tool 14, template (trade) 10, guide 8, generator 4, template (invoice type) 3, country 2, hub 2, trust 2, home 1, support 1, android 1 |
-| /nl | 58 | tool 14, template (trade) 10, template (invoice type) 10, guide 9, generator 6, country 2, hub 2, trust 2, home 1, support 1, android 1 |
+| /nl | 63 | tool 14, template (trade) 10, template (invoice type) 10, guide 9, generator 6, industry 4, hub 3, country 2, trust 2, home 1, support 1, android 1 |
 | /pl | 25 | tool 14, generator 6, trust 2, home 1, support 1, android 1 |
 | /pt | 19 | tool 13, trust 2, generator 1, home 1, support 1, android 1 |
 | /sv | 48 | tool 14, template (invoice type) 11, guide 9, generator 5, country 2, hub 2, trust 2, home 1, support 1, android 1 |
@@ -41,21 +41,21 @@ in its own language, **en-only** = stays English. Which live page misses which l
 |---|---|---|---|---|
 | template | yes | 65 | 0–10 | 640 |
 | template (invoice type) | yes, en-only | 16 | 0–12 | 73 |
-| industry | yes, en-only | 47 | 0–19 | 418 |
+| industry | yes, en-only | 47 | 0–19 | 414 |
 | compare | en-only | 36 | 0 |  |
 | tool | yes, en-only | 17 | 13–15 | 9 |
 | country | en-only, yes | 23 | 0–2 | 3 |
 | generator | yes | 9 | 1–8 | 38 |
 | guide | yes, en-only | 10 | 0–9 | 29 |
 | home | yes | 1 | 1 |  |
-| hub | yes, en-only | 5 | 0–3 | 13 |
+| hub | yes, en-only | 5 | 0–3 | 12 |
 | support | yes | 1 | 1 |  |
 | program | yes | 1 | 0 | 10 |
 | legal | yes | 2 | 0 | 20 |
 | android | yes | 1 | 1 |  |
 | trust | yes | 2 | 2 |  |
 
-**1253 language versions still to write** for live pages.
+**1248 language versions still to write** for live pages.
 
 ### invoicor.com: page type × language
 
@@ -64,7 +64,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | template | 65 | · | 10 | · | · | · | · | · | · | · | · |
 | template (trade) | · | 10 | · | 10 | 10 | · | · | · | · | 10 | 10 |
 | template (invoice type) | 16 | 10 | 12 | 12 | 8 | · | · | · | 11 | 11 | 3 |
-| industry | 47 | · | 19 | 12 | 11 | · | · | · | · | · | · |
+| industry | 47 | 4 | 19 | 12 | 11 | · | · | · | · | · | · |
 | compare | 36 | · | · | · | · | · | · | · | · | · | · |
 | tool | 17 | 14 | 14 | 15 | 15 | 14 | 13 | 14 | 14 | 14 | 14 |
 | country | 23 | 2 | 2 | 2 | 2 | · | · | · | 2 | 2 | 2 |
@@ -72,7 +72,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | generator | 9 | 6 | 7 | 8 | 5 | 5 | 1 | 6 | 5 | 5 | 4 |
 | guide | 10 | 9 | 9 | 9 | 8 | · | · | · | 9 | 9 | 8 |
 | home | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
-| hub | 5 | 2 | 3 | 3 | 3 | · | · | · | 2 | 2 | 2 |
+| hub | 5 | 3 | 3 | 3 | 3 | · | · | · | 2 | 2 | 2 |
 | support | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 | program | 1 | · | · | · | · | · | · | · | · | · | · |
 | legal | 2 | · | · | · | · | · | · | · | · | · | · |
@@ -83,9 +83,9 @@ in its own language, **en-only** = stays English. Which live page misses which l
 
 | Date | Pages | What |
 |---|---|---|
-| 2026-11-29 | 292 | country 16, tool 13, translations 263 (10 languages: tool 101, guide 61, generator 42, industry 32, country 14, hub 7, local topic 4, template (invoice type) 2) |
+| 2026-11-29 | 296 | country 16, tool 13, translations 267 (10 languages: tool 101, guide 61, generator 42, industry 36, country 14, hub 7, local topic 4, template (invoice type) 2) |
 | 2026-11-28 | 195 | compare 16, template 15, guide 10, generator 8, country 7, industry 4, hub 2, translations 133 (10 languages: template (invoice type) 53, template (trade) 50, trust 20, industry 10) |
-| 2026-11-27 | 50 | template (invoice type) 16, trust 2, translations 32 (7 languages: template (invoice type) 12, template 10, hub 10) |
+| 2026-11-27 | 51 | template (invoice type) 16, trust 2, translations 33 (7 languages: template (invoice type) 12, hub 11, template 10) |
 | 2026-11-26 | 53 | template 30, industry 23 |
 | 2026-11-18 | 124 | template 10, industry 10, compare 10, tool 4, hub 3, legal 2, generator 1, home 1, support 1, program 1, android 1, translations 80 (10 languages: tool 40, generator 10, home 10, support 10, android 10) |
 | 2026-11-17 | 30 | template 10, industry 10, compare 10 |
@@ -762,12 +762,17 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /nb/verktoy/stripe-gebyrer | stripe gebyrer | tool | yes | 2026-11-29 |
 | /nb/verktoy/timekalkulator | timekalkulator: regne ut timer til fakturaen | tool | yes | 2026-11-18 |
 
-### /nl (58)
+### /nl (63)
 
 | URL | Key | Type | Languages | Made |
 |---|---|---|---|---|
 | /nl | factuur app voor iphone | home | yes | 2026-11-18 |
 | /nl/android | invoicor voor android: binnenkort | android | yes | 2026-11-18 |
+| /nl/branches | factuursoftware per branche | hub | yes | 2026-11-27 |
+| /nl/branches/factuur-app-vakman | factuur app vakman | industry | yes | 2026-11-29 |
+| /nl/branches/factuur-app-zzp | factuur app zzp | industry | yes | 2026-11-29 |
+| /nl/branches/factuurprogramma-aannemer | factuurprogramma aannemer | industry | yes | 2026-11-29 |
+| /nl/branches/factuurprogramma-grafisch-ontwerper | factuurprogramma grafisch ontwerper | industry | yes | 2026-11-29 |
 | /nl/btw-verlegd-factuur | btw verlegd factuur | country | local | 2026-11-29 |
 | /nl/contact | invoicor contact | trust | yes | 2026-11-28 |
 | /nl/creditnota-maken | creditnota maken | generator | yes | 2026-11-29 |
