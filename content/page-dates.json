@@ -535,9 +535,25 @@
     "updated": "2026-11-28",
     "hash": "36ae51c9e401f469"
   },
+  "/es/factura-proforma": {
+    "updated": "2026-11-29",
+    "hash": "5d0e7423b928c161"
+  },
   "/es/factura-simplificada": {
     "updated": "2026-11-29",
     "hash": "6b51b09d5b070917"
+  },
+  "/es/hacer-albaran": {
+    "updated": "2026-11-29",
+    "hash": "11335c8a640779fa"
+  },
+  "/es/hacer-presupuesto": {
+    "updated": "2026-11-29",
+    "hash": "ab7b13e50dd9fc5e"
+  },
+  "/es/hacer-recibo": {
+    "updated": "2026-11-29",
+    "hash": "da4594242ae41999"
   },
   "/es/herramientas": {
     "updated": "2026-11-18",

@@ -221,6 +221,10 @@
 /fr/bon-de-livraison
 /fr/bon-d-intervention
 /es/crear-factura
+/es/hacer-recibo
+/es/hacer-presupuesto
+/es/factura-proforma
+/es/hacer-albaran
 /it/crea-fattura
 /pt/criar-fatura
 /pl/wystaw-fakture
