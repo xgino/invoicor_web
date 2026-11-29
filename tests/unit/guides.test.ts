@@ -1,6 +1,9 @@
 import { existsSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { getGuides, guideSchema } from "@/lib/content";
+import { getLocalGuides, guideHubPath, guidePath, guideVersions } from "@/lib/content-guides";
+import { LOCALES } from "@/lib/i18n/config";
+import { GUIDE_TEXT } from "@/lib/i18n/pages/content/guides";
 import { renderIndex, sitemapEntries } from "@/lib/sitemap";
 
 /**
@@ -19,7 +22,12 @@ describe("guides", () => {
 
   it("lists guides in their own sitemap, left out of the index while there are none", () => {
     const guides = sitemapEntries().guides;
-    expect(guides.length).toBe(getGuides().length ? getGuides().length + 1 : 0);
+    // Every language with guides adds its hub and its guides.
+    const local = LOCALES.filter((l) => l !== "en").reduce(
+      (n, l) => n + (getLocalGuides(l).length ? getLocalGuides(l).length + 1 : 0),
+      0,
+    );
+    expect(guides.length).toBe(getGuides().length ? getGuides().length + 1 + local : 0);
     expect(renderIndex().includes("/sitemaps/guides.xml")).toBe(getGuides().length > 0);
   });
 
@@ -48,5 +56,24 @@ describe("guides", () => {
     };
     expect(guideSchema.safeParse(guide).success).toBe(true);
     expect(guideSchema.safeParse({ ...guide, sections: [] }).success).toBe(false);
+  });
+
+  it("gives every language with guides its labels and a hub", () => {
+    for (const l of LOCALES) {
+      if (l === "en" || !getLocalGuides(l).length) continue;
+      expect(GUIDE_TEXT[l], l).toBeDefined();
+      expect(guideHubPath(l), l).toBeDefined();
+    }
+  });
+
+  it("pairs each local guide with its English guide both ways (hreflang)", () => {
+    for (const l of LOCALES) {
+      if (l === "en") continue;
+      for (const g of getLocalGuides(l)) {
+        const versions = guideVersions(g.translation_of);
+        expect(versions[l]).toBe(guidePath(l, g.slug));
+        expect(versions.en).toBe(`/guides/${g.translation_of}`);
+      }
+    }
   });
 });

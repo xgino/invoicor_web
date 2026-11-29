@@ -1,9 +1,19 @@
 import { CountryView } from "@/components/sections/content/CountryView";
+import { GuideView } from "@/components/sections/content/GuideView";
 import { HubPage } from "@/components/sections/content/hub";
 import { IndustryView } from "@/components/sections/content/IndustryView";
 import { TemplateView, firstSentence } from "@/components/sections/content/TemplateView";
 import { text } from "@/lib/content";
 import { getLocalPage, getLocalPages, localVersions } from "@/lib/content-countries";
+import {
+  getLocalGuide,
+  getLocalGuides,
+  guideHubPath,
+  guideHubVersions,
+  guidePath,
+  guideVersions,
+} from "@/lib/content-guides";
+import { GUIDE_TEXT } from "@/lib/i18n/pages/content/guides";
 import { ExtraToolPage } from "@/components/tools/ToolPage";
 import { extraToolVersions, getLocalTool, getLocalTools, toolPath } from "@/lib/tools/extra";
 import { pageUpdated } from "@/lib/page-dates";
@@ -37,7 +47,9 @@ export type ContentRoute =
   /** A local page (task S3): a country's rules or a local topic, at /{locale}/{slug}. */
   | { kind: "local"; slug: string }
   /** A TL tool in this language, under the language's tools hub (/de/tools/skonto-rechner). */
-  | { kind: "tool"; slug: string };
+  | { kind: "tool"; slug: string }
+  | { kind: "guideHub" }
+  | { kind: "guide"; slug: string };
 
 const segmentsOf = (path: string) => path.split("/").filter(Boolean).slice(1);
 
@@ -65,6 +77,15 @@ export function contentRoutes(l: Locale): Array<{ route: ContentRoute; segments:
   if (l !== "en")
     for (const t of getLocalTools(l))
       out.push({ route: { kind: "tool", slug: t.slug }, segments: segmentsOf(toolPath(l, t)) });
+  const hub = guideHubPath(l);
+  if (l !== "en" && hub) {
+    out.push({ route: { kind: "guideHub" }, segments: segmentsOf(hub) });
+    for (const g of getLocalGuides(l))
+      out.push({
+        route: { kind: "guide", slug: g.slug },
+        segments: segmentsOf(guidePath(l, g.slug)),
+      });
+  }
   return out;
 }
 
@@ -129,12 +150,63 @@ export function contentMeta(l: Locale, route: ContentRoute) {
         languages: extraToolVersions(d.key),
       };
     }
+    case "guideHub":
+      return {
+        ...GUIDE_TEXT[l]!.hub.meta,
+        path: guideHubPath(l)!,
+        languages: guideHubVersions(),
+      };
+    case "guide": {
+      const d = getLocalGuide(l, route.slug)!;
+      return {
+        title: d.title,
+        description: d.meta_description,
+        path: guidePath(l, d.slug),
+        languages: guideVersions(d.translation_of),
+      };
+    }
   }
 }
 
 /** The page for a content route. */
 export function ContentRoutePage({ locale: l, route }: { locale: Locale; route: ContentRoute }) {
   if (route.kind === "tool") return <ExtraToolPage slug={route.slug} locale={l} />;
+  if (route.kind === "guide") {
+    const d = getLocalGuide(l, route.slug)!;
+    return <GuideView d={d} locale={l} updated={pageUpdated(guidePath(l, d.slug))} />;
+  }
+  if (route.kind === "guideHub") {
+    const g = GUIDE_TEXT[l]!;
+    const c = CONTENT_TEXT[l];
+    return (
+      <HubPage
+        locale={l}
+        path={guideHubPath(l)!}
+        name={g.hubName}
+        eyebrow={g.hubName}
+        title={g.hub.title}
+        subtitle={g.hub.subtitle}
+        home={{ name: c.home, href: ROUTES.home[l] ?? "/" }}
+        closing={g.closing}
+        items={getLocalGuides(l).map((x) => ({
+          href: guidePath(l, x.slug),
+          eyebrow: g.eyebrow,
+          title: x.h1,
+          text: x.subtitle,
+        }))}
+        cta={g.hub.cta}
+        campaign="guides-hub"
+        explainer={
+          <>
+            <h2 className="font-heading text-h3 text-ink">{g.hub.explainerTitle}</h2>
+            {g.hub.explainer.map((p) => (
+              <p key={p.slice(0, 40)}>{p}</p>
+            ))}
+          </>
+        }
+      />
+    );
+  }
   const t = CONTENT_TEXT[l];
   const home = { name: t.home, href: ROUTES.home[l] ?? "/" };
   const page = (s: string) => contentPath("templates", l, s);

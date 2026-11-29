@@ -291,3 +291,21 @@ export function localizedPaths(locale: Locale): { key: PageKey; segments: string
     return [{ key, segments: path.split("/").filter(Boolean).slice(1) }];
   });
 }
+
+/**
+ * The guides hub per language (task S7 in other languages, batch 5 of seo/LANGUAGE-WORKLIST.csv):
+ * a guide is {base}/{slug}. A language's hub exists only once it has a guide (lib/content-guides.ts).
+ */
+export const GUIDE_BASES: Record<Locale, string> = {
+  en: "/guides",
+  nl: "/nl/gidsen",
+  de: "/de/ratgeber",
+  fr: "/fr/guides",
+  es: "/es/guias",
+  it: "/it/guide",
+  pt: "/pt/guias",
+  pl: "/pl/poradniki",
+  sv: "/sv/guider",
+  da: "/da/guides",
+  nb: "/nb/guider",
+};

@@ -4,7 +4,13 @@ import { buttonClass } from "@/components/ui/Button";
 import { RelatedLinks } from "@/components/ui/content";
 import { absoluteUrl, SITE_URL } from "@/lib/config";
 import { type GuideEntry, getTemplate } from "@/lib/content";
-import { TOOLS } from "@/lib/tools/registry";
+import { guideHubPath, guidePath } from "@/lib/content-guides";
+import { contentPath, getLocalTemplate } from "@/lib/content-i18n";
+import type { Locale } from "@/lib/i18n/config";
+import { GUIDE_TEXT, guideTextEn } from "@/lib/i18n/pages/content/guides";
+import { CONTENT_TEXT } from "@/lib/i18n/pages/content";
+import { ROUTES } from "@/lib/i18n/routes";
+import { toolsFor } from "@/lib/tools/registry";
 import {
   ArticleLayout,
   Block,
@@ -20,23 +26,39 @@ import {
  * A guide page (/guides/{slug}, category GU, task S7; blueprint in seo/RULES.md §5): the question
  * as the H1, the short answer first, then the sections, a worked example, mistakes, FAQ and the
  * templates and tools it relates to. JSON-LD: Article, BreadcrumbList (in the header), FAQPage.
+ * In another language (content/{locale}/guides.json) the labels come from GUIDE_TEXT and the
+ * template, tool and guide links point to that language's pages.
  */
-export function GuideView({ d, updated }: { d: GuideEntry; updated: string }) {
-  const path = `/guides/${d.slug}`;
+export function GuideView({
+  d,
+  updated,
+  locale = "en",
+}: {
+  d: GuideEntry;
+  updated: string;
+  locale?: Locale;
+}) {
+  const t = GUIDE_TEXT[locale] ?? guideTextEn;
+  const path = guidePath(locale, d.slug);
   const toc = [
     ...d.sections.map((s) => ({ id: s.id, label: s.heading })),
     ...(d.example ? [{ id: "example", label: d.example.title }] : []),
-    ...(d.mistakes.length ? [{ id: "mistakes", label: "Mistakes to avoid" }] : []),
-    ...(d.faqs.length ? [{ id: "faqs", label: "FAQ" }] : []),
+    ...(d.mistakes.length ? [{ id: "mistakes", label: t.mistakes }] : []),
+    ...(d.faqs.length ? [{ id: "faqs", label: t.faqToc }] : []),
   ];
   const templateLinks = d.templates.flatMap((slug) => {
-    const t = getTemplate(slug);
-    return t ? [{ title: `${t.niche} invoice template`, href: `/templates/${t.slug}` }] : [];
+    if (locale === "en") {
+      const x = getTemplate(slug);
+      return x ? [{ title: `${x.niche} invoice template`, href: `/templates/${x.slug}` }] : [];
+    }
+    const x = getLocalTemplate(locale, slug);
+    return x ? [{ title: x.h1, href: contentPath("templates", locale, x.slug) }] : [];
   });
   const toolLinks = d.tools.flatMap((href) => {
-    const t = TOOLS.find((x) => x.href === href);
-    return t ? [{ title: t.name, href: t.href }] : [];
+    const x = toolsFor(locale).find((y) => y.href === href);
+    return x ? [{ title: x.name, href: x.href }] : [];
   });
+  const home = locale === "en" ? "Home" : CONTENT_TEXT[locale].home;
 
   return (
     <>
@@ -54,20 +76,27 @@ export function GuideView({ d, updated }: { d: GuideEntry; updated: string }) {
         }}
       />
       <PageHeader
-        crumbs={[{ name: "Home", href: "/" }, { name: "Guides", href: "/guides" }, { name: d.h1 }]}
-        eyebrow="Guide"
+        crumbs={[
+          { name: home, href: ROUTES.home[locale] ?? "/" },
+          { name: t.hubName, href: guideHubPath(locale) ?? "/guides" },
+          { name: d.h1 },
+        ]}
+        eyebrow={t.eyebrow}
         title={d.h1}
         subtitle={d.subtitle}
         updated={updated}
         actions={
-          <Link href="/free-invoice-generator" className={buttonClass({ size: "lg" })}>
-            Make an invoice free
+          <Link
+            href={ROUTES.generator[locale] ?? "/free-invoice-generator"}
+            className={buttonClass({ size: "lg" })}
+          >
+            {t.makeFree}
           </Link>
         }
       />
       <ArticleLayout toc={toc}>
         <div className="pb-12">
-          <Callout tone="info" title="The short answer">
+          <Callout tone="info" title={t.shortAnswer}>
             {d.answer}
           </Callout>
         </div>
@@ -119,25 +148,26 @@ export function GuideView({ d, updated }: { d: GuideEntry; updated: string }) {
           </Block>
         )}
         {d.mistakes.length > 0 && (
-          <Block id="mistakes" title="Mistakes to avoid">
+          <Block id="mistakes" title={t.mistakes}>
             <NoteList items={d.mistakes} />
           </Block>
         )}
-        <FaqBlock title="Frequently asked questions" faqs={d.faqs} />
+        <FaqBlock title={t.faqTitle} faqs={d.faqs} />
         <div className="space-y-10 py-10">
-          <RelatedLinks title="Make one now" links={d.links} />
-          <RelatedLinks title="Templates for this" links={templateLinks} />
-          <RelatedLinks title="Free tools" links={toolLinks} />
+          <RelatedLinks title={t.makeOneNow} links={d.links} />
+          <RelatedLinks title={t.templates} links={templateLinks} />
+          <RelatedLinks title={t.tools} links={toolLinks} />
           <RelatedLinks
-            title="More guides"
-            links={d.related.map((r) => ({ title: r.name, href: `/guides/${r.slug}` }))}
+            title={t.more}
+            links={d.related.map((r) => ({ title: r.name, href: guidePath(locale, r.slug) }))}
           />
         </div>
       </ArticleLayout>
       <ClosingCta
-        title="Make your next invoice"
-        gradient="in seconds."
-        text="Saved clients and products, automatic totals and a clean PDF you send from your iPhone."
+        locale={locale}
+        title={t.closing.title}
+        gradient={t.closing.gradient}
+        text={t.closing.text}
         campaign={`guide-${d.slug}`}
       />
     </>

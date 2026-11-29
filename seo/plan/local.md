@@ -155,6 +155,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Group:** LO33–LO40 · **Score:** not scored · **Intent:** reminder rules · **Languages:** local (written in de)
 - **Write about:** Page type ready (task S3): write it in content/de/local.json (countrySchema in lib/content-countries.ts, with the labels in the language and a dated source for every rule). Written in the language from the start (R4). In German, for Germany: Zahlungserinnerung, 1. and 2. Mahnung, when the client is in default (Verzug: 30 days after the invoice for consumers only if the invoice says so, §286 BGB: check), what fees you may charge (actual costs only, the €40 flat fee for businesses, §288 Abs. 5 BGB: cite and date), a sample text per step. Austria and Switzerland in a box (hedged). Sources from the official site, each dated.
 - **Don't write about:** How to write the invoice itself (that language's generator page); statutory late-payment interest (that language's version of /tools/late-payment-interest-calculator: link it); debt collection agencies beyond one hedged sentence.
+- **Already covered (link, don't repeat):** /de/ratgeber/rechnung-schreiben (“rechnung schreiben”)
 
 #### LO34 · /nl/betalingsherinnering
 

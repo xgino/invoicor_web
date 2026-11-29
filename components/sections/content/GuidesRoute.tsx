@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { GuideView } from "@/components/sections/content/GuideView";
 import { HubPage } from "@/components/sections/content/hub";
 import { getGuide, getGuides } from "@/lib/content";
+import { guideHubVersions, guideVersions } from "@/lib/content-guides";
 import { pageUpdated } from "@/lib/page-dates";
 import { buildMetadata } from "@/lib/seo";
 
@@ -28,13 +29,15 @@ type Props = { params: Promise<{ slug?: string[] }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug = [] } = await params;
-  if (slug.length === 0) return buildMetadata({ ...HUB, path: "/guides" });
+  if (slug.length === 0)
+    return buildMetadata({ ...HUB, path: "/guides", languages: guideHubVersions() });
   const d = getGuide(slug[0]!);
   if (!d) return {};
   return buildMetadata({
     title: d.title,
     description: d.meta_description,
     path: `/guides/${d.slug}`,
+    languages: guideVersions(d.slug),
   });
 }
 

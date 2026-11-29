@@ -6,6 +6,13 @@ import {
   getLocalPages,
   localVersions,
 } from "@/lib/content-countries";
+import {
+  getLocalGuides,
+  guideHubPath,
+  guideHubVersions,
+  guidePath,
+  guideVersions,
+} from "@/lib/content-guides";
 import { pageUpdated } from "@/lib/page-dates";
 import {
   contentPath,
@@ -127,8 +134,22 @@ export function sitemapEntries(): Record<SitemapType, SitemapEntry[]> {
       ...translated((k) => TOOL_KEYS.includes(k)),
     ],
     // Task S7: empty (and left out of the index) until the first guide exists.
+    // Guides in other languages (content/{locale}/guides.json) join with their hubs.
     guides: getGuides().length
-      ? [entry("/guides"), ...getGuides().map((g) => entry(`/guides/${g.slug}`))]
+      ? [
+          entry("/guides", guideHubVersions()),
+          ...getGuides().map((g) => entry(`/guides/${g.slug}`, guideVersions(g.slug))),
+          ...PREFIXED_LOCALES.flatMap((l) => {
+            const hub = guideHubPath(l);
+            if (!hub) return [];
+            return [
+              entry(hub, guideHubVersions()),
+              ...getLocalGuides(l).map((g) =>
+                entry(guidePath(l, g.slug), guideVersions(g.translation_of)),
+              ),
+            ];
+          }),
+        ]
       : [],
     // Task S3: the English country pages (with their hub) and the local pages in every language.
     countries: [

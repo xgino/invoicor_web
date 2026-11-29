@@ -10,7 +10,9 @@ import { CONTACT_EMAIL } from "@/lib/config";
 import { getGuides, getTemplates } from "@/lib/content";
 import { getCountries } from "@/lib/content-countries";
 import { hubPath } from "@/lib/content-i18n";
+import { guideHubPath } from "@/lib/content-guides";
 import { CHROME } from "@/lib/i18n/chrome";
+import { GUIDE_TEXT } from "@/lib/i18n/pages/content/guides";
 import { DEFAULT_LOCALE, type Locale } from "@/lib/i18n/config";
 import { TRUST } from "@/lib/i18n/pages/trust";
 import { ROUTES } from "@/lib/i18n/routes";
@@ -211,6 +213,7 @@ function LocalizedFooter({ locale }: { locale: Exclude<Locale, "en"> }) {
   // This language's hubs, once it has pages (task S1); until then the English ones are linked.
   const templatesHub = hubPath("templates", locale);
   const industriesHub = hubPath("industries", locale);
+  const guidesHub = guideHubPath(locale);
   const home = ROUTES.home[locale];
   const year = new Date().getFullYear();
   return (
@@ -277,6 +280,11 @@ function LocalizedFooter({ locale }: { locale: Exclude<Locale, "en"> }) {
               {industriesHub && (
                 <Item href={industriesHub} track="industries">
                   {t.industries}
+                </Item>
+              )}
+              {guidesHub && GUIDE_TEXT[locale] && (
+                <Item href={guidesHub} track="guides">
+                  {GUIDE_TEXT[locale]!.footer}
                 </Item>
               )}
               <Item href={ROUTES.about[locale] ?? "/about"} track="about">

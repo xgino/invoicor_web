@@ -169,6 +169,16 @@
 /guides/how-to-invoice-as-a-freelancer
 /guides/how-to-make-an-invoice-on-iphone
 /guides/how-to-track-invoices
+/de/ratgeber
+/de/ratgeber/rechnung-schreiben
+/de/ratgeber/was-ist-eine-rechnung
+/de/ratgeber/rechnung-oder-quittung
+/de/ratgeber/angebot-oder-rechnung
+/de/ratgeber/zahlungsziel-30-tage
+/de/ratgeber/rechnung-versenden
+/de/ratgeber/rechnung-als-freelancer
+/de/ratgeber/rechnung-mit-dem-iphone
+/de/ratgeber/offene-rechnungen
 /nl/android
 /de/android
 /fr/android

@@ -9,7 +9,9 @@ import {
   getLocalTemplates,
   hubVersions,
 } from "@/lib/content-i18n";
-import { LOCALES, type Locale } from "@/lib/i18n/config";
+import { LOCALES, PREFIXED_LOCALES, type Locale } from "@/lib/i18n/config";
+import { getLocalGuides, guideHubPath, guidePath } from "@/lib/content-guides";
+import { GUIDE_TEXT } from "@/lib/i18n/pages/content/guides";
 import { ANDROID } from "@/lib/i18n/pages/android";
 import { CONTENT_TEXT } from "@/lib/i18n/pages/content";
 import { GENERATOR } from "@/lib/i18n/pages/generator";
@@ -73,6 +75,13 @@ export function pageSources(root = process.cwd()): Record<string, unknown> {
   // Guides (task S7) and the document generator pages (G2–G5): their own text, not the route file.
   for (const g of getGuides()) sources[`/guides/${g.slug}`] = g;
   if (getGuides().length) sources["/guides"] = getGuides().map(card);
+  // Guides in other languages, with their hubs.
+  for (const l of PREFIXED_LOCALES) {
+    const hub = guideHubPath(l);
+    if (!hub) continue;
+    for (const g of getLocalGuides(l)) sources[guidePath(l, g.slug)] = g;
+    sources[hub] = [GUIDE_TEXT[l]!.hub, getLocalGuides(l).map(card)];
+  }
   // Country pages (task S3): the English ones with their hub, and the local pages.
   for (const c of getCountries()) sources[`/${c.slug}`] = c;
   if (getCountries().length) sources["/countries"] = getCountries().map(card);
