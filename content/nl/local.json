@@ -2,6 +2,7 @@
   {
     "slug": "factuureisen",
     "kind": "country",
+    "translation_of": "invoice-generator-netherlands",
     "country": "Nederland",
     "title": "Factuureisen: wat moet er op je factuur? | Invoicor",
     "meta_description": "De factuureisen van de Belastingdienst: btw-id, KvK-nummer, factuurnummer, de vereenvoudigde factuur tot € 100, de KOR, btw verlegd en 7 jaar bewaren.",

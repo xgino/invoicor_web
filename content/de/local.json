@@ -2,6 +2,7 @@
   {
     "slug": "rechnung-pflichtangaben",
     "kind": "country",
+    "translation_of": "invoice-generator-germany",
     "country": "Deutschland",
     "title": "Pflichtangaben Rechnung: § 14 UStG und E-Rechnung | Invoicor",
     "meta_description": "Pflichtangaben einer Rechnung nach § 14 Abs. 4 UStG, Kleinbetragsrechnung, Kleinunternehmer seit 2025 und bis wann ein PDF an Firmen noch erlaubt ist.",

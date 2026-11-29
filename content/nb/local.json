@@ -2,6 +2,7 @@
   {
     "slug": "krav-til-faktura",
     "kind": "country",
+    "translation_of": "invoice-generator-norway",
     "country": "Norge",
     "title": "Krav til faktura i Norge (bokføringsforskriften) | Invoicor",
     "meta_description": "Hva en faktura må inneholde etter bokføringsforskriften: org.nr. med MVA, nummer, forfall og mva-satser, EHF og e-faktura fra 2027.",

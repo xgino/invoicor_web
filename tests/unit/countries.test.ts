@@ -2,7 +2,14 @@ import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { contentRoutes } from "@/components/sections/content/localized";
-import { countrySchema, getCountries, getLocalPages, presetHref } from "@/lib/content-countries";
+import {
+  countrySchema,
+  countryVersions,
+  getCountries,
+  getLocalPages,
+  localVersions,
+  presetHref,
+} from "@/lib/content-countries";
 import { PREFIXED_LOCALES } from "@/lib/i18n/config";
 import { localizedPaths } from "@/lib/i18n/routes";
 
@@ -54,6 +61,18 @@ describe("country pages", () => {
         .map((p) => `/${l}/${p.slug}`);
     });
     expect(clashes).toEqual([]);
+  });
+
+  it("pairs a local page and its English country page both ways (hreflang)", () => {
+    for (const l of PREFIXED_LOCALES)
+      for (const p of getLocalPages(l)) {
+        const v = localVersions(l, p.slug);
+        expect(v[l]).toBe(`/${l}/${p.slug}`);
+        if (p.translation_of) {
+          expect(v.en).toBe(`/${p.translation_of}`);
+          expect(countryVersions(p.translation_of)[l]).toBe(`/${l}/${p.slug}`);
+        } else expect(v.en).toBeUndefined();
+      }
   });
 
   it("opens the generator with the country's currency and tax rate", () => {

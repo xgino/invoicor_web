@@ -2,6 +2,7 @@
   {
     "slug": "requisitos-factura",
     "kind": "country",
+    "translation_of": "invoice-generator-spain",
     "country": "España",
     "title": "Requisitos de una factura en España (2026) | Invoicor",
     "meta_description": "Qué datos debe llevar una factura completa en España: numeración, NIF, IVA, retención de IRPF, y qué cambia con Verifactu y la factura electrónica.",

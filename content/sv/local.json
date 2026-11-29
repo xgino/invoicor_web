@@ -2,6 +2,7 @@
   {
     "slug": "vad-ska-sta-pa-en-faktura",
     "kind": "country",
+    "translation_of": "invoice-generator-sweden",
     "country": "Sverige",
     "title": "Vad ska stå på en faktura? Skatteverkets krav | Invoicor",
     "meta_description": "Vad en faktura ska innehålla enligt momslagen: fullständig och förenklad faktura, gränsen 4 000 kr, F-skatt, omvänd moms och momssatser 2026.",

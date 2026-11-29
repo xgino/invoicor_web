@@ -1,6 +1,11 @@
 import { absoluteUrl } from "@/lib/config";
 import { getComparisons, getGuides, getIndustries, getTemplates } from "@/lib/content";
-import { getCountries, getLocalPages } from "@/lib/content-countries";
+import {
+  countryVersions,
+  getCountries,
+  getLocalPages,
+  localVersions,
+} from "@/lib/content-countries";
 import { pageUpdated } from "@/lib/page-dates";
 import {
   contentPath,
@@ -121,9 +126,14 @@ export function sitemapEntries(): Record<SitemapType, SitemapEntry[]> {
     // Task S3: the English country pages (with their hub) and the local pages in every language.
     countries: [
       ...(getCountries().length
-        ? [entry("/countries"), ...getCountries().map((c) => entry(`/${c.slug}`))]
+        ? [
+            entry("/countries"),
+            ...getCountries().map((c) => entry(`/${c.slug}`, countryVersions(c.slug))),
+          ]
         : []),
-      ...PREFIXED_LOCALES.flatMap((l) => getLocalPages(l).map((p) => entry(`/${l}/${p.slug}`))),
+      ...PREFIXED_LOCALES.flatMap((l) =>
+        getLocalPages(l).map((p) => entry(`/${l}/${p.slug}`, localVersions(l, p.slug))),
+      ),
     ],
   };
 }

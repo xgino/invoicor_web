@@ -3,7 +3,7 @@ import { HubPage } from "@/components/sections/content/hub";
 import { IndustryView } from "@/components/sections/content/IndustryView";
 import { TemplateView, firstSentence } from "@/components/sections/content/TemplateView";
 import { text } from "@/lib/content";
-import { getLocalPage, getLocalPages } from "@/lib/content-countries";
+import { getLocalPage, getLocalPages, localVersions } from "@/lib/content-countries";
 import { pageUpdated } from "@/lib/page-dates";
 import {
   contentPath,
@@ -106,7 +106,12 @@ export function contentMeta(l: Locale, route: ContentRoute) {
     }
     case "local": {
       const d = getLocalPage(l, route.slug)!;
-      return { title: d.title, description: d.meta_description, path: `/${l}/${d.slug}` };
+      return {
+        title: d.title,
+        description: d.meta_description,
+        path: `/${l}/${d.slug}`,
+        languages: localVersions(l, d.slug),
+      };
     }
   }
 }

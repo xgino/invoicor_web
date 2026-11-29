@@ -2,6 +2,7 @@
   {
     "slug": "mentions-obligatoires-facture",
     "kind": "country",
+    "translation_of": "invoice-generator-france",
     "country": "France",
     "title": "Mentions obligatoires sur une facture (2026) | Invoicor",
     "meta_description": "Mentions obligatoires d'une facture en France : numéro, dates, SIREN, TVA, pénalités, indemnité de 40 €, art. 293 B et facture électronique 2026-2027.",

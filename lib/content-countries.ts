@@ -22,6 +22,9 @@ import svLocal from "@/content/sv/local.json";
 import countriesJson from "@/content/countries.json";
 import type { Locale } from "@/lib/i18n/config";
 
+/** The sections of the /countries hub, in order. */
+export const REGIONS = ["Europe", "Asia-Pacific", "Middle East and Africa", "Americas"] as const;
+
 const kebab = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const titled = z.object({ title: z.string().min(1), text: z.string().min(1) });
 
@@ -35,6 +38,8 @@ export const countrySchema = z.looseObject({
   kind: z.enum(["country", "topic"]),
   /** The country or area, in the page's language ("United Kingdom", "EU"), for the hub card. */
   country: z.string().min(1),
+  /** English country pages: the hub section the page is listed under. */
+  region: z.enum(REGIONS).optional(),
   /** The short answer at the top, 2–3 sentences. */
   answer: z.string().min(1),
   /** The free generator opened for this country: its currency and standard tax rate. */
@@ -77,6 +82,12 @@ export const countrySchema = z.looseObject({
   links: z
     .array(z.object({ title: z.string().min(1), href: z.string().regex(/^\/[a-z0-9/-]*$/) }))
     .default([]),
+  /**
+   * A local page only: the English country page with the same rules (its slug), e.g.
+   * "invoice-generator-germany" for /de/rechnung-pflichtangaben. The two list each other as
+   * language versions (hreflang, the sitemap, the language switcher).
+   */
+  translation_of: z.string().regex(kebab).optional(),
   /** Headings in the page's language; English pages may leave them out. */
   labels: z
     .object({
@@ -118,6 +129,8 @@ function parse(name: string, raw: unknown, needLabels: boolean): CountryEntry[] 
     if (seen.has(e.slug)) throw new Error(`content/${name}: duplicate slug ${e.slug}`);
     seen.add(e.slug);
     if (needLabels && !e.labels) throw new Error(`content/${name} ${e.slug}: needs its labels`);
+    if (!needLabels && e.translation_of)
+      throw new Error(`content/${name} ${e.slug}: only a local page names its English page`);
   }
   return result.data;
 }
@@ -146,6 +159,39 @@ export const getLocalPages = (l: Locale): CountryEntry[] =>
   l === "en" ? [] : (LOCAL[l as Exclude<Locale, "en">] ?? []);
 export const getLocalPage = (l: Locale, slug: string) =>
   getLocalPages(l).find((c) => c.slug === slug);
+
+/**
+ * An English country page's URL in every language it has a local page in (hreflang, the
+ * sitemap). Only pages that exist: a local page naming a missing English page fails the build.
+ */
+export function countryVersions(englishSlug: string): Partial<Record<Locale, string>> {
+  const out: Partial<Record<Locale, string>> = { en: `/${englishSlug}` };
+  for (const [l, pages] of Object.entries(LOCAL) as Array<[Locale, CountryEntry[]]>) {
+    const p = pages.find((e) => e.translation_of === englishSlug);
+    if (p) out[l] = `/${l}/${p.slug}`;
+  }
+  return out;
+}
+
+/** A local page's language versions: its English page's, or just itself without one. */
+export function localVersions(l: Locale, slug: string): Partial<Record<Locale, string>> {
+  const p = getLocalPage(l, slug);
+  return p?.translation_of ? countryVersions(p.translation_of) : { [l]: `/${l}/${slug}` };
+}
+
+for (const [l, pages] of Object.entries(LOCAL)) {
+  const named = new Set<string>();
+  for (const p of pages) {
+    if (!p.translation_of) continue;
+    if (!getCountry(p.translation_of))
+      throw new Error(
+        `content/${l}/local.json ${p.slug}: translation_of "${p.translation_of}" isn't an English country page`,
+      );
+    if (named.has(p.translation_of))
+      throw new Error(`content/${l}/local.json: two pages name ${p.translation_of}`);
+    named.add(p.translation_of);
+  }
+}
 
 /** The free generator, opened with this page's preset (?currency=&tax=). */
 export function presetHref(generatorPath: string, e: CountryEntry): string {

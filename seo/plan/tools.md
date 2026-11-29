@@ -327,6 +327,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Group:** TL46–TL54 · **Score:** not scored · **Intent:** tool · **Languages:** en-only
 - **Write about:** Needs code. Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. 9% add and remove (the rate since 2024: check), registration threshold as a note. Source: IRAS.
 - **Don't write about:** What /invoice-generator-singapore already explains (link it); rates without a source and date.
+- **Already covered (link, don't repeat):** /invoice-generator-singapore (“gst invoice singapore”)
 - **Notes:** links: /invoice-generator-singapore, the tools hub
 
 #### TL53 · /tools/india-gst-calculator

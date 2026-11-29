@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { HubPage } from "@/components/sections/content/hub";
-import { getCountries, getCountry } from "@/lib/content-countries";
+import { countryVersions, getCountries, getCountry, REGIONS } from "@/lib/content-countries";
 import { pageUpdated } from "@/lib/page-dates";
 import { buildMetadata } from "@/lib/seo";
 import { CountryView } from "./CountryView";
@@ -23,7 +23,12 @@ export const HUB = { name: "Invoicing by country", href: "/countries" };
 export function countryMetadata(slug: string): Metadata {
   const d = getCountry(slug);
   if (!d) throw new Error(`content/countries.json has no "${slug}"`);
-  return buildMetadata({ title: d.title, description: d.meta_description, path: `/${d.slug}` });
+  return buildMetadata({
+    title: d.title,
+    description: d.meta_description,
+    path: `/${d.slug}`,
+    languages: countryVersions(d.slug),
+  });
 }
 
 export function CountryPage({ slug }: { slug: string }) {
@@ -49,14 +54,15 @@ export function CountriesHub() {
       title="Invoice requirements by country."
       subtitle="What an invoice must show where you or your client are, with the official source for every rule."
       items={[
-        ...all.filter((c) => c.kind === "country"),
+        ...REGIONS.flatMap((r) => all.filter((c) => c.kind === "country" && c.region === r)),
+        ...all.filter((c) => c.kind === "country" && !c.region),
         ...all.filter((c) => c.kind === "topic"),
       ].map((c) => ({
         href: `/${c.slug}`,
         eyebrow: c.country,
         title: c.h1,
         text: c.subtitle,
-        group: c.kind === "country" ? "Countries" : "Cross-border invoicing",
+        group: c.kind === "topic" ? "Cross-border invoicing" : (c.region ?? "Countries"),
       }))}
       cta="See the rules"
       campaign="countries-hub"

@@ -2,6 +2,7 @@
   {
     "slug": "krav-til-faktura",
     "kind": "country",
+    "translation_of": "invoice-generator-denmark",
     "country": "Danmark",
     "title": "Krav til faktura i Danmark (momsbekendtgørelsen) | Invoicor",
     "meta_description": "Krav til en dansk faktura: fuld og forenklet faktura, CVR-nr., nummerering og moms, digital bogføring og e-faktura til det offentlige.",

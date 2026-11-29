@@ -169,7 +169,7 @@
   },
   "/countries": {
     "updated": "2026-11-29",
-    "hash": "cddeb50652dded7f"
+    "hash": "87c5fca9ff80da51"
   },
   "/da": {
     "updated": "2026-11-18",
@@ -193,7 +193,7 @@
   },
   "/da/krav-til-faktura": {
     "updated": "2026-11-29",
-    "hash": "587e6d51b06e21a3"
+    "hash": "a25e83344284e035"
   },
   "/da/lav-faktura": {
     "updated": "2026-11-28",
@@ -377,7 +377,7 @@
   },
   "/de/rechnung-pflichtangaben": {
     "updated": "2026-11-29",
-    "hash": "83b38d03e21809f9"
+    "hash": "7562e4148c728c32"
   },
   "/de/tools": {
     "updated": "2026-11-18",
@@ -609,7 +609,7 @@
   },
   "/es/requisitos-factura": {
     "updated": "2026-11-29",
-    "hash": "5620d2d4557c3499"
+    "hash": "1f041851c5b8da62"
   },
   "/es/sobre-nosotros": {
     "updated": "2026-11-28",
@@ -641,7 +641,7 @@
   },
   "/fr/mentions-obligatoires-facture": {
     "updated": "2026-11-29",
-    "hash": "b8c8a0611ed1c683"
+    "hash": "dc509979b0742057"
   },
   "/fr/modeles": {
     "updated": "2026-11-28",
@@ -1029,27 +1029,91 @@
   },
   "/invoice-generator-australia": {
     "updated": "2026-11-29",
-    "hash": "330960233d95442c"
+    "hash": "869e7650a15d05da"
+  },
+  "/invoice-generator-austria": {
+    "updated": "2026-11-29",
+    "hash": "482b284f3dcb6f9d"
   },
   "/invoice-generator-canada": {
     "updated": "2026-11-29",
-    "hash": "b21236f4ecc800f3"
+    "hash": "0c3525ac7a7184d6"
+  },
+  "/invoice-generator-cyprus": {
+    "updated": "2026-11-29",
+    "hash": "0a873ecd3b50e0a0"
+  },
+  "/invoice-generator-denmark": {
+    "updated": "2026-11-29",
+    "hash": "444e58f9e080cff9"
+  },
+  "/invoice-generator-finland": {
+    "updated": "2026-11-29",
+    "hash": "ebeccbbbe0103734"
+  },
+  "/invoice-generator-france": {
+    "updated": "2026-11-29",
+    "hash": "e071bf3230b0fa75"
+  },
+  "/invoice-generator-germany": {
+    "updated": "2026-11-29",
+    "hash": "f34ffed3f469efe6"
+  },
+  "/invoice-generator-hong-kong": {
+    "updated": "2026-11-29",
+    "hash": "67cc2ffd02875512"
   },
   "/invoice-generator-ireland": {
     "updated": "2026-11-29",
-    "hash": "8016417a2ac5f464"
+    "hash": "23df4ad2adf93b5a"
+  },
+  "/invoice-generator-malta": {
+    "updated": "2026-11-29",
+    "hash": "bc848ec8fdc66915"
+  },
+  "/invoice-generator-netherlands": {
+    "updated": "2026-11-29",
+    "hash": "a4f7675730c029a7"
   },
   "/invoice-generator-new-zealand": {
     "updated": "2026-11-29",
-    "hash": "c78e8e58e2ff5ad5"
+    "hash": "c1b57f60ef51929b"
+  },
+  "/invoice-generator-nigeria": {
+    "updated": "2026-11-29",
+    "hash": "6159062224cf5da4"
+  },
+  "/invoice-generator-norway": {
+    "updated": "2026-11-29",
+    "hash": "ee8ecbcc34a52c90"
+  },
+  "/invoice-generator-singapore": {
+    "updated": "2026-11-29",
+    "hash": "cee22aad52d35e76"
   },
   "/invoice-generator-south-africa": {
     "updated": "2026-11-29",
-    "hash": "5ee6efc7720cf70b"
+    "hash": "6c32ee7cb007214a"
+  },
+  "/invoice-generator-spain": {
+    "updated": "2026-11-29",
+    "hash": "9fd7e5d01a933678"
+  },
+  "/invoice-generator-sweden": {
+    "updated": "2026-11-29",
+    "hash": "e17e5f41d80f5b2d"
+  },
+  "/invoice-generator-switzerland": {
+    "updated": "2026-11-29",
+    "hash": "13f0324ef008c16b"
+  },
+  "/invoice-generator-uae": {
+    "updated": "2026-11-29",
+    "hash": "d6b417ebc9adf855"
   },
   "/invoice-generator-uk": {
     "updated": "2026-11-29",
-    "hash": "58cf577295acee84"
+    "hash": "44882fa722b4418d"
   },
   "/it": {
     "updated": "2026-11-18",
@@ -1109,7 +1173,7 @@
   },
   "/nb/krav-til-faktura": {
     "updated": "2026-11-29",
-    "hash": "4d9ead2a35898ada"
+    "hash": "593f3591fb9992ac"
   },
   "/nb/lag-faktura": {
     "updated": "2026-11-28",
@@ -1205,7 +1269,7 @@
   },
   "/nl/factuureisen": {
     "updated": "2026-11-29",
-    "hash": "75995f1ba37919db"
+    "hash": "ef3b8fcbc42ad81f"
   },
   "/nl/gratis-factuur-maken": {
     "updated": "2026-11-28",
@@ -1477,7 +1541,7 @@
   },
   "/sv/vad-ska-sta-pa-en-faktura": {
     "updated": "2026-11-29",
-    "hash": "86f490f8d43a1e11"
+    "hash": "ae0d7ee13efb2f62"
   },
   "/sv/verktyg": {
     "updated": "2026-11-18",
