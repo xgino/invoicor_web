@@ -8,7 +8,7 @@
 > exists today: [PAGES.md](PAGES.md). Data: [pages/](pages/) (`id`, `brief`,
 > `avoid`), groups and tasks: `scripts/pages-items.mjs`. After any change: `npm run pages`.
 
-**477 / 4,000 pages live** (12%) · planned: 625 English and local pages + 5,478 language versions · **6,580 when everything is built** (fewer after the demand gate parks the weak ones)
+**490 / 4,000 pages live** (12%) · planned: 607 English and local pages + 5,428 language versions · **6,525 when everything is built** (fewer after the demand gate parks the weak ones)
 
 ## How to run
 
@@ -39,7 +39,7 @@ Say which: "do D4" (one page and its language versions), "do D4-de" (one languag
 | [Invoice types (general documents)](#invoice-types-general-documents-d) | D1–D30 | 2 | 16 | 10 | 65/156 |
 | [Industry pages ("invoice app for …")](#industry-pages-invoice-app-for--i) | I1–I239 | 20 | 47 | 102 | 10/1427 |
 | [Compare pages ("{competitor} alternative")](#compare-pages-competitor-alternative-c) | C1–C97 | 11 | 36 | 57 | none |
-| [Free tools](#free-tools-tl) | TL1–TL113 | 10 | 4 | 89 | 40/730 |
+| [Free tools](#free-tools-tl) | TL1–TL113 | 10 | 17 | 71 | 40/680 |
 | [Country pages (English)](#country-pages-english-ct) | CT1–CT39 | 6 | 23 | 16 | 0/10 |
 | [Local pages (in the country's own language)](#local-pages-in-the-countrys-own-language-lo) | LO1–LO74 | 8 | 4 | 60 | none |
 | [Generators](#generators-g) | G1–G10 | 3 | 9 | 0 | 10/90 |
@@ -48,25 +48,25 @@ Say which: "do D4" (one page and its language versions), "do D4-de" (one languag
 
 ## Best next (by score)
 
-The groups that can be built now (no task in the way), best first: the average `score` of their planned pages (blank counts as 3; how to score: [RULES.md §3](RULES.md#3-planning-new-items)), ties in the suggested order below. 205 of 625 planned pages are scored.
+The groups that can be built now (no task in the way), best first: the average `score` of their planned pages (blank counts as 3; how to score: [RULES.md §3](RULES.md#3-planning-new-items)), ties in the suggested order below. 192 of 607 planned pages are scored.
 
 | # | Group | Pages to build | Score | Scored |
 |---|---|---|---|---|
-| 1 | [T51–T60](#t51t60-10-trades-notary-home-inspection-it-services-) 10 trades: notary, home inspection, IT services … | 10 | 3.2 | 3/10 |
-| 2 | [TL5–TL15](#tl5tl15-free-tools-i) Free tools I | 11 | 3.2 | 6/11 |
+| 1 | [TL5–TL15](#tl5tl15-free-tools-i) Free tools I | 3 | 3.3 | 1/3 |
+| 2 | [T51–T60](#t51t60-10-trades-notary-home-inspection-it-services-) 10 trades: notary, home inspection, IT services … | 10 | 3.2 | 3/10 |
 | 3 | [I138–I143](#i138i143-one-trade-per-page-split-the-combined-industry-pages) One trade per page: split the combined industry pages | 6 | 3.2 | 3/6 |
 | 4 | [T101–T120](#t101t120-professional-wellness-care) Professional, wellness, care | 20 | 3.1 | 8/20 |
 | 5 | [B1–B20](#b1b20-billing-types-i) Billing types I | 17 | 3.1 | 6/17 |
 | 6 | [T81–T100](#t81t100-makers-repair-transport-events) Makers, repair, transport, events | 20 | 3.0 | 3/20 |
-| 7 | [T61–T80](#t61t80-home-and-property-services) Home and property services | 20 | 3.0 | 0/20 |
-| 8 | [I153–I162](#i153i162-specialist-contractors) Specialist contractors | 4 | 3.0 | 2/4 |
-| 9 | [LO13–LO32](#lo13lo32-local-rivals-in-their-own-language-hl9) Local rivals, in their own language (HL9) | 20 | 3.0 | 0/20 |
-| 10 | [LO1–LO12](#lo1lo12-invoice-rules-per-country-in-its-own-language) Invoice rules per country, in its own language | 1 | 3.0 | 0/1 |
-| 11 | [LO33–LO40](#lo33lo40-payment-reminders-and-the-fees-the-law-allows) Payment reminders and the fees the law allows | 8 | 3.0 | 0/8 |
-| 12 | [TL55–TL62](#tl55tl62-tax-tools-for-the-self-employed) Tax tools for the self-employed | 8 | 3.0 | 2/8 |
-| 13 | [TL46–TL54](#tl46tl54-vat-and-gst-calculators-per-country-english) VAT and GST calculators per country (English) | 9 | 3.0 | 0/9 |
-| 14 | [D21–D30](#d21d30-invoice-types-ii-special-cases-self-billing-revised-paid-po-) Invoice types II: special cases (self-billing, revised, paid, PO …) | 10 | 3.0 | 0/10 |
-| 15 | [LO41–LO45](#lo41lo45-e-invoicing-when-a-pdf-stops-being-enough) E-invoicing: when a PDF stops being enough | 5 | 3.0 | 0/5 |
+| 7 | [TL63–TL75](#tl63tl75-payment-fees-terms-and-payment-details) Payment fees, terms and payment details | 3 | 3.0 | 0/3 |
+| 8 | [T61–T80](#t61t80-home-and-property-services) Home and property services | 20 | 3.0 | 0/20 |
+| 9 | [I153–I162](#i153i162-specialist-contractors) Specialist contractors | 4 | 3.0 | 2/4 |
+| 10 | [LO13–LO32](#lo13lo32-local-rivals-in-their-own-language-hl9) Local rivals, in their own language (HL9) | 20 | 3.0 | 0/20 |
+| 11 | [LO1–LO12](#lo1lo12-invoice-rules-per-country-in-its-own-language) Invoice rules per country, in its own language | 1 | 3.0 | 0/1 |
+| 12 | [LO33–LO40](#lo33lo40-payment-reminders-and-the-fees-the-law-allows) Payment reminders and the fees the law allows | 8 | 3.0 | 0/8 |
+| 13 | [TL55–TL62](#tl55tl62-tax-tools-for-the-self-employed) Tax tools for the self-employed | 8 | 3.0 | 2/8 |
+| 14 | [TL46–TL54](#tl46tl54-vat-and-gst-calculators-per-country-english) VAT and GST calculators per country (English) | 9 | 3.0 | 0/9 |
+| 15 | [D21–D30](#d21d30-invoice-types-ii-special-cases-self-billing-revised-paid-po-) Invoice types II: special cases (self-billing, revised, paid, PO …) | 10 | 3.0 | 0/10 |
 
 And 46 more ready groups. Waiting for a task: **S4** (TL26–TL45, TL76–TL90, TL91–TL106, TL107–TL113) · **S5** (P16–P19).
 
@@ -1251,18 +1251,18 @@ Rules: [RULES.md § TL · Free tools](RULES.md#tl--free-tools) · every brief: [
 
 ### TL5–TL15: Free tools I
 
-- [ ] **TL5–TL15** · 0/11 live · [languages](#tl5tl15-in-every-language): 0/90
+- [ ] **TL5–TL15** · 8/11 live · [languages](#tl5tl15-in-every-language): 0/90
   - [ ] **TL6** [/tools/late-payment-interest-calculator](plan/tools.md#tl6--toolslate-payment-interest-calculator) late payment interest calculator · score 4
-  - [ ] **TL10** [/tools/markup-calculator](plan/tools.md#tl10--toolsmarkup-calculator) markup calculator · score 4
-  - [ ] **TL11** [/tools/profit-margin-calculator](plan/tools.md#tl11--toolsprofit-margin-calculator) profit margin calculator · score 4
+  - [x] **TL10** [/tools/markup-calculator](https://invoicor.com/tools/markup-calculator) markup calculator
+  - [x] **TL11** [/tools/profit-margin-calculator](https://invoicor.com/tools/profit-margin-calculator) profit margin calculator
   - [ ] **TL5** [/tools/iban-checker](plan/tools.md#tl5--toolsiban-checker) iban checker
-  - [ ] **TL7** [/tools/due-date-calculator](plan/tools.md#tl7--toolsdue-date-calculator) invoice due date calculator · score 3
-  - [ ] **TL8** [/tools/invoice-number-generator](plan/tools.md#tl8--toolsinvoice-number-generator) invoice number generator · score 3
-  - [ ] **TL9** [/tools/discount-calculator](plan/tools.md#tl9--toolsdiscount-calculator) discount calculator
-  - [ ] **TL12** [/tools/deposit-calculator](plan/tools.md#tl12--toolsdeposit-calculator) deposit calculator
-  - [ ] **TL13** [/tools/retainage-calculator](plan/tools.md#tl13--toolsretainage-calculator) retainage calculator
+  - [x] **TL7** [/tools/due-date-calculator](https://invoicor.com/tools/due-date-calculator) invoice due date calculator
+  - [x] **TL8** [/tools/invoice-number-generator](https://invoicor.com/tools/invoice-number-generator) invoice number generator
+  - [x] **TL13** [/tools/retainage-calculator](https://invoicor.com/tools/retainage-calculator) retainage calculator
   - [ ] **TL15** [/tools/vat-number-checker](plan/tools.md#tl15--toolsvat-number-checker) eu vat number checker
-  - [ ] **TL14** [/tools/sales-tax-calculator](plan/tools.md#tl14--toolssales-tax-calculator) sales tax calculator · score 2
+  - [x] **TL9** [/tools/discount-calculator](https://invoicor.com/tools/discount-calculator) discount calculator
+  - [x] **TL12** [/tools/deposit-calculator](https://invoicor.com/tools/deposit-calculator) deposit calculator
+  - [x] **TL14** [/tools/sales-tax-calculator](https://invoicor.com/tools/sales-tax-calculator) sales tax calculator
 
 ### TL16–TL25: Free tools II
 
@@ -1329,20 +1329,20 @@ Rules: [RULES.md § TL · Free tools](RULES.md#tl--free-tools) · every brief: [
 
 ### TL63–TL75: Payment fees, terms and payment details
 
-- [ ] **TL63–TL75** · 0/13 live · [languages](#tl63tl75-in-every-language): 0/130
-  - [ ] **TL63** [/tools/paypal-fee-calculator](plan/tools.md#tl63--toolspaypal-fee-calculator) paypal fee calculator · score 4
-  - [ ] **TL64** [/tools/stripe-fee-calculator](plan/tools.md#tl64--toolsstripe-fee-calculator) stripe fee calculator · score 4
-  - [ ] **TL65** [/tools/square-fee-calculator](plan/tools.md#tl65--toolssquare-fee-calculator) square fee calculator · score 4
+- [ ] **TL63–TL75** · 5/8 live · 5 parked · [languages](#tl63tl75-in-every-language): 0/80
+  - [x] **TL63** [/tools/paypal-fee-calculator](https://invoicor.com/tools/paypal-fee-calculator) paypal fee calculator
+  - [x] **TL64** [/tools/stripe-fee-calculator](https://invoicor.com/tools/stripe-fee-calculator) stripe fee calculator
+  - [x] **TL65** [/tools/square-fee-calculator](https://invoicor.com/tools/square-fee-calculator) square fee calculator
   - [ ] **TL66** [/tools/credit-card-surcharge-calculator](plan/tools.md#tl66--toolscredit-card-surcharge-calculator) credit card surcharge calculator
-  - [ ] **TL67** [/tools/early-payment-discount-calculator](plan/tools.md#tl67--toolsearly-payment-discount-calculator) early payment discount calculator
-  - [ ] **TL69** [/tools/prorated-invoice-calculator](plan/tools.md#tl69--toolsprorated-invoice-calculator) prorated invoice calculator
+  - [x] **TL67** [/tools/early-payment-discount-calculator](https://invoicor.com/tools/early-payment-discount-calculator) early payment discount calculator
+  - [x] **TL69** [/tools/prorated-invoice-calculator](https://invoicor.com/tools/prorated-invoice-calculator) prorated invoice calculator
   - [ ] **TL72** [/tools/sepa-qr-code-generator](plan/tools.md#tl72--toolssepa-qr-code-generator) sepa qr code generator
   - [ ] **TL73** [/tools/swiss-qr-bill-generator](plan/tools.md#tl73--toolsswiss-qr-bill-generator) swiss qr bill generator
-  - [ ] **TL68** [/tools/invoice-factoring-calculator](plan/tools.md#tl68--toolsinvoice-factoring-calculator) invoice factoring calculator · score 2
-  - [ ] **TL70** [/tools/business-days-calculator](plan/tools.md#tl70--toolsbusiness-days-calculator) business days calculator · score 2
-  - [ ] **TL71** [/tools/dso-calculator](plan/tools.md#tl71--toolsdso-calculator) days sales outstanding calculator · score 2
-  - [ ] **TL74** [/tools/amount-in-words-converter](plan/tools.md#tl74--toolsamount-in-words-converter) amount in words converter · score 2
-  - [ ] **TL75** [/tools/invoice-currency-converter](plan/tools.md#tl75--toolsinvoice-currency-converter) invoice currency converter · score 2
+  - ~~**TL68** /tools/invoice-factoring-calculator~~ parked: parked 2026-11-29 (plan review): factoring searchers are mostly finance teams comparing lenders, and the result isn't an invoice amount (fit); links: /templates/trucking, the tools hub
+  - ~~**TL70** /tools/business-days-calculator~~ parked: parked 2026-11-29 (plan review): searchers are mostly employees and planners, and public-holiday lists per country and year would need constant upkeep (fit, cost); links: /tools/due-date-calculator, the tools hub
+  - ~~**TL71** /tools/dso-calculator~~ parked: parked 2026-11-29 (plan review): DSO is a finance-team metric; it can't lead to the generator (fit); links: /tools/late-payment-interest-calculator, the tools hub
+  - ~~**TL74** /tools/amount-in-words-converter~~ parked: parked 2026-11-29 (plan review): mostly cheque writers; Invoicor's PDF has no amount-in-words line (fit); links: the tools hub, the free generator
+  - ~~**TL75** /tools/invoice-currency-converter~~ parked: parked 2026-11-29 (plan review): currency converters are dominated by banks and Google, and live rates need a source decision (fit, odds); links: /templates/international-invoice, the tools hub
 
 ### TL76–TL90: Job costing and materials for contractors
 
@@ -2392,18 +2392,18 @@ Tax tools for the self-employed · 3 pages
 
 ### TL63–TL75 in every language
 
-Payment fees, terms and payment details · 13 pages
+Payment fees, terms and payment details · 8 pages
 
-- [ ] [**TL63–TL75 in German**](plan/languages/de.md#tl63tl75-in-german) · 0/13
-- [ ] [**TL63–TL75 in Spanish**](plan/languages/es.md#tl63tl75-in-spanish) · 0/13
-- [ ] [**TL63–TL75 in French**](plan/languages/fr.md#tl63tl75-in-french) · 0/13
-- [ ] [**TL63–TL75 in Dutch**](plan/languages/nl.md#tl63tl75-in-dutch) · 0/13
-- [ ] [**TL63–TL75 in Swedish**](plan/languages/sv.md#tl63tl75-in-swedish) · 0/13
-- [ ] [**TL63–TL75 in Danish**](plan/languages/da.md#tl63tl75-in-danish) · 0/13
-- [ ] [**TL63–TL75 in Norwegian (Bokmål)**](plan/languages/nb.md#tl63tl75-in-norwegian-bokmål) · 0/13
-- [ ] [**TL63–TL75 in Italian**](plan/languages/it.md#tl63tl75-in-italian) · 0/13
-- [ ] [**TL63–TL75 in Portuguese**](plan/languages/pt.md#tl63tl75-in-portuguese) · 0/13
-- [ ] [**TL63–TL75 in Polish**](plan/languages/pl.md#tl63tl75-in-polish) · 0/13
+- [ ] [**TL63–TL75 in German**](plan/languages/de.md#tl63tl75-in-german) · 0/8
+- [ ] [**TL63–TL75 in Spanish**](plan/languages/es.md#tl63tl75-in-spanish) · 0/8
+- [ ] [**TL63–TL75 in French**](plan/languages/fr.md#tl63tl75-in-french) · 0/8
+- [ ] [**TL63–TL75 in Dutch**](plan/languages/nl.md#tl63tl75-in-dutch) · 0/8
+- [ ] [**TL63–TL75 in Swedish**](plan/languages/sv.md#tl63tl75-in-swedish) · 0/8
+- [ ] [**TL63–TL75 in Danish**](plan/languages/da.md#tl63tl75-in-danish) · 0/8
+- [ ] [**TL63–TL75 in Norwegian (Bokmål)**](plan/languages/nb.md#tl63tl75-in-norwegian-bokmål) · 0/8
+- [ ] [**TL63–TL75 in Italian**](plan/languages/it.md#tl63tl75-in-italian) · 0/8
+- [ ] [**TL63–TL75 in Portuguese**](plan/languages/pt.md#tl63tl75-in-portuguese) · 0/8
+- [ ] [**TL63–TL75 in Polish**](plan/languages/pl.md#tl63tl75-in-polish) · 0/8
 
 ### TL76–TL90 in every language
 

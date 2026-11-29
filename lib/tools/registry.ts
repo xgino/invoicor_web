@@ -1,6 +1,7 @@
 import type { Locale } from "@/lib/i18n/config";
 import { TOOLS_TEXT } from "@/lib/i18n/pages/tools";
 import { ROUTES } from "@/lib/i18n/routes";
+import { type ExtraTool, TOOL_ICON_NAMES, extraPath, getExtraTools } from "./extra";
 
 /**
  * Every free tool (ROADMAP T1, HL2), in the order the /tools hub shows them. Used by the hub, the
@@ -10,27 +11,45 @@ import { ROUTES } from "@/lib/i18n/routes";
 export type ToolKey = "generator" | "vat" | "hours" | "rate";
 
 export interface Tool {
-  key: ToolKey;
+  /** A translated tool's key, or a TL tool's key from content/tools.json. */
+  key: ToolKey | string;
   href: string;
   name: string;
   short: string;
-  icon: "FileText" | "Percent" | "Clock" | "TrendingUp";
+  icon: "FileText" | "Percent" | "Clock" | "TrendingUp" | (typeof TOOL_ICON_NAMES)[number];
   featured?: boolean;
+  /** The hub section (TL tools); the translated tools come first, without one. */
+  group?: ExtraTool["group"];
 }
 
-const LIST: Array<Pick<Tool, "key" | "icon" | "featured">> = [
+const LIST: Array<{ key: ToolKey; icon: Tool["icon"]; featured?: boolean }> = [
   { key: "generator", icon: "FileText", featured: true },
   { key: "vat", icon: "Percent" },
   { key: "hours", icon: "Clock" },
   { key: "rate", icon: "TrendingUp" },
 ];
 
-/** The tools that exist in this language, with their local URL, name and description. */
+/**
+ * The tools that exist in this language, with their local URL, name and description: the
+ * translated ones, then (English only, for now) the TL tools.
+ */
 export function toolsFor(locale: Locale): Tool[] {
-  return LIST.flatMap((t) => {
+  const core = LIST.flatMap((t) => {
     const href = ROUTES[t.key][locale];
     return href ? [{ ...t, href, ...TOOLS_TEXT[locale].tools[t.key] }] : [];
   });
+  if (locale !== "en") return core;
+  return [
+    ...core,
+    ...getExtraTools().map((t) => ({
+      key: t.key,
+      href: extraPath(t),
+      name: t.name,
+      short: t.short,
+      icon: t.icon,
+      group: t.group,
+    })),
+  ];
 }
 
 /** The English tools (sitemap, llms.txt). */

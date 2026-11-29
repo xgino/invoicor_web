@@ -3872,7 +3872,7 @@
 ### TL7-sv · /tools/due-date-calculator → Swedish
 
 - [ ] **Live in sv**
-- **English page:** [invoice due date calculator](../tools.md#tl7--toolsdue-date-calculator) (planned: write the English page first)
+- **English page:** [invoice due date calculator](https://invoicor.com/tools/due-date-calculator) (live: use it as the source)
 - **Search words:** "räkna ut [invoice due date, in Swedish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. Invoice date + terms (due on receipt, Net 7/15/30/60, end of month, end of month + 30) = the due date, with the weekday; explain each term in one line.
 - **Don't:** What payment terms mean in depth (not this page's topic).
@@ -3880,7 +3880,7 @@
 ### TL8-sv · /tools/invoice-number-generator → Swedish
 
 - [ ] **Live in sv**
-- **English page:** [invoice number generator](../tools.md#tl8--toolsinvoice-number-generator) (planned: write the English page first)
+- **English page:** [invoice number generator](https://invoicor.com/tools/invoice-number-generator) (live: use it as the source)
 - **Search words:** "räkna ut [invoice number, in Swedish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. Build an invoice number format (prefix, year, client code, sequence) and show the next 5 numbers; the rules in one paragraph (unique, sequential; in the EU no gaps). Copy to the generator.
 - **Don't:** How to number invoices in general (/tools/invoice-number-generator: link it).
@@ -3888,28 +3888,28 @@
 ### TL9-sv · /tools/discount-calculator → Swedish
 
 - [ ] **Live in sv**
-- **English page:** [discount calculator](../tools.md#tl9--toolsdiscount-calculator) (planned: write the English page first)
+- **English page:** [discount calculator](https://invoicor.com/tools/discount-calculator) (live: use it as the source)
 - **Search words:** "räkna ut [discount, in Swedish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. A discount as a percentage or an amount, before or after tax, with the new total; explain early-payment discounts (e.g. 2/10 net 30).
 
 ### TL10-sv · /tools/markup-calculator → Swedish
 
 - [ ] **Live in sv**
-- **English page:** [markup calculator](../tools.md#tl10--toolsmarkup-calculator) (planned: write the English page first)
+- **English page:** [markup calculator](https://invoicor.com/tools/markup-calculator) (live: use it as the source)
 - **Search words:** "räkna ut [markup, in Swedish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. Cost + markup % = price, and the margin that gives; the difference between markup and margin in plain words (link the margin calculator). Useful for parts and materials on trade invoices.
 
 ### TL11-sv · /tools/profit-margin-calculator → Swedish
 
 - [ ] **Live in sv**
-- **English page:** [profit margin calculator](../tools.md#tl11--toolsprofit-margin-calculator) (planned: write the English page first)
+- **English page:** [profit margin calculator](https://invoicor.com/tools/profit-margin-calculator) (live: use it as the source)
 - **Search words:** "räkna ut [profit margin, in Swedish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. Price and cost = margin % and profit; or cost and target margin = price. Link the markup calculator both ways.
 
 ### TL12-sv · /tools/deposit-calculator → Swedish
 
 - [ ] **Live in sv**
-- **English page:** [deposit calculator](../tools.md#tl12--toolsdeposit-calculator) (planned: write the English page first)
+- **English page:** [deposit calculator](https://invoicor.com/tools/deposit-calculator) (live: use it as the source)
 - **Search words:** "räkna ut [deposit, in Swedish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The deposit (% or amount) of a job total, the balance due, and both as invoice lines: the deposit invoice and the final invoice with the deposit subtracted, each one click into the generator. Link the deposit templates.
 
@@ -4111,14 +4111,14 @@
 
 ## TL63–TL75 in Swedish
 
-[ ] Payment fees, terms and payment details · 0/13 live in sv
+[ ] Payment fees, terms and payment details · 0/8 live in sv
 
 - **For every tool page:** The local rates and presets (number format, currency, VAT), local units (metric), the local slug in the route table.
 
 ### TL63-sv · /tools/paypal-fee-calculator → Swedish
 
 - [ ] **Live in sv**
-- **English page:** [paypal fee calculator](../tools.md#tl63--toolspaypal-fee-calculator) (planned: write the English page first)
+- **English page:** [paypal fee calculator](https://invoicor.com/tools/paypal-fee-calculator) (live: use it as the source)
 - **Search words:** "räkna ut [paypal fee, in Swedish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. PayPal's fees by country and payment type (invoices, goods and services, international, currency conversion), and the reverse: how much to invoice to receive X. Fees from PayPal's own fee page with the date.
 - **Don't:** Rates without a source and date; claims the tool can't back up.
@@ -4126,7 +4126,7 @@
 ### TL64-sv · /tools/stripe-fee-calculator → Swedish
 
 - [ ] **Live in sv**
-- **English page:** [stripe fee calculator](../tools.md#tl64--toolsstripe-fee-calculator) (planned: write the English page first)
+- **English page:** [stripe fee calculator](https://invoicor.com/tools/stripe-fee-calculator) (live: use it as the source)
 - **Search words:** "räkna ut [stripe fee, in Swedish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Stripe's card fees by country, international and currency surcharges, invoicing fees, the gross-up. From Stripe's pricing page, dated.
 - **Don't:** What /compare/stripe-invoices already explains (link it); rates without a source and date.
@@ -4134,7 +4134,7 @@
 ### TL65-sv · /tools/square-fee-calculator → Swedish
 
 - [ ] **Live in sv**
-- **English page:** [square fee calculator](../tools.md#tl65--toolssquare-fee-calculator) (planned: write the English page first)
+- **English page:** [square fee calculator](https://invoicor.com/tools/square-fee-calculator) (live: use it as the source)
 - **Search words:** "räkna ut [square fee, in Swedish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Square's fees for invoices, card-present and online, by country, the gross-up. From Square's pricing page, dated.
 - **Don't:** What /compare/square-invoices already explains (link it); rates without a source and date.
@@ -4150,42 +4150,18 @@
 ### TL67-sv · /tools/early-payment-discount-calculator → Swedish
 
 - [ ] **Live in sv**
-- **English page:** [early payment discount calculator](../tools.md#tl67--toolsearly-payment-discount-calculator) (planned: write the English page first)
+- **English page:** [early payment discount calculator](https://invoicor.com/tools/early-payment-discount-calculator) (live: use it as the source)
 - **Search words:** "räkna ut [early payment discount, in Swedish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Terms like 2/10 net 30: the discounted amount, the last discount date, and the effective annual cost of not taking it.
 - **Don't:** What /tools/due-date-calculator already explains (link it); rates without a source and date.
 
-### TL68-sv · /tools/invoice-factoring-calculator → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [invoice factoring calculator](../tools.md#tl68--toolsinvoice-factoring-calculator) (planned: write the English page first)
-- **Search words:** "räkna ut [invoice factoring, in Swedish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Advance rate, factoring fee per 30 days, reserve released on payment → what you receive and the effective cost. Not advice; terms vary.
-- **Don't:** What /templates/trucking already explains (link it); rates without a source and date.
-
 ### TL69-sv · /tools/prorated-invoice-calculator → Swedish
 
 - [ ] **Live in sv**
-- **English page:** [prorated invoice calculator](../tools.md#tl69--toolsprorated-invoice-calculator) (planned: write the English page first)
+- **English page:** [prorated invoice calculator](https://invoicor.com/tools/prorated-invoice-calculator) (live: use it as the source)
 - **Search words:** "räkna ut [prorated invoice, in Swedish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. A monthly or yearly price for part of a period: by days in the month or a 30-day month, start and end dates, the amount to invoice.
 - **Don't:** What /templates/monthly-invoice already explains (link it); rates without a source and date.
-
-### TL70-sv · /tools/business-days-calculator → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [business days calculator](../tools.md#tl70--toolsbusiness-days-calculator) (planned: write the English page first)
-- **Search words:** "räkna ut [business days, in Swedish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Business days between two dates or N business days from a date, without weekends and the public holidays of the chosen country (holiday lists sourced, per year).
-- **Don't:** What /tools/due-date-calculator already explains (link it); rates without a source and date.
-
-### TL71-sv · /tools/dso-calculator → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [days sales outstanding calculator](../tools.md#tl71--toolsdso-calculator) (planned: write the English page first)
-- **Search words:** "räkna ut [days sales outstanding, in Swedish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Receivables ÷ credit sales × days, what it means for a small business, a target by payment terms.
-- **Don't:** What /tools/late-payment-interest-calculator already explains (link it); rates without a source and date.
 
 ### TL72-sv · /tools/sepa-qr-code-generator → Swedish
 
@@ -4202,22 +4178,6 @@
 - **Search words:** "räkna ut [swiss qr bill, in Swedish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. The Swiss QR-bill payment part: creditor, QR-IBAN or IBAN, reference, amount → the payment slip as PDF/PNG. Spec: SIX Swiss Payment Standards, dated.
 - **Don't:** What /invoice-generator-switzerland already explains (link it); rates without a source and date.
-
-### TL74-sv · /tools/amount-in-words-converter → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [amount in words converter](../tools.md#tl74--toolsamount-in-words-converter) (planned: write the English page first)
-- **Search words:** "räkna ut [amount in words converter, in Swedish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. An amount → words with the currency ('one thousand two hundred euros and 50 cents'), in the page's language, for invoices and cheques where the words are expected.
-- **Don't:** Rates without a source and date; claims the tool can't back up.
-
-### TL75-sv · /tools/invoice-currency-converter → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [invoice currency converter](../tools.md#tl75--toolsinvoice-currency-converter) (planned: write the English page first)
-- **Search words:** "räkna ut [invoice currency converter, in Swedish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Needs a decision first: the rate source (ECB daily reference rates are free). An amount at the day's reference rate with the date and source, for the 'converted at' note on an invoice.
-- **Don't:** What /templates/international-invoice already explains (link it); rates without a source and date.
 
 ## TL76–TL90 in Swedish
 

@@ -1892,8 +1892,24 @@
     "hash": "ed86a2e29ef70380"
   },
   "/tools": {
-    "updated": "2026-11-18",
-    "hash": "0fbad343c62b4037"
+    "updated": "2026-11-29",
+    "hash": "f61d22d4314a2ef8"
+  },
+  "/tools/deposit-calculator": {
+    "updated": "2026-11-29",
+    "hash": "6a381d4e31b1a47a"
+  },
+  "/tools/discount-calculator": {
+    "updated": "2026-11-29",
+    "hash": "218263d48d61b476"
+  },
+  "/tools/due-date-calculator": {
+    "updated": "2026-11-29",
+    "hash": "4e4f190ce7126646"
+  },
+  "/tools/early-payment-discount-calculator": {
+    "updated": "2026-11-29",
+    "hash": "e79bfc6ab7b9620c"
   },
   "/tools/hourly-rate-calculator": {
     "updated": "2026-11-18",
@@ -1902,6 +1918,42 @@
   "/tools/hours-calculator": {
     "updated": "2026-11-18",
     "hash": "a3bbc124cda1df71"
+  },
+  "/tools/invoice-number-generator": {
+    "updated": "2026-11-29",
+    "hash": "45a428f0f7746816"
+  },
+  "/tools/markup-calculator": {
+    "updated": "2026-11-29",
+    "hash": "a39317d6beebc814"
+  },
+  "/tools/paypal-fee-calculator": {
+    "updated": "2026-11-29",
+    "hash": "4bbaa75dae7165ab"
+  },
+  "/tools/profit-margin-calculator": {
+    "updated": "2026-11-29",
+    "hash": "3fe782af78256848"
+  },
+  "/tools/prorated-invoice-calculator": {
+    "updated": "2026-11-29",
+    "hash": "d025d090156c2b6c"
+  },
+  "/tools/retainage-calculator": {
+    "updated": "2026-11-29",
+    "hash": "2b9bc6692383c9cc"
+  },
+  "/tools/sales-tax-calculator": {
+    "updated": "2026-11-29",
+    "hash": "d09744461373be41"
+  },
+  "/tools/square-fee-calculator": {
+    "updated": "2026-11-29",
+    "hash": "b41d8230db9cca38"
+  },
+  "/tools/stripe-fee-calculator": {
+    "updated": "2026-11-29",
+    "hash": "6ee47b2325e6ed7d"
   },
   "/tools/vat-calculator": {
     "updated": "2026-11-18",

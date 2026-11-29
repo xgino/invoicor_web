@@ -3,19 +3,19 @@
 > **Generated, don't edit by hand.** Rules: [RULES.md](../RULES.md); pages and briefs:
 > `seo/pages/`; then `npm run pages`. Back to the [plan](../PLAN.md).
 
-**4 done · 89 planned**
+**17 done · 71 planned**
 
 ## Direction
 
 URL, key, sections, what these pages can and can't do, links and languages: [RULES.md § TL · Free tools](../RULES.md#tl--free-tools).
 
-## Done (4): don't build these again
+## Done (17): don't build these again
 
-**TL1** `/tools` free invoicing tools · **TL2** `vat-calculator` vat calculator · **TL3** `hours-calculator` hours calculator · **TL4** `hourly-rate-calculator` freelance hourly rate calculator
+**TL1** `/tools` free invoicing tools · **TL2** `vat-calculator` vat calculator · **TL3** `hours-calculator` hours calculator · **TL4** `hourly-rate-calculator` freelance hourly rate calculator · **TL7** `due-date-calculator` invoice due date calculator · **TL8** `invoice-number-generator` invoice number generator · **TL9** `discount-calculator` discount calculator · **TL10** `markup-calculator` markup calculator · **TL11** `profit-margin-calculator` profit margin calculator · **TL12** `deposit-calculator` deposit calculator · **TL13** `retainage-calculator` retainage calculator · **TL14** `sales-tax-calculator` sales tax calculator · **TL63** `paypal-fee-calculator` paypal fee calculator · **TL64** `stripe-fee-calculator` stripe fee calculator · **TL65** `square-fee-calculator` square fee calculator · **TL67** `early-payment-discount-calculator` early payment discount calculator · **TL69** `prorated-invoice-calculator` prorated invoice calculator
 
-## Planned (89)
+## Planned (71)
 
-### TL5–TL15: Free tools I (11)
+### TL5–TL15: Free tools I (3)
 
 #### TL6 · /tools/late-payment-interest-calculator
 
@@ -24,20 +24,6 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Write about:** Needs page code (components/tools, lib/tools/registry.ts) and its texts in 11 languages (lib/i18n/pages/tools). Roadmap T7. Business-to-business late payment interest per country: EU statutory interest (the ECB reference rate + 8 points; + 9 in Germany) and the fixed €40 compensation per invoice; the UK's Late Payment Act (base rate + 8%, fixed sums by debt size); consumer rules differ (e.g. the Dutch WIK scale). Every rate with its source and date; re-check every half year. The result goes onto a reminder invoice in the generator.
 - **Notes:** T7
 
-#### TL10 · /tools/markup-calculator
-
-- **Key:** markup calculator · also: markup percentage calculator; price from cost
-- **Group:** TL5–TL15 · **Score:** 4 (search results 2026-11-28: many dedicated pages (omnicalculator.com, freshbooks.com, xero.com); odds: calculator giants and accounting brands) · **Intent:** tool (do) · **Languages:** yes
-- **Write about:** Needs page code (components/tools, lib/tools/registry.ts) and its texts in 11 languages (lib/i18n/pages/tools). Roadmap T8. Cost + markup % = price, and the margin that gives; the difference between markup and margin in plain words (link the margin calculator). Useful for parts and materials on trade invoices.
-- **Notes:** T8
-
-#### TL11 · /tools/profit-margin-calculator
-
-- **Key:** profit margin calculator · also: gross margin calculator
-- **Group:** TL5–TL15 · **Score:** 4 (search results 2026-11-28: many dedicated pages (shopify.com, quickbooks.intuit.com, gusto.com); odds: very crowded) · **Intent:** tool (do) · **Languages:** yes
-- **Write about:** Needs page code (components/tools, lib/tools/registry.ts) and its texts in 11 languages (lib/i18n/pages/tools). Roadmap T8. Price and cost = margin % and profit; or cost and target margin = price. Link the markup calculator both ways.
-- **Notes:** T8
-
 #### TL5 · /tools/iban-checker
 
 - **Key:** iban checker · also: iban validator; check iban
@@ -45,59 +31,12 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Write about:** Needs page code (components/tools, lib/tools/registry.ts) and its texts in 11 languages (lib/i18n/pages/tools). Roadmap T3. Check an IBAN in the browser: length per country and the ISO 13616 mod-97 check digits; show the country and the bank code. Say plainly: it catches typos, it doesn't prove who owns the account (since October 2025 EU banks check the name for SEPA transfers: Verification of Payee).
 - **Notes:** T3
 
-#### TL7 · /tools/due-date-calculator
-
-- **Key:** invoice due date calculator · also: net 30 calculator; payment terms calculator
-- **Group:** TL5–TL15 · **Score:** 3 (search results 2026-11-28: some dedicated pages (nanonets.com, altline.sobanco.com); mostly ERP documentation; few real tools: good odds) · **Intent:** tool (do) · **Languages:** yes
-- **Write about:** Needs page code (components/tools, lib/tools/registry.ts) and its texts in 11 languages (lib/i18n/pages/tools). Roadmap T8. Invoice date + terms (due on receipt, Net 7/15/30/60, end of month, end of month + 30) = the due date, with the weekday; explain each term in one line.
-- **Don't write about:** What payment terms mean in depth (not this page's topic).
-- **Notes:** T8
-
-#### TL8 · /tools/invoice-number-generator
-
-- **Key:** invoice number generator · also: invoice numbering format
-- **Group:** TL5–TL15 · **Score:** 3 (search results 2026-11-28: some dedicated pages (getonecart.com, codeitbro.com, formester.com); mostly 'how to number invoices' guides; only small tools: good odds) · **Intent:** tool (do) · **Languages:** yes
-- **Write about:** Needs page code (components/tools, lib/tools/registry.ts) and its texts in 11 languages (lib/i18n/pages/tools). Roadmap T8. Build an invoice number format (prefix, year, client code, sequence) and show the next 5 numbers; the rules in one paragraph (unique, sequential; in the EU no gaps). Copy to the generator.
-- **Don't write about:** How to number invoices in general (/tools/invoice-number-generator: link it).
-- **Already covered (link, don't repeat):** /free-invoice-generator (“free invoice generator”)
-- **Notes:** T8
-
-#### TL9 · /tools/discount-calculator
-
-- **Key:** discount calculator · also: invoice discount calculator; percentage off calculator
-- **Group:** TL5–TL15 · **Score:** not scored · **Intent:** tool (do) · **Languages:** yes
-- **Write about:** Needs page code (components/tools, lib/tools/registry.ts) and its texts in 11 languages (lib/i18n/pages/tools). Roadmap T8. A discount as a percentage or an amount, before or after tax, with the new total; explain early-payment discounts (e.g. 2/10 net 30).
-- **Notes:** T8
-
-#### TL12 · /tools/deposit-calculator
-
-- **Key:** deposit calculator · also: down payment calculator; deposit invoice amount
-- **Group:** TL5–TL15 · **Score:** not scored · **Intent:** tool (do) · **Languages:** yes
-- **Write about:** Needs page code (components/tools, lib/tools/registry.ts) and its texts in 11 languages (lib/i18n/pages/tools). The deposit (% or amount) of a job total, the balance due, and both as invoice lines: the deposit invoice and the final invoice with the deposit subtracted, each one click into the generator. Link the deposit templates.
-- **Already covered (link, don't repeat):** /templates/deposit-invoice (“deposit invoice template”)
-- **Notes:** new
-
-#### TL13 · /tools/retainage-calculator
-
-- **Key:** retainage calculator · also: retention calculator construction
-- **Group:** TL5–TL15 · **Score:** not scored · **Intent:** tool (do) · **Languages:** en-only
-- **Write about:** Needs page code (components/tools, lib/tools/registry.ts) and its texts in 11 languages (lib/i18n/pages/tools). Progress billing: contract value, % complete, previous payments and the retainage % = this invoice's amount and the retainage held. US construction term; English only. Link /templates/construction-progress-invoice.
-- **Notes:** new
-
 #### TL15 · /tools/vat-number-checker
 
 - **Key:** eu vat number checker · also: vies vat check; validate vat number
 - **Group:** TL5–TL15 · **Score:** not scored · **Intent:** tool (do) · **Languages:** yes
 - **Write about:** Needs page code (components/tools, lib/tools/registry.ts) and its texts in 11 languages (lib/i18n/pages/tools). Roadmap T5. Checks an EU VAT number with the European Commission's VIES service (and often returns the company name). Needs a small server proxy in invoicor_api with caching and rate limits (browsers can't call VIES directly): a decision first.
-- **Notes:** T5, needs the API
-
-#### TL14 · /tools/sales-tax-calculator
-
-- **Key:** sales tax calculator · also: us sales tax calculator
-- **Group:** TL5–TL15 · **Score:** 2 (search results 2026-11-28: many dedicated pages (stripe.com, quickbooks.intuit.com, omnicalculator.com), but mostly shoppers and calculator giants: fit and odds low (RULES.md §3)) · **Intent:** tool (do) · **Languages:** en-only
-- **Write about:** Needs page code (components/tools, lib/tools/registry.ts) and its texts in 11 languages (lib/i18n/pages/tools). US sales tax: amount + rate = tax and total; state base rates as presets (sourced, dated; local rates add on top, say so). English only (US topic). Link the VAT calculator for other countries.
-- **Don't write about:** The VAT calculator (owned by /tools/vat-calculator).
-- **Notes:** new
+- **Notes:** held 2026-11-29: needs a decision first: a small VIES proxy with caching and rate limits in invoicor_api (browsers can't call VIES); T5, needs the API
 
 ### TL16–TL25: Free tools II (7)
 
@@ -415,31 +354,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Don't write about:** What /tools/hourly-rate-calculator already explains (link it); rates without a source and date.
 - **Notes:** links: /tools/hourly-rate-calculator, the tools hub
 
-### TL63–TL75: Payment fees, terms and payment details (13)
-
-#### TL63 · /tools/paypal-fee-calculator
-
-- **Key:** paypal fee calculator · also: paypal invoice fee calculator; how much to invoice to receive
-- **Group:** TL63–TL75 · **Score:** 4 (search results 2026-11-28: many dedicated pages (wise.com, airwallex.com, omnicalculator.com); odds: very crowded) · **Intent:** tool · **Languages:** yes
-- **Write about:** Needs code. Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. PayPal's fees by country and payment type (invoices, goods and services, international, currency conversion), and the reverse: how much to invoice to receive X. Fees from PayPal's own fee page with the date.
-- **Don't write about:** Rates without a source and date; claims the tool can't back up.
-- **Notes:** links: the tools hub, the free generator
-
-#### TL64 · /tools/stripe-fee-calculator
-
-- **Key:** stripe fee calculator · also: stripe processing fee calculator
-- **Group:** TL63–TL75 · **Score:** 4 (search results 2026-11-28: many dedicated pages (airwallex.com, nerdwallet.com, tipalti.com); odds: very crowded) · **Intent:** tool · **Languages:** yes
-- **Write about:** Needs code. Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Stripe's card fees by country, international and currency surcharges, invoicing fees, the gross-up. From Stripe's pricing page, dated.
-- **Don't write about:** What /compare/stripe-invoices already explains (link it); rates without a source and date.
-- **Notes:** links: /compare/stripe-invoices, the tools hub
-
-#### TL65 · /tools/square-fee-calculator
-
-- **Key:** square fee calculator · also: square invoice fee calculator
-- **Group:** TL63–TL75 · **Score:** 4 (search results 2026-11-28: many dedicated pages (squareup.com, nerdwallet.com, novo.co); odds: Square's own calculator ranks) · **Intent:** tool · **Languages:** yes
-- **Write about:** Needs code. Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Square's fees for invoices, card-present and online, by country, the gross-up. From Square's pricing page, dated.
-- **Don't write about:** What /compare/square-invoices already explains (link it); rates without a source and date.
-- **Notes:** links: /compare/square-invoices, the tools hub
+### TL63–TL75: Payment fees, terms and payment details (3)
 
 #### TL66 · /tools/credit-card-surcharge-calculator
 
@@ -448,22 +363,6 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Write about:** Needs code. Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. The surcharge to cover a card fee, capped at the actual cost, and where surcharges are banned or capped (EU consumer cards, some US states: hedge, cite).
 - **Don't write about:** What /tools/stripe-fee-calculator already explains (link it); rates without a source and date.
 - **Notes:** links: /tools/stripe-fee-calculator, the tools hub
-
-#### TL67 · /tools/early-payment-discount-calculator
-
-- **Key:** early payment discount calculator · also: 2/10 net 30 calculator
-- **Group:** TL63–TL75 · **Score:** not scored · **Intent:** tool · **Languages:** yes
-- **Write about:** Needs code. Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Terms like 2/10 net 30: the discounted amount, the last discount date, and the effective annual cost of not taking it.
-- **Don't write about:** What /tools/due-date-calculator already explains (link it); rates without a source and date.
-- **Notes:** links: /tools/due-date-calculator, the tools hub
-
-#### TL69 · /tools/prorated-invoice-calculator
-
-- **Key:** prorated invoice calculator · also: proration calculator; prorated rent calculator
-- **Group:** TL63–TL75 · **Score:** not scored · **Intent:** tool · **Languages:** yes
-- **Write about:** Needs code. Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. A monthly or yearly price for part of a period: by days in the month or a 30-day month, start and end dates, the amount to invoice.
-- **Don't write about:** What /templates/monthly-invoice already explains (link it); rates without a source and date.
-- **Notes:** links: /templates/monthly-invoice, the tools hub
 
 #### TL72 · /tools/sepa-qr-code-generator
 
@@ -480,46 +379,6 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Write about:** Needs code. Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. The Swiss QR-bill payment part: creditor, QR-IBAN or IBAN, reference, amount → the payment slip as PDF/PNG. Spec: SIX Swiss Payment Standards, dated.
 - **Don't write about:** What /invoice-generator-switzerland already explains (link it); rates without a source and date.
 - **Notes:** links: /invoice-generator-switzerland, the tools hub
-
-#### TL68 · /tools/invoice-factoring-calculator
-
-- **Key:** invoice factoring calculator · also: factoring cost calculator
-- **Group:** TL63–TL75 · **Score:** 2 (fit or odds low: the searchers are mostly not invoicing (homeowners, employees, finance teams) or the results belong to calculator giants (plan review 2026-11-28)) · **Intent:** tool · **Languages:** yes
-- **Write about:** Needs code. Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Advance rate, factoring fee per 30 days, reserve released on payment → what you receive and the effective cost. Not advice; terms vary.
-- **Don't write about:** What /templates/trucking already explains (link it); rates without a source and date.
-- **Notes:** links: /templates/trucking, the tools hub
-
-#### TL70 · /tools/business-days-calculator
-
-- **Key:** business days calculator · also: working days calculator
-- **Group:** TL63–TL75 · **Score:** 2 (fit or odds low: the searchers are mostly not invoicing (homeowners, employees, finance teams) or the results belong to calculator giants (plan review 2026-11-28)) · **Intent:** tool · **Languages:** yes
-- **Write about:** Needs code. Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Business days between two dates or N business days from a date, without weekends and the public holidays of the chosen country (holiday lists sourced, per year).
-- **Don't write about:** What /tools/due-date-calculator already explains (link it); rates without a source and date.
-- **Notes:** links: /tools/due-date-calculator, the tools hub
-
-#### TL71 · /tools/dso-calculator
-
-- **Key:** days sales outstanding calculator · also: dso calculator
-- **Group:** TL63–TL75 · **Score:** 2 (fit or odds low: the searchers are mostly not invoicing (homeowners, employees, finance teams) or the results belong to calculator giants (plan review 2026-11-28)) · **Intent:** tool · **Languages:** yes
-- **Write about:** Needs code. Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Receivables ÷ credit sales × days, what it means for a small business, a target by payment terms.
-- **Don't write about:** What /tools/late-payment-interest-calculator already explains (link it); rates without a source and date.
-- **Notes:** links: /tools/late-payment-interest-calculator, the tools hub
-
-#### TL74 · /tools/amount-in-words-converter
-
-- **Key:** amount in words converter · also: number to words for invoices; write amount in words
-- **Group:** TL63–TL75 · **Score:** 2 (fit or odds low: the searchers are mostly not invoicing (homeowners, employees, finance teams) or the results belong to calculator giants (plan review 2026-11-28)) · **Intent:** tool · **Languages:** yes
-- **Write about:** Needs code. Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. An amount → words with the currency ('one thousand two hundred euros and 50 cents'), in the page's language, for invoices and cheques where the words are expected.
-- **Don't write about:** Rates without a source and date; claims the tool can't back up.
-- **Notes:** links: the tools hub, the free generator
-
-#### TL75 · /tools/invoice-currency-converter
-
-- **Key:** invoice currency converter · also: convert invoice currency; exchange rate for invoices
-- **Group:** TL63–TL75 · **Score:** 2 (fit or odds low: the searchers are mostly not invoicing (homeowners, employees, finance teams) or the results belong to calculator giants (plan review 2026-11-28)) · **Intent:** tool · **Languages:** yes
-- **Write about:** Needs code. Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Needs a decision first: the rate source (ECB daily reference rates are free). An amount at the day's reference rate with the date and source, for the 'converted at' note on an invoice.
-- **Don't write about:** What /templates/international-invoice already explains (link it); rates without a source and date.
-- **Notes:** links: /templates/international-invoice, the tools hub
 
 ### TL76–TL90: Job costing and materials for contractors (4)
 
@@ -750,7 +609,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Don't write about:** What /templates/laser-engraving already explains (link it); rates without a source and date.
 - **Notes:** links: /templates/laser-engraving, the tools hub
 
-## Parked (20): not built, key reserved
+## Parked (25): not built, key reserved
 
 No proven demand, or the parent page covers it. Unpark (`status: planned`) only with new evidence.
 
@@ -763,6 +622,11 @@ No proven demand, or the parent page covers it. Unpark (`status: planned`) only 
 - **TL40** `/tools/deck-building-cost-calculator` deck cost calculator: template: deck-building; language versions in metric units with local currency; parked in the plan review 2026-11-28: the key is a homeowner search (what will it cost me); fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
 - **TL42** `/tools/concrete-cost-calculator` concrete cost calculator: template: concrete; language versions in metric units with local currency; parked in the plan review 2026-11-28: the key is a homeowner search (what will it cost me); fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
 - **TL44** `/tools/catering-cost-calculator` catering cost calculator: template: catering; language versions in metric units with local currency; parked in the plan review 2026-11-28: customers budgeting an event, not caterers invoicing; fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
+- **TL68** `/tools/invoice-factoring-calculator` invoice factoring calculator: parked 2026-11-29 (plan review): factoring searchers are mostly finance teams comparing lenders, and the result isn't an invoice amount (fit); links: /templates/trucking, the tools hub
+- **TL70** `/tools/business-days-calculator` business days calculator: parked 2026-11-29 (plan review): searchers are mostly employees and planners, and public-holiday lists per country and year would need constant upkeep (fit, cost); links: /tools/due-date-calculator, the tools hub
+- **TL71** `/tools/dso-calculator` days sales outstanding calculator: parked 2026-11-29 (plan review): DSO is a finance-team metric; it can't lead to the generator (fit); links: /tools/late-payment-interest-calculator, the tools hub
+- **TL74** `/tools/amount-in-words-converter` amount in words converter: parked 2026-11-29 (plan review): mostly cheque writers; Invoicor's PDF has no amount-in-words line (fit); links: the tools hub, the free generator
+- **TL75** `/tools/invoice-currency-converter` invoice currency converter: parked 2026-11-29 (plan review): currency converters are dominated by banks and Google, and live rates need a source decision (fit, odds); links: /templates/international-invoice, the tools hub
 - **TL80** `/tools/board-feet-calculator` board feet calculator: links: /templates/carpentry, the tools hub; parked in the plan review 2026-11-28: a materials or homeowner cost search, far from invoicing; fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
 - **TL81** `/tools/cubic-yard-calculator` cubic yard calculator: links: /tools/concrete-cost-calculator, the tools hub; parked in the plan review 2026-11-28: a materials or homeowner cost search, far from invoicing; fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate
 - **TL82** `/tools/insulation-cost-calculator` insulation cost calculator: links: /templates/insulation, the tools hub; parked in the plan review 2026-11-28: a materials or homeowner cost search, far from invoicing; fit (RULES.md §3). Unpark with a pro-side key that passes the demand gate

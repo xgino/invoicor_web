@@ -7,7 +7,7 @@
 > Is a key taken? `npm run pages -- --check "plumbing deposit invoice"` (`--lang de` for German).
 > The site test fails when this file or the CSV is behind the site.
 
-**477 live pages** · last change 2026-11-29 · 736 more planned in [PLAN.md](PLAN.md)
+**490 live pages** · last change 2026-11-29 · 718 more planned in [PLAN.md](PLAN.md)
 
 ## Counts
 
@@ -18,7 +18,7 @@
 | /guides | 11 | guide 10, hub 1 |
 | /industries | 48 | industry 47, hub 1 |
 | /templates | 82 | template 65, template (invoice type) 16, hub 1 |
-| /tools | 4 | tool 4 |
+| /tools | 17 | tool 17 |
 | /da | 33 | template (trade) 10, template (invoice type) 10, tool 4, trust 2, country 1, local topic 1, generator 1, home 1, hub 1, support 1, android 1 |
 | /de | 47 | template (invoice type) 12, template 10, industry 10, tool 4, local topic 2, hub 2, trust 2, country 1, generator 1, home 1, support 1, android 1 |
 | /es | 31 | template (trade) 10, template (invoice type) 8, tool 4, trust 2, country 1, local topic 1, generator 1, home 1, hub 1, support 1, android 1 |
@@ -43,7 +43,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | template (invoice type) | yes, en-only | 16 | 0–12 | 75 |
 | industry | yes, en-only | 47 | 0–10 | 450 |
 | compare | en-only | 36 | 0 |  |
-| tool | yes | 4 | 4 |  |
+| tool | yes, en-only | 17 | 4 | 110 |
 | country | en-only, yes | 23 | 0–1 | 3 |
 | generator | yes | 9 | 1 | 80 |
 | guide | yes, en-only | 10 | 0 | 90 |
@@ -55,7 +55,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | android | yes | 1 | 1 |  |
 | trust | yes | 2 | 2 |  |
 
-**1390 language versions still to write** for live pages.
+**1500 language versions still to write** for live pages.
 
 ### invoicor.com: page type × language
 
@@ -66,7 +66,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | template (invoice type) | 16 | 10 | 12 | 12 | 8 | · | · | · | 10 | 10 | 3 |
 | industry | 47 | · | 10 | · | · | · | · | · | · | · | · |
 | compare | 36 | · | · | · | · | · | · | · | · | · | · |
-| tool | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
+| tool | 17 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
 | country | 23 | 1 | 1 | 1 | 1 | · | · | · | 1 | 1 | 1 |
 | local topic | · | · | 2 | · | 1 | · | · | · | · | 1 | · |
 | generator | 9 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
@@ -83,7 +83,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 
 | Date | Pages | What |
 |---|---|---|
-| 2026-11-29 | 27 | country 16, translations 11 (7 languages: country 7, local topic 4) |
+| 2026-11-29 | 40 | country 16, tool 13, translations 11 (7 languages: country 7, local topic 4) |
 | 2026-11-28 | 195 | compare 16, template 15, guide 10, generator 8, country 7, industry 4, hub 2, translations 133 (10 languages: template (invoice type) 53, template (trade) 50, trust 20, industry 10) |
 | 2026-11-27 | 48 | template (invoice type) 16, trust 2, translations 30 (7 languages: template (invoice type) 12, template 10, hub 8) |
 | 2026-11-26 | 53 | template 30, industry 23 |
@@ -347,13 +347,26 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /templates/web-development | web development invoice template | template | yes | 2026-11-18 |
 | /templates/window-cleaning | window cleaning invoice template | template | yes | 2026-11-26 |
 
-### /tools (4)
+### /tools (17)
 
 | URL | Key | Type | Languages | Made |
 |---|---|---|---|---|
 | /tools | free invoicing tools | tool | yes | 2026-11-18 |
+| /tools/deposit-calculator | deposit calculator | tool | yes | 2026-11-29 |
+| /tools/discount-calculator | discount calculator | tool | yes | 2026-11-29 |
+| /tools/due-date-calculator | invoice due date calculator | tool | yes | 2026-11-29 |
+| /tools/early-payment-discount-calculator | early payment discount calculator | tool | yes | 2026-11-29 |
 | /tools/hourly-rate-calculator | freelance hourly rate calculator | tool | yes | 2026-11-18 |
 | /tools/hours-calculator | hours calculator | tool | yes | 2026-11-18 |
+| /tools/invoice-number-generator | invoice number generator | tool | yes | 2026-11-29 |
+| /tools/markup-calculator | markup calculator | tool | yes | 2026-11-29 |
+| /tools/paypal-fee-calculator | paypal fee calculator | tool | yes | 2026-11-29 |
+| /tools/profit-margin-calculator | profit margin calculator | tool | yes | 2026-11-29 |
+| /tools/prorated-invoice-calculator | prorated invoice calculator | tool | yes | 2026-11-29 |
+| /tools/retainage-calculator | retainage calculator | tool | en-only | 2026-11-29 |
+| /tools/sales-tax-calculator | sales tax calculator | tool | en-only | 2026-11-29 |
+| /tools/square-fee-calculator | square fee calculator | tool | yes | 2026-11-29 |
+| /tools/stripe-fee-calculator | stripe fee calculator | tool | yes | 2026-11-29 |
 | /tools/vat-calculator | vat calculator | tool | yes | 2026-11-18 |
 
 ### /da (33)

@@ -1,12 +1,21 @@
 "use client";
 
 import { CalendarPlus, Plus, Trash2 } from "lucide-react";
-import Link from "next/link";
-import { useEffect, useId, useState, type ReactNode } from "react";
-import { buttonClass } from "@/components/ui/Button";
+import { useEffect, useId, useState } from "react";
 import { cx } from "@/components/ui/cx";
 import { Field, Input, NumberInput, Select } from "@/components/ui/form";
 import { InvoicePaper, PaperLabel } from "@/components/ui/invoice";
+import {
+  type CalcLocale,
+  CurrencySelect,
+  GeneratorLink,
+  Group,
+  Result,
+  decimal,
+  fmt,
+  money,
+  prefill,
+} from "./kit";
 import type { HoursUi, RateUi, VatUi } from "@/lib/i18n/pages/tools/en";
 import {
   STANDARD_RATES,
@@ -24,133 +33,6 @@ import {
  * Math lives in lib/tools/math.ts and is unit-tested. Text, number format and starting values come
  * from the page's language (lib/i18n/pages/tools), as props.
  */
-const CURRENCIES = ["USD", "EUR", "GBP", "CAD", "AUD", "CHF", "SEK", "NOK", "DKK", "PLN"];
-
-/** The language-dependent bits every calculator gets. */
-export interface CalcLocale {
-  /** BCP 47 tag for numbers, country and weekday names. */
-  intl: string;
-  currency: string;
-  /** "Currency" in the page's language. */
-  currencyLabel: string;
-  /** Where "put this on an invoice" leads: the generator in this language. */
-  generatorHref: string;
-}
-
-const fmt = (text: string, values: Record<string, string | number>) =>
-  text.replace(/\{(\w+)\}/g, (m, k: string) => (k in values ? String(values[k]) : m));
-
-const decimal = (n: number, intl: string) =>
-  new Intl.NumberFormat(intl, { minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(n);
-
-const money = (amount: number, currency: string, intl: string, digits = 2) =>
-  new Intl.NumberFormat(intl, {
-    style: "currency",
-    currency,
-    minimumFractionDigits: digits,
-    maximumFractionDigits: digits,
-  }).format(amount);
-
-function CurrencySelect({
-  value,
-  onChange,
-  label,
-}: {
-  value: string;
-  onChange: (v: string) => void;
-  label: string;
-}) {
-  const id = useId();
-  const options = CURRENCIES.includes(value) ? CURRENCIES : [value, ...CURRENCIES];
-  return (
-    <Field id={id} label={label}>
-      <Select id={id} value={value} onChange={(e) => onChange(e.target.value)}>
-        {options.map((c) => (
-          <option key={c}>{c}</option>
-        ))}
-      </Select>
-    </Field>
-  );
-}
-
-/** The result, styled like the bottom of an invoice. */
-function Result({
-  rows,
-  total,
-  note,
-}: {
-  rows: Array<{ label: string; value: string }>;
-  total: { label: string; value: string };
-  note?: ReactNode;
-}) {
-  return (
-    <div className="bg-brand-50 ring-brand-200 rounded-2xl p-5 ring-1" aria-live="polite">
-      <dl className="text-small space-y-2">
-        {rows.map((r) => (
-          <div key={r.label} className="flex justify-between gap-4">
-            <dt className="text-muted">{r.label}</dt>
-            <dd className="text-ink font-medium tabular-nums">{r.value}</dd>
-          </div>
-        ))}
-        <div className="border-ink flex items-baseline justify-between gap-4 border-t-2 pt-2">
-          <dt className="text-ink font-bold">{total.label}</dt>
-          <dd className="font-heading text-ink text-h3 tabular-nums">{total.value}</dd>
-        </div>
-      </dl>
-      {note && <p className="text-small text-muted mt-3">{note}</p>}
-    </div>
-  );
-}
-
-/**
- * The generator URL with this result as an invoice line (the generator reads ?item=&qty=&price=
- * &tax=&currency=, adds the line and removes the parameters again). Numbers use a dot.
- */
-function prefill(
-  l: CalcLocale,
-  line: { item: string; qty: number; price: number; tax?: number; from: string },
-): string {
-  const q = new URLSearchParams({
-    item: line.item,
-    qty: String(Math.round(line.qty * 100) / 100),
-    price: String(Math.round(line.price * 100) / 100),
-    currency: l.currency,
-    from: line.from,
-  });
-  if (line.tax !== undefined) q.set("tax", String(line.tax));
-  return `${l.generatorHref}?${q.toString()}`;
-}
-
-function GeneratorLink({ text, href }: { text: string; href: string }) {
-  return (
-    <Link
-      href={href}
-      data-track="tool_to_generator"
-      className={buttonClass({ className: "mt-5 w-full" })}
-    >
-      {text}
-    </Link>
-  );
-}
-
-/** A small group heading inside a calculator. */
-function Group({ n, title, children }: { n: number; title: string; children: ReactNode }) {
-  return (
-    <fieldset className="mt-6 first:mt-5">
-      <legend className="text-ink mb-3 flex items-center gap-2 font-bold">
-        <span
-          aria-hidden
-          className="bg-brand-50 text-brand-700 ring-brand-200 text-small grid size-6 place-items-center rounded-full tabular-nums ring-1"
-        >
-          {n}
-        </span>
-        {title}
-      </legend>
-      <div className="grid gap-4 sm:grid-cols-2">{children}</div>
-    </fieldset>
-  );
-}
-
 // ── VAT calculator ───────────────────────────────────────────────────────────
 
 /** The country list in the page's language, sorted by name there. */

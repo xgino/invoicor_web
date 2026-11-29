@@ -1,0 +1,1012 @@
+/**
+ * Payment fees for the fee calculators (TL63–TL65): each company's standard rates per market,
+ * read on its own pricing page (the source and date with each market). Re-check every 6 months.
+ * Generated from the research of 2026-11-29; percent values are percentages (3.49 = 3.49%).
+ */
+import type { FeeRule } from "./finance";
+
+export interface FeeRate extends FeeRule {
+  id: string;
+  label: string;
+}
+
+export interface FeeMarket {
+  code: string;
+  name: string;
+  currency: string;
+  /** The payment types: one is chosen. */
+  rates: FeeRate[];
+  /** Where the payer is (an extra percentage); empty when the rates already cover it. */
+  origins: Array<{ id: string; label: string; percent: number }>;
+  /** Optional extras added on top (checkboxes). */
+  extras: Array<{ id: string; label: string; percent: number; group?: string }>;
+  note: string;
+  source: { title: string; url: string; checked: string };
+}
+
+export type FeeProvider = "paypal" | "stripe" | "square";
+
+export const FEES: Record<FeeProvider, FeeMarket[]> = {
+  paypal: [
+    {
+      code: "US",
+      name: "United States",
+      currency: "USD",
+      rates: [
+        {
+          id: "invoicing_paypal",
+          label: "Invoice paid with PayPal, Venmo or guest checkout",
+          percent: 3.49,
+          fixed: 0.49,
+        },
+        {
+          id: "invoicing_card",
+          label: "Invoice paid by card, Apple Pay or another wallet",
+          percent: 2.99,
+          fixed: 0.49,
+        },
+        {
+          id: "invoicing_paylater",
+          label: "Invoice paid with Pay Later",
+          percent: 4.99,
+          fixed: 0.49,
+        },
+        {
+          id: "invoicing_ach",
+          label: "Invoice paid by bank (ACH), capped",
+          percent: 1.0,
+          fixed: 0,
+          cap: 10.0,
+        },
+        {
+          id: "other_commercial",
+          label: "Commercial payment (goods and services)",
+          percent: 3.49,
+          fixed: 0.49,
+        },
+      ],
+      origins: [
+        {
+          id: "domestic",
+          label: "Same country",
+          percent: 0,
+        },
+        {
+          id: "abroad",
+          label: "Abroad",
+          percent: 1.5,
+        },
+      ],
+      extras: [],
+      note: "Standard rates. The fixed fee shown is for payments received in USD; it differs per currency received, and converting a foreign-currency payment costs a further spread (about 3 to 4%).",
+      source: {
+        title: "PayPal US: Merchant fees (Last Updated: November 4, 2026)",
+        url: "https://www.paypal.com/us/business/paypal-business-fees",
+        checked: "2026-11-29",
+      },
+    },
+    {
+      code: "UK",
+      name: "United Kingdom",
+      currency: "GBP",
+      rates: [
+        {
+          id: "other_commercial",
+          label: "Commercial payment (goods and services)",
+          percent: 2.9,
+          fixed: 0.3,
+        },
+        {
+          id: "guest_card",
+          label: "Card payment by a payer without a PayPal account",
+          percent: 1.2,
+          fixed: 0.3,
+        },
+        {
+          id: "bnpl",
+          label: "Buy Now Pay Later",
+          percent: 3.9,
+          fixed: 0.3,
+        },
+      ],
+      origins: [
+        {
+          id: "domestic",
+          label: "Same country",
+          percent: 0,
+        },
+        {
+          id: "EEA",
+          label: "The EEA",
+          percent: 1.29,
+        },
+        {
+          id: "all_other_markets",
+          label: "Anywhere else",
+          percent: 1.99,
+        },
+      ],
+      extras: [],
+      note: "Standard rates. The fixed fee shown is for payments received in GBP; it differs per currency received, and converting a foreign-currency payment costs a further spread (about 3 to 4%). PayPal's page for this country lists no separate invoicing rate, so the commercial rate is used.",
+      source: {
+        title: "PayPal UK: Merchant fees (Last Updated: 1 October 2026)",
+        url: "https://www.paypal.com/uk/business/paypal-business-fees",
+        checked: "2026-11-29",
+      },
+    },
+    {
+      code: "DE",
+      name: "Germany",
+      currency: "EUR",
+      rates: [
+        {
+          id: "checkout",
+          label: "PayPal Checkout",
+          percent: 2.99,
+          fixed: 0.39,
+        },
+        {
+          id: "goods_services",
+          label: "Receiving money for goods and services",
+          percent: 2.49,
+          fixed: 0.39,
+        },
+        {
+          id: "other_commercial",
+          label: "Commercial payment (goods and services)",
+          percent: 2.99,
+          fixed: 0.39,
+        },
+      ],
+      origins: [
+        {
+          id: "domestic",
+          label: "Same country or the EEA",
+          percent: 0,
+        },
+        {
+          id: "UK",
+          label: "The United Kingdom",
+          percent: 1.29,
+        },
+        {
+          id: "all_other_markets",
+          label: "Anywhere else",
+          percent: 1.99,
+        },
+      ],
+      extras: [],
+      note: "Standard rates. The fixed fee shown is for payments received in EUR; it differs per currency received, and converting a foreign-currency payment costs a further spread (about 3 to 4%). PayPal's page for this country lists no separate invoicing rate, so the commercial rate is used.",
+      source: {
+        title: "PayPal Deutschland: Gebühren (Letzte Aktualisierung: 4. November 2026)",
+        url: "https://www.paypal.com/de/business/paypal-business-fees",
+        checked: "2026-11-29",
+      },
+    },
+    {
+      code: "NL",
+      name: "Netherlands",
+      currency: "EUR",
+      rates: [
+        {
+          id: "other_commercial",
+          label: "Commercial payment (goods and services)",
+          percent: 3.4,
+          fixed: 0.35,
+        },
+        {
+          id: "guest_card",
+          label: "Card payment by a payer without a PayPal account",
+          percent: 1.8,
+          fixed: 0.35,
+        },
+      ],
+      origins: [
+        {
+          id: "domestic",
+          label: "Same country or the EEA",
+          percent: 0,
+        },
+        {
+          id: "UK",
+          label: "The United Kingdom",
+          percent: 1.29,
+        },
+        {
+          id: "all_other_markets",
+          label: "Anywhere else",
+          percent: 1.99,
+        },
+      ],
+      extras: [],
+      note: "Standard rates. The fixed fee shown is for payments received in EUR; it differs per currency received, and converting a foreign-currency payment costs a further spread (about 3 to 4%). PayPal's page for this country lists no separate invoicing rate, so the commercial rate is used.",
+      source: {
+        title: "PayPal Nederland: Tarieven (Laatst bijgewerkt: 4 november 2026)",
+        url: "https://www.paypal.com/nl/business/paypal-business-fees",
+        checked: "2026-11-29",
+      },
+    },
+    {
+      code: "FR",
+      name: "France",
+      currency: "EUR",
+      rates: [
+        {
+          id: "other_commercial",
+          label: "Commercial payment (goods and services)",
+          percent: 2.9,
+          fixed: 0.35,
+        },
+        {
+          id: "guest_card",
+          label: "Card payment by a payer without a PayPal account",
+          percent: 1.2,
+          fixed: 0.35,
+        },
+      ],
+      origins: [
+        {
+          id: "domestic",
+          label: "Same country or the EEA",
+          percent: 0,
+        },
+        {
+          id: "UK",
+          label: "The United Kingdom",
+          percent: 1.29,
+        },
+        {
+          id: "all_other_markets",
+          label: "Anywhere else",
+          percent: 1.99,
+        },
+      ],
+      extras: [],
+      note: "Standard rates. The fixed fee shown is for payments received in EUR; it differs per currency received, and converting a foreign-currency payment costs a further spread (about 3 to 4%). PayPal's page for this country lists no separate invoicing rate, so the commercial rate is used.",
+      source: {
+        title: "PayPal France: Frais (Dernière mise à jour : 4 novembre 2026)",
+        url: "https://www.paypal.com/fr/business/paypal-business-fees",
+        checked: "2026-11-29",
+      },
+    },
+    {
+      code: "AU",
+      name: "Australia",
+      currency: "AUD",
+      rates: [
+        {
+          id: "commercial",
+          label: "Commercial payment (goods and services)",
+          percent: 2.9,
+          fixed: 0.3,
+        },
+      ],
+      origins: [
+        {
+          id: "domestic",
+          label: "Same country",
+          percent: 0,
+        },
+        {
+          id: "abroad",
+          label: "Abroad",
+          percent: 1.0,
+        },
+      ],
+      extras: [],
+      note: "Standard rates. The fixed fee shown is for payments received in AUD; it differs per currency received, and converting a foreign-currency payment costs a further spread (about 3 to 4%). PayPal's page for this country lists no separate invoicing rate, so the commercial rate is used.",
+      source: {
+        title: "PayPal Australia: Merchant fees (Last Updated: 13 October 2026)",
+        url: "https://www.paypal.com/au/business/paypal-business-fees",
+        checked: "2026-11-29",
+      },
+    },
+    {
+      code: "CA",
+      name: "Canada",
+      currency: "CAD",
+      rates: [
+        {
+          id: "commercial",
+          label: "Commercial payment (goods and services)",
+          percent: 2.9,
+          fixed: 0.3,
+        },
+        {
+          id: "paylater",
+          label: "Pay Later",
+          percent: 4.9,
+          fixed: 0.3,
+        },
+      ],
+      origins: [
+        {
+          id: "domestic",
+          label: "Same country",
+          percent: 0,
+        },
+        {
+          id: "US",
+          label: "The United States",
+          percent: 0.8,
+        },
+        {
+          id: "all_other_countries",
+          label: "Anywhere else",
+          percent: 1.0,
+        },
+      ],
+      extras: [],
+      note: "Standard rates. The fixed fee shown is for payments received in CAD; it differs per currency received, and converting a foreign-currency payment costs a further spread (about 3 to 4%). PayPal's page for this country lists no separate invoicing rate, so the commercial rate is used.",
+      source: {
+        title: "PayPal Canada: Merchant fees (Last Updated: 4 November 2026)",
+        url: "https://www.paypal.com/ca/business/paypal-business-fees",
+        checked: "2026-11-29",
+      },
+    },
+  ],
+  stripe: [
+    {
+      code: "US",
+      name: "United States",
+      currency: "USD",
+      rates: [
+        {
+          id: "domestic",
+          label: "Domestic cards",
+          percent: 2.9,
+          fixed: 0.3,
+        },
+        {
+          id: "ach",
+          label: "ACH Direct Debit (capped)",
+          percent: 0.8,
+          fixed: 0,
+          cap: 5.0,
+        },
+      ],
+      origins: [],
+      extras: [
+        {
+          id: "international",
+          label: "International card (+1.5%)",
+          percent: 1.5,
+        },
+        {
+          id: "manual",
+          label: "Card entered manually (+0.5%)",
+          percent: 0.5,
+        },
+        {
+          id: "conversion",
+          label: "Currency conversion (+1.0%)",
+          percent: 1.0,
+        },
+        {
+          id: "invoicing",
+          label: "Stripe Invoicing Starter (+0.4%)",
+          percent: 0.4,
+          group: "invoicing",
+        },
+        {
+          id: "invoicing_plus",
+          label: "Stripe Invoicing Plus (+0.5%)",
+          percent: 0.5,
+          group: "invoicing",
+        },
+      ],
+      note: "Standard pay-as-you-go rates; Stripe offers custom pricing for large volumes. Stripe Invoicing's fee comes on top of the card fee.",
+      source: {
+        title: "Stripe pricing (United States)",
+        url: "https://stripe.com/pricing",
+        checked: "2026-11-29",
+      },
+    },
+    {
+      code: "UK",
+      name: "United Kingdom",
+      currency: "GBP",
+      rates: [
+        {
+          id: "domestic",
+          label: "Standard UK cards",
+          percent: 1.5,
+          fixed: 0.2,
+        },
+        {
+          id: "domestic_premium",
+          label: "Premium UK cards",
+          percent: 2.8,
+          fixed: 0.2,
+        },
+        {
+          id: "eea_cards",
+          label: "European Economic Area cards",
+          percent: 2.5,
+          fixed: 0.2,
+        },
+        {
+          id: "international",
+          label: "International cards",
+          percent: 3.15,
+          fixed: 0.2,
+        },
+      ],
+      origins: [],
+      extras: [
+        {
+          id: "conversion",
+          label: "Currency conversion (+2.0%)",
+          percent: 2.0,
+        },
+        {
+          id: "invoicing",
+          label: "Stripe Invoicing Starter (+0.4%)",
+          percent: 0.4,
+          group: "invoicing",
+        },
+      ],
+      note: "Standard pay-as-you-go rates; Stripe offers custom pricing for large volumes. Stripe Invoicing's fee comes on top of the card fee.",
+      source: {
+        title: "Stripe pricing (United Kingdom)",
+        url: "https://stripe.com/gb/pricing",
+        checked: "2026-11-29",
+      },
+    },
+    {
+      code: "EEA",
+      name: "EEA (Ireland, Germany, France, Netherlands…)",
+      currency: "EUR",
+      rates: [
+        {
+          id: "domestic",
+          label: "Standard EEA cards",
+          percent: 1.5,
+          fixed: 0.25,
+        },
+        {
+          id: "domestic_premium",
+          label: "Premium EEA cards",
+          percent: 2.8,
+          fixed: 0.25,
+        },
+        {
+          id: "uk_cards",
+          label: "UK cards",
+          percent: 2.5,
+          fixed: 0.25,
+        },
+        {
+          id: "international",
+          label: "International cards",
+          percent: 3.15,
+          fixed: 0.25,
+        },
+      ],
+      origins: [],
+      extras: [
+        {
+          id: "conversion",
+          label: "Currency conversion (+2.0%)",
+          percent: 2.0,
+        },
+        {
+          id: "invoicing",
+          label: "Stripe Invoicing Starter (+0.4%)",
+          percent: 0.4,
+          group: "invoicing",
+        },
+        {
+          id: "invoicing_plus",
+          label: "Stripe Invoicing Plus (+0.5%)",
+          percent: 0.5,
+          group: "invoicing",
+        },
+      ],
+      note: "Standard pay-as-you-go rates; Stripe offers custom pricing for large volumes. Stripe Invoicing's fee comes on top of the card fee. The same rates appear on Stripe's Irish, German, French and Dutch pages.",
+      source: {
+        title: "Stripe pricing (Ireland, English)",
+        url: "https://stripe.com/ie/pricing",
+        checked: "2026-11-29",
+      },
+    },
+    {
+      code: "AU",
+      name: "Australia",
+      currency: "AUD",
+      rates: [
+        {
+          id: "domestic",
+          label: "Domestic cards",
+          percent: 1.65,
+          fixed: 0.3,
+        },
+        {
+          id: "international",
+          label: "International cards",
+          percent: 3.5,
+          fixed: 0.3,
+        },
+      ],
+      origins: [],
+      extras: [
+        {
+          id: "conversion",
+          label: "Currency conversion (+2.0%)",
+          percent: 2.0,
+        },
+        {
+          id: "invoicing",
+          label: "Stripe Invoicing Starter (+0.4%)",
+          percent: 0.4,
+          group: "invoicing",
+        },
+      ],
+      note: "Standard pay-as-you-go rates; Stripe offers custom pricing for large volumes. Stripe Invoicing's fee comes on top of the card fee. Australian rates include GST; Stripe says lower pricing starts on 1 April 2027.",
+      source: {
+        title: "Stripe pricing (Australia)",
+        url: "https://stripe.com/au/pricing",
+        checked: "2026-11-29",
+      },
+    },
+    {
+      code: "CA",
+      name: "Canada",
+      currency: "CAD",
+      rates: [
+        {
+          id: "domestic",
+          label: "Domestic cards",
+          percent: 2.9,
+          fixed: 0.3,
+        },
+      ],
+      origins: [],
+      extras: [
+        {
+          id: "international",
+          label: "International card (+0.8%)",
+          percent: 0.8,
+        },
+        {
+          id: "manual",
+          label: "Card entered manually (+0.5%)",
+          percent: 0.5,
+        },
+        {
+          id: "conversion",
+          label: "Currency conversion (+2.0%)",
+          percent: 2.0,
+        },
+        {
+          id: "invoicing",
+          label: "Stripe Invoicing Starter (+0.4%)",
+          percent: 0.4,
+          group: "invoicing",
+        },
+      ],
+      note: "Standard pay-as-you-go rates; Stripe offers custom pricing for large volumes. Stripe Invoicing's fee comes on top of the card fee.",
+      source: {
+        title: "Stripe pricing (Canada)",
+        url: "https://stripe.com/ca/pricing",
+        checked: "2026-11-29",
+      },
+    },
+    {
+      code: "CH",
+      name: "Switzerland",
+      currency: "CHF",
+      rates: [
+        {
+          id: "domestic",
+          label: "Switzerland cards",
+          percent: 2.9,
+          fixed: 0.3,
+        },
+        {
+          id: "international",
+          label: "International cards",
+          percent: 3.25,
+          fixed: 0.3,
+        },
+      ],
+      origins: [],
+      extras: [
+        {
+          id: "conversion",
+          label: "Currency conversion (+2.0%)",
+          percent: 2.0,
+        },
+        {
+          id: "invoicing",
+          label: "Stripe Invoicing Starter (+0.4%)",
+          percent: 0.4,
+          group: "invoicing",
+        },
+      ],
+      note: "Standard pay-as-you-go rates; Stripe offers custom pricing for large volumes. Stripe Invoicing's fee comes on top of the card fee.",
+      source: {
+        title: "Stripe pricing (Switzerland, English)",
+        url: "https://stripe.com/ch/pricing",
+        checked: "2026-11-29",
+      },
+    },
+  ],
+  square: [
+    {
+      code: "US",
+      name: "United States",
+      currency: "USD",
+      rates: [
+        {
+          id: "invoice_free",
+          label: "Invoice paid by card online (Free plan)",
+          percent: 3.3,
+          fixed: 0.3,
+        },
+        {
+          id: "invoice_plus",
+          label: "Invoice paid by card online (Plus or Premium plan)",
+          percent: 2.9,
+          fixed: 0.3,
+        },
+        {
+          id: "present_free",
+          label: "Card present (Free plan)",
+          percent: 2.6,
+          fixed: 0.15,
+        },
+        {
+          id: "manual",
+          label: "Keyed in or card on file",
+          percent: 3.5,
+          fixed: 0.15,
+        },
+        {
+          id: "ach_free",
+          label: "Invoice paid by bank (ACH), Free plan",
+          percent: 1.0,
+          fixed: 0,
+          min: 1.0,
+        },
+        {
+          id: "ach_plus",
+          label: "Invoice paid by bank (ACH), Plus or Premium plan",
+          percent: 1.0,
+          fixed: 0,
+          min: 1.0,
+          cap: 10.0,
+        },
+      ],
+      origins: [],
+      extras: [
+        {
+          id: "international",
+          label: "Card issued abroad (+1.5%)",
+          percent: 1.5,
+        },
+      ],
+      note: "Plus costs $49 and Premium $149 a month per location. Custom pricing above $250,000 a year.",
+      source: {
+        title: "Square pricing (US)",
+        url: "https://squareup.com/us/en/pricing",
+        checked: "2026-11-29",
+      },
+    },
+    {
+      code: "UK",
+      name: "United Kingdom",
+      currency: "GBP",
+      rates: [
+        {
+          id: "invoice",
+          label: "Invoice paid by card",
+          percent: 2.5,
+          fixed: 0,
+        },
+        {
+          id: "present",
+          label: "Card present (in person)",
+          percent: 1.75,
+          fixed: 0,
+        },
+        {
+          id: "online",
+          label: "Online checkout or payment link",
+          percent: 1.4,
+          fixed: 0.25,
+        },
+        {
+          id: "manual",
+          label: "Keyed in or card on file",
+          percent: 2.5,
+          fixed: 0,
+        },
+      ],
+      origins: [],
+      extras: [
+        {
+          id: "international",
+          label: "Card issued abroad (+1.5%)",
+          percent: 1.5,
+        },
+      ],
+      note: "Free plan rates; Plus from £29 a month. Custom rates above £200,000 a year. Online payments with non-UK cards cost 2.5% + 25p in total.",
+      source: {
+        title: "Square pricing (UK)",
+        url: "https://squareup.com/gb/en/pricing",
+        checked: "2026-11-29",
+      },
+    },
+    {
+      code: "CA",
+      name: "Canada",
+      currency: "CAD",
+      rates: [
+        {
+          id: "invoice",
+          label: "Invoice paid by card online",
+          percent: 2.8,
+          fixed: 0.3,
+        },
+        {
+          id: "present",
+          label: "Card present (in person)",
+          percent: 2.5,
+          fixed: 0,
+        },
+        {
+          id: "debit_present",
+          label: "Debit card present",
+          percent: 0.75,
+          fixed: 0.07,
+        },
+        {
+          id: "manual",
+          label: "Keyed in or card on file",
+          percent: 3.3,
+          fixed: 0.15,
+        },
+      ],
+      origins: [],
+      extras: [
+        {
+          id: "international",
+          label: "Card issued abroad (+1.5%)",
+          percent: 1.5,
+        },
+      ],
+      note: "Free plan rates, no monthly fee.",
+      source: {
+        title: "Square pricing (Canada)",
+        url: "https://squareup.com/ca/en/pricing",
+        checked: "2026-11-29",
+      },
+    },
+    {
+      code: "AU",
+      name: "Australia",
+      currency: "AUD",
+      rates: [
+        {
+          id: "invoice",
+          label: "Invoice paid by card online",
+          percent: 2.2,
+          fixed: 0,
+        },
+        {
+          id: "present",
+          label: "Card present (in person)",
+          percent: 1.6,
+          fixed: 0,
+        },
+        {
+          id: "manual",
+          label: "Keyed in or card on file",
+          percent: 2.2,
+          fixed: 0,
+        },
+      ],
+      origins: [],
+      extras: [],
+      note: "Free plan rates. In-person rate for sellers who joined on or after 30 May 2024 (1.9% for earlier sellers on some hardware).",
+      source: {
+        title: "Square pricing (Australia)",
+        url: "https://squareup.com/au/en/pricing",
+        checked: "2026-11-29",
+      },
+    },
+    {
+      code: "IE",
+      name: "Ireland",
+      currency: "EUR",
+      rates: [
+        {
+          id: "invoice",
+          label: "Invoice paid by card",
+          percent: 2.5,
+          fixed: 0,
+        },
+        {
+          id: "present",
+          label: "Card present (in person)",
+          percent: 1.75,
+          fixed: 0,
+        },
+        {
+          id: "online",
+          label: "Online checkout or payment link",
+          percent: 1.4,
+          fixed: 0.25,
+        },
+        {
+          id: "manual",
+          label: "Keyed in",
+          percent: 2.0,
+          fixed: 0,
+        },
+        {
+          id: "card_on_file",
+          label: "Card on file",
+          percent: 2.5,
+          fixed: 0,
+        },
+      ],
+      origins: [],
+      extras: [
+        {
+          id: "international",
+          label: "Card issued abroad (+1.5%)",
+          percent: 1.5,
+        },
+      ],
+      note: "Rates are plus VAT.",
+      source: {
+        title: "Square pricing (Ireland)",
+        url: "https://squareup.com/ie/en/pricing",
+        checked: "2026-11-29",
+      },
+    },
+    {
+      code: "FR",
+      name: "France",
+      currency: "EUR",
+      rates: [
+        {
+          id: "invoice",
+          label: "Invoice paid by card",
+          percent: 2.5,
+          fixed: 0,
+        },
+        {
+          id: "present",
+          label: "Card present (in person)",
+          percent: 1.65,
+          fixed: 0,
+        },
+        {
+          id: "online",
+          label: "Online checkout or payment link",
+          percent: 1.4,
+          fixed: 0.25,
+        },
+        {
+          id: "manual",
+          label: "Keyed in",
+          percent: 2.0,
+          fixed: 0,
+        },
+        {
+          id: "card_on_file",
+          label: "Card on file",
+          percent: 2.5,
+          fixed: 0,
+        },
+      ],
+      origins: [],
+      extras: [
+        {
+          id: "international",
+          label: "Card issued abroad (+1.5%)",
+          percent: 1.5,
+        },
+      ],
+      note: "Rates from Square's French page; in person and online are 'from' rates. Factures Square Plus is optional at €20 a month excl. VAT.",
+      source: {
+        title: "Square tarifs (France)",
+        url: "https://squareup.com/fr/fr/pricing",
+        checked: "2026-11-29",
+      },
+    },
+    {
+      code: "ES",
+      name: "Spain",
+      currency: "EUR",
+      rates: [
+        {
+          id: "invoice",
+          label: "Invoice paid by card",
+          percent: 2.5,
+          fixed: 0,
+        },
+        {
+          id: "present",
+          label: "Card present (in person)",
+          percent: 1.25,
+          fixed: 0.05,
+        },
+        {
+          id: "online",
+          label: "Online checkout or payment link",
+          percent: 1.4,
+          fixed: 0.25,
+        },
+        {
+          id: "manual",
+          label: "Keyed in",
+          percent: 2.0,
+          fixed: 0,
+        },
+        {
+          id: "card_on_file",
+          label: "Card on file",
+          percent: 2.5,
+          fixed: 0,
+        },
+      ],
+      origins: [],
+      extras: [
+        {
+          id: "international",
+          label: "Card issued abroad (+1.5%)",
+          percent: 1.5,
+        },
+      ],
+      note: "Rates from Square's Spanish page (it still shows an offer that ended in 2024, so check it).",
+      source: {
+        title: "Square precios (España)",
+        url: "https://squareup.com/es/es/pricing",
+        checked: "2026-11-29",
+      },
+    },
+    {
+      code: "JP",
+      name: "Japan",
+      currency: "JPY",
+      rates: [
+        {
+          id: "invoice",
+          label: "Invoice paid by card",
+          percent: 3.25,
+          fixed: 0,
+        },
+        {
+          id: "present",
+          label: "Card present (in person)",
+          percent: 2.5,
+          fixed: 0,
+        },
+        {
+          id: "online",
+          label: "Online checkout or payment link",
+          percent: 3.6,
+          fixed: 0,
+        },
+        {
+          id: "manual",
+          label: "Keyed in or card on file",
+          percent: 3.75,
+          fixed: 0,
+        },
+      ],
+      origins: [],
+      extras: [],
+      note: "In-person rate for sellers under ¥30 million a year in card payments.",
+      source: {
+        title: "Square 料金 (Japan)",
+        url: "https://squareup.com/jp/ja/pricing",
+        checked: "2026-11-29",
+      },
+    },
+  ],
+};
