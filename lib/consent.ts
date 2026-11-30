@@ -7,7 +7,7 @@
 export type Consent = "granted" | "denied";
 
 /**
- * v2 since the Meta Pixel (ROADMAP R94): an "Accept" given under v1 covered analytics only, not
+ * v2 since the Meta Pixel (ROADMAP R97): an "Accept" given under v1 covered analytics only, not
  * advertising, so it isn't carried over and the banner asks again. A v1 "Decline" still counts.
  */
 const KEY = "invoicor-consent-v2";

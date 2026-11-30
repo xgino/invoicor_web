@@ -71,7 +71,7 @@ export const STATSUP_SITE_ID = "a5a3e40b-d48f-4787-a0b9-a215ac4d2a4a";
 export const STATSUP_SCRIPT = "https://www.statsup.co/static/tracker/main.js";
 export const POSTHOG_KEY = "phc_Pc8MPW957gjYlwUzKVdGBfcWXc2k7Oy8aM7BHZsI0EV";
 /**
- * Meta Pixel (ROADMAP R94): measures visits from Meta ads and the App Store clicks they lead to, so
+ * Meta Pixel (ROADMAP R97): measures visits from Meta ads and the App Store clicks they lead to, so
  * Meta can learn who clicks. Loads only after "Accept", like GA4 and PostHog. Public: it's in the page.
  */
 export const META_PIXEL_ID = "2066424177401548";

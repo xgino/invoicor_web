@@ -13,7 +13,7 @@ export function track(event: string, props: EventProps = {}): void {
 
 /**
  * A click on any App Store link (button, badge, locked template, sticky bar…), sent to Meta as a
- * `Lead`: the conversion Meta ads optimise for (ROADMAP R94). Meta can't see the install itself,
+ * `Lead`: the conversion Meta ads optimise for (ROADMAP R97). Meta can't see the install itself,
  * which happens in the App Store. PostHog already gets the same click as `cta_click`/`gen_app_click`.
  */
 export function trackAppStoreClick(campaign: string): void {
