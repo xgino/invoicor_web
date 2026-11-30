@@ -1240,16 +1240,36 @@
     "hash": "f87932ddb7e5340c"
   },
   "/fr/modeles": {
-    "updated": "2026-11-28",
-    "hash": "320d904a9f49fbdd"
+    "updated": "2026-11-30",
+    "hash": "e5577acbc99aa993"
   },
   "/fr/modeles/facture-acompte": {
     "updated": "2026-11-28",
     "hash": "7c800128f226a7b2"
   },
+  "/fr/modeles/facture-architecte": {
+    "updated": "2026-11-30",
+    "hash": "06b4a151943f8cc9"
+  },
+  "/fr/modeles/facture-architecte-interieur": {
+    "updated": "2026-11-30",
+    "hash": "52f9371883650f2c"
+  },
   "/fr/modeles/facture-carreleur": {
     "updated": "2026-11-29",
     "hash": "b66ae69e15373d47"
+  },
+  "/fr/modeles/facture-chauffagiste": {
+    "updated": "2026-11-30",
+    "hash": "6bc004eebd1d901a"
+  },
+  "/fr/modeles/facture-coach-sportif": {
+    "updated": "2026-11-30",
+    "hash": "ec64210170f2b07e"
+  },
+  "/fr/modeles/facture-coaching": {
+    "updated": "2026-11-30",
+    "hash": "c8e14e325e88b7b0"
   },
   "/fr/modeles/facture-commerciale": {
     "updated": "2026-11-28",
@@ -1263,6 +1283,10 @@
     "updated": "2026-11-28",
     "hash": "2828a11e940cd4b5"
   },
+  "/fr/modeles/facture-couvreur": {
+    "updated": "2026-11-30",
+    "hash": "28fb2eaec0bb4876"
+  },
   "/fr/modeles/facture-electricien": {
     "updated": "2026-11-29",
     "hash": "3dd8b8060123fc83"
@@ -1270,6 +1294,10 @@
   "/fr/modeles/facture-freelance": {
     "updated": "2026-11-28",
     "hash": "da297db6efed5d65"
+  },
+  "/fr/modeles/facture-garage": {
+    "updated": "2026-11-30",
+    "hash": "7aa1578191f42040"
   },
   "/fr/modeles/facture-graphiste": {
     "updated": "2026-11-28",
@@ -1283,13 +1311,29 @@
     "updated": "2026-11-29",
     "hash": "200013cc51fd4027"
   },
+  "/fr/modeles/facture-multiservices": {
+    "updated": "2026-11-30",
+    "hash": "38d1c4a651058688"
+  },
   "/fr/modeles/facture-nettoyage": {
     "updated": "2026-11-28",
     "hash": "cf28469c822ec167"
   },
+  "/fr/modeles/facture-paysagiste": {
+    "updated": "2026-11-30",
+    "hash": "460127b4658063a8"
+  },
   "/fr/modeles/facture-peintre": {
     "updated": "2026-11-29",
     "hash": "446dd749c8811d47"
+  },
+  "/fr/modeles/facture-photographe": {
+    "updated": "2026-11-30",
+    "hash": "b4c4c7bc8212202c"
+  },
+  "/fr/modeles/facture-plaquiste": {
+    "updated": "2026-11-30",
+    "hash": "691ccb7de914091f"
   },
   "/fr/modeles/facture-plombier": {
     "updated": "2026-11-29",
@@ -1307,6 +1351,10 @@
     "updated": "2026-11-28",
     "hash": "382495f97cfb846b"
   },
+  "/fr/modeles/facture-serrurier": {
+    "updated": "2026-11-30",
+    "hash": "48cf8850ada87746"
+  },
   "/fr/modeles/facture-situation": {
     "updated": "2026-11-28",
     "hash": "f48ec812cee7c839"
@@ -1318,6 +1366,10 @@
   "/fr/modeles/facture-sous-traitant": {
     "updated": "2026-11-28",
     "hash": "e590d956da7ffbda"
+  },
+  "/fr/modeles/facture-traducteur": {
+    "updated": "2026-11-30",
+    "hash": "242b31a38b6bdfe9"
   },
   "/fr/modeles/facture-travaux": {
     "updated": "2026-11-28",

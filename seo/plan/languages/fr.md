@@ -20,13 +20,13 @@
 
 ## T1–T20 in French
 
-[ ] Trade templates 1–20 (built) · 8/17 live in fr
+[x] Trade templates 1–20 (built) · 15/15 live in fr
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
 ### T1-fr · /templates/photography → French
 
-- [ ] **Live in fr**: /fr/modeles/facture-photographe
+- [x] **Live in fr**: /fr/modeles/facture-photographe
 - **English page:** [photography invoice template](https://invoicor.com/templates/photography) (live: use it as the source)
 - **Search words:** "modèle facture [photography, in French]"
 - **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -40,7 +40,7 @@
 
 ### T3-fr · /templates/hvac → French
 
-- [ ] **Live in fr**: /fr/modeles/facture-chauffagiste
+- [x] **Live in fr**: /fr/modeles/facture-chauffagiste
 - **English page:** [hvac invoice template](https://invoicor.com/templates/hvac) (live: use it as the source)
 - **Search words:** "modèle facture [hvac, in French]"
 - **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -54,7 +54,7 @@
 
 ### T5-fr · /templates/handyman → French
 
-- [ ] **Live in fr**: /fr/modeles/facture-multiservices
+- [x] **Live in fr**: /fr/modeles/facture-multiservices
 - **English page:** [handyman invoice template](https://invoicor.com/templates/handyman) (live: use it as the source)
 - **Search words:** "modèle facture [handyman, in French]"
 - **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -63,7 +63,7 @@
 
 ### T7-fr · /templates/landscaping → French
 
-- [ ] **Live in fr**: /fr/modeles/facture-paysagiste
+- [x] **Live in fr**: /fr/modeles/facture-paysagiste
 - **English page:** [landscaping invoice template](https://invoicor.com/templates/landscaping) (live: use it as the source)
 - **Search words:** "modèle facture [landscaping, in French]"
 - **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -84,7 +84,7 @@
 
 ### T10-fr · /templates/auto-detailing → French
 
-- [ ] **Live in fr**: /fr/modeles/facture-garage
+- [x] **Live in fr**: /fr/modeles/facture-garage
 - **English page:** [auto detailing invoice template](https://invoicor.com/templates/auto-detailing) (live: use it as the source)
 - **Search words:** "modèle facture [auto detailing, in French]"
 - **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -105,7 +105,7 @@
 
 ### T13-fr · /templates/roofing → French
 
-- [ ] **Live in fr**: /fr/modeles/facture-couvreur
+- [x] **Live in fr**: /fr/modeles/facture-couvreur
 - **English page:** [roofing invoice template](https://invoicor.com/templates/roofing) (live: use it as the source)
 - **Search words:** "modèle facture [roofing, in French]"
 - **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -117,16 +117,11 @@
 - **Search words:** "modèle facture [painting, in French]"
 - **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### T15-fr · /templates/web-development → French
-
-- [ ] **Live in fr**: /fr/modeles/facture-developpeur-web
-- **English page:** [web development invoice template](https://invoicor.com/templates/web-development) (live: use it as the source)
-- **Search words:** "modèle facture [web development, in French]"
-- **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T15-fr** /templates/web-development~~ skipped in fr: parked 2026-11-30 (demand gate, fr): clients are businesses: from 1 September 2027 every French firm, micro-entrepreneurs included, e-invoices business clients via a plateforme agréée; same call as I13-fr
 
 ### T16-fr · /templates/personal-training → French
 
-- [ ] **Live in fr**: /fr/modeles/facture-coach-sportif
+- [x] **Live in fr**: /fr/modeles/facture-coach-sportif
 - **English page:** [personal trainer invoice template](https://invoicor.com/templates/personal-training) (live: use it as the source)
 - **Search words:** "modèle facture [personal trainer, in French]"
 - **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -138,12 +133,7 @@
 - **Search words:** "modèle facture [tutoring, in French]"
 - **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### T18-fr · /templates/catering → French
-
-- [ ] **Live in fr**: /fr/modeles/facture-traiteur
-- **English page:** [catering invoice template](https://invoicor.com/templates/catering) (live: use it as the source)
-- **Search words:** "modèle facture [catering, in French]"
-- **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T18-fr** /templates/catering~~ skipped in fr: parked 2026-11-30 (demand gate, fr): food and drinks mix 5.5/10/20 % on one order; Invoicor has one rate per invoice (same as I15-fr)
 
 - ~~**T19-fr** /templates/moving~~ skipped in fr: parked 2026-11-28 (demand gate, fr): weak; regulated (devis, lettre de voiture)
 
@@ -151,7 +141,7 @@
 
 ## T21–T35 in French
 
-[ ] Trade templates 21–35 (built) · 2/5 live in fr
+[x] Trade templates 21–35 (built) · 4/4 live in fr
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
@@ -179,17 +169,12 @@
 
 ### T27-fr · /templates/drywall → French
 
-- [ ] **Live in fr**: /fr/modeles/facture-plaquiste
+- [x] **Live in fr**: /fr/modeles/facture-plaquiste
 - **English page:** [drywall invoice template](https://invoicor.com/templates/drywall) (live: use it as the source)
 - **Search words:** "modèle facture [drywall, in French]"
 - **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### T28-fr · /templates/masonry → French
-
-- [ ] **Live in fr**
-- **English page:** [masonry invoice template](https://invoicor.com/templates/masonry) (live: use it as the source)
-- **Search words:** "modèle facture [masonry, in French]"
-- **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T28-fr** /templates/masonry~~ skipped in fr: parked 2026-11-30 (demand gate, fr): 'facture maçon' is owned by the live facture-macon (construction) template
 
 - ~~**T29-fr** /templates/fence-installation~~ skipped in fr: parked 2026-11-28 (demand gate, fr): weak; done by paysagistes
 
@@ -205,14 +190,14 @@
 
 ### T35-fr · /templates/locksmith → French
 
-- [ ] **Live in fr**: /fr/modeles/facture-serrurier
+- [x] **Live in fr**: /fr/modeles/facture-serrurier
 - **English page:** [locksmith invoice template](https://invoicor.com/templates/locksmith) (live: use it as the source)
 - **Search words:** "modèle facture [locksmith, in French]"
 - **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ## T36–T50 in French
 
-[ ] Trade templates 36–50 (built) · 0/6 live in fr
+[x] Trade templates 36–50 (built) · 2/2 live in fr
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
@@ -224,7 +209,7 @@
 
 ### T39-fr · /templates/interior-design → French
 
-- [ ] **Live in fr**: /fr/modeles/facture-architecte-interieur
+- [x] **Live in fr**: /fr/modeles/facture-architecte-interieur
 - **English page:** [interior design invoice template](https://invoicor.com/templates/interior-design) (live: use it as the source)
 - **Search words:** "modèle facture [interior design, in French]"
 - **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -237,40 +222,20 @@
 
 - ~~**T43-fr** /templates/event-planning~~ skipped in fr: parked 2026-11-28 (demand gate, fr): weak
 
-### T44-fr · /templates/florist → French
+- ~~**T44-fr** /templates/florist~~ skipped in fr: parked 2026-11-30 (demand gate, fr): shop trade on certified tills (NF525) with mixed rates; same call as I37-fr
 
-- [ ] **Live in fr**: /fr/modeles/facture-fleuriste
-- **English page:** [florist invoice template](https://invoicor.com/templates/florist) (live: use it as the source)
-- **Search words:** "modèle facture [florist, in French]"
-- **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T45-fr · /templates/massage-therapy → French
-
-- [ ] **Live in fr**: /fr/modeles/facture-praticien-bien-etre
-- **English page:** [massage therapy invoice template](https://invoicor.com/templates/massage-therapy) (live: use it as the source)
-- **Search words:** "modèle facture [massage therapy, in French]"
-- **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T45-fr** /templates/massage-therapy~~ skipped in fr: parked 2026-11-30 (demand gate, fr): 'massage' is legally sensitive wording in France (reserved to masseurs-kinésithérapeutes); same call as I38-fr
 
 ### T46-fr · /templates/translation → French
 
-- [ ] **Live in fr**: /fr/modeles/facture-traducteur
+- [x] **Live in fr**: /fr/modeles/facture-traducteur
 - **English page:** [translation invoice template](https://invoicor.com/templates/translation) (live: use it as the source)
 - **Search words:** "modèle facture [translation, in French]"
 - **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### T47-fr · /templates/copywriting → French
+- ~~**T47-fr** /templates/copywriting~~ skipped in fr: parked 2026-11-30 (demand gate, fr): clients are businesses (e-invoicing from 1 September 2027); same call as I40-fr
 
-- [ ] **Live in fr**: /fr/modeles/facture-redacteur-web
-- **English page:** [copywriter invoice template](https://invoicor.com/templates/copywriting) (live: use it as the source)
-- **Search words:** "modèle facture [copywriter, in French]"
-- **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T48-fr · /templates/social-media-management → French
-
-- [ ] **Live in fr**: /fr/modeles/facture-community-manager
-- **English page:** [social media manager invoice template](https://invoicor.com/templates/social-media-management) (live: use it as the source)
-- **Search words:** "modèle facture [social media manager, in French]"
-- **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T48-fr** /templates/social-media-management~~ skipped in fr: parked 2026-11-30 (demand gate, fr): clients are businesses on monthly retainers (e-invoicing from 1 September 2027, no recurring invoices); same call as I41-fr
 
 - ~~**T49-fr** /templates/music-lessons~~ skipped in fr: parked 2026-11-28 (demand gate, fr): weak on its own; covered by facture-cours-particuliers
 
@@ -951,129 +916,51 @@
 
 ## T141–T156 in French
 
-[ ] Trades with demand of their own: auto repair, auto body, architect … · 0/15 live in fr
+[x] Trades with demand of their own: auto repair, auto body, architect … · 2/2 live in fr
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
-### T141-fr · /templates/auto-repair → French
+- ~~**T141-fr** /templates/auto-repair~~ skipped in fr: parked 2026-11-30 (demand gate, fr): same intent as T10-fr facture-garage, which covers it
 
-- [ ] **Live in fr**
-- **English page:** [auto repair invoice template](https://invoicor.com/templates/auto-repair) (live: use it as the source)
-- **Search words:** "modèle facture [auto repair, in French]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Shop or mobile mechanic: parts with part numbers (new, used, OEM or aftermarket), labor by book hours vs actual hours, diagnostic fee, shop supplies fee, the vehicle (year, make, model, VIN, odometer in and out), parts and labor warranty, old parts returned; some states require itemized repair invoices (hedge; e.g. California BAR: cite and date). When it goes live, move the mechanic content off /templates/auto-detailing.
-- **Don't:** Detailing (/templates/auto-detailing); body and paint (/templates/auto-body).
+- ~~**T142-fr** /templates/auto-body~~ skipped in fr: parked 2026-11-30 (demand gate, fr): no own demand; the garage template covers it
 
-### T142-fr · /templates/auto-body → French
+- ~~**T143-fr** /templates/dog-grooming~~ skipped in fr: parked 2026-11-30 (demand gate, fr): no demand; counter trade
 
-- [ ] **Live in fr**
-- **English page:** [auto body invoice template](https://invoicor.com/templates/auto-body) (live: use it as the source)
-- **Search words:** "modèle facture [auto body, in French]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Collision and paint: the insurance claim number and adjuster, the estimate vs supplements, the deductible the customer pays vs the insurer's share, paint and materials per hour, frame time, sublet work (glass, alignment), refinish hours. Sample: an insured repair with a $500 deductible.
-- **Don't:** Mechanical repair (/templates/auto-repair); detailing (/templates/auto-detailing).
-
-### T143-fr · /templates/dog-grooming → French
-
-- [ ] **Live in fr**
-- **English page:** [dog grooming invoice template](https://invoicor.com/templates/dog-grooming) (live: use it as the source)
-- **Search words:** "modèle facture [dog grooming, in French]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per dog by size and coat (bath, full groom, hand strip), add-ons (nails, teeth, de-shedding, flea bath), matting and behaviour surcharges, the mobile van fee, no-show policy, a multi-dog discount. Sample: two dogs.
-- **Don't:** Pet sitting and walking (/templates/pet-sitting); training (/templates/dog-training).
-
-### T144-fr · /templates/hair-salon → French
-
-- [ ] **Live in fr**
-- **English page:** [hair salon invoice template](https://invoicor.com/templates/hair-salon) (live: use it as the source)
-- **Search words:** "modèle facture [hair salon, in French]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): When a salon or stylist invoices instead of ringing up at the till: bridal and event hair on location, B2B work (shoots, theatre), weekly booth or chair rent the owner invoices to renters, product sales taxed apart. Say plainly that everyday salon sales are till receipts. Sample: 4 weeks of booth rent + a wedding party.
-- **Don't:** Makeup (/templates/makeup-artist); barbering (/templates/barber).
+- ~~**T144-fr** /templates/hair-salon~~ skipped in fr: parked 2026-11-30 (demand gate, fr): salons need a certified till (NF525), not invoices; weak
 
 ### T145-fr · /templates/architect → French
 
-- [ ] **Live in fr**
+- [x] **Live in fr**: /fr/modeles/facture-architecte
 - **English page:** [architect invoice template](https://invoicor.com/templates/architect) (live: use it as the source)
 - **Search words:** "modèle facture [architect, in French]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Fees by phase (schematic design, design development, construction documents, bidding, construction administration) as a % of a fixed fee or of construction cost, or hourly; reimbursables at cost or with a multiplier; additional services by agreement. Sample: phase 2 at 40% of a $30,000 fee. Fee rules vary by country (Germany's HOAI: the local version; hedge).
 - **Don't:** Interior design (/templates/interior-design); construction billing (/templates/construction-progress-invoice).
 
-### T146-fr · /templates/real-estate → French
+- ~~**T146-fr** /templates/real-estate~~ skipped in fr: parked 2026-11-30 (demand gate, fr): no template pages; loi Hoguet (carte T, mandat, barème) makes it regulated
 
-- [ ] **Live in fr**
-- **English page:** [real estate invoice template](https://invoicor.com/templates/real-estate) (live: use it as the source)
-- **Search words:** "modèle facture [real estate, in French]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Agents and brokers invoicing a brokerage, a seller or a developer: the property, sale price, commission rate and split (agent and brokerage, co-op), referral fees, closing date; or flat-fee services. Who pays and how much is negotiated and varies by state and country (US: buyer-agent pay since the 2024 NAR settlement: cite and date). Sample: a 2.5% side on a $400,000 sale, a 70/30 split.
-- **Don't:** Property management (/templates/property-management); rent (/templates/rent); the math (the commission calculator).
+- ~~**T147-fr** /templates/equipment-rental~~ skipped in fr: parked 2026-11-30 (demand gate, fr): contract intent; mostly B2B (e-invoicing 2027)
 
-### T147-fr · /templates/equipment-rental → French
+- ~~**T148-fr** /templates/private-investigator~~ skipped in fr: parked 2026-11-30 (demand gate, fr): no demand; CNAPS-regulated profession
 
-- [ ] **Live in fr**
-- **English page:** [equipment rental invoice template](https://invoicor.com/templates/equipment-rental) (live: use it as the source)
-- **Search words:** "modèle facture [equipment rental, in French]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Construction and tool rental: day, week and 4-week rates (and when the cheaper rate applies), delivery and pickup, fuel and cleaning charges, damage waiver, hour meter in and out, the deposit, late returns. Sample: a mini excavator for 9 days (a week + 2 days).
-- **Don't:** Party and event rentals (/templates/party-rentals); photo booths (/templates/photo-booth-rental).
+- ~~**T149-fr** /templates/phone-repair~~ skipped in fr: parked 2026-11-30 (demand gate, fr): no demand; counter trade
 
-### T148-fr · /templates/private-investigator → French
-
-- [ ] **Live in fr**
-- **English page:** [private investigator invoice template](https://invoicor.com/templates/private-investigator) (live: use it as the source)
-- **Search words:** "modèle facture [private investigator, in French]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A retainer, then hourly: surveillance hours, report writing, mileage, database search fees, court time; the licence number many US states require on documents (hedge per state); describe the work without exposing the subject. Sample: 12 h surveillance, 2 h report, 140 miles, database fees.
-- **Don't:** Security guards (/templates/security-guard).
-
-### T149-fr · /templates/phone-repair → French
-
-- [ ] **Live in fr**
-- **English page:** [phone repair invoice template](https://invoicor.com/templates/phone-repair) (live: use it as the source)
-- **Search words:** "modèle facture [phone repair, in French]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per repair: the device (model, IMEI or serial), the fault, parts (OEM or aftermarket screen, battery), labor or a flat price, a diagnostic fee if not repaired, the part's warranty, data-loss and water-damage disclaimers. Sample: a screen + battery.
-- **Don't:** IT support for businesses (/templates/it-services); appliance repair (/templates/appliance-repair).
-
-### T151-fr · /templates/upholstery → French
-
-- [ ] **Live in fr**
-- **English page:** [upholstery invoice template](https://invoicor.com/templates/upholstery) (live: use it as the source)
-- **Search words:** "modèle facture [upholstery, in French]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Labor per piece by type (dining seat, armchair, sofa), fabric by the yard or metre (supplied, or the customer's own with a COM fee), foam and webbing, pickup and delivery, a deposit for the fabric. Sample: a sofa + 6 dining seats.
-- **Don't:** Furniture making (/templates/custom-furniture).
+- ~~**T151-fr** /templates/upholstery~~ skipped in fr: parked 2026-11-30 (demand gate, fr): no dedicated demand
 
 ### T152-fr · /templates/life-coaching → French
 
-- [ ] **Live in fr**
+- [x] **Live in fr**: /fr/modeles/facture-coaching
 - **English page:** [life coach invoice template](https://invoicor.com/templates/life-coaching) (live: use it as the source)
 - **Search words:** "modèle facture [life coach, in French]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Packages (6 or 12 sessions), single sessions, programmes paid in instalments, cancellation and no-show rules, VAT on coaching (hedge). Not therapy: no health claims. Sample: a 6-session package in 2 instalments.
 - **Don't:** Business consulting (/templates/consulting); therapy (/templates/therapy); sports coaching (/templates/sports-coaching).
 
-### T153-fr · /templates/bartending → French
+- ~~**T153-fr** /templates/bartending~~ skipped in fr: parked 2026-11-30 (demand gate, fr): no demand
 
-- [ ] **Live in fr**
-- **English page:** [bartending invoice template](https://invoicor.com/templates/bartending) (live: use it as the source)
-- **Search words:** "modèle facture [bartending, in French]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Event bartending: hours × bartenders with a minimum, setup and breakdown, a bar package per guest when the bartender supplies the drinks (licensing rules vary: hedge), mixers and ice, glassware rental, travel, a gratuity line. Sample: a 120-guest wedding, 2 bartenders, 5 hours.
-- **Don't:** Catering food service (/templates/catering).
+- ~~**T154-fr** /templates/plastering~~ skipped in fr: parked 2026-11-30 (demand gate, fr): same intent as T27-fr facture-plaquiste, which covers it
 
-### T154-fr · /templates/plastering → French
+- ~~**T155-fr** /templates/concrete~~ skipped in fr: parked 2026-11-30 (demand gate, fr): overlaps the live facture-macon template
 
-- [ ] **Live in fr**
-- **English page:** [plastering invoice template](https://invoicor.com/templates/plastering) (live: use it as the source)
-- **Search words:** "modèle facture [plastering, in French]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Skim coat vs full replaster by area, patching per item, ceilings and coving, drying time between coats, materials (bags, beads), access and scaffolding; UK and EU plastering, US stucco and veneer plaster. Sample: replaster a room and skim the ceiling.
-- **Don't:** Drywall hanging and taping (/templates/drywall).
-
-### T155-fr · /templates/concrete → French
-
-- [ ] **Live in fr**
-- **English page:** [concrete invoice template](https://invoicor.com/templates/concrete) (live: use it as the source)
-- **Search words:** "modèle facture [concrete, in French]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Flatwork: slab or driveway by square foot and thickness, cubic yards poured, rebar or mesh, forms, finish (broom, stamped, exposed aggregate), removing the old slab, pump-truck and short-load fees, curing time. Sample: a 600 sq ft driveway.
-- **Don't:** Brick, block and stone (/templates/masonry); the volume math (/tools/concrete-cost-calculator).
-
-### T156-fr · /templates/event-venue → French
-
-- [ ] **Live in fr**
-- **English page:** [event venue invoice template](https://invoicor.com/templates/event-venue) (live: use it as the source)
-- **Search words:** "modèle facture [event venue, in French]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Venue hire: date and hours (setup and breakdown time), the fee by day or hour, a food and beverage minimum, service charge vs gratuity, security and cleaning fees, the damage deposit, the payment schedule (deposit at booking, balance before the event). Sample: a Saturday wedding.
-- **Don't:** Event planning (/templates/event-planning); party rentals (/templates/party-rentals).
+- ~~**T156-fr** /templates/event-venue~~ skipped in fr: parked 2026-11-30 (demand gate, fr): intent mismatch; bare room hire can be VAT-exempt next to 20 % services
 
 ## T157–T174 in French
 
