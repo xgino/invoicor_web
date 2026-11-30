@@ -20,7 +20,7 @@ test("no analytics before a choice, and none after Decline", async ({ page }) =>
   expect(attempted).toEqual([]);
 });
 
-test("Accept loads Google Analytics and PostHog", async ({ page }) => {
+test("Accept loads Google Analytics, PostHog and the Meta Pixel", async ({ page }) => {
   const attempted = await trackAnalytics(page);
   await page.goto("/");
   await page
@@ -29,6 +29,51 @@ test("Accept loads Google Analytics and PostHog", async ({ page }) => {
     .click();
   await expect.poll(() => attempted.some((u) => u.includes("googletagmanager.com"))).toBe(true);
   await expect.poll(() => attempted.some((u) => u.includes("posthog.com"))).toBe(true);
+  await expect.poll(() => attempted.some((u) => u.includes("connect.facebook.net"))).toBe(true);
+});
+
+test("an App Store click is sent to Meta as a Lead, with its campaign", async ({ page }) => {
+  await trackAnalytics(page);
+  await page.route(/apps\.apple\.com/, (route) => route.abort());
+  await page.goto("/");
+  await page
+    .getByRole("dialog", { name: /cookies/i })
+    .getByRole("button", { name: "Accept" })
+    .click();
+  await expect.poll(() => page.evaluate(() => typeof window.fbq)).toBe("function");
+  await page.evaluate(() => {
+    const calls: unknown[][] = [];
+    (window as unknown as { __fbq: unknown[][] }).__fbq = calls;
+    window.fbq = (...args: unknown[]) => void calls.push(args);
+    document.addEventListener("click", (e) => e.preventDefault()); // stay on the page
+  });
+  await page.locator('a[href*="apps.apple.com"]:visible').first().click();
+  const calls = await page.evaluate(() => (window as unknown as { __fbq: unknown[][] }).__fbq);
+  expect(calls).toContainEqual([
+    "track",
+    "Lead",
+    expect.objectContaining({ content_name: "app_store_click" }),
+  ]);
+});
+
+test("an Accept from before the Meta Pixel is asked again; an old Decline still counts", async ({
+  page,
+}) => {
+  const attempted = await trackAnalytics(page);
+  await page.addInitScript(() => localStorage.setItem("invoicor-consent-v1", "granted"));
+  await page.goto("/");
+  await expect(page.getByRole("dialog", { name: /cookies/i })).toBeVisible();
+  expect(attempted).toEqual([]);
+
+  const other = await page.context().newPage();
+  await trackAnalytics(other);
+  await other.addInitScript(
+    (at) => localStorage.setItem("invoicor-consent-v1", `denied:${at}`),
+    Date.now(),
+  );
+  await other.goto("/");
+  await other.waitForTimeout(500);
+  await expect(other.getByRole("dialog", { name: /cookies/i })).toBeHidden();
 });
 
 test("Decline and Accept look the same (no nudging)", async ({ page }) => {
@@ -59,7 +104,7 @@ test("after a Decline, the banner comes back after 30 days", async ({ page }) =>
   await trackAnalytics(page);
   const fortyDaysAgo = Date.now() - 40 * 24 * 60 * 60 * 1000;
   await page.addInitScript(
-    (at) => localStorage.setItem("invoicor-consent-v1", `denied:${at}`),
+    (at) => localStorage.setItem("invoicor-consent-v2", `denied:${at}`),
     fortyDaysAgo,
   );
   await page.goto("/");

@@ -9,11 +9,16 @@
 |---|---|---|
 | Google Analytics 4 (`G-DX0880SW9D`) | traffic, sources, pages | Google, US. Consent Mode: ads storage always denied |
 | PostHog (`us.i.posthog.com`) | events and funnels; session replay **off** | PostHog US cloud. Moving to the EU cloud is Y12 |
+| Meta Pixel (`2066424177401548`) | visits from Meta ads, App Store clicks as `Lead` (what the ads optimise for), retargeting audiences | Meta, joint controller for collecting it (privacy policy §6). Since R94 |
 | Google Search Console, Bing Webmaster | search queries, indexing | not on the site, no cookies |
 | App Store Connect | installs per campaign link | Apple, needs the provider token (Y6) |
 
-Code: `components/analytics/Analytics.tsx` (loading), `lib/analytics.ts` (`track()`, the only
-place that sends events), `components/analytics/ClickTracker.tsx` (clicks).
+Code: `components/analytics/Analytics.tsx` (loading), `lib/analytics.ts` (`track()` and
+`trackAppStoreClick()`, the only places that send events), `components/analytics/ClickTracker.tsx`
+(clicks).
+
+The consent is stored as `invoicor-consent-v2` since the Meta Pixel (R94): an Accept given under v1
+was for analytics only, so those visitors are asked again; a v1 Decline is carried over with its date.
 
 ## Events
 
@@ -30,6 +35,12 @@ place that sends events), `components/analytics/ClickTracker.tsx` (clicks).
 | `gen_download` | the PDF downloaded | none |
 | `gen_error` | the PDF couldn't be made | `code` (`rate_limited`, `bot_check`, `unavailable`, …) |
 | `gen_app_click` | a locked template clicked (goes to the App Store) | `section` |
+
+**Meta Pixel events:** `PageView` on every page (the pixel also sees page changes inside the site by
+itself), and `Lead` with `content_name: app_store_click` and `content_category` = the link's
+campaign (`hero`, `template-plumbing`…) on a click on **any** link to `apps.apple.com`, whatever its
+`data-track` says (the affiliate and Android buttons are `cta_click` but not App Store clicks). Meta
+can't see the install: that happens in the App Store.
 
 Add tracking to a link with attributes, no JavaScript needed:
 `<a data-track="cta_click" data-track-section="hero">`.
@@ -71,3 +82,17 @@ PostHog show where visitors came from. Lowercase, dashes, no spaces.
 Example: `https://invoicor.com/templates/plumbing?utm_source=reddit&utm_medium=social&utm_campaign=templates-plumbing`
 
 Never tag internal links (between invoicor.com pages): it overwrites the real source.
+
+### Meta ads vs search: which visitors click
+
+In Meta Ads Manager, set this in each ad's **URL parameters** (Meta fills in the names itself):
+
+```
+utm_source=meta&utm_medium=paid&utm_campaign={{campaign.name}}&utm_content={{ad.name}}
+```
+
+Then in PostHog, break `cta_click` down by `utm_source` (or the person's initial UTM source): `meta`
+is ad traffic, an empty source with a Google or Bing referrer is search. GA4 shows the same under
+Acquisition → Traffic acquisition (`meta / paid`). Meta Events Manager counts `Lead` only from
+visitors who accepted cookies, so it will show fewer clicks than PostHog's `cta_click` with all
+sources together; the trend is what matters.

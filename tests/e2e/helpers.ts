@@ -21,7 +21,7 @@ export const PAGE_TYPES = {
   terms: "/terms",
 };
 
-const ANALYTICS = /googletagmanager\.com|google-analytics\.com|posthog\.com/;
+const ANALYTICS = /googletagmanager\.com|google-analytics\.com|posthog\.com|facebook\.(net|com)/;
 
 /** The Android visit counter: never touched by tests unless a test stubs it itself. */
 const COUNTER = /abacus\.jasoncameron\.dev/;
@@ -42,7 +42,7 @@ export async function trackAnalytics(page: Page) {
     attempted.push(route.request().url());
     return route.abort();
   });
-  // Not enumerable, so `expect(attempted).toEqual([])` still means "no GA, no PostHog".
+  // Not enumerable, so `expect(attempted).toEqual([])` still means "no GA, no PostHog, no Meta".
   Object.defineProperty(attempted, "statsup", { value: statsup, enumerable: false });
   return attempted as string[] & { statsup: string[] };
 }
