@@ -51,11 +51,11 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | hub | yes, en-only | 5 | 0–3 | 9 |
 | support | yes | 1 | 1 |  |
 | program | yes | 1 | 0–1 | 2 |
-| legal | yes | 2 | 0 | 20 |
+| legal | en-only | 2 | 0 |  |
 | android | yes | 1 | 1 |  |
 | trust | yes | 2 | 2 |  |
 
-**1175 language versions still to write** for live pages.
+**1155 language versions still to write** for live pages.
 
 ### invoicor.com: page type × language
 
@@ -151,9 +151,9 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /invoice-generator-switzerland | vat invoice switzerland | country | en-only | 2026-11-29 |
 | /invoice-generator-uae | tax invoice uae | country | en-only | 2026-11-29 |
 | /invoice-generator-uk | uk vat invoice requirements | country | en-only | 2026-11-28 |
-| /privacy | invoicor privacy policy | legal | yes | 2026-11-18 |
+| /privacy | invoicor privacy policy | legal | en-only | 2026-11-18 |
 | /reverse-charge-invoice | eu reverse charge invoice | country | yes | 2026-11-28 |
-| /terms | invoicor terms of service | legal | yes | 2026-11-18 |
+| /terms | invoicor terms of service | legal | en-only | 2026-11-18 |
 
 ### /compare (37)
 

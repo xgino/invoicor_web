@@ -4105,13 +4105,12 @@
 
 ## P1–P9 in Polish
 
-[ ] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 4/6 live in pl
+[x] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 4/4 live in pl
 
 - **For every home page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every hub page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every support page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every program page:** The same facts (BRAND.md §10), written naturally in that language.
-- **For every legal page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every android page:** The same facts (BRAND.md §10), written naturally in that language.
 
 ### P1-pl · / → Polish
@@ -4137,20 +4136,6 @@
 - [x] **Live in pl**: /pl/program-partnerski
 - **English page:** [invoicor affiliate program](https://invoicor.com/affiliate) (live: use it as the source)
 - **Search words:** the Polish term for "invoicor affiliate program"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### P7-pl · /terms → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoicor terms of service](https://invoicor.com/terms) (live: use it as the source)
-- **Search words:** the Polish term for "invoicor terms of service"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### P8-pl · /privacy → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoicor privacy policy](https://invoicor.com/privacy) (live: use it as the source)
-- **Search words:** the Polish term for "invoicor privacy policy"
 - **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### P9-pl · /android → Polish

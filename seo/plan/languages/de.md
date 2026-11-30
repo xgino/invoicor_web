@@ -4414,13 +4414,12 @@
 
 ## P1–P9 in German
 
-[ ] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 6/8 live in de
+[x] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 6/6 live in de
 
 - **For every home page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every hub page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every support page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every program page:** The same facts (BRAND.md §10), written naturally in that language.
-- **For every legal page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every android page:** The same facts (BRAND.md §10), written naturally in that language.
 
 ### P1-de · / → German
@@ -4456,20 +4455,6 @@
 - [x] **Live in de**: /de/partnerprogramm
 - **English page:** [invoicor affiliate program](https://invoicor.com/affiliate) (live: use it as the source)
 - **Search words:** the German term for "invoicor affiliate program"
-- **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### P7-de · /terms → German
-
-- [ ] **Live in de**
-- **English page:** [invoicor terms of service](https://invoicor.com/terms) (live: use it as the source)
-- **Search words:** the German term for "invoicor terms of service"
-- **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### P8-de · /privacy → German
-
-- [ ] **Live in de**
-- **English page:** [invoicor privacy policy](https://invoicor.com/privacy) (live: use it as the source)
-- **Search words:** the German term for "invoicor privacy policy"
 - **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### P9-de · /android → German

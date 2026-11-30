@@ -4100,13 +4100,12 @@
 
 ## P1–P9 in Italian
 
-[ ] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 3/5 live in it
+[x] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 3/3 live in it
 
 - **For every home page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every hub page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every support page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every program page:** The same facts (BRAND.md §10), written naturally in that language.
-- **For every legal page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every android page:** The same facts (BRAND.md §10), written naturally in that language.
 
 ### P1-it · / → Italian
@@ -4128,20 +4127,6 @@
 - **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 - ~~**P6-it** /affiliate~~ skipped in it: parked 2026-11-30 (demand gate, it): no Italian invoicing vendor (Fatture in Cloud, Aruba, Zucchetti) runs an affiliate program; no local demand
-
-### P7-it · /terms → Italian
-
-- [ ] **Live in it**
-- **English page:** [invoicor terms of service](https://invoicor.com/terms) (live: use it as the source)
-- **Search words:** the Italian term for "invoicor terms of service"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### P8-it · /privacy → Italian
-
-- [ ] **Live in it**
-- **English page:** [invoicor privacy policy](https://invoicor.com/privacy) (live: use it as the source)
-- **Search words:** the Italian term for "invoicor privacy policy"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### P9-it · /android → Italian
 

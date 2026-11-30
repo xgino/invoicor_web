@@ -8,7 +8,7 @@
 > exists today: [PAGES.md](PAGES.md). Data: [pages/](pages/) (`id`, `brief`,
 > `avoid`), groups and tasks: `scripts/pages-items.mjs`. After any change: `npm run pages`.
 
-**822 / 4,000 pages live** (21%) · planned: 607 English and local pages + 4,368 language versions · **5,797 when everything is built** (fewer after the demand gate parks the weak ones)
+**822 / 4,000 pages live** (21%) · planned: 607 English and local pages + 4,348 language versions · **5,777 when everything is built** (fewer after the demand gate parks the weak ones)
 
 ## How to run
 
@@ -44,7 +44,7 @@ Say which: "do D4" (one page and its language versions), "do D4-de" (one languag
 | [Local pages (in the country's own language)](#local-pages-in-the-countrys-own-language-lo) | LO1–LO74 | 8 | 4 | 60 | none |
 | [Generators](#generators-g) | G1–G10 | 3 | 9 | 0 | 52/52 |
 | [Guides](#guides-gu) | GU1–GU10 | 1 | 10 | 0 | 61/63 |
-| [Core pages, hubs, trust and legal](#core-pages-hubs-trust-and-legal-p) | P1–P20 | 5 | 13 | 7 | 79/119 |
+| [Core pages, hubs, trust and legal](#core-pages-hubs-trust-and-legal-p) | P1–P20 | 5 | 13 | 7 | 79/99 |
 
 ## Best next (by score)
 
@@ -1611,7 +1611,7 @@ Rules: [RULES.md § P · Core pages, hubs, trust and legal](RULES.md#p--core-pag
 
 ### P1–P9: Core pages (built): home, hubs, help, affiliate, terms, privacy, Android
 
-- [x] **P1–P9** · 9/9 live · [languages](#p1p9-in-every-language): 52/72
+- [x] **P1–P9** · 9/9 live · [languages](#p1p9-in-every-language): 52/52
   - [x] **P1** [/](https://invoicor.com/) invoice app iphone
   - [x] **P2** [/templates](https://invoicor.com/templates) invoice templates
   - [x] **P3** [/industries](https://invoicor.com/industries) invoicing software by industry
@@ -2527,18 +2527,18 @@ Country pages I (English-speaking countries + EU reverse charge) · 1 pages
 
 ### P1–P9 in every language
 
-Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 8 pages
+Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 6 pages
 
-- [ ] [**P1–P9 in German**](plan/languages/de.md#p1p9-in-german) · 6/8
-- [ ] [**P1–P9 in Spanish**](plan/languages/es.md#p1p9-in-spanish) · 6/8
-- [ ] [**P1–P9 in French**](plan/languages/fr.md#p1p9-in-french) · 6/8
-- [ ] [**P1–P9 in Dutch**](plan/languages/nl.md#p1p9-in-dutch) · 6/8
-- [ ] [**P1–P9 in Swedish**](plan/languages/sv.md#p1p9-in-swedish) · 6/8
-- [ ] [**P1–P9 in Danish**](plan/languages/da.md#p1p9-in-danish) · 6/8
-- [ ] [**P1–P9 in Norwegian (Bokmål)**](plan/languages/nb.md#p1p9-in-norwegian-bokmål) · 5/7
-- [ ] [**P1–P9 in Italian**](plan/languages/it.md#p1p9-in-italian) · 3/5
-- [ ] [**P1–P9 in Portuguese**](plan/languages/pt.md#p1p9-in-portuguese) · 4/6
-- [ ] [**P1–P9 in Polish**](plan/languages/pl.md#p1p9-in-polish) · 4/6
+- [x] [**P1–P9 in German**](plan/languages/de.md#p1p9-in-german) · 6/6
+- [x] [**P1–P9 in Spanish**](plan/languages/es.md#p1p9-in-spanish) · 6/6
+- [x] [**P1–P9 in French**](plan/languages/fr.md#p1p9-in-french) · 6/6
+- [x] [**P1–P9 in Dutch**](plan/languages/nl.md#p1p9-in-dutch) · 6/6
+- [x] [**P1–P9 in Swedish**](plan/languages/sv.md#p1p9-in-swedish) · 6/6
+- [x] [**P1–P9 in Danish**](plan/languages/da.md#p1p9-in-danish) · 6/6
+- [x] [**P1–P9 in Norwegian (Bokmål)**](plan/languages/nb.md#p1p9-in-norwegian-bokmål) · 5/5
+- [x] [**P1–P9 in Italian**](plan/languages/it.md#p1p9-in-italian) · 3/3
+- [x] [**P1–P9 in Portuguese**](plan/languages/pt.md#p1p9-in-portuguese) · 4/4
+- [x] [**P1–P9 in Polish**](plan/languages/pl.md#p1p9-in-polish) · 4/4
 
 ### P10–P11 in every language
 

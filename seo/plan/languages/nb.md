@@ -4292,13 +4292,12 @@
 
 ## P1–P9 in Norwegian (Bokmål)
 
-[ ] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 5/7 live in nb
+[x] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 5/5 live in nb
 
 - **For every home page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every hub page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every support page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every program page:** The same facts (BRAND.md §10), written naturally in that language.
-- **For every legal page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every android page:** The same facts (BRAND.md §10), written naturally in that language.
 
 ### P1-nb · / → Norwegian (Bokmål)
@@ -4330,20 +4329,6 @@
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 - ~~**P6-nb** /affiliate~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no Fiken, Tripletex or Conta affiliate program; only accountant partner programs and foreign vendors
-
-### P7-nb · /terms → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoicor terms of service](https://invoicor.com/terms) (live: use it as the source)
-- **Search words:** the Norwegian (Bokmål) term for "invoicor terms of service"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### P8-nb · /privacy → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoicor privacy policy](https://invoicor.com/privacy) (live: use it as the source)
-- **Search words:** the Norwegian (Bokmål) term for "invoicor privacy policy"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### P9-nb · /android → Norwegian (Bokmål)
 

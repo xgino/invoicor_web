@@ -7,7 +7,7 @@
 > `npm run pages:gaps -- de` (a language), `-- de D` (and a letter). Data: [pages/](pages/);
 > then `npm run pages`.
 
-**49 language versions missing** for 27 of 170 live pages · 49 can be written now, 0 wait for a task (the **Needs** column).
+**29 language versions missing** for 25 of 168 live pages · 29 can be written now, 0 wait for a task (the **Needs** column).
 
 Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet), **–** parked on purpose (no local demand; the reason is in its row).
 
@@ -22,7 +22,7 @@ Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet
 | [CT · Country pages (English)](#ct-country-pages-english) | 1 | 1 | 0 | none |  |  |  |  |  |  |  |  |  |  |
 | [G · Generators](#g-generators) | 9 | 9 | 0 | none |  |  |  |  |  |  |  |  |  |  |
 | [GU · Guides](#gu-guides) | 9 | 8 | 2 | none |  | 1 |  |  |  |  | 1 |  |  |  |
-| [P · Core pages, hubs, trust and legal](#p-core-pages-hubs-trust-and-legal) | 11 | 9 | 20 | none | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 |
+| [P · Core pages, hubs, trust and legal](#p-core-pages-hubs-trust-and-legal) | 9 | 9 | 0 | none |  |  |  |  |  |  |  |  |  |  |
 
 ## T Trade templates
 
@@ -227,8 +227,6 @@ Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet
 | P3 | /industries | complete | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – | – | – |
 | P5 | /help | complete | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | P6 | /affiliate | complete | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – | – | ✓ | ✓ |
-| P7 | /terms |  | · | · | · | · | · | · | · | · | · | · |
-| P8 | /privacy |  | · | · | · | · | · | · | · | · | · | · |
 | P9 | /android | complete | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | P10 | /about | complete | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | P11 | /contact | complete | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |

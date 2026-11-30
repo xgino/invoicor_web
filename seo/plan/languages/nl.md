@@ -4342,13 +4342,12 @@
 
 ## P1–P9 in Dutch
 
-[ ] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 6/8 live in nl
+[x] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 6/6 live in nl
 
 - **For every home page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every hub page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every support page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every program page:** The same facts (BRAND.md §10), written naturally in that language.
-- **For every legal page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every android page:** The same facts (BRAND.md §10), written naturally in that language.
 
 ### P1-nl · / → Dutch
@@ -4384,20 +4383,6 @@
 - [x] **Live in nl**: /nl/affiliate-programma
 - **English page:** [invoicor affiliate program](https://invoicor.com/affiliate) (live: use it as the source)
 - **Search words:** the Dutch term for "invoicor affiliate program"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### P7-nl · /terms → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoicor terms of service](https://invoicor.com/terms) (live: use it as the source)
-- **Search words:** the Dutch term for "invoicor terms of service"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### P8-nl · /privacy → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [invoicor privacy policy](https://invoicor.com/privacy) (live: use it as the source)
-- **Search words:** the Dutch term for "invoicor privacy policy"
 - **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### P9-nl · /android → Dutch
