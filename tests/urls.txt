@@ -489,6 +489,15 @@
 /nl/templates/factuur-fotograaf
 /nl/templates/factuur-loodgieter
 /nl/templates/factuur-muziekles
+/nl/templates/factuur-installateur
+/nl/templates/factuur-consultant
+/nl/templates/factuur-garage
+/nl/templates/factuur-elektricien
+/nl/templates/factuur-webdesigner
+/nl/templates/factuur-stukadoor
+/nl/templates/factuur-glazenwasser
+/nl/templates/factuur-dj
+/nl/templates/factuur-masseur
 /de/hilfe
 /de/vorlagen
 /de/vorlagen/anzahlungsrechnung

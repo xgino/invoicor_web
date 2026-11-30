@@ -20,7 +20,7 @@
 
 ## T1–T20 in Dutch
 
-[ ] Trade templates 1–20 (built) · 9/15 live in nl
+[x] Trade templates 1–20 (built) · 14/14 live in nl
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
@@ -40,7 +40,7 @@
 
 ### T3-nl · /templates/hvac → Dutch
 
-- [ ] **Live in nl**: /nl/templates/factuur-installateur
+- [x] **Live in nl**: /nl/templates/factuur-installateur
 - **English page:** [hvac invoice template](https://invoicor.com/templates/hvac) (live: use it as the source)
 - **Search words:** "factuur [hvac, in Dutch] voorbeeld"
 - **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -65,7 +65,7 @@
 
 ### T8-nl · /templates/consulting → Dutch
 
-- [ ] **Live in nl**: /nl/templates/factuur-consultant
+- [x] **Live in nl**: /nl/templates/factuur-consultant
 - **English page:** [consulting invoice template](https://invoicor.com/templates/consulting) (live: use it as the source)
 - **Search words:** "factuur [consulting, in Dutch] voorbeeld"
 - **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -79,14 +79,14 @@
 
 ### T10-nl · /templates/auto-detailing → Dutch
 
-- [ ] **Live in nl**: /nl/templates/factuur-garage
+- [x] **Live in nl**: /nl/templates/factuur-garage
 - **English page:** [auto detailing invoice template](https://invoicor.com/templates/auto-detailing) (live: use it as the source)
 - **Search words:** "factuur [auto detailing, in Dutch] voorbeeld"
 - **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T11-nl · /templates/electrician → Dutch
 
-- [ ] **Live in nl**: /nl/templates/factuur-elektricien
+- [x] **Live in nl**: /nl/templates/factuur-elektricien
 - **English page:** [electrician invoice template](https://invoicor.com/templates/electrician) (live: use it as the source)
 - **Search words:** "factuur [electrician, in Dutch] voorbeeld"
 - **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -109,7 +109,7 @@
 
 ### T15-nl · /templates/web-development → Dutch
 
-- [ ] **Live in nl**: /nl/templates/factuur-webdesigner
+- [x] **Live in nl**: /nl/templates/factuur-webdesigner
 - **English page:** [web development invoice template](https://invoicor.com/templates/web-development) (live: use it as the source)
 - **Search words:** "factuur [web development, in Dutch] voorbeeld"
 - **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -128,12 +128,7 @@
 - **Search words:** "factuur [tutoring, in Dutch] voorbeeld"
 - **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### T18-nl · /templates/catering → Dutch
-
-- [ ] **Live in nl**: /nl/templates/factuur-catering
-- **English page:** [catering invoice template](https://invoicor.com/templates/catering) (live: use it as the source)
-- **Search words:** "factuur [catering, in Dutch] voorbeeld"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T18-nl** /templates/catering~~ skipped in nl: parked 2026-11-30 (demand gate, nl): 9 % food next to 21 % drinks and services on one order; Invoicor has one rate per invoice (same as I15-nl)
 
 - ~~**T19-nl** /templates/moving~~ skipped in nl: parked 2026-11-28 (demand gate, nl): weak, nothing found
 
@@ -141,7 +136,7 @@
 
 ## T21–T35 in Dutch
 
-[ ] Trade templates 21–35 (built) · 0/2 live in nl
+[x] Trade templates 21–35 (built) · 2/2 live in nl
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
@@ -159,7 +154,7 @@
 
 ### T27-nl · /templates/drywall → Dutch
 
-- [ ] **Live in nl**: /nl/templates/factuur-stukadoor
+- [x] **Live in nl**: /nl/templates/factuur-stukadoor
 - **English page:** [drywall invoice template](https://invoicor.com/templates/drywall) (live: use it as the source)
 - **Search words:** "factuur [drywall, in Dutch] voorbeeld"
 - **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -172,7 +167,7 @@
 
 ### T31-nl · /templates/window-cleaning → Dutch
 
-- [ ] **Live in nl**: /nl/templates/factuur-glazenwasser
+- [x] **Live in nl**: /nl/templates/factuur-glazenwasser
 - **English page:** [window cleaning invoice template](https://invoicor.com/templates/window-cleaning) (live: use it as the source)
 - **Search words:** "factuur [window cleaning, in Dutch] voorbeeld"
 - **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -187,7 +182,7 @@
 
 ## T36–T50 in Dutch
 
-[ ] Trade templates 36–50 (built) · 1/4 live in nl
+[x] Trade templates 36–50 (built) · 3/3 live in nl
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
@@ -205,23 +200,18 @@
 
 ### T42-nl · /templates/dj → Dutch
 
-- [ ] **Live in nl**: /nl/templates/factuur-dj
+- [x] **Live in nl**: /nl/templates/factuur-dj
 - **English page:** [dj invoice template](https://invoicor.com/templates/dj) (live: use it as the source)
 - **Search words:** "factuur [dj, in Dutch] voorbeeld"
 - **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 - ~~**T43-nl** /templates/event-planning~~ skipped in nl: parked 2026-11-28 (demand gate, nl): weak, generic results only
 
-### T44-nl · /templates/florist → Dutch
-
-- [ ] **Live in nl**: /nl/templates/factuur-bloemist
-- **English page:** [florist invoice template](https://invoicor.com/templates/florist) (live: use it as the source)
-- **Search words:** "factuur [florist, in Dutch] voorbeeld"
-- **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T44-nl** /templates/florist~~ skipped in nl: parked 2026-11-30 (demand gate, nl): shop trade on a kassa, and the planned move of flowers from 9 % to 21 % from 2028 (same call as I37-nl)
 
 ### T45-nl · /templates/massage-therapy → Dutch
 
-- [ ] **Live in nl**: /nl/templates/factuur-masseur
+- [x] **Live in nl**: /nl/templates/factuur-masseur
 - **English page:** [massage therapy invoice template](https://invoicor.com/templates/massage-therapy) (live: use it as the source)
 - **Search words:** "factuur [massage therapy, in Dutch] voorbeeld"
 - **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -916,129 +906,39 @@
 
 ## T141–T156 in Dutch
 
-[ ] Trades with demand of their own: auto repair, auto body, architect … · 0/15 live in nl
+[ ] Trades with demand of their own: auto repair, auto body, architect … · 0/0 live in nl
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
-### T141-nl · /templates/auto-repair → Dutch
+- ~~**T141-nl** /templates/auto-repair~~ skipped in nl: parked 2026-11-30 (demand gate, nl): same intent as T10-nl factuur-garage, which covers it
 
-- [ ] **Live in nl**
-- **English page:** [auto repair invoice template](https://invoicor.com/templates/auto-repair) (live: use it as the source)
-- **Search words:** "factuur [auto repair, in Dutch] voorbeeld"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Shop or mobile mechanic: parts with part numbers (new, used, OEM or aftermarket), labor by book hours vs actual hours, diagnostic fee, shop supplies fee, the vehicle (year, make, model, VIN, odometer in and out), parts and labor warranty, old parts returned; some states require itemized repair invoices (hedge; e.g. California BAR: cite and date). When it goes live, move the mechanic content off /templates/auto-detailing.
-- **Don't:** Detailing (/templates/auto-detailing); body and paint (/templates/auto-body).
+- ~~**T142-nl** /templates/auto-body~~ skipped in nl: parked 2026-11-30 (demand gate, nl): no template demand; insurer-billed; the garage template covers it
 
-### T142-nl · /templates/auto-body → Dutch
+- ~~**T143-nl** /templates/dog-grooming~~ skipped in nl: parked 2026-11-30 (demand gate, nl): kassa trade under € 100, no demand
 
-- [ ] **Live in nl**
-- **English page:** [auto body invoice template](https://invoicor.com/templates/auto-body) (live: use it as the source)
-- **Search words:** "factuur [auto body, in Dutch] voorbeeld"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Collision and paint: the insurance claim number and adjuster, the estimate vs supplements, the deductible the customer pays vs the insurer's share, paint and materials per hour, frame time, sublet work (glass, alignment), refinish hours. Sample: an insured repair with a $500 deductible.
-- **Don't:** Mechanical repair (/templates/auto-repair); detailing (/templates/auto-detailing).
+- ~~**T144-nl** /templates/hair-salon~~ skipped in nl: parked 2026-11-30 (demand gate, nl): kassa trade with 9 % services next to 21 % products
 
-### T143-nl · /templates/dog-grooming → Dutch
+- ~~**T145-nl** /templates/architect~~ skipped in nl: parked 2026-11-30 (demand gate, nl): thin Dutch demand; clean fit (DNR, Architectenregister), revisit later
 
-- [ ] **Live in nl**
-- **English page:** [dog grooming invoice template](https://invoicor.com/templates/dog-grooming) (live: use it as the source)
-- **Search words:** "factuur [dog grooming, in Dutch] voorbeeld"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per dog by size and coat (bath, full groom, hand strip), add-ons (nails, teeth, de-shedding, flea bath), matting and behaviour surcharges, the mobile van fee, no-show policy, a multi-dog discount. Sample: two dogs.
-- **Don't:** Pet sitting and walking (/templates/pet-sitting); training (/templates/dog-training).
+- ~~**T146-nl** /templates/real-estate~~ skipped in nl: parked 2026-11-30 (demand gate, nl): courtage runs through NVM/VBO software and the notaris; no template intent
 
-### T144-nl · /templates/hair-salon → Dutch
+- ~~**T147-nl** /templates/equipment-rental~~ skipped in nl: parked 2026-11-30 (demand gate, nl): rental software niche; no demand
 
-- [ ] **Live in nl**
-- **English page:** [hair salon invoice template](https://invoicor.com/templates/hair-salon) (live: use it as the source)
-- **Search words:** "factuur [hair salon, in Dutch] voorbeeld"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): When a salon or stylist invoices instead of ringing up at the till: bridal and event hair on location, B2B work (shoots, theatre), weekly booth or chair rent the owner invoices to renters, product sales taxed apart. Say plainly that everyday salon sales are till receipts. Sample: 4 weeks of booth rent + a wedding party.
-- **Don't:** Makeup (/templates/makeup-artist); barbering (/templates/barber).
+- ~~**T148-nl** /templates/private-investigator~~ skipped in nl: parked 2026-11-30 (demand gate, nl): licensed under the Wpbr; no demand
 
-### T145-nl · /templates/architect → Dutch
+- ~~**T149-nl** /templates/phone-repair~~ skipped in nl: parked 2026-11-30 (demand gate, nl): kassa trade; no demand
 
-- [ ] **Live in nl**
-- **English page:** [architect invoice template](https://invoicor.com/templates/architect) (live: use it as the source)
-- **Search words:** "factuur [architect, in Dutch] voorbeeld"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Fees by phase (schematic design, design development, construction documents, bidding, construction administration) as a % of a fixed fee or of construction cost, or hourly; reimbursables at cost or with a multiplier; additional services by agreement. Sample: phase 2 at 40% of a $30,000 fee. Fee rules vary by country (Germany's HOAI: the local version; hedge).
-- **Don't:** Interior design (/templates/interior-design); construction billing (/templates/construction-progress-invoice).
+- ~~**T151-nl** /templates/upholstery~~ skipped in nl: parked 2026-11-30 (demand gate, nl): no demand found
 
-### T146-nl · /templates/real-estate → Dutch
+- ~~**T152-nl** /templates/life-coaching~~ skipped in nl: parked 2026-11-30 (demand gate, nl): thin; overlaps the consultant and personal trainer templates (and the coach industry page is parked)
 
-- [ ] **Live in nl**
-- **English page:** [real estate invoice template](https://invoicor.com/templates/real-estate) (live: use it as the source)
-- **Search words:** "factuur [real estate, in Dutch] voorbeeld"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Agents and brokers invoicing a brokerage, a seller or a developer: the property, sale price, commission rate and split (agent and brokerage, co-op), referral fees, closing date; or flat-fee services. Who pays and how much is negotiated and varies by state and country (US: buyer-agent pay since the 2024 NAR settlement: cite and date). Sample: a 2.5% side on a $400,000 sale, a 70/30 split.
-- **Don't:** Property management (/templates/property-management); rent (/templates/rent); the math (the commission calculator).
+- ~~**T153-nl** /templates/bartending~~ skipped in nl: parked 2026-11-30 (demand gate, nl): no demand; 21 % drinks next to 9 % food
 
-### T147-nl · /templates/equipment-rental → Dutch
+- ~~**T154-nl** /templates/plastering~~ skipped in nl: parked 2026-11-30 (demand gate, nl): same intent as T27-nl factuur-stukadoor, which covers it
 
-- [ ] **Live in nl**
-- **English page:** [equipment rental invoice template](https://invoicor.com/templates/equipment-rental) (live: use it as the source)
-- **Search words:** "factuur [equipment rental, in Dutch] voorbeeld"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Construction and tool rental: day, week and 4-week rates (and when the cheaper rate applies), delivery and pickup, fuel and cleaning charges, damage waiver, hour meter in and out, the deposit, late returns. Sample: a mini excavator for 9 days (a week + 2 days).
-- **Don't:** Party and event rentals (/templates/party-rentals); photo booths (/templates/photo-booth-rental).
+- ~~**T155-nl** /templates/concrete~~ skipped in nl: parked 2026-11-30 (demand gate, nl): btw verlegd to the main contractor; covered by factuur-onderaannemer
 
-### T148-nl · /templates/private-investigator → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [private investigator invoice template](https://invoicor.com/templates/private-investigator) (live: use it as the source)
-- **Search words:** "factuur [private investigator, in Dutch] voorbeeld"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A retainer, then hourly: surveillance hours, report writing, mileage, database search fees, court time; the licence number many US states require on documents (hedge per state); describe the work without exposing the subject. Sample: 12 h surveillance, 2 h report, 140 miles, database fees.
-- **Don't:** Security guards (/templates/security-guard).
-
-### T149-nl · /templates/phone-repair → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [phone repair invoice template](https://invoicor.com/templates/phone-repair) (live: use it as the source)
-- **Search words:** "factuur [phone repair, in Dutch] voorbeeld"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per repair: the device (model, IMEI or serial), the fault, parts (OEM or aftermarket screen, battery), labor or a flat price, a diagnostic fee if not repaired, the part's warranty, data-loss and water-damage disclaimers. Sample: a screen + battery.
-- **Don't:** IT support for businesses (/templates/it-services); appliance repair (/templates/appliance-repair).
-
-### T151-nl · /templates/upholstery → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [upholstery invoice template](https://invoicor.com/templates/upholstery) (live: use it as the source)
-- **Search words:** "factuur [upholstery, in Dutch] voorbeeld"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Labor per piece by type (dining seat, armchair, sofa), fabric by the yard or metre (supplied, or the customer's own with a COM fee), foam and webbing, pickup and delivery, a deposit for the fabric. Sample: a sofa + 6 dining seats.
-- **Don't:** Furniture making (/templates/custom-furniture).
-
-### T152-nl · /templates/life-coaching → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [life coach invoice template](https://invoicor.com/templates/life-coaching) (live: use it as the source)
-- **Search words:** "factuur [life coach, in Dutch] voorbeeld"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Packages (6 or 12 sessions), single sessions, programmes paid in instalments, cancellation and no-show rules, VAT on coaching (hedge). Not therapy: no health claims. Sample: a 6-session package in 2 instalments.
-- **Don't:** Business consulting (/templates/consulting); therapy (/templates/therapy); sports coaching (/templates/sports-coaching).
-
-### T153-nl · /templates/bartending → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [bartending invoice template](https://invoicor.com/templates/bartending) (live: use it as the source)
-- **Search words:** "factuur [bartending, in Dutch] voorbeeld"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Event bartending: hours × bartenders with a minimum, setup and breakdown, a bar package per guest when the bartender supplies the drinks (licensing rules vary: hedge), mixers and ice, glassware rental, travel, a gratuity line. Sample: a 120-guest wedding, 2 bartenders, 5 hours.
-- **Don't:** Catering food service (/templates/catering).
-
-### T154-nl · /templates/plastering → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [plastering invoice template](https://invoicor.com/templates/plastering) (live: use it as the source)
-- **Search words:** "factuur [plastering, in Dutch] voorbeeld"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Skim coat vs full replaster by area, patching per item, ceilings and coving, drying time between coats, materials (bags, beads), access and scaffolding; UK and EU plastering, US stucco and veneer plaster. Sample: replaster a room and skim the ceiling.
-- **Don't:** Drywall hanging and taping (/templates/drywall).
-
-### T155-nl · /templates/concrete → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [concrete invoice template](https://invoicor.com/templates/concrete) (live: use it as the source)
-- **Search words:** "factuur [concrete, in Dutch] voorbeeld"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Flatwork: slab or driveway by square foot and thickness, cubic yards poured, rebar or mesh, forms, finish (broom, stamped, exposed aggregate), removing the old slab, pump-truck and short-load fees, curing time. Sample: a 600 sq ft driveway.
-- **Don't:** Brick, block and stone (/templates/masonry); the volume math (/tools/concrete-cost-calculator).
-
-### T156-nl · /templates/event-venue → Dutch
-
-- [ ] **Live in nl**
-- **English page:** [event venue invoice template](https://invoicor.com/templates/event-venue) (live: use it as the source)
-- **Search words:** "factuur [event venue, in Dutch] voorbeeld"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Venue hire: date and hours (setup and breakdown time), the fee by day or hour, a food and beverage minimum, service charge vs gratuity, security and cleaning fees, the damage deposit, the payment schedule (deposit at booking, balance before the event). Sample: a Saturday wedding.
-- **Don't:** Event planning (/templates/event-planning); party rentals (/templates/party-rentals).
+- ~~**T156-nl** /templates/event-venue~~ skipped in nl: parked 2026-11-30 (demand gate, nl): rent is VAT-exempt unless both opt in; catering at 9 %: mixed regimes
 
 ## T157–T174 in Dutch
 

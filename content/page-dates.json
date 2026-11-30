@@ -2256,8 +2256,8 @@
     "hash": "e7368bae4716b0bf"
   },
   "/nl/templates": {
-    "updated": "2026-11-28",
-    "hash": "e7772d38e87fe918"
+    "updated": "2026-11-30",
+    "hash": "9d418b5c24d6c212"
   },
   "/nl/templates/aanbetalingsfactuur": {
     "updated": "2026-11-28",
@@ -2279,9 +2279,29 @@
     "updated": "2026-11-28",
     "hash": "f272289395683f8e"
   },
+  "/nl/templates/factuur-consultant": {
+    "updated": "2026-11-30",
+    "hash": "7afc0af75899b0b4"
+  },
+  "/nl/templates/factuur-dj": {
+    "updated": "2026-11-30",
+    "hash": "ecee1f216a934156"
+  },
+  "/nl/templates/factuur-elektricien": {
+    "updated": "2026-11-30",
+    "hash": "3623e48ccea6500c"
+  },
   "/nl/templates/factuur-fotograaf": {
     "updated": "2026-11-28",
     "hash": "8fb25e0e820fd6fe"
+  },
+  "/nl/templates/factuur-garage": {
+    "updated": "2026-11-30",
+    "hash": "713ec7291f89be9e"
+  },
+  "/nl/templates/factuur-glazenwasser": {
+    "updated": "2026-11-30",
+    "hash": "3e227ad3fbf457a0"
   },
   "/nl/templates/factuur-grafisch-ontwerper": {
     "updated": "2026-11-30",
@@ -2291,9 +2311,17 @@
     "updated": "2026-11-28",
     "hash": "e2af7149441a0b2b"
   },
+  "/nl/templates/factuur-installateur": {
+    "updated": "2026-11-30",
+    "hash": "bf97cbd687e4b095"
+  },
   "/nl/templates/factuur-loodgieter": {
     "updated": "2026-11-30",
     "hash": "37b9d4bc6c7cbcd3"
+  },
+  "/nl/templates/factuur-masseur": {
+    "updated": "2026-11-30",
+    "hash": "36f44fb108620acf"
   },
   "/nl/templates/factuur-muziekles": {
     "updated": "2026-11-28",
@@ -2314,6 +2342,14 @@
   "/nl/templates/factuur-schoonmaakbedrijf": {
     "updated": "2026-11-28",
     "hash": "63e297dc1a243927"
+  },
+  "/nl/templates/factuur-stukadoor": {
+    "updated": "2026-11-30",
+    "hash": "477b6273b77d4058"
+  },
+  "/nl/templates/factuur-webdesigner": {
+    "updated": "2026-11-30",
+    "hash": "a740ad3ad39cb045"
   },
   "/nl/templates/factuur-zonder-btw": {
     "updated": "2026-11-28",

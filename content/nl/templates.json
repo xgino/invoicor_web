@@ -2515,5 +2515,1144 @@
       }
     ],
     "invoice_types": ["periodieke-factuur", "factuur-zonder-btw", "zzp-factuur"]
+  },
+  {
+    "slug": "factuur-installateur",
+    "translation_of": "hvac",
+    "niche": "Factuur installateur",
+    "title": "Factuur installateur: cv en warmtepomp | Invoicor",
+    "meta_description": "Factuur voor een installateur: toestel, installatie en onderhoud op eigen regels, 21 % btw, gegevens voor de ISDE-subsidie. Voorbeeld en direct je pdf.",
+    "h1": "Factuur installateur: template en voorbeeld",
+    "subtitle": "Voor installateurs van cv-ketels, warmtepompen en airco's: een installatie, onderhoudsbeurt of storing zo factureren dat de klant ziet wat hij betaalt en zijn subsidie kan aanvragen.",
+    "intro_paragraph": "Een nieuwe warmtepomp kost meer aan apparatuur dan aan uren, en de klant wil vaak subsidie. Dan moet de factuur laten zien welk toestel er hangt, waar en sinds wanneer. Een factuur met toestel, installatie en materiaal op eigen regels doet dat, en voorkomt dat de klant je terugbelt voor een aangepaste versie.",
+    "include_title": "Wat er op een factuur van een installateur moet staan",
+    "what_to_include_intro": "Naast de gewone factuureisen helpen deze regels de klant, en zijn subsidieaanvraag.",
+    "req_1_title": "Het toestel met merk en type",
+    "req_1_text": "Merk, type en vermogen van de cv-ketel, warmtepomp of airco. Voor de ISDE-subsidie vraagt RVO onder meer het type of de meldcode van de warmtepomp.",
+    "req_2_title": "De installatie apart",
+    "req_2_text": "Montage, leidingwerk, aansluiten en inregelen: op eigen regels, met uren of een vaste prijs uit de offerte.",
+    "req_3_title": "Materiaal en onderdelen",
+    "req_3_text": "Leidingen, beugels, appendages: los van de arbeid, met aantallen.",
+    "req_4_title": "Installatieadres en datum",
+    "req_4_text": "Het adres en de datum van installatie in de notities: de klant heeft ze nodig voor garantie en subsidie.",
+    "req_5_title": "Onderhoud en storingen",
+    "req_5_text": "Een onderhoudsbeurt als vaste prijs, een storing met voorrijkosten, uren en onderdelen.",
+    "req_6_title": "Btw en betaaltermijn",
+    "req_6_text": "21 % op installatie, onderhoud en materiaal. Zet de vervaldatum op de factuur.",
+    "what_to_include_outro": "Zo kan de klant met jouw factuur zijn garantie en subsidie regelen zonder je opnieuw te bellen.",
+    "paper_label": "Factuur installateur · voorbeeld",
+    "sample_breakdown_title": "Voorbeeld van een factuur van een installateur",
+    "sample_breakdown_intro": "Installatie van een hybride warmtepomp bij een particulier in Amersfoort. 21 % btw.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Hybride warmtepomp 5 kW (merk en type op de offerte)",
+        "qty": "1",
+        "rate": "€ 3.450,00",
+        "amount": "€ 3.450,00"
+      },
+      {
+        "description": "Montage binnen- en buitendeel, aansluiten en inregelen",
+        "qty": "1",
+        "rate": "€ 1.250,00",
+        "amount": "€ 1.250,00"
+      },
+      {
+        "description": "Leidingwerk en condensafvoer",
+        "qty": "6 m",
+        "rate": "€ 38,00",
+        "amount": "€ 228,00"
+      },
+      {
+        "description": "Klein materiaal en beugels",
+        "qty": "1",
+        "rate": "€ 95,00",
+        "amount": "€ 95,00"
+      }
+    ],
+    "sample_breakdown_subtotal": "€ 5.023,00",
+    "sample_breakdown_tax_label": "Btw 21%",
+    "sample_breakdown_tax": "€ 1.054,83",
+    "sample_breakdown_balance": "€ 6.077,83",
+    "sample_breakdown_notes": "Installatieadres: Leusderweg 112, 3817 KB Amersfoort. Geïnstalleerd op 20 november 2026. Meldcode warmtepomp: zie offerte 2026-061. Betaling binnen 14 dagen.",
+    "industry_notes_title": "Goed om te weten als installateur",
+    "industry_notes": [
+      {
+        "title": "ISDE-subsidie",
+        "text": "De klant vraagt de ISDE-subsidie zelf aan bij RVO, na installatie, met jouw factuur en een betaalbewijs. Zorg dat type of meldcode, installatieadres en datum erop staan; dat scheelt een aangepaste factuur."
+      },
+      {
+        "title": "Gaswerk en het CO-certificaat",
+        "text": "Werk je aan gastoestellen zoals een cv-ketel, dan heb je sinds 1 april 2023 een CO-certificaat nodig. Het hoeft niet op de factuur; zet het nummer gerust in de notities."
+      },
+      {
+        "title": "Onderaanneming",
+        "text": "Werk je als onderaannemer voor een aannemer aan een gebouw, dan geldt de verleggingsregeling: geen btw, wel 'btw verlegd' en het btw-id van je opdrachtgever."
+      }
+    ],
+    "mistakes_title": "Drie fouten op facturen van installateurs",
+    "mistakes": [
+      {
+        "title": "Toestel en arbeid in één bedrag",
+        "text": "'Warmtepomp geïnstalleerd: € 5.000' laat niet zien wat het toestel kost. Splits toestel, montage en materiaal."
+      },
+      {
+        "title": "Geen installatiedatum",
+        "text": "Zonder datum en adres kan de klant zijn subsidie niet aanvragen. Zet ze in de notities."
+      },
+      {
+        "title": "Voorrijkosten pas achteraf",
+        "text": "Noem voorrijkosten bij het maken van de afspraak; staan ze voor het eerst op de factuur, dan gaat het gesprek daarover."
+      }
+    ],
+    "tip_title": "Tip voor installateurs",
+    "pro_tip": "Zet in de notities wanneer de volgende onderhoudsbeurt nodig is. De klant bewaart de factuur bij de garantiepapieren, en belt jou als het zover is.",
+    "format_pdf_desc": "Een pdf ziet er op elk scherm hetzelfde uit, verandert niet onderweg en gaat in één mail mee met de offerte, de foto's of de werkbon.",
+    "faq_title": "Vragen over de factuur van een installateur",
+    "faqs": [
+      {
+        "question": "Hoeveel btw reken ik op een warmtepomp?",
+        "answer": "21 %, op toestel, installatie en materiaal. Het nultarief geldt voor zonnepanelen op woningen, niet voor warmtepompen."
+      },
+      {
+        "question": "Wat moet er op de factuur voor de ISDE-subsidie?",
+        "answer": "Onder meer het type of de meldcode van het toestel, het installatieadres en de installatiedatum. Check de actuele eisen op de site van RVO."
+      },
+      {
+        "question": "Hoe factureer ik een onderhoudscontract?",
+        "answer": "Invoicor verstuurt geen terugkerende facturen: dupliceer de factuur van vorig jaar, die krijgt het volgende nummer, en pas de datum aan."
+      },
+      {
+        "question": "Kan ik een offerte maken in Invoicor?",
+        "answer": "Nee, Invoicor maakt alleen facturen. Zet het offertenummer in de notities."
+      },
+      {
+        "question": "Is een pdf genoeg?",
+        "answer": "Een pdf is in Nederland voorlopig prima: e-facturen tussen bedrijven zijn nog niet verplicht (het kabinet wil dat vanaf 1 juli 2030, maar dat is nog geen wet), alleen de Rijksoverheid eist er al een. Invoicor maakt pdf-facturen, geen e-facturen."
+      }
+    ],
+    "cta_title": "Maak je factuur als installateur",
+    "links_title": "Factuursoorten voor installateurs",
+    "related": [
+      {
+        "name": "Factuur loodgieter",
+        "slug": "factuur-loodgieter"
+      },
+      {
+        "name": "Factuur elektricien",
+        "slug": "factuur-elektricien"
+      }
+    ],
+    "invoice_types": ["aanbetalingsfactuur", "eindfactuur"],
+    "industry": "factuur-app-vakman"
+  },
+  {
+    "slug": "factuur-consultant",
+    "translation_of": "consulting",
+    "niche": "Factuur consultant",
+    "title": "Factuur consultant: template en voorbeeld | Invoicor",
+    "meta_description": "Factuur voor een consultant: uren per periode, dagtarief of vaste prijs, reiskosten, btw verlegd voor EU-klanten. Voorbeeld met 21 % btw, direct je pdf.",
+    "h1": "Factuur consultant: template en voorbeeld",
+    "subtitle": "Voor zelfstandige consultants en adviseurs: uren, dagdelen of een vaste prijs factureren met periode, inkoopnummer en vervaldatum, zodat de crediteurenadministratie van je klant meteen kan betalen.",
+    "intro_paragraph": "Je klant betaalt wat er op de factuur staat, en zijn crediteurenadministratie controleert eerst: klopt het inkoopnummer, de periode, het aantal uren? Een factuur die die vragen beantwoordt, gaat in de eerste betaalrun mee. Een factuur met 'adviesdiensten november' wacht op een mail.",
+    "include_title": "Wat er op een factuur van een consultant moet staan",
+    "what_to_include_intro": "Naast de factuureisen van de Belastingdienst helpen deze regels je klant om snel goed te keuren.",
+    "req_1_title": "Periode en opdracht",
+    "req_1_text": "'Advies procesinrichting, 3 t/m 28 november 2026', met de naam van de opdracht of het project.",
+    "req_2_title": "Uren of dagen",
+    "req_2_text": "Aantal uren of dagen met je tarief, eventueel per fase of per persoon.",
+    "req_3_title": "Inkoopnummer of referentie",
+    "req_3_text": "Veel bedrijven betalen niets zonder hun inkoopordernummer (PO). Vraag het bij de start en zet het op elke factuur.",
+    "req_4_title": "Reis- en verblijfkosten",
+    "req_4_text": "Kilometers of kaartjes op een eigen regel; kosten die je op eigen naam maakt, reken je door met btw.",
+    "req_5_title": "Btw of btw verlegd",
+    "req_5_text": "21 % voor klanten in Nederland. Voor een bedrijf in een ander EU-land 'btw verlegd' en het btw-id van de klant.",
+    "req_6_title": "Vervaldatum",
+    "req_6_text": "Tussen bedrijven geldt zonder afspraak 30 dagen. Zet een datum op de factuur.",
+    "what_to_include_outro": "Zo keurt je opdrachtgever de factuur goed zonder terugvragen.",
+    "paper_label": "Factuur consultant · voorbeeld",
+    "sample_breakdown_title": "Voorbeeld van een factuur van een consultant",
+    "sample_breakdown_intro": "Maandfactuur aan een logistiek bedrijf in Rotterdam: uren advies en reiskosten. 21 % btw.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Advies procesinrichting, november 2026",
+        "qty": "52 uur",
+        "rate": "€ 110,00",
+        "amount": "€ 5.720,00"
+      },
+      {
+        "description": "Workshop met het management, 18 november",
+        "qty": "1",
+        "rate": "€ 650,00",
+        "amount": "€ 650,00"
+      },
+      {
+        "description": "Reiskosten",
+        "qty": "320 km",
+        "rate": "€ 0,23",
+        "amount": "€ 73,60"
+      }
+    ],
+    "sample_breakdown_subtotal": "€ 6.443,60",
+    "sample_breakdown_tax_label": "Btw 21%",
+    "sample_breakdown_tax": "€ 1.353,16",
+    "sample_breakdown_balance": "€ 7.796,76",
+    "sample_breakdown_notes": "Opdracht volgens overeenkomst van 1 oktober 2026. Inkoopnummer PO-45120. Periode: 3 t/m 28 november 2026. Betaling binnen 30 dagen, uiterlijk 30 december 2026.",
+    "industry_notes_title": "Goed om te weten als consultant",
+    "industry_notes": [
+      {
+        "title": "Klanten in andere EU-landen",
+        "text": "Adviseer je een bedrijf in België of Duitsland, dan wordt de btw verlegd: geen Nederlandse btw, wel 'btw verlegd' en het btw-id van de klant, en de dienst komt op je opgaaf intracommunautaire prestaties (ICP)."
+      },
+      {
+        "title": "Maandfacturen per duplicaat",
+        "text": "Invoicor verstuurt geen terugkerende facturen. Dupliceer de factuur van vorige maand: die krijgt het volgende nummer, en je past periode en uren aan."
+      },
+      {
+        "title": "KOR",
+        "text": "Met de kleineondernemersregeling (KOR, maximaal € 20.000 omzet per kalenderjaar) reken je geen btw: kies 0 % en zet 'Geen btw: kleineondernemersregeling (KOR)' in de notities."
+      }
+    ],
+    "mistakes_title": "Drie fouten op facturen van consultants",
+    "mistakes": [
+      {
+        "title": "Geen inkoopnummer",
+        "text": "Zonder PO-nummer blijft de factuur liggen tot iemand uitzoekt bij wie hij hoort. Zet het erop."
+      },
+      {
+        "title": "Uren zonder periode",
+        "text": "'40 uur advies' zonder periode laat de klant raden welke weken het waren."
+      },
+      {
+        "title": "Btw aan een buitenlandse klant",
+        "text": "Een factuur met 21 % aan een Belgisch bedrijf komt terug: daar geldt btw verlegd."
+      }
+    ],
+    "tip_title": "Tip voor consultants",
+    "pro_tip": "Zet factuurnummer en vervaldatum in de onderwerpregel van je mail, bijvoorbeeld 'Factuur 2026-041, vervalt 30 december'. De crediteurenadministratie weet meteen wat er moet gebeuren.",
+    "format_pdf_desc": "Een pdf ziet er op elk scherm hetzelfde uit, verandert niet onderweg en gaat in één mail mee met de offerte, de foto's of de werkbon.",
+    "faq_title": "Vragen over de factuur van een consultant",
+    "faqs": [
+      {
+        "question": "Hoeveel btw reken ik als consultant?",
+        "answer": "21 %. Voor een bedrijf in een ander EU-land verleg je de btw; met de KOR reken je geen btw."
+      },
+      {
+        "question": "Wat is de betaaltermijn tussen bedrijven?",
+        "answer": "Zonder afspraak 30 dagen, maximaal 60 dagen. Grote bedrijven moeten mkb-leveranciers binnen 30 dagen betalen."
+      },
+      {
+        "question": "Hoe factureer ik een klant in Duitsland?",
+        "answer": "Kies 0 %, zet 'btw verlegd' en het btw-id van je klant in de notities, en neem de dienst op in je ICP-opgaaf. De factuur kan in het Duits of Engels."
+      },
+      {
+        "question": "Wat als de klant te laat betaalt?",
+        "answer": "Betaalt een zakelijke klant te laat, dan heb je vanaf de vervaldatum recht op de wettelijke handelsrente en minimaal € 40 incassokosten; bij een particulier mag dat pas na een herinnering met 14 dagen betaaltermijn."
+      },
+      {
+        "question": "Is een pdf genoeg?",
+        "answer": "Een pdf is in Nederland voorlopig prima: e-facturen tussen bedrijven zijn nog niet verplicht (het kabinet wil dat vanaf 1 juli 2030, maar dat is nog geen wet), alleen de Rijksoverheid eist er al een. Invoicor maakt pdf-facturen, geen e-facturen."
+      }
+    ],
+    "cta_title": "Maak je factuur als consultant",
+    "links_title": "Factuursoorten voor consultants",
+    "related": [
+      {
+        "name": "Factuur webdesigner",
+        "slug": "factuur-webdesigner"
+      },
+      {
+        "name": "Factuur grafisch ontwerper",
+        "slug": "factuur-grafisch-ontwerper"
+      }
+    ],
+    "invoice_types": ["zzp-factuur", "periodieke-factuur", "kosten-doorberekenen"],
+    "industry": "factuur-app-zzp"
+  },
+  {
+    "slug": "factuur-garage",
+    "translation_of": "auto-detailing",
+    "niche": "Factuur garage",
+    "title": "Factuur garage: template voor reparatie en APK | Invoicor",
+    "meta_description": "Factuur voor een garage: kenteken, kilometerstand, arbeid en onderdelen op eigen regels, APK apart, 21 % btw. Voorbeeld en maak direct je pdf-factuur.",
+    "h1": "Factuur garage: template en voorbeeld",
+    "subtitle": "Voor garages en zelfstandige monteurs: een onderhoudsbeurt, reparatie of APK factureren met de gegevens van de auto, de arbeid per handeling en elk onderdeel.",
+    "intro_paragraph": "Een klant die zijn auto ophaalt wil weten wat er is gedaan en waarom het zoveel kost. Kenteken, kilometerstand, de handelingen met hun tijd en elk onderdeel met nummer beantwoorden dat voordat hij vraagt. En bij verkoop van de auto is jouw factuur het bewijs van onderhoud.",
+    "include_title": "Wat er op een factuur van een garage moet staan",
+    "what_to_include_intro": "Deze regels maken de factuur controleerbaar en bruikbaar als onderhoudshistorie.",
+    "req_1_title": "Kenteken en kilometerstand",
+    "req_1_text": "Merk, model, kenteken en de kilometerstand bij binnenkomst: de factuur hoort bij die auto en telt als onderhoudsbewijs.",
+    "req_2_title": "Arbeid per handeling",
+    "req_2_text": "'Remblokken voor vervangen, 1 uur': elke handeling met tijd en uurtarief.",
+    "req_3_title": "Onderdelen met nummer",
+    "req_3_text": "Elk onderdeel met omschrijving, onderdeelnummer en aantal; olie in liters.",
+    "req_4_title": "APK apart",
+    "req_4_text": "De APK-keuring als vaste prijs op een eigen regel, met de keuringsdatum.",
+    "req_5_title": "Milieukosten",
+    "req_5_text": "Afvoer van olie en oude onderdelen als eigen regel, als je die rekent.",
+    "req_6_title": "Opdracht en betaling",
+    "req_6_text": "De datum van de opdracht, akkoord op extra werk en de betaalwijze in de notities.",
+    "what_to_include_outro": "Zo klopt de factuur met de opdracht en heeft de klant een net onderhoudsbewijs.",
+    "paper_label": "Factuur garage · voorbeeld",
+    "sample_breakdown_title": "Voorbeeld van een factuur van een garage",
+    "sample_breakdown_intro": "Onderhoudsbeurt met remblokken voor en APK voor een particulier in Utrecht. 21 % btw.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Kleine onderhoudsbeurt volgens fabrieksvoorschrift",
+        "qty": "1",
+        "rate": "€ 149,00",
+        "amount": "€ 149,00"
+      },
+      {
+        "description": "Remblokken voor vervangen",
+        "qty": "1 uur",
+        "rate": "€ 78,00",
+        "amount": "€ 78,00"
+      },
+      {
+        "description": "Remblokkenset voor (onderdeelnr. 0986494857)",
+        "qty": "1",
+        "rate": "€ 68,50",
+        "amount": "€ 68,50"
+      },
+      {
+        "description": "APK-keuring personenauto",
+        "qty": "1",
+        "rate": "€ 45,00",
+        "amount": "€ 45,00"
+      },
+      {
+        "description": "Milieukosten",
+        "qty": "1",
+        "rate": "€ 6,50",
+        "amount": "€ 6,50"
+      }
+    ],
+    "sample_breakdown_subtotal": "€ 347,00",
+    "sample_breakdown_tax_label": "Btw 21%",
+    "sample_breakdown_tax": "€ 72,87",
+    "sample_breakdown_balance": "€ 419,87",
+    "sample_breakdown_notes": "Volkswagen Polo, kenteken XN-123-B, kilometerstand 98.420. Opdracht van 24 november 2026, extra werk (remblokken) telefonisch akkoord om 11.20 uur. APK goedgekeurd op 24 november 2026. Betaald met pin bij ophalen.",
+    "industry_notes_title": "Goed om te weten als garage",
+    "industry_notes": [
+      {
+        "title": "Akkoord op extra werk",
+        "text": "Vind je tijdens de beurt meer dan afgesproken, bel de klant en noteer zijn akkoord met tijd in de notities. Dat voorkomt discussie aan de balie."
+      },
+      {
+        "title": "Pin aan de balie",
+        "text": "Laat je klanten pinnen aan de balie, dan zet je 'Betaald met pin' in de notities en de factuur op 'Paid'. Invoicor is geen kassa."
+      },
+      {
+        "title": "Leaseauto's en bedrijven",
+        "text": "Een bedrijf met een wagenpark wil vaak per kenteken een regel of een factuur. Vraag het bij de eerste opdracht."
+      }
+    ],
+    "mistakes_title": "Drie fouten op facturen van garages",
+    "mistakes": [
+      {
+        "title": "Geen kilometerstand",
+        "text": "Zonder kilometerstand is de factuur weinig waard als onderhoudsbewijs."
+      },
+      {
+        "title": "Eén bedrag voor arbeid",
+        "text": "'Arbeid 2,5 uur' voor drie handelingen laat de klant raden. Geef elke handeling haar tijd."
+      },
+      {
+        "title": "Extra werk zonder akkoord",
+        "text": "Werk dat de klant niet goedkeurde, wordt aan de balie betwist. Bel eerst en noteer het akkoord."
+      }
+    ],
+    "tip_title": "Tip voor garages",
+    "pro_tip": "Bewaar je vaste handelingen en onderdelen met prijs als producten in Invoicor, zoals de kleine beurt, remblokken en APK. Dan is de factuur bij het ophalen in een minuut klaar.",
+    "format_pdf_desc": "Een pdf ziet er op elk scherm hetzelfde uit, verandert niet onderweg en gaat in één mail mee met de offerte, de foto's of de werkbon.",
+    "faq_title": "Vragen over de factuur van een garage",
+    "faqs": [
+      {
+        "question": "Wat moet er op een garagefactuur staan?",
+        "answer": "De factuureisen, plus kenteken, kilometerstand, elke handeling met tijd en elk onderdeel met nummer."
+      },
+      {
+        "question": "Hoeveel btw reken ik als garage?",
+        "answer": "21 % op arbeid, onderdelen en APK."
+      },
+      {
+        "question": "Moet ik oude onderdelen teruggeven?",
+        "answer": "Veel garages bieden ze de klant aan of zetten in de notities dat ze zijn afgevoerd; spreek het af bij de opdracht."
+      },
+      {
+        "question": "Vervangt Invoicor garagesoftware?",
+        "answer": "Nee. Voertuighistorie, voorraad en kassa zitten er niet in. Invoicor maakt de factuur als pdf, bijvoorbeeld voor een zelfstandige monteur."
+      },
+      {
+        "question": "Is een pdf genoeg?",
+        "answer": "Een pdf is in Nederland voorlopig prima: e-facturen tussen bedrijven zijn nog niet verplicht (het kabinet wil dat vanaf 1 juli 2030, maar dat is nog geen wet), alleen de Rijksoverheid eist er al een. Invoicor maakt pdf-facturen, geen e-facturen."
+      }
+    ],
+    "cta_title": "Maak je factuur als garage",
+    "links_title": "Factuursoorten voor garages",
+    "related": [
+      {
+        "name": "Factuur elektricien",
+        "slug": "factuur-elektricien"
+      },
+      {
+        "name": "Factuur installateur",
+        "slug": "factuur-installateur"
+      }
+    ],
+    "invoice_types": ["verkoopfactuur", "kosten-doorberekenen"]
+  },
+  {
+    "slug": "factuur-elektricien",
+    "translation_of": "electrician",
+    "niche": "Factuur elektricien",
+    "title": "Factuur elektricien: template en voorbeeld | Invoicor",
+    "meta_description": "Factuur voor een elektricien: groepenkast, punten en uren op eigen regels, 21 % btw en het nultarief voor zonnepanelen op woningen apart. Voorbeeld en pdf.",
+    "h1": "Factuur elektricien: template en voorbeeld",
+    "subtitle": "Voor elektriciens en installatiebedrijven: een nieuwe groepenkast, extra punten of een storing factureren, en zonnepanelen op een woning tegen het nultarief op een eigen factuur.",
+    "intro_paragraph": "Een nieuwe groepenkast zie je niet meer als het kastje dicht is, maar op de factuur moet hij zichtbaar zijn. En wie ook zonnepanelen legt, heeft twee btw-tarieven: 21 % voor elektra en 0 % voor zonnepanelen op een woning. Invoicor rekent met één tarief per factuur, dus dat zijn twee facturen.",
+    "include_title": "Wat er op een factuur van een elektricien moet staan",
+    "what_to_include_intro": "Deze regels maken de factuur controleerbaar en het btw-tarief juist.",
+    "req_1_title": "De groepenkast of installatie",
+    "req_1_text": "Aantal groepen, aardlekschakelaars en wat er is vervangen of uitgebreid.",
+    "req_2_title": "Punten en materiaal",
+    "req_2_text": "Wandcontactdozen, lichtpunten, kabel in meters: met aantallen en prijs.",
+    "req_3_title": "Uren en voorrijkosten",
+    "req_3_text": "Arbeid per uur en voorrijkosten op eigen regels, zoals afgesproken.",
+    "req_4_title": "Storingen",
+    "req_4_text": "Duur en oorzaak van de storing: de klant weet wat er mis was.",
+    "req_5_title": "Zonnepanelen apart",
+    "req_5_text": "Zonnepanelen op of bij een woning vallen sinds 2023 onder het nultarief, inclusief installatie. Zet ze op een eigen factuur tegen 0 %.",
+    "req_6_title": "Datum en adres",
+    "req_6_text": "In de notities; Invoicor heeft geen apart veld voor de werkdatum.",
+    "what_to_include_outro": "Zo ziet de klant wat er in zijn meterkast is gebeurd, en klopt de btw per factuur.",
+    "paper_label": "Factuur elektricien · voorbeeld",
+    "sample_breakdown_title": "Voorbeeld van een factuur van een elektricien",
+    "sample_breakdown_intro": "Een nieuwe groepenkast en drie extra wandcontactdozen bij een particulier in Haarlem. 21 % btw.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Groepenkast 8 groepen, 2 aardlekschakelaars, geleverd en gemonteerd",
+        "qty": "1",
+        "rate": "€ 485,00",
+        "amount": "€ 485,00"
+      },
+      {
+        "description": "Wandcontactdoos dubbel, extra punt",
+        "qty": "3",
+        "rate": "€ 65,00",
+        "amount": "€ 195,00"
+      },
+      {
+        "description": "Arbeid",
+        "qty": "4 uur",
+        "rate": "€ 62,00",
+        "amount": "€ 248,00"
+      },
+      {
+        "description": "Voorrijkosten",
+        "qty": "1",
+        "rate": "€ 35,00",
+        "amount": "€ 35,00"
+      }
+    ],
+    "sample_breakdown_subtotal": "€ 963,00",
+    "sample_breakdown_tax_label": "Btw 21%",
+    "sample_breakdown_tax": "€ 202,23",
+    "sample_breakdown_balance": "€ 1.165,23",
+    "sample_breakdown_notes": "Werk uitgevoerd op 19 november 2026, Kleverparkweg 40, 2023 CD Haarlem. Installatie gecontroleerd en goedgekeurd. Betaling binnen 14 dagen.",
+    "industry_notes_title": "Goed om te weten als elektricien",
+    "industry_notes": [
+      {
+        "title": "Het nultarief voor zonnepanelen",
+        "text": "Sinds 1 januari 2023 geldt 0 % btw voor de levering en installatie van zonnepanelen op of bij een woning. Een thuisbatterij of laadpaal valt daar niet onder. Twijfel je, check het bij de Belastingdienst of je boekhouder."
+      },
+      {
+        "title": "Onderaanneming",
+        "text": "Werk je als onderaannemer voor een installatiebedrijf of aannemer aan een gebouw, dan geldt de verleggingsregeling: geen btw, wel 'btw verlegd' en het btw-id van je opdrachtgever."
+      },
+      {
+        "title": "Bedrijven en VvE's",
+        "text": "Een VvE of bedrijf krijgt een factuur op zijn eigen naam, met de werkzaamheden per adres of per ruimte."
+      }
+    ],
+    "mistakes_title": "Drie fouten op facturen van elektriciens",
+    "mistakes": [
+      {
+        "title": "Zonnepanelen met 21 %",
+        "text": "Zonnepanelen op een woning met 21 % factureren kost je klant geld en jou een creditnota. Gebruik het nultarief, op een eigen factuur."
+      },
+      {
+        "title": "Materiaal en uren in één prijs",
+        "text": "'Nieuwe groepenkast: € 900' is niet te vergelijken met een andere offerte. Splits materiaal en arbeid."
+      },
+      {
+        "title": "Extra punten zonder datum",
+        "text": "'Doe er nog een stopcontact bij' zonder notitie wordt een discussie. Zet het met datum op de factuur."
+      }
+    ],
+    "tip_title": "Tip voor elektriciens",
+    "pro_tip": "Plak een overzicht van de groepen in de meterkast en vermeld het in de notities. De klant weet welke groep de keuken is, en jouw nummer staat op het papier dat hij bewaart.",
+    "format_pdf_desc": "Een pdf ziet er op elk scherm hetzelfde uit, verandert niet onderweg en gaat in één mail mee met de offerte, de foto's of de werkbon.",
+    "faq_title": "Vragen over de factuur van een elektricien",
+    "faqs": [
+      {
+        "question": "Hoeveel btw reken ik als elektricien?",
+        "answer": "21 % op elektrawerk en materiaal. Zonnepanelen op of bij een woning vallen onder het nultarief, ook de installatie."
+      },
+      {
+        "question": "Mogen zonnepanelen en elektra op één factuur?",
+        "answer": "In Invoicor niet: die rekent met één tarief per factuur. Maak twee facturen die naar elkaar verwijzen."
+      },
+      {
+        "question": "Mag ik voorrijkosten rekenen?",
+        "answer": "Ja, als je ze vooraf noemt, op een eigen regel."
+      },
+      {
+        "question": "Kan ik een offerte maken in Invoicor?",
+        "answer": "Nee, alleen facturen. Zet het offertenummer in de notities."
+      },
+      {
+        "question": "Is een pdf genoeg?",
+        "answer": "Een pdf is in Nederland voorlopig prima: e-facturen tussen bedrijven zijn nog niet verplicht (het kabinet wil dat vanaf 1 juli 2030, maar dat is nog geen wet), alleen de Rijksoverheid eist er al een. Invoicor maakt pdf-facturen, geen e-facturen."
+      }
+    ],
+    "cta_title": "Maak je factuur als elektricien",
+    "links_title": "Factuursoorten voor elektriciens",
+    "related": [
+      {
+        "name": "Factuur installateur",
+        "slug": "factuur-installateur"
+      },
+      {
+        "name": "Factuur loodgieter",
+        "slug": "factuur-loodgieter"
+      }
+    ],
+    "invoice_types": ["eindfactuur", "factuur-onderaannemer"],
+    "industry": "factuur-app-vakman"
+  },
+  {
+    "slug": "factuur-webdesigner",
+    "translation_of": "web-development",
+    "niche": "Factuur webdesigner",
+    "title": "Factuur webdesigner: template en voorbeeld | Invoicor",
+    "meta_description": "Factuur voor een webdesigner: projectfases, extra uren, hosting en onderhoud op eigen regels, btw verlegd voor EU-klanten. Voorbeeld met 21 % btw en pdf.",
+    "h1": "Factuur webdesigner: template en voorbeeld",
+    "subtitle": "Voor webdesigners en webdevelopers: een website in fases factureren, meerwerk laten zien en hosting en onderhoud goed doorberekenen.",
+    "intro_paragraph": "Een website wordt in fases gebouwd en hoort in fases betaald te worden. Als de factuur laat zien welke fase is opgeleverd, welk meerwerk erbij kwam en wat hosting en onderhoud kosten, betaalt de klant zonder vragen. Als alles in één bedrag staat, komt de vraag wat er nog moet gebeuren.",
+    "include_title": "Wat er op een factuur van een webdesigner moet staan",
+    "what_to_include_intro": "Deze regels laten zien wat er is opgeleverd en wat er doorloopt.",
+    "req_1_title": "De fase uit de offerte",
+    "req_1_text": "'Fase 2: ontwerp homepage en vijf subpagina's, opgeleverd 14 november'.",
+    "req_2_title": "Meerwerk met uren",
+    "req_2_text": "Wat niet in de offerte stond, met uren, tarief en de datum van de opdracht.",
+    "req_3_title": "Hosting en domein",
+    "req_3_text": "Op eigen naam ingekocht en doorberekend, met de periode.",
+    "req_4_title": "Onderhoud",
+    "req_4_text": "Updates en back-ups als maandbedrag, met de maand.",
+    "req_5_title": "Licenties voor thema's en plugins",
+    "req_5_text": "Jaarlicenties die je voor de klant koopt, op een eigen regel met de verloopdatum: dan weet hij wanneer de verlenging komt.",
+    "req_6_title": "Overdracht na betaling",
+    "req_6_text": "Spreek in je voorwaarden af wanneer de rechten op ontwerp en code overgaan, vaak na volledige betaling, en zet dat in de notities.",
+    "what_to_include_outro": "Zo weet de klant precies welke fase hij betaalt en wat er maandelijks doorloopt.",
+    "paper_label": "Factuur webdesigner · voorbeeld",
+    "sample_breakdown_title": "Voorbeeld van een factuur van een webdesigner",
+    "sample_breakdown_intro": "Fasefactuur voor een wijnhandel in Leiden: ontwerp opgeleverd, extra koppeling en een jaar hosting. 21 % btw.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Fase 2: ontwerp homepage en vijf subpagina's volgens offerte",
+        "qty": "1",
+        "rate": "€ 1.600,00",
+        "amount": "€ 1.600,00"
+      },
+      {
+        "description": "Meerwerk: koppeling reserveringssysteem proeverijen",
+        "qty": "4 uur",
+        "rate": "€ 80,00",
+        "amount": "€ 320,00"
+      },
+      {
+        "description": "Hosting, december 2026 t/m november 2027",
+        "qty": "12 mnd",
+        "rate": "€ 9,50",
+        "amount": "€ 114,00"
+      }
+    ],
+    "sample_breakdown_subtotal": "€ 2.034,00",
+    "sample_breakdown_tax_label": "Btw 21%",
+    "sample_breakdown_tax": "€ 427,14",
+    "sample_breakdown_balance": "€ 2.461,14",
+    "sample_breakdown_notes": "Offerte 2026-031. Fase 2 opgeleverd en goedgekeurd op 14 november 2026. Eerder gefactureerd: fase 1 (factuur 2026-044). Betaling binnen 14 dagen.",
+    "industry_notes_title": "Goed om te weten als webdesigner",
+    "industry_notes": [
+      {
+        "title": "Onderhoud per maand",
+        "text": "Invoicor verstuurt geen terugkerende facturen. Dupliceer de onderhoudsfactuur van vorige maand: die krijgt het volgende nummer en jij past de maand aan."
+      },
+      {
+        "title": "Domeinnaam op naam van de klant",
+        "text": "Registreer de domeinnaam bij voorkeur op naam van de klant. Dan hoeft er bij een overstap niets overgedragen te worden, en factureer je alleen je werk en eventueel de hosting."
+      },
+      {
+        "title": "Licenties die verlopen",
+        "text": "Een premium thema of plugin met een jaarlicentie verloopt stil. Zet de verloopdatum op de factuur en factureer de verlenging op tijd, of laat de klant de licentie zelf afsluiten."
+      }
+    ],
+    "mistakes_title": "Drie fouten op facturen van webdesigners",
+    "mistakes": [
+      {
+        "title": "Alles pas na livegang",
+        "text": "Hangt de betaling aan de livegang en levert de klant geen teksten, dan wacht je maanden. Factureer per opgeleverde fase."
+      },
+      {
+        "title": "Meerwerk weggestopt",
+        "text": "Een koppeling die niet in de offerte stond, hoort met uren op een eigen regel."
+      },
+      {
+        "title": "Hosting vergeten",
+        "text": "Hosting op jouw naam die je niet doorberekent, betaal je elk jaar zelf."
+      }
+    ],
+    "tip_title": "Tip voor webdesigners",
+    "pro_tip": "Stuur bij de fasefactuur de link naar de testomgeving of een kort schermfilmpje mee. De klant ziet waarvoor hij betaalt, en jij hebt vastgelegd wat hij heeft goedgekeurd.",
+    "format_pdf_desc": "Een pdf ziet er op elk scherm hetzelfde uit, verandert niet onderweg en gaat in één mail mee met de offerte, de foto's of de werkbon.",
+    "faq_title": "Vragen over de factuur van een webdesigner",
+    "faqs": [
+      {
+        "question": "Hoeveel btw reken ik als webdesigner?",
+        "answer": "21 %. Voor bedrijven in andere EU-landen verleg je de btw; met de KOR reken je geen btw."
+      },
+      {
+        "question": "Hoe factureer ik een website in termijnen?",
+        "answer": "Per fase uit de offerte, met een aanbetaling bij de start. Elke factuur krijgt een eigen nummer en noemt de eerdere."
+      },
+      {
+        "question": "Hoe reken ik hosting en licenties door?",
+        "answer": "Als eigen regels met de periode of verloopdatum, tegen hetzelfde btw-tarief als je dienst. Op naam van de klant afgesloten diensten hoef je niet door te berekenen."
+      },
+      {
+        "question": "Wie is eigenaar van de website na betaling?",
+        "answer": "Dat regel je in je offerte of algemene voorwaarden; vaak gaan de rechten op ontwerp en code over na volledige betaling. Zet in de notities wanneer de overdracht volgt."
+      },
+      {
+        "question": "Is een pdf genoeg?",
+        "answer": "Een pdf is in Nederland voorlopig prima: e-facturen tussen bedrijven zijn nog niet verplicht (het kabinet wil dat vanaf 1 juli 2030, maar dat is nog geen wet), alleen de Rijksoverheid eist er al een. Invoicor maakt pdf-facturen, geen e-facturen."
+      }
+    ],
+    "cta_title": "Maak je factuur als webdesigner",
+    "links_title": "Factuursoorten voor webdesigners",
+    "related": [
+      {
+        "name": "Factuur grafisch ontwerper",
+        "slug": "factuur-grafisch-ontwerper"
+      },
+      {
+        "name": "Factuur consultant",
+        "slug": "factuur-consultant"
+      }
+    ],
+    "invoice_types": ["termijnfactuur", "periodieke-factuur", "kosten-doorberekenen"],
+    "industry": "factuur-app-zzp"
+  },
+  {
+    "slug": "factuur-stukadoor",
+    "translation_of": "drywall",
+    "niche": "Factuur stukadoor",
+    "title": "Factuur stukadoor: template met 9 % btw | Invoicor",
+    "meta_description": "Factuur voor een stukadoor: wanden en plafonds per m², voorbereiding en materiaal, 9 % btw in woningen ouder dan twee jaar, btw verlegd als onderaannemer.",
+    "h1": "Factuur stukadoor: template en voorbeeld",
+    "subtitle": "Voor stukadoors en afbouwbedrijven: wanden en plafonds per vierkante meter factureren, met het juiste btw-tarief voor woningen en de verleggingsregeling als je voor een aannemer werkt.",
+    "intro_paragraph": "Stucwerk in een woning die langer dan twee jaar bewoond is, valt onder 9 %, inclusief het materiaal. In een kantoor of een nieuwbouwwoning is het 21 %, en voor een aannemer vaak btw verlegd. De factuur moet laten zien welk geval het is, en per m² wat er is gedaan.",
+    "include_title": "Wat er op een factuur van een stukadoor moet staan",
+    "what_to_include_intro": "Deze regels maken het tarief controleerbaar en de meters vergelijkbaar met de offerte.",
+    "req_1_title": "Wanden en plafonds per m²",
+    "req_1_text": "Gescheiden, met het soort afwerking: 'Wanden behangklaar stucen, woonkamer, 42 m²'.",
+    "req_2_title": "Voorbereiding",
+    "req_2_text": "Afplakken, schuren, voorstrijken: als eigen regel of in de m²-prijs, maar benoemd.",
+    "req_3_title": "Hoekprofielen en extra's",
+    "req_3_text": "Hoekbeschermers per meter, sierlijsten of reparaties per stuk.",
+    "req_4_title": "Materiaal",
+    "req_4_text": "Bij 9 % hoort het materiaal er gewoon bij; benoem het toch, dan ziet de klant wat hij betaalt.",
+    "req_5_title": "Het tarief en de woning",
+    "req_5_text": "9 % voor stukadoren in een woning die langer dan twee jaar als woning in gebruik is; 21 % voor bedrijfspanden en nieuwere woningen.",
+    "req_6_title": "Periode en adres",
+    "req_6_text": "In de notities; Invoicor heeft geen apart veld voor de werkdatum.",
+    "what_to_include_outro": "Zo past de factuur bij de opmeting en klopt het btw-tarief.",
+    "paper_label": "Factuur stukadoor · voorbeeld",
+    "sample_breakdown_title": "Voorbeeld van een factuur van een stukadoor",
+    "sample_breakdown_intro": "Wanden en plafond stucen in de woonkamer van een woning uit 1975 in Tilburg. 9 % btw, materiaal inbegrepen.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Wanden behangklaar stucen",
+        "qty": "42 m²",
+        "rate": "€ 17,50",
+        "amount": "€ 735,00"
+      },
+      {
+        "description": "Plafond glad stucen",
+        "qty": "28 m²",
+        "rate": "€ 21,00",
+        "amount": "€ 588,00"
+      },
+      {
+        "description": "Hoekbeschermers aanbrengen",
+        "qty": "12 m",
+        "rate": "€ 6,50",
+        "amount": "€ 78,00"
+      },
+      {
+        "description": "Afplakken en voorstrijken",
+        "qty": "1",
+        "rate": "€ 95,00",
+        "amount": "€ 95,00"
+      }
+    ],
+    "sample_breakdown_subtotal": "€ 1.496,00",
+    "sample_breakdown_tax_label": "Btw 9%",
+    "sample_breakdown_tax": "€ 134,64",
+    "sample_breakdown_balance": "€ 1.630,64",
+    "sample_breakdown_notes": "Werk uitgevoerd van 17 t/m 19 november 2026, Ringbaan-West 210, 5037 PE Tilburg. Woning in gebruik sinds 1975. Betaling binnen 14 dagen.",
+    "industry_notes_title": "Goed om te weten als stukadoor",
+    "industry_notes": [
+      {
+        "title": "Wat onder 9 % valt",
+        "text": "Volgens de Belastingdienst stukadoren, schilderen en behangen van woningen die langer dan twee jaar als woning in gebruik zijn, inclusief materiaal en voorwerk. Gipsplaatwanden plaatsen valt daar niet onder: dat is 21 %."
+      },
+      {
+        "title": "Werken voor een aannemer",
+        "text": "Stuc je als onderaannemer voor een aannemer, dan geldt meestal de verleggingsregeling: geen btw, wel 'btw verlegd' en het btw-id van je opdrachtgever."
+      },
+      {
+        "title": "Eén tarief per factuur",
+        "text": "Plaats je ook een gipswand (21 %) en stuc je hem (9 %), dan zijn dat in Invoicor twee facturen die naar elkaar verwijzen."
+      }
+    ],
+    "mistakes_title": "Drie fouten op facturen van stukadoors",
+    "mistakes": [
+      {
+        "title": "21 % in een oude woning",
+        "text": "Stucwerk in een woning ouder dan twee jaar tegen 21 % kost je klant geld; het verlaagde tarief geldt ook voor het materiaal."
+      },
+      {
+        "title": "Wanden en plafonds samen",
+        "text": "Plafonds zijn zwaarder werk en hebben een andere prijs. Splits ze, dan klopt de vergelijking met de offerte."
+      },
+      {
+        "title": "Btw aan de aannemer",
+        "text": "Een factuur met btw aan een aannemer, terwijl de btw verlegd is, komt terug."
+      }
+    ],
+    "tip_title": "Tip voor stukadoors",
+    "pro_tip": "Zet in de notities wanneer de wanden droog genoeg zijn om te schilderen of te behangen. De klant weet wanneer de schilder kan komen, en belt jou niet om het te vragen.",
+    "format_pdf_desc": "Een pdf ziet er op elk scherm hetzelfde uit, verandert niet onderweg en gaat in één mail mee met de offerte, de foto's of de werkbon.",
+    "faq_title": "Vragen over de factuur van een stukadoor",
+    "faqs": [
+      {
+        "question": "Reken ik 9 % of 21 % btw op stucwerk?",
+        "answer": "9 % in een woning die langer dan twee jaar als woning in gebruik is, inclusief materiaal. 21 % in bedrijfspanden en nieuwere woningen."
+      },
+      {
+        "question": "Hoe factureer ik als onderaannemer?",
+        "answer": "Kies 0 % en zet 'btw verlegd' en het btw-id van je opdrachtgever in de notities. De pdf drukt 'BTW (0%)' af; je notitie legt uit waarom."
+      },
+      {
+        "question": "Kan ik per m² factureren?",
+        "answer": "Ja, zet de vierkante meters als aantal, ook met decimalen; Invoicor rekent het bedrag uit."
+      },
+      {
+        "question": "Wat als de klant te laat betaalt?",
+        "answer": "Betaalt een zakelijke klant te laat, dan heb je vanaf de vervaldatum recht op de wettelijke handelsrente en minimaal € 40 incassokosten; bij een particulier mag dat pas na een herinnering met 14 dagen betaaltermijn."
+      },
+      {
+        "question": "Is een pdf genoeg?",
+        "answer": "Een pdf is in Nederland voorlopig prima: e-facturen tussen bedrijven zijn nog niet verplicht (het kabinet wil dat vanaf 1 juli 2030, maar dat is nog geen wet), alleen de Rijksoverheid eist er al een. Invoicor maakt pdf-facturen, geen e-facturen."
+      }
+    ],
+    "cta_title": "Maak je factuur als stukadoor",
+    "links_title": "Factuursoorten voor stukadoors",
+    "related": [
+      {
+        "name": "Factuur schilder",
+        "slug": "factuur-schilder"
+      },
+      {
+        "name": "Factuur aannemer",
+        "slug": "factuur-aannemer"
+      }
+    ],
+    "invoice_types": ["factuur-onderaannemer", "eindfactuur"],
+    "industry": "factuurprogramma-aannemer"
+  },
+  {
+    "slug": "factuur-glazenwasser",
+    "translation_of": "window-cleaning",
+    "niche": "Factuur glazenwasser",
+    "title": "Factuur glazenwasser: binnen 9 %, buiten 21 % | Invoicor",
+    "meta_description": "Factuur voor een glazenwasser: ramen per beurt of per ronde, binnen en buiten met het juiste btw-tarief, maandfactuur per duplicaat. Voorbeeld en pdf.",
+    "h1": "Factuur glazenwasser: template en voorbeeld",
+    "subtitle": "Voor glazenwassers: particulieren en bedrijven factureren per beurt of per ronde, en de btw goed splitsen tussen de binnenkant en de buitenkant van een woning.",
+    "intro_paragraph": "De btw bij glazenwassen hangt af van de kant van het raam. Volgens de schoonmaakregels van de Belastingdienst valt de binnenkant van een woning onder 9 % en de buitenkant onder 21 %. Een factuur die dat niet scheidt, rekent een van de twee verkeerd.",
+    "include_title": "Wat er op een factuur van een glazenwasser moet staan",
+    "what_to_include_intro": "Deze regels maken de ronde controleerbaar en het tarief juist.",
+    "req_1_title": "Beurt of ronde met datum",
+    "req_1_text": "'Ramen buiten, 12 november 2026' of de data van de rondes in de notities.",
+    "req_2_title": "Binnen en buiten gescheiden",
+    "req_2_text": "Binnenkant van een woning 9 %, buitenkant 21 %. Invoicor rekent met één tarief per factuur, dus dat zijn twee facturen of alleen buiten.",
+    "req_3_title": "Extra's",
+    "req_3_text": "Kozijnen, dakramen, serre of zonnepanelen reinigen: elk op een eigen regel.",
+    "req_4_title": "Bedrijven",
+    "req_4_text": "Een winkel of kantoor is geen woning: 21 % voor binnen en buiten.",
+    "req_5_title": "Vaste klanten",
+    "req_5_text": "Bij een vaste ronde een maandfactuur met het aantal beurten.",
+    "req_6_title": "Betaling",
+    "req_6_text": "De vervaldatum, of 'contant voldaan' als de klant aan de deur betaalt.",
+    "what_to_include_outro": "Zo klopt de btw per kant van het raam, en ziet de klant welke rondes hij betaalt.",
+    "paper_label": "Factuur glazenwasser · voorbeeld",
+    "sample_breakdown_title": "Voorbeeld van een factuur van een glazenwasser",
+    "sample_breakdown_intro": "Buitenkant ramen en kozijnen van een rijtjeshuis in Zwolle, plus dakramen. Buitenkant van een woning: 21 % btw.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Ramen buitenkant, rijtjeshuis",
+        "qty": "1",
+        "rate": "€ 32,00",
+        "amount": "€ 32,00"
+      },
+      {
+        "description": "Kozijnen buitenkant reinigen",
+        "qty": "1",
+        "rate": "€ 18,00",
+        "amount": "€ 18,00"
+      },
+      {
+        "description": "Dakramen",
+        "qty": "2",
+        "rate": "€ 6,00",
+        "amount": "€ 12,00"
+      }
+    ],
+    "sample_breakdown_subtotal": "€ 62,00",
+    "sample_breakdown_tax_label": "Btw 21%",
+    "sample_breakdown_tax": "€ 13,02",
+    "sample_breakdown_balance": "€ 75,02",
+    "sample_breakdown_notes": "Ronde van 12 november 2026, Assendorperstraat 50, 8012 DJ Zwolle. Volgende ronde: december. Betaling binnen 14 dagen of via de betaallink.",
+    "industry_notes_title": "Goed om te weten als glazenwasser",
+    "industry_notes": [
+      {
+        "title": "Twee regels die niet helemaal gelijk lopen",
+        "text": "Volgens de schoonmaakregels van de Belastingdienst valt de binnenkant van een woning onder 9 % en de buitenkant onder 21 %. De KVK noemt 9 % als het gebouw voor minstens de helft bewoond wordt. Check bij je boekhouder welk tarief jij gebruikt."
+      },
+      {
+        "title": "Maandfactuur per duplicaat",
+        "text": "Invoicor verstuurt geen terugkerende facturen. Dupliceer de factuur van vorige maand voor elke vaste klant: die krijgt het volgende nummer en je past de data aan."
+      },
+      {
+        "title": "KOR",
+        "text": "Met de kleineondernemersregeling (KOR, maximaal € 20.000 omzet per kalenderjaar) reken je geen btw: kies 0 % en zet 'Geen btw: kleineondernemersregeling (KOR)' in de notities."
+      }
+    ],
+    "mistakes_title": "Drie fouten op facturen van glazenwassers",
+    "mistakes": [
+      {
+        "title": "Binnen en buiten tegen 9 %",
+        "text": "De buitenkant van een woning valt onder 21 %. Binnen en buiten samen tegen 9 % is te laag."
+      },
+      {
+        "title": "Geen data",
+        "text": "'Glazenwassen november' zonder data laat de klant twijfelen of je er twee keer was."
+      },
+      {
+        "title": "Een winkel tegen 9 %",
+        "text": "Bedrijfspanden zijn geen woning: 21 %."
+      }
+    ],
+    "tip_title": "Tip voor glazenwassers",
+    "pro_tip": "Zet een betaallink op de factuur en stuur hem direct na de ronde via WhatsApp. Klanten die niet thuis waren, betalen dan meteen in plaats van bij de volgende beurt.",
+    "format_pdf_desc": "Een pdf ziet er op elk scherm hetzelfde uit, verandert niet onderweg en gaat in één mail mee met de offerte, de foto's of de werkbon.",
+    "faq_title": "Vragen over de factuur van een glazenwasser",
+    "faqs": [
+      {
+        "question": "Welk btw-tarief geldt voor glazenwassen?",
+        "answer": "Volgens de schoonmaakregels van de Belastingdienst 9 % voor de binnenkant van een woning en 21 % voor de buitenkant. Bedrijfspanden 21 %. Check je situatie bij je boekhouder."
+      },
+      {
+        "question": "Mogen binnen en buiten op één factuur?",
+        "answer": "Met twee tarieven niet in Invoicor, die rekent met één tarief per factuur. Maak twee facturen of factureer alleen buiten."
+      },
+      {
+        "question": "Kan ik een vaste ronde automatisch factureren?",
+        "answer": "Nee, maar duplicaat werkt snel: dupliceer de factuur van vorige maand en pas de data aan."
+      },
+      {
+        "question": "Mag ik contant geld aannemen?",
+        "answer": "Ja; zet 'contant voldaan' in de notities en de factuur op 'Paid'."
+      },
+      {
+        "question": "Is een pdf genoeg?",
+        "answer": "Een pdf is in Nederland voorlopig prima: e-facturen tussen bedrijven zijn nog niet verplicht (het kabinet wil dat vanaf 1 juli 2030, maar dat is nog geen wet), alleen de Rijksoverheid eist er al een. Invoicor maakt pdf-facturen, geen e-facturen."
+      }
+    ],
+    "cta_title": "Maak je factuur als glazenwasser",
+    "links_title": "Factuursoorten voor glazenwassers",
+    "related": [
+      {
+        "name": "Factuur schoonmaakbedrijf",
+        "slug": "factuur-schoonmaakbedrijf"
+      },
+      {
+        "name": "Factuur hovenier",
+        "slug": "factuur-hovenier"
+      }
+    ],
+    "invoice_types": ["periodieke-factuur", "verkoopfactuur"]
+  },
+  {
+    "slug": "factuur-dj",
+    "translation_of": "dj",
+    "niche": "Factuur DJ",
+    "title": "Factuur DJ: template voor bruiloft en feest | Invoicor",
+    "meta_description": "Factuur voor een DJ: gage, verlenging, licht en reiskosten op eigen regels, aanbetaling verrekend, 21 % btw. Voorbeeld voor een bruiloft en je pdf.",
+    "h1": "Factuur DJ: template en voorbeeld",
+    "subtitle": "Voor DJ's die bruiloften, verjaardagen en bedrijfsfeesten draaien: gage, verlenging, licht en reiskosten factureren en de aanbetaling netjes verrekenen.",
+    "intro_paragraph": "Om twee uur 's nachts vraagt het bruidspaar of je nog een uur doorgaat. Een week later moet dat uur op de factuur, samen met de gage, het licht en de reiskosten, en de aanbetaling van het voorjaar moet eraf. Een duidelijke DJ-factuur wordt de volgende dag betaald.",
+    "include_title": "Wat er op een factuur van een DJ moet staan",
+    "what_to_include_intro": "Bruidsparen en bedrijven leggen de factuur naast de afspraak. Deze regels maken dat makkelijk.",
+    "req_1_title": "Feest, datum en locatie",
+    "req_1_text": "'Bruiloft, 14 november 2026, Kasteel De Haar, 20.00–01.00 uur'.",
+    "req_2_title": "Gage of pakket",
+    "req_2_text": "De afgesproken gage of het pakket met de inbegrepen uren.",
+    "req_3_title": "Verlenging",
+    "req_3_text": "Extra uren met het uurtarief uit de afspraak.",
+    "req_4_title": "Licht, geluid en reiskosten",
+    "req_4_text": "Extra lichtshow, tweede set of reiskosten buiten een straal: elk op een eigen regel.",
+    "req_5_title": "De aanbetaling",
+    "req_5_text": "Het nummer en bedrag van de aanbetalingsfactuur; de eindfactuur rekent de rest af.",
+    "req_6_title": "Btw",
+    "req_6_text": "21 %, of de KOR-zin als je geen btw rekent.",
+    "what_to_include_outro": "Zo past de factuur bij de afspraak en ziet het paar in één keer wat er na de aanbetaling nog openstaat.",
+    "paper_label": "Factuur DJ · voorbeeld",
+    "sample_breakdown_title": "Voorbeeld van een factuur van een DJ",
+    "sample_breakdown_intro": "Eindfactuur voor een bruiloft: pakket, een uur verlenging, lichtshow en reiskosten, minus de aanbetaling. 21 % btw. De negatieve regel werkt in de gratis generator; in de app noem je de aanbetaling in de notities.",
+    "sample_breakdown_rows": [
+      {
+        "description": "DJ-pakket bruiloft 14-11-2026, 20.00–01.00 uur, incl. geluidsset",
+        "qty": "1",
+        "rate": "€ 895,00",
+        "amount": "€ 895,00"
+      },
+      {
+        "description": "Verlenging",
+        "qty": "1 uur",
+        "rate": "€ 110,00",
+        "amount": "€ 110,00"
+      },
+      {
+        "description": "Lichtshow dansvloer",
+        "qty": "1",
+        "rate": "€ 150,00",
+        "amount": "€ 150,00"
+      },
+      {
+        "description": "Reiskosten buiten 25 km",
+        "qty": "60 km",
+        "rate": "€ 0,35",
+        "amount": "€ 21,00"
+      },
+      {
+        "description": "Min aanbetaling (factuur 2026-014 van 10 maart 2026), excl. btw",
+        "qty": "1",
+        "rate": "€ -300,00",
+        "amount": "€ -300,00"
+      }
+    ],
+    "sample_breakdown_subtotal": "€ 876,00",
+    "sample_breakdown_tax_label": "Btw 21%",
+    "sample_breakdown_tax": "€ 183,96",
+    "sample_breakdown_balance": "€ 1.059,96",
+    "sample_breakdown_notes": "Bruiloft Jansen/De Vries, Kasteel De Haar, 14 november 2026. Aanbetaling € 300,00 + € 63,00 btw gefactureerd en betaald (factuur 2026-014). Betaling binnen 14 dagen.",
+    "industry_notes_title": "Goed om te weten als DJ",
+    "industry_notes": [
+      {
+        "title": "Aanbetaling en eindfactuur",
+        "text": "Een aanbetaling is een eigen factuur met btw. In de app, die geen negatieve regels kent, factureer je op de eindfactuur het restant en noem je de aanbetaling in de notities; in de gratis generator trek je hem af met een negatieve regel."
+      },
+      {
+        "title": "Muziekrechten",
+        "text": "De vergunning voor muziekgebruik op een feest regelt meestal de organisator of de locatie, niet de DJ. Spreek het vooraf af."
+      },
+      {
+        "title": "Bedrijfsfeesten en boekingsbureaus",
+        "text": "Boekt een bureau of bedrijf, dan gaat de factuur naar hen, niet naar de gasten. Een bedrijf betaalt zonder afspraak binnen 30 dagen."
+      }
+    ],
+    "mistakes_title": "Drie fouten op facturen van DJ's",
+    "mistakes": [
+      {
+        "title": "Aanbetaling inclusief btw afgetrokken",
+        "text": "Trek je de aanbetaling inclusief btw af van het bedrag exclusief btw, dan klopt de btw niet. Trek het bedrag exclusief btw af."
+      },
+      {
+        "title": "Verlenging zonder afgesproken tarief",
+        "text": "Staat het uurtarief niet in de afspraak, dan wordt elk extra uur onderhandeld."
+      },
+      {
+        "title": "Factuur aan het paar terwijl een bureau boekte",
+        "text": "Wie boekte, betaalt. Een factuur aan het paar komt bij de verkeerde terecht."
+      }
+    ],
+    "tip_title": "Tip voor DJ's",
+    "pro_tip": "Laat de verlenging die avond kort bevestigen, bijvoorbeeld met een appje van de ceremoniemeester. Op de factuur verwijs je ernaar, en niemand twijfelt aan het extra uur.",
+    "format_pdf_desc": "Een pdf ziet er op elk scherm hetzelfde uit, verandert niet onderweg en gaat in één mail mee met de offerte, de foto's of de werkbon.",
+    "faq_title": "Vragen over de factuur van een DJ",
+    "faqs": [
+      {
+        "question": "Hoeveel btw reken ik als DJ?",
+        "answer": "21 %. Met de KOR reken je geen btw en zet je dat op de factuur."
+      },
+      {
+        "question": "Hoe verreken ik de aanbetaling?",
+        "answer": "Op de eindfactuur het restant, met het nummer van de aanbetalingsfactuur in de notities. In de gratis generator kan het met een negatieve regel exclusief btw."
+      },
+      {
+        "question": "Kan ik een verlenging achteraf factureren?",
+        "answer": "Ja, op de eindfactuur als die nog niet weg is, anders met een kleine aparte factuur tegen het afgesproken tarief."
+      },
+      {
+        "question": "Wie betaalt de muziekrechten?",
+        "answer": "Meestal de organisator of de locatie; spreek het vooraf af."
+      },
+      {
+        "question": "Is een pdf genoeg?",
+        "answer": "Een pdf is in Nederland voorlopig prima: e-facturen tussen bedrijven zijn nog niet verplicht (het kabinet wil dat vanaf 1 juli 2030, maar dat is nog geen wet), alleen de Rijksoverheid eist er al een. Invoicor maakt pdf-facturen, geen e-facturen."
+      }
+    ],
+    "cta_title": "Maak je factuur als DJ",
+    "links_title": "Factuursoorten voor DJ's",
+    "related": [
+      {
+        "name": "Factuur fotograaf",
+        "slug": "factuur-fotograaf"
+      },
+      {
+        "name": "Factuur muziekles",
+        "slug": "factuur-muziekles"
+      }
+    ],
+    "invoice_types": ["aanbetalingsfactuur", "eindfactuur"]
+  },
+  {
+    "slug": "factuur-masseur",
+    "translation_of": "massage-therapy",
+    "niche": "Factuur masseur",
+    "title": "Factuur masseur: template met btw | Invoicor",
+    "meta_description": "Factuur voor een masseur: behandelingen met datum, strippenkaarten en bedrijfsmassage, 21 % btw en wanneer massage vrijgesteld is. Voorbeeld en je pdf.",
+    "h1": "Factuur masseur: template en voorbeeld",
+    "subtitle": "Voor masseurs en massagepraktijken: losse behandelingen, strippenkaarten en stoelmassage op kantoor factureren, met de juiste btw.",
+    "intro_paragraph": "Klanten vragen een factuur voor hun aanvullende verzekering of voor hun werkgever, en willen dan de datum en de duur van elke behandeling zien. En de btw-vraag komt altijd: een ontspanningsmassage valt onder 21 %; alleen medische zorg door erkende zorgverleners is vrijgesteld.",
+    "include_title": "Wat er op een factuur van een masseur moet staan",
+    "what_to_include_intro": "Deze regels maken de factuur bruikbaar voor de verzekering en de werkgever.",
+    "req_1_title": "Behandeling met datum en duur",
+    "req_1_text": "'Sportmassage, 60 minuten, 12 november 2026': elke behandeling op een eigen regel of de data in de notities.",
+    "req_2_title": "Strippenkaart",
+    "req_2_text": "Een strippenkaart factureer je bij verkoop, met het aantal behandelingen en de geldigheid.",
+    "req_3_title": "Bedrijfsmassage",
+    "req_3_text": "Stoelmassage op kantoor per uur of per dagdeel, met de datum en het aantal medewerkers.",
+    "req_4_title": "Je registratie",
+    "req_4_text": "Ben je aangesloten bij een beroepsvereniging, zet het nummer in de notities: sommige verzekeraars vragen ernaar.",
+    "req_5_title": "Btw",
+    "req_5_text": "21 % voor massage. Vrijgesteld is alleen medische zorg door zorgverleners met een BIG-registratie of een erkende kwalificatie.",
+    "req_6_title": "Betaling",
+    "req_6_text": "Pin, contant of betaallink in de notities.",
+    "what_to_include_outro": "Zo kan de klant de factuur indienen bij zijn verzekering of werkgever.",
+    "paper_label": "Factuur masseur · voorbeeld",
+    "sample_breakdown_title": "Voorbeeld van een factuur van een masseur",
+    "sample_breakdown_intro": "Stoelmassage op kantoor voor een bedrijf in Utrecht: een middag voor het team. 21 % btw.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Stoelmassage op locatie, 15 minuten per medewerker",
+        "qty": "4 uur",
+        "rate": "€ 75,00",
+        "amount": "€ 300,00"
+      },
+      {
+        "description": "Reiskosten",
+        "qty": "1",
+        "rate": "€ 20,00",
+        "amount": "€ 20,00"
+      }
+    ],
+    "sample_breakdown_subtotal": "€ 320,00",
+    "sample_breakdown_tax_label": "Btw 21%",
+    "sample_breakdown_tax": "€ 67,20",
+    "sample_breakdown_balance": "€ 387,20",
+    "sample_breakdown_notes": "Bedrijfsmassage op 20 november 2026, Catharijnesingel 30, 3511 GB Utrecht, 16 medewerkers. Betaling binnen 30 dagen.",
+    "industry_notes_title": "Goed om te weten als masseur",
+    "industry_notes": [
+      {
+        "title": "Wanneer massage vrijgesteld is",
+        "text": "De btw-vrijstelling voor medische zorg geldt voor zorgverleners met een BIG-registratie of een daaraan gelijkgestelde erkende kwalificatie. Een ontspannings- of sportmassage door een masseur valt meestal onder 21 %. Twijfel je, check het bij je boekhouder."
+      },
+      {
+        "title": "Aanvullende verzekering",
+        "text": "Of de klant iets vergoed krijgt, hangt af van zijn polis en vaak van je aansluiting bij een beroepsvereniging. Beloof geen vergoeding."
+      },
+      {
+        "title": "Strippenkaarten",
+        "text": "Invoicor telt behandelingen niet af. Houd het aantal zelf bij en zet het resterende aantal in de notities van de volgende factuur."
+      }
+    ],
+    "mistakes_title": "Drie fouten op facturen van masseurs",
+    "mistakes": [
+      {
+        "title": "Geen btw als zorgverlener",
+        "text": "Zonder BIG-registratie of erkende kwalificatie geldt de vrijstelling niet. Btw die je niet rekent, betaal je zelf."
+      },
+      {
+        "title": "Behandelingen zonder datum",
+        "text": "Een verzekeraar of werkgever wil de data zien. Zet ze erop."
+      },
+      {
+        "title": "Strippenkaart zonder geldigheid",
+        "text": "Zonder einddatum is een kaart van een jaar geleden een discussie. Zet de geldigheid op de factuur."
+      }
+    ],
+    "tip_title": "Tip voor masseurs",
+    "pro_tip": "Zet bij een strippenkaart in de notities hoeveel behandelingen er nog over zijn. De klant weet waar hij staat, en koopt op tijd een nieuwe kaart.",
+    "format_pdf_desc": "Een pdf ziet er op elk scherm hetzelfde uit, verandert niet onderweg en gaat in één mail mee met de offerte, de foto's of de werkbon.",
+    "faq_title": "Vragen over de factuur van een masseur",
+    "faqs": [
+      {
+        "question": "Reken ik btw over massage?",
+        "answer": "Ja, 21 %, tenzij het medische zorg is door een zorgverlener met een BIG-registratie of erkende kwalificatie."
+      },
+      {
+        "question": "Kan mijn klant de factuur indienen bij de verzekering?",
+        "answer": "Dat hangt af van zijn polis en vaak van je beroepsvereniging. Zet datum, duur en je registratienummer op de factuur."
+      },
+      {
+        "question": "Hoe factureer ik bedrijfsmassage?",
+        "answer": "Aan het bedrijf, per uur of dagdeel, met datum en aantal medewerkers. Een bedrijf betaalt zonder afspraak binnen 30 dagen."
+      },
+      {
+        "question": "Kan ik prijzen inclusief btw invoeren?",
+        "answer": "Ja: zet de btw op inclusief en typ je prijzen zoals op je prijslijst. De pdf toont bedrag exclusief btw, btw en totaal."
+      },
+      {
+        "question": "Is een pdf genoeg?",
+        "answer": "Een pdf is in Nederland voorlopig prima: e-facturen tussen bedrijven zijn nog niet verplicht (het kabinet wil dat vanaf 1 juli 2030, maar dat is nog geen wet), alleen de Rijksoverheid eist er al een. Invoicor maakt pdf-facturen, geen e-facturen."
+      }
+    ],
+    "cta_title": "Maak je factuur als masseur",
+    "links_title": "Factuursoorten voor masseurs",
+    "related": [
+      {
+        "name": "Factuur personal trainer",
+        "slug": "factuur-personal-trainer"
+      },
+      {
+        "name": "Factuur glazenwasser",
+        "slug": "factuur-glazenwasser"
+      }
+    ],
+    "invoice_types": ["verkoopfactuur", "aanbetalingsfactuur"]
   }
 ]
