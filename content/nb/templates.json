@@ -530,7 +530,8 @@
         "slug": "faktura-snekker"
       }
     ],
-    "invoice_types": ["faktura-arbeid-og-materialer", "faktura-uten-mva"]
+    "invoice_types": ["faktura-arbeid-og-materialer", "faktura-uten-mva"],
+    "industry": "fakturaprogram-handverker"
   },
   {
     "slug": "faktura-elektriker",
@@ -670,7 +671,8 @@
         "slug": "faktura-snekker"
       }
     ],
-    "invoice_types": ["faktura-arbeid-og-materialer", "faktura-uten-mva"]
+    "invoice_types": ["faktura-arbeid-og-materialer", "faktura-uten-mva"],
+    "industry": "fakturaprogram-handverker"
   },
   {
     "slug": "faktura-snekker",
@@ -816,7 +818,8 @@
         "slug": "faktura-rorlegger"
       }
     ],
-    "invoice_types": ["faktura-arbeid-og-materialer", "faktura-uten-mva"]
+    "invoice_types": ["faktura-arbeid-og-materialer", "faktura-uten-mva"],
+    "industry": "fakturaprogram-handverker"
   },
   {
     "slug": "faktura-malerfirma",
@@ -950,7 +953,8 @@
         "slug": "faktura-elektriker"
       }
     ],
-    "invoice_types": ["faktura-arbeid-og-materialer", "faktura-uten-mva"]
+    "invoice_types": ["faktura-arbeid-og-materialer", "faktura-uten-mva"],
+    "industry": "fakturaprogram-handverker"
   },
   {
     "slug": "faktura-bilverksted",

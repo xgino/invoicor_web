@@ -580,6 +580,9 @@
 /da/brancher/faktureringsprogram-enkeltmandsvirksomhed
 /da/brancher/faktureringsprogram-freelancer
 /da/brancher/fakturaprogram-haandvaerker
+/nb/bransjer
+/nb/bransjer/fakturaprogram-handverker
+/nb/bransjer/faktura-app-enkeltpersonforetak
 /fr/aide
 /fr/modeles
 /fr/modeles/facture-acompte

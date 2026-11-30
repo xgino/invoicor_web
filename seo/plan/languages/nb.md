@@ -2338,322 +2338,112 @@
 
 ## I1–I20 in Norwegian (Bokmål)
 
-[ ] Industry pages 1–20 (built) · 0/20 live in nb
+[ ] Industry pages 1–20 (built) · 0/1 live in nb
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
-### I1-nb · /industries/plumbers-hvac → Norwegian (Bokmål)
+- ~~**I1-nb** /industries/plumbers-hvac~~ skipped in nb: parked 2026-11-30 (demand gate, nb): thin alone (one specialist vendor); the håndverker page covers rørleggere and the rørlegger template links it
 
-- [ ] **Live in nb**
-- **English page:** [invoice app for plumbers](https://invoicor.com/industries/plumbers-hvac) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [plumbers, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I2-nb** /industries/freelance-designers~~ skipped in nb: parked 2026-11-30 (demand gate, nb): weak Norwegian demand and business clients (EHF)
 
-### I2-nb · /industries/freelance-designers → Norwegian (Bokmål)
+- ~~**I3-nb** /industries/landscaping-lawn-care~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no dedicated pages; many clients are borettslag and municipalities (EHF)
 
-- [ ] **Live in nb**
-- **English page:** [invoicing app for freelance designers](https://invoicor.com/industries/freelance-designers) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [invoicing app for freelance designers, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I4-nb** /industries/electricians~~ skipped in nb: parked 2026-11-30 (demand gate, nb): specialist systems own it; the håndverker page covers small private-customer electricians
 
-### I3-nb · /industries/landscaping-lawn-care → Norwegian (Bokmål)
+- ~~**I5-nb** /industries/general-contractors~~ skipped in nb: parked 2026-11-30 (demand gate, nb): B2B with EHF and project software expected
 
-- [ ] **Live in nb**
-- **English page:** [landscaping invoicing software](https://invoicor.com/industries/landscaping-lawn-care) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [landscaping invoicing software, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I4-nb · /industries/electricians → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for electricians](https://invoicor.com/industries/electricians) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [electricians, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I5-nb · /industries/general-contractors → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for contractors](https://invoicor.com/industries/general-contractors) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [contractors, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I6-nb · /industries/photographers-videographers → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoicing software for photographers](https://invoicor.com/industries/photographers-videographers) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [invoicing software for photographers, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I6-nb** /industries/photographers-videographers~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no Norwegian demand signal; the fotograf template serves the document
 
 ### I7-nb · /industries/consultants-coaches → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [ ] **Live in nb**: /nb/bransjer/faktureringsprogram-konsulent
 - **English page:** [invoicing software for consultants](https://invoicor.com/industries/consultants-coaches) (live: use it as the source)
 - **Search words:** "faktureringsprogram for [invoicing software for consultants, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### I8-nb · /industries/cleaning-services → Norwegian (Bokmål)
+- ~~**I8-nb** /industries/cleaning-services~~ skipped in nb: parked 2026-11-30 (demand gate, nb): recurring contracts and booking; office cleaning is B2B (EHF)
 
-- [ ] **Live in nb**
-- **English page:** [invoice app for cleaning business](https://invoicor.com/industries/cleaning-services) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [cleaning business, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I9-nb** /industries/personal-trainers~~ skipped in nb: parked 2026-11-30 (demand gate, nb): booking and recurring-payment platforms own it (PT Pro, Vipps subscriptions)
 
-### I9-nb · /industries/personal-trainers → Norwegian (Bokmål)
+- ~~**I10-nb** /industries/auto-detailing-mechanics~~ skipped in nb: parked 2026-11-30 (demand gate, nb): verkstedsystem and kassasystem (kassaloven)
 
-- [ ] **Live in nb**
-- **English page:** [invoicing for personal trainers](https://invoicor.com/industries/personal-trainers) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [invoicing for personal trainers, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I11-nb** /industries/roofers~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no demand; covered by the håndverker page
 
-### I10-nb · /industries/auto-detailing-mechanics → Norwegian (Bokmål)
+- ~~**I12-nb** /industries/painters~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no Norwegian demand signal; the håndverker page and the malerfirma template cover it
 
-- [ ] **Live in nb**
-- **English page:** [invoice app for mechanics](https://invoicor.com/industries/auto-detailing-mechanics) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [mechanics, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I13-nb** /industries/web-developers~~ skipped in nb: parked 2026-11-30 (demand gate, nb): generic frilanser intent (held for EHF); clients are businesses
 
-### I11-nb · /industries/roofers → Norwegian (Bokmål)
+- ~~**I14-nb** /industries/tutors~~ skipped in nb: parked 2026-11-30 (demand gate, nb): VAT-exempt teaching and no demand; the privatundervisning template serves it
 
-- [ ] **Live in nb**
-- **English page:** [roofing invoice app](https://invoicor.com/industries/roofers) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [roofing invoice app, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I15-nb** /industries/caterers~~ skipped in nb: parked 2026-11-30 (demand gate, nb): 15/25 % on one order and B2B events
 
-### I12-nb · /industries/painters → Norwegian (Bokmål)
+- ~~**I16-nb** /industries/movers~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no Norwegian demand
 
-- [ ] **Live in nb**
-- **English page:** [invoice app for painters](https://invoicor.com/industries/painters) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [painters, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I17-nb** /industries/pest-control~~ skipped in nb: parked 2026-11-30 (demand gate, nb): B2B service contracts, no demand
 
-### I13-nb · /industries/web-developers → Norwegian (Bokmål)
+- ~~**I18-nb** /industries/virtual-assistants~~ skipped in nb: parked 2026-11-30 (demand gate, nb): query means AI assistants; B2B
 
-- [ ] **Live in nb**
-- **English page:** [invoice app for freelance developers](https://invoicor.com/industries/web-developers) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [freelance developers, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I19-nb** /industries/pet-care~~ skipped in nb: parked 2026-11-30 (demand gate, nb): booking and kassasystem
 
-### I14-nb · /industries/tutors → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for tutors](https://invoicor.com/industries/tutors) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [tutors, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I15-nb · /industries/caterers → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for caterers](https://invoicor.com/industries/caterers) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [caterers, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I16-nb · /industries/movers → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for movers](https://invoicor.com/industries/movers) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [movers, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I17-nb · /industries/pest-control → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [pest control invoicing software](https://invoicor.com/industries/pest-control) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [pest control invoicing software, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I18-nb · /industries/virtual-assistants → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for virtual assistants](https://invoicor.com/industries/virtual-assistants) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [virtual assistants, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I19-nb · /industries/pet-care → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for dog walkers](https://invoicor.com/industries/pet-care) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [dog walkers, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I20-nb · /industries/hair-makeup-artists → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for makeup artists](https://invoicor.com/industries/hair-makeup-artists) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [makeup artists, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I20-nb** /industries/hair-makeup-artists~~ skipped in nb: parked 2026-11-30 (demand gate, nb): kassasystem and booking under kassaloven
 
 ## I21–I32 in Norwegian (Bokmål)
 
-[ ] Industry pages 21–32 (built) · 0/12 live in nb
+[ ] Industry pages 21–32 (built) · 0/0 live in nb
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
-### I21-nb · /industries/carpenters → Norwegian (Bokmål)
+- ~~**I21-nb** /industries/carpenters~~ skipped in nb: parked 2026-11-30 (demand gate, nb): the largest private-customer trade, but little Norwegian vendor content; the håndverker page covers snekkere and the snekker template links it
 
-- [ ] **Live in nb**
-- **English page:** [invoice app for carpenters](https://invoicor.com/industries/carpenters) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [carpenters, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I22-nb** /industries/flooring-installers~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no demand; covered by the håndverker page
 
-### I22-nb · /industries/flooring-installers → Norwegian (Bokmål)
+- ~~**I23-nb** /industries/tile-installers~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no demand; covered by the håndverker page
 
-- [ ] **Live in nb**
-- **English page:** [invoice app for flooring installers](https://invoicor.com/industries/flooring-installers) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [flooring installers, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I24-nb** /industries/masons~~ skipped in nb: parked 2026-11-30 (demand gate, nb): thin; covered by the håndverker page
 
-### I23-nb · /industries/tile-installers → Norwegian (Bokmål)
+- ~~**I25-nb** /industries/pool-service~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no demand
 
-- [ ] **Live in nb**
-- **English page:** [invoice app for tile installers](https://invoicor.com/industries/tile-installers) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [tile installers, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I26-nb** /industries/window-cleaners~~ skipped in nb: parked 2026-11-30 (demand gate, nb): route software and recurring rounds; offices are B2B
 
-### I24-nb · /industries/masons → Norwegian (Bokmål)
+- ~~**I27-nb** /industries/pressure-washing~~ skipped in nb: parked 2026-11-30 (demand gate, nb): product pages only
 
-- [ ] **Live in nb**
-- **English page:** [invoice app for masons](https://invoicor.com/industries/masons) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [masons, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I28-nb** /industries/tree-service~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no Norwegian demand
 
-### I25-nb · /industries/pool-service → Norwegian (Bokmål)
+- ~~**I29-nb** /industries/snow-removal~~ skipped in nb: parked 2026-11-30 (demand gate, nb): sameier, borettslag and kommuner (EHF) on recurring contracts
 
-- [ ] **Live in nb**
-- **English page:** [invoice app for pool service companies](https://invoicor.com/industries/pool-service) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [pool service companies, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I30-nb** /industries/locksmiths~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no demand
 
-### I26-nb · /industries/window-cleaners → Norwegian (Bokmål)
+- ~~**I31-nb** /industries/appliance-repair~~ skipped in nb: parked 2026-11-30 (demand gate, nb): warranty repairs billed to manufacturers; no software intent
 
-- [ ] **Live in nb**
-- **English page:** [invoice app for window cleaners](https://invoicor.com/industries/window-cleaners) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [window cleaners, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I27-nb · /industries/pressure-washing → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for pressure washing businesses](https://invoicor.com/industries/pressure-washing) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [pressure washing businesses, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I28-nb · /industries/tree-service → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for tree service companies](https://invoicor.com/industries/tree-service) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [tree service companies, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I29-nb · /industries/snow-removal → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for snow removal businesses](https://invoicor.com/industries/snow-removal) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [snow removal businesses, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I30-nb · /industries/locksmiths → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for locksmiths](https://invoicor.com/industries/locksmiths) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [locksmiths, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I31-nb · /industries/appliance-repair → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for appliance repair technicians](https://invoicor.com/industries/appliance-repair) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [appliance repair technicians, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I32-nb · /industries/junk-removal → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for junk removal businesses](https://invoicor.com/industries/junk-removal) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [junk removal businesses, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I32-nb** /industries/junk-removal~~ skipped in nb: parked 2026-11-30 (demand gate, nb): service listings only
 
 ## I33–I43 in Norwegian (Bokmål)
 
-[ ] Industry pages 33–43 (built) · 0/11 live in nb
+[ ] Industry pages 33–43 (built) · 0/0 live in nb
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
-### I33-nb · /industries/carpet-cleaners → Norwegian (Bokmål)
+- ~~**I33-nb** /industries/carpet-cleaners~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no demand
 
-- [ ] **Live in nb**
-- **English page:** [invoice app for carpet cleaners](https://invoicor.com/industries/carpet-cleaners) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [carpet cleaners, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I34-nb** /industries/interior-designers~~ skipped in nb: parked 2026-11-30 (demand gate, nb): English-only demand, specialist software
 
-### I34-nb · /industries/interior-designers → Norwegian (Bokmål)
+- ~~**I35-nb** /industries/djs~~ skipped in nb: parked 2026-11-30 (demand gate, nb): booking-led; weak Norwegian demand
 
-- [ ] **Live in nb**
-- **English page:** [invoice app for interior designers](https://invoicor.com/industries/interior-designers) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [interior designers, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I36-nb** /industries/event-planners~~ skipped in nb: parked 2026-11-30 (demand gate, nb): tiny market; deposits and milestones
 
-### I35-nb · /industries/djs → Norwegian (Bokmål)
+- ~~**I37-nb** /industries/florists~~ skipped in nb: parked 2026-11-30 (demand gate, nb): kassaloven and POS
 
-- [ ] **Live in nb**
-- **English page:** [invoice app for djs](https://invoicor.com/industries/djs) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [djs, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I38-nb** /industries/massage-therapists~~ skipped in nb: parked 2026-11-30 (demand gate, nb): booking and kassaloven
 
-### I36-nb · /industries/event-planners → Norwegian (Bokmål)
+- ~~**I39-nb** /industries/translators~~ skipped in nb: parked 2026-11-30 (demand gate, nb): weak demand and business clients (EHF)
 
-- [ ] **Live in nb**
-- **English page:** [invoice app for event planners](https://invoicor.com/industries/event-planners) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [event planners, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I40-nb** /industries/copywriters~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no demand; B2B
 
-### I37-nb · /industries/florists → Norwegian (Bokmål)
+- ~~**I41-nb** /industries/social-media-managers~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no demand; B2B retainers
 
-- [ ] **Live in nb**
-- **English page:** [invoice app for florists](https://invoicor.com/industries/florists) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [florists, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I42-nb** /industries/music-teachers~~ skipped in nb: parked 2026-11-30 (demand gate, nb): recurring, VAT-exempt teaching; the musikklærer template serves it
 
-### I38-nb · /industries/massage-therapists → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for massage therapists](https://invoicor.com/industries/massage-therapists) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [massage therapists, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I39-nb · /industries/translators → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for translators](https://invoicor.com/industries/translators) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [translators, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I40-nb · /industries/copywriters → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for copywriters](https://invoicor.com/industries/copywriters) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [copywriters, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I41-nb · /industries/social-media-managers → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for social media managers](https://invoicor.com/industries/social-media-managers) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [social media managers, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I42-nb · /industries/music-teachers → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for music teachers](https://invoicor.com/industries/music-teachers) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [music teachers, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I43-nb · /industries/bookkeepers → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for bookkeepers](https://invoicor.com/industries/bookkeepers) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [bookkeepers, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I43-nb** /industries/bookkeepers~~ skipped in nb: parked 2026-11-30 (demand gate, nb): practice software intent; B2B
 
 ## I44–I53 in Norwegian (Bokmål)
 
@@ -3206,13 +2996,13 @@
 
 ## I144–I152 in Norwegian (Bokmål)
 
-[ ] Who invoices: self-employed, freelancers, sellers · 0/3 live in nb
+[ ] Who invoices: self-employed, freelancers, sellers · 2/3 live in nb
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
 ### I144-nb · /industries/self-employed → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [x] **Live in nb**: /nb/bransjer/faktura-app-enkeltpersonforetak
 - **English page:** [invoice app for self employed](https://invoicor.com/industries/self-employed) (live: use it as the source)
 - **Search words:** "faktureringsprogram for [self employed, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The self-employed and UK/AU sole traders in any trade: a professional invoice from the phone, the no-VAT note below the threshold, numbering that survives a tax inspection, invoices in the client's currency. Honest: no bookkeeping or tax returns (link accounting compares).
@@ -3220,7 +3010,7 @@
 
 ### I145-nb · /industries/freelancers → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [ ] **Live in nb**: /nb/bransjer/faktura-app-frilanser
 - **English page:** [invoice app for freelancers](https://invoicor.com/industries/freelancers) (live: use it as the source)
 - **Search words:** "faktureringsprogram for [freelancers, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Freelancers across fields: foreign clients (currencies, languages, reverse charge), project, hourly and day-rate invoices, chasing payment by re-sending the PDF. Parent of the field pages (designers, developers, writers): link them.
@@ -3228,7 +3018,7 @@
 
 ### I147-nb · /industries/tradespeople → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [x] **Live in nb**: /nb/bransjer/fakturaprogram-handverker
 - **English page:** [invoice app for tradespeople](https://invoicor.com/industries/tradespeople) (live: use it as the source)
 - **Search words:** "faktureringsprogram for [tradespeople, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): UK, Irish, Australian and NZ tradespeople (the word they search): labour and materials, CIS or GST notes (hedge, link the country pages), invoicing on site before leaving. Link the trade pages (plumbers, electricians, carpenters).
@@ -4712,7 +4502,7 @@
 
 ## P1–P9 in Norwegian (Bokmål)
 
-[ ] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 4/8 live in nb
+[ ] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 5/8 live in nb
 
 - **For every home page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every hub page:** The same facts (BRAND.md §10), written naturally in that language.
@@ -4737,7 +4527,7 @@
 
 ### P3-nb · /industries → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [x] **Live in nb**: /nb/bransjer
 - **English page:** [invoicing software by industry](https://invoicor.com/industries) (live: use it as the source)
 - **Search words:** the Norwegian (Bokmål) term for "invoicing software by industry"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.

@@ -1835,6 +1835,18 @@
     "updated": "2026-11-18",
     "hash": "b9fcaef021b4ef5e"
   },
+  "/nb/bransjer": {
+    "updated": "2026-11-30",
+    "hash": "77eb40a79f5fd34d"
+  },
+  "/nb/bransjer/faktura-app-enkeltpersonforetak": {
+    "updated": "2026-11-30",
+    "hash": "93c08c5ca63b5bee"
+  },
+  "/nb/bransjer/fakturaprogram-handverker": {
+    "updated": "2026-11-30",
+    "hash": "753752ac628af1f7"
+  },
   "/nb/faktura-uten-mva-til-utlandet": {
     "updated": "2026-11-29",
     "hash": "3aa6c654a346d411"
@@ -1912,16 +1924,16 @@
     "hash": "d7795be5bfb45a09"
   },
   "/nb/maler/faktura-elektriker": {
-    "updated": "2026-11-28",
-    "hash": "2bc455953ed3d963"
+    "updated": "2026-11-30",
+    "hash": "4fe026bc1262296e"
   },
   "/nb/maler/faktura-fotograf": {
     "updated": "2026-11-28",
     "hash": "ccca4d9bd52217f4"
   },
   "/nb/maler/faktura-malerfirma": {
-    "updated": "2026-11-28",
-    "hash": "0b359649183ed435"
+    "updated": "2026-11-30",
+    "hash": "81e3b11f91c504fc"
   },
   "/nb/maler/faktura-musikklaerer": {
     "updated": "2026-11-28",
@@ -1936,12 +1948,12 @@
     "hash": "e84fc6fba4e9fa5d"
   },
   "/nb/maler/faktura-rorlegger": {
-    "updated": "2026-11-28",
-    "hash": "df59f21ef4f27541"
+    "updated": "2026-11-30",
+    "hash": "383638560f15d3ff"
   },
   "/nb/maler/faktura-snekker": {
-    "updated": "2026-11-28",
-    "hash": "965ccfbac53e1564"
+    "updated": "2026-11-30",
+    "hash": "fdaff466e83b8b20"
   },
   "/nb/maler/faktura-uten-mva": {
     "updated": "2026-11-28",
