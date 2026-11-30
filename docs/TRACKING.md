@@ -60,6 +60,15 @@ show installs per placement. **This only works once the provider token is set** 
 | `compare-{slug}`, `compare-{slug}-footer` | compare pages |
 | `templates-hub`, `industries-hub`, `compare-hub` | hub pages |
 | `gen_success`, `qr_gen_success`, `gen-locked` | generator: after a download, QR code, locked template |
+| `meta-…` (e.g. `meta-hero`, `meta-template-plumbing`) | the same placement, for a visit that landed with `utm_source=meta` (or facebook, fb, instagram, ig) |
+
+**Installs from ads, without cookies (R96):** when a visit starts from an ad link with
+`utm_source=meta`, every App Store link clicked during that visit gets `meta-` in front of its
+campaign (`lib/ad-campaign.ts`, `components/analytics/AdCampaign.tsx`). This runs for every
+visitor, also without consent: nothing is stored in the browser (the source is kept in memory for
+the visit) and nothing is sent to Meta; only the link to Apple changes. In App Store Connect → App
+Analytics → Acquisition → Campaigns, all `meta-…` rows together are the installs from Meta ads.
+Meta's spend ÷ those installs = cost per install, for all visitors, not only those who accepted.
 
 ## The funnel to watch (PostHog)
 
