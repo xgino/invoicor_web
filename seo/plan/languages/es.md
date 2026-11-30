@@ -20,7 +20,7 @@
 
 ## T1–T20 in Spanish
 
-[ ] Trade templates 1–20 (built) · 8/16 live in es
+[ ] Trade templates 1–20 (built) · 10/14 live in es
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
@@ -40,7 +40,7 @@
 
 ### T3-es · /templates/hvac → Spanish
 
-- [ ] **Live in es**: /es/plantillas/factura-instalador-climatizacion
+- [x] **Live in es**: /es/plantillas/factura-instalador-climatizacion
 - **English page:** [hvac invoice template](https://invoicor.com/templates/hvac) (live: use it as the source)
 - **Search words:** "plantilla factura [hvac, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -91,12 +91,7 @@
 - **Search words:** "plantilla factura [electrician, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### T12-es · /templates/construction → Spanish
-
-- [ ] **Live in es**: /es/plantillas/factura-construccion
-- **English page:** [construction invoice template](https://invoicor.com/templates/construction) (live: use it as the source)
-- **Search words:** "plantilla factura [construction, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T12-es** /templates/construction~~ skipped in es: parked 2026-11-30 (demand gate, es): covered by factura-reformas and factura-subcontratista for small works; larger construction needs certificaciones de obra, which Invoicor doesn't do
 
 - ~~**T13-es** /templates/roofing~~ skipped in es: parked 2026-11-28 (demand gate, es): weak
 
@@ -128,16 +123,11 @@
 - **Search words:** "plantilla factura [tutoring, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### T18-es · /templates/catering → Spanish
-
-- [ ] **Live in es**: /es/plantillas/factura-catering
-- **English page:** [catering invoice template](https://invoicor.com/templates/catering) (live: use it as the source)
-- **Search words:** "plantilla factura [catering, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T18-es** /templates/catering~~ skipped in es: parked 2026-11-30 (demand gate, es): food at 10 % next to drinks and services at 21 % on one order; Invoicor has one rate per invoice (same as I15-es)
 
 ### T19-es · /templates/moving → Spanish
 
-- [ ] **Live in es**: /es/plantillas/factura-mudanza
+- [x] **Live in es**: /es/plantillas/factura-mudanza
 - **English page:** [moving company invoice template](https://invoicor.com/templates/moving) (live: use it as the source)
 - **Search words:** "plantilla factura [moving company, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -146,7 +136,7 @@
 
 ## T21–T35 in Spanish
 
-[ ] Trade templates 21–35 (built) · 1/4 live in es
+[x] Trade templates 21–35 (built) · 4/4 live in es
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
@@ -156,7 +146,7 @@
 
 ### T23-es · /templates/makeup-artist → Spanish
 
-- [ ] **Live in es**: /es/plantillas/factura-maquilladora
+- [x] **Live in es**: /es/plantillas/factura-maquilladora
 - **English page:** [makeup artist invoice template](https://invoicor.com/templates/makeup-artist) (live: use it as the source)
 - **Search words:** "plantilla factura [makeup artist, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -176,7 +166,7 @@
 
 ### T28-es · /templates/masonry → Spanish
 
-- [ ] **Live in es**: /es/plantillas/factura-albanil
+- [x] **Live in es**: /es/plantillas/factura-albanil
 - **English page:** [masonry invoice template](https://invoicor.com/templates/masonry) (live: use it as the source)
 - **Search words:** "plantilla factura [masonry, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -195,20 +185,20 @@
 
 ### T35-es · /templates/locksmith → Spanish
 
-- [ ] **Live in es**: /es/plantillas/factura-cerrajero
+- [x] **Live in es**: /es/plantillas/factura-cerrajero
 - **English page:** [locksmith invoice template](https://invoicor.com/templates/locksmith) (live: use it as the source)
 - **Search words:** "plantilla factura [locksmith, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ## T36–T50 in Spanish
 
-[ ] Trade templates 36–50 (built) · 1/9 live in es
+[ ] Trade templates 36–50 (built) · 4/8 live in es
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
 ### T36-es · /templates/appliance-repair → Spanish
 
-- [ ] **Live in es**: /es/plantillas/factura-reparacion-electrodomesticos
+- [x] **Live in es**: /es/plantillas/factura-reparacion-electrodomesticos
 - **English page:** [appliance repair invoice template](https://invoicor.com/templates/appliance-repair) (live: use it as the source)
 - **Search words:** "plantilla factura [appliance repair, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -219,7 +209,7 @@
 
 ### T39-es · /templates/interior-design → Spanish
 
-- [ ] **Live in es**: /es/plantillas/factura-interiorista
+- [x] **Live in es**: /es/plantillas/factura-interiorista
 - **English page:** [interior design invoice template](https://invoicor.com/templates/interior-design) (live: use it as the source)
 - **Search words:** "plantilla factura [interior design, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -246,7 +236,7 @@
 
 ### T45-es · /templates/massage-therapy → Spanish
 
-- [ ] **Live in es**: /es/plantillas/factura-masajista
+- [x] **Live in es**: /es/plantillas/factura-masajista
 - **English page:** [massage therapy invoice template](https://invoicor.com/templates/massage-therapy) (live: use it as the source)
 - **Search words:** "plantilla factura [massage therapy, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -272,12 +262,7 @@
 - **Search words:** "plantilla factura [social media manager, in Spanish]"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### T49-es · /templates/music-lessons → Spanish
-
-- [ ] **Live in es**: /es/plantillas/factura-clases-de-musica
-- **English page:** [music teacher invoice template](https://invoicor.com/templates/music-lessons) (live: use it as the source)
-- **Search words:** "plantilla factura [music teacher, in Spanish]"
-- **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T49-es** /templates/music-lessons~~ skipped in es: parked 2026-11-30 (demand gate, es): whether music lessons are VAT-exempt as official artistic teaching is unclear (no binding ruling), and lessons are billed monthly; same call as I42-es
 
 - ~~**T50-es** /templates/bookkeeping~~ skipped in es: parked 2026-11-28 (demand gate, es): weak, and the 15 % retention
 
@@ -956,45 +941,21 @@
 
 ## T141–T156 in Spanish
 
-[ ] Trades with demand of their own: auto repair, auto body, architect … · 0/15 live in es
+[ ] Trades with demand of their own: auto repair, auto body, architect … · 1/2 live in es
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
-### T141-es · /templates/auto-repair → Spanish
+- ~~**T141-es** /templates/auto-repair~~ skipped in es: parked 2026-11-30 (demand gate, es): duplicate of the live factura-taller-mecanico template
 
-- [ ] **Live in es**
-- **English page:** [auto repair invoice template](https://invoicor.com/templates/auto-repair) (live: use it as the source)
-- **Search words:** "plantilla factura [auto repair, in Spanish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Shop or mobile mechanic: parts with part numbers (new, used, OEM or aftermarket), labor by book hours vs actual hours, diagnostic fee, shop supplies fee, the vehicle (year, make, model, VIN, odometer in and out), parts and labor warranty, old parts returned; some states require itemized repair invoices (hedge; e.g. California BAR: cite and date). When it goes live, move the mechanic content off /templates/auto-detailing.
-- **Don't:** Detailing (/templates/auto-detailing); body and paint (/templates/auto-body).
+- ~~**T142-es** /templates/auto-body~~ skipped in es: parked 2026-11-30 (demand gate, es): no own demand; absorbed by factura-taller-mecanico
 
-### T142-es · /templates/auto-body → Spanish
+- ~~**T143-es** /templates/dog-grooming~~ skipped in es: parked 2026-11-30 (demand gate, es): no template demand; ticket trade
 
-- [ ] **Live in es**
-- **English page:** [auto body invoice template](https://invoicor.com/templates/auto-body) (live: use it as the source)
-- **Search words:** "plantilla factura [auto body, in Spanish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Collision and paint: the insurance claim number and adjuster, the estimate vs supplements, the deductible the customer pays vs the insurer's share, paint and materials per hour, frame time, sublet work (glass, alignment), refinish hours. Sample: an insured repair with a $500 deductible.
-- **Don't:** Mechanical repair (/templates/auto-repair); detailing (/templates/auto-detailing).
-
-### T143-es · /templates/dog-grooming → Spanish
-
-- [ ] **Live in es**
-- **English page:** [dog grooming invoice template](https://invoicor.com/templates/dog-grooming) (live: use it as the source)
-- **Search words:** "plantilla factura [dog grooming, in Spanish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per dog by size and coat (bath, full groom, hand strip), add-ons (nails, teeth, de-shedding, flea bath), matting and behaviour surcharges, the mobile van fee, no-show policy, a multi-dog discount. Sample: two dogs.
-- **Don't:** Pet sitting and walking (/templates/pet-sitting); training (/templates/dog-training).
-
-### T144-es · /templates/hair-salon → Spanish
-
-- [ ] **Live in es**
-- **English page:** [hair salon invoice template](https://invoicor.com/templates/hair-salon) (live: use it as the source)
-- **Search words:** "plantilla factura [hair salon, in Spanish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): When a salon or stylist invoices instead of ringing up at the till: bridal and event hair on location, B2B work (shoots, theatre), weekly booth or chair rent the owner invoices to renters, product sales taxed apart. Say plainly that everyday salon sales are till receipts. Sample: 4 weeks of booth rent + a wedding party.
-- **Don't:** Makeup (/templates/makeup-artist); barbering (/templates/barber).
+- ~~**T144-es** /templates/hair-salon~~ skipped in es: parked 2026-11-30 (demand gate, es): TPV and ticket trade (factura simplificada)
 
 ### T145-es · /templates/architect → Spanish
 
-- [ ] **Live in es**
+- [ ] **Live in es**: /es/plantillas/factura-arquitecto
 - **English page:** [architect invoice template](https://invoicor.com/templates/architect) (live: use it as the source)
 - **Search words:** "plantilla factura [architect, in Spanish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Fees by phase (schematic design, design development, construction documents, bidding, construction administration) as a % of a fixed fee or of construction cost, or hourly; reimbursables at cost or with a multiplier; additional services by agreement. Sample: phase 2 at 40% of a $30,000 fee. Fee rules vary by country (Germany's HOAI: the local version; hedge).
@@ -1002,83 +963,29 @@
 
 ### T146-es · /templates/real-estate → Spanish
 
-- [ ] **Live in es**
+- [x] **Live in es**: /es/plantillas/factura-inmobiliaria
 - **English page:** [real estate invoice template](https://invoicor.com/templates/real-estate) (live: use it as the source)
 - **Search words:** "plantilla factura [real estate, in Spanish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Agents and brokers invoicing a brokerage, a seller or a developer: the property, sale price, commission rate and split (agent and brokerage, co-op), referral fees, closing date; or flat-fee services. Who pays and how much is negotiated and varies by state and country (US: buyer-agent pay since the 2024 NAR settlement: cite and date). Sample: a 2.5% side on a $400,000 sale, a 70/30 split.
 - **Don't:** Property management (/templates/property-management); rent (/templates/rent); the math (the commission calculator).
 
-### T147-es · /templates/equipment-rental → Spanish
+- ~~**T147-es** /templates/equipment-rental~~ skipped in es: parked 2026-11-30 (demand gate, es): no dedicated results; B2B with albaranes
 
-- [ ] **Live in es**
-- **English page:** [equipment rental invoice template](https://invoicor.com/templates/equipment-rental) (live: use it as the source)
-- **Search words:** "plantilla factura [equipment rental, in Spanish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Construction and tool rental: day, week and 4-week rates (and when the cheaper rate applies), delivery and pickup, fuel and cleaning charges, damage waiver, hour meter in and out, the deposit, late returns. Sample: a mini excavator for 9 days (a week + 2 days).
-- **Don't:** Party and event rentals (/templates/party-rentals); photo booths (/templates/photo-booth-rental).
+- ~~**T148-es** /templates/private-investigator~~ skipped in es: parked 2026-11-30 (demand gate, es): no demand; regulated (Ley 5/2014) and B2B
 
-### T148-es · /templates/private-investigator → Spanish
+- ~~**T149-es** /templates/phone-repair~~ skipped in es: parked 2026-11-30 (demand gate, es): no dedicated results; ticket trade
 
-- [ ] **Live in es**
-- **English page:** [private investigator invoice template](https://invoicor.com/templates/private-investigator) (live: use it as the source)
-- **Search words:** "plantilla factura [private investigator, in Spanish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A retainer, then hourly: surveillance hours, report writing, mileage, database search fees, court time; the licence number many US states require on documents (hedge per state); describe the work without exposing the subject. Sample: 12 h surveillance, 2 h report, 140 miles, database fees.
-- **Don't:** Security guards (/templates/security-guard).
+- ~~**T151-es** /templates/upholstery~~ skipped in es: parked 2026-11-30 (demand gate, es): no demand
 
-### T149-es · /templates/phone-repair → Spanish
+- ~~**T152-es** /templates/life-coaching~~ skipped in es: parked 2026-11-30 (demand gate, es): weak native demand, and coaches billing companies need the IRPF line
 
-- [ ] **Live in es**
-- **English page:** [phone repair invoice template](https://invoicor.com/templates/phone-repair) (live: use it as the source)
-- **Search words:** "plantilla factura [phone repair, in Spanish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per repair: the device (model, IMEI or serial), the fault, parts (OEM or aftermarket screen, battery), labor or a flat price, a diagnostic fee if not repaired, the part's warranty, data-loss and water-damage disclaimers. Sample: a screen + battery.
-- **Don't:** IT support for businesses (/templates/it-services); appliance repair (/templates/appliance-repair).
+- ~~**T153-es** /templates/bartending~~ skipped in es: parked 2026-11-30 (demand gate, es): no demand
 
-### T151-es · /templates/upholstery → Spanish
+- ~~**T154-es** /templates/plastering~~ skipped in es: parked 2026-11-30 (demand gate, es): no demand; covered by reformas, albañil and subcontratista
 
-- [ ] **Live in es**
-- **English page:** [upholstery invoice template](https://invoicor.com/templates/upholstery) (live: use it as the source)
-- **Search words:** "plantilla factura [upholstery, in Spanish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Labor per piece by type (dining seat, armchair, sofa), fabric by the yard or metre (supplied, or the customer's own with a COM fee), foam and webbing, pickup and delivery, a deposit for the fabric. Sample: a sofa + 6 dining seats.
-- **Don't:** Furniture making (/templates/custom-furniture).
+- ~~**T155-es** /templates/concrete~~ skipped in es: parked 2026-11-30 (demand gate, es): no demand; B2B subcontracting covered by subcontratista
 
-### T152-es · /templates/life-coaching → Spanish
-
-- [ ] **Live in es**
-- **English page:** [life coach invoice template](https://invoicor.com/templates/life-coaching) (live: use it as the source)
-- **Search words:** "plantilla factura [life coach, in Spanish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Packages (6 or 12 sessions), single sessions, programmes paid in instalments, cancellation and no-show rules, VAT on coaching (hedge). Not therapy: no health claims. Sample: a 6-session package in 2 instalments.
-- **Don't:** Business consulting (/templates/consulting); therapy (/templates/therapy); sports coaching (/templates/sports-coaching).
-
-### T153-es · /templates/bartending → Spanish
-
-- [ ] **Live in es**
-- **English page:** [bartending invoice template](https://invoicor.com/templates/bartending) (live: use it as the source)
-- **Search words:** "plantilla factura [bartending, in Spanish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Event bartending: hours × bartenders with a minimum, setup and breakdown, a bar package per guest when the bartender supplies the drinks (licensing rules vary: hedge), mixers and ice, glassware rental, travel, a gratuity line. Sample: a 120-guest wedding, 2 bartenders, 5 hours.
-- **Don't:** Catering food service (/templates/catering).
-
-### T154-es · /templates/plastering → Spanish
-
-- [ ] **Live in es**
-- **English page:** [plastering invoice template](https://invoicor.com/templates/plastering) (live: use it as the source)
-- **Search words:** "plantilla factura [plastering, in Spanish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Skim coat vs full replaster by area, patching per item, ceilings and coving, drying time between coats, materials (bags, beads), access and scaffolding; UK and EU plastering, US stucco and veneer plaster. Sample: replaster a room and skim the ceiling.
-- **Don't:** Drywall hanging and taping (/templates/drywall).
-
-### T155-es · /templates/concrete → Spanish
-
-- [ ] **Live in es**
-- **English page:** [concrete invoice template](https://invoicor.com/templates/concrete) (live: use it as the source)
-- **Search words:** "plantilla factura [concrete, in Spanish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Flatwork: slab or driveway by square foot and thickness, cubic yards poured, rebar or mesh, forms, finish (broom, stamped, exposed aggregate), removing the old slab, pump-truck and short-load fees, curing time. Sample: a 600 sq ft driveway.
-- **Don't:** Brick, block and stone (/templates/masonry); the volume math (/tools/concrete-cost-calculator).
-
-### T156-es · /templates/event-venue → Spanish
-
-- [ ] **Live in es**
-- **English page:** [event venue invoice template](https://invoicor.com/templates/event-venue) (live: use it as the source)
-- **Search words:** "plantilla factura [event venue, in Spanish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Venue hire: date and hours (setup and breakdown time), the fee by day or hour, a food and beverage minimum, service charge vs gratuity, security and cleaning fees, the damage deposit, the payment schedule (deposit at booking, balance before the event). Sample: a Saturday wedding.
-- **Don't:** Event planning (/templates/event-planning); party rentals (/templates/party-rentals).
+- ~~**T156-es** /templates/event-venue~~ skipped in es: parked 2026-11-30 (demand gate, es): no demand; rental vs hospitality ambiguity and the 19 % rental retention for business tenants
 
 ## T157–T174 in Spanish
 

@@ -646,6 +646,15 @@
 /es/plantillas/factura-taller-mecanico
 /es/plantillas/factura-fotografo
 /es/plantillas/factura-clases-particulares
+/es/plantillas/factura-instalador-climatizacion
+/es/plantillas/factura-mudanza
+/es/plantillas/factura-maquilladora
+/es/plantillas/factura-albanil
+/es/plantillas/factura-cerrajero
+/es/plantillas/factura-reparacion-electrodomesticos
+/es/plantillas/factura-interiorista
+/es/plantillas/factura-masajista
+/es/plantillas/factura-inmobiliaria
 /it/aiuto
 /pt/ajuda
 /pl/pomoc

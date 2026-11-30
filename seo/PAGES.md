@@ -7,7 +7,7 @@
 > Is a key taken? `npm run pages -- --check "plumbing deposit invoice"` (`--lang de` for German).
 > The site test fails when this file or the CSV is behind the site.
 
-**788 live pages** · last change 2026-11-30 · 694 more planned in [PLAN.md](PLAN.md)
+**797 live pages** · last change 2026-11-30 · 684 more planned in [PLAN.md](PLAN.md)
 
 ## Counts
 
@@ -21,7 +21,7 @@
 | /tools | 17 | tool 17 |
 | /da | 72 | tool 14, industry 12, template (invoice type) 11, template (trade) 10, guide 9, generator 5, hub 3, country 2, trust 2, local topic 1, home 1, support 1, android 1 |
 | /de | 89 | industry 19, template 16, tool 14, template (invoice type) 12, guide 9, generator 7, hub 3, country 2, local topic 2, trust 2, home 1, support 1, android 1 |
-| /es | 68 | tool 15, industry 11, template (trade) 10, template (invoice type) 8, guide 8, generator 5, hub 3, country 2, trust 2, local topic 1, home 1, support 1, android 1 |
+| /es | 77 | tool 15, industry 11, template (trade) 10, template 9, template (invoice type) 8, guide 8, generator 5, hub 3, country 2, trust 2, local topic 1, home 1, support 1, android 1 |
 | /fr | 89 | tool 15, template 13, template (invoice type) 12, industry 12, template (trade) 10, guide 9, generator 8, hub 3, country 2, trust 2, home 1, support 1, android 1 |
 | /it | 24 | tool 14, generator 5, trust 2, home 1, support 1, android 1 |
 | /nb | 51 | tool 14, template (trade) 10, guide 8, generator 4, template (invoice type) 3, hub 3, industry 2, country 2, trust 2, home 1, support 1, android 1 |
@@ -39,7 +39,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 
 | Page type | Decision | English | Per other language | Still to write |
 |---|---|---|---|---|
-| template | yes | 65 | 0–16 | 621 |
+| template | yes | 65 | 0–16 | 612 |
 | template (invoice type) | yes, en-only | 16 | 0–12 | 73 |
 | industry | yes, en-only | 47 | 0–19 | 397 |
 | compare | en-only | 36 | 0 |  |
@@ -55,13 +55,13 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | android | yes | 1 | 1 |  |
 | trust | yes | 2 | 2 |  |
 
-**1209 language versions still to write** for live pages.
+**1200 language versions still to write** for live pages.
 
 ### invoicor.com: page type × language
 
 | Type | en | nl | de | fr | es | it | pt | pl | sv | da | nb |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| template | 65 | · | 16 | 13 | · | · | · | · | · | · | · |
+| template | 65 | · | 16 | 13 | 9 | · | · | · | · | · | · |
 | template (trade) | · | 10 | · | 10 | 10 | · | · | · | · | 10 | 10 |
 | template (invoice type) | 16 | 10 | 12 | 12 | 8 | · | · | · | 11 | 11 | 3 |
 | industry | 47 | 4 | 19 | 12 | 11 | · | · | · | 3 | 12 | 2 |
@@ -83,7 +83,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 
 | Date | Pages | What |
 |---|---|---|
-| 2026-11-30 | 21 | translations 21 (3 languages: template 19, industry 2) |
+| 2026-11-30 | 30 | translations 30 (4 languages: template 28, industry 2) |
 | 2026-11-29 | 311 | country 16, tool 13, translations 282 (10 languages: tool 101, guide 61, industry 51, generator 42, country 14, hub 7, local topic 4, template (invoice type) 2) |
 | 2026-11-28 | 195 | compare 16, template 15, guide 10, generator 8, country 7, industry 4, hub 2, translations 133 (10 languages: template (invoice type) 53, template (trade) 50, trust 20, industry 10) |
 | 2026-11-27 | 54 | template (invoice type) 16, trust 2, translations 36 (7 languages: hub 14, template (invoice type) 12, template 10) |
@@ -546,7 +546,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /de/vorlagen/subunternehmer-rechnung | subunternehmer rechnung | template (invoice type) | yes | 2026-11-27 |
 | /de/vorlagen/teilrechnung | teilrechnung | template (invoice type) | yes | 2026-11-27 |
 
-### /es (68)
+### /es (77)
 
 | URL | Key | Type | Languages | Made |
 |---|---|---|---|---|
@@ -586,7 +586,9 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /es/herramientas/descuento-pronto-pago | descuento pronto pago | tool | yes | 2026-11-29 |
 | /es/herramientas/generador-numero-factura | numeración facturas | tool | yes | 2026-11-29 |
 | /es/plantillas | plantillas de factura | hub | yes | 2026-11-27 |
+| /es/plantillas/factura-albanil | factura albañil | template | yes | 2026-11-30 |
 | /es/plantillas/factura-carpintero | factura carpintero | template (trade) | yes | 2026-11-28 |
+| /es/plantillas/factura-cerrajero | factura cerrajero | template | yes | 2026-11-30 |
 | /es/plantillas/factura-clases-particulares | factura clases particulares | template (trade) | yes | 2026-11-28 |
 | /es/plantillas/factura-comercial-exportacion | factura comercial exportación | template (invoice type) | yes | 2026-11-28 |
 | /es/plantillas/factura-con-suplidos | suplidos en factura | template (invoice type) | yes | 2026-11-28 |
@@ -595,12 +597,19 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /es/plantillas/factura-electricista | factura electricista | template (trade) | yes | 2026-11-28 |
 | /es/plantillas/factura-fontanero | factura fontanero | template (trade) | yes | 2026-11-28 |
 | /es/plantillas/factura-fotografo | factura fotógrafo | template (trade) | yes | 2026-11-28 |
+| /es/plantillas/factura-inmobiliaria | factura inmobiliaria honorarios | template | yes | 2026-11-30 |
+| /es/plantillas/factura-instalador-climatizacion | factura instalador aire acondicionado | template | yes | 2026-11-30 |
+| /es/plantillas/factura-interiorista | factura interiorista | template | yes | 2026-11-30 |
 | /es/plantillas/factura-jardinero | factura jardinero | template (trade) | yes | 2026-11-28 |
 | /es/plantillas/factura-limpieza | factura limpieza | template (trade) | yes | 2026-11-28 |
 | /es/plantillas/factura-mano-de-obra-y-materiales | factura mano de obra y materiales | template (invoice type) | yes | 2026-11-28 |
+| /es/plantillas/factura-maquilladora | factura maquilladora | template | yes | 2026-11-30 |
+| /es/plantillas/factura-masajista | factura masajista | template | yes | 2026-11-30 |
+| /es/plantillas/factura-mudanza | factura mudanza | template | yes | 2026-11-30 |
 | /es/plantillas/factura-pintor | factura pintor | template (trade) | yes | 2026-11-28 |
 | /es/plantillas/factura-recurrente | factura recurrente | template (invoice type) | yes | 2026-11-28 |
 | /es/plantillas/factura-reformas | factura reformas | template (trade) | yes | 2026-11-28 |
+| /es/plantillas/factura-reparacion-electrodomesticos | factura reparación electrodomésticos | template | yes | 2026-11-30 |
 | /es/plantillas/factura-sin-iva | factura sin iva | template (invoice type) | yes | 2026-11-28 |
 | /es/plantillas/factura-subcontratista | factura inversión del sujeto pasivo | template (invoice type) | yes | 2026-11-28 |
 | /es/plantillas/factura-taller-mecanico | factura taller mecánico | template (trade) | yes | 2026-11-28 |
