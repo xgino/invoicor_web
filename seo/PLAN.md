@@ -44,7 +44,7 @@ Say which: "do D4" (one page and its language versions), "do D4-de" (one languag
 | [Local pages (in the country's own language)](#local-pages-in-the-countrys-own-language-lo) | LO1–LO74 | 8 | 4 | 60 | none |
 | [Generators](#generators-g) | G1–G10 | 3 | 9 | 0 | 52/52 |
 | [Guides](#guides-gu) | GU1–GU10 | 1 | 10 | 0 | 61/63 |
-| [Core pages, hubs, trust and legal](#core-pages-hubs-trust-and-legal-p) | P1–P20 | 5 | 13 | 7 | 79/99 |
+| [Core pages, hubs, trust and legal](#core-pages-hubs-trust-and-legal-p) | P1–P21 | 5 | 13 | 7 | 79/99 |
 
 ## Best next (by score)
 
@@ -2590,3 +2590,4 @@ The guides hub · 1 pages
 Pages that need a decision or code first, and pages on hold, with the reason in their brief.
 
 - **on hold: e-invoicing** (3): [LO72 /it/fattura-elementi-obbligatori](plan/local.md#lo72--itfattura-elementi-obbligatori) · [LO73 /pt/requisitos-fatura](plan/local.md#lo73--ptrequisitos-fatura) · [LO74 /pl/elementy-faktury](plan/local.md#lo74--plelementy-faktury)
+- **unsorted** (1): [P21 /de/impressum](plan/core.md#p21--deimpressum)

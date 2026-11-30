@@ -14,6 +14,7 @@ import { guideHubPath } from "@/lib/content-guides";
 import { CHROME } from "@/lib/i18n/chrome";
 import { GUIDE_TEXT } from "@/lib/i18n/pages/content/guides";
 import { DEFAULT_LOCALE, type Locale } from "@/lib/i18n/config";
+import { IMPRESSUM } from "@/lib/i18n/pages/impressum";
 import { TRUST } from "@/lib/i18n/pages/trust";
 import { AFFILIATE_TEXT } from "@/lib/i18n/pages/affiliate";
 import { ROUTES } from "@/lib/i18n/routes";
@@ -195,6 +196,7 @@ export function Footer({ locale = DEFAULT_LOCALE }: { locale?: Locale }) {
             <Item href="/terms" track="terms">
               Terms
             </Item>
+            <ImpressumItem />
             <li>
               <CookieSettingsButton className={LINK} />
             </li>
@@ -332,6 +334,7 @@ function LocalizedFooter({ locale }: { locale: Exclude<Locale, "en"> }) {
           <ul className="flex flex-wrap gap-x-6 gap-y-2">
             <EnglishItem href="/privacy">{t.privacy}</EnglishItem>
             <EnglishItem href="/terms">{t.terms}</EnglishItem>
+            <ImpressumItem />
             <li>
               <CookieSettingsButton className={LINK} label={t.cookies} />
             </li>
@@ -339,6 +342,28 @@ function LocalizedFooter({ locale }: { locale: Exclude<Locale, "en"> }) {
         </div>
       </div>
     </footer>
+  );
+}
+
+/**
+ * The German Impressum (ROADMAP H7), in every footer: it covers the whole site, and German law
+ * wants it reachable from every page. Only once the page exists (the company details are filled).
+ */
+function ImpressumItem() {
+  const href = ROUTES.impressum.de;
+  if (!href) return null;
+  return (
+    <li>
+      <Link
+        href={href}
+        hrefLang="de"
+        className={LINK}
+        data-track="footer_click"
+        data-track-link="impressum"
+      >
+        {IMPRESSUM.footer}
+      </Link>
+    </li>
   );
 }
 

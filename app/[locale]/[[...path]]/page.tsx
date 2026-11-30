@@ -6,6 +6,7 @@ import { GeneratorPage } from "@/components/sections/generator/GeneratorPage";
 import { HelpPage } from "@/components/sections/help/HelpPage";
 import { AboutPage } from "@/components/sections/trust/AboutPage";
 import { ContactPage } from "@/components/sections/trust/ContactPage";
+import { ImpressumPage } from "@/components/sections/trust/ImpressumPage";
 import {
   type ContentRoute,
   ContentRoutePage,
@@ -21,6 +22,7 @@ import { GENERATOR } from "@/lib/i18n/pages/generator";
 import { DOC_KEYS, docText } from "@/lib/i18n/pages/generator/documents";
 import type { DocPageKey } from "@/lib/i18n/pages/generator/documents-en";
 import { HELP } from "@/lib/i18n/pages/help";
+import { IMPRESSUM } from "@/lib/i18n/pages/impressum";
 import { TOOLS_TEXT } from "@/lib/i18n/pages/tools";
 import { TRUST } from "@/lib/i18n/pages/trust";
 import { type PageKey, alternatesFor, localizedPaths } from "@/lib/i18n/routes";
@@ -104,6 +106,11 @@ const PAGES: Record<
   affiliate: {
     render: (l) => <AffiliatePage locale={l} />,
     meta: (l) => affiliateMeta(l),
+  },
+  // German only (ROADMAP H7); the route exists only once the company details are filled.
+  impressum: {
+    render: () => <ImpressumPage />,
+    meta: () => IMPRESSUM.meta,
   },
   android: {
     render: (l) => <AndroidPage locale={l} />,

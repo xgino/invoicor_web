@@ -3,7 +3,7 @@
 > **Generated, don't edit by hand.** Rules: [RULES.md](../RULES.md); pages and briefs:
 > `seo/pages/`; then `npm run pages`. Back to the [plan](../PLAN.md).
 
-**13 done · 7 planned**
+**13 done · 8 planned**
 
 ## Direction
 
@@ -13,7 +13,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 
 **P1** `/` invoice app iphone · **P2** `/templates` invoice templates · **P3** `/industries` invoicing software by industry · **P4** `/compare` invoice app alternatives · **P5** `/help` invoicor help · **P6** `/affiliate` invoicor affiliate program · **P7** `/terms` invoicor terms of service · **P8** `/privacy` invoicor privacy policy · **P9** `/android` invoicor for android: coming soon · **P10** `/about` about invoicor · **P11** `/contact` contact invoicor · **P14** `/countries` invoice requirements by country · **P20** `/guides` invoicing guides
 
-## Planned (7)
+## Planned (8)
 
 ### P12–P15: Features, security, the countries hub and the German Impressum (3)
 
@@ -67,3 +67,12 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Write about:** On hold: the generator already makes PDFs; check for overlap before building (chunk 53).
 - **Don't write about:** The free generator (/free-invoice-generator).
 - **Notes:** Big-volume quick wins
+
+### Not in a group yet: unsorted (1)
+
+#### P21 · /de/impressum
+
+- **Key:** invoicor impressum
+- **Group:** none yet · **Score:** not scored · **Intent:** legal · **Languages:** local (written in de)
+- **Write about:** Already built (components/sections/trust/ImpressumPage.tsx); nothing to write. To go live: fill COMPANY in lib/config.ts (legal name, legal form, person, street, postcode, city, KvK; VAT ID and phone optional), add /de/impressum to tests/urls.txt, run npm run dates and npm run pages
+- **Notes:** Built 2026-11-30 (R102): German only (§ 5 DDG, § 18 Abs. 2 MStV), not targeted. Goes live by itself once COMPANY in lib/config.ts has legal name, legal form, person, street, postcode, city and KvK (VAT ID and phone optional); then add it to tests/urls.txt and run npm run dates. Linked from every footer once live

@@ -25,6 +25,8 @@ import type { DocPageKey } from "@/lib/i18n/pages/generator/documents-en";
 import { getExtraTools, getLocalTools, toolPath } from "@/lib/tools/extra";
 import { AFFILIATE_TEXT } from "@/lib/i18n/pages/affiliate";
 import { TRUST } from "@/lib/i18n/pages/trust";
+import { COMPANY } from "@/lib/config";
+import { IMPRESSUM } from "@/lib/i18n/pages/impressum";
 import { type PageKey, pageForPath } from "@/lib/i18n/routes";
 import type { PageDates } from "@/lib/page-dates";
 import { sitemapEntries, SITEMAP_TYPES } from "@/lib/sitemap";
@@ -66,6 +68,9 @@ function fromRoute(key: PageKey, l: Locale): unknown {
       return [TRUST[l].contact, TRUST[l].company];
     case "affiliate":
       return AFFILIATE_TEXT[l];
+    case "impressum":
+      // The details are the page: a new address or KvK number moves its date too.
+      return [IMPRESSUM, COMPANY];
   }
 }
 

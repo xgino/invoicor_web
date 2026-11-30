@@ -1,3 +1,4 @@
+import { impressumReady } from "@/lib/config";
 import { DEFAULT_LOCALE, LOCALES, type Locale } from "./config";
 
 /**
@@ -20,6 +21,8 @@ export type PageKey =
   | "about"
   | "contact"
   | "affiliate"
+  // The German Impressum (H7): German only, and only once the company details are filled.
+  | "impressum"
   // The document generator pages (G2–G10), English at /free-…-generator, local where written.
   | "receipt"
   | "estimate"
@@ -225,6 +228,9 @@ export const ROUTES: Record<PageKey, Partial<Record<Locale, string>>> = {
     sv: "/sv/affiliateprogram",
     da: "/da/affiliateprogram",
   },
+  // German only: an Impressum is a German legal requirement. Not built until lib/config.ts COMPANY
+  // has every detail it needs (impressumReady), so no empty Impressum ever goes online.
+  impressum: impressumReady() ? { de: "/de/impressum" } : {},
   contact: {
     en: "/contact",
     nl: "/nl/contact",

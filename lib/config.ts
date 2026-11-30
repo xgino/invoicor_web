@@ -27,13 +27,38 @@ export const CONTACT_EMAIL = "info@invoicor.com";
 export const COMPANY = {
   /** Where the business is run from, as the terms and privacy policy say. */
   country: "the Netherlands",
+  /** The name in the KvK register: the trade name of an eenmanszaak ("Invoicor"), or "Invoicor B.V.". */
   legalName: "",
-  kvk: "",
-  vat: "",
+  /** The legal form, which decides how the Impressum names the person: "Inhaber" or "Vertretungsberechtigt". */
+  legalForm: "" as "" | "eenmanszaak" | "bv",
+  /** Full first and last name of the owner (eenmanszaak) or of the director who represents the B.V. */
+  person: "",
+  /**
+   * Street and number, and postcode, as in the KvK register: an address where letters and legal
+   * mail reach you (no PO box). Shown only on the German Impressum (/de/impressum).
+   */
+  street: "",
+  postcode: "",
   city: "",
+  kvk: "",
+  /** The btw-id (NL…B01), not the omzetbelastingnummer. */
+  vat: "",
+  /** Optional: a phone number, a second quick way to reach you next to email (Impressum). */
+  phone: "",
   /** 3–5 sentences by the owner: who makes Invoicor and why. Shown on /about when filled. */
   story: "",
 };
+
+/**
+ * The German Impressum (/de/impressum, ROADMAP H7) is only built once every detail § 5 DDG asks
+ * for is filled: a half-empty Impressum would be worse than none. VAT ID and phone are optional.
+ * When it goes live, add /de/impressum to tests/urls.txt and run `npm run dates`.
+ */
+export function impressumReady(c: typeof COMPANY = COMPANY): boolean {
+  return [c.legalName, c.legalForm, c.person, c.street, c.postcode, c.city, c.kvk].every(
+    (v) => v.trim() !== "",
+  );
+}
 
 export const APP_STORE_ID = "6761840276";
 export const APP_STORE_APP_NAME = "Invoicor: Invoice Generator";
