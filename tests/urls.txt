@@ -513,6 +513,12 @@
 /de/vorlagen/rechnung-unternehmensberatung
 /de/vorlagen/rechnung-uebersetzer
 /de/vorlagen/rechnung-musikunterricht
+/de/vorlagen/rechnung-hausmeisterservice
+/de/vorlagen/rechnung-trockenbau
+/de/vorlagen/rechnung-maurer
+/de/vorlagen/rechnung-dj
+/de/vorlagen/rechnung-kfz-werkstatt
+/de/vorlagen/rechnung-coaching
 /de/branchen
 /de/branchen/rechnungsprogramm-maler
 /de/branchen/rechnungsprogramm-reinigungsfirma

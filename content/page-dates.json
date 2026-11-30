@@ -700,8 +700,8 @@
     "hash": "ab3155b5dc4abae0"
   },
   "/de/vorlagen": {
-    "updated": "2026-11-28",
-    "hash": "d655eb9750eac712"
+    "updated": "2026-11-30",
+    "hash": "0ac2e2faf5a2d95b"
   },
   "/de/vorlagen/anzahlungsrechnung": {
     "updated": "2026-11-28",
@@ -723,9 +723,17 @@
     "updated": "2026-11-28",
     "hash": "3a128e140997fef5"
   },
+  "/de/vorlagen/rechnung-coaching": {
+    "updated": "2026-11-30",
+    "hash": "0faf68b34e5bf6b7"
+  },
   "/de/vorlagen/rechnung-dienstleistung": {
     "updated": "2026-11-28",
     "hash": "a15a8b2508bfa37b"
+  },
+  "/de/vorlagen/rechnung-dj": {
+    "updated": "2026-11-30",
+    "hash": "2a4d664ad63a94b0"
   },
   "/de/vorlagen/rechnung-fliesenleger": {
     "updated": "2026-11-28",
@@ -747,9 +755,17 @@
     "updated": "2026-11-29",
     "hash": "dd36f079739f025c"
   },
+  "/de/vorlagen/rechnung-hausmeisterservice": {
+    "updated": "2026-11-30",
+    "hash": "4b81550b5d4d31b7"
+  },
   "/de/vorlagen/rechnung-heizung-sanitaer": {
     "updated": "2026-11-28",
     "hash": "6eda0a3084a98ee8"
+  },
+  "/de/vorlagen/rechnung-kfz-werkstatt": {
+    "updated": "2026-11-30",
+    "hash": "425fa86165a2a9bc"
   },
   "/de/vorlagen/rechnung-lohn-und-material": {
     "updated": "2026-11-28",
@@ -759,9 +775,17 @@
     "updated": "2026-11-28",
     "hash": "3f840185aa2dd3f5"
   },
+  "/de/vorlagen/rechnung-maurer": {
+    "updated": "2026-11-30",
+    "hash": "485375d440ce3a09"
+  },
   "/de/vorlagen/rechnung-musikunterricht": {
     "updated": "2026-11-28",
     "hash": "7554a377840b075a"
+  },
+  "/de/vorlagen/rechnung-trockenbau": {
+    "updated": "2026-11-30",
+    "hash": "98405aa59a27f0fc"
   },
   "/de/vorlagen/rechnung-uebersetzer": {
     "updated": "2026-11-29",

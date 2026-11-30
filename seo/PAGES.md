@@ -7,7 +7,7 @@
 > Is a key taken? `npm run pages -- --check "plumbing deposit invoice"` (`--lang de` for German).
 > The site test fails when this file or the CSV is behind the site.
 
-**769 live pages** · last change 2026-11-30 · 716 more planned in [PLAN.md](PLAN.md)
+**775 live pages** · last change 2026-11-30 · 711 more planned in [PLAN.md](PLAN.md)
 
 ## Counts
 
@@ -20,7 +20,7 @@
 | /templates | 82 | template 65, template (invoice type) 16, hub 1 |
 | /tools | 17 | tool 17 |
 | /da | 72 | tool 14, industry 12, template (invoice type) 11, template (trade) 10, guide 9, generator 5, hub 3, country 2, trust 2, local topic 1, home 1, support 1, android 1 |
-| /de | 83 | industry 19, tool 14, template (invoice type) 12, template 10, guide 9, generator 7, hub 3, country 2, local topic 2, trust 2, home 1, support 1, android 1 |
+| /de | 89 | industry 19, template 16, tool 14, template (invoice type) 12, guide 9, generator 7, hub 3, country 2, local topic 2, trust 2, home 1, support 1, android 1 |
 | /es | 68 | tool 15, industry 11, template (trade) 10, template (invoice type) 8, guide 8, generator 5, hub 3, country 2, trust 2, local topic 1, home 1, support 1, android 1 |
 | /fr | 76 | tool 15, template (invoice type) 12, industry 12, template (trade) 10, guide 9, generator 8, hub 3, country 2, trust 2, home 1, support 1, android 1 |
 | /it | 24 | tool 14, generator 5, trust 2, home 1, support 1, android 1 |
@@ -39,7 +39,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 
 | Page type | Decision | English | Per other language | Still to write |
 |---|---|---|---|---|
-| template | yes | 65 | 0–10 | 640 |
+| template | yes | 65 | 0–16 | 634 |
 | template (invoice type) | yes, en-only | 16 | 0–12 | 73 |
 | industry | yes, en-only | 47 | 0–19 | 397 |
 | compare | en-only | 36 | 0 |  |
@@ -55,13 +55,13 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | android | yes | 1 | 1 |  |
 | trust | yes | 2 | 2 |  |
 
-**1228 language versions still to write** for live pages.
+**1222 language versions still to write** for live pages.
 
 ### invoicor.com: page type × language
 
 | Type | en | nl | de | fr | es | it | pt | pl | sv | da | nb |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| template | 65 | · | 10 | · | · | · | · | · | · | · | · |
+| template | 65 | · | 16 | · | · | · | · | · | · | · | · |
 | template (trade) | · | 10 | · | 10 | 10 | · | · | · | · | 10 | 10 |
 | template (invoice type) | 16 | 10 | 12 | 12 | 8 | · | · | · | 11 | 11 | 3 |
 | industry | 47 | 4 | 19 | 12 | 11 | · | · | · | 3 | 12 | 2 |
@@ -83,7 +83,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 
 | Date | Pages | What |
 |---|---|---|
-| 2026-11-30 | 2 | translations 2 (1 languages: industry 2) |
+| 2026-11-30 | 8 | translations 8 (2 languages: template 6, industry 2) |
 | 2026-11-29 | 311 | country 16, tool 13, translations 282 (10 languages: tool 101, guide 61, industry 51, generator 42, country 14, hub 7, local topic 4, template (invoice type) 2) |
 | 2026-11-28 | 195 | compare 16, template 15, guide 10, generator 8, country 7, industry 4, hub 2, translations 133 (10 languages: template (invoice type) 53, template (trade) 50, trust 20, industry 10) |
 | 2026-11-27 | 54 | template (invoice type) 16, trust 2, translations 36 (7 languages: hub 14, template (invoice type) 12, template 10) |
@@ -452,7 +452,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /da/vaerktoejer/stripe-gebyrer | stripe gebyrer | tool | yes | 2026-11-29 |
 | /da/vaerktoejer/timeberegner | timeberegner: beregn timer til fakturaen | tool | yes | 2026-11-18 |
 
-### /de (83)
+### /de (89)
 
 | URL | Key | Type | Languages | Made |
 |---|---|---|---|---|
@@ -522,16 +522,22 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /de/vorlagen/dauerrechnung | dauerrechnung | template (invoice type) | yes | 2026-11-27 |
 | /de/vorlagen/handelsrechnung | handelsrechnung | template (invoice type) | yes | 2026-11-27 |
 | /de/vorlagen/kleinunternehmer-rechnung | kleinunternehmer rechnung | template (invoice type) | yes | 2026-11-27 |
+| /de/vorlagen/rechnung-coaching | rechnung coaching | template | yes | 2026-11-30 |
 | /de/vorlagen/rechnung-dienstleistung | rechnung dienstleistung | template (invoice type) | yes | 2026-11-27 |
+| /de/vorlagen/rechnung-dj | rechnung dj | template | yes | 2026-11-30 |
 | /de/vorlagen/rechnung-fliesenleger | rechnung fliesenleger | template | yes | 2026-11-27 |
 | /de/vorlagen/rechnung-fotograf | rechnung fotograf | template | yes | 2026-11-27 |
 | /de/vorlagen/rechnung-freiberufler | rechnung freiberufler | template (invoice type) | yes | 2026-11-27 |
 | /de/vorlagen/rechnung-gebaeudereinigung | rechnung gebäudereinigung | template | yes | 2026-11-27 |
 | /de/vorlagen/rechnung-grafikdesigner | rechnung grafikdesigner | template | yes | 2026-11-27 |
+| /de/vorlagen/rechnung-hausmeisterservice | rechnung hausmeisterservice | template | yes | 2026-11-30 |
 | /de/vorlagen/rechnung-heizung-sanitaer | rechnung heizung sanitär | template | yes | 2026-11-27 |
+| /de/vorlagen/rechnung-kfz-werkstatt | rechnung kfz werkstatt | template | yes | 2026-11-30 |
 | /de/vorlagen/rechnung-lohn-und-material | rechnung lohn und material | template (invoice type) | yes | 2026-11-27 |
 | /de/vorlagen/rechnung-maler | rechnung maler | template | yes | 2026-11-27 |
+| /de/vorlagen/rechnung-maurer | rechnung maurer | template | yes | 2026-11-30 |
 | /de/vorlagen/rechnung-musikunterricht | rechnung musikunterricht | template | yes | 2026-11-27 |
+| /de/vorlagen/rechnung-trockenbau | rechnung trockenbau | template | yes | 2026-11-30 |
 | /de/vorlagen/rechnung-uebersetzer | rechnung übersetzer | template | yes | 2026-11-27 |
 | /de/vorlagen/rechnung-unternehmensberatung | rechnung unternehmensberatung | template | yes | 2026-11-27 |
 | /de/vorlagen/rechnung-webdesigner | rechnung webdesigner | template | yes | 2026-11-27 |

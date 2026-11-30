@@ -7,7 +7,7 @@
 > `npm run pages:gaps -- de` (a language), `-- de D` (and a letter). Data: [pages/](pages/);
 > then `npm run pages`.
 
-**251 language versions missing** for 74 of 170 live pages · 251 can be written now, 0 wait for a task (the **Needs** column).
+**231 language versions missing** for 74 of 170 live pages · 231 can be written now, 0 wait for a task (the **Needs** column).
 
 Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet), **–** parked on purpose (no local demand; the reason is in its row).
 
@@ -15,7 +15,7 @@ Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet
 
 | Category | Live pages | Complete | Missing | Needs | de | es | fr | nl | sv | da | nb | it | pt | pl |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [T · Trade templates](#t-trade-templates) | 65 | 13 | 192 | none | 20 | 34 | 33 | 26 | 15 | 24 | 40 |  |  |  |
+| [T · Trade templates](#t-trade-templates) | 65 | 13 | 172 | none |  | 34 | 33 | 26 | 15 | 24 | 40 |  |  |  |
 | [D · Invoice types (general documents)](#d-invoice-types-general-documents) | 14 | 6 | 10 | none |  | 3 |  |  |  |  | 7 |  |  |  |
 | [I · Industry pages ("invoice app for …")](#i-industry-pages-invoice-app-for-) | 46 | 39 | 8 | none |  | 6 |  |  |  |  | 2 |  |  |  |
 | [TL · Free tools](#tl-free-tools) | 15 | 15 | 0 | none |  |  |  |  |  |  |  |  |  |  |
@@ -32,7 +32,7 @@ Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet
 | T2 | /templates/plumbing | complete | – | ✓ | ✓ | ✓ | – | ✓ | ✓ | – | – | – |
 | T3 | /templates/hvac |  | ✓ | ◦ | ◦ | ◦ | – | – | – | – | – | – |
 | T4 | /templates/freelance-design |  | ✓ | ◦ | ✓ | ✓ | – | ◦ | ◦ | – | – | – |
-| T5 | /templates/handyman |  | ◦ | – | ◦ | – | – | – | ◦ | – | – | – |
+| T5 | /templates/handyman |  | ✓ | – | ◦ | – | – | – | ◦ | – | – | – |
 | T6 | /templates/videography |  | – | – | – | – | – | – | ◦ | – | – | – |
 | T7 | /templates/landscaping |  | – | ✓ | ◦ | ✓ | – | ✓ | ◦ | – | – | – |
 | T8 | /templates/consulting |  | ✓ | ◦ | ✓ | ◦ | – | ✓ | ◦ | – | – | – |
@@ -45,7 +45,7 @@ Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet
 | T15 | /templates/web-development |  | ✓ | ◦ | ◦ | ◦ | – | ◦ | ◦ | – | – | – |
 | T16 | /templates/personal-training |  | – | ◦ | ◦ | ✓ | – | ✓ | ✓ | – | – | – |
 | T17 | /templates/tutoring |  | – | ✓ | ✓ | ✓ | – | ◦ | ✓ | – | – | – |
-| T18 | /templates/catering |  | ◦ | ◦ | ◦ | ◦ | – | – | ◦ | – | – | – |
+| T18 | /templates/catering |  | – | ◦ | ◦ | ◦ | – | – | ◦ | – | – | – |
 | T19 | /templates/moving |  | – | ◦ | – | – | – | – | ◦ | – | – | – |
 | T20 | /templates/pest-control | complete | – | – | – | – | – | – | – | – | – | – |
 | T21 | /templates/virtual-assistant | complete | – | – | – | – | – | – | – | – | – | – |
@@ -54,8 +54,8 @@ Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet
 | T24 | /templates/carpentry | complete | – | ✓ | ✓ | – | – | ✓ | ✓ | – | – | – |
 | T25 | /templates/flooring |  | – | – | – | – | – | – | ◦ | – | – | – |
 | T26 | /templates/tile-installation | complete | ✓ | – | ✓ | – | – | – | – | – | – | – |
-| T27 | /templates/drywall |  | ◦ | – | ◦ | ◦ | – | – | – | – | – | – |
-| T28 | /templates/masonry |  | ◦ | ◦ | · | – | – | ✓ | ◦ | – | – | – |
+| T27 | /templates/drywall |  | ✓ | – | ◦ | ◦ | – | – | – | – | – | – |
+| T28 | /templates/masonry |  | ✓ | ◦ | · | – | – | ✓ | ◦ | – | – | – |
 | T29 | /templates/fence-installation | complete | – | – | – | – | – | – | – | – | – | – |
 | T30 | /templates/pool-service | complete | – | – | – | – | – | – | – | – | – | – |
 | T31 | /templates/window-cleaning |  | – | – | – | ◦ | – | ✓ | – | – | – | – |
@@ -69,7 +69,7 @@ Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet
 | T39 | /templates/interior-design |  | – | ◦ | ◦ | – | – | – | ◦ | – | – | – |
 | T40 | /templates/remodeling | complete | – | ✓ | – | – | – | – | – | – | – | – |
 | T41 | /templates/garage-door-repair | complete | – | – | – | – | – | – | – | – | – | – |
-| T42 | /templates/dj |  | ◦ | ◦ | – | ◦ | – | ◦ | ◦ | – | – | – |
+| T42 | /templates/dj |  | ✓ | ◦ | – | ◦ | – | ◦ | ◦ | – | – | – |
 | T43 | /templates/event-planning |  | – | – | – | – | – | – | ◦ | – | – | – |
 | T44 | /templates/florist |  | – | – | ◦ | ◦ | – | – | – | – | – | – |
 | T45 | /templates/massage-therapy |  | – | ◦ | ◦ | ◦ | – | ◦ | ◦ | – | – | – |
@@ -78,21 +78,21 @@ Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet
 | T48 | /templates/social-media-management |  | – | ◦ | ◦ | – | – | – | – | – | – | – |
 | T49 | /templates/music-lessons |  | ✓ | ◦ | – | ✓ | – | ◦ | ✓ | – | – | – |
 | T50 | /templates/bookkeeping |  | – | – | – | – | – | – | ◦ | – | – | – |
-| T141 | /templates/auto-repair |  | · | · | · | · | · | · | · | – | – | – |
-| T142 | /templates/auto-body |  | · | · | · | · | · | · | · | – | – | – |
-| T143 | /templates/dog-grooming |  | · | · | · | · | · | · | · | – | – | – |
-| T144 | /templates/hair-salon |  | · | · | · | · | · | · | · | – | – | – |
-| T145 | /templates/architect |  | · | · | · | · | · | · | · | – | – | – |
-| T146 | /templates/real-estate |  | · | · | · | · | · | · | · | – | – | – |
-| T147 | /templates/equipment-rental |  | · | · | · | · | · | · | · | – | – | – |
-| T148 | /templates/private-investigator |  | · | · | · | · | · | · | · | – | – | – |
-| T149 | /templates/phone-repair |  | · | · | · | · | · | · | · | – | – | – |
-| T151 | /templates/upholstery |  | · | · | · | · | · | · | · | – | – | – |
-| T152 | /templates/life-coaching |  | · | · | · | · | · | · | · | – | – | – |
-| T153 | /templates/bartending |  | · | · | · | · | · | · | · | – | – | – |
-| T154 | /templates/plastering |  | · | · | · | · | · | · | · | – | – | – |
-| T155 | /templates/concrete |  | · | · | · | · | · | · | · | – | – | – |
-| T156 | /templates/event-venue |  | · | · | · | · | · | · | · | – | – | – |
+| T141 | /templates/auto-repair |  | ✓ | · | · | · | · | · | · | – | – | – |
+| T142 | /templates/auto-body |  | – | · | · | · | · | · | · | – | – | – |
+| T143 | /templates/dog-grooming |  | – | · | · | · | · | · | · | – | – | – |
+| T144 | /templates/hair-salon |  | – | · | · | · | · | · | · | – | – | – |
+| T145 | /templates/architect |  | – | · | · | · | · | · | · | – | – | – |
+| T146 | /templates/real-estate |  | – | · | · | · | · | · | · | – | – | – |
+| T147 | /templates/equipment-rental |  | – | · | · | · | · | · | · | – | – | – |
+| T148 | /templates/private-investigator |  | – | · | · | · | · | · | · | – | – | – |
+| T149 | /templates/phone-repair |  | – | · | · | · | · | · | · | – | – | – |
+| T151 | /templates/upholstery |  | – | · | · | · | · | · | · | – | – | – |
+| T152 | /templates/life-coaching |  | ✓ | · | · | · | · | · | · | – | – | – |
+| T153 | /templates/bartending |  | – | · | · | · | · | · | · | – | – | – |
+| T154 | /templates/plastering |  | – | · | · | · | · | · | · | – | – | – |
+| T155 | /templates/concrete |  | – | · | · | · | · | · | · | – | – | – |
+| T156 | /templates/event-venue |  | – | · | · | · | · | · | · | – | – | – |
 
 ## D Invoice types (general documents)
 

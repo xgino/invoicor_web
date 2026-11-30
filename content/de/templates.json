@@ -2831,5 +2831,794 @@
       }
     ],
     "invoice_types": ["dauerrechnung", "stundenrechnung", "kleinunternehmer-rechnung"]
+  },
+  {
+    "slug": "rechnung-hausmeisterservice",
+    "translation_of": "handyman",
+    "niche": "Hausmeister-Rechnung",
+    "title": "Rechnung Hausmeisterservice: Vorlage und Muster | Invoicor",
+    "meta_description": "Rechnung für Hausmeisterdienste: Pauschale, Gartenpflege und Kleinreparaturen getrennt, umlagefähige Kosten erkennbar, §35a. Muster mit 19 % USt als PDF.",
+    "h1": "Rechnung Hausmeisterservice: Vorlage und Muster",
+    "subtitle": "Für Hausmeisterdienste, die für Eigentümergemeinschaften, Vermieter und Privatkunden arbeiten: die Monatspauschale, Zusatzarbeiten und Reparaturen so trennen, dass die Hausverwaltung sie in der Nebenkostenabrechnung verteilen kann.",
+    "intro_paragraph": "Ein Hausmeister macht vieles, und nicht alles darf der Vermieter auf die Mieter umlegen. Kontrollgänge, Treppenhaus und Gartenpflege gehören in die Betriebskosten; Reparaturen und Verwaltungsarbeit nicht. Eine Hausmeister-Rechnung, die beides in einer Summe zeigt, macht der Hausverwaltung Arbeit und Ihnen Rückfragen. Getrennte Zeilen lösen das schon beim Schreiben.",
+    "include_title": "Was auf eine Hausmeister-Rechnung gehört",
+    "what_to_include_intro": "Hausverwaltungen prüfen Hausmeister-Rechnungen gegen den Vertrag und verteilen sie danach auf Eigentümer oder Mieter. Diese Angaben machen beides leicht.",
+    "req_1_title": "Die Pauschale mit Monat und Leistungen",
+    "req_1_text": "„Hausmeisterpauschale November 2026: Kontrollgänge, Mülltonnen, Sichtkontrolle Treppenhaus“. Nennen Sie, was im Vertrag steht, damit die Verwaltung die Zeile ohne Nachfrage zuordnet.",
+    "req_2_title": "Zusatzarbeiten mit Datum und Stunden",
+    "req_2_text": "Alles, was nicht in der Pauschale steckt, kommt als eigene Zeile mit Datum, Stunden und Satz: Gartenpflege, Winterdienst-Einsätze, Entrümpelung des Kellers.",
+    "req_3_title": "Reparaturen getrennt von der Pflege",
+    "req_3_text": "Reparaturen sind keine Betriebskosten (§ 2 Nr. 14 BetrKV) und werden nicht auf Mieter umgelegt. Schreiben Sie sie in eigene Zeilen, mit Material getrennt vom Lohn.",
+    "req_4_title": "Objekt und Auftraggeber",
+    "req_4_text": "Die Rechnung geht an Ihren Auftraggeber, etwa die Eigentümergemeinschaft, vertreten durch die Verwaltung. Nennen Sie das Objekt mit Adresse, bei mehreren Häusern eine Rechnung pro Objekt.",
+    "req_5_title": "Lohnanteil für §35a",
+    "req_5_text": "Eigentümer und Mieter können Hausmeisterdienste als haushaltsnahe Dienstleistungen geltend machen, Reparaturen als Handwerkerleistungen, jeweils nur den Lohn. Getrennte Zeilen helfen der Verwaltung bei der Bescheinigung.",
+    "req_6_title": "Leistungszeitraum und Pflichtangaben",
+    "req_6_text": "Der Monat oder Zeitraum steht in den Hinweisen, denn Invoicor hat kein eigenes Feld dafür. Dazu fortlaufende Rechnungsnummer, Steuernummer oder USt-IdNr. und Zahlungsziel.",
+    "what_to_include_outro": "Mit diesen Zeilen kann die Verwaltung Ihre Rechnung direkt in die Abrechnung übernehmen, und Sie bekommen keine Rückfrage, welcher Betrag auf die Mieter umgelegt werden darf.",
+    "paper_label": "Hausmeister-Rechnung · Muster",
+    "sample_breakdown_title": "Muster einer Hausmeister-Rechnung",
+    "sample_breakdown_intro": "Monatsrechnung an eine Eigentümergemeinschaft in Kassel: Pauschale, Gartenpflege und eine kleine Reparatur, getrennt nach umlagefähig und nicht umlagefähig. 19 % USt.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Hausmeisterpauschale November 2026 laut Vertrag",
+        "qty": "1 Monat",
+        "rate": "380,00 €",
+        "amount": "380,00 €"
+      },
+      {
+        "description": "Gartenpflege Außenanlage, Laub und Hecke",
+        "qty": "4 Std.",
+        "rate": "38,00 €",
+        "amount": "152,00 €"
+      },
+      {
+        "description": "Reparatur: Türschließer Hauseingang eingestellt",
+        "qty": "1,5 Std.",
+        "rate": "42,00 €",
+        "amount": "63,00 €"
+      },
+      {
+        "description": "Material: Ersatzteil Türschließer",
+        "qty": "1",
+        "rate": "24,90 €",
+        "amount": "24,90 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "619,90 €",
+    "sample_breakdown_tax_label": "USt. 19 %",
+    "sample_breakdown_tax": "117,78 €",
+    "sample_breakdown_balance": "737,68 €",
+    "sample_breakdown_notes": "Leistungszeitraum: 1.–30. November 2026. Objekt: Wilhelmshöher Allee 210, 34119 Kassel. Pauschale und Gartenpflege sind Betriebskosten (532,00 € netto); Reparatur und Material sind nicht umlagefähig (87,90 € netto). Zahlbar innerhalb von 14 Tagen.",
+    "industry_notes_title": "Was Hausmeisterdienste beachten",
+    "industry_notes": [
+      {
+        "title": "Eigentümergemeinschaft oder Verwaltung",
+        "text": "Rechnungsempfänger ist, wer den Auftrag erteilt hat, meist die Eigentümergemeinschaft, vertreten durch die Hausverwaltung, nicht die Verwaltungsfirma selbst. Prüfen Sie das im Vertrag, bevor Sie den Kunden in Invoicor anlegen."
+      },
+      {
+        "title": "Monatsrechnung per Duplikat",
+        "text": "Invoicor verschickt keine wiederkehrenden Rechnungen. Duplizieren Sie die Rechnung des Vormonats: Sie bekommt die nächste Nummer, und Sie ändern Monat und Zusatzarbeiten. Für ein ganzes Jahr gibt es auch die Dauerrechnung."
+      },
+      {
+        "title": "E-Rechnung und Hausverwaltungen",
+        "text": "Eine Eigentümergemeinschaft ist meist keine Unternehmerin; dann bleibt ein PDF in Ordnung. Arbeiten Sie für Firmen oder gewerbliche Vermieter, gelten die Regeln für E-Rechnungen an Unternehmen. Klären Sie das im Einzelfall."
+      }
+    ],
+    "mistakes_title": "Drei Fehler auf Hausmeister-Rechnungen",
+    "mistakes": [
+      {
+        "title": "Alles in einer Pauschale",
+        "text": "Steckt die Reparatur des Türschließers in der Monatspauschale, kann die Verwaltung nicht trennen, was umlagefähig ist, und fragt nach. Reparaturen gehören in eigene Zeilen."
+      },
+      {
+        "title": "Winterdienst ohne Einsatztage",
+        "text": "„Winterdienst Januar“ sagt nichts darüber, wie oft geräumt wurde. Bei Abrechnung pro Einsatz gehören die Tage in die Position oder die Hinweise."
+      },
+      {
+        "title": "Rechnung an die falsche Adresse",
+        "text": "Geht die Rechnung an die Verwaltungsfirma statt an die Eigentümergemeinschaft, stimmt der Empfänger nicht. Fragen Sie beim ersten Auftrag nach, an wen sie gehen soll."
+      }
+    ],
+    "tip_title": "Ein Tipp für Hausmeisterdienste",
+    "pro_tip": "Schreiben Sie die umlagefähige und die nicht umlagefähige Summe in die Hinweise. Die Verwaltung übernimmt die Zahlen direkt in die Nebenkostenabrechnung und ruft Sie seltener an.",
+    "format_pdf_desc": "Ein PDF sieht auf jedem Gerät gleich aus, lässt sich nicht unbemerkt ändern und kann mit Aufmaß, Fotos oder Stundenzetteln in einer E-Mail verschickt werden.",
+    "faq_title": "Fragen zur Hausmeister-Rechnung",
+    "faqs": [
+      {
+        "question": "Welche Hausmeisterkosten sind umlagefähig?",
+        "answer": "Nach § 2 Nr. 14 BetrKV die Kosten für Arbeiten wie Kontrollgänge, Pflege von Haus und Außenanlage und Winterdienst. Reparaturen, Instandhaltung und Verwaltungsarbeit sind es nicht. Trennen Sie beides auf der Rechnung."
+      },
+      {
+        "question": "Wie viel Umsatzsteuer berechnet ein Hausmeisterservice?",
+        "answer": "19 %. Als Kleinunternehmer nach § 19 UStG (höchstens 25.000 € Umsatz im Vorjahr und 100.000 € im laufenden Jahr) weisen Sie keine Steuer aus und nennen die Befreiung."
+      },
+      {
+        "question": "Können Mieter die Kosten nach §35a absetzen?",
+        "answer": "Ja, den Lohnanteil: Hausmeisterdienste als haushaltsnahe Dienstleistungen (20 %, höchstens 4.000 € im Jahr), Reparaturen als Handwerkerleistungen (20 %, höchstens 1.200 €). Die Verwaltung weist die Beträge in der Abrechnung aus."
+      },
+      {
+        "question": "Wie rechne ich jeden Monat ab?",
+        "answer": "Mit einer Monatsrechnung: In Invoicor duplizieren Sie die Rechnung des Vormonats und ändern Monat und Zusatzarbeiten. Alternativ stellen Sie eine Dauerrechnung über das Jahr aus."
+      },
+      {
+        "question": "Brauche ich eine E-Rechnung für die Hausverwaltung?",
+        "answer": "An Privatkunden bleibt das PDF in Ordnung. An Unternehmen ist ein PDF bis 31. Dezember 2026 mit deren Zustimmung erlaubt, bis Ende 2027 bei höchstens 800.000 € Vorjahresumsatz; ab 2028 braucht es dort E-Rechnungen (XRechnung oder ZUGFeRD). Ausgenommen sind Kleinunternehmer und Rechnungen bis 250 € brutto. Invoicor erstellt PDFs, keine E-Rechnungen."
+      }
+    ],
+    "cta_title": "Ihre Hausmeister-Rechnung",
+    "links_title": "Rechnungsarten für Hausmeisterdienste",
+    "related": [
+      {
+        "name": "Rechnung Gebäudereinigung",
+        "slug": "rechnung-gebaeudereinigung"
+      },
+      {
+        "name": "Malerrechnung",
+        "slug": "rechnung-maler"
+      }
+    ],
+    "invoice_types": ["dauerrechnung", "rechnung-lohn-und-material"]
+  },
+  {
+    "slug": "rechnung-trockenbau",
+    "translation_of": "drywall",
+    "niche": "Trockenbau-Rechnung",
+    "title": "Rechnung Trockenbau: Vorlage mit §13b-Muster | Invoicor",
+    "meta_description": "Rechnung für Trockenbau: Ständerwände, Abhangdecken und Spachtelstufen nach m², §13b für Nachunternehmer. Muster ohne Umsatzsteuer, als PDF erstellen.",
+    "h1": "Rechnung Trockenbau: Vorlage und Muster",
+    "subtitle": "Für Trockenbauer: Wände, Decken und Spachtelarbeiten nach Aufmaß abrechnen, die Qualitätsstufe nennen und als Nachunternehmer die Steuerschuldnerschaft des Leistungsempfängers richtig ausweisen.",
+    "intro_paragraph": "Im Trockenbau entscheidet die Beschreibung über den Preis: Eine Ständerwand mit einfacher Beplankung kostet weniger als eine doppelt beplankte Schallschutzwand, und Q4 verlangt ein Vielfaches an Spachtelzeit gegenüber Q2. Steht nur „Trockenbauarbeiten“ auf der Rechnung, vergleicht der Kunde Äpfel mit Birnen. Und wer für einen Bauunternehmer arbeitet, schreibt oft gar keine Umsatzsteuer auf die Rechnung.",
+    "include_title": "Was auf eine Trockenbau-Rechnung gehört",
+    "what_to_include_intro": "Bauleiter prüfen Trockenbau-Rechnungen gegen das Aufmaß. Diese Angaben machen die Prüfung schnell.",
+    "req_1_title": "Wandtyp und Beplankung",
+    "req_1_text": "„Ständerwand CW/UW 75, beidseitig doppelt beplankt, Mineralwolle 60 mm“. Profil, Lagen und Dämmung bestimmen Preis und Schallschutz und gehören in die Beschreibung.",
+    "req_2_title": "Flächen nach Aufmaß",
+    "req_2_text": "Wände und Decken stehen getrennt, jeweils in m² nach Aufmaß. Öffnungen werden je nach Vertrag übermessen oder abgezogen; schreiben Sie dazu, welche Regel gilt.",
+    "req_3_title": "Spachtelstufe Q1 bis Q4",
+    "req_3_text": "Nennen Sie die vereinbarte Qualitätsstufe. Q3 oder Q4 für Streiflicht und glatte Anstriche ist deutlich mehr Arbeit; eine eigene Zeile zeigt das.",
+    "req_4_title": "Einbauteile pro Stück",
+    "req_4_text": "Revisionsklappen, Türzargen, Einbauleuchten-Ausschnitte und Verstärkungen für Hängeschränke rechnen Sie pro Stück ab.",
+    "req_5_title": "§13b als Nachunternehmer",
+    "req_5_text": "Arbeiten Sie für ein Bauunternehmen, das selbst Bauleistungen erbringt, schuldet in der Regel dieses die Steuer. Dann steht keine Umsatzsteuer auf der Rechnung, sondern der Hinweis „Steuerschuldnerschaft des Leistungsempfängers“ und beide Steuernummern oder USt-IdNrn.",
+    "req_6_title": "Leistungszeitraum und Bauvorhaben",
+    "req_6_text": "Bauvorhaben, Bauabschnitt und Zeitraum schreiben Sie in die Hinweise, denn Invoicor hat dafür kein eigenes Feld. Dazu die Auftrags- oder Bestellnummer des Bauunternehmens.",
+    "what_to_include_outro": "So kann die Bauleitung jede Zeile mit dem Aufmaß abgleichen, und die Buchhaltung des Auftraggebers sieht sofort, dass sie die Steuer selbst abführt.",
+    "paper_label": "Trockenbau-Rechnung · Muster",
+    "sample_breakdown_title": "Muster einer Trockenbau-Rechnung",
+    "sample_breakdown_intro": "Nachunternehmer-Rechnung an ein Bauunternehmen in Leipzig: Wände, Decke, Spachtelarbeiten und Revisionsklappen. Der Auftraggeber erbringt selbst Bauleistungen, deshalb keine Umsatzsteuer (§13b UStG).",
+    "sample_breakdown_rows": [
+      {
+        "description": "Ständerwand CW/UW 75, beidseitig doppelt beplankt, Dämmung 60 mm",
+        "qty": "42,5 m²",
+        "rate": "48,00 €",
+        "amount": "2.040,00 €"
+      },
+      {
+        "description": "Abhangdecke GK auf CD-Unterkonstruktion",
+        "qty": "36 m²",
+        "rate": "39,00 €",
+        "amount": "1.404,00 €"
+      },
+      {
+        "description": "Spachteln Qualitätsstufe Q3",
+        "qty": "120 m²",
+        "rate": "6,50 €",
+        "amount": "780,00 €"
+      },
+      {
+        "description": "Revisionsklappe 30 × 30 einbauen",
+        "qty": "2",
+        "rate": "85,00 €",
+        "amount": "170,00 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "4.394,00 €",
+    "sample_breakdown_tax_label": "USt. 0 % (§13b)",
+    "sample_breakdown_tax": "0,00 €",
+    "sample_breakdown_balance": "4.394,00 €",
+    "sample_breakdown_notes": "Bauvorhaben: Umbau Büroetage, Karl-Liebknecht-Str. 12, 04107 Leipzig, 3. OG. Leistungszeitraum: 3.–21. November 2026. Bestellnummer AG: B-2026-188. Steuerschuldnerschaft des Leistungsempfängers. Unsere USt-IdNr.: DE123456789, Ihre USt-IdNr.: DE987654321.",
+    "industry_notes_title": "Was Trockenbauer bei der Rechnung beachten",
+    "industry_notes": [
+      {
+        "title": "Wann §13b gilt",
+        "text": "Die Umkehr der Steuerschuld greift, wenn Sie eine Bauleistung an ein Unternehmen erbringen, das selbst nachhaltig Bauleistungen erbringt, nachgewiesen etwa mit der Bescheinigung USt 1 TG. Für Privatkunden, Arztpraxen oder Büros, die selbst nicht bauen, gilt sie nicht. Klären Sie Zweifelsfälle mit Ihrem Steuerberater."
+      },
+      {
+        "title": "Privatkunden und §35a",
+        "text": "Für einen Dachgeschossausbau im bewohnten Haus berechnen Sie 19 %. Der Kunde kann 20 % des Lohnanteils für Handwerkerleistungen absetzen (höchstens 1.200 € im Jahr), nicht für Material und nur bei Überweisung. Weisen Sie Lohn und Material getrennt aus."
+      },
+      {
+        "title": "E-Rechnung an Bauunternehmen",
+        "text": "Ein Bauunternehmen ist Unternehmer. An ihn ist ein PDF bis 31. Dezember 2026 mit Zustimmung erlaubt, bis Ende 2027 bei höchstens 800.000 € Vorjahresumsatz; ab 2028 braucht es E-Rechnungen. Invoicor erstellt PDFs, keine XRechnung oder ZUGFeRD."
+      }
+    ],
+    "mistakes_title": "Drei Fehler auf Trockenbau-Rechnungen",
+    "mistakes": [
+      {
+        "title": "Umsatzsteuer trotz §13b",
+        "text": "Steht auf einer Rechnung an ein Bauunternehmen 19 % Umsatzsteuer, obwohl §13b gilt, schulden Sie die Steuer trotzdem dem Finanzamt, und der Auftraggeber darf sie nicht abziehen. Die Rechnung kommt zurück."
+      },
+      {
+        "title": "Keine Spachtelstufe genannt",
+        "text": "Ohne Qualitätsstufe gibt es Streit, sobald im Streiflicht Ansätze zu sehen sind. Die vereinbarte Stufe auf der Rechnung zeigt, was geschuldet war."
+      },
+      {
+        "title": "Aufmaß ohne Regel",
+        "text": "Werden Öffnungen abgezogen oder übermessen? Steht das nirgends, rechnet der Bauleiter anders als Sie. Schreiben Sie die Regel aus dem Vertrag dazu."
+      }
+    ],
+    "tip_title": "Ein Tipp für Trockenbauer",
+    "pro_tip": "Fotografieren Sie Dämmung und Unterkonstruktion, bevor die zweite Lage drauf ist, und schicken Sie die Bilder mit der Rechnung. Bei einer späteren Reklamation zum Schallschutz ist belegt, was in der Wand steckt.",
+    "format_pdf_desc": "Ein PDF sieht auf jedem Gerät gleich aus, lässt sich nicht unbemerkt ändern und kann mit Aufmaß, Fotos oder Stundenzetteln in einer E-Mail verschickt werden.",
+    "faq_title": "Fragen zur Trockenbau-Rechnung",
+    "faqs": [
+      {
+        "question": "Muss ich als Trockenbauer Umsatzsteuer berechnen?",
+        "answer": "An Privatkunden und Unternehmen, die selbst nicht bauen, ja: 19 %. Arbeiten Sie als Nachunternehmer für ein Bauunternehmen, schuldet meist dieses die Steuer nach §13b UStG; dann schreiben Sie keine Steuer, sondern den Hinweis „Steuerschuldnerschaft des Leistungsempfängers“."
+      },
+      {
+        "question": "Wie stelle ich in Invoicor eine §13b-Rechnung aus?",
+        "answer": "Stellen Sie keinen Steuersatz ein: Die Zeile zeigt 0 %. In die Hinweise schreiben Sie „Steuerschuldnerschaft des Leistungsempfängers“ und Ihre sowie die Nummer des Auftraggebers."
+      },
+      {
+        "question": "Wie rechnet man Trockenbau ab?",
+        "answer": "Meist nach m² für Wände und Decken, nach Stück für Einbauteile und nach Stunden für Zusatzarbeiten. Die Spachtelstufe bekommt eine eigene Zeile oder steht in der Beschreibung."
+      },
+      {
+        "question": "Kann der Privatkunde die Rechnung absetzen?",
+        "answer": "Den Lohnanteil nach §35a EStG: 20 %, höchstens 1.200 € im Jahr, nur bei Überweisung. Weisen Sie Lohn und Material getrennt aus."
+      },
+      {
+        "question": "Kann ich Abschläge stellen?",
+        "answer": "Ja, als eigene Rechnungen nach Baufortschritt (§632a BGB). In der App nennen Sie in der Schlussrechnung die bisherigen Abschläge in den Hinweisen, da negative Positionen dort nicht gehen; im kostenlosen Generator ziehen Sie sie mit einer Minuszeile ab."
+      }
+    ],
+    "cta_title": "Ihre Trockenbau-Rechnung",
+    "links_title": "Rechnungsarten für Trockenbauer",
+    "related": [
+      {
+        "name": "Maurer-Rechnung",
+        "slug": "rechnung-maurer"
+      },
+      {
+        "name": "Malerrechnung",
+        "slug": "rechnung-maler"
+      }
+    ],
+    "invoice_types": ["subunternehmer-rechnung", "rechnung-lohn-und-material"]
+  },
+  {
+    "slug": "rechnung-maurer",
+    "translation_of": "masonry",
+    "niche": "Maurer-Rechnung",
+    "title": "Rechnung Maurer: Vorlage und Muster | Invoicor",
+    "meta_description": "Maurer-Rechnung schreiben: Durchbruch, Mauerwerk nach m², Putz, Entsorgung und Material getrennt, Lohnanteil für §35a. Muster mit 19 % USt als PDF.",
+    "h1": "Rechnung Maurer: Vorlage und Muster",
+    "subtitle": "Für Maurer und kleine Baubetriebe: Durchbrüche, neues Mauerwerk und Putzarbeiten im Bestand abrechnen, mit Lohn, Material und Entsorgung in eigenen Zeilen.",
+    "intro_paragraph": "Ein Wanddurchbruch ist an einem Tag erledigt, aber auf der Rechnung steckt mehr: Abstützen, Sturz setzen, Laibungen verputzen, Schutt wegbringen. Wer das als eine Zahl abrechnet, erklärt sie danach am Telefon. Eine Maurer-Rechnung, die die Arbeit Schritt für Schritt zeigt, wird schneller bezahlt, und der Kunde kann seinen Lohnanteil absetzen.",
+    "include_title": "Was auf eine Maurer-Rechnung gehört",
+    "what_to_include_intro": "Privatkunden vergleichen Maurer über den Endpreis. Diese Angaben zeigen, was hinter dem Preis steckt.",
+    "req_1_title": "Durchbrüche und Abbruch als Pauschale",
+    "req_1_text": "Ein tragender Durchbruch mit Abstützung und Sturz ist eine Leistung für sich. Nennen Sie Größe, Sturz und ob die Statik vom Kunden kam.",
+    "req_2_title": "Mauerwerk nach m²",
+    "req_2_text": "Stein, Wandstärke und Fläche: „Kalksandstein-Mauerwerk 11,5 cm, 8,4 m²“. Bei Ausbesserungen kann auch nach Stunden abgerechnet werden; schreiben Sie dann, was gemacht wurde.",
+    "req_3_title": "Putz und Laibungen",
+    "req_3_text": "Verputzen nach m² oder nach Stunden, Laibungen oft nach laufendem Meter. Eine eigene Zeile zeigt, dass nicht nur gemauert, sondern auch beigeputzt wurde.",
+    "req_4_title": "Entsorgung und Container",
+    "req_4_text": "Big Bag, Container oder Fahrten zur Deponie sind echte Kosten. Sie gehören in eine eigene Zeile mit Menge.",
+    "req_5_title": "Material getrennt vom Lohn",
+    "req_5_text": "Steine, Mörtel, Sturz und Putz stehen als Material in eigenen Zeilen. Nur so kann der Privatkunde den Lohnanteil nach §35a absetzen.",
+    "req_6_title": "Leistungszeitraum und Aufbewahrungshinweis",
+    "req_6_text": "Zeitraum und Objekt schreiben Sie in die Hinweise. Bei Arbeiten an einem Grundstück für Privatkunden gehört dazu der Hinweis, dass der Kunde die Rechnung zwei Jahre aufbewahren muss (§14 Abs. 4 Nr. 9 UStG).",
+    "what_to_include_outro": "Mit diesen Zeilen sieht der Kunde jeden Arbeitsschritt, und das Finanzamt erkennt den Lohnanteil, den er absetzen will.",
+    "paper_label": "Maurer-Rechnung · Muster",
+    "sample_breakdown_title": "Muster einer Maurer-Rechnung",
+    "sample_breakdown_intro": "Umbau in einem Einfamilienhaus in Kassel: Türdurchbruch in einer tragenden Wand, eine neue Innenwand und Putzarbeiten. 19 % USt.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Wanddurchbruch tragend 1,0 × 2,1 m, abgestützt, Sturz gesetzt (Statik vom Auftraggeber)",
+        "qty": "1",
+        "rate": "1.450,00 €",
+        "amount": "1.450,00 €"
+      },
+      {
+        "description": "Kalksandstein-Mauerwerk 11,5 cm, neue Innenwand Keller",
+        "qty": "8,4 m²",
+        "rate": "72,00 €",
+        "amount": "604,80 €"
+      },
+      {
+        "description": "Laibungen und Anschlüsse verputzen",
+        "qty": "3 Std.",
+        "rate": "52,00 €",
+        "amount": "156,00 €"
+      },
+      {
+        "description": "Bauschutt-Entsorgung Big Bag",
+        "qty": "1",
+        "rate": "120,00 €",
+        "amount": "120,00 €"
+      },
+      {
+        "description": "Material: KS-Steine, Mörtel, Sturz, Putz",
+        "qty": "1",
+        "rate": "312,40 €",
+        "amount": "312,40 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "2.643,20 €",
+    "sample_breakdown_tax_label": "USt. 19 %",
+    "sample_breakdown_tax": "502,21 €",
+    "sample_breakdown_balance": "3.145,41 €",
+    "sample_breakdown_notes": "Leistungszeitraum: 16.–20. November 2026. Objekt: Kirchweg 8, 34119 Kassel. Lohn-, Maschinen- und Entsorgungsanteil: 2.330,80 € netto. Sie sind gesetzlich verpflichtet, diese Rechnung zwei Jahre aufzubewahren. Zahlbar innerhalb von 14 Tagen per Überweisung.",
+    "industry_notes_title": "Was Maurer bei der Rechnung beachten",
+    "industry_notes": [
+      {
+        "title": "§13b für Nachunternehmer",
+        "text": "Mauern Sie für ein Bauunternehmen, das selbst Bauleistungen erbringt, schuldet in der Regel dieses die Steuer (§13b UStG): keine Umsatzsteuer, dafür der Hinweis „Steuerschuldnerschaft des Leistungsempfängers“. In Invoicor zeigt die Steuerzeile dann 0 %."
+      },
+      {
+        "title": "Neubau oder Bestand",
+        "text": "Den Lohnanteil nach §35a können Privatkunden nur für Arbeiten an einem bestehenden Haus absetzen, nicht für einen Neubau. 20 % des Lohns, höchstens 1.200 € im Jahr, und nur bei Überweisung."
+      },
+      {
+        "title": "Abschläge bei größeren Aufträgen",
+        "text": "Für einen Anbau über mehrere Wochen stellen Sie Abschläge als eigene Rechnungen (§632a BGB). Bei Verbraucherbauverträgen dürfen sie zusammen höchstens 90 % der Gesamtvergütung betragen."
+      }
+    ],
+    "mistakes_title": "Drei Fehler auf Maurer-Rechnungen",
+    "mistakes": [
+      {
+        "title": "Entsorgung vergessen",
+        "text": "Der Big Bag kostet Sie Miete und Deponiegebühr. Fehlt er auf der Rechnung, zahlen Sie ihn selbst."
+      },
+      {
+        "title": "Material im Pauschalpreis",
+        "text": "Steckt das Material in der Pauschale für den Durchbruch, kann der Kunde keinen Lohnanteil absetzen und fragt nach. Trennen Sie Lohn und Material."
+      },
+      {
+        "title": "Kein Aufbewahrungshinweis",
+        "text": "Bei Arbeiten an einem Grundstück für Privatkunden muss die Rechnung den Hinweis auf die zweijährige Aufbewahrungspflicht enthalten. Fehlt er, ist die Rechnung unvollständig."
+      }
+    ],
+    "tip_title": "Ein Tipp für Maurer",
+    "pro_tip": "Schreiben Sie in die Hinweise, wer die Statik geliefert hat und welches Sturzprofil eingebaut ist. Wird das Haus verkauft oder weiter umgebaut, findet der Eigentümer die Angabe auf Ihrer Rechnung.",
+    "format_pdf_desc": "Ein PDF sieht auf jedem Gerät gleich aus, lässt sich nicht unbemerkt ändern und kann mit Aufmaß, Fotos oder Stundenzetteln in einer E-Mail verschickt werden.",
+    "faq_title": "Fragen zur Maurer-Rechnung",
+    "faqs": [
+      {
+        "question": "Wie rechnet ein Maurer ab?",
+        "answer": "Mauerwerk meist nach m², Durchbrüche als Pauschale, Ausbesserungen und Putz nach Stunden oder m², dazu Material und Entsorgung als eigene Zeilen."
+      },
+      {
+        "question": "Wie viel Umsatzsteuer berechnet ein Maurer?",
+        "answer": "19 %. Als Nachunternehmer für ein Bauunternehmen gilt oft §13b UStG, dann ohne Steuer. Als Kleinunternehmer nach §19 UStG weisen Sie keine Steuer aus."
+      },
+      {
+        "question": "Kann der Kunde die Maurerrechnung absetzen?",
+        "answer": "Den Lohnanteil für Arbeiten an einem bestehenden Haus nach §35a EStG: 20 %, höchstens 1.200 € im Jahr, nur bei Überweisung. Nicht für Neubauten."
+      },
+      {
+        "question": "Muss der Aufbewahrungshinweis auf die Rechnung?",
+        "answer": "Ja, bei Arbeiten an einem Grundstück für Privatkunden: Der Kunde muss die Rechnung zwei Jahre aufbewahren (§14 Abs. 4 Nr. 9 UStG). Schreiben Sie den Satz in die Hinweise."
+      },
+      {
+        "question": "Brauche ich eine E-Rechnung?",
+        "answer": "An Privatkunden bleibt das PDF in Ordnung. An Unternehmen ist ein PDF bis 31. Dezember 2026 mit deren Zustimmung erlaubt, bis Ende 2027 bei höchstens 800.000 € Vorjahresumsatz; ab 2028 braucht es dort E-Rechnungen (XRechnung oder ZUGFeRD). Ausgenommen sind Kleinunternehmer und Rechnungen bis 250 € brutto. Invoicor erstellt PDFs, keine E-Rechnungen."
+      }
+    ],
+    "cta_title": "Ihre Maurer-Rechnung",
+    "links_title": "Rechnungsarten für Maurer",
+    "related": [
+      {
+        "name": "Trockenbau-Rechnung",
+        "slug": "rechnung-trockenbau"
+      },
+      {
+        "name": "Fliesenleger-Rechnung",
+        "slug": "rechnung-fliesenleger"
+      }
+    ],
+    "invoice_types": ["rechnung-lohn-und-material", "teilrechnung", "subunternehmer-rechnung"],
+    "industry": "rechnungsprogramm-maurer"
+  },
+  {
+    "slug": "rechnung-dj",
+    "translation_of": "dj",
+    "niche": "DJ-Rechnung",
+    "title": "Rechnung DJ: Vorlage für Hochzeit und Feier | Invoicor",
+    "meta_description": "DJ-Rechnung schreiben: Gage, Verlängerung, Technik und Anfahrt, Anzahlung richtig abgezogen, 19 % USt. Muster für eine Hochzeit, als PDF erstellen.",
+    "h1": "Rechnung DJ: Vorlage und Muster",
+    "subtitle": "Für DJs, die Hochzeiten, Geburtstage und Firmenfeiern spielen: Gage, Verlängerungsstunden, Licht und Anfahrt sauber abrechnen und die Anzahlung so abziehen, dass die Steuer stimmt.",
+    "intro_paragraph": "Um zwei Uhr nachts fragt das Brautpaar, ob Sie noch eine Stunde dranhängen. Eine Woche später soll die Stunde auf der Rechnung stehen, zusammen mit der Gage, der Lichttechnik und der Anfahrt, und die Anzahlung vom Frühjahr muss abgezogen werden. Eine DJ-Rechnung, die das alles klar zeigt, wird am nächsten Tag überwiesen.",
+    "include_title": "Was auf eine DJ-Rechnung gehört",
+    "what_to_include_intro": "Brautpaare und Gastgeber gleichen die Rechnung mit dem Vertrag ab. Diese Angaben machen das leicht.",
+    "req_1_title": "Veranstaltung, Datum und Ort",
+    "req_1_text": "„DJ-Paket Hochzeit, 14. November 2026, Gut Sternberg, 18–2 Uhr“. So weiß jeder, welcher Abend gemeint ist.",
+    "req_2_title": "Gage oder Paketpreis",
+    "req_2_text": "Die vereinbarte Gage oder das Paket aus dem Vertrag, mit den enthaltenen Stunden. Was darüber hinausgeht, steht in eigenen Zeilen.",
+    "req_3_title": "Verlängerung mit Stunden und Satz",
+    "req_3_text": "Verlängerungsstunden mit dem Stundensatz aus dem Vertrag. Steht der Satz im Vertrag, gibt es keine Diskussion.",
+    "req_4_title": "Technik, Licht und Anfahrt",
+    "req_4_text": "Zusätzliche Lichttechnik, Traumebeleuchtung, eine zweite Anlage oder die Anfahrt über einen Umkreis hinaus bekommen jeweils eine Zeile.",
+    "req_5_title": "Die Anzahlung richtig abziehen",
+    "req_5_text": "Haben Sie für die Anzahlung eine Rechnung gestellt, werden in der Schlussrechnung die Anzahlung und die Steuer darauf abgezogen (§14 Abs. 5 UStG). Nennen Sie Nummer und Datum der Anzahlungsrechnung.",
+    "req_6_title": "Pflichtangaben",
+    "req_6_text": "Fortlaufende Rechnungsnummer, Steuernummer oder USt-IdNr., Datum der Leistung und Zahlungsziel. Das Leistungsdatum steht in der Beschreibung oder den Hinweisen.",
+    "what_to_include_outro": "So deckt sich die Rechnung mit dem Vertrag, und das Paar sieht auf einen Blick, was nach der Anzahlung noch offen ist.",
+    "paper_label": "DJ-Rechnung · Muster",
+    "sample_breakdown_title": "Muster einer DJ-Rechnung",
+    "sample_breakdown_intro": "Schlussrechnung für eine Hochzeit: Paketpreis, eine Verlängerungsstunde, Lichttechnik und Anfahrt, abzüglich der Anzahlung aus dem Frühjahr. 19 % USt. Die Minuszeile geht im kostenlosen Generator; in der App nennen Sie die Anzahlung in den Hinweisen.",
+    "sample_breakdown_rows": [
+      {
+        "description": "DJ-Paket Hochzeit 14.11.2026, 18–2 Uhr, inkl. Tonanlage",
+        "qty": "1",
+        "rate": "1.290,00 €",
+        "amount": "1.290,00 €"
+      },
+      {
+        "description": "Verlängerung",
+        "qty": "1 Std.",
+        "rate": "120,00 €",
+        "amount": "120,00 €"
+      },
+      {
+        "description": "Lichttechnik und Tanzflächenbeleuchtung",
+        "qty": "1",
+        "rate": "150,00 €",
+        "amount": "150,00 €"
+      },
+      {
+        "description": "Anfahrt über 30 km hinaus",
+        "qty": "85 km",
+        "rate": "0,60 €",
+        "amount": "51,00 €"
+      },
+      {
+        "description": "Abzüglich Anzahlung (Rechnung 2026-031 vom 12.03.2026), netto",
+        "qty": "1",
+        "rate": "-400,00 €",
+        "amount": "-400,00 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "1.211,00 €",
+    "sample_breakdown_tax_label": "USt. 19 %",
+    "sample_breakdown_tax": "230,09 €",
+    "sample_breakdown_balance": "1.441,09 €",
+    "sample_breakdown_notes": "Veranstaltung: Hochzeit Meyer/Schulz, Gut Sternberg, 14. November 2026. Die Anzahlung von 400,00 € zzgl. 76,00 € USt wurde mit Rechnung 2026-031 berechnet und bezahlt. Zahlbar innerhalb von 14 Tagen.",
+    "industry_notes_title": "Was DJs bei der Rechnung beachten",
+    "industry_notes": [
+      {
+        "title": "Umsatzsteuer und Kleinunternehmer",
+        "text": "Auf einen DJ-Auftritt berechnen Sie in der Regel 19 %. Als Kleinunternehmer nach §19 UStG steht keine Steuer auf der Rechnung, sondern ein Hinweis auf die Befreiung. Ob für Ihre Auftritte eine Sonderregel gilt, klären Sie mit Ihrem Steuerberater."
+      },
+      {
+        "title": "GEMA und KSK",
+        "text": "Die GEMA-Gebühren für eine Veranstaltung trägt meist der Veranstalter oder die Location, nicht der DJ. Ob Ihre Auftraggeber Künstlersozialabgabe zahlen, hängt vom Einzelfall ab; auf Ihre Rechnung gehört sie nicht."
+      },
+      {
+        "title": "Agenturen und Clubs",
+        "text": "Bucht eine Agentur oder ein Club, geht die Rechnung an sie, nicht an das Paar. Für Unternehmen gilt: PDF bis Ende 2026 mit Zustimmung, bis Ende 2027 bei bis zu 800.000 € Vorjahresumsatz, ab 2028 E-Rechnung. Invoicor erstellt keine E-Rechnungen."
+      }
+    ],
+    "mistakes_title": "Drei Fehler auf DJ-Rechnungen",
+    "mistakes": [
+      {
+        "title": "Anzahlung brutto abgezogen",
+        "text": "Wird die Anzahlung brutto von der Nettosumme abgezogen, stimmt die Steuer nicht. Ziehen Sie den Nettobetrag ab und nennen Sie die Steuer darauf in den Hinweisen."
+      },
+      {
+        "title": "Verlängerung ohne Satz im Vertrag",
+        "text": "Ist der Stundensatz für die Verlängerung nicht vereinbart, wird jede Zusatzstunde verhandelt. Schreiben Sie ihn in den Vertrag und auf die Rechnung."
+      },
+      {
+        "title": "Rechnung an das Paar statt an die Agentur",
+        "text": "Hat die Agentur gebucht, ist sie Ihr Auftraggeber. Eine Rechnung an das Paar landet bei den Falschen und wird nicht bezahlt."
+      }
+    ],
+    "tip_title": "Ein Tipp für DJs",
+    "pro_tip": "Lassen Sie sich die Verlängerung noch am Abend kurz bestätigen, etwa per Nachricht vom Trauzeugen. Auf der Rechnung verweisen Sie darauf, und die Zusatzstunde wird nicht in Frage gestellt.",
+    "format_pdf_desc": "Ein PDF sieht auf jedem Gerät gleich aus, lässt sich nicht unbemerkt ändern und kann mit Aufmaß, Fotos oder Stundenzetteln in einer E-Mail verschickt werden.",
+    "faq_title": "Fragen zur DJ-Rechnung",
+    "faqs": [
+      {
+        "question": "Wie viel Umsatzsteuer berechnet ein DJ?",
+        "answer": "In der Regel 19 %. Als Kleinunternehmer nach §19 UStG weisen Sie keine Steuer aus und nennen die Befreiung."
+      },
+      {
+        "question": "Wie ziehe ich die Anzahlung ab?",
+        "answer": "In der Schlussrechnung die Anzahlung netto abziehen und die Steuer darauf nennen (§14 Abs. 5 UStG). Im kostenlosen Generator geht das mit einer Minuszeile; in der App, die keine negativen Positionen annimmt, setzen Sie den Restbetrag ein und nennen die Anzahlungsrechnung in den Hinweisen."
+      },
+      {
+        "question": "Kann ich eine Verlängerung nachträglich berechnen?",
+        "answer": "Ja. Ist die Schlussrechnung noch nicht verschickt, kommt die Zeile dazu; sonst schreiben Sie eine kleine Rechnung über die Stunden mit dem Satz aus dem Vertrag."
+      },
+      {
+        "question": "Muss ich GEMA auf die Rechnung schreiben?",
+        "answer": "Nein. Die GEMA-Gebühren für die Veranstaltung trägt meist der Veranstalter. Was in Ihrem Vertrag steht, klären Sie vorab."
+      },
+      {
+        "question": "Brauche ich eine E-Rechnung für Clubs und Firmen?",
+        "answer": "An Privatkunden bleibt das PDF in Ordnung. An Unternehmen ist ein PDF bis 31. Dezember 2026 mit deren Zustimmung erlaubt, bis Ende 2027 bei höchstens 800.000 € Vorjahresumsatz; ab 2028 braucht es dort E-Rechnungen (XRechnung oder ZUGFeRD). Ausgenommen sind Kleinunternehmer und Rechnungen bis 250 € brutto. Invoicor erstellt PDFs, keine E-Rechnungen."
+      }
+    ],
+    "cta_title": "Ihre DJ-Rechnung",
+    "links_title": "Rechnungsarten für DJs",
+    "related": [
+      {
+        "name": "Rechnung Fotograf",
+        "slug": "rechnung-fotograf"
+      },
+      {
+        "name": "Rechnung Musikunterricht",
+        "slug": "rechnung-musikunterricht"
+      }
+    ],
+    "invoice_types": ["anzahlungsrechnung", "schlussrechnung"],
+    "industry": "rechnungsprogramm-dj"
+  },
+  {
+    "slug": "rechnung-kfz-werkstatt",
+    "translation_of": "auto-repair",
+    "niche": "Kfz-Rechnung",
+    "title": "Rechnung Kfz-Werkstatt: Vorlage und Muster | Invoicor",
+    "meta_description": "Kfz-Rechnung schreiben: Kennzeichen, km-Stand, Arbeitszeit und Teile getrennt, Altöl und HU-Gebühr richtig behandelt. Muster mit 19 % USt als PDF.",
+    "h1": "Rechnung Kfz-Werkstatt: Vorlage und Muster",
+    "subtitle": "Für freie Werkstätten und Kfz-Meister: Arbeitszeit, Teile und Entsorgung so abrechnen, dass der Kunde jede Position wiedererkennt, mit Fahrzeugdaten, km-Stand und dem richtigen Umgang mit HU-Gebühren und Austauschteilen.",
+    "intro_paragraph": "Ein Kunde, der sein Auto abholt, will wissen, was gemacht wurde und warum es so viel kostet. Eine Werkstattrechnung mit Kennzeichen, km-Stand, Arbeitszeit pro Arbeit und jedem Teil mit Nummer beantwortet das, bevor er fragt. Sie ist außerdem das Dokument, das er beim Verkauf des Wagens als Wartungsnachweis vorlegt.",
+    "include_title": "Was auf eine Kfz-Rechnung gehört",
+    "what_to_include_intro": "Werkstattkunden vergleichen Rechnungen mit dem Auftrag und mit anderen Werkstätten. Diese Angaben machen den Vergleich leicht.",
+    "req_1_title": "Fahrzeugdaten und km-Stand",
+    "req_1_text": "Kennzeichen, Hersteller und Modell, Fahrgestellnummer (FIN) und der km-Stand bei Annahme. Damit ist die Rechnung eindeutig dem Fahrzeug zugeordnet und taugt als Wartungsnachweis.",
+    "req_2_title": "Arbeitszeit pro Arbeit",
+    "req_2_text": "Jede Arbeit mit eigener Zeit und Satz: „Bremsscheiben und -beläge vorn erneuert, 1,8 Std.“. Rechnen Sie in Arbeitswerten, nennen Sie, was ein AW ist.",
+    "req_3_title": "Teile mit Menge und Bezeichnung",
+    "req_3_text": "Jedes Teil mit Bezeichnung, Teilenummer und Menge; Öl in Litern. Der Kunde sieht, dass er für die Teile bezahlt, die eingebaut wurden.",
+    "req_4_title": "Entsorgung und Kleinmaterial",
+    "req_4_text": "Altöl, Altteile, Reifen: Entsorgungskosten gehören in eine eigene Zeile, ebenso Kleinmaterial, wenn Sie es berechnen.",
+    "req_5_title": "HU-Gebühren gesondert",
+    "req_5_text": "Führt eine Prüforganisation die Hauptuntersuchung im Namen des Kunden durch, ist die Prüfgebühr ein durchlaufender Posten ohne Umsatzsteuer. Weil Invoicor einen Steuersatz pro Rechnung hat, geben Sie dem Kunden dafür den Beleg der Prüforganisation oder eine eigene Rechnung mit 0 %.",
+    "req_6_title": "Auftrag und Pflichtangaben",
+    "req_6_text": "Auftragsnummer und Datum der Reparatur, fortlaufende Rechnungsnummer, Steuernummer oder USt-IdNr. und Zahlungsziel. Das Leistungsdatum steht in den Hinweisen.",
+    "what_to_include_outro": "Mit diesen Angaben stimmt die Rechnung mit dem Reparaturauftrag überein, und der Kunde hat einen sauberen Nachweis für das Serviceheft.",
+    "paper_label": "Kfz-Rechnung · Muster",
+    "sample_breakdown_title": "Muster einer Kfz-Rechnung",
+    "sample_breakdown_intro": "Werkstattrechnung für einen Privatkunden in Bochum: Bremsen vorn und Ölwechsel, Arbeitszeit und Teile getrennt. 19 % USt.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Bremsscheiben und -beläge vorn erneuert",
+        "qty": "1,8 Std.",
+        "rate": "98,00 €",
+        "amount": "176,40 €"
+      },
+      {
+        "description": "Bremsscheiben und Beläge vorn, Satz (Teilenr. 0986479C20)",
+        "qty": "1",
+        "rate": "189,90 €",
+        "amount": "189,90 €"
+      },
+      {
+        "description": "Ölwechsel inkl. Filter",
+        "qty": "0,5 Std.",
+        "rate": "98,00 €",
+        "amount": "49,00 €"
+      },
+      {
+        "description": "Motoröl 5W-30",
+        "qty": "5,2 l",
+        "rate": "14,50 €",
+        "amount": "75,40 €"
+      },
+      {
+        "description": "Ölfilter",
+        "qty": "1",
+        "rate": "12,80 €",
+        "amount": "12,80 €"
+      },
+      {
+        "description": "Altöl-Entsorgung",
+        "qty": "1",
+        "rate": "6,50 €",
+        "amount": "6,50 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "510,00 €",
+    "sample_breakdown_tax_label": "USt. 19 %",
+    "sample_breakdown_tax": "96,90 €",
+    "sample_breakdown_balance": "606,90 €",
+    "sample_breakdown_notes": "Fahrzeug: VW Golf VII, BO-KW 214, FIN WVWZZZAUZHW123456, km-Stand 118.430. Auftrag A-2026-512 vom 24.11.2026. Leistungsdatum: 24.11.2026. Zahlbar sofort bei Abholung oder innerhalb von 7 Tagen.",
+    "industry_notes_title": "Was Kfz-Werkstätten bei der Rechnung beachten",
+    "industry_notes": [
+      {
+        "title": "Austauschteile und Altteilsteuer",
+        "text": "Bauen Sie ein Austauschteil ein und behalten das Altteil, gehört der Wert des Altteils zur Bemessungsgrundlage. Viele Werkstätten setzen dafür eine Altteilsteuer an. Wie Sie das abbilden, klären Sie mit Ihrem Steuerberater."
+      },
+      {
+        "title": "Barzahlung am Tresen",
+        "text": "Zahlt der Kunde bar an der Theke und Sie nutzen dafür eine elektronische Registrierkasse, gelten die Regeln zur TSE. Invoicor ist keine Kasse; die Rechnung als PDF ersetzt sie nicht."
+      },
+      {
+        "title": "Firmenkunden und Flotten",
+        "text": "An Privatkunden bleibt das PDF in Ordnung. An Unternehmen ist es bis 31. Dezember 2026 mit Zustimmung erlaubt, bis Ende 2027 bei höchstens 800.000 € Vorjahresumsatz; ab 2028 braucht es E-Rechnungen. Invoicor erstellt keine E-Rechnungen."
+      }
+    ],
+    "mistakes_title": "Drei Fehler auf Kfz-Rechnungen",
+    "mistakes": [
+      {
+        "title": "Kein km-Stand",
+        "text": "Ohne km-Stand ist die Rechnung als Wartungsnachweis wenig wert, und bei Gewährleistungsfragen fehlt der Bezug. Er gehört in jede Werkstattrechnung."
+      },
+      {
+        "title": "Arbeitszeit als eine Summe",
+        "text": "„Arbeitslohn 4,2 Std.“ für drei Arbeiten lässt den Kunden raten. Jede Arbeit mit eigener Zeit zeigt, wofür er zahlt."
+      },
+      {
+        "title": "HU-Gebühr mit Umsatzsteuer",
+        "text": "Wird die Prüfgebühr der Prüforganisation als eigene Leistung mit 19 % abgerechnet, obwohl sie im Namen des Kunden verauslagt wurde, stimmt die Steuer nicht."
+      }
+    ],
+    "tip_title": "Ein Tipp für Werkstätten",
+    "pro_tip": "Speichern Sie Ihre häufigsten Arbeiten und Teile mit Preis als Produkte, etwa Ölwechsel, Bremsbeläge, Wischerblätter. Dann ist die Rechnung bei der Abholung in einer Minute fertig, und die Preise sind immer dieselben.",
+    "format_pdf_desc": "Ein PDF sieht auf jedem Gerät gleich aus, lässt sich nicht unbemerkt ändern und kann mit Aufmaß, Fotos oder Stundenzetteln in einer E-Mail verschickt werden.",
+    "faq_title": "Fragen zur Kfz-Rechnung",
+    "faqs": [
+      {
+        "question": "Was muss auf einer Werkstattrechnung stehen?",
+        "answer": "Neben den Pflichtangaben jeder Rechnung: Kennzeichen, Fahrzeug, km-Stand, jede Arbeit mit Zeit und jedes Teil mit Bezeichnung und Menge, dazu Entsorgung und Leistungsdatum."
+      },
+      {
+        "question": "Wie viel Umsatzsteuer berechnet eine Werkstatt?",
+        "answer": "19 % auf Arbeit und Teile. Als Kleinunternehmer nach §19 UStG weisen Sie keine Steuer aus und nennen die Befreiung."
+      },
+      {
+        "question": "Wie rechne ich die HU-Gebühr ab?",
+        "answer": "Verauslagen Sie sie im Namen des Kunden, ist sie ein durchlaufender Posten ohne Umsatzsteuer. Da Invoicor einen Steuersatz pro Rechnung hat, geben Sie dem Kunden den Beleg der Prüforganisation oder eine eigene Rechnung mit 0 %."
+      },
+      {
+        "question": "Kann ich Arbeitswerte statt Stunden nutzen?",
+        "answer": "Ja. Tragen Sie die Zahl der AW als Menge und den Preis pro AW als Satz ein, und nennen Sie in den Hinweisen, wie viele Minuten ein AW sind."
+      },
+      {
+        "question": "Ersetzt Invoicor eine Werkstattsoftware?",
+        "answer": "Nein. Fahrzeughistorie, Teilelager und Kasse hat Invoicor nicht. Es schreibt die Rechnung als PDF, zum Beispiel für eine kleine Werkstatt oder einen mobilen Kfz-Service."
+      }
+    ],
+    "cta_title": "Ihre Kfz-Rechnung",
+    "links_title": "Rechnungsarten für Werkstätten",
+    "related": [
+      {
+        "name": "Rechnung Hausmeisterservice",
+        "slug": "rechnung-hausmeisterservice"
+      },
+      {
+        "name": "Rechnung Heizung Sanitär",
+        "slug": "rechnung-heizung-sanitaer"
+      }
+    ],
+    "invoice_types": ["rechnung-lohn-und-material", "auslagen-weiterberechnen"]
+  },
+  {
+    "slug": "rechnung-coaching",
+    "translation_of": "life-coaching",
+    "niche": "Coaching-Rechnung",
+    "title": "Rechnung Coaching: Vorlage für Coaches | Invoicor",
+    "meta_description": "Coaching-Rechnung schreiben: Sitzungen mit Datum, Pakete, Ausfallhonorar und 19 % USt oder Kleinunternehmer. Muster für Privatklienten, als PDF erstellen.",
+    "h1": "Rechnung Coaching: Vorlage und Muster",
+    "subtitle": "Für Life-Coaches, Business-Coaches und systemische Coaches: Einzelsitzungen und Pakete abrechnen, Termine nennen, Ausfallhonorare regeln und die Umsatzsteuer richtig behandeln.",
+    "intro_paragraph": "Klienten bezahlen ein Coaching gern, wenn sie sehen, was sie bekommen haben: welche Sitzungen, wann, wie lange. Eine Coaching-Rechnung mit Terminen und dem gebuchten Paket ist schnell geprüft, auch von einem Arbeitgeber, der das Coaching bezahlt. Sie zeigt außerdem, dass es sich um Coaching handelt und nicht um Therapie.",
+    "include_title": "Was auf eine Coaching-Rechnung gehört",
+    "what_to_include_intro": "Privatklienten und Arbeitgeber prüfen Coaching-Rechnungen gegen die Vereinbarung. Diese Angaben machen das leicht.",
+    "req_1_title": "Sitzungen mit Datum und Dauer",
+    "req_1_text": "„Coaching-Sitzung, 60 Minuten, 6. November 2026“. Bei mehreren Terminen genügt eine Zeile pro Sitzung oder die Termine in den Hinweisen.",
+    "req_2_title": "Paket oder Einzelsitzung",
+    "req_2_text": "Haben Sie ein Paket verkauft, steht das Paket als eine Zeile mit der Zahl der Sitzungen. Was darüber hinausgeht, rechnen Sie einzeln ab.",
+    "req_3_title": "Format: vor Ort oder online",
+    "req_3_text": "Nennen Sie, ob die Sitzung in der Praxis, beim Klienten oder online stattfand. Bei Fahrten zum Klienten gehören die Fahrtkosten in eine eigene Zeile.",
+    "req_4_title": "Ausfallhonorar nach Vereinbarung",
+    "req_4_text": "Steht in Ihren Bedingungen ein Ausfallhonorar für kurzfristig abgesagte Termine, rechnen Sie es als eigene Zeile mit Datum ab. Ob darauf Umsatzsteuer anfällt, hängt von der Vereinbarung ab; klären Sie das mit Ihrem Steuerberater.",
+    "req_5_title": "Coaching, nicht Therapie",
+    "req_5_text": "Coaching ist keine Heilbehandlung und trägt 19 % Umsatzsteuer, wenn Sie nicht Kleinunternehmer sind. Steuerfrei ist nur eine Heilbehandlung durch Ärzte, Psychotherapeuten oder Heilpraktiker (§4 Nr. 14 UStG).",
+    "req_6_title": "Pflichtangaben",
+    "req_6_text": "Fortlaufende Rechnungsnummer, Steuernummer oder USt-IdNr., Leistungszeitraum und Zahlungsziel. Als Kleinunternehmer der Satz „Steuerbefreiung für Kleinunternehmer gemäß § 19 UStG“.",
+    "what_to_include_outro": "So deckt sich die Rechnung mit der Vereinbarung, und ein Arbeitgeber, der das Coaching übernimmt, kann sie ohne Nachfrage bezahlen.",
+    "paper_label": "Coaching-Rechnung · Muster",
+    "sample_breakdown_title": "Muster einer Coaching-Rechnung",
+    "sample_breakdown_intro": "Rechnung an eine Privatklientin in Hamburg: Erstgespräch, ein Paket mit fünf Sitzungen und eine zusätzliche Online-Sitzung. 19 % USt.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Erstgespräch, 90 Minuten, 3.11.2026",
+        "qty": "1",
+        "rate": "150,00 €",
+        "amount": "150,00 €"
+      },
+      {
+        "description": "Coaching-Paket, 5 Sitzungen à 60 Minuten (10.11.–1.12.2026)",
+        "qty": "5",
+        "rate": "120,00 €",
+        "amount": "600,00 €"
+      },
+      {
+        "description": "Zusätzliche Online-Sitzung, 60 Minuten, 8.12.2026",
+        "qty": "1",
+        "rate": "120,00 €",
+        "amount": "120,00 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "870,00 €",
+    "sample_breakdown_tax_label": "USt. 19 %",
+    "sample_breakdown_tax": "165,30 €",
+    "sample_breakdown_balance": "1.035,30 €",
+    "sample_breakdown_notes": "Leistungszeitraum: 3. November bis 8. Dezember 2026. Termine laut Vereinbarung vom 28.10.2026. Zahlbar innerhalb von 14 Tagen per Überweisung.",
+    "industry_notes_title": "Was Coaches bei der Rechnung beachten",
+    "industry_notes": [
+      {
+        "title": "Kleinunternehmer im Coaching",
+        "text": "Viele Coaches starten nebenberuflich. Lag Ihr Umsatz im Vorjahr bei höchstens 25.000 € und liegt er im laufenden Jahr bei höchstens 100.000 €, können Sie Kleinunternehmer nach §19 UStG sein: keine Umsatzsteuer, dafür der Hinweis auf die Befreiung."
+      },
+      {
+        "title": "Wenn der Arbeitgeber zahlt",
+        "text": "Übernimmt ein Unternehmen das Coaching für einen Mitarbeiter, ist das Unternehmen Ihr Auftraggeber und Rechnungsempfänger. Für Unternehmen gilt: PDF bis Ende 2026 mit Zustimmung, bis Ende 2027 bei bis zu 800.000 € Vorjahresumsatz, ab 2028 E-Rechnung. Invoicor erstellt keine E-Rechnungen."
+      },
+      {
+        "title": "Pakete im Voraus",
+        "text": "Bezahlt die Klientin ein Paket vorab, stellen Sie eine Rechnung über das Paket; die Steuer entsteht mit dem Zahlungseingang. Invoicor zählt verbrauchte Sitzungen nicht mit; das halten Sie selbst fest."
+      }
+    ],
+    "mistakes_title": "Drei Fehler auf Coaching-Rechnungen",
+    "mistakes": [
+      {
+        "title": "Keine Termine",
+        "text": "„Coaching November“ ohne Daten lässt offen, welche Sitzungen bezahlt werden. Die Termine gehören auf die Rechnung oder in die Hinweise."
+      },
+      {
+        "title": "Steuerfrei wie Therapie",
+        "text": "Coaching ist keine Heilbehandlung. Wer als Coach ohne Befreiung keine Umsatzsteuer ausweist, schuldet sie trotzdem."
+      },
+      {
+        "title": "Ausfallhonorar ohne Grundlage",
+        "text": "Ein Ausfallhonorar, das nicht vorher vereinbart war, führt zu Streit. Schreiben Sie es in Ihre Bedingungen und verweisen Sie auf der Rechnung darauf."
+      }
+    ],
+    "tip_title": "Ein Tipp für Coaches",
+    "pro_tip": "Schicken Sie die Rechnung nach der letzten Sitzung eines Pakets, zusammen mit einer kurzen Zusammenfassung der Ziele. Die Klientin bezahlt die Rechnung mit dem Gefühl, etwas abgeschlossen zu haben, und bucht eher ein Folgepaket.",
+    "format_pdf_desc": "Ein PDF sieht auf jedem Gerät gleich aus und lässt sich zusammen mit Ihrer Vereinbarung oder einer Teilnahmebestätigung für den Arbeitgeber verschicken.",
+    "faq_title": "Fragen zur Coaching-Rechnung",
+    "faqs": [
+      {
+        "question": "Muss ich als Coach Umsatzsteuer berechnen?",
+        "answer": "Ja, 19 %, wenn Sie nicht Kleinunternehmer nach §19 UStG sind. Coaching ist keine steuerfreie Heilbehandlung."
+      },
+      {
+        "question": "Wie schreibe ich eine Rechnung für ein Coaching-Paket?",
+        "answer": "Als eine Zeile mit der Zahl der Sitzungen und dem Paketpreis, die Termine in die Hinweise. Zusätzliche Sitzungen rechnen Sie einzeln ab."
+      },
+      {
+        "question": "Darf ich ein Ausfallhonorar berechnen?",
+        "answer": "Wenn es vorher vereinbart war, etwa in Ihren Bedingungen. Rechnen Sie es als eigene Zeile mit Datum ab; ob Umsatzsteuer anfällt, klären Sie mit Ihrem Steuerberater."
+      },
+      {
+        "question": "Kann ich Brutto-Preise eingeben?",
+        "answer": "Ja. Stellen Sie die Steuer in Invoicor auf inklusive, dann tippen Sie Ihre Preise wie auf Ihrer Preisliste und das PDF zeigt Netto, Steuer und Brutto."
+      },
+      {
+        "question": "Wie rechne ich mit einem Arbeitgeber ab?",
+        "answer": "Die Rechnung geht an das Unternehmen, das den Auftrag erteilt hat; den Namen des Mitarbeiters schreiben Sie in die Beschreibung oder Hinweise. Für Unternehmen gelten ab 2027/2028 die Regeln zur E-Rechnung."
+      }
+    ],
+    "cta_title": "Ihre Coaching-Rechnung",
+    "links_title": "Rechnungsarten für Coaches",
+    "related": [
+      {
+        "name": "Rechnung Unternehmensberatung",
+        "slug": "rechnung-unternehmensberatung"
+      },
+      {
+        "name": "Rechnung Musikunterricht",
+        "slug": "rechnung-musikunterricht"
+      }
+    ],
+    "invoice_types": ["rechnung-dienstleistung", "stundenrechnung", "anzahlungsrechnung"],
+    "industry": "rechnungsprogramm-berater-coaches"
   }
 ]
