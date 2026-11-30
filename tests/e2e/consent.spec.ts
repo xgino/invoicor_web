@@ -129,3 +129,23 @@ test("StatsUp counts page changes inside the site, without consent", async ({ pa
     .toEqual(["/templates"]);
   expect(attempted).toEqual([]); // still no Google Analytics or PostHog
 });
+
+test("from a Meta ad, App Store links say so (ct=meta-…), also without consent", async ({
+  page,
+}) => {
+  const attempted = await trackAnalytics(page);
+  await page.route(/apps\.apple\.com/, (route) => route.abort());
+  await page.goto("/?utm_source=meta&utm_medium=paid");
+  await expect(page.getByRole("dialog", { name: /cookies/i })).toBeVisible(); // no choice made
+  await page.evaluate(() => document.addEventListener("click", (e) => e.preventDefault()));
+  const link = page.locator('a[href*="apps.apple.com"]:visible').first();
+  await link.click();
+  await expect(link).toHaveAttribute("href", /[?&]ct=meta-/);
+  expect(attempted).toEqual([]); // nothing sent to Meta, Google or PostHog
+
+  await page.goto("/"); // a visit not from an ad: links unchanged
+  await page.evaluate(() => document.addEventListener("click", (e) => e.preventDefault()));
+  const plain = page.locator('a[href*="apps.apple.com"]:visible').first();
+  await plain.click();
+  await expect(plain).not.toHaveAttribute("href", /ct=meta-/);
+});

@@ -12,6 +12,7 @@ import {
   STATSUP_SITE_ID,
 } from "@/lib/config";
 import { getServerConsent, readConsent, subscribeConsent } from "@/lib/consent";
+import { AdCampaign } from "./AdCampaign";
 import { ClickTracker } from "./ClickTracker";
 import { StatsUpPages } from "./StatsUpPages";
 
@@ -40,6 +41,8 @@ export function Analytics() {
     <>
       <Script src={STATSUP_SCRIPT} data-site={STATSUP_SITE_ID} strategy="lazyOnload" />
       <StatsUpPages />
+      {/* Every visitor too: App Store links from an ad get e.g. ct=meta-hero (no storage, no cookie). */}
+      <AdCampaign />
     </>
   );
   if (consent !== "granted") return statsup;
