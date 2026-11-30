@@ -19,6 +19,7 @@ export type PageKey =
   | "help"
   | "about"
   | "contact"
+  | "affiliate"
   // The document generator pages (G2–G10), English at /free-…-generator, local where written.
   | "receipt"
   | "estimate"
@@ -210,6 +211,19 @@ export const ROUTES: Record<PageKey, Partial<Record<Locale, string>>> = {
     sv: "/sv/om-oss",
     da: "/da/om-os",
     nb: "/nb/om-oss",
+  },
+  // The affiliate program (P6): the languages where local creators look for one (search check
+  // 2026-11-30); Italian and Norwegian parked (no local affiliate demand).
+  affiliate: {
+    en: "/affiliate",
+    de: "/de/partnerprogramm",
+    fr: "/fr/affiliation",
+    es: "/es/programa-de-afiliados",
+    nl: "/nl/affiliate-programma",
+    pt: "/pt/programa-de-afiliados",
+    pl: "/pl/program-partnerski",
+    sv: "/sv/affiliateprogram",
+    da: "/da/affiliateprogram",
   },
   contact: {
     en: "/contact",

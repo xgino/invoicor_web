@@ -4100,7 +4100,7 @@
 
 ## P1–P9 in Italian
 
-[ ] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 3/8 live in it
+[ ] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 3/5 live in it
 
 - **For every home page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every hub page:** The same facts (BRAND.md §10), written naturally in that language.
@@ -4116,19 +4116,9 @@
 - **Search words:** the Italian term for "invoice app iphone"
 - **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### P2-it · /templates → Italian
+- ~~**P2-it** /templates~~ skipped in it: parked 2026-11-30 (it): no it templates pages (every D and T row in it was parked in batches 4–7), so a hub would list nothing; it appears by itself with the first page
 
-- [ ] **Live in it**
-- **English page:** [invoice templates](https://invoicor.com/templates) (live: use it as the source)
-- **Search words:** the Italian term for "invoice templates"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### P3-it · /industries → Italian
-
-- [ ] **Live in it**
-- **English page:** [invoicing software by industry](https://invoicor.com/industries) (live: use it as the source)
-- **Search words:** the Italian term for "invoicing software by industry"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**P3-it** /industries~~ skipped in it: parked 2026-11-30 (it): no it industries pages (every I row in it was parked in batches 4–7), so a hub would list nothing; it appears by itself with the first page
 
 ### P5-it · /help → Italian
 
@@ -4137,12 +4127,7 @@
 - **Search words:** the Italian term for "invoicor help"
 - **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### P6-it · /affiliate → Italian
-
-- [ ] **Live in it**
-- **English page:** [invoicor affiliate program](https://invoicor.com/affiliate) (live: use it as the source)
-- **Search words:** the Italian term for "invoicor affiliate program"
-- **Write:** the live page rewritten for Italy, Switzerland (IT): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**P6-it** /affiliate~~ skipped in it: parked 2026-11-30 (demand gate, it): no Italian invoicing vendor (Fatture in Cloud, Aruba, Zucchetti) runs an affiliate program; no local demand
 
 ### P7-it · /terms → Italian
 
@@ -4210,14 +4195,8 @@
 
 ## P20–P20 in Italian
 
-[ ] The guides hub · 0/1 live in it
+[ ] The guides hub · 0/0 live in it
 
 - **For every hub page:** The same facts (BRAND.md §10), written naturally in that language.
 
-### P20-it · /guides → Italian
-
-- [ ] **Live in it**
-- **English page:** [invoicing guides](https://invoicor.com/guides) (live: use it as the source)
-- **Search words:** the Italian term for "invoicing guides"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). The hub of the GU guides (RULES.md §5 P, hubs): H1, a 2–3 sentence intro, a card per guide (from the data), a short explainer that walks an invoice from quote to payment and links each guide at its step, FAQ (3–5), one CTA. JSON-LD CollectionPage with an ItemList.
-- **Don't:** The templates hub (/templates) and the tools hub (/tools): link them.
+- ~~**P20-it** /guides~~ skipped in it: parked 2026-11-30 (it): no it guides pages (every GU row in it was parked in batches 4–7), so a hub would list nothing; it appears by itself with the first page

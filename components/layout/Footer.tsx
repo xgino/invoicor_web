@@ -15,6 +15,7 @@ import { CHROME } from "@/lib/i18n/chrome";
 import { GUIDE_TEXT } from "@/lib/i18n/pages/content/guides";
 import { DEFAULT_LOCALE, type Locale } from "@/lib/i18n/config";
 import { TRUST } from "@/lib/i18n/pages/trust";
+import { AFFILIATE_TEXT } from "@/lib/i18n/pages/affiliate";
 import { ROUTES } from "@/lib/i18n/routes";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 
@@ -293,6 +294,11 @@ function LocalizedFooter({ locale }: { locale: Exclude<Locale, "en"> }) {
               <Item href={ROUTES.contact[locale] ?? "/contact"} track="contact">
                 {TRUST[locale].contact.crumb}
               </Item>
+              {ROUTES.affiliate[locale] && AFFILIATE_TEXT[locale] && (
+                <Item href={ROUTES.affiliate[locale]!} track="affiliate">
+                  {AFFILIATE_TEXT[locale]!.crumb}
+                </Item>
+              )}
               <li>
                 <a
                   href={`mailto:${CONTACT_EMAIL}`}

@@ -4071,7 +4071,7 @@
 
 ## P1–P9 in Portuguese
 
-[ ] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 3/8 live in pt
+[ ] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 4/6 live in pt
 
 - **For every home page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every hub page:** The same facts (BRAND.md §10), written naturally in that language.
@@ -4087,19 +4087,9 @@
 - **Search words:** the Portuguese term for "invoice app iphone"
 - **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### P2-pt · /templates → Portuguese
+- ~~**P2-pt** /templates~~ skipped in pt: parked 2026-11-30 (pt): no pt templates pages (every D and T row in pt was parked in batches 4–7), so a hub would list nothing; it appears by itself with the first page
 
-- [ ] **Live in pt**
-- **English page:** [invoice templates](https://invoicor.com/templates) (live: use it as the source)
-- **Search words:** the Portuguese term for "invoice templates"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### P3-pt · /industries → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [invoicing software by industry](https://invoicor.com/industries) (live: use it as the source)
-- **Search words:** the Portuguese term for "invoicing software by industry"
-- **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**P3-pt** /industries~~ skipped in pt: parked 2026-11-30 (pt): no pt industries pages (every I row in pt was parked in batches 4–7), so a hub would list nothing; it appears by itself with the first page
 
 ### P5-pt · /help → Portuguese
 
@@ -4110,7 +4100,7 @@
 
 ### P6-pt · /affiliate → Portuguese
 
-- [ ] **Live in pt**
+- [x] **Live in pt**: /pt/programa-de-afiliados
 - **English page:** [invoicor affiliate program](https://invoicor.com/affiliate) (live: use it as the source)
 - **Search words:** the Portuguese term for "invoicor affiliate program"
 - **Write:** the live page rewritten for Portugal (PT-PT); Brazil only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -4181,14 +4171,8 @@
 
 ## P20–P20 in Portuguese
 
-[ ] The guides hub · 0/1 live in pt
+[ ] The guides hub · 0/0 live in pt
 
 - **For every hub page:** The same facts (BRAND.md §10), written naturally in that language.
 
-### P20-pt · /guides → Portuguese
-
-- [ ] **Live in pt**
-- **English page:** [invoicing guides](https://invoicor.com/guides) (live: use it as the source)
-- **Search words:** the Portuguese term for "invoicing guides"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). The hub of the GU guides (RULES.md §5 P, hubs): H1, a 2–3 sentence intro, a card per guide (from the data), a short explainer that walks an invoice from quote to payment and links each guide at its step, FAQ (3–5), one CTA. JSON-LD CollectionPage with an ItemList.
-- **Don't:** The templates hub (/templates) and the tools hub (/tools): link them.
+- ~~**P20-pt** /guides~~ skipped in pt: parked 2026-11-30 (pt): no pt guides pages (every GU row in pt was parked in batches 4–7), so a hub would list nothing; it appears by itself with the first page

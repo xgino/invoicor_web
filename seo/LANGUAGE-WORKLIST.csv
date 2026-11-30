@@ -28,42 +28,23 @@ order,version_id,page_id,english_url,lang,state,suggested,local_url,local_keywor
 27,T47-es,T47,/templates/copywriting,es,planned,write,/es/plantillas/factura-redactor,factura redactor,9/10
 28,T48-es,T48,/templates/social-media-management,es,planned,write,/es/plantillas/factura-community-manager,factura community manager,9/10
 29,T145-es,T145,/templates/architect,es,planned,write,/es/plantillas/factura-arquitecto,factura arquitecto honorarios,9/10
-30,P2-it,P2,/templates,it,missing,write,,,7/10
-31,P2-pt,P2,/templates,pt,missing,write,,,7/10
-32,P2-pl,P2,/templates,pl,missing,write,,,7/10
-33,P3-it,P3,/industries,it,missing,write,,,7/10
-34,P3-pt,P3,/industries,pt,missing,write,,,7/10
-35,P3-pl,P3,/industries,pl,missing,write,,,7/10
-36,P6-de,P6,/affiliate,de,missing,write,,,0/10
-37,P6-es,P6,/affiliate,es,missing,write,,,0/10
-38,P6-fr,P6,/affiliate,fr,missing,write,,,0/10
-39,P6-nl,P6,/affiliate,nl,missing,write,,,0/10
-40,P6-sv,P6,/affiliate,sv,missing,write,,,0/10
-41,P6-da,P6,/affiliate,da,missing,write,,,0/10
-42,P6-nb,P6,/affiliate,nb,missing,write,,,0/10
-43,P6-it,P6,/affiliate,it,missing,write,,,0/10
-44,P6-pt,P6,/affiliate,pt,missing,write,,,0/10
-45,P6-pl,P6,/affiliate,pl,missing,write,,,0/10
-46,P7-de,P7,/terms,de,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-47,P7-es,P7,/terms,es,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-48,P7-fr,P7,/terms,fr,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-49,P7-nl,P7,/terms,nl,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-50,P7-sv,P7,/terms,sv,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-51,P7-da,P7,/terms,da,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-52,P7-nb,P7,/terms,nb,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-53,P7-it,P7,/terms,it,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-54,P7-pt,P7,/terms,pt,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-55,P7-pl,P7,/terms,pl,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-56,P8-de,P8,/privacy,de,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-57,P8-es,P8,/privacy,es,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-58,P8-fr,P8,/privacy,fr,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-59,P8-nl,P8,/privacy,nl,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-60,P8-sv,P8,/privacy,sv,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-61,P8-da,P8,/privacy,da,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-62,P8-nb,P8,/privacy,nb,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-63,P8-it,P8,/privacy,it,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-64,P8-pt,P8,/privacy,pt,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-65,P8-pl,P8,/privacy,pl,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-66,P20-it,P20,/guides,it,missing,write,,,7/10
-67,P20-pt,P20,/guides,pt,missing,write,,,7/10
-68,P20-pl,P20,/guides,pl,missing,write,,,7/10
+30,P7-de,P7,/terms,de,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+31,P7-es,P7,/terms,es,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+32,P7-fr,P7,/terms,fr,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+33,P7-nl,P7,/terms,nl,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+34,P7-sv,P7,/terms,sv,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+35,P7-da,P7,/terms,da,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+36,P7-nb,P7,/terms,nb,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+37,P7-it,P7,/terms,it,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+38,P7-pt,P7,/terms,pt,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+39,P7-pl,P7,/terms,pl,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+40,P8-de,P8,/privacy,de,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+41,P8-es,P8,/privacy,es,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+42,P8-fr,P8,/privacy,fr,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+43,P8-nl,P8,/privacy,nl,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+44,P8-sv,P8,/privacy,sv,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+45,P8-da,P8,/privacy,da,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+46,P8-nb,P8,/privacy,nb,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+47,P8-it,P8,/privacy,it,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+48,P8-pt,P8,/privacy,pt,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+49,P8-pl,P8,/privacy,pl,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10

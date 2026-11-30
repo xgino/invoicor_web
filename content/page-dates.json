@@ -8,8 +8,8 @@
     "hash": "b16e2970bc6b3959"
   },
   "/affiliate": {
-    "updated": "2026-11-18",
-    "hash": "4af0e72654ec8f7e"
+    "updated": "2026-11-30",
+    "hash": "4d2acc57e93643c4"
   },
   "/android": {
     "updated": "2026-11-18",
@@ -175,6 +175,10 @@
     "updated": "2026-11-18",
     "hash": "d011b05c4963e3df"
   },
+  "/da/affiliateprogram": {
+    "updated": "2026-11-30",
+    "hash": "2527a1bff8f25405"
+  },
   "/da/android": {
     "updated": "2026-11-18",
     "hash": "fc0f2ed51d886e35"
@@ -280,8 +284,8 @@
     "hash": "7812039cd9af67ea"
   },
   "/da/kontakt": {
-    "updated": "2026-11-28",
-    "hash": "ed512db37f2a758c"
+    "updated": "2026-11-30",
+    "hash": "ab382c533511b501"
   },
   "/da/krav-til-faktura": {
     "updated": "2026-11-29",
@@ -596,8 +600,8 @@
     "hash": "e881084e635b62e0"
   },
   "/de/kontakt": {
-    "updated": "2026-11-28",
-    "hash": "c79061714e36e2d4"
+    "updated": "2026-11-30",
+    "hash": "3b7311d52586b98b"
   },
   "/de/kostenvoranschlag-erstellen": {
     "updated": "2026-11-29",
@@ -606,6 +610,10 @@
   "/de/lieferschein-erstellen": {
     "updated": "2026-11-29",
     "hash": "e862b5fd312c485d"
+  },
+  "/de/partnerprogramm": {
+    "updated": "2026-11-30",
+    "hash": "5599f46b3a5a5df0"
   },
   "/de/proforma-rechnung-erstellen": {
     "updated": "2026-11-29",
@@ -856,8 +864,8 @@
     "hash": "7ea910c65fff0b1f"
   },
   "/es/contacto": {
-    "updated": "2026-11-28",
-    "hash": "236b1ae2bcc946e8"
+    "updated": "2026-11-30",
+    "hash": "5b4fcf5bc3b81de8"
   },
   "/es/crear-factura": {
     "updated": "2026-11-28",
@@ -1095,6 +1103,10 @@
     "updated": "2026-11-28",
     "hash": "40bbf49257e81922"
   },
+  "/es/programa-de-afiliados": {
+    "updated": "2026-11-30",
+    "hash": "6f5f081352cb0c14"
+  },
   "/es/requisitos-factura": {
     "updated": "2026-11-29",
     "hash": "1f041851c5b8da62"
@@ -1159,6 +1171,10 @@
     "updated": "2026-11-28",
     "hash": "124cf2b0ba0a9bc1"
   },
+  "/fr/affiliation": {
+    "updated": "2026-11-30",
+    "hash": "3f073078cd5d8328"
+  },
   "/fr/aide": {
     "updated": "2026-11-18",
     "hash": "671d62c4f55616d3"
@@ -1180,8 +1196,8 @@
     "hash": "5f23f1975858c412"
   },
   "/fr/contact": {
-    "updated": "2026-11-28",
-    "hash": "b57f7bf3b8b9d7c6"
+    "updated": "2026-11-30",
+    "hash": "8e832a7cf666a1c3"
   },
   "/fr/creer-un-recu": {
     "updated": "2026-11-29",
@@ -2179,6 +2195,10 @@
     "updated": "2026-11-18",
     "hash": "335b78eb6cc2c05d"
   },
+  "/nl/affiliate-programma": {
+    "updated": "2026-11-30",
+    "hash": "c6d0777c49303953"
+  },
   "/nl/android": {
     "updated": "2026-11-18",
     "hash": "683bb571708ad2d7"
@@ -2208,8 +2228,8 @@
     "hash": "91286864fc2c62e1"
   },
   "/nl/contact": {
-    "updated": "2026-11-28",
-    "hash": "d624c8ef9e757fee"
+    "updated": "2026-11-30",
+    "hash": "28c9a4f4ad84f313"
   },
   "/nl/creditnota-maken": {
     "updated": "2026-11-29",
@@ -2480,8 +2500,8 @@
     "hash": "6ea1673be031ee59"
   },
   "/pl/kontakt": {
-    "updated": "2026-11-28",
-    "hash": "15ab31a66b14a4fe"
+    "updated": "2026-11-30",
+    "hash": "241c5a10a4d4af4c"
   },
   "/pl/kosztorys": {
     "updated": "2026-11-29",
@@ -2555,6 +2575,10 @@
     "updated": "2026-11-18",
     "hash": "db110ea7744f5255"
   },
+  "/pl/program-partnerski": {
+    "updated": "2026-11-30",
+    "hash": "c5e590ea891365b6"
+  },
   "/pl/wystaw-fakture": {
     "updated": "2026-11-28",
     "hash": "1b2d0925478d2bd6"
@@ -2580,8 +2604,8 @@
     "hash": "49115f9353d37dcc"
   },
   "/pt/contacto": {
-    "updated": "2026-11-28",
-    "hash": "5bf5d1a139785453"
+    "updated": "2026-11-30",
+    "hash": "76e4fcdd12d7deaa"
   },
   "/pt/criar-fatura": {
     "updated": "2026-11-28",
@@ -2639,6 +2663,10 @@
     "updated": "2026-11-29",
     "hash": "900cba02de4d8bdc"
   },
+  "/pt/programa-de-afiliados": {
+    "updated": "2026-11-30",
+    "hash": "70a8d456f376eb56"
+  },
   "/pt/sobre-nos": {
     "updated": "2026-11-28",
     "hash": "9eae2f0a95671120"
@@ -2650,6 +2678,10 @@
   "/sv": {
     "updated": "2026-11-18",
     "hash": "3362f8bea88943e7"
+  },
+  "/sv/affiliateprogram": {
+    "updated": "2026-11-30",
+    "hash": "facb5b27269453a5"
   },
   "/sv/android": {
     "updated": "2026-11-18",
@@ -2720,8 +2752,8 @@
     "hash": "f985b2a7dcf0a190"
   },
   "/sv/kontakt": {
-    "updated": "2026-11-28",
-    "hash": "066e8520b9e5061d"
+    "updated": "2026-11-30",
+    "hash": "5d111c34e3cc88bf"
   },
   "/sv/kreditfaktura": {
     "updated": "2026-11-29",

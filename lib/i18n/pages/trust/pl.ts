@@ -133,7 +133,7 @@ export const pl: TrustDict = {
     relatedLinks: {
       privacy: "polityka prywatności (po angielsku)",
       terms: "regulamin (po angielsku)",
-      affiliate: "program partnerski (po angielsku)",
+      affiliate: "program partnerski",
       about: "o nas",
     },
     companyEyebrow: "Dane firmy",

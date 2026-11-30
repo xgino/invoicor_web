@@ -63,7 +63,8 @@ export interface TrustDict {
     /** Four, in this order: bug, subscriptions, data, affiliates. */
     topics: [Item, Item, Item, Item];
     related: string;
-    /** Privacy, terms and the affiliate program are English-only pages: say so in other languages. */
+    /** Privacy and terms are English-only pages: say so in other languages. The affiliate program
+     * too, where it isn't written in the language (it, nb; lib/i18n/routes.ts). */
     relatedLinks: { privacy: string; terms: string; affiliate: string; about: string };
     companyEyebrow: string;
     companyTitle: string;

@@ -4374,7 +4374,7 @@
 
 ## P1–P9 in Danish
 
-[ ] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 5/8 live in da
+[ ] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 6/8 live in da
 
 - **For every home page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every hub page:** The same facts (BRAND.md §10), written naturally in that language.
@@ -4413,7 +4413,7 @@
 
 ### P6-da · /affiliate → Danish
 
-- [ ] **Live in da**
+- [x] **Live in da**: /da/affiliateprogram
 - **English page:** [invoicor affiliate program](https://invoicor.com/affiliate) (live: use it as the source)
 - **Search words:** the Danish term for "invoicor affiliate program"
 - **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.

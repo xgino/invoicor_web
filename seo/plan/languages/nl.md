@@ -4342,7 +4342,7 @@
 
 ## P1–P9 in Dutch
 
-[ ] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 5/8 live in nl
+[ ] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 6/8 live in nl
 
 - **For every home page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every hub page:** The same facts (BRAND.md §10), written naturally in that language.
@@ -4381,7 +4381,7 @@
 
 ### P6-nl · /affiliate → Dutch
 
-- [ ] **Live in nl**
+- [x] **Live in nl**: /nl/affiliate-programma
 - **English page:** [invoicor affiliate program](https://invoicor.com/affiliate) (live: use it as the source)
 - **Search words:** the Dutch term for "invoicor affiliate program"
 - **Write:** the live page rewritten for Netherlands, Belgium (NL): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.

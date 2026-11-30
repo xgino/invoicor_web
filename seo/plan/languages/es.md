@@ -4458,7 +4458,7 @@
 
 ## P1–P9 in Spanish
 
-[ ] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 5/8 live in es
+[ ] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 6/8 live in es
 
 - **For every home page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every hub page:** The same facts (BRAND.md §10), written naturally in that language.
@@ -4497,7 +4497,7 @@
 
 ### P6-es · /affiliate → Spanish
 
-- [ ] **Live in es**
+- [x] **Live in es**: /es/programa-de-afiliados
 - **English page:** [invoicor affiliate program](https://invoicor.com/affiliate) (live: use it as the source)
 - **Search words:** the Spanish term for "invoicor affiliate program"
 - **Write:** the live page rewritten for Spain first; Latin America only with care: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.

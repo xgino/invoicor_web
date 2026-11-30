@@ -4242,7 +4242,7 @@
 
 ## P1–P9 in Swedish
 
-[ ] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 5/8 live in sv
+[ ] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 6/8 live in sv
 
 - **For every home page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every hub page:** The same facts (BRAND.md §10), written naturally in that language.
@@ -4281,7 +4281,7 @@
 
 ### P6-sv · /affiliate → Swedish
 
-- [ ] **Live in sv**
+- [x] **Live in sv**: /sv/affiliateprogram
 - **English page:** [invoicor affiliate program](https://invoicor.com/affiliate) (live: use it as the source)
 - **Search words:** the Swedish term for "invoicor affiliate program"
 - **Write:** the live page rewritten for Sweden: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.

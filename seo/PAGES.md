@@ -7,7 +7,7 @@
 > Is a key taken? `npm run pages -- --check "plumbing deposit invoice"` (`--lang de` for German).
 > The site test fails when this file or the CSV is behind the site.
 
-**814 live pages** · last change 2026-11-30 · 639 more planned in [PLAN.md](PLAN.md)
+**822 live pages** · last change 2026-11-30 · 639 more planned in [PLAN.md](PLAN.md)
 
 ## Counts
 
@@ -19,16 +19,16 @@
 | /industries | 48 | industry 47, hub 1 |
 | /templates | 82 | template 65, template (invoice type) 16, hub 1 |
 | /tools | 17 | tool 17 |
-| /da | 79 | tool 14, industry 12, template (invoice type) 11, template (trade) 10, guide 9, template 7, generator 5, hub 3, country 2, trust 2, local topic 1, home 1, support 1, android 1 |
-| /de | 89 | industry 19, template 16, tool 14, template (invoice type) 12, guide 9, generator 7, hub 3, country 2, local topic 2, trust 2, home 1, support 1, android 1 |
-| /es | 77 | tool 15, industry 11, template (trade) 10, template 9, template (invoice type) 8, guide 8, generator 5, hub 3, country 2, trust 2, local topic 1, home 1, support 1, android 1 |
-| /fr | 89 | tool 15, template 13, template (invoice type) 12, industry 12, template (trade) 10, guide 9, generator 8, hub 3, country 2, trust 2, home 1, support 1, android 1 |
+| /da | 80 | tool 14, industry 12, template (invoice type) 11, template (trade) 10, guide 9, template 7, generator 5, hub 3, country 2, trust 2, local topic 1, home 1, support 1, program 1, android 1 |
+| /de | 90 | industry 19, template 16, tool 14, template (invoice type) 12, guide 9, generator 7, hub 3, country 2, local topic 2, trust 2, home 1, support 1, program 1, android 1 |
+| /es | 78 | tool 15, industry 11, template (trade) 10, template 9, template (invoice type) 8, guide 8, generator 5, hub 3, country 2, trust 2, local topic 1, home 1, support 1, program 1, android 1 |
+| /fr | 90 | tool 15, template 13, template (invoice type) 12, industry 12, template (trade) 10, guide 9, generator 8, hub 3, country 2, trust 2, home 1, support 1, program 1, android 1 |
 | /it | 24 | tool 14, generator 5, trust 2, home 1, support 1, android 1 |
 | /nb | 52 | tool 14, template (trade) 10, guide 8, generator 4, template (invoice type) 3, hub 3, industry 2, country 2, trust 2, template 1, home 1, support 1, android 1 |
-| /nl | 72 | tool 14, template (trade) 10, template (invoice type) 10, template 9, guide 9, generator 6, industry 4, hub 3, country 2, trust 2, home 1, support 1, android 1 |
-| /pl | 25 | tool 14, generator 6, trust 2, home 1, support 1, android 1 |
-| /pt | 19 | tool 13, trust 2, generator 1, home 1, support 1, android 1 |
-| /sv | 52 | tool 14, template (invoice type) 11, guide 9, generator 5, industry 3, hub 3, country 2, trust 2, home 1, support 1, android 1 |
+| /nl | 73 | tool 14, template (trade) 10, template (invoice type) 10, template 9, guide 9, generator 6, industry 4, hub 3, country 2, trust 2, home 1, support 1, program 1, android 1 |
+| /pl | 26 | tool 14, generator 6, trust 2, home 1, support 1, program 1, android 1 |
+| /pt | 20 | tool 13, trust 2, generator 1, home 1, support 1, program 1, android 1 |
+| /sv | 53 | tool 14, template (invoice type) 11, guide 9, generator 5, industry 3, hub 3, country 2, trust 2, home 1, support 1, program 1, android 1 |
 
 ## Languages
 
@@ -50,12 +50,12 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | home | yes | 1 | 1 |  |
 | hub | yes, en-only | 5 | 0–3 | 9 |
 | support | yes | 1 | 1 |  |
-| program | yes | 1 | 0 | 10 |
+| program | yes | 1 | 0–1 | 2 |
 | legal | yes | 2 | 0 | 20 |
 | android | yes | 1 | 1 |  |
 | trust | yes | 2 | 2 |  |
 
-**1183 language versions still to write** for live pages.
+**1175 language versions still to write** for live pages.
 
 ### invoicor.com: page type × language
 
@@ -74,7 +74,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 | home | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 | hub | 5 | 3 | 3 | 3 | 3 | · | · | · | 3 | 3 | 3 |
 | support | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
-| program | 1 | · | · | · | · | · | · | · | · | · | · |
+| program | 1 | 1 | 1 | 1 | 1 | · | 1 | 1 | 1 | 1 | · |
 | legal | 2 | · | · | · | · | · | · | · | · | · | · |
 | android | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 | trust | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 |
@@ -83,7 +83,7 @@ in its own language, **en-only** = stays English. Which live page misses which l
 
 | Date | Pages | What |
 |---|---|---|
-| 2026-11-30 | 45 | translations 45 (6 languages: template 43, industry 2) |
+| 2026-11-30 | 53 | translations 53 (9 languages: template 43, program 8, industry 2) |
 | 2026-11-29 | 311 | country 16, tool 13, translations 282 (10 languages: tool 101, guide 61, industry 51, generator 42, country 14, hub 7, local topic 4, template (invoice type) 2) |
 | 2026-11-28 | 197 | compare 16, template 15, guide 10, generator 8, country 7, industry 4, hub 2, translations 135 (10 languages: template (invoice type) 53, template (trade) 50, trust 20, industry 10, template 2) |
 | 2026-11-27 | 54 | template (invoice type) 16, trust 2, translations 36 (7 languages: hub 14, template (invoice type) 12, template 10) |
@@ -375,11 +375,12 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /tools/stripe-fee-calculator | stripe fee calculator | tool | yes | 2026-11-29 |
 | /tools/vat-calculator | vat calculator | tool | yes | 2026-11-18 |
 
-### /da (79)
+### /da (80)
 
 | URL | Key | Type | Languages | Made |
 |---|---|---|---|---|
 | /da | faktura-app til iphone | home | yes | 2026-11-18 |
+| /da/affiliateprogram | affiliate program regnskabsprogram | program | yes | 2026-11-30 |
 | /da/android | invoicor til android: kommer snart | android | yes | 2026-11-18 |
 | /da/brancher | faktureringsprogram efter branche | hub | yes | 2026-11-27 |
 | /da/brancher/fakturaprogram-haandvaerker | fakturaprogram håndværker | industry | yes | 2026-11-29 |
@@ -459,7 +460,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /da/vaerktoejer/stripe-gebyrer | stripe gebyrer | tool | yes | 2026-11-29 |
 | /da/vaerktoejer/timeberegner | timeberegner: beregn timer til fakturaen | tool | yes | 2026-11-18 |
 
-### /de (89)
+### /de (90)
 
 | URL | Key | Type | Languages | Made |
 |---|---|---|---|---|
@@ -493,6 +494,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /de/kontakt | invoicor kontakt | trust | yes | 2026-11-28 |
 | /de/kostenvoranschlag-erstellen | kostenvoranschlag erstellen | generator | yes | 2026-11-29 |
 | /de/lieferschein-erstellen | lieferschein erstellen | generator | yes | 2026-11-29 |
+| /de/partnerprogramm | partnerprogramm rechnungsprogramm | program | yes | 2026-11-30 |
 | /de/proforma-rechnung-erstellen | proforma rechnung erstellen | generator | yes | 2026-11-29 |
 | /de/quittung-erstellen | quittung erstellen | generator | yes | 2026-11-29 |
 | /de/ratgeber | ratgeber rechnung | hub | yes | 2026-11-29 |
@@ -553,7 +555,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /de/vorlagen/subunternehmer-rechnung | subunternehmer rechnung | template (invoice type) | yes | 2026-11-27 |
 | /de/vorlagen/teilrechnung | teilrechnung | template (invoice type) | yes | 2026-11-27 |
 
-### /es (77)
+### /es (78)
 
 | URL | Key | Type | Languages | Made |
 |---|---|---|---|---|
@@ -620,6 +622,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /es/plantillas/factura-sin-iva | factura sin iva | template (invoice type) | yes | 2026-11-28 |
 | /es/plantillas/factura-subcontratista | factura inversión del sujeto pasivo | template (invoice type) | yes | 2026-11-28 |
 | /es/plantillas/factura-taller-mecanico | factura taller mecánico | template (trade) | yes | 2026-11-28 |
+| /es/programa-de-afiliados | programa de afiliados software facturación | program | yes | 2026-11-30 |
 | /es/requisitos-factura | requisitos de una factura | country | local | 2026-11-29 |
 | /es/sectores | programa de facturación por sector | hub | yes | 2026-11-27 |
 | /es/sectores/programa-facturacion-carpinteros | programa facturación carpintería | industry | yes | 2026-11-29 |
@@ -635,12 +638,13 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /es/sectores/programa-facturacion-reformas | programa facturación reformas | industry | yes | 2026-11-29 |
 | /es/sobre-nosotros | quiénes somos invoicor | trust | yes | 2026-11-28 |
 
-### /fr (89)
+### /fr (90)
 
 | URL | Key | Type | Languages | Made |
 |---|---|---|---|---|
 | /fr | application facture iphone | home | yes | 2026-11-18 |
 | /fr/a-propos | à propos d'invoicor | trust | yes | 2026-11-28 |
+| /fr/affiliation | programme d'affiliation logiciel de facturation | program | yes | 2026-11-30 |
 | /fr/aide | aide et questions fréquentes | support | yes | 2026-11-18 |
 | /fr/android | invoicor pour android : bientôt disponible | android | yes | 2026-11-18 |
 | /fr/bon-d-intervention | bon d'intervention | generator | yes | 2026-11-29 |
@@ -815,11 +819,12 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /nb/verktoy/stripe-gebyrer | stripe gebyrer | tool | yes | 2026-11-29 |
 | /nb/verktoy/timekalkulator | timekalkulator: regne ut timer til fakturaen | tool | yes | 2026-11-18 |
 
-### /nl (72)
+### /nl (73)
 
 | URL | Key | Type | Languages | Made |
 |---|---|---|---|---|
 | /nl | factuur app voor iphone | home | yes | 2026-11-18 |
+| /nl/affiliate-programma | affiliate programma boekhoudsoftware | program | yes | 2026-11-30 |
 | /nl/android | invoicor voor android: binnenkort | android | yes | 2026-11-18 |
 | /nl/branches | factuursoftware per branche | hub | yes | 2026-11-27 |
 | /nl/branches/factuur-app-vakman | factuur app vakman | industry | yes | 2026-11-29 |
@@ -892,7 +897,7 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /nl/tools/uurtarief-berekenen | uurtarief berekenen | tool | yes | 2026-11-18 |
 | /nl/tools/vervaldatum-berekenen | vervaldatum factuur berekenen | tool | yes | 2026-11-29 |
 
-### /pl (25)
+### /pl (26)
 
 | URL | Key | Type | Languages | Made |
 |---|---|---|---|---|
@@ -919,10 +924,11 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /pl/o-nas | invoicor o nas | trust | yes | 2026-11-28 |
 | /pl/pokwitowanie | pokwitowanie | generator | yes | 2026-11-29 |
 | /pl/pomoc | pomoc i najczęstsze pytania | support | yes | 2026-11-18 |
+| /pl/program-partnerski | program partnerski program do faktur | program | yes | 2026-11-30 |
 | /pl/wystaw-fakture | wystaw fakture | generator | yes | 2026-11-18 |
 | /pl/zamowienie | zamówienie do dostawcy | generator | yes | 2026-11-29 |
 
-### /pt (19)
+### /pt (20)
 
 | URL | Key | Type | Languages | Made |
 |---|---|---|---|---|
@@ -944,13 +950,15 @@ They may compete for the same search: merge them, or give one a clearly differen
 | /pt/ferramentas/calcular-preco-hora | calcular preco hora | tool | yes | 2026-11-18 |
 | /pt/ferramentas/calculo-proporcional | cálculo proporcional | tool | yes | 2026-11-29 |
 | /pt/ferramentas/desconto-pronto-pagamento | desconto de pronto pagamento | tool | yes | 2026-11-29 |
+| /pt/programa-de-afiliados | programa de afiliados software faturação | program | yes | 2026-11-30 |
 | /pt/sobre-nos | sobre o invoicor | trust | yes | 2026-11-28 |
 
-### /sv (52)
+### /sv (53)
 
 | URL | Key | Type | Languages | Made |
 |---|---|---|---|---|
 | /sv | fakturaapp för iphone | home | yes | 2026-11-18 |
+| /sv/affiliateprogram | affiliateprogram bokföringsprogram | program | yes | 2026-11-30 |
 | /sv/android | invoicor för android: kommer snart | android | yes | 2026-11-18 |
 | /sv/arbetsorder | arbetsorder mall | generator | yes | 2026-11-29 |
 | /sv/branscher | fakturering per bransch | hub | yes | 2026-11-27 |

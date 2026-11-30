@@ -134,7 +134,7 @@ export const fr: TrustDict = {
     relatedLinks: {
       privacy: "politique de confidentialité (en anglais)",
       terms: "conditions d'utilisation (en anglais)",
-      affiliate: "programme d'affiliation (en anglais)",
+      affiliate: "programme d'affiliation",
       about: "à propos d'Invoicor",
     },
     companyEyebrow: "Informations légales",

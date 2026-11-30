@@ -4432,7 +4432,7 @@
 
 ## P1–P9 in French
 
-[ ] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 5/8 live in fr
+[ ] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 6/8 live in fr
 
 - **For every home page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every hub page:** The same facts (BRAND.md §10), written naturally in that language.
@@ -4471,7 +4471,7 @@
 
 ### P6-fr · /affiliate → French
 
-- [ ] **Live in fr**
+- [x] **Live in fr**: /fr/affiliation
 - **English page:** [invoicor affiliate program](https://invoicor.com/affiliate) (live: use it as the source)
 - **Search words:** the French term for "invoicor affiliate program"
 - **Write:** the live page rewritten for France, Belgium (FR), Switzerland (FR): keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.

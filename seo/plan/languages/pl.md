@@ -4105,7 +4105,7 @@
 
 ## P1–P9 in Polish
 
-[ ] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 3/8 live in pl
+[ ] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 4/6 live in pl
 
 - **For every home page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every hub page:** The same facts (BRAND.md §10), written naturally in that language.
@@ -4121,19 +4121,9 @@
 - **Search words:** the Polish term for "invoice app iphone"
 - **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### P2-pl · /templates → Polish
+- ~~**P2-pl** /templates~~ skipped in pl: parked 2026-11-30 (pl): no pl templates pages (every D and T row in pl was parked in batches 4–7), so a hub would list nothing; it appears by itself with the first page
 
-- [ ] **Live in pl**
-- **English page:** [invoice templates](https://invoicor.com/templates) (live: use it as the source)
-- **Search words:** the Polish term for "invoice templates"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### P3-pl · /industries → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoicing software by industry](https://invoicor.com/industries) (live: use it as the source)
-- **Search words:** the Polish term for "invoicing software by industry"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**P3-pl** /industries~~ skipped in pl: parked 2026-11-30 (pl): no pl industries pages (every I row in pl was parked in batches 4–7), so a hub would list nothing; it appears by itself with the first page
 
 ### P5-pl · /help → Polish
 
@@ -4144,7 +4134,7 @@
 
 ### P6-pl · /affiliate → Polish
 
-- [ ] **Live in pl**
+- [x] **Live in pl**: /pl/program-partnerski
 - **English page:** [invoicor affiliate program](https://invoicor.com/affiliate) (live: use it as the source)
 - **Search words:** the Polish term for "invoicor affiliate program"
 - **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -4215,14 +4205,8 @@
 
 ## P20–P20 in Polish
 
-[ ] The guides hub · 0/1 live in pl
+[ ] The guides hub · 0/0 live in pl
 
 - **For every hub page:** The same facts (BRAND.md §10), written naturally in that language.
 
-### P20-pl · /guides → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoicing guides](https://invoicor.com/guides) (live: use it as the source)
-- **Search words:** the Polish term for "invoicing guides"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). The hub of the GU guides (RULES.md §5 P, hubs): H1, a 2–3 sentence intro, a card per guide (from the data), a short explainer that walks an invoice from quote to payment and links each guide at its step, FAQ (3–5), one CTA. JSON-LD CollectionPage with an ItemList.
-- **Don't:** The templates hub (/templates) and the tools hub (/tools): link them.
+- ~~**P20-pl** /guides~~ skipped in pl: parked 2026-11-30 (pl): no pl guides pages (every GU row in pl was parked in batches 4–7), so a hub would list nothing; it appears by itself with the first page

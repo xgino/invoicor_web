@@ -129,7 +129,7 @@ export const pt: TrustDict = {
     relatedLinks: {
       privacy: "política de privacidade (em inglês)",
       terms: "termos (em inglês)",
-      affiliate: "programa de afiliados (em inglês)",
+      affiliate: "programa de afiliados",
       about: "sobre nós",
     },
     companyEyebrow: "Dados da empresa",

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { AffiliatePage, affiliateMeta } from "@/components/sections/affiliate/AffiliatePage";
 import { AndroidPage } from "@/components/sections/android/AndroidPage";
 import { GeneratorPage } from "@/components/sections/generator/GeneratorPage";
 import { HelpPage } from "@/components/sections/help/HelpPage";
@@ -99,6 +100,10 @@ const PAGES: Record<
   contact: {
     render: (l) => <ContactPage locale={l} />,
     meta: (l) => TRUST[l].contact.meta,
+  },
+  affiliate: {
+    render: (l) => <AffiliatePage locale={l} />,
+    meta: (l) => affiliateMeta(l),
   },
   android: {
     render: (l) => <AndroidPage locale={l} />,

@@ -110,6 +110,14 @@
 /da/kontakt
 /nb/om-oss
 /nb/kontakt
+/de/partnerprogramm
+/fr/affiliation
+/es/programa-de-afiliados
+/nl/affiliate-programma
+/pt/programa-de-afiliados
+/pl/program-partnerski
+/sv/affiliateprogram
+/da/affiliateprogram
 /terms
 /privacy
 /templates/electrician

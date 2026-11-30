@@ -23,6 +23,7 @@ import { ROUTES } from "@/lib/i18n/routes";
 import { DOC_KEYS, docText } from "@/lib/i18n/pages/generator/documents";
 import type { DocPageKey } from "@/lib/i18n/pages/generator/documents-en";
 import { getExtraTools, getLocalTools, toolPath } from "@/lib/tools/extra";
+import { AFFILIATE_TEXT } from "@/lib/i18n/pages/affiliate";
 import { TRUST } from "@/lib/i18n/pages/trust";
 import { type PageKey, pageForPath } from "@/lib/i18n/routes";
 import type { PageDates } from "@/lib/page-dates";
@@ -63,6 +64,8 @@ function fromRoute(key: PageKey, l: Locale): unknown {
       return [TRUST[l].about, TRUST[l].company, TRUST[l].country];
     case "contact":
       return [TRUST[l].contact, TRUST[l].company];
+    case "affiliate":
+      return AFFILIATE_TEXT[l];
   }
 }
 
@@ -129,7 +132,7 @@ export function pageSources(root = process.cwd()): Record<string, unknown> {
         sources[path] = fromRoute(key, locale);
         continue;
       }
-      // An English page with its text in its own file (affiliate, terms, privacy).
+      // An English page with its text in its own file (terms, privacy).
       const file = join(root, "app/(en)", path, "page.tsx");
       if (!existsSync(file))
         throw new Error(`no text source known for ${path}: add it to lib/page-sources.ts`);
