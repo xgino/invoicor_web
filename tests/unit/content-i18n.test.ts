@@ -75,9 +75,11 @@ describe("templates and industry pages in other languages (task S1)", () => {
         for (const slug of i.templates) expect(linked, `${l} ${i.slug}`).toContain(slug);
         expect(new Set(linked).size, `${l} ${i.slug}`).toBe(linked.length);
       }
-    expect(getLocalTemplatesForIndustry("nl", "factuur-app-zzp").map((t) => t.slug)).toEqual([
-      "zzp-factuur",
-      "factuur-zonder-btw",
-    ]);
+    // Trade templates that point at the page come first, then the ones it lists itself.
+    expect(
+      getLocalTemplatesForIndustry("nl", "factuur-app-zzp")
+        .map((t) => t.slug)
+        .slice(-2),
+    ).toEqual(["zzp-factuur", "factuur-zonder-btw"]);
   });
 });
