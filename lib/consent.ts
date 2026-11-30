@@ -6,7 +6,12 @@
  */
 export type Consent = "granted" | "denied";
 
-const KEY = "invoicor-consent-v1";
+/**
+ * v2 since the Meta Pixel (ROADMAP R94): an "Accept" given under v1 covered analytics only, not
+ * advertising, so it isn't carried over and the banner asks again. A v1 "Decline" still counts.
+ */
+const KEY = "invoicor-consent-v2";
+const OLD_KEY = "invoicor-consent-v1";
 /**
  * Days before a visitor who declined is asked again (owner's choice, 2026-11-25). Not every visit: EU
  * regulators (e.g. the French CNIL) say repeated asking can make a later "yes" invalid, and they
@@ -19,7 +24,7 @@ export const OPEN_CONSENT_EVENT = "invoicor:consent-open";
 
 export function readConsent(): Consent | null {
   try {
-    const raw = window.localStorage.getItem(KEY);
+    const raw = window.localStorage.getItem(KEY) ?? oldDecline();
     if (raw === "granted") return "granted";
     if (raw === "denied") {
       // Saved before the date was kept: start the waiting time now.
@@ -32,6 +37,15 @@ export function readConsent(): Consent | null {
   } catch {
     return null;
   }
+}
+
+/** A v1 "Decline" (with its date), so people who said no aren't asked again early. */
+function oldDecline(): string | null {
+  const old = window.localStorage.getItem(OLD_KEY);
+  if (!old?.startsWith("denied")) return null;
+  window.localStorage.setItem(KEY, old);
+  window.localStorage.removeItem(OLD_KEY);
+  return old;
 }
 
 export function saveConsent(value: Consent): void {

@@ -17,7 +17,7 @@ export default function PrivacyPage() {
       title="Privacy Policy"
       intro={
         <>
-          Last updated: November 25, 2026 &middot; Invoicor &middot; Operated from the Netherlands
+          Last updated: November 30, 2026 &middot; Invoicor &middot; Operated from the Netherlands
         </>
       }
     >
@@ -84,7 +84,9 @@ export default function PrivacyPage() {
           under applicable law, including GDPR.
         </P>
         <P>
-          We do not use your data for targeted advertising, profiling, or automated decision-making.
+          We do not use your app data (account, business, client and invoice data) for targeted
+          advertising, profiling, or automated decision-making. On our website, and only if you
+          accept cookies, the Meta Pixel measures our ads on Facebook and Instagram (section 6).
         </P>
       </S>
 
@@ -160,6 +162,20 @@ export default function PrivacyPage() {
           &quot;Decline&quot;, neither is loaded, and we ask again at the earliest after 30 days.
         </P>
         <P>
+          <B>Meta Pixel (invoicor.com only, with your consent):</B> after the same
+          &quot;Accept&quot;, our website loads the Meta Pixel (Meta Platforms Ireland Ltd). It
+          tells Meta which of our pages you visit and when you click a link to the App Store, so we
+          can see which of our ads on Facebook and Instagram bring visitors, and so Meta can show
+          them to people likely to be interested. Meta receives your IP address, browser and device
+          details and a cookie (&quot;_fbp&quot;, kept up to 90 days); if you&apos;re logged in to
+          Facebook or Instagram in the same browser, Meta can link the visit to your account and use
+          it for its own purposes under its own privacy policy. For collecting and sending this
+          data, we and Meta Platforms Ireland Ltd are joint controllers (GDPR Article 26,
+          Meta&apos;s Controller Addendum); you can use your rights with either of us. Meta may
+          transfer the data to the United States. Meta never receives your account or invoice data
+          from the app.
+        </P>
+        <P>
           <B>Android interest counter (invoicor.com/android only):</B> when you open that page, your
           browser adds one to a public visit counter run by Abacus (abacus.jasoncameron.dev), a free
           counter service. We send it no personal data, only the request to count. Like any website
@@ -173,8 +189,8 @@ export default function PrivacyPage() {
           receive no payment data from it.
         </P>
         <P>
-          We do not share your data with advertising networks or data brokers, and we do not use
-          advertising cookies.
+          We do not share your app data with advertising networks or data brokers. The only
+          advertising tool we use is the Meta Pixel on our website, and only after you accept.
         </P>
       </S>
 
@@ -227,21 +243,22 @@ export default function PrivacyPage() {
           Apple&apos;s servers).
         </P>
         <P>
-          Website analytics on invoicor.com (Google Analytics and PostHog, only after you accept
-          cookies) are processed in the United States. These transfers rely on the EU–US Data
-          Privacy Framework and/or Standard Contractual Clauses.
+          Website analytics and ad measurement on invoicor.com (Google Analytics, PostHog and the
+          Meta Pixel, only after you accept cookies) are processed in the United States. These
+          transfers rely on the EU–US Data Privacy Framework and/or Standard Contractual Clauses.
         </P>
       </S>
 
       <S n="11" t="Cookies and Tracking" id="cookies">
         <P>
           The Invoicor iOS app does not use cookies. Our website (invoicor.com) only sets analytics
-          cookies (Google Analytics and PostHog, both US services) after you click
-          &quot;Accept&quot; in the cookie banner. If you decline, they aren&apos;t loaded; only
-          StatsUp, our own cookieless counter (section 9), runs. Your choice is saved in your
+          and advertising cookies (Google Analytics, PostHog and the Meta Pixel, section 6) after
+          you click &quot;Accept&quot; in the cookie banner. If you decline, none of them is loaded;
+          only StatsUp, our own cookieless counter (section 6), runs. Your choice is saved in your
           browser, and you can change it any time with &quot;Cookie settings&quot; at the bottom of
-          every page. After a &quot;Decline&quot; we ask again at the earliest after 30 days. We do
-          not use advertising cookies or cross-site tracking.
+          every page; withdrawing stops them for the rest of your visit. After a &quot;Decline&quot;
+          we ask again at the earliest after 30 days. Because the Meta Pixel was added on November
+          30, 2026, visitors who accepted before that date are asked again.
         </P>
         <P>
           <B>Language:</B> the website is available in 11 languages. On your first visit it opens

@@ -10,3 +10,13 @@ export function track(event: string, props: EventProps = {}): void {
   if (typeof window === "undefined") return;
   window.posthog?.capture(event, props);
 }
+
+/**
+ * A click on any App Store link (button, badge, locked template, sticky bar…), sent to Meta as a
+ * `Lead`: the conversion Meta ads optimise for (ROADMAP R94). Meta can't see the install itself,
+ * which happens in the App Store. PostHog already gets the same click as `cta_click`/`gen_app_click`.
+ */
+export function trackAppStoreClick(campaign: string): void {
+  if (typeof window === "undefined") return;
+  window.fbq?.("track", "Lead", { content_name: "app_store_click", content_category: campaign });
+}
