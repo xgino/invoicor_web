@@ -2691,5 +2691,844 @@
       }
     ],
     "invoice_types": []
+  },
+  {
+    "slug": "faktura-fotograf",
+    "translation_of": "photography",
+    "niche": "Faktura fotograf",
+    "title": "Faktura fotograf: skabelon og eksempel | Invoicor",
+    "meta_description": "Faktura for fotografer: session, redigerede billeder, prints og brugsret på hver sin linje, depositum fratrukket, 25 % moms. Se eksemplet, lav din pdf.",
+    "h1": "Faktura fotograf: skabelon og eksempel",
+    "subtitle": "Til fotografer: sådan fakturerer du en portrætsession, et bryllup eller en erhvervsopgave, med billeder, prints og brugsret på hver sin linje.",
+    "intro_paragraph": "En familie, der får sit galleri, vil vide, hvad de betaler for: sessionen, de redigerede billeder, printene. En virksomhed vil vide, hvad de må bruge billederne til. En faktura, der skiller tingene ad, svarer på begge dele og bliver betalt uden spørgsmål.",
+    "include_title": "Det skal stå på en fotograffaktura",
+    "what_to_include_intro": "Ud over de faste krav til en faktura gør disse linjer det let for kunden.",
+    "req_1_title": "Sessionen med dato",
+    "req_1_text": "»Familiesession udendørs, 8. november 2026, 1½ time«. Invoicor har ikke et felt til leveringsdatoen, så den står i linjen eller i bemærkningerne.",
+    "req_2_title": "Redigerede billeder",
+    "req_2_text": "Antal billeder, der er redigeret og leveret, til fast pris eller pr. billede.",
+    "req_3_title": "Prints og albums",
+    "req_3_text": "Format, papir og antal på hver sin linje.",
+    "req_4_title": "Brugsret",
+    "req_4_text": "Til erhverv: medier, periode og område. Til private er »privat brug« som regel nok.",
+    "req_5_title": "Depositum",
+    "req_5_text": "Henvis til depositumfakturaen og dens beløb; slutfakturaen fakturerer resten.",
+    "req_6_title": "Moms",
+    "req_6_text": "25 % på session, billeder og prints. Er du ikke momsregistreret (under 50.000 kr. om året), skriver du det på fakturaen.",
+    "what_to_include_outro": "Så ser kunden præcis, hvad sessionen, billederne og printene kostede.",
+    "paper_label": "Faktura fotograf · eksempel",
+    "sample_breakdown_title": "Eksempel på en fotograffaktura",
+    "sample_breakdown_intro": "En familiesession udendørs for en privat kunde i Odense, med redigerede billeder og prints. 25 % moms.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Familiesession udendørs, 8. november 2026",
+        "qty": "1",
+        "rate": "1.800,00 kr.",
+        "amount": "1.800,00 kr."
+      },
+      {
+        "description": "Redigering og levering i høj opløsning",
+        "qty": "20 billeder",
+        "rate": "75,00 kr.",
+        "amount": "1.500,00 kr."
+      },
+      {
+        "description": "Prints 20 × 30 cm, mat papir",
+        "qty": "4",
+        "rate": "150,00 kr.",
+        "amount": "600,00 kr."
+      },
+      {
+        "description": "Kørsel",
+        "qty": "1",
+        "rate": "300,00 kr.",
+        "amount": "300,00 kr."
+      }
+    ],
+    "sample_breakdown_subtotal": "4.200,00 kr.",
+    "sample_breakdown_tax_label": "Moms 25 %",
+    "sample_breakdown_tax": "1.050,00 kr.",
+    "sample_breakdown_balance": "5.250,00 kr.",
+    "sample_breakdown_notes": "Galleri leveret 15. november 2026. Billederne er til privat brug. Betaling inden 14 dage.",
+    "industry_notes_title": "Det skal du vide om fotograffakturaer",
+    "industry_notes": [
+      {
+        "title": "Depositum ved booking",
+        "text": "Et depositum er en forudbetaling: det får sin egen faktura, og momsen betales, når pengene kommer. I appen, som ikke tager negative linjer, fakturerer slutfakturaen resten og nævner depositummet i bemærkningerne."
+      },
+      {
+        "title": "Erhvervskunder i EU",
+        "text": "Sælger du en ydelse til en virksomhed i et andet EU-land, gælder som regel omvendt betalingspligt: ingen dansk moms, begge momsnumre og teksten »omvendt betalingspligt«, og pdf'en viser momslinjen med 0,00 kr."
+      },
+      {
+        "title": "Billeder til erhverv",
+        "text": "Til en virksomhed bør fakturaen nævne brugsretten: medier, periode og område. Så er der ingen tvivl, når billederne dukker op i en kampagne."
+      }
+    ],
+    "mistakes_title": "Tre fejl på fotograffakturaer",
+    "mistakes": [
+      {
+        "title": "Alt i én pris",
+        "text": "»Fotografering: 4.200 kr.« siger ikke, hvad kunden fik. Del session, billeder og prints op."
+      },
+      {
+        "title": "Brugsret, der ikke står nogen steder",
+        "text": "Uden en linje om brugsret bruger erhvervskunden billederne overalt."
+      },
+      {
+        "title": "Depositum glemt",
+        "text": "En slutfaktura, der ikke nævner depositummet, får kunden til at tro, at hun betaler to gange."
+      }
+    ],
+    "tip_title": "Et tip til fotografer",
+    "pro_tip": "Send et udvalg i lav opløsning med fakturaen og hele galleriet, når betalingen er kommet, og skriv det i bemærkningerne. Det er venligt, tydeligt, og pengene kommer hurtigere.",
+    "format_pdf_desc": "En pdf ser ens ud på alle skærme, ændrer sig ikke undervejs og kan sendes i samme mail som tilbuddet, billederne eller opgørelsen.",
+    "faq_title": "Spørgsmål om faktura for fotograf",
+    "faqs": [
+      {
+        "question": "Hvilken moms er der på fotografering?",
+        "answer": "25 % på sessioner, billeder og prints. Er du ikke momsregistreret, skriver du det på fakturaen."
+      },
+      {
+        "question": "Hvordan trækker jeg depositummet fra?",
+        "answer": "Appen tager ikke negative linjer: fakturér resten og henvis til depositumfakturaen i bemærkningerne. I den gratis generator kan du trække det fra med en negativ linje."
+      },
+      {
+        "question": "Skal brugsretten stå på fakturaen?",
+        "answer": "Til erhverv bør den: medier, periode og område. Til private er »privat brug« som regel nok."
+      },
+      {
+        "question": "Kan jeg fakturere i euro?",
+        "answer": "Ja. Invoicor har 38 valutaer og fakturaer på 11 sprog."
+      },
+      {
+        "question": "Er en pdf nok?",
+        "answer": "Til private og andre virksomheder er en pdf-faktura fin. Fakturaer til offentlige myndigheder skal sendes som e-faktura via Nemhandel til myndighedens EAN-nummer, og det kan Invoicor ikke."
+      }
+    ],
+    "cta_title": "Lav din fotograffaktura",
+    "links_title": "Fakturatyper for fotografer",
+    "related": [
+      {
+        "name": "Faktura grafisk designer",
+        "slug": "faktura-grafisk-designer"
+      },
+      {
+        "name": "Faktura webudvikler",
+        "slug": "faktura-webudvikler"
+      }
+    ],
+    "invoice_types": ["acontofaktura", "faktura-ydelser"],
+    "industry": "faktureringsprogram-fotograf"
+  },
+  {
+    "slug": "faktura-grafisk-designer",
+    "translation_of": "freelance-design",
+    "niche": "Faktura grafisk designer",
+    "title": "Faktura grafisk designer: skabelon og eksempel | Invoicor",
+    "meta_description": "Faktura for grafiske designere: design, rettelsesrunder, brugsret og tryk på hver sin linje, omvendt betalingspligt til EU. Se eksemplet, lav din pdf.",
+    "h1": "Faktura grafisk designer: skabelon og eksempel",
+    "subtitle": "Til grafiske designere: sådan fakturerer du et logo, en visuel identitet eller SoMe-skabeloner, med rettelsesrunder og brugsret skrevet ud.",
+    "intro_paragraph": "Du designer andres udtryk, og din egen faktura bør ikke ligne et regneark. Når design, rettelsesrunder, brugsret og tryk står på hver sin linje, ser kunden, hvad hun fik, og bogholderiet kan betale uden at spørge.",
+    "include_title": "Det skal stå på en faktura fra en grafisk designer",
+    "what_to_include_intro": "Disse linjer gør fakturaen let at godkende.",
+    "req_1_title": "Opgaven som resultat",
+    "req_1_text": "»Opdatering af logo og farvepalet« i stedet for »designarbejde«.",
+    "req_2_title": "Antal rettelsesrunder",
+    "req_2_text": "Hvor mange runder prisen dækkede, og hver ekstra runde på sin egen linje med timer og dato.",
+    "req_3_title": "Leverancer",
+    "req_3_text": "Filer, formater og skabeloner: det kunden får udleveret.",
+    "req_4_title": "Brugsret",
+    "req_4_text": "Medier, periode og område, som aftalt.",
+    "req_5_title": "Tryk og udlæg",
+    "req_5_text": "Tryk, du bestiller i eget navn, faktureres videre med moms på sin egen linje.",
+    "req_6_title": "Moms eller omvendt betalingspligt",
+    "req_6_text": "25 % til danske kunder; omvendt betalingspligt til virksomheder i andre EU-lande.",
+    "what_to_include_outro": "Så kan kunden se både arbejdet og resultatet.",
+    "paper_label": "Faktura grafisk designer · eksempel",
+    "sample_breakdown_title": "Eksempel på en faktura fra en grafisk designer",
+    "sample_breakdown_intro": "Logo-opdatering og SoMe-skabeloner til en café i Aarhus, med en ekstra rettelsesrunde. 25 % moms.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Opdatering af logo og farvepalet, 2 forslag, 2 rettelsesrunder",
+        "qty": "1",
+        "rate": "6.500,00 kr.",
+        "amount": "6.500,00 kr."
+      },
+      {
+        "description": "SoMe-skabeloner, stories og opslag",
+        "qty": "10",
+        "rate": "450,00 kr.",
+        "amount": "4.500,00 kr."
+      },
+      {
+        "description": "Ekstra rettelsesrunde, bestilt 12. november",
+        "qty": "2 t",
+        "rate": "750,00 kr.",
+        "amount": "1.500,00 kr."
+      }
+    ],
+    "sample_breakdown_subtotal": "12.500,00 kr.",
+    "sample_breakdown_tax_label": "Moms 25 %",
+    "sample_breakdown_tax": "3.125,00 kr.",
+    "sample_breakdown_balance": "15.625,00 kr.",
+    "sample_breakdown_notes": "Leveret 20. november 2026. Brugsret: ubegrænset, web og tryk. De åbne filer sendes, når fakturaen er betalt. Betaling inden 14 dage.",
+    "industry_notes_title": "Det skal du vide om designfakturaer",
+    "industry_notes": [
+      {
+        "title": "EU-kunder",
+        "text": "Sælger du en ydelse til en virksomhed i et andet EU-land, gælder som regel omvendt betalingspligt: ingen dansk moms, begge momsnumre og teksten »omvendt betalingspligt«, og pdf'en viser momslinjen med 0,00 kr."
+      },
+      {
+        "title": "Aconto ved store opgaver",
+        "text": "Til en visuel identitet over flere uger kan du bede om en aconto ved start, på sin egen faktura. Slutfakturaen fakturerer resten og nævner acontoen."
+      },
+      {
+        "title": "Tryk i eget navn",
+        "text": "Bestiller du trykket, køber du det i eget navn og fakturerer det videre med moms. Bestiller kunden selv, sender du kun filerne."
+      }
+    ],
+    "mistakes_title": "Tre fejl på designfakturaer",
+    "mistakes": [
+      {
+        "title": "Rettelser uden ende",
+        "text": "Står antallet af runder ikke i tilbuddet og på fakturaen, bliver et logo et projekt uden slutning."
+      },
+      {
+        "title": "Brugsret, der mangler",
+        "text": "Uden brugsret på fakturaen ved kunden ikke, hvad hun må."
+      },
+      {
+        "title": "Dansk moms til en udenlandsk kunde",
+        "text": "En faktura med 25 % til en tysk virksomhed kommer retur."
+      }
+    ],
+    "tip_title": "Et tip til grafiske designere",
+    "pro_tip": "Send en preview med vandmærke sammen med fakturaen og de åbne filer, når betalingen er kommet, og skriv det i bemærkningerne. Det giver hurtigere betaling uden at virke mistroisk.",
+    "format_pdf_desc": "En pdf ser ens ud på alle skærme, ændrer sig ikke undervejs og kan sendes i samme mail som tilbuddet, billederne eller opgørelsen.",
+    "faq_title": "Spørgsmål om faktura for grafisk designer",
+    "faqs": [
+      {
+        "question": "Hvilken moms skal jeg lægge på design?",
+        "answer": "25 % til danske kunder. Til virksomheder i andre EU-lande gælder som regel omvendt betalingspligt."
+      },
+      {
+        "question": "Hvordan fakturerer jeg ekstra rettelser?",
+        "answer": "På deres egen linje med timer, timepris og dato for bestillingen."
+      },
+      {
+        "question": "Kan jeg have mit logo på fakturaen?",
+        "answer": "Ja, på en af 31 skabeloner."
+      },
+      {
+        "question": "Hvordan fakturerer jeg tryk?",
+        "answer": "Køber du det i eget navn, som en linje med moms; bestiller kunden selv, er det ikke på din faktura."
+      },
+      {
+        "question": "Er en pdf nok?",
+        "answer": "Til private og andre virksomheder er en pdf-faktura fin. Fakturaer til offentlige myndigheder skal sendes som e-faktura via Nemhandel til myndighedens EAN-nummer, og det kan Invoicor ikke."
+      }
+    ],
+    "cta_title": "Lav din designfaktura",
+    "links_title": "Fakturatyper for grafiske designere",
+    "related": [
+      {
+        "name": "Faktura fotograf",
+        "slug": "faktura-fotograf"
+      },
+      {
+        "name": "Faktura webudvikler",
+        "slug": "faktura-webudvikler"
+      }
+    ],
+    "invoice_types": ["freelance-faktura", "acontofaktura", "udlaeg-faktura"],
+    "industry": "faktureringsprogram-grafisk-designer"
+  },
+  {
+    "slug": "faktura-webudvikler",
+    "translation_of": "web-development",
+    "niche": "Faktura webudvikler",
+    "title": "Faktura webudvikler: skabelon og eksempel | Invoicor",
+    "meta_description": "Faktura for webudviklere: projektfaser, ekstra timer, hosting og licenser på hver sin linje, omvendt betalingspligt til EU. Se eksemplet, lav din pdf.",
+    "h1": "Faktura webudvikler: skabelon og eksempel",
+    "subtitle": "Til webudviklere og webbureauer på én person: sådan fakturerer du en hjemmeside i faser, med ekstra arbejde, hosting og licenser skrevet ud.",
+    "intro_paragraph": "En hjemmeside bygges i faser og bør betales i faser. Når fakturaen viser, hvilken fase der er afleveret, hvilket ekstra arbejde der kom til, og hvad hosting og licenser koster, godkender kunden den uden at skrive tilbage.",
+    "include_title": "Det skal stå på en faktura fra en webudvikler",
+    "what_to_include_intro": "Disse linjer viser, hvad der er afleveret, og hvad der løber videre.",
+    "req_1_title": "Fasen fra tilbuddet",
+    "req_1_text": "»Fase 2: udvikling af forside og fem undersider, afleveret 14. november«.",
+    "req_2_title": "Ekstra arbejde",
+    "req_2_text": "Det, der ikke stod i tilbuddet, med timer, timepris og datoen for bestillingen.",
+    "req_3_title": "Hosting og domæne",
+    "req_3_text": "Købt i eget navn og faktureret videre med perioden.",
+    "req_4_title": "Licenser",
+    "req_4_text": "Temaer og plugins med årslicens, med udløbsdato.",
+    "req_5_title": "Moms eller omvendt betalingspligt",
+    "req_5_text": "25 % til danske kunder, omvendt betalingspligt til virksomheder i andre EU-lande.",
+    "req_6_title": "Offentlige kunder",
+    "req_6_text": "En kommune skal have en e-faktura via Nemhandel, som Invoicor ikke laver.",
+    "what_to_include_outro": "Så ved kunden præcis, hvilken fase han betaler, og hvad der løber videre.",
+    "paper_label": "Faktura webudvikler · eksempel",
+    "sample_breakdown_title": "Eksempel på en faktura fra en webudvikler",
+    "sample_breakdown_intro": "Fasefaktura til en vinhandel i Roskilde: udvikling afleveret, en ekstra integration og et års hosting. 25 % moms.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Fase 2: udvikling af forside og fem undersider",
+        "qty": "1",
+        "rate": "24.000,00 kr.",
+        "amount": "24.000,00 kr."
+      },
+      {
+        "description": "Ekstra: integration med bookingsystem til smagninger",
+        "qty": "6 t",
+        "rate": "850,00 kr.",
+        "amount": "5.100,00 kr."
+      },
+      {
+        "description": "Hosting december 2026–november 2027",
+        "qty": "12 md.",
+        "rate": "99,00 kr.",
+        "amount": "1.188,00 kr."
+      }
+    ],
+    "sample_breakdown_subtotal": "30.288,00 kr.",
+    "sample_breakdown_tax_label": "Moms 25 %",
+    "sample_breakdown_tax": "7.572,00 kr.",
+    "sample_breakdown_balance": "37.860,00 kr.",
+    "sample_breakdown_notes": "Tilbud T-2026-031. Fase 2 afleveret og godkendt 14. november 2026. Tidligere faktureret: fase 1 (faktura 2026-044). Betaling inden 14 dage.",
+    "industry_notes_title": "Det skal du vide om webfakturaer",
+    "industry_notes": [
+      {
+        "title": "Vedligehold hver måned",
+        "text": "Invoicor sender ikke faste fakturaer automatisk. Kopiér sidste måneds vedligeholdelsesfaktura: den får næste nummer, og du retter måneden."
+      },
+      {
+        "title": "EU-kunder",
+        "text": "Sælger du en ydelse til en virksomhed i et andet EU-land, gælder som regel omvendt betalingspligt: ingen dansk moms, begge momsnumre og teksten »omvendt betalingspligt«, og pdf'en viser momslinjen med 0,00 kr."
+      },
+      {
+        "title": "Licenser, der udløber",
+        "text": "En årslicens udløber stille. Skriv udløbsdatoen på fakturaen, og fakturér fornyelsen i tide, eller lad kunden tegne licensen selv."
+      }
+    ],
+    "mistakes_title": "Tre fejl på webfakturaer",
+    "mistakes": [
+      {
+        "title": "Alt efter lanceringen",
+        "text": "Hænger betalingen på lanceringen, og leverer kunden ikke tekster, venter du i måneder. Fakturér hver afleveret fase."
+      },
+      {
+        "title": "Ekstra arbejde gemt",
+        "text": "En integration, der ikke stod i tilbuddet, hører til på sin egen linje med timer."
+      },
+      {
+        "title": "Hosting glemt",
+        "text": "Hosting i dit navn, som du ikke fakturerer videre, betaler du selv hvert år."
+      }
+    ],
+    "tip_title": "Et tip til webudviklere",
+    "pro_tip": "Send linket til testmiljøet eller en kort skærmvideo med fasefakturaen. Kunden ser, hvad han betaler for, og du har dokumenteret, hvad han godkendte.",
+    "format_pdf_desc": "En pdf ser ens ud på alle skærme, ændrer sig ikke undervejs og kan sendes i samme mail som tilbuddet, billederne eller opgørelsen.",
+    "faq_title": "Spørgsmål om faktura for webudvikler",
+    "faqs": [
+      {
+        "question": "Hvilken moms er der på webudvikling?",
+        "answer": "25 % til danske kunder; omvendt betalingspligt til virksomheder i andre EU-lande."
+      },
+      {
+        "question": "Hvordan fakturerer jeg en hjemmeside i rater?",
+        "answer": "Pr. fase fra tilbuddet, med en aconto ved start. Hver faktura får sit eget nummer og nævner de tidligere."
+      },
+      {
+        "question": "Kan jeg fakturere en kommune?",
+        "answer": "Ikke med Invoicor: myndigheder skal have en e-faktura via Nemhandel."
+      },
+      {
+        "question": "Hvad hvis kunden betaler for sent?",
+        "answer": "Er der ikke aftalt en frist, løber renten fra 30 dage efter, at du har sendt fakturaen (renteloven § 3); over for virksomheder kan du kræve 310 kr. i kompensation én gang pr. faktura."
+      },
+      {
+        "question": "Er en pdf nok?",
+        "answer": "Til private og andre virksomheder er en pdf-faktura fin. Fakturaer til offentlige myndigheder skal sendes som e-faktura via Nemhandel til myndighedens EAN-nummer, og det kan Invoicor ikke."
+      }
+    ],
+    "cta_title": "Lav din webfaktura",
+    "links_title": "Fakturatyper for webudviklere",
+    "related": [
+      {
+        "name": "Faktura grafisk designer",
+        "slug": "faktura-grafisk-designer"
+      },
+      {
+        "name": "Faktura konsulent",
+        "slug": "faktura-konsulent"
+      }
+    ],
+    "invoice_types": ["delfaktura", "abonnementsfaktura", "udlaeg-faktura"],
+    "industry": "faktureringsprogram-freelancer"
+  },
+  {
+    "slug": "faktura-privatundervisning",
+    "translation_of": "tutoring",
+    "niche": "Faktura privatundervisning",
+    "title": "Faktura privatundervisning: momsfri skabelon | Invoicor",
+    "meta_description": "Faktura for privatundervisning og lektiehjælp: timer med dato og fag, momsfritaget efter momsloven § 13 med den rigtige tekst. Se eksemplet, lav din pdf.",
+    "h1": "Faktura privatundervisning: skabelon og eksempel",
+    "subtitle": "Til privatlærere og lektiehjælpere: sådan fakturerer du forældre eller elever for timer i skolefag, uden moms og med den tekst, der forklarer hvorfor.",
+    "intro_paragraph": "Forældre betaler for timerne og vil kunne se, hvornår eleven havde dem. Undervisning i skolefag er momsfritaget, så der skal ikke moms på, men fakturaen skal sige, hvorfor momslinjen står på 0. En kort tekst i bemærkningerne klarer det.",
+    "include_title": "Det skal stå på en faktura for privatundervisning",
+    "what_to_include_intro": "Disse linjer gør fakturaen klar for forældrene.",
+    "req_1_title": "Fag, niveau og elev",
+    "req_1_text": "»Matematik, 9. klasse, Emil«: faget viser, at det er skolefag, og elevens navn hører til i linjen.",
+    "req_2_title": "Timer med datoer",
+    "req_2_text": "Antal timer og datoerne, i linjen eller i bemærkningerne.",
+    "req_3_title": "Pris pr. time eller pakke",
+    "req_3_text": "Timepris eller en pakke med et antal timer.",
+    "req_4_title": "Momsfritagelsen",
+    "req_4_text": "Vælg 0 % og skriv »Momsfritaget undervisning, jf. momsloven § 13, stk. 1, nr. 3« i bemærkningerne.",
+    "req_5_title": "Hvem der betaler",
+    "req_5_text": "Fakturaen går til den, der betaler, som regel en forælder.",
+    "req_6_title": "Betalingsfrist",
+    "req_6_text": "En dato, fx 14 dage efter fakturadatoen.",
+    "what_to_include_outro": "Så ved forældrene, hvad de betaler, og hvorfor der ikke er moms.",
+    "paper_label": "Faktura privatundervisning · eksempel",
+    "sample_breakdown_title": "Eksempel på en faktura for privatundervisning",
+    "sample_breakdown_intro": "Månedsfaktura til forældrene til en elev i 9. klasse i Aalborg: otte timers matematik. Momsfritaget.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Matematik, 9. klasse, 3., 5., 10., 12., 17., 19., 24. og 26. november",
+        "qty": "8 t",
+        "rate": "300,00 kr.",
+        "amount": "2.400,00 kr."
+      }
+    ],
+    "sample_breakdown_subtotal": "2.400,00 kr.",
+    "sample_breakdown_tax_label": "Moms 0 %",
+    "sample_breakdown_tax": "0,00 kr.",
+    "sample_breakdown_balance": "2.400,00 kr.",
+    "sample_breakdown_notes": "Momsfritaget undervisning, jf. momsloven § 13, stk. 1, nr. 3. Elev: Emil Hansen. Betaling inden 14 dage via bankoverførsel eller MobilePay.",
+    "industry_notes_title": "Det skal du vide om fakturaer for undervisning",
+    "industry_notes": [
+      {
+        "title": "Hvad der er momsfrit",
+        "text": "Privatundervisning i skolefag er omfattet af momsfritagelsen for undervisning. Lektiehjælp kan være fritaget, når den knytter sig direkte til et skolefag. Er du i tvivl om sprog, musik eller kurser for voksne, så spørg Skattestyrelsen eller din revisor."
+      },
+      {
+        "title": "Momsregistrering",
+        "text": "Sælger du kun momsfritaget undervisning, skal du ikke momsregistreres for den. Sælger du også bøger eller materialer, kan de have moms og høre til på en anden faktura, fordi Invoicor bruger én momssats pr. faktura."
+      },
+      {
+        "title": "Fast månedsfaktura",
+        "text": "Invoicor sender ikke faste fakturaer automatisk: kopiér sidste måneds faktura, og ret timer og datoer. Nummeret tæller selv op."
+      }
+    ],
+    "mistakes_title": "Tre fejl på fakturaer for undervisning",
+    "mistakes": [
+      {
+        "title": "Moms på fritaget undervisning",
+        "text": "25 % på skolefag gør dine timer dyrere og skal rettes med en kreditnota."
+      },
+      {
+        "title": "Ingen forklaring på 0 %",
+        "text": "Uden teksten om fritagelsen ligner momslinjen på 0,00 kr. en fejl."
+      },
+      {
+        "title": "Timer uden datoer",
+        "text": "Forældrene vil kunne se, hvilke timer de betaler for."
+      }
+    ],
+    "tip_title": "Et tip til privatlærere",
+    "pro_tip": "Skriv faget og niveauet i linjen, fx »Matematik, 9. klasse«. Det viser med det samme, at undervisningen er i et skolefag, og det er netop det, der gør den momsfri.",
+    "format_pdf_desc": "En pdf ser ens ud på alle skærme, ændrer sig ikke undervejs og kan sendes i samme mail som tilbuddet, billederne eller opgørelsen.",
+    "faq_title": "Spørgsmål om faktura for privatundervisning",
+    "faqs": [
+      {
+        "question": "Er der moms på privatundervisning?",
+        "answer": "Ikke på undervisning i skolefag: den er momsfritaget efter momsloven § 13, stk. 1, nr. 3. Lektiehjælp kan være fritaget, når den knytter sig direkte til et fag."
+      },
+      {
+        "question": "Hvilken tekst skal stå på fakturaen?",
+        "answer": "Fx »Momsfritaget undervisning, jf. momsloven § 13, stk. 1, nr. 3« i bemærkningerne."
+      },
+      {
+        "question": "Hvorfor viser pdf'en »Moms (0 %)«?",
+        "answer": "Invoicors pdf viser altid momslinjen, også ved 0 %. Teksten i bemærkningerne forklarer fritagelsen."
+      },
+      {
+        "question": "Hvem skal stå som kunde?",
+        "answer": "Den, der betaler, som regel en forælder; elevens navn skriver du i linjen."
+      },
+      {
+        "question": "Kan forældrene betale med MobilePay?",
+        "answer": "Ja, skriv dit MobilePay-nummer eller indsæt dit betalingslink på fakturaen."
+      }
+    ],
+    "cta_title": "Lav din faktura for undervisning",
+    "links_title": "Fakturatyper for privatlærere",
+    "related": [
+      {
+        "name": "Faktura personlig træner",
+        "slug": "faktura-personlig-traener"
+      },
+      {
+        "name": "Faktura konsulent",
+        "slug": "faktura-konsulent"
+      }
+    ],
+    "invoice_types": ["faktura-uden-moms", "faktura-timer"]
+  },
+  {
+    "slug": "faktura-hvidevarereparation",
+    "translation_of": "appliance-repair",
+    "niche": "Faktura hvidevarereparation",
+    "title": "Faktura hvidevarereparation: skabelon | Invoicor",
+    "meta_description": "Faktura for reparation af hvidevarer: apparat, fejl, reservedele og arbejdsløn på hver sin linje, kørsel og 25 % moms. Se eksemplet, lav din pdf-faktura.",
+    "h1": "Faktura hvidevarereparation: skabelon og eksempel",
+    "subtitle": "Til servicemontører og reparatører af hvidevarer: sådan fakturerer du en reparation hjemme hos kunden, med apparatet, fejlen, delene og tiden skrevet ud.",
+    "intro_paragraph": "En vaskemaskine, der ikke centrifugerer, en opvaskemaskine, der ikke tømmer: kunden vil vide, hvad der var galt, hvilken del du skiftede, og hvad timen kostede. Det står på en god faktura, og den hjælper også, hvis maskinen fejler igen.",
+    "include_title": "Det skal stå på en faktura for hvidevarereparation",
+    "what_to_include_intro": "Disse linjer gør fakturaen let at forstå og at bruge senere.",
+    "req_1_title": "Apparatet",
+    "req_1_text": "Type, mærke, model og serienummer: fakturaen hører til den maskine.",
+    "req_2_title": "Fejlen og reparationen",
+    "req_2_text": "»Centrifugerer ikke: kul i motoren skiftet«.",
+    "req_3_title": "Reservedele",
+    "req_3_text": "Hver del med varenummer og pris.",
+    "req_4_title": "Arbejdsløn og kørsel",
+    "req_4_text": "Tiden og kørslen på hver sin linje, til den pris, du oplyste.",
+    "req_5_title": "Reklamation og garanti",
+    "req_5_text": "Er maskinen under 2 år gammel, kan fejlen være forhandlerens ansvar efter købeloven; afklar, hvem der betaler, før du går i gang.",
+    "req_6_title": "Moms og betaling",
+    "req_6_text": "25 % og betalingsform i bemærkningerne.",
+    "what_to_include_outro": "Så ved kunden, hvad der blev lavet, og hvad hun betalte for.",
+    "paper_label": "Faktura hvidevarereparation · eksempel",
+    "sample_breakdown_title": "Eksempel på en faktura for hvidevarereparation",
+    "sample_breakdown_intro": "Reparation af en vaskemaskine hos en privat kunde i Esbjerg: skift af kul i motoren. 25 % moms.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Kørsel",
+        "qty": "1",
+        "rate": "395,00 kr.",
+        "amount": "395,00 kr."
+      },
+      {
+        "description": "Fejlfinding og reparation",
+        "qty": "1 t",
+        "rate": "595,00 kr.",
+        "amount": "595,00 kr."
+      },
+      {
+        "description": "Kul til motor (varenr. 481236248004)",
+        "qty": "1",
+        "rate": "245,00 kr.",
+        "amount": "245,00 kr."
+      }
+    ],
+    "sample_breakdown_subtotal": "1.235,00 kr.",
+    "sample_breakdown_tax_label": "Moms 25 %",
+    "sample_breakdown_tax": "308,75 kr.",
+    "sample_breakdown_balance": "1.543,75 kr.",
+    "sample_breakdown_notes": "Vaskemaskine Bosch WAN28K, serienummer 1234567890, repareret 23. november 2026 på Kongensgade 50, Esbjerg. Fejl: centrifugerer ikke. Den udskiftede del er givet til kunden. Betalt med MobilePay.",
+    "industry_notes_title": "Det skal du vide om reparationsfakturaer",
+    "industry_notes": [
+      {
+        "title": "Reklamationsret og garanti",
+        "text": "Er maskinen under 2 år gammel, kan forbrugeren reklamere hos forhandleren efter købeloven. Reparerer du på vegne af forhandler eller producent, går fakturaen til dem, ikke til kunden. Spørg, før du starter."
+      },
+      {
+        "title": "Fradrag",
+        "text": "Reparation af hvidevarer står ikke på listerne for håndværker- eller servicefradrag. Lov ikke kunden et fradrag, og tjek skat.dk, hvis listerne ændres."
+      },
+      {
+        "title": "Erhvervskunder",
+        "text": "Til en kantine eller et vaskeri går fakturaen til virksomheden med CVR-nummer; Er der ikke aftalt en frist, løber renten fra 30 dage efter, at du har sendt fakturaen (renteloven § 3); over for virksomheder kan du kræve 310 kr. i kompensation én gang pr. faktura."
+      }
+    ],
+    "mistakes_title": "Tre fejl på reparationsfakturaer",
+    "mistakes": [
+      {
+        "title": "Uden apparatets data",
+        "text": "Uden mærke, model og serienummer kan du ikke se, hvad du skiftede, hvis maskinen fejler igen."
+      },
+      {
+        "title": "Del og tid i én pris",
+        "text": "»Reparation vaskemaskine: 1.235 kr.« viser ikke, hvad delen kostede."
+      },
+      {
+        "title": "Fakturaen til den forkerte",
+        "text": "Er det en reklamation, betaler forhandleren, ikke kunden. Afklar det før reparationen."
+      }
+    ],
+    "tip_title": "Et tip til reparatører",
+    "pro_tip": "Tag et billede af den defekte del og af typeskiltet, før du går, og send det med fakturaen. Fejler maskinen igen, ved du straks, hvad du skiftede.",
+    "format_pdf_desc": "En pdf ser ens ud på alle skærme, ændrer sig ikke undervejs og kan sendes i samme mail som tilbuddet, billederne eller opgørelsen.",
+    "faq_title": "Spørgsmål om faktura for hvidevarereparation",
+    "faqs": [
+      {
+        "question": "Hvilken moms er der på reparation af hvidevarer?",
+        "answer": "25 % på arbejdsløn, dele og kørsel."
+      },
+      {
+        "question": "Giver reparationen fradrag?",
+        "answer": "Nej, reparation af hvidevarer står ikke på listerne for 2026. Tjek skat.dk, hvis listerne ændres."
+      },
+      {
+        "question": "Hvem betaler, hvis maskinen er under 2 år gammel?",
+        "answer": "Det kan være forhandlerens ansvar efter købeloven. Afklar det med kunden og forhandleren, før du reparerer."
+      },
+      {
+        "question": "Kan kunden betale med det samme?",
+        "answer": "Ja, med MobilePay eller dit betalingslink på fakturaen; Invoicor tager ikke imod pengene selv."
+      },
+      {
+        "question": "Er en pdf nok?",
+        "answer": "Til private og andre virksomheder er en pdf-faktura fin. Fakturaer til offentlige myndigheder skal sendes som e-faktura via Nemhandel til myndighedens EAN-nummer, og det kan Invoicor ikke."
+      }
+    ],
+    "cta_title": "Lav din reparationsfaktura",
+    "links_title": "Fakturatyper for reparatører",
+    "related": [
+      {
+        "name": "Faktura elektriker",
+        "slug": "faktura-elektriker"
+      },
+      {
+        "name": "Faktura VVS",
+        "slug": "faktura-vvs"
+      }
+    ],
+    "invoice_types": ["faktura-arbejdsloen-og-materialer", "salgsfaktura"]
+  },
+  {
+    "slug": "faktura-massoer",
+    "translation_of": "massage-therapy",
+    "niche": "Faktura massør",
+    "title": "Faktura massør: skabelon med moms | Invoicor",
+    "meta_description": "Faktura for massører: behandlinger med dato, klippekort og firmamassage, 25 % moms, og hvornår behandling er momsfri. Se eksemplet, lav din pdf-faktura.",
+    "h1": "Faktura massør: skabelon og eksempel",
+    "subtitle": "Til massører og klinikker: sådan fakturerer du behandlinger, klippekort og firmamassage, med den rigtige moms.",
+    "intro_paragraph": "Kunder beder om en faktura til deres sundhedsforsikring eller arbejdsgiver, og så vil de se datoen og længden på hver behandling. Og momsen: en massage er momspligtig. Kun behandling fra autoriserede sundhedspersoner er fritaget.",
+    "include_title": "Det skal stå på en faktura fra en massør",
+    "what_to_include_intro": "Disse linjer gør fakturaen brugbar for forsikringen og arbejdsgiveren.",
+    "req_1_title": "Behandling med dato og længde",
+    "req_1_text": "»Sportsmassage, 60 min., 12. november 2026«.",
+    "req_2_title": "Klippekort",
+    "req_2_text": "Faktureres ved salget, med antal behandlinger og udløbsdato.",
+    "req_3_title": "Firmamassage",
+    "req_3_text": "Massage på arbejdspladsen pr. time eller halv dag, med dato og antal medarbejdere.",
+    "req_4_title": "Moms",
+    "req_4_text": "25 % for massage. Fritaget er kun behandling udført af autoriserede sundhedspersoner, som fysioterapeuter.",
+    "req_5_title": "Priser inkl. moms",
+    "req_5_text": "Har du priser inklusive moms, sæt momsen til inklusiv: pdf'en viser beløb, moms og total.",
+    "req_6_title": "Betaling",
+    "req_6_text": "MobilePay, kort eller betalingslink i bemærkningerne.",
+    "what_to_include_outro": "Så kan kunden bruge fakturaen over for forsikring eller arbejdsgiver.",
+    "paper_label": "Faktura massør · eksempel",
+    "sample_breakdown_title": "Eksempel på en faktura fra en massør",
+    "sample_breakdown_intro": "Firmamassage på et kontor i København: en eftermiddag for teamet. 25 % moms.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Firmamassage på stol, 15 min. pr. medarbejder",
+        "qty": "4 t",
+        "rate": "650,00 kr.",
+        "amount": "2.600,00 kr."
+      },
+      {
+        "description": "Kørsel",
+        "qty": "1",
+        "rate": "200,00 kr.",
+        "amount": "200,00 kr."
+      }
+    ],
+    "sample_breakdown_subtotal": "2.800,00 kr.",
+    "sample_breakdown_tax_label": "Moms 25 %",
+    "sample_breakdown_tax": "700,00 kr.",
+    "sample_breakdown_balance": "3.500,00 kr.",
+    "sample_breakdown_notes": "Firmamassage 20. november 2026, Kalvebod Brygge 30, København, 16 medarbejdere. Betaling inden 30 dage.",
+    "industry_notes_title": "Det skal du vide om massørfakturaer",
+    "industry_notes": [
+      {
+        "title": "Hvornår behandling er momsfri",
+        "text": "Momsfritagelsen for sundhedsydelser gælder behandling udført af autoriserede sundhedspersoner. En massør uden autorisation lægger 25 % moms på, også hvis massagen lindrer en skade."
+      },
+      {
+        "title": "Sundhedsforsikring",
+        "text": "Om kunden får refusion, afhænger af forsikringen og ofte af din uddannelse eller dit medlemskab af en brancheforening. Lov ikke refusion."
+      },
+      {
+        "title": "Klippekort",
+        "text": "Invoicor tæller ikke behandlinger ned. Hold styr på dem selv, og skriv antallet tilbage i bemærkningerne på næste faktura."
+      }
+    ],
+    "mistakes_title": "Tre fejl på massørfakturaer",
+    "mistakes": [
+      {
+        "title": "Ingen moms som en fysioterapeut",
+        "text": "Uden autorisation gælder fritagelsen ikke. Den moms, du ikke opkræver, betaler du selv."
+      },
+      {
+        "title": "Behandlinger uden dato",
+        "text": "Forsikring og arbejdsgiver vil se datoerne."
+      },
+      {
+        "title": "Klippekort uden udløb",
+        "text": "Uden udløbsdato bliver et kort fra sidste år en diskussion."
+      }
+    ],
+    "tip_title": "Et tip til massører",
+    "pro_tip": "Skriv i bemærkningerne, hvor mange behandlinger der er tilbage på klippekortet, hver gang du sender en faktura. Kunden ved, hvor hun står, og køber et nyt kort i tide.",
+    "format_pdf_desc": "En pdf ser ens ud på alle skærme, ændrer sig ikke undervejs og kan sendes i samme mail som tilbuddet, billederne eller opgørelsen.",
+    "faq_title": "Spørgsmål om faktura for massør",
+    "faqs": [
+      {
+        "question": "Er der moms på massage?",
+        "answer": "Ja, 25 %, medmindre behandlingen udføres af en autoriseret sundhedsperson."
+      },
+      {
+        "question": "Hvordan fakturerer jeg et klippekort?",
+        "answer": "Ved salget, på én linje med antal behandlinger og udløbsdato."
+      },
+      {
+        "question": "Hvordan fakturerer jeg firmamassage?",
+        "answer": "Til virksomheden, pr. time eller halv dag, med dato og antal medarbejdere."
+      },
+      {
+        "question": "Kan jeg skrive priser inkl. moms?",
+        "answer": "Ja: sæt momsen til inklusiv, så viser pdf'en beløb, moms og total."
+      },
+      {
+        "question": "Er en pdf nok?",
+        "answer": "Til private og andre virksomheder er en pdf-faktura fin. Fakturaer til offentlige myndigheder skal sendes som e-faktura via Nemhandel til myndighedens EAN-nummer, og det kan Invoicor ikke."
+      }
+    ],
+    "cta_title": "Lav din massørfaktura",
+    "links_title": "Fakturatyper for massører",
+    "related": [
+      {
+        "name": "Faktura personlig træner",
+        "slug": "faktura-personlig-traener"
+      },
+      {
+        "name": "Faktura privatundervisning",
+        "slug": "faktura-privatundervisning"
+      }
+    ],
+    "invoice_types": ["salgsfaktura", "faktura-ydelser"]
+  },
+  {
+    "slug": "faktura-arkitekt",
+    "translation_of": "architect",
+    "niche": "Faktura arkitekt",
+    "title": "Faktura arkitekt: honorar pr. fase | Invoicor",
+    "meta_description": "Faktura for arkitekter: honorar pr. fase fra dispositionsforslag til myndighedsprojekt, tidligere rater nævnt, 25 % moms. Se eksemplet, lav din pdf.",
+    "h1": "Faktura arkitekt: skabelon og eksempel",
+    "subtitle": "Til arkitekter og tegnestuer: sådan fakturerer du honorar fase for fase, til en privat bygherre eller en virksomhed, så det kan holdes op mod aftalen.",
+    "intro_paragraph": "En arkitektopgave betales i takt med faserne: dispositionsforslag, projektforslag, myndighedsprojekt og videre. Bygherren vil vide, hvilken fase han betaler, hvad den bygger på, og hvad han allerede har betalt. En fasefaktura, der siger det, sparer dig for rykkere.",
+    "include_title": "Det skal stå på en arkitektfaktura",
+    "what_to_include_intro": "Disse linjer knytter fakturaen til rådgiveraftalen.",
+    "req_1_title": "Fasen, der faktureres",
+    "req_1_text": "»Projektforslag, godkendt 30. oktober 2026«: en linje pr. fase med datoen for godkendelsen.",
+    "req_2_title": "Honorarets grundlag",
+    "req_2_text": "Fast honorar fra aftalen eller timer; skriv grundlaget og fasens andel.",
+    "req_3_title": "Tidligere fakturaer",
+    "req_3_text": "I bemærkningerne: de faser, der allerede er faktureret, og hvad der er tilbage af honoraret.",
+    "req_4_title": "Aftale og ydelsesbeskrivelse",
+    "req_4_text": "Henvis til rådgiveraftalen og den ydelsesbeskrivelse, I har brugt.",
+    "req_5_title": "Udlæg",
+    "req_5_text": "Gebyrer, tryk og kørsel uden for aftalen på deres egne linjer.",
+    "req_6_title": "Moms og betalingsfrist",
+    "req_6_text": "25 %, og en konkret dato for betalingen.",
+    "what_to_include_outro": "Så betaler bygherren en fase, han har godkendt, på et grundlag, han kender.",
+    "paper_label": "Faktura arkitekt · eksempel",
+    "sample_breakdown_title": "Eksempel på en arkitektfaktura",
+    "sample_breakdown_intro": "Fasefaktura for en tilbygning til et parcelhus i Vejle. Dispositionsforslaget er faktureret tidligere. 25 % moms.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Projektforslag, godkendt 30. oktober 2026",
+        "qty": "1",
+        "rate": "24.000,00 kr.",
+        "amount": "24.000,00 kr."
+      },
+      {
+        "description": "Myndighedsprojekt og byggeansøgning, indsendt 18. november 2026",
+        "qty": "1",
+        "rate": "16.000,00 kr.",
+        "amount": "16.000,00 kr."
+      }
+    ],
+    "sample_breakdown_subtotal": "40.000,00 kr.",
+    "sample_breakdown_tax_label": "Moms 25 %",
+    "sample_breakdown_tax": "10.000,00 kr.",
+    "sample_breakdown_balance": "50.000,00 kr.",
+    "sample_breakdown_notes": "Rådgiveraftale af 2. september 2026, tilbygning, Fjordvej 12, Vejle. Tidligere faktureret: dispositionsforslag (faktura 2026-031, 18.000,00 kr. ekskl. moms). Betaling inden 30 dage.",
+    "industry_notes_title": "Det skal du vide om arkitektfakturaer",
+    "industry_notes": [
+      {
+        "title": "Private bygherrer",
+        "text": "Mange af dine kunder er private, der bygger til eller om. For dem er en pdf-faktura fin, og en fasefaktura med de tidligere rater gør det let at følge budgettet."
+      },
+      {
+        "title": "Offentlige bygherrer",
+        "text": "En kommune eller region skal have en e-faktura via Nemhandel til sit EAN-nummer. Det laver Invoicor ikke."
+      },
+      {
+        "title": "Udlæg og gebyrer",
+        "text": "Gebyrer, du betaler i bygherrens navn, kan videresendes uden moms med kvittering; Invoicor bruger én momssats pr. faktura, så læg dem på en faktura for sig, eller spørg din revisor."
+      }
+    ],
+    "mistakes_title": "Tre fejl på arkitektfakturaer",
+    "mistakes": [
+      {
+        "title": "Fakturere før godkendelse",
+        "text": "En fase, der faktureres før bygherren har godkendt den, bliver diskuteret. Skriv godkendelsesdatoen."
+      },
+      {
+        "title": "Intet grundlag",
+        "text": "»Honorar: 40.000 kr.« siger hverken fase eller andel. Bygherren kan ikke kontrollere det."
+      },
+      {
+        "title": "Ingen opgørelse",
+        "text": "Uden de tidligere fakturaer ved bygherren ikke, hvor langt honoraret er brugt."
+      }
+    ],
+    "tip_title": "Et tip til arkitekter",
+    "pro_tip": "Skriv i bemærkningerne, hvor meget af honoraret der er faktureret, og hvad der er tilbage. Bygherren følger sit budget uden at ringe, og næste faktura overrasker ikke.",
+    "format_pdf_desc": "En pdf ser ens ud på alle skærme, ændrer sig ikke undervejs og kan sendes i samme mail som tilbuddet, billederne eller opgørelsen.",
+    "faq_title": "Spørgsmål om faktura for arkitekt",
+    "faqs": [
+      {
+        "question": "Hvordan fakturerer jeg arkitekthonorar?",
+        "answer": "Pr. fase efter rådgiveraftalen, med godkendelsesdato og de tidligere fakturaer nævnt."
+      },
+      {
+        "question": "Hvilken moms er der på arkitektydelser?",
+        "answer": "25 %."
+      },
+      {
+        "question": "Kan jeg fakturere en kommune?",
+        "answer": "Ikke med Invoicor: myndigheder skal have en e-faktura via Nemhandel."
+      },
+      {
+        "question": "Hvad hvis bygherren betaler for sent?",
+        "answer": "Er der ikke aftalt en frist, løber renten fra 30 dage efter, at du har sendt fakturaen (renteloven § 3); over for virksomheder kan du kræve 310 kr. i kompensation én gang pr. faktura."
+      },
+      {
+        "question": "Er en pdf nok?",
+        "answer": "Til private og andre virksomheder er en pdf-faktura fin. Fakturaer til offentlige myndigheder skal sendes som e-faktura via Nemhandel til myndighedens EAN-nummer, og det kan Invoicor ikke."
+      }
+    ],
+    "cta_title": "Lav din arkitektfaktura",
+    "links_title": "Fakturatyper for arkitekter",
+    "related": [
+      {
+        "name": "Faktura grafisk designer",
+        "slug": "faktura-grafisk-designer"
+      },
+      {
+        "name": "Faktura tømrer",
+        "slug": "faktura-toemrer"
+      }
+    ],
+    "invoice_types": ["delfaktura", "acontofaktura"]
   }
 ]

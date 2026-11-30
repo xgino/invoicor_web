@@ -316,8 +316,8 @@
     "hash": "3539ee46282a8917"
   },
   "/da/skabeloner": {
-    "updated": "2026-11-29",
-    "hash": "e896688c94d9873d"
+    "updated": "2026-11-30",
+    "hash": "fa10679485c68d02"
   },
   "/da/skabeloner/abonnementsfaktura": {
     "updated": "2026-11-28",
@@ -339,9 +339,25 @@
     "updated": "2026-11-28",
     "hash": "a599b1a87a0da95d"
   },
+  "/da/skabeloner/faktura-arkitekt": {
+    "updated": "2026-11-30",
+    "hash": "086bd234272ecbd4"
+  },
   "/da/skabeloner/faktura-elektriker": {
     "updated": "2026-11-30",
     "hash": "9d6ebf4406980271"
+  },
+  "/da/skabeloner/faktura-fotograf": {
+    "updated": "2026-11-30",
+    "hash": "76fc2ca59693c019"
+  },
+  "/da/skabeloner/faktura-grafisk-designer": {
+    "updated": "2026-11-30",
+    "hash": "a52dc8bb6d7b59d5"
+  },
+  "/da/skabeloner/faktura-hvidevarereparation": {
+    "updated": "2026-11-30",
+    "hash": "a830abbfd4ba7b85"
   },
   "/da/skabeloner/faktura-konsulent": {
     "updated": "2026-11-28",
@@ -351,6 +367,10 @@
     "updated": "2026-11-30",
     "hash": "ca688e89e89e6218"
   },
+  "/da/skabeloner/faktura-massoer": {
+    "updated": "2026-11-30",
+    "hash": "0e8d3c353342eb9d"
+  },
   "/da/skabeloner/faktura-murer": {
     "updated": "2026-11-28",
     "hash": "27cb0cc74d0a396a"
@@ -358,6 +378,10 @@
   "/da/skabeloner/faktura-personlig-traener": {
     "updated": "2026-11-28",
     "hash": "222ef5912f4dd0a7"
+  },
+  "/da/skabeloner/faktura-privatundervisning": {
+    "updated": "2026-11-30",
+    "hash": "ed77825896c186eb"
   },
   "/da/skabeloner/faktura-rengoering": {
     "updated": "2026-11-30",
@@ -382,6 +406,10 @@
   "/da/skabeloner/faktura-vvs": {
     "updated": "2026-11-30",
     "hash": "84fc72d42801faea"
+  },
+  "/da/skabeloner/faktura-webudvikler": {
+    "updated": "2026-11-30",
+    "hash": "0d4afa6b34fcda3b"
   },
   "/da/skabeloner/faktura-ydelser": {
     "updated": "2026-11-28",

@@ -20,13 +20,13 @@
 
 ## T1–T20 in Danish
 
-[ ] Trade templates 1–20 (built) · 7/12 live in da
+[x] Trade templates 1–20 (built) · 11/11 live in da
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
 ### T1-da · /templates/photography → Danish
 
-- [ ] **Live in da**: /da/skabeloner/faktura-fotograf
+- [x] **Live in da**: /da/skabeloner/faktura-fotograf
 - **English page:** [photography invoice template](https://invoicor.com/templates/photography) (live: use it as the source)
 - **Search words:** "fakturaskabelon [photography, in Danish]"
 - **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -42,7 +42,7 @@
 
 ### T4-da · /templates/freelance-design → Danish
 
-- [ ] **Live in da**: /da/skabeloner/faktura-grafisk-designer
+- [x] **Live in da**: /da/skabeloner/faktura-grafisk-designer
 - **English page:** [graphic design invoice template](https://invoicor.com/templates/freelance-design) (live: use it as the source)
 - **Search words:** "fakturaskabelon [graphic design, in Danish]"
 - **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -81,12 +81,7 @@
 - **Search words:** "fakturaskabelon [electrician, in Danish]"
 - **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### T12-da · /templates/construction → Danish
-
-- [ ] **Live in da**: /da/skabeloner/faktura-entreprenoer
-- **English page:** [construction invoice template](https://invoicor.com/templates/construction) (live: use it as the source)
-- **Search words:** "fakturaskabelon [construction, in Danish]"
-- **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T12-da** /templates/construction~~ skipped in da: parked 2026-11-30 (demand gate, da): aconto, EAN and sagsstyring are core for an entreprenør; small jobs are covered by the trade templates and acontofaktura/delfaktura (same call as I5-da)
 
 - ~~**T13-da** /templates/roofing~~ skipped in da: parked 2026-11-28 (demand gate, da): weak
 
@@ -99,7 +94,7 @@
 
 ### T15-da · /templates/web-development → Danish
 
-- [ ] **Live in da**: /da/skabeloner/faktura-webudvikler
+- [x] **Live in da**: /da/skabeloner/faktura-webudvikler
 - **English page:** [web development invoice template](https://invoicor.com/templates/web-development) (live: use it as the source)
 - **Search words:** "fakturaskabelon [web development, in Danish]"
 - **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -113,7 +108,7 @@
 
 ### T17-da · /templates/tutoring → Danish
 
-- [ ] **Live in da**: /da/skabeloner/faktura-privatundervisning
+- [x] **Live in da**: /da/skabeloner/faktura-privatundervisning
 - **English page:** [tutoring invoice template](https://invoicor.com/templates/tutoring) (live: use it as the source)
 - **Search words:** "fakturaskabelon [tutoring, in Danish]"
 - **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -177,13 +172,13 @@
 
 ## T36–T50 in Danish
 
-[ ] Trade templates 36–50 (built) · 0/4 live in da
+[x] Trade templates 36–50 (built) · 2/2 live in da
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
 ### T36-da · /templates/appliance-repair → Danish
 
-- [ ] **Live in da**: /da/skabeloner/faktura-hvidevarereparation
+- [x] **Live in da**: /da/skabeloner/faktura-hvidevarereparation
 - **English page:** [appliance repair invoice template](https://invoicor.com/templates/appliance-repair) (live: use it as the source)
 - **Search words:** "fakturaskabelon [appliance repair, in Danish]"
 - **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -198,12 +193,7 @@
 
 - ~~**T41-da** /templates/garage-door-repair~~ skipped in da: parked 2026-11-28 (demand gate, da): weak
 
-### T42-da · /templates/dj → Danish
-
-- [ ] **Live in da**: /da/skabeloner/faktura-dj
-- **English page:** [dj invoice template](https://invoicor.com/templates/dj) (live: use it as the source)
-- **Search words:** "fakturaskabelon [dj, in Danish]"
-- **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T42-da** /templates/dj~~ skipped in da: parked 2026-11-30 (demand gate, da): DJs and musicians are often paid by honorar or lønformidling, and some performances are VAT-exempt: an unclear fit (same call as I35-da)
 
 - ~~**T43-da** /templates/event-planning~~ skipped in da: parked 2026-11-28 (demand gate, da): weak
 
@@ -211,7 +201,7 @@
 
 ### T45-da · /templates/massage-therapy → Danish
 
-- [ ] **Live in da**: /da/skabeloner/faktura-massoer
+- [x] **Live in da**: /da/skabeloner/faktura-massoer
 - **English page:** [massage therapy invoice template](https://invoicor.com/templates/massage-therapy) (live: use it as the source)
 - **Search words:** "fakturaskabelon [massage therapy, in Danish]"
 - **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -222,12 +212,7 @@
 
 - ~~**T48-da** /templates/social-media-management~~ skipped in da: parked 2026-11-28 (demand gate, da): weak
 
-### T49-da · /templates/music-lessons → Danish
-
-- [ ] **Live in da**: /da/skabeloner/faktura-musiklaerer
-- **English page:** [music teacher invoice template](https://invoicor.com/templates/music-lessons) (live: use it as the source)
-- **Search words:** "fakturaskabelon [music teacher, in Danish]"
-- **Write:** the live page rewritten for Denmark: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T49-da** /templates/music-lessons~~ skipped in da: parked 2026-11-30 (demand gate, da): recurring lesson billing, and whether music lessons count as momsfri undervisning depends on the case (same call as I42-da)
 
 - ~~**T50-da** /templates/bookkeeping~~ skipped in da: parked 2026-11-28 (demand gate, da): weak
 
@@ -906,129 +891,45 @@
 
 ## T141–T156 in Danish
 
-[ ] Trades with demand of their own: auto repair, auto body, architect … · 0/15 live in da
+[x] Trades with demand of their own: auto repair, auto body, architect … · 1/1 live in da
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
-### T141-da · /templates/auto-repair → Danish
+- ~~**T141-da** /templates/auto-repair~~ skipped in da: parked 2026-11-30 (demand gate, da): no dedicated Danish template page; counter trade
 
-- [ ] **Live in da**
-- **English page:** [auto repair invoice template](https://invoicor.com/templates/auto-repair) (live: use it as the source)
-- **Search words:** "fakturaskabelon [auto repair, in Danish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Shop or mobile mechanic: parts with part numbers (new, used, OEM or aftermarket), labor by book hours vs actual hours, diagnostic fee, shop supplies fee, the vehicle (year, make, model, VIN, odometer in and out), parts and labor warranty, old parts returned; some states require itemized repair invoices (hedge; e.g. California BAR: cite and date). When it goes live, move the mechanic content off /templates/auto-detailing.
-- **Don't:** Detailing (/templates/auto-detailing); body and paint (/templates/auto-body).
+- ~~**T142-da** /templates/auto-body~~ skipped in da: parked 2026-11-30 (demand gate, da): no demand; insurance-claim invoicing
 
-### T142-da · /templates/auto-body → Danish
+- ~~**T143-da** /templates/dog-grooming~~ skipped in da: parked 2026-11-30 (demand gate, da): no Danish demand; counter trade
 
-- [ ] **Live in da**
-- **English page:** [auto body invoice template](https://invoicor.com/templates/auto-body) (live: use it as the source)
-- **Search words:** "fakturaskabelon [auto body, in Danish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Collision and paint: the insurance claim number and adjuster, the estimate vs supplements, the deductible the customer pays vs the insurer's share, paint and materials per hour, frame time, sublet work (glass, alignment), refinish hours. Sample: an insured repair with a $500 deductible.
-- **Don't:** Mechanical repair (/templates/auto-repair); detailing (/templates/auto-detailing).
-
-### T143-da · /templates/dog-grooming → Danish
-
-- [ ] **Live in da**
-- **English page:** [dog grooming invoice template](https://invoicor.com/templates/dog-grooming) (live: use it as the source)
-- **Search words:** "fakturaskabelon [dog grooming, in Danish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per dog by size and coat (bath, full groom, hand strip), add-ons (nails, teeth, de-shedding, flea bath), matting and behaviour surcharges, the mobile van fee, no-show policy, a multi-dog discount. Sample: two dogs.
-- **Don't:** Pet sitting and walking (/templates/pet-sitting); training (/templates/dog-training).
-
-### T144-da · /templates/hair-salon → Danish
-
-- [ ] **Live in da**
-- **English page:** [hair salon invoice template](https://invoicor.com/templates/hair-salon) (live: use it as the source)
-- **Search words:** "fakturaskabelon [hair salon, in Danish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): When a salon or stylist invoices instead of ringing up at the till: bridal and event hair on location, B2B work (shoots, theatre), weekly booth or chair rent the owner invoices to renters, product sales taxed apart. Say plainly that everyday salon sales are till receipts. Sample: 4 weeks of booth rent + a wedding party.
-- **Don't:** Makeup (/templates/makeup-artist); barbering (/templates/barber).
+- ~~**T144-da** /templates/hair-salon~~ skipped in da: parked 2026-11-30 (demand gate, da): kasse trade; no Danish template demand
 
 ### T145-da · /templates/architect → Danish
 
-- [ ] **Live in da**
+- [x] **Live in da**: /da/skabeloner/faktura-arkitekt
 - **English page:** [architect invoice template](https://invoicor.com/templates/architect) (live: use it as the source)
 - **Search words:** "fakturaskabelon [architect, in Danish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Fees by phase (schematic design, design development, construction documents, bidding, construction administration) as a % of a fixed fee or of construction cost, or hourly; reimbursables at cost or with a multiplier; additional services by agreement. Sample: phase 2 at 40% of a $30,000 fee. Fee rules vary by country (Germany's HOAI: the local version; hedge).
 - **Don't:** Interior design (/templates/interior-design); construction billing (/templates/construction-progress-invoice).
 
-### T146-da · /templates/real-estate → Danish
+- ~~**T146-da** /templates/real-estate~~ skipped in da: parked 2026-11-30 (demand gate, da): regulated under lov om formidling af fast ejendom; no template demand
 
-- [ ] **Live in da**
-- **English page:** [real estate invoice template](https://invoicor.com/templates/real-estate) (live: use it as the source)
-- **Search words:** "fakturaskabelon [real estate, in Danish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Agents and brokers invoicing a brokerage, a seller or a developer: the property, sale price, commission rate and split (agent and brokerage, co-op), referral fees, closing date; or flat-fee services. Who pays and how much is negotiated and varies by state and country (US: buyer-agent pay since the 2024 NAR settlement: cite and date). Sample: a 2.5% side on a $400,000 sale, a 70/30 split.
-- **Don't:** Property management (/templates/property-management); rent (/templates/rent); the math (the commission calculator).
+- ~~**T147-da** /templates/equipment-rental~~ skipped in da: parked 2026-11-30 (demand gate, da): demand is for rental contracts, not invoices
 
-### T147-da · /templates/equipment-rental → Danish
+- ~~**T148-da** /templates/private-investigator~~ skipped in da: parked 2026-11-30 (demand gate, da): no signal
 
-- [ ] **Live in da**
-- **English page:** [equipment rental invoice template](https://invoicor.com/templates/equipment-rental) (live: use it as the source)
-- **Search words:** "fakturaskabelon [equipment rental, in Danish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Construction and tool rental: day, week and 4-week rates (and when the cheaper rate applies), delivery and pickup, fuel and cleaning charges, damage waiver, hour meter in and out, the deposit, late returns. Sample: a mini excavator for 9 days (a week + 2 days).
-- **Don't:** Party and event rentals (/templates/party-rentals); photo booths (/templates/photo-booth-rental).
+- ~~**T149-da** /templates/phone-repair~~ skipped in da: parked 2026-11-30 (demand gate, da): kasse trade; no template demand
 
-### T148-da · /templates/private-investigator → Danish
+- ~~**T151-da** /templates/upholstery~~ skipped in da: parked 2026-11-30 (demand gate, da): no signal
 
-- [ ] **Live in da**
-- **English page:** [private investigator invoice template](https://invoicor.com/templates/private-investigator) (live: use it as the source)
-- **Search words:** "fakturaskabelon [private investigator, in Danish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A retainer, then hourly: surveillance hours, report writing, mileage, database search fees, court time; the licence number many US states require on documents (hedge per state); describe the work without exposing the subject. Sample: 12 h surveillance, 2 h report, 140 miles, database fees.
-- **Don't:** Security guards (/templates/security-guard).
+- ~~**T152-da** /templates/life-coaching~~ skipped in da: parked 2026-11-30 (demand gate, da): only English templates; overlaps the konsulent and personlig træner templates
 
-### T149-da · /templates/phone-repair → Danish
+- ~~**T153-da** /templates/bartending~~ skipped in da: parked 2026-11-30 (demand gate, da): no Danish dedicated pages
 
-- [ ] **Live in da**
-- **English page:** [phone repair invoice template](https://invoicor.com/templates/phone-repair) (live: use it as the source)
-- **Search words:** "fakturaskabelon [phone repair, in Danish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per repair: the device (model, IMEI or serial), the fault, parts (OEM or aftermarket screen, battery), labor or a flat price, a diagnostic fee if not repaired, the part's warranty, data-loss and water-damage disclaimers. Sample: a screen + battery.
-- **Don't:** IT support for businesses (/templates/it-services); appliance repair (/templates/appliance-repair).
+- ~~**T154-da** /templates/plastering~~ skipped in da: parked 2026-11-30 (demand gate, da): covered by faktura-murer; 'pudser' collides with vinduespudser
 
-### T151-da · /templates/upholstery → Danish
+- ~~**T155-da** /templates/concrete~~ skipped in da: parked 2026-11-30 (demand gate, da): no Danish template; covered by faktura-murer
 
-- [ ] **Live in da**
-- **English page:** [upholstery invoice template](https://invoicor.com/templates/upholstery) (live: use it as the source)
-- **Search words:** "fakturaskabelon [upholstery, in Danish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Labor per piece by type (dining seat, armchair, sofa), fabric by the yard or metre (supplied, or the customer's own with a COM fee), foam and webbing, pickup and delivery, a deposit for the fabric. Sample: a sofa + 6 dining seats.
-- **Don't:** Furniture making (/templates/custom-furniture).
-
-### T152-da · /templates/life-coaching → Danish
-
-- [ ] **Live in da**
-- **English page:** [life coach invoice template](https://invoicor.com/templates/life-coaching) (live: use it as the source)
-- **Search words:** "fakturaskabelon [life coach, in Danish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Packages (6 or 12 sessions), single sessions, programmes paid in instalments, cancellation and no-show rules, VAT on coaching (hedge). Not therapy: no health claims. Sample: a 6-session package in 2 instalments.
-- **Don't:** Business consulting (/templates/consulting); therapy (/templates/therapy); sports coaching (/templates/sports-coaching).
-
-### T153-da · /templates/bartending → Danish
-
-- [ ] **Live in da**
-- **English page:** [bartending invoice template](https://invoicor.com/templates/bartending) (live: use it as the source)
-- **Search words:** "fakturaskabelon [bartending, in Danish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Event bartending: hours × bartenders with a minimum, setup and breakdown, a bar package per guest when the bartender supplies the drinks (licensing rules vary: hedge), mixers and ice, glassware rental, travel, a gratuity line. Sample: a 120-guest wedding, 2 bartenders, 5 hours.
-- **Don't:** Catering food service (/templates/catering).
-
-### T154-da · /templates/plastering → Danish
-
-- [ ] **Live in da**
-- **English page:** [plastering invoice template](https://invoicor.com/templates/plastering) (live: use it as the source)
-- **Search words:** "fakturaskabelon [plastering, in Danish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Skim coat vs full replaster by area, patching per item, ceilings and coving, drying time between coats, materials (bags, beads), access and scaffolding; UK and EU plastering, US stucco and veneer plaster. Sample: replaster a room and skim the ceiling.
-- **Don't:** Drywall hanging and taping (/templates/drywall).
-
-### T155-da · /templates/concrete → Danish
-
-- [ ] **Live in da**
-- **English page:** [concrete invoice template](https://invoicor.com/templates/concrete) (live: use it as the source)
-- **Search words:** "fakturaskabelon [concrete, in Danish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Flatwork: slab or driveway by square foot and thickness, cubic yards poured, rebar or mesh, forms, finish (broom, stamped, exposed aggregate), removing the old slab, pump-truck and short-load fees, curing time. Sample: a 600 sq ft driveway.
-- **Don't:** Brick, block and stone (/templates/masonry); the volume math (/tools/concrete-cost-calculator).
-
-### T156-da · /templates/event-venue → Danish
-
-- [ ] **Live in da**
-- **English page:** [event venue invoice template](https://invoicor.com/templates/event-venue) (live: use it as the source)
-- **Search words:** "fakturaskabelon [event venue, in Danish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Venue hire: date and hours (setup and breakdown time), the fee by day or hour, a food and beverage minimum, service charge vs gratuity, security and cleaning fees, the damage deposit, the payment schedule (deposit at booking, balance before the event). Sample: a Saturday wedding.
-- **Don't:** Event planning (/templates/event-planning); party rentals (/templates/party-rentals).
+- ~~**T156-da** /templates/event-venue~~ skipped in da: parked 2026-11-30 (demand gate, da): VAT-exempt rent unless frivillig registrering; mixed with catering
 
 ## T157–T174 in Danish
 

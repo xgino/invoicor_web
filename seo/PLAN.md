@@ -8,7 +8,7 @@
 > exists today: [PAGES.md](PAGES.md). Data: [pages/](pages/) (`id`, `brief`,
 > `avoid`), groups and tasks: `scripts/pages-items.mjs`. After any change: `npm run pages`.
 
-**806 / 4,000 pages live** (20%) · planned: 607 English and local pages + 4,451 language versions · **5,864 when everything is built** (fewer after the demand gate parks the weak ones)
+**813 / 4,000 pages live** (20%) · planned: 607 English and local pages + 4,427 language versions · **5,847 when everything is built** (fewer after the demand gate parks the weak ones)
 
 ## How to run
 
@@ -34,7 +34,7 @@ Say which: "do D4" (one page and its language versions), "do D4-de" (one languag
 
 | Category | Page IDs | Groups | Pages done | Pages to build | Languages done |
 |---|---|---|---|---|---|
-| [Trade templates](#trade-templates-t) | T1–T313 | 20 | 65 | 247 | 97/2500 |
+| [Trade templates](#trade-templates-t) | T1–T313 | 20 | 65 | 247 | 104/2483 |
 | [Billing-type templates](#billing-type-templates-b) | B1–B178 | 15 | 0 | 37 | 0/370 |
 | [Invoice types (general documents)](#invoice-types-general-documents-d) | D1–D30 | 2 | 16 | 10 | 67/156 |
 | [Industry pages ("invoice app for …")](#industry-pages-invoice-app-for--i) | I1–I239 | 20 | 47 | 102 | 63/1061 |
@@ -94,7 +94,7 @@ Rules: [RULES.md § T · Trade templates](RULES.md#t--trade-templates) · every 
 
 ### T1–T20: Trade templates 1–20 (built)
 
-- [x] **T1–T20** · 20/20 live · [languages](#t1t20-in-every-language): 62/81
+- [x] **T1–T20** · 20/20 live · [languages](#t1t20-in-every-language): 66/80
   - [x] **T1** [/templates/photography](https://invoicor.com/templates/photography) photography invoice template
   - [x] **T2** [/templates/plumbing](https://invoicor.com/templates/plumbing) plumbing invoice template
   - [x] **T3** [/templates/hvac](https://invoicor.com/templates/hvac) hvac invoice template
@@ -137,7 +137,7 @@ Rules: [RULES.md § T · Trade templates](RULES.md#t--trade-templates) · every 
 
 ### T36–T50: Trade templates 36–50 (built)
 
-- [x] **T36–T50** · 15/15 live · [languages](#t36t50-in-every-language): 13/29
+- [x] **T36–T50** · 15/15 live · [languages](#t36t50-in-every-language): 15/27
   - [x] **T36** [/templates/appliance-repair](https://invoicor.com/templates/appliance-repair) appliance repair invoice template
   - [x] **T37** [/templates/junk-removal](https://invoicor.com/templates/junk-removal) junk removal invoice template
   - [x] **T38** [/templates/carpet-cleaning](https://invoicor.com/templates/carpet-cleaning) carpet cleaning invoice template
@@ -266,7 +266,7 @@ Rules: [RULES.md § T · Trade templates](RULES.md#t--trade-templates) · every 
 
 ### T141–T156: Trades with demand of their own: auto repair, auto body, architect …
 
-- [x] **T141–T156** · 15/15 live · 1 parked · [languages](#t141t156-in-every-language): 5/36
+- [x] **T141–T156** · 15/15 live · 1 parked · [languages](#t141t156-in-every-language): 6/22
   - [x] **T141** [/templates/auto-repair](https://invoicor.com/templates/auto-repair) auto repair invoice template
   - [x] **T145** [/templates/architect](https://invoicor.com/templates/architect) architect invoice template
   - [x] **T146** [/templates/real-estate](https://invoicor.com/templates/real-estate) real estate invoice template
@@ -1664,7 +1664,7 @@ Trade templates 1–20 (built) · 20 pages
 - [x] [**T1–T20 in French**](plan/languages/fr.md#t1t20-in-french) · 15/15
 - [x] [**T1–T20 in Dutch**](plan/languages/nl.md#t1t20-in-dutch) · 14/14
 - [ ] [**T1–T20 in Swedish**](plan/languages/sv.md#t1t20-in-swedish) · 0/0
-- [ ] [**T1–T20 in Danish**](plan/languages/da.md#t1t20-in-danish) · 7/12
+- [x] [**T1–T20 in Danish**](plan/languages/da.md#t1t20-in-danish) · 11/11
 - [ ] [**T1–T20 in Norwegian (Bokmål)**](plan/languages/nb.md#t1t20-in-norwegian-bokmål) · 8/18
 - [ ] [**T1–T20 in Italian**](plan/languages/it.md#t1t20-in-italian) · 0/0
 - [ ] [**T1–T20 in Portuguese**](plan/languages/pt.md#t1t20-in-portuguese) · 0/0
@@ -1694,7 +1694,7 @@ Trade templates 36–50 (built) · 15 pages
 - [x] [**T36–T50 in French**](plan/languages/fr.md#t36t50-in-french) · 2/2
 - [x] [**T36–T50 in Dutch**](plan/languages/nl.md#t36t50-in-dutch) · 3/3
 - [ ] [**T36–T50 in Swedish**](plan/languages/sv.md#t36t50-in-swedish) · 0/0
-- [ ] [**T36–T50 in Danish**](plan/languages/da.md#t36t50-in-danish) · 0/4
+- [x] [**T36–T50 in Danish**](plan/languages/da.md#t36t50-in-danish) · 2/2
 - [ ] [**T36–T50 in Norwegian (Bokmål)**](plan/languages/nb.md#t36t50-in-norwegian-bokmål) · 1/9
 - [ ] [**T36–T50 in Italian**](plan/languages/it.md#t36t50-in-italian) · 0/0
 - [ ] [**T36–T50 in Portuguese**](plan/languages/pt.md#t36t50-in-portuguese) · 0/0
@@ -1784,7 +1784,7 @@ Trades with demand of their own: auto repair, auto body, architect … · 15 pag
 - [x] [**T141–T156 in French**](plan/languages/fr.md#t141t156-in-french) · 2/2
 - [ ] [**T141–T156 in Dutch**](plan/languages/nl.md#t141t156-in-dutch) · 0/0
 - [ ] [**T141–T156 in Swedish**](plan/languages/sv.md#t141t156-in-swedish) · 0/0
-- [ ] [**T141–T156 in Danish**](plan/languages/da.md#t141t156-in-danish) · 0/15
+- [x] [**T141–T156 in Danish**](plan/languages/da.md#t141t156-in-danish) · 1/1
 - [ ] [**T141–T156 in Norwegian (Bokmål)**](plan/languages/nb.md#t141t156-in-norwegian-bokmål) · 0/15
 - [ ] [**T141–T156 in Italian**](plan/languages/it.md#t141t156-in-italian) · 0/0
 - [ ] [**T141–T156 in Portuguese**](plan/languages/pt.md#t141t156-in-portuguese) · 0/0

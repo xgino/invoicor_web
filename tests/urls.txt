@@ -703,6 +703,13 @@
 /da/skabeloner/faktura-anlaegsgartner
 /da/skabeloner/faktura-personlig-traener
 /da/skabeloner/faktura-konsulent
+/da/skabeloner/faktura-fotograf
+/da/skabeloner/faktura-grafisk-designer
+/da/skabeloner/faktura-webudvikler
+/da/skabeloner/faktura-privatundervisning
+/da/skabeloner/faktura-hvidevarereparation
+/da/skabeloner/faktura-massoer
+/da/skabeloner/faktura-arkitekt
 /nb/hjelp
 /nb/maler
 /nb/maler/faktura-uten-mva
