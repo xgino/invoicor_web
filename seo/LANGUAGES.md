@@ -7,7 +7,7 @@
 > `npm run pages:gaps -- de` (a language), `-- de D` (and a letter). Data: [pages/](pages/);
 > then `npm run pages`.
 
-**147 language versions missing** for 68 of 170 live pages · 147 can be written now, 0 wait for a task (the **Needs** column).
+**132 language versions missing** for 68 of 170 live pages · 132 can be written now, 0 wait for a task (the **Needs** column).
 
 Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet), **–** parked on purpose (no local demand; the reason is in its row).
 
@@ -15,7 +15,7 @@ Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet
 
 | Category | Live pages | Complete | Missing | Needs | de | es | fr | nl | sv | da | nb | it | pt | pl |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [T · Trade templates](#t-trade-templates) | 65 | 19 | 88 | none |  | 9 |  |  | 15 | 24 | 40 |  |  |  |
+| [T · Trade templates](#t-trade-templates) | 65 | 19 | 73 | none |  | 9 |  |  |  | 24 | 40 |  |  |  |
 | [D · Invoice types (general documents)](#d-invoice-types-general-documents) | 14 | 6 | 10 | none |  | 3 |  |  |  |  | 7 |  |  |  |
 | [I · Industry pages ("invoice app for …")](#i-industry-pages-invoice-app-for-) | 46 | 39 | 8 | none |  | 6 |  |  |  |  | 2 |  |  |  |
 | [TL · Free tools](#tl-free-tools) | 15 | 15 | 0 | none |  |  |  |  |  |  |  |  |  |  |
@@ -78,21 +78,21 @@ Marks: **✓** live, **·** missing, **◦** planned (a row exists, not live yet
 | T48 | /templates/social-media-management |  | – | ◦ | – | – | – | – | – | – | – | – |
 | T49 | /templates/music-lessons |  | ✓ | – | – | ✓ | – | ◦ | ✓ | – | – | – |
 | T50 | /templates/bookkeeping |  | – | – | – | – | – | – | ◦ | – | – | – |
-| T141 | /templates/auto-repair |  | ✓ | – | – | – | · | · | · | – | – | – |
-| T142 | /templates/auto-body |  | – | – | – | – | · | · | · | – | – | – |
-| T143 | /templates/dog-grooming |  | – | – | – | – | · | · | · | – | – | – |
-| T144 | /templates/hair-salon |  | – | – | – | – | · | · | · | – | – | – |
-| T145 | /templates/architect |  | – | ◦ | ✓ | – | · | · | · | – | – | – |
-| T146 | /templates/real-estate |  | – | ✓ | – | – | · | · | · | – | – | – |
-| T147 | /templates/equipment-rental |  | – | – | – | – | · | · | · | – | – | – |
-| T148 | /templates/private-investigator |  | – | – | – | – | · | · | · | – | – | – |
-| T149 | /templates/phone-repair |  | – | – | – | – | · | · | · | – | – | – |
-| T151 | /templates/upholstery |  | – | – | – | – | · | · | · | – | – | – |
-| T152 | /templates/life-coaching |  | ✓ | – | ✓ | – | · | · | · | – | – | – |
-| T153 | /templates/bartending |  | – | – | – | – | · | · | · | – | – | – |
-| T154 | /templates/plastering |  | – | – | – | – | · | · | · | – | – | – |
-| T155 | /templates/concrete |  | – | – | – | – | · | · | · | – | – | – |
-| T156 | /templates/event-venue |  | – | – | – | – | · | · | · | – | – | – |
+| T141 | /templates/auto-repair |  | ✓ | – | – | – | – | · | · | – | – | – |
+| T142 | /templates/auto-body |  | – | – | – | – | – | · | · | – | – | – |
+| T143 | /templates/dog-grooming |  | – | – | – | – | – | · | · | – | – | – |
+| T144 | /templates/hair-salon |  | – | – | – | – | – | · | · | – | – | – |
+| T145 | /templates/architect |  | – | ◦ | ✓ | – | – | · | · | – | – | – |
+| T146 | /templates/real-estate |  | – | ✓ | – | – | – | · | · | – | – | – |
+| T147 | /templates/equipment-rental |  | – | – | – | – | – | · | · | – | – | – |
+| T148 | /templates/private-investigator |  | – | – | – | – | – | · | · | – | – | – |
+| T149 | /templates/phone-repair |  | – | – | – | – | – | · | · | – | – | – |
+| T151 | /templates/upholstery |  | – | – | – | – | – | · | · | – | – | – |
+| T152 | /templates/life-coaching |  | ✓ | – | ✓ | – | – | · | · | – | – | – |
+| T153 | /templates/bartending |  | – | – | – | – | – | · | · | – | – | – |
+| T154 | /templates/plastering |  | – | – | – | – | – | · | · | – | – | – |
+| T155 | /templates/concrete |  | – | – | – | – | – | · | · | – | – | – |
+| T156 | /templates/event-venue |  | – | – | – | – | – | · | · | – | – | – |
 
 ## D Invoice types (general documents)
 

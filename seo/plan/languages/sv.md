@@ -811,129 +811,39 @@
 
 ## T141–T156 in Swedish
 
-[ ] Trades with demand of their own: auto repair, auto body, architect … · 0/15 live in sv
+[ ] Trades with demand of their own: auto repair, auto body, architect … · 0/0 live in sv
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
-### T141-sv · /templates/auto-repair → Swedish
+- ~~**T141-sv** /templates/auto-repair~~ skipped in sv: parked 2026-11-30 (demand gate, sv): fits (25 %, not ROT), but no Swedish trade-specific template demand
 
-- [ ] **Live in sv**
-- **English page:** [auto repair invoice template](https://invoicor.com/templates/auto-repair) (live: use it as the source)
-- **Search words:** "fakturamall [auto repair, in Swedish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Shop or mobile mechanic: parts with part numbers (new, used, OEM or aftermarket), labor by book hours vs actual hours, diagnostic fee, shop supplies fee, the vehicle (year, make, model, VIN, odometer in and out), parts and labor warranty, old parts returned; some states require itemized repair invoices (hedge; e.g. California BAR: cite and date). When it goes live, move the mechanic content off /templates/auto-detailing.
-- **Don't:** Detailing (/templates/auto-detailing); body and paint (/templates/auto-body).
+- ~~**T142-sv** /templates/auto-body~~ skipped in sv: parked 2026-11-30 (demand gate, sv): no demand signal
 
-### T142-sv · /templates/auto-body → Swedish
+- ~~**T143-sv** /templates/dog-grooming~~ skipped in sv: parked 2026-11-30 (demand gate, sv): counter trade with kassaregister; no trade-specific demand
 
-- [ ] **Live in sv**
-- **English page:** [auto body invoice template](https://invoicor.com/templates/auto-body) (live: use it as the source)
-- **Search words:** "fakturamall [auto body, in Swedish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Collision and paint: the insurance claim number and adjuster, the estimate vs supplements, the deductible the customer pays vs the insurer's share, paint and materials per hour, frame time, sublet work (glass, alignment), refinish hours. Sample: an insured repair with a $500 deductible.
-- **Don't:** Mechanical repair (/templates/auto-repair); detailing (/templates/auto-detailing).
+- ~~**T144-sv** /templates/hair-salon~~ skipped in sv: parked 2026-11-30 (demand gate, sv): kassaregister and personalliggare; salons rarely invoice
 
-### T143-sv · /templates/dog-grooming → Swedish
+- ~~**T145-sv** /templates/architect~~ skipped in sv: parked 2026-11-30 (demand gate, sv): only foreign results; no Swedish demand
 
-- [ ] **Live in sv**
-- **English page:** [dog grooming invoice template](https://invoicor.com/templates/dog-grooming) (live: use it as the source)
-- **Search words:** "fakturamall [dog grooming, in Swedish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per dog by size and coat (bath, full groom, hand strip), add-ons (nails, teeth, de-shedding, flea bath), matting and behaviour surcharges, the mobile van fee, no-show policy, a multi-dog discount. Sample: two dogs.
-- **Don't:** Pet sitting and walking (/templates/pet-sitting); training (/templates/dog-training).
+- ~~**T146-sv** /templates/real-estate~~ skipped in sv: parked 2026-11-30 (demand gate, sv): regulated (Fastighetsmäklarlagen, FMI); no template demand
 
-### T144-sv · /templates/hair-salon → Swedish
+- ~~**T147-sv** /templates/equipment-rental~~ skipped in sv: parked 2026-11-30 (demand gate, sv): no demand; hire with operator can trigger omvänd byggmoms
 
-- [ ] **Live in sv**
-- **English page:** [hair salon invoice template](https://invoicor.com/templates/hair-salon) (live: use it as the source)
-- **Search words:** "fakturamall [hair salon, in Swedish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): When a salon or stylist invoices instead of ringing up at the till: bridal and event hair on location, B2B work (shoots, theatre), weekly booth or chair rent the owner invoices to renters, product sales taxed apart. Say plainly that everyday salon sales are till receipts. Sample: 4 weeks of booth rent + a wedding party.
-- **Don't:** Makeup (/templates/makeup-artist); barbering (/templates/barber).
+- ~~**T148-sv** /templates/private-investigator~~ skipped in sv: parked 2026-11-30 (demand gate, sv): tiny niche, no signal
 
-### T145-sv · /templates/architect → Swedish
+- ~~**T149-sv** /templates/phone-repair~~ skipped in sv: parked 2026-11-30 (demand gate, sv): counter trade with kassaregister; no template intent
 
-- [ ] **Live in sv**
-- **English page:** [architect invoice template](https://invoicor.com/templates/architect) (live: use it as the source)
-- **Search words:** "fakturamall [architect, in Swedish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Fees by phase (schematic design, design development, construction documents, bidding, construction administration) as a % of a fixed fee or of construction cost, or hourly; reimbursables at cost or with a multiplier; additional services by agreement. Sample: phase 2 at 40% of a $30,000 fee. Fee rules vary by country (Germany's HOAI: the local version; hedge).
-- **Don't:** Interior design (/templates/interior-design); construction billing (/templates/construction-progress-invoice).
+- ~~**T151-sv** /templates/upholstery~~ skipped in sv: parked 2026-11-30 (demand gate, sv): fits (25 %, not ROT), but no trade-specific demand
 
-### T146-sv · /templates/real-estate → Swedish
+- ~~**T152-sv** /templates/life-coaching~~ skipped in sv: parked 2026-11-30 (demand gate, sv): no Swedish results
 
-- [ ] **Live in sv**
-- **English page:** [real estate invoice template](https://invoicor.com/templates/real-estate) (live: use it as the source)
-- **Search words:** "fakturamall [real estate, in Swedish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Agents and brokers invoicing a brokerage, a seller or a developer: the property, sale price, commission rate and split (agent and brokerage, co-op), referral fees, closing date; or flat-fee services. Who pays and how much is negotiated and varies by state and country (US: buyer-agent pay since the 2024 NAR settlement: cite and date). Sample: a 2.5% side on a $400,000 sale, a 70/30 split.
-- **Don't:** Property management (/templates/property-management); rent (/templates/rent); the math (the commission calculator).
+- ~~**T153-sv** /templates/bartending~~ skipped in sv: parked 2026-11-30 (demand gate, sv): no demand; serveringstillstånd and 12/25 % mix
 
-### T147-sv · /templates/equipment-rental → Swedish
+- ~~**T154-sv** /templates/plastering~~ skipped in sv: parked 2026-11-30 (demand gate, sv): ROT for households and omvänd byggmoms for builders; no demand
 
-- [ ] **Live in sv**
-- **English page:** [equipment rental invoice template](https://invoicor.com/templates/equipment-rental) (live: use it as the source)
-- **Search words:** "fakturamall [equipment rental, in Swedish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Construction and tool rental: day, week and 4-week rates (and when the cheaper rate applies), delivery and pickup, fuel and cleaning charges, damage waiver, hour meter in and out, the deposit, late returns. Sample: a mini excavator for 9 days (a week + 2 days).
-- **Don't:** Party and event rentals (/templates/party-rentals); photo booths (/templates/photo-booth-rental).
+- ~~**T155-sv** /templates/concrete~~ skipped in sv: parked 2026-11-30 (demand gate, sv): ROT and omvänd byggmoms; no demand
 
-### T148-sv · /templates/private-investigator → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [private investigator invoice template](https://invoicor.com/templates/private-investigator) (live: use it as the source)
-- **Search words:** "fakturamall [private investigator, in Swedish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A retainer, then hourly: surveillance hours, report writing, mileage, database search fees, court time; the licence number many US states require on documents (hedge per state); describe the work without exposing the subject. Sample: 12 h surveillance, 2 h report, 140 miles, database fees.
-- **Don't:** Security guards (/templates/security-guard).
-
-### T149-sv · /templates/phone-repair → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [phone repair invoice template](https://invoicor.com/templates/phone-repair) (live: use it as the source)
-- **Search words:** "fakturamall [phone repair, in Swedish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per repair: the device (model, IMEI or serial), the fault, parts (OEM or aftermarket screen, battery), labor or a flat price, a diagnostic fee if not repaired, the part's warranty, data-loss and water-damage disclaimers. Sample: a screen + battery.
-- **Don't:** IT support for businesses (/templates/it-services); appliance repair (/templates/appliance-repair).
-
-### T151-sv · /templates/upholstery → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [upholstery invoice template](https://invoicor.com/templates/upholstery) (live: use it as the source)
-- **Search words:** "fakturamall [upholstery, in Swedish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Labor per piece by type (dining seat, armchair, sofa), fabric by the yard or metre (supplied, or the customer's own with a COM fee), foam and webbing, pickup and delivery, a deposit for the fabric. Sample: a sofa + 6 dining seats.
-- **Don't:** Furniture making (/templates/custom-furniture).
-
-### T152-sv · /templates/life-coaching → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [life coach invoice template](https://invoicor.com/templates/life-coaching) (live: use it as the source)
-- **Search words:** "fakturamall [life coach, in Swedish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Packages (6 or 12 sessions), single sessions, programmes paid in instalments, cancellation and no-show rules, VAT on coaching (hedge). Not therapy: no health claims. Sample: a 6-session package in 2 instalments.
-- **Don't:** Business consulting (/templates/consulting); therapy (/templates/therapy); sports coaching (/templates/sports-coaching).
-
-### T153-sv · /templates/bartending → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [bartending invoice template](https://invoicor.com/templates/bartending) (live: use it as the source)
-- **Search words:** "fakturamall [bartending, in Swedish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Event bartending: hours × bartenders with a minimum, setup and breakdown, a bar package per guest when the bartender supplies the drinks (licensing rules vary: hedge), mixers and ice, glassware rental, travel, a gratuity line. Sample: a 120-guest wedding, 2 bartenders, 5 hours.
-- **Don't:** Catering food service (/templates/catering).
-
-### T154-sv · /templates/plastering → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [plastering invoice template](https://invoicor.com/templates/plastering) (live: use it as the source)
-- **Search words:** "fakturamall [plastering, in Swedish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Skim coat vs full replaster by area, patching per item, ceilings and coving, drying time between coats, materials (bags, beads), access and scaffolding; UK and EU plastering, US stucco and veneer plaster. Sample: replaster a room and skim the ceiling.
-- **Don't:** Drywall hanging and taping (/templates/drywall).
-
-### T155-sv · /templates/concrete → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [concrete invoice template](https://invoicor.com/templates/concrete) (live: use it as the source)
-- **Search words:** "fakturamall [concrete, in Swedish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Flatwork: slab or driveway by square foot and thickness, cubic yards poured, rebar or mesh, forms, finish (broom, stamped, exposed aggregate), removing the old slab, pump-truck and short-load fees, curing time. Sample: a 600 sq ft driveway.
-- **Don't:** Brick, block and stone (/templates/masonry); the volume math (/tools/concrete-cost-calculator).
-
-### T156-sv · /templates/event-venue → Swedish
-
-- [ ] **Live in sv**
-- **English page:** [event venue invoice template](https://invoicor.com/templates/event-venue) (live: use it as the source)
-- **Search words:** "fakturamall [event venue, in Swedish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Venue hire: date and hours (setup and breakdown time), the fee by day or hour, a food and beverage minimum, service charge vs gratuity, security and cleaning fees, the damage deposit, the payment schedule (deposit at booking, balance before the event). Sample: a Saturday wedding.
-- **Don't:** Event planning (/templates/event-planning); party rentals (/templates/party-rentals).
+- ~~**T156-sv** /templates/event-venue~~ skipped in sv: parked 2026-11-30 (demand gate, sv): VAT-exempt rent unless frivillig skattskyldighet; catering at 12 %; no template demand
 
 ## T157–T174 in Swedish
 

@@ -8,7 +8,7 @@
 > exists today: [PAGES.md](PAGES.md). Data: [pages/](pages/) (`id`, `brief`,
 > `avoid`), groups and tasks: `scripts/pages-items.mjs`. After any change: `npm run pages`.
 
-**806 / 4,000 pages live** (20%) · planned: 607 English and local pages + 4,466 language versions · **5,879 when everything is built** (fewer after the demand gate parks the weak ones)
+**806 / 4,000 pages live** (20%) · planned: 607 English and local pages + 4,451 language versions · **5,864 when everything is built** (fewer after the demand gate parks the weak ones)
 
 ## How to run
 
@@ -34,7 +34,7 @@ Say which: "do D4" (one page and its language versions), "do D4-de" (one languag
 
 | Category | Page IDs | Groups | Pages done | Pages to build | Languages done |
 |---|---|---|---|---|---|
-| [Trade templates](#trade-templates-t) | T1–T313 | 20 | 65 | 247 | 97/2515 |
+| [Trade templates](#trade-templates-t) | T1–T313 | 20 | 65 | 247 | 97/2500 |
 | [Billing-type templates](#billing-type-templates-b) | B1–B178 | 15 | 0 | 37 | 0/370 |
 | [Invoice types (general documents)](#invoice-types-general-documents-d) | D1–D30 | 2 | 16 | 10 | 67/156 |
 | [Industry pages ("invoice app for …")](#industry-pages-invoice-app-for--i) | I1–I239 | 20 | 47 | 102 | 63/1061 |
@@ -266,7 +266,7 @@ Rules: [RULES.md § T · Trade templates](RULES.md#t--trade-templates) · every 
 
 ### T141–T156: Trades with demand of their own: auto repair, auto body, architect …
 
-- [x] **T141–T156** · 15/15 live · 1 parked · [languages](#t141t156-in-every-language): 5/51
+- [x] **T141–T156** · 15/15 live · 1 parked · [languages](#t141t156-in-every-language): 5/36
   - [x] **T141** [/templates/auto-repair](https://invoicor.com/templates/auto-repair) auto repair invoice template
   - [x] **T145** [/templates/architect](https://invoicor.com/templates/architect) architect invoice template
   - [x] **T146** [/templates/real-estate](https://invoicor.com/templates/real-estate) real estate invoice template
@@ -1783,7 +1783,7 @@ Trades with demand of their own: auto repair, auto body, architect … · 15 pag
 - [ ] [**T141–T156 in Spanish**](plan/languages/es.md#t141t156-in-spanish) · 1/2
 - [x] [**T141–T156 in French**](plan/languages/fr.md#t141t156-in-french) · 2/2
 - [ ] [**T141–T156 in Dutch**](plan/languages/nl.md#t141t156-in-dutch) · 0/0
-- [ ] [**T141–T156 in Swedish**](plan/languages/sv.md#t141t156-in-swedish) · 0/15
+- [ ] [**T141–T156 in Swedish**](plan/languages/sv.md#t141t156-in-swedish) · 0/0
 - [ ] [**T141–T156 in Danish**](plan/languages/da.md#t141t156-in-danish) · 0/15
 - [ ] [**T141–T156 in Norwegian (Bokmål)**](plan/languages/nb.md#t141t156-in-norwegian-bokmål) · 0/15
 - [ ] [**T141–T156 in Italian**](plan/languages/it.md#t141t156-in-italian) · 0/0
