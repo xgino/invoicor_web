@@ -29,6 +29,8 @@ export function Analytics() {
       window.posthog?.opt_out_capturing?.();
       window.fbq?.("consent", "revoke");
     }
+    // Accepted again in the same visit: the loader doesn't run twice, so switch Meta back on here.
+    if (consent === "granted") window.fbq?.("consent", "grant");
   }, [consent]);
 
   if (!ANALYTICS_ENABLED) return null;
