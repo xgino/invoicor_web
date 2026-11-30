@@ -1698,6 +1698,142 @@
       {
         "name": "Faktura musikklærer",
         "slug": "faktura-musikklaerer"
+      },
+      {
+        "name": "Faktura videograf",
+        "slug": "faktura-videograf"
+      }
+    ],
+    "invoice_types": ["faktura-uten-mva", "handelsfaktura"]
+  },
+  {
+    "slug": "faktura-videograf",
+    "translation_of": "videography",
+    "niche": "Faktura videograf",
+    "title": "Faktura videograf: gratis mal og eksempel | Invoicor",
+    "meta_description": "Faktura for videograf: bryllupsfilm for private med filming, klipp, drone og musikklisens på egne linjer, 25 % mva og forskuddet trukket fra.",
+    "h1": "Faktura videograf: gratis mal med eksempel",
+    "subtitle": "For videografer som filmer bryllup, konfirmasjoner og jubileer for private: filmdagen, klippen og det som kommer i tillegg, satt opp så paret forstår summen.",
+    "intro_paragraph": "En bryllupsfilm er to jobber. Den ene er dagen med kamera, mikrofoner og kanskje en drone; den andre er ukene etterpå med klipp, lyd og fargekorrigering, som paret aldri ser. Fakturaen er stedet der den andre jobben blir synlig. Står filming, etterarbeid, drone og musikk på hver sin linje, er det lett å se hvorfor filmen koster det den gjør. Mva er 25 %. Siden gjelder fakturaer til privatpersoner, der pdf fortsatt holder. Lager du bedriftsfilm for kunder som er registrert i ELMA, krever de EHF fra 1. januar 2027, og det lager ikke Invoicor.",
+    "include_title": "Dette skal stå på en faktura fra videograf",
+    "what_to_include_intro": "Paret har betalt et forskudd og venter på filmen. Fakturaen skal vise hva de får, hva som var tillegg og hva som gjenstår.",
+    "req_1_title": "Filmdagen med timer",
+    "req_1_text": "Skriv fra når til når du filmet: «Bryllupsfilm, forberedelser til middag, 10 timer». Invoicor har ikke eget felt for leveringsdato, så dato og sted går i linjen eller i merknadene.",
+    "req_2_title": "Etterarbeidet og hva som leveres",
+    "req_2_text": "Klipp, lyd og farger på én linje, med det ferdige resultatet beskrevet: en highlightfilm på fire til fem minutter og en lang versjon av vielsen og talene.",
+    "req_3_title": "Drone og annet utstyr",
+    "req_3_text": "Dronefilming, ekstra kamera eller en assistent er tillegg til pakken. Gi dem egne linjer, så paret ser hva de valgte.",
+    "req_4_title": "Musikken",
+    "req_4_text": "Lisensiert musikk koster noe. Skriv hvor mange spor og at de er lisensiert for filmen, så paret vet at de kan dele den.",
+    "req_5_title": "Råmateriale, hvis det er avtalt",
+    "req_5_text": "Det uredigerte opptaket er ikke med som standard hos de fleste. Har paret kjøpt det, får det en egen linje med hvordan det leveres.",
+    "req_6_title": "Forskuddet",
+    "req_6_text": "Vis forskuddet som en minuslinje i den gratis generatoren. I appen kan linjeprisene ikke være negative: fakturer det som gjenstår, og skriv forskuddsfakturaens nummer og beløp i merknadene.",
+    "what_to_include_outro": "Da blir sluttfakturaen en oversikt over hele filmen, ikke bare et beløp paret må betale.",
+    "paper_label": "Faktura videograf · eksempel",
+    "sample_breakdown_title": "Eksempel på faktura fra videograf",
+    "sample_breakdown_intro": "En videograf i Bergen filmer et bryllup på Voss: ti timer på dagen, highlightfilm og lang versjon, drone utendørs, to lisensierte musikkspor og kjøring. Paret betalte 6 000 kr i forskudd da datoen ble booket. Mva er 25 %.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Bryllupsfilm, forberedelser til middag",
+        "qty": "10 timer",
+        "rate": "2 400,00 kr",
+        "amount": "24 000,00 kr"
+      },
+      {
+        "description": "Klipp, lyd og fargekorrigering: highlightfilm 4–5 min og lang versjon av vielse og taler",
+        "qty": "1",
+        "rate": "9 500,00 kr",
+        "amount": "9 500,00 kr"
+      },
+      {
+        "description": "Dronefilming utendørs, vielse og portretter",
+        "qty": "1",
+        "rate": "2 000,00 kr",
+        "amount": "2 000,00 kr"
+      },
+      {
+        "description": "Lisensiert musikk til highlightfilmen",
+        "qty": "2 spor",
+        "rate": "450,00 kr",
+        "amount": "900,00 kr"
+      },
+      {
+        "description": "Kjøring Bergen–Voss tur-retur (km)",
+        "qty": "210",
+        "rate": "5,00 kr",
+        "amount": "1 050,00 kr"
+      }
+    ],
+    "sample_breakdown_subtotal": "37 450,00 kr",
+    "sample_breakdown_tax_label": "MVA 25 %",
+    "sample_breakdown_tax": "9 362,50 kr",
+    "sample_breakdown_deposit_label": "Betalt forskudd (faktura 2026-012)",
+    "sample_breakdown_deposit": "-6 000,00 kr",
+    "sample_breakdown_balance": "40 812,50 kr",
+    "sample_breakdown_notes": "Bryllup 19. september 2026, Voss. Forskudd på 6 000,00 kr betalt 2. februar 2026 (faktura 2026-012). Filmene leveres som nedlastingslenke i 4K, tilgjengelig i 6 måneder. Filmene er til privat bruk og deling i sosiale medier; musikken er lisensiert for dette. Betaling innen 14 dager til kontonummer 1234 56 78901; bruk fakturanummeret som melding.",
+    "industry_notes_title": "Greit å vite for videografer",
+    "industry_notes": [
+      {
+        "title": "25 % mva på bryllupsfilm",
+        "text": "En bestilt film av et bryllup eller en konfirmasjon har vanlig sats, 25 %, både filming, klipp og kjøring. Skriv org.nr i feltet «Organisasjonsnummer» og for eksempel «123 456 789 MVA» i feltet «MVA-nummer». Har du ikke passert 50 000 kr i omsetning på tolv måneder, er du ikke registrert og skal ikke beregne mva."
+      },
+      {
+        "title": "Forskudd uten mva",
+        "text": "Som hovedregel skal det ikke utstedes salgsdokument med mva før leveringen (mval. § 15-10). Tar du forskudd for å holde av datoen, merk det tydelig som «forskudd» uten mva, trekk det fra på sluttfakturaen og spør regnskapsføreren hvordan det føres."
+      },
+      {
+        "title": "Drone og musikk hører til jobben",
+        "text": "Flyr du drone, sjekk reglene og registreringen hos Luftfartstilsynet før dagen, og om stedet har restriksjoner. Musikk fra vanlige plater kan ikke uten videre legges på en film som deles; derfor bruker de fleste videografer lisensmusikk. Fakturaen viser bare at det er gjort."
+      }
+    ],
+    "mistakes_title": "Tre feil videografer gjør på fakturaen",
+    "mistakes": [
+      {
+        "title": "Etterarbeidet gjemt i dagprisen",
+        "text": "«Bryllupsfilm: 37 450 kr» får paret til å tro at de betalte for ti timer. Skilles klippen ut, ser de at mesteparten av jobben skjedde etterpå."
+      },
+      {
+        "title": "Tillegg som ingen bestilte",
+        "text": "Fløy du drone fordi lyset var fint, men paret ikke hadde bestilt det, hører det ikke på fakturaen. Avtal tilleggene før dagen."
+      },
+      {
+        "title": "Leveringen uten frist",
+        "text": "Står det ikke hvor lenge nedlastingslenken virker, får du en melding to år senere om at filmen er borte. Skriv perioden i merknadene."
+      }
+    ],
+    "tip_title": "Et tips for videografer",
+    "pro_tip": "Send en kort smakebit, et minutt fra highlightfilmen, sammen med sluttfakturaen, og lenken til hele filmen når den er betalt, hvis avtalen sier det. Paret gleder seg til resten, og betalingen kommer raskere.",
+    "format_pdf_desc": "En pdf viser filmdagen, etterarbeidet og forskuddet på én side. Paret kan arkivere den med de andre bryllupsutgiftene, og du har et dokument som ikke endrer seg.",
+    "faq_title": "Spørsmål om faktura fra videograf",
+    "faqs": [
+      {
+        "question": "Skal en videograf ta mva?",
+        "answer": "Ja, 25 % hvis du er mva-registrert. Grensen er 50 000 kr eks. mva i omsetning i løpet av tolv måneder. Under grensen skriver du ikke mva på fakturaen."
+      },
+      {
+        "question": "Hvordan trekker jeg fra forskuddet i appen?",
+        "answer": "Appen godtar ikke negative linjepriser. Fakturer det som gjenstår, og skriv forskuddsfakturaens nummer og beløp i merknadene. I den gratis generatoren kan du bruke en minuslinje."
+      },
+      {
+        "question": "Skal musikken stå på fakturaen?",
+        "answer": "Det er lurt. En linje for lisensiert musikk viser paret at filmen kan deles, og at du har betalt for rettighetene."
+      },
+      {
+        "question": "Kan jeg bruke malen for bedriftsfilm?",
+        "answer": "Malen passer, men fra 1. januar 2027 krever bedrifter som er registrert i ELMA, faktura som EHF, og Invoicor lager pdf. Til private, til kunder i utlandet og til bedrifter utenfor ELMA holder pdf fortsatt."
+      },
+      {
+        "question": "Kan jeg bruke malen gratis?",
+        "answer": "Ja. Åpne eksempelet i den gratis generatoren, bytt ut linjene og last ned pdf-en. I Invoicor-appen lagrer du kunder og pakker, og de første 3 fakturaene er gratis."
+      }
+    ],
+    "cta_title": "Lag din faktura som videograf",
+    "links_title": "Fakturatyper for videografer",
+    "related": [
+      {
+        "name": "Faktura fotograf",
+        "slug": "faktura-fotograf"
       }
     ],
     "invoice_types": ["faktura-uten-mva", "handelsfaktura"]

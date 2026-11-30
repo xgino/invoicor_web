@@ -19,91 +19,51 @@ order,version_id,page_id,english_url,lang,state,suggested,local_url,local_keywor
 18,I39-es,I39,/industries/translators,es,planned,write,/es/sectores/programa-facturacion-traductores,programa facturación traductor,9/10
 19,I40-es,I40,/industries/copywriters,es,planned,write,/es/sectores/programa-facturacion-redactores,programa facturación redactor freelance,9/10
 20,I145-nb,I145,/industries/freelancers,nb,planned,write,/nb/bransjer/faktura-app-frilanser,faktura app frilanser,9/10
-21,T4-es,T4,/templates/freelance-design,es,planned,write,/es/plantillas/factura-disenador-grafico,factura diseñador gráfico,8/10
-22,T4-nb,T4,/templates/freelance-design,nb,planned,write,/nb/maler/faktura-grafisk-designer,faktura grafisk designer,8/10
-23,T5-nb,T5,/templates/handyman,nb,planned,write,/nb/maler/faktura-altmuligmann,faktura altmuligmann,9/10
-24,T6-nb,T6,/templates/videography,nb,planned,write,/nb/maler/faktura-videograf,faktura videograf,9/10
-25,T7-nb,T7,/templates/landscaping,nb,planned,write,/nb/maler/faktura-anleggsgartner,faktura anleggsgartner,9/10
-26,T8-es,T8,/templates/consulting,es,planned,write,/es/plantillas/factura-consultor,factura consultor,8/10
-27,T8-nb,T8,/templates/consulting,nb,planned,write,/nb/maler/faktura-konsulent,faktura konsulent,8/10
-28,T12-nb,T12,/templates/construction,nb,planned,write,/nb/maler/faktura-byggmester,faktura byggmester,9/10
-29,T13-nb,T13,/templates/roofing,nb,planned,write,/nb/maler/faktura-taktekker,faktura taktekker,9/10
-30,T15-es,T15,/templates/web-development,es,planned,write,/es/plantillas/factura-desarrollador-web,factura desarrollador web,8/10
-31,T15-nb,T15,/templates/web-development,nb,planned,write,/nb/maler/faktura-webutvikler,faktura webutvikler,8/10
-32,T16-es,T16,/templates/personal-training,es,planned,write,/es/plantillas/factura-entrenador-personal,factura entrenador personal,9/10
-33,T18-nb,T18,/templates/catering,nb,planned,write,/nb/maler/faktura-catering,faktura catering,9/10
-34,T19-nb,T19,/templates/moving,nb,planned,write,/nb/maler/faktura-flyttebyra,faktura flyttebyrå,9/10
-35,T22-nb,T22,/templates/pet-sitting,nb,planned,write,/nb/maler/faktura-hundepass,faktura hundepass,9/10
-36,T23-nb,T23,/templates/makeup-artist,nb,planned,write,/nb/maler/faktura-sminkor,faktura sminkør,9/10
-37,T25-nb,T25,/templates/flooring,nb,planned,write,/nb/maler/faktura-gulvlegger,faktura gulvlegger,9/10
-38,T28-nb,T28,/templates/masonry,nb,planned,write,/nb/maler/faktura-murer,faktura murer,9/10
-39,T33-nb,T33,/templates/tree-service,nb,planned,write,/nb/maler/faktura-trefelling,faktura trefelling,9/10
-40,T34-nb,T34,/templates/snow-removal,nb,planned,write,/nb/maler/faktura-snomaking,faktura snømåking,9/10
-41,T35-nb,T35,/templates/locksmith,nb,planned,write,/nb/maler/faktura-lasesmed,faktura låsesmed,9/10
-42,T37-nb,T37,/templates/junk-removal,nb,planned,write,/nb/maler/faktura-dodsbo-rydding,faktura dødsbo rydding,9/10
-43,T39-nb,T39,/templates/interior-design,nb,planned,write,/nb/maler/faktura-interiordesigner,faktura interiørdesigner,9/10
-44,T42-es,T42,/templates/dj,es,planned,write,/es/plantillas/factura-dj,factura dj,8/10
-45,T42-nb,T42,/templates/dj,nb,planned,write,/nb/maler/faktura-dj,faktura dj,8/10
-46,T43-nb,T43,/templates/event-planning,nb,planned,write,/nb/maler/faktura-eventplanlegger,faktura eventplanlegger,9/10
-47,T45-nb,T45,/templates/massage-therapy,nb,planned,write,/nb/maler/faktura-massor,faktura massør,9/10
-48,T46-es,T46,/templates/translation,es,planned,write,/es/plantillas/factura-traductor,factura traducción,8/10
-49,T46-nb,T46,/templates/translation,nb,planned,write,/nb/maler/faktura-oversetter,faktura oversetter,8/10
-50,T47-es,T47,/templates/copywriting,es,planned,write,/es/plantillas/factura-redactor,factura redactor,8/10
-51,T47-nb,T47,/templates/copywriting,nb,planned,write,/nb/maler/faktura-tekstforfatter,faktura tekstforfatter,8/10
-52,T48-es,T48,/templates/social-media-management,es,planned,write,/es/plantillas/factura-community-manager,factura community manager,9/10
-53,T50-nb,T50,/templates/bookkeeping,nb,planned,write,/nb/maler/faktura-regnskapsforer,faktura regnskapsfører,9/10
-54,T141-nb,T141,/templates/auto-repair,nb,missing,write,,,9/10
-55,T142-nb,T142,/templates/auto-body,nb,missing,write,,,9/10
-56,T143-nb,T143,/templates/dog-grooming,nb,missing,write,,,9/10
-57,T144-nb,T144,/templates/hair-salon,nb,missing,write,,,9/10
-58,T145-es,T145,/templates/architect,es,planned,write,/es/plantillas/factura-arquitecto,factura arquitecto honorarios,8/10
-59,T145-nb,T145,/templates/architect,nb,missing,write,,,8/10
-60,T146-nb,T146,/templates/real-estate,nb,missing,write,,,9/10
-61,T147-nb,T147,/templates/equipment-rental,nb,missing,write,,,9/10
-62,T148-nb,T148,/templates/private-investigator,nb,missing,write,,,9/10
-63,T149-nb,T149,/templates/phone-repair,nb,missing,write,,,9/10
-64,T151-nb,T151,/templates/upholstery,nb,missing,write,,,9/10
-65,T152-nb,T152,/templates/life-coaching,nb,missing,write,,,9/10
-66,T153-nb,T153,/templates/bartending,nb,missing,write,,,9/10
-67,T154-nb,T154,/templates/plastering,nb,missing,write,,,9/10
-68,T155-nb,T155,/templates/concrete,nb,missing,write,,,9/10
-69,T156-nb,T156,/templates/event-venue,nb,missing,write,,,9/10
-70,P2-it,P2,/templates,it,missing,write,,,7/10
-71,P2-pt,P2,/templates,pt,missing,write,,,7/10
-72,P2-pl,P2,/templates,pl,missing,write,,,7/10
-73,P3-it,P3,/industries,it,missing,write,,,7/10
-74,P3-pt,P3,/industries,pt,missing,write,,,7/10
-75,P3-pl,P3,/industries,pl,missing,write,,,7/10
-76,P6-de,P6,/affiliate,de,missing,write,,,0/10
-77,P6-es,P6,/affiliate,es,missing,write,,,0/10
-78,P6-fr,P6,/affiliate,fr,missing,write,,,0/10
-79,P6-nl,P6,/affiliate,nl,missing,write,,,0/10
-80,P6-sv,P6,/affiliate,sv,missing,write,,,0/10
-81,P6-da,P6,/affiliate,da,missing,write,,,0/10
-82,P6-nb,P6,/affiliate,nb,missing,write,,,0/10
-83,P6-it,P6,/affiliate,it,missing,write,,,0/10
-84,P6-pt,P6,/affiliate,pt,missing,write,,,0/10
-85,P6-pl,P6,/affiliate,pl,missing,write,,,0/10
-86,P7-de,P7,/terms,de,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-87,P7-es,P7,/terms,es,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-88,P7-fr,P7,/terms,fr,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-89,P7-nl,P7,/terms,nl,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-90,P7-sv,P7,/terms,sv,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-91,P7-da,P7,/terms,da,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-92,P7-nb,P7,/terms,nb,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-93,P7-it,P7,/terms,it,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-94,P7-pt,P7,/terms,pt,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-95,P7-pl,P7,/terms,pl,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-96,P8-de,P8,/privacy,de,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-97,P8-es,P8,/privacy,es,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-98,P8-fr,P8,/privacy,fr,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-99,P8-nl,P8,/privacy,nl,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-100,P8-sv,P8,/privacy,sv,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-101,P8-da,P8,/privacy,da,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-102,P8-nb,P8,/privacy,nb,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-103,P8-it,P8,/privacy,it,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-104,P8-pt,P8,/privacy,pt,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-105,P8-pl,P8,/privacy,pl,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
-106,P20-it,P20,/guides,it,missing,write,,,7/10
-107,P20-pt,P20,/guides,pt,missing,write,,,7/10
-108,P20-pl,P20,/guides,pl,missing,write,,,7/10
+21,T4-es,T4,/templates/freelance-design,es,planned,write,/es/plantillas/factura-disenador-grafico,factura diseñador gráfico,9/10
+22,T8-es,T8,/templates/consulting,es,planned,write,/es/plantillas/factura-consultor,factura consultor,9/10
+23,T15-es,T15,/templates/web-development,es,planned,write,/es/plantillas/factura-desarrollador-web,factura desarrollador web,9/10
+24,T16-es,T16,/templates/personal-training,es,planned,write,/es/plantillas/factura-entrenador-personal,factura entrenador personal,9/10
+25,T42-es,T42,/templates/dj,es,planned,write,/es/plantillas/factura-dj,factura dj,9/10
+26,T46-es,T46,/templates/translation,es,planned,write,/es/plantillas/factura-traductor,factura traducción,9/10
+27,T47-es,T47,/templates/copywriting,es,planned,write,/es/plantillas/factura-redactor,factura redactor,9/10
+28,T48-es,T48,/templates/social-media-management,es,planned,write,/es/plantillas/factura-community-manager,factura community manager,9/10
+29,T145-es,T145,/templates/architect,es,planned,write,/es/plantillas/factura-arquitecto,factura arquitecto honorarios,9/10
+30,P2-it,P2,/templates,it,missing,write,,,7/10
+31,P2-pt,P2,/templates,pt,missing,write,,,7/10
+32,P2-pl,P2,/templates,pl,missing,write,,,7/10
+33,P3-it,P3,/industries,it,missing,write,,,7/10
+34,P3-pt,P3,/industries,pt,missing,write,,,7/10
+35,P3-pl,P3,/industries,pl,missing,write,,,7/10
+36,P6-de,P6,/affiliate,de,missing,write,,,0/10
+37,P6-es,P6,/affiliate,es,missing,write,,,0/10
+38,P6-fr,P6,/affiliate,fr,missing,write,,,0/10
+39,P6-nl,P6,/affiliate,nl,missing,write,,,0/10
+40,P6-sv,P6,/affiliate,sv,missing,write,,,0/10
+41,P6-da,P6,/affiliate,da,missing,write,,,0/10
+42,P6-nb,P6,/affiliate,nb,missing,write,,,0/10
+43,P6-it,P6,/affiliate,it,missing,write,,,0/10
+44,P6-pt,P6,/affiliate,pt,missing,write,,,0/10
+45,P6-pl,P6,/affiliate,pl,missing,write,,,0/10
+46,P7-de,P7,/terms,de,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+47,P7-es,P7,/terms,es,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+48,P7-fr,P7,/terms,fr,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+49,P7-nl,P7,/terms,nl,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+50,P7-sv,P7,/terms,sv,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+51,P7-da,P7,/terms,da,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+52,P7-nb,P7,/terms,nb,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+53,P7-it,P7,/terms,it,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+54,P7-pt,P7,/terms,pt,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+55,P7-pl,P7,/terms,pl,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+56,P8-de,P8,/privacy,de,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+57,P8-es,P8,/privacy,es,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+58,P8-fr,P8,/privacy,fr,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+59,P8-nl,P8,/privacy,nl,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+60,P8-sv,P8,/privacy,sv,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+61,P8-da,P8,/privacy,da,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+62,P8-nb,P8,/privacy,nb,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+63,P8-it,P8,/privacy,it,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+64,P8-pt,P8,/privacy,pt,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+65,P8-pl,P8,/privacy,pl,missing,"decide: a legal text needs a translation you trust, or stays English",,,0/10
+66,P20-it,P20,/guides,it,missing,write,,,7/10
+67,P20-pt,P20,/guides,pt,missing,write,,,7/10
+68,P20-pl,P20,/guides,pl,missing,write,,,7/10

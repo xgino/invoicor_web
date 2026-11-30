@@ -2052,8 +2052,8 @@
     "hash": "4dfd9e215dece831"
   },
   "/nb/maler": {
-    "updated": "2026-11-28",
-    "hash": "b72f24c598aff1cb"
+    "updated": "2026-11-30",
+    "hash": "213cff4d3a7a46fc"
   },
   "/nb/maler/faktura-arbeid-og-materialer": {
     "updated": "2026-11-28",
@@ -2068,8 +2068,8 @@
     "hash": "4fe026bc1262296e"
   },
   "/nb/maler/faktura-fotograf": {
-    "updated": "2026-11-28",
-    "hash": "ccca4d9bd52217f4"
+    "updated": "2026-11-30",
+    "hash": "8853490314136415"
   },
   "/nb/maler/faktura-malerfirma": {
     "updated": "2026-11-30",
@@ -2102,6 +2102,10 @@
   "/nb/maler/faktura-vaskehjelp": {
     "updated": "2026-11-28",
     "hash": "9c2fe87b7a403455"
+  },
+  "/nb/maler/faktura-videograf": {
+    "updated": "2026-11-30",
+    "hash": "7ea915d9f048f231"
   },
   "/nb/maler/handelsfaktura": {
     "updated": "2026-11-28",

@@ -725,6 +725,7 @@
 /nb/maler/faktura-privatundervisning
 /nb/maler/faktura-musikklaerer
 /nb/maler/faktura-fotograf
+/nb/maler/faktura-videograf
 # Wave 1 batch A (2026-11-26, ROADMAP W1)
 /templates/virtual-assistant
 /templates/pet-sitting
