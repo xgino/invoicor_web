@@ -55,7 +55,9 @@ gate at writing time will park it), never invent volumes.
 ## 4. Rank and return. Write nothing yet
 
 Give each candidate a `score` of 1–5 by the table in `seo/RULES.md` §3 (demand evidence first;
-a parent or a big search lifts it; doubtful value lowers it), with the evidence as `score_why`.
+a parent or a big search lifts it; doubtful value lowers it; a searcher who wouldn't send an
+invoice caps it at 2, and big brands on the results page go in `score_why` as the odds: see
+"Demand isn't enough" in §3), with the evidence as `score_why`.
 Unchecked demand = 3, never higher without a source. Sort by score, highest first; ties: the
 parent before its children, then the page that needs no task. Waiting for a task (S1, S3, S4)
 goes in **Needs**, not in the score.

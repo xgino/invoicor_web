@@ -41,6 +41,7 @@ export const pt: GeneratorDict = {
 
     detailsTitle: "Dados da fatura",
     detailsHint: "Número, datas e quando quer receber",
+    documentType: "Documento",
     invoiceNumber: "Número",
     invoiceNumberHint: "Use uma numeração sequencial, por exemplo 2026/001, 2026/002",
     issueDate: "Data de emissão",
@@ -216,7 +217,7 @@ export const pt: GeneratorDict = {
       { title: "Recibo", text: "Depois do pagamento: a prova de que o dinheiro foi recebido." },
     ],
     typesNote:
-      "Este gerador cria documentos com o aspeto de uma fatura, ótimos como orçamento ou fatura pró-forma. Em Portugal, a fatura, o recibo e a fatura-recibo com valor fiscal emitem-se num programa certificado ou no Portal das Finanças.",
+      "No passo 2, em «Documento», escolhe fatura, recibo, orçamento, fatura pró-forma ou nota de crédito. Em Portugal, a fatura, o recibo e a fatura-recibo com valor fiscal emitem-se num programa certificado ou no Portal das Finanças; aqui são ótimos como orçamento ou pró-forma.",
 
     termsEyebrow: "Receber a tempo",
     termsTitle: "Condições de pagamento que o ajudam a receber",

@@ -129,7 +129,7 @@ export const sv: TrustDict = {
     relatedLinks: {
       privacy: "integritetspolicy (på engelska)",
       terms: "villkor (på engelska)",
-      affiliate: "affiliateprogram (på engelska)",
+      affiliate: "affiliateprogram",
       about: "om Invoicor",
     },
     companyEyebrow: "Företagsuppgifter",

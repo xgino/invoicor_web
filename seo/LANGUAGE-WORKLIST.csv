@@ -1,0 +1,30 @@
+order,version_id,page_id,english_url,lang,state,suggested,local_url,local_keyword,page_languages_done
+1,D1-nb,D1,/templates/deposit-invoice,nb,planned,write,/nb/maler/forskuddsfaktura,forskuddsfaktura,9/10
+2,D2-nb,D2,/templates/final-invoice,nb,planned,write,/nb/maler/sluttfaktura,sluttfaktura,9/10
+3,D3-nb,D3,/templates/milestone-invoice,nb,planned,write,/nb/maler/a-konto-faktura,a-konto-faktura,9/10
+4,D4-es,D4,/templates/hourly-invoice,es,planned,write,/es/plantillas/factura-por-horas,factura por horas,8/10
+5,D4-nb,D4,/templates/hourly-invoice,nb,planned,write,/nb/maler/fakturere-timer,fakturere timer,8/10
+6,D7-nb,D7,/templates/monthly-invoice,nb,planned,write,/nb/maler/repeterende-faktura,repeterende faktura,9/10
+7,D9-es,D9,/templates/service-invoice,es,planned,write,/es/plantillas/factura-de-servicios,factura de servicios,9/10
+8,D14-nb,D14,/templates/expense-reimbursement-invoice,nb,planned,write,/nb/maler/viderefakturering-utlegg,viderefakturering,9/10
+9,D16-es,D16,/templates/freelance-invoice,es,planned,write,/es/plantillas/factura-autonomo,factura autónomo,8/10
+10,D16-nb,D16,/templates/freelance-invoice,nb,planned,write,/nb/maler/faktura-frilanser,fakturere uten firma,8/10
+11,GU8-es,GU8,/guides/how-to-invoice-as-a-freelancer,es,planned,write,/es/guias/como-facturar-como-autonomo,cómo facturar como autónomo,8/10
+12,GU8-nb,GU8,/guides/how-to-invoice-as-a-freelancer,nb,planned,write,/nb/guider/fakturere-som-frilanser,fakturere som frilanser,8/10
+13,I2-es,I2,/industries/freelance-designers,es,planned,write,/es/sectores/programa-facturacion-disenadores-graficos,programa facturación diseñador gráfico,9/10
+14,I7-es,I7,/industries/consultants-coaches,es,planned,write,/es/sectores/programa-facturacion-consultores,programa facturación consultores,8/10
+15,I7-nb,I7,/industries/consultants-coaches,nb,planned,write,/nb/bransjer/faktureringsprogram-konsulent,faktureringsprogram konsulent,8/10
+16,I9-es,I9,/industries/personal-trainers,es,planned,write,/es/sectores/programa-facturacion-entrenadores-personales,programa facturación entrenador personal,9/10
+17,I35-es,I35,/industries/djs,es,planned,write,/es/sectores/programa-facturacion-djs,programa facturación DJ,9/10
+18,I39-es,I39,/industries/translators,es,planned,write,/es/sectores/programa-facturacion-traductores,programa facturación traductor,9/10
+19,I40-es,I40,/industries/copywriters,es,planned,write,/es/sectores/programa-facturacion-redactores,programa facturación redactor freelance,9/10
+20,I145-nb,I145,/industries/freelancers,nb,planned,write,/nb/bransjer/faktura-app-frilanser,faktura app frilanser,9/10
+21,T4-es,T4,/templates/freelance-design,es,planned,write,/es/plantillas/factura-disenador-grafico,factura diseñador gráfico,9/10
+22,T8-es,T8,/templates/consulting,es,planned,write,/es/plantillas/factura-consultor,factura consultor,9/10
+23,T15-es,T15,/templates/web-development,es,planned,write,/es/plantillas/factura-desarrollador-web,factura desarrollador web,9/10
+24,T16-es,T16,/templates/personal-training,es,planned,write,/es/plantillas/factura-entrenador-personal,factura entrenador personal,9/10
+25,T42-es,T42,/templates/dj,es,planned,write,/es/plantillas/factura-dj,factura dj,9/10
+26,T46-es,T46,/templates/translation,es,planned,write,/es/plantillas/factura-traductor,factura traducción,9/10
+27,T47-es,T47,/templates/copywriting,es,planned,write,/es/plantillas/factura-redactor,factura redactor,9/10
+28,T48-es,T48,/templates/social-media-management,es,planned,write,/es/plantillas/factura-community-manager,factura community manager,9/10
+29,T145-es,T145,/templates/architect,es,planned,write,/es/plantillas/factura-arquitecto,factura arquitecto honorarios,9/10

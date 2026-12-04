@@ -1240,5 +1240,120 @@
       }
     ],
     "invoice_types": []
+  },
+  {
+    "slug": "faktura-tjanster",
+    "translation_of": "service-invoice",
+    "niche": "Tjänstefaktura",
+    "title": "Faktura för tjänster: gratis mall och exempel | Invoicor",
+    "meta_description": "Gratis mall för faktura för tjänster: beskrivning, datum för utfört arbete, timmar eller fast pris, moms och F-skatt. Se exemplet och skapa en pdf.",
+    "h1": "Faktura för tjänster: gratis mall",
+    "subtitle": "För konsulter, byråer, utbildare och alla andra som säljer arbete i stället för varor: hur du beskriver, daterar och prissätter tjänsten.",
+    "intro_paragraph": "En tjänstefaktura tar betalt för tid, kunnande eller ett resultat, inte för en vara. Ingenting skickas, så det som står på fakturan är kundens enda bevis på vad hen betalar för. Därför är beskrivningen det viktigaste fältet: vad som gjordes, när och för vem. Mallen passar konsulter, byråer, utbildare, reparatörer och alla andra som säljer arbete. Säljer du varor passar en handelsfaktura eller en vanlig varufaktura bättre. En pdf-faktura går bra till svenska företag och privatpersoner, men till offentlig sektor ska fakturan vara en e-faktura via Peppol (lag 2018:1277), och Invoicor skapar bara pdf.",
+    "include_title": "Det här ska stå på en faktura för tjänster",
+    "what_to_include_intro": "Momslagen säger vilka uppgifter en fullständig faktura ska ha. För tjänster är det några av dem som avgör om kunden betalar direkt eller börjar fråga.",
+    "req_1_title": "En beskrivning som kunden känner igen",
+    "req_1_text": "Fakturan ska ange tjänstens omfattning och art. Skriv vad du faktiskt gjorde, med kundens egna ord: ”Workshop om varumärke, 2 × 3 timmar” säger mer än ”konsulttjänster”.",
+    "req_2_title": "Datum för när tjänsten utfördes",
+    "req_2_text": "Datumet då tjänsten tillhandahölls ska stå med om det skiljer sig från fakturadatum. För arbete över en period skriver du perioden, till exempel 3–28 november 2026.",
+    "req_3_title": "Prisgrunden på varje rad",
+    "req_3_text": "Timmar gånger timpris, ett fast pris för ett avgränsat uppdrag eller en månadsavgift. Skriv grunden på raden, så kan kunden kontrollera beloppet utan att leta i avtalet.",
+    "req_4_title": "Kundens referens",
+    "req_4_text": "Ett ordernummer, ett kostnadsställe eller namnet på den som beställde. Större kunder matchar varje faktura mot en referens innan den attesteras.",
+    "req_5_title": "Momsreg.nr, moms och F-skatt",
+    "req_5_text": "Ditt momsregistreringsnummer, momssatsen och momsbeloppet. De flesta tjänster har 25 % moms, men till exempel hotellrum har 12 % och persontransporter 6 %. Skriv gärna ”Godkänd för F-skatt”, så vet kunden att hen inte ska dra skatt.",
+    "req_6_title": "Betalningsvillkor med ett förfallodatum",
+    "req_6_text": "Skriv datumet, inte bara ”30 dagar”. Mellan företag ska betalning ske senast 30 dagar efter att du krävt betalning, om ni inte uttryckligen har kommit överens om något annat.",
+    "what_to_include_outro": "Med de här uppgifterna kan kundens ekonomiavdelning godkänna fakturan utan att fråga. Alla krav enligt momslagen går vi igenom på sidan om vad som ska stå på en faktura.",
+    "paper_label": "Tjänstefaktura · exempel",
+    "sample_breakdown_title": "Exempel på faktura för tjänster",
+    "sample_breakdown_intro": "En utbildningskonsult med enskild firma, F-skatt och momsregistrering fakturerar ett företag för två workshops och förberedelser. Exemplet har 25 % moms.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Workshop: säljteknik för nya säljare, 12 och 19 nov 2026",
+        "qty": "2",
+        "rate": "9 500,00 kr",
+        "amount": "19 000,00 kr"
+      },
+      {
+        "description": "Förberedelser och kursmaterial, enligt offert",
+        "qty": "6 tim",
+        "rate": "950,00 kr",
+        "amount": "5 700,00 kr"
+      }
+    ],
+    "sample_breakdown_subtotal": "24 700,00 kr",
+    "sample_breakdown_tax_label": "Moms 25 %",
+    "sample_breakdown_tax": "6 175,00 kr",
+    "sample_breakdown_balance": "30 875,00 kr",
+    "sample_breakdown_notes": "Godkänd för F-skatt. Er referens: Johan Lind, order 7712. Tjänsten utförd 12–19 november 2026. Betalning senast 30 december 2026 till bankgiro 123-4567; ange fakturanummer 2026-0214.",
+    "industry_notes_title": "Bra att veta om fakturor för tjänster",
+    "industry_notes": [
+      {
+        "title": "Tjänster och varor kan ha olika moms",
+        "text": "De flesta tjänster har 25 % moms, men inte alla: hotellrum har 12 %, persontransporter och vissa kulturtjänster 6 %, och sjukvård och utbildning inom skolväsendet är undantagna. Kontrollera momssatsen för just din tjänst hos Skatteverket."
+      },
+      {
+        "title": "Tjänster till privatpersoner i hemmet",
+        "text": "Gör du hantverk eller hushållsnära tjänster hos en privatperson kan kunden få ROT- eller RUT-avdrag. Då ska arbetskostnaden stå för sig på fakturan. Invoicor räknar inte ut avdraget åt dig, så det får du hantera själv."
+      },
+      {
+        "title": "Samma nummerserie varje gång",
+        "text": "Även om du gör samma tjänst varje månad ska varje faktura ha ett eget, unikt löpnummer. Spara fakturorna i sju år enligt bokföringslagen."
+      }
+    ],
+    "mistakes_title": "Tre misstag på fakturor för tjänster",
+    "mistakes": [
+      {
+        "title": "En etikett i stället för arbetet",
+        "text": "”Konsulttjänster” eller ”Arvode” säger inte vad kunden betalar för, och en ekonomiavdelning kan skicka tillbaka fakturan. Beskriv uppdraget kort och konkret."
+      },
+      {
+        "title": "Glömma när tjänsten utfördes",
+        "text": "Utan datum eller period är det svårt för kunden att koppla fakturan till rätt arbete och rätt månad i bokföringen. Skriv datumet eller perioden på raden eller i anmärkningarna."
+      },
+      {
+        "title": "Samma moms som förra jobbet",
+        "text": "Har du flera sorters tjänster kan momssatsen skilja sig. Kontrollera varje gång i stället för att kopiera den förra fakturan rakt av."
+      }
+    ],
+    "tip_title": "Ett tips för tjänstefakturor",
+    "pro_tip": "Skriv beskrivningen innan du skriver beloppet. Om du inte kan förklara arbetet på en rad, kommer kunden inte heller att förstå varför det kostar vad det gör. Spara bra beskrivningar som artiklar i Invoicor-appen, så återanvänder du dem nästa gång.",
+    "format_pdf_desc": "En pdf behåller din layout, kan inte ändras av misstag och öppnas på alla enheter. Ekonomiavdelningar arkiverar och vidarebefordrar fakturor som pdf.",
+    "faq_title": "Frågor om faktura för tjänster",
+    "faqs": [
+      {
+        "question": "Vad är skillnaden mellan en tjänstefaktura och en varufaktura?",
+        "answer": "En tjänstefaktura tar betalt för arbete eller tid, en varufaktura för saker som levereras. Momsreglerna och vad som ska beskrivas skiljer sig något, men grundkraven i momslagen är desamma."
+      },
+      {
+        "question": "Hur skriver jag en faktura för utförda tjänster?",
+        "answer": "Beskriv vad du gjorde och när, ange prisgrunden (timmar, fast pris eller månadsavgift), moms och betalningsvillkor med datum, plus alla vanliga fakturauppgifter."
+      },
+      {
+        "question": "Vilken moms har tjänster?",
+        "answer": "De flesta har 25 %. Hotellrum har 12 %, persontransporter och vissa kulturtjänster 6 %, och vissa tjänster är helt undantagna, som sjukvård."
+      },
+      {
+        "question": "Ska jag fakturera per timme eller fast pris?",
+        "answer": "Fast pris passar när omfattningen är tydlig, timmar när den kan ändras. Du kan också kombinera: ett fast pris och extra timmar på egna rader."
+      },
+      {
+        "question": "Vilka betalningsvillkor är vanliga?",
+        "answer": "10, 15 eller 30 dagar. Mellan företag är 30 dagar huvudregeln enligt räntelagen om ni inte uttryckligen kommit överens om längre."
+      }
+    ],
+    "cta_title": "Skapa din faktura för tjänster",
+    "related": [
+      {
+        "name": "Frilansfaktura",
+        "slug": "faktura-frilans"
+      },
+      {
+        "name": "Faktura för arbete och material",
+        "slug": "faktura-arbete-och-material"
+      }
+    ],
+    "invoice_types": []
   }
 ]

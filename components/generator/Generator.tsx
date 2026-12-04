@@ -15,6 +15,7 @@ import { cx } from "@/components/ui/cx";
 import { track } from "@/lib/analytics";
 import { type Draft, MAX_ITEMS, filledItems, newDraft, newItemId } from "@/lib/generator/draft";
 import type { GeneratorExample } from "@/lib/generator/examples";
+import { type DocumentType, isDocumentType, renumber } from "@/lib/generator/documents";
 import { clearDraft, loadDraft, saveDraft } from "@/lib/generator/storage";
 import { computeTotals, formatMoney } from "@/lib/generator/totals";
 import {
@@ -49,6 +50,7 @@ export function Generator({
   t,
   intl = "en-US",
   defaults,
+  documentType,
 }: {
   /** The tool's text in the page's language (lib/i18n/pages/generator). */
   t: GeneratorUi;
@@ -63,6 +65,8 @@ export function Generator({
   examples?: Record<string, GeneratorExample>;
   /** Server-rendered App Store badge + QR code, shown after a download (chunk 34). */
   appCta?: ReactNode;
+  /** The document this page makes (task S6: /free-receipt-generator → "receipt"); ?doc= wins. */
+  documentType?: DocumentType;
 }) {
   const fresh = useCallback(() => ({ ...newDraft(), ...defaults }), [defaults]);
   const [draft, dispatch] = useReducer(reducer, undefined, fresh);
@@ -86,6 +90,12 @@ export function Generator({
     if (tpl && templates.some((t) => t.slug === tpl && t.tier === "free")) next.template_slug = tpl;
     const cur = params.get("currency")?.toUpperCase();
     if (cur && currencies.some((c) => c.code === cur)) next.currency = cur;
+    // ?doc=receipt|estimate|proforma|credit_note opens that mode (task S6; the G pages link it).
+    const doc = params.get("doc") ?? documentType;
+    if (isDocumentType(doc) && doc !== next.document_type) {
+      next.invoice_number = renumber(next.invoice_number, next.document_type, doc);
+      next.document_type = doc;
+    }
     const lang = params.get("lang");
     if (lang && languages.some((l) => l.code === lang)) next.language = lang;
     // A line from a free tool (?item=&qty=&price=&tax=, ROADMAP T2): added to the invoice, never
@@ -107,10 +117,18 @@ export function Generator({
       const tax = Number(params.get("tax"));
       if (params.has("tax") && Number.isFinite(tax) && tax >= 0 && tax <= 100)
         next.tax_rate = String(tax);
+      // A note from a tool (?note=), added under any notes already there.
+      const note = params.get("note")?.trim().slice(0, 300);
+      if (note) next.notes = next.notes.trim() ? `${next.notes.trim()}\n${note}` : note;
       track("gen_prefill", { from: params.get("from") ?? "unknown" });
-      for (const key of ["item", "qty", "price", "tax", "from", "currency"]) params.delete(key);
+      for (const key of ["item", "qty", "price", "tax", "from", "currency", "note"])
+        params.delete(key);
       const rest = params.toString();
       window.history.replaceState(null, "", window.location.pathname + (rest ? `?${rest}` : ""));
+    } else if (params.has("tax")) {
+      // A country page's preset (?currency=GBP&tax=20, task S3): the country's standard rate.
+      const tax = Number(params.get("tax"));
+      if (Number.isFinite(tax) && tax >= 0 && tax <= 100) next.tax_rate = String(tax);
     }
     const slug = params.get("example");
     const example = slug ? examples[slug] : undefined;
@@ -125,7 +143,7 @@ export function Generator({
     }
     dispatch({ type: "replace", draft: next });
     ready.current = true;
-  }, [templates, currencies, languages, examples, fresh]);
+  }, [templates, currencies, languages, examples, fresh, documentType]);
 
   // Autosave (debounced) and the first-edit analytics event.
   useEffect(() => {

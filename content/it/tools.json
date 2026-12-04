@@ -1,0 +1,641 @@
+[
+  {
+    "key": "due_date",
+    "slug": "calcolo-scadenza-fattura",
+    "name": "Calcolo scadenza fattura",
+    "short": "Data fattura e termini di pagamento: vedi la data di scadenza esatta, con il giorno della settimana.",
+    "group": "Invoice basics",
+    "icon": "CalendarDays",
+    "title": "Calcolo scadenza fattura: 30, 60 giorni e fine mese | Invoicor",
+    "meta_description": "Calcola la scadenza di una fattura: 30 o 60 giorni data fattura, fine mese o giorni a scelta. Con i termini del D.Lgs. 231/2002 tra imprese. Gratis.",
+    "h1": "Calcolo scadenza fattura",
+    "subtitle": "Scegli la data della fattura e i termini di pagamento: vedi subito in che giorno scade e se cade nel fine settimana.",
+    "sections": [
+      {
+        "title": "Come funziona il calcolo",
+        "paragraphs": [
+          "La scadenza è la data della fattura più i giorni del termine. Una fattura del 10 marzo a 30 giorni data fattura scade il 9 aprile, a 60 giorni il 9 maggio. «Fine mese» è l'ultimo giorno del mese della fattura; «fine mese + 30 giorni» aggiunge 30 giorni a quel giorno.",
+          "Attenzione alla formula abituale «30 gg d.f.f.m.» (data fattura fine mese): di solito si intende la fine del mese successivo. Per una fattura di gennaio questa scade a fine febbraio, mentre fine mese + 30 giorni porta al 2 marzo. Scrivi nel contratto quale convenzione usi."
+        ]
+      },
+      {
+        "title": "Cosa dice la legge tra imprese",
+        "paragraphs": [
+          "Se non è stato pattuito un termine, il pagamento è dovuto entro 30 giorni dal ricevimento della fattura. Tra imprese si può concordare un termine più lungo, ma oltre i 60 giorni deve essere pattuito espressamente e non essere gravemente iniquo per il creditore. Con la pubblica amministrazione il termine è di norma 30 giorni.",
+          "In caso di ritardo, gli interessi di mora decorrono automaticamente dal giorno successivo alla scadenza, senza bisogno di messa in mora: il tasso BCE maggiorato di otto punti percentuali. In più ti spetta un importo forfettario di 40 euro come risarcimento dei costi di recupero."
+        ]
+      },
+      {
+        "title": "Scrivi la data, non solo il termine",
+        "paragraphs": [
+          "Indica la data di scadenza in fattura, per esempio «Scadenza 9 aprile 2026», e non solo «30 giorni». Una data toglie ogni dubbio sul punto di partenza e rende più semplice un sollecito. In Italia la fattura verso clienti italiani, aziende o privati, è una fattura elettronica trasmessa tramite il Sistema di Interscambio (SdI), anche in regime forfettario. Il PDF di Invoicor non la sostituisce: usalo come copia di cortesia, proforma o preventivo, o per clienti all'estero."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Qual è il termine di pagamento tra imprese?",
+        "answer": "Se non è pattuito, 30 giorni dal ricevimento della fattura. Si può concordare di più, ma oltre i 60 giorni il termine deve essere espresso e non gravemente iniquo per il creditore."
+      },
+      {
+        "question": "Cosa significa 30 gg d.f.f.m.?",
+        "answer": "Trenta giorni data fattura fine mese: nella prassi, di solito la fine del mese successivo a quello della fattura. Per i mesi corti può differire di un giorno o due da fine mese + 30 giorni."
+      },
+      {
+        "question": "Quando partono gli interessi di mora?",
+        "answer": "Dal giorno dopo la scadenza, automaticamente, al tasso BCE più otto punti percentuali, più 40 euro forfettari per i costi di recupero."
+      },
+      {
+        "question": "Il fine settimana conta?",
+        "answer": "Sì, i termini si contano in giorni di calendario. Se la scadenza cade di sabato o domenica, chiarisci in fattura cosa vale."
+      },
+      {
+        "question": "Posso emettere la fattura con questo strumento?",
+        "answer": "La fattura verso clienti italiani va emessa elettronica tramite lo SdI. Il PDF di Invoicor serve come copia di cortesia, proforma o preventivo."
+      }
+    ],
+    "sources": [
+      {
+        "title": "D.Lgs. 9 ottobre 2002, n. 231 (ritardi di pagamento), artt. 4, 5 e 6 (Normattiva)",
+        "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2002-10-09;231",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Agenzia delle Entrate: fatturazione elettronica",
+        "url": "https://www.agenziaentrate.gov.it/portale/aree-tematiche/fatturazione-elettronica",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "invoice_number",
+    "slug": "generatore-numero-fattura",
+    "name": "Generatore numero fattura",
+    "short": "Scegli il formato (prefisso, anno, cifre): vedi i tuoi prossimi numeri di fattura.",
+    "group": "Invoice basics",
+    "icon": "Hash",
+    "title": "Generatore numero fattura: numerazione progressiva | Invoicor",
+    "meta_description": "Crea il formato dei tuoi numeri di fattura: prefisso, anno, codice cliente e cifre. Con le regole sulla numerazione progressiva e univoca. Gratis.",
+    "h1": "Generatore numero fattura",
+    "subtitle": "Scegli prefisso, anno e numero di cifre: lo strumento mostra i tuoi prossimi cinque numeri di fattura, pronti da copiare.",
+    "sections": [
+      {
+        "title": "Cosa dice la norma",
+        "paragraphs": [
+          "Ogni fattura deve avere un numero progressivo che la identifichi in modo univoco. Dal 2013 non è più obbligatorio ripartire da 1 ogni anno: puoi proseguire la numerazione senza interruzioni per tutti gli anni di attività, oppure ricominciare ogni anno aggiungendo l'anno al numero, per esempio 1/2026 o 2026/1.",
+          "Il numero non può ripetersi e la data della fattura resta obbligatoria. Se sbagli una fattura, non cancellarla e non riutilizzare il numero: si corregge con una nota di variazione, che ha la sua numerazione."
+        ]
+      },
+      {
+        "title": "Formati comuni",
+        "paragraphs": [
+          "Il formato più semplice è numero e anno: 1/2026, 2/2026, e a gennaio 1/2027. Molti aggiungono un prefisso, come FT-2026-0001, o un codice di sezionale se tengono registri separati per attività o punti vendita. Scegli abbastanza cifre: con 001 resti stretto dopo mille fatture.",
+          "Usa un prefisso diverso per ogni serie, così non si confondono, e tieni ogni serie progressiva. Gli ordini e i preventivi possono avere una numerazione propria, separata da quella delle fatture."
+        ]
+      },
+      {
+        "title": "Fattura elettronica e SdI",
+        "paragraphs": [
+          "In Italia la fattura verso clienti italiani, aziende o privati, è una fattura elettronica trasmessa tramite il Sistema di Interscambio (SdI), anche in regime forfettario. Il PDF di Invoicor non la sostituisce: usalo come copia di cortesia, proforma o preventivo, o per clienti all'estero. Il numero della fattura elettronica segue le stesse regole: progressivo e univoco. Scegli oggi un formato che puoi tenere a lungo, nel programma che usi per trasmettere allo SdI."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "La numerazione deve ripartire da 1 ogni anno?",
+        "answer": "No. Dal 2013 puoi proseguire senza interruzioni oppure ricominciare ogni anno, a condizione di indicare l'anno nel numero, come 1/2026."
+      },
+      {
+        "question": "Posso avere più serie di numeri?",
+        "answer": "Sì, per esempio per attività o punti vendita diversi, purché ogni serie sia progressiva e ogni numero identifichi la fattura in modo univoco."
+      },
+      {
+        "question": "Come correggo una fattura sbagliata?",
+        "answer": "Non cancellarla e non riutilizzare il numero. Emetti una nota di variazione che la corregge o la annulla, e poi una nuova fattura."
+      },
+      {
+        "question": "I preventivi entrano nella numerazione delle fatture?",
+        "answer": "No. Un preventivo non è una fattura e può avere la sua numerazione."
+      },
+      {
+        "question": "Con Invoicor posso emettere la fattura elettronica?",
+        "answer": "No: Invoicor crea PDF e non trasmette allo SdI. Per i clienti italiani la fattura elettronica va emessa con un programma collegato allo SdI."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Agenzia delle Entrate: numerazione progressiva delle fatture (risoluzione 1/E del 10 gennaio 2013)",
+        "url": "https://agenziaentrate.gov.it/portale/documents/20143/314854/CS10012013+fatturazione_004_Com+st+Numerazione+progressiva+delle+fatture+10+01+2013.pdf/95b502d9-9b81-adab-e81f-be9c0625db2b/-/cs10012013-fatturazione",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "DPR 26 ottobre 1972, n. 633 (IVA), artt. 6, 15, 21 e 26 (Normattiva)",
+        "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1972-10-26;633",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Agenzia delle Entrate: fatturazione elettronica",
+        "url": "https://www.agenziaentrate.gov.it/portale/aree-tematiche/fatturazione-elettronica",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "prorated",
+    "slug": "calcolo-pro-rata",
+    "name": "Calcolo pro rata",
+    "short": "Prezzo mensile o annuale e periodo: vedi l'importo esatto per i giorni effettivi.",
+    "group": "Invoice basics",
+    "icon": "CalendarRange",
+    "title": "Calcolo pro rata per un abbonamento o una fattura | Invoicor",
+    "meta_description": "Calcola un importo pro rata temporis: prezzo mensile o annuale, primo e ultimo giorno, giorni effettivi o mesi di 30 giorni. Con la riga pronta. Gratis.",
+    "h1": "Calcolo pro rata",
+    "subtitle": "Inserisci il prezzo mensile o annuale e il periodo effettivo: lo strumento calcola l'importo da fatturare, mese per mese.",
+    "sections": [
+      {
+        "title": "Come funziona",
+        "paragraphs": [
+          "Calcolare pro rata temporis significa adattare un prezzo ai giorni effettivamente usati. Dividi il prezzo del periodo per i suoi giorni e moltiplica per i giorni che fatturi. Un abbonamento da 60 € al mese che inizia il 17 di un mese di 30 giorni copre 14 giorni: 60 × 14 ÷ 30 = 28 €.",
+          "Il primo e l'ultimo giorno contano entrambi. Dal 17 al 30 sono 14 giorni, non 13."
+        ]
+      },
+      {
+        "title": "Tre metodi",
+        "paragraphs": [
+          "Giorni effettivi: ogni mese si divide per i suoi giorni, 28, 30 o 31. È il metodo più preciso e il più facile da verificare per il cliente. Mesi di 30 giorni: ogni mese conta 30 giorni, così la tariffa giornaliera è la stessa tutto l'anno. Tariffa giornaliera: il prezzo annuale diviso 365, moltiplicato per i giorni.",
+          "La differenza tra i metodi va da qualche centesimo a qualche euro. Nessuna legge ne impone uno: scegline uno, scrivilo nel contratto o nelle condizioni e usalo sempre."
+        ]
+      },
+      {
+        "title": "In fattura",
+        "paragraphs": [
+          "Indica il periodo esatto, per esempio «Abbonamento dal 17 al 30 giugno (pro rata)», così il cliente capisce l'importo senza chiedere. L'importo pro rata è l'imponibile: l'IVA si applica sopra con l'aliquota normale. In Italia la fattura verso clienti italiani, aziende o privati, è una fattura elettronica trasmessa tramite il Sistema di Interscambio (SdI), anche in regime forfettario. Il PDF di Invoicor non la sostituisce: usalo come copia di cortesia, proforma o preventivo, o per clienti all'estero."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Come si calcola un pro rata?",
+        "answer": "Prezzo del periodo × giorni fatturati ÷ giorni del periodo. Per 60 € al mese e 14 giorni su 30: 60 × 14 ÷ 30 = 28 €."
+      },
+      {
+        "question": "Si contano il primo e l'ultimo giorno?",
+        "answer": "Di solito sì, entrambi. Dal 17 al 30 del mese sono 14 giorni."
+      },
+      {
+        "question": "Quale metodo è il migliore?",
+        "answer": "I giorni effettivi sono i più precisi. I mesi di 30 giorni sono comodi se fatturi molti periodi parziali. L'importante è usare sempre lo stesso e dichiararlo."
+      },
+      {
+        "question": "Il pro rata cambia l'IVA?",
+        "answer": "No. Riduce l'imponibile, e l'IVA si calcola su quello con la stessa aliquota di un mese intero."
+      }
+    ],
+    "sources": [
+      {
+        "title": "DPR 26 ottobre 1972, n. 633 (IVA), artt. 6, 15, 21 e 26 (Normattiva)",
+        "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1972-10-26;633",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "discount",
+    "slug": "calcolo-sconto",
+    "name": "Calcolo sconto",
+    "short": "Prezzo senza IVA, sconto in percentuale o in euro e IVA: vedi imponibile, IVA e totale.",
+    "group": "Pricing and discounts",
+    "icon": "BadgePercent",
+    "title": "Calcolo sconto con IVA per la fattura | Invoicor",
+    "meta_description": "Calcola uno sconto in percentuale o in euro e l'IVA sul prezzo scontato: imponibile, IVA e totale, pronti per la fattura. Gratis.",
+    "h1": "Calcolo sconto",
+    "subtitle": "Inserisci il prezzo senza IVA, lo sconto e l'aliquota: vedi imponibile, IVA e totale, pronti da mettere in fattura.",
+    "sections": [
+      {
+        "title": "Come funziona il calcolo",
+        "paragraphs": [
+          "Lo sconto si toglie dal prezzo senza IVA e l'IVA si calcola dopo, sul prezzo scontato. Per 1.000 € con uno sconto del 10% e IVA al 22%: imponibile 900 €, IVA 198 €, totale 1.098 €. È la regola della legge IVA: gli sconti previsti dal contratto non entrano nella base imponibile.",
+          "Gli sconti successivi non si sommano. Un 10% e poi un 5% fanno il 14,5%, non il 15%: 1.000 × 0,90 × 0,95 = 855 €. Calcolali uno dopo l'altro."
+        ]
+      },
+      {
+        "title": "Sconti dopo la fattura",
+        "paragraphs": [
+          "Se lo sconto viene concesso dopo aver emesso la fattura, per esempio un premio di fine anno sul fatturato, la base imponibile si riduce con una nota di variazione, che indica lo sconto e l'IVA corrispondente.",
+          "In fattura mostra il prezzo di partenza, lo sconto e l'imponibile su righe separate. Il cliente vede quanto risparmia e il commercialista vede che l'IVA è calcolata sull'importo giusto. In Italia la fattura verso clienti italiani, aziende o privati, è una fattura elettronica trasmessa tramite il Sistema di Interscambio (SdI), anche in regime forfettario. Il PDF di Invoicor non la sostituisce: usalo come copia di cortesia, proforma o preventivo, o per clienti all'estero."
+        ]
+      },
+      {
+        "title": "Sconto e margine",
+        "paragraphs": [
+          "Uno sconto si paga con il tuo margine, non con il fatturato. Con un margine del 30% sul prezzo di vendita, uno sconto del 10% si mangia un terzo del guadagno. Prima di concedere uno sconto importante, controlla con il calcolo del margine quanto ti resta davvero."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "L'IVA si calcola prima o dopo lo sconto?",
+        "answer": "Dopo. Gli sconti previsti dal contratto non entrano nella base imponibile, quindi l'IVA si calcola sul prezzo scontato."
+      },
+      {
+        "question": "Come si calcola un prezzo scontato?",
+        "answer": "Prezzo × (1 − sconto ÷ 100). Per 250 € con il 20%: 250 × 0,80 = 200 €."
+      },
+      {
+        "question": "Come trovo la percentuale di sconto?",
+        "answer": "(Prezzo iniziale − prezzo scontato) ÷ prezzo iniziale × 100. Da 120 € a 84 € lo sconto è del 30%."
+      },
+      {
+        "question": "E se lo sconto arriva dopo la fattura?",
+        "answer": "La base imponibile si riduce con una nota di variazione, con lo sconto e l'IVA corrispondente."
+      }
+    ],
+    "sources": [
+      {
+        "title": "DPR 26 ottobre 1972, n. 633 (IVA), artt. 6, 15, 21 e 26 (Normattiva)",
+        "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1972-10-26;633",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "markup",
+    "slug": "calcolo-ricarico",
+    "name": "Calcolo ricarico",
+    "short": "Costo e ricarico, oppure costo e prezzo: vedi il prezzo di vendita, il guadagno e il margine.",
+    "group": "Pricing and discounts",
+    "icon": "Tag",
+    "title": "Calcolo ricarico sul costo e prezzo di vendita | Invoicor",
+    "meta_description": "Calcola il ricarico percentuale sul costo e il prezzo di vendita che ne risulta. Con la differenza tra ricarico e margine e come convertirli. Gratis.",
+    "h1": "Calcolo ricarico",
+    "subtitle": "Parti dal tuo costo: aggiungi un ricarico per trovare il prezzo di vendita, oppure inserisci il prezzo per vedere che ricarico applichi.",
+    "sections": [
+      {
+        "title": "La formula",
+        "paragraphs": [
+          "Il ricarico si calcola sul costo: guadagno ÷ costo × 100. Un articolo che costa 60 € e vendi a 100 € ti lascia 40 € di guadagno, un ricarico del 66,67%. Al contrario, prezzo di vendita = costo × (1 + ricarico ÷ 100).",
+          "Con un costo di 60 € e un ricarico del 50% il prezzo diventa 90 €. Il guadagno è di 30 €, ma è solo il 33,3% del prezzo di vendita. Per questo bisogna sempre sapere di quale percentuale si parla."
+        ]
+      },
+      {
+        "title": "Ricarico o margine",
+        "paragraphs": [
+          "Partono dallo stesso guadagno ma lo dividono per numeri diversi: il ricarico per il costo, il margine per il prezzo di vendita. A parità di vendita, il ricarico è sempre più alto: 66,67% contro 40% nell'esempio da 60 e 100 €.",
+          "Per passare dall'uno all'altro, con le percentuali in decimali: margine = ricarico ÷ (1 + ricarico), e ricarico = margine ÷ (1 − margine). Un ricarico del 25% corrisponde a un margine del 20%, uno del 60% a un margine del 37,5%."
+        ]
+      },
+      {
+        "title": "Fissare i prezzi",
+        "paragraphs": [
+          "Il ricarico è comodo quando dai un prezzo a qualcosa che acquisti: materiali, ricambi, lavori in subappalto. Deve coprire le spese fisse, le ore che non fatturi e il tuo guadagno, non solo la merce. Se rifatturi materiali, mettili su una riga a parte: il cliente vede cosa paga e tu tieni d'occhio il ricarico. Calcola sempre senza IVA, perché l'IVA non è un tuo ricavo."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Come si calcola il ricarico percentuale?",
+        "answer": "(Prezzo di vendita − costo) ÷ costo × 100. Con 60 € di costo e 100 € di prezzo: 40 ÷ 60 = 66,67%."
+      },
+      {
+        "question": "Che differenza c'è tra ricarico e margine?",
+        "answer": "Il ricarico si calcola sul costo, il margine sul prezzo di vendita. A parità di vendita, il ricarico è sempre più alto."
+      },
+      {
+        "question": "Come calcolo il prezzo di vendita con un ricarico?",
+        "answer": "Costo × (1 + ricarico). Con 80 € di costo e il 25% di ricarico: 80 × 1,25 = 100 € senza IVA."
+      },
+      {
+        "question": "Un ricarico del 50% è un margine del 50%?",
+        "answer": "No. Un ricarico del 50% su 100 € di costo dà un prezzo di 150 € e un margine del 33,3%."
+      },
+      {
+        "question": "Il ricarico si calcola con o senza IVA?",
+        "answer": "Senza IVA. L'IVA la versi all'Erario, non fa parte del tuo ricavo né del guadagno."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "key": "margin",
+    "slug": "calcolo-margine",
+    "name": "Calcolo margine",
+    "short": "Prezzo e costo, oppure costo e margine obiettivo: vedi il guadagno e il prezzo da applicare.",
+    "group": "Pricing and discounts",
+    "icon": "PiggyBank",
+    "title": "Calcolo margine sul prezzo di vendita | Invoicor",
+    "meta_description": "Calcola il margine percentuale sul prezzo di vendita, o il prezzo che serve per un margine obiettivo. Con la differenza tra margine e ricarico. Gratis.",
+    "h1": "Calcolo margine",
+    "subtitle": "Inserisci prezzo e costo per vedere il tuo margine, oppure parti dal costo e da un margine obiettivo per trovare il prezzo giusto.",
+    "sections": [
+      {
+        "title": "La formula",
+        "paragraphs": [
+          "Il margine si calcola sul prezzo di vendita: (prezzo − costo) ÷ prezzo × 100. Un articolo che vendi a 100 € e ti costa 60 € ti lascia 40 € di guadagno, un margine del 40%. È la parte di ogni vendita che ti resta una volta pagato il costo.",
+          "Per trovare il prezzo che dà un margine obiettivo: prezzo = costo ÷ (1 − margine ÷ 100). Con 60 € di costo e un margine del 40%: 60 ÷ 0,60 = 100 €. Aggiungere il 40% al costo non basta: verrebbero 84 €, e il margine sarebbe solo del 28,6%."
+        ]
+      },
+      {
+        "title": "Margine o ricarico",
+        "paragraphs": [
+          "Il margine si riferisce al prezzo di vendita, il ricarico al costo. A parità di vendita, il margine è sempre più basso: 40% contro 66,67% nell'esempio. Sono entrambi giusti, ma non si confrontano tra loro.",
+          "Un margine non può mai arrivare al 100%, perché vorrebbe dire costo zero. Se ti viene un numero più alto, hai usato il costo come base: è un ricarico. Quando parli di margini con un socio, la banca o il commercialista, chiarisci sempre quale dei due intendi."
+        ]
+      },
+      {
+        "title": "Perché seguire il margine",
+        "paragraphs": [
+          "Il margine si legge direttamente nel fatturato: con il 40%, di ogni 100 € fatturati ti restano 40 € per le spese e il guadagno. Mostra anche il costo reale di uno sconto: uno sconto del 10% su un prezzo con il 40% di margine si porta via un quarto del guadagno. Fai il conto prima di trattare, non dopo."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Come si calcola il margine percentuale?",
+        "answer": "(Prezzo di vendita − costo) ÷ prezzo di vendita × 100. Con 100 € di prezzo e 60 € di costo: 40%."
+      },
+      {
+        "question": "Come calcolo il prezzo per un margine dato?",
+        "answer": "Costo ÷ (1 − margine). Con 60 € di costo e il 40% di margine: 60 ÷ 0,6 = 100 €."
+      },
+      {
+        "question": "Perché il margine è più basso del ricarico?",
+        "answer": "Perché lo stesso guadagno si divide per un numero più grande: il prezzo invece del costo. 40 € sono il 40% di 100 ma il 66,67% di 60."
+      },
+      {
+        "question": "Il margine può superare il 100%?",
+        "answer": "No. Servirebbe un costo negativo. Un numero sopra il 100% è un ricarico, calcolato sul costo."
+      },
+      {
+        "question": "Il margine si calcola con o senza IVA?",
+        "answer": "Senza IVA. L'IVA non fa parte del tuo guadagno."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "key": "deposit",
+    "slug": "calcolo-acconto",
+    "name": "Calcolo acconto",
+    "short": "Importo totale e acconto in percentuale o in euro: vedi l'acconto e il saldo.",
+    "group": "Pricing and discounts",
+    "icon": "HandCoins",
+    "title": "Calcolo acconto e saldo: acconto o caparra | Invoicor",
+    "meta_description": "Calcola un acconto in percentuale o in euro e il saldo che resta. Con la differenza tra acconto e caparra confirmatoria e l'IVA sull'acconto. Gratis.",
+    "h1": "Calcolo acconto",
+    "subtitle": "Inserisci l'importo totale e l'acconto: vedi l'acconto e il saldo, e prepari i documenti per l'acconto e per il saldo.",
+    "sections": [
+      {
+        "title": "Come funziona il calcolo",
+        "paragraphs": [
+          "L'acconto è una parte del totale, il saldo è il resto. Per una ristrutturazione da 8.000 € con un acconto del 30%, l'acconto è di 2.400 € e il saldo di 5.600 €. Il documento di saldo riporta il totale, toglie l'acconto già fatturato e chiede solo la differenza.",
+          "La percentuale si concorda nel preventivo o nel contratto, indicando se si calcola sull'imponibile o sul totale con IVA. Nessuna legge fissa una percentuale."
+        ]
+      },
+      {
+        "title": "Acconto o caparra",
+        "paragraphs": [
+          "L'acconto è un pagamento anticipato di una parte del prezzo. Per l'IVA, l'incasso anticipato fa considerare effettuata l'operazione per l'importo ricevuto: va emessa fattura sull'acconto, con l'IVA. La fattura di saldo comprende poi il resto.",
+          "La caparra confirmatoria ha un'altra funzione: garantisce l'adempimento del contratto. Se una parte non adempie, l'altra può recedere e trattenere la caparra, o chiedere il doppio di quella versata. Quando è davvero una caparra e non un anticipo del prezzo, in genere resta fuori dal campo IVA. Scrivi nel contratto quale delle due stai chiedendo, e chiedi al commercialista nei casi dubbi."
+        ]
+      },
+      {
+        "title": "I documenti",
+        "paragraphs": [
+          "In Italia la fattura verso clienti italiani, aziende o privati, è una fattura elettronica trasmessa tramite il Sistema di Interscambio (SdI), anche in regime forfettario. Il PDF di Invoicor non la sostituisce: usalo come copia di cortesia, proforma o preventivo, o per clienti all'estero. I pulsanti qui sopra preparano un PDF con l'acconto e uno con il saldo, utili come proforma o copia di cortesia accanto alle fatture elettroniche."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Che percentuale di acconto si chiede?",
+        "answer": "Dipende dal lavoro: la legge non fissa una percentuale. Si concorda nel preventivo o nel contratto."
+      },
+      {
+        "question": "Sull'acconto va emessa fattura?",
+        "answer": "Sì. Per l'IVA l'operazione si considera effettuata, per l'importo ricevuto, al momento dell'incasso: serve una fattura con l'IVA."
+      },
+      {
+        "question": "La caparra confirmatoria è soggetta a IVA?",
+        "answer": "Quando ha davvero funzione di garanzia e non di anticipo del prezzo, in genere no. Se la somma è anche un acconto, quella parte è soggetta a IVA."
+      },
+      {
+        "question": "Cosa succede alla caparra se il cliente non paga?",
+        "answer": "Se una parte non adempie, l'altra può recedere e trattenere la caparra ricevuta, o chiedere il doppio di quella versata."
+      },
+      {
+        "question": "Come preparo il saldo?",
+        "answer": "Riporta il totale del lavoro, togli l'acconto indicando il numero della sua fattura e applica l'IVA sulla differenza."
+      }
+    ],
+    "sources": [
+      {
+        "title": "DPR 26 ottobre 1972, n. 633 (IVA), artt. 6, 15, 21 e 26 (Normattiva)",
+        "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1972-10-26;633",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Codice civile, art. 1385: caparra confirmatoria (Normattiva)",
+        "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1385",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Agenzia delle Entrate: fatturazione elettronica",
+        "url": "https://www.agenziaentrate.gov.it/portale/aree-tematiche/fatturazione-elettronica",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "early_discount",
+    "slug": "sconto-pagamento-anticipato",
+    "name": "Sconto per pagamento anticipato",
+    "short": "Imponibile, sconto e termini: vedi lo sconto, l'importo da pagare e quanto costa al cliente rinunciarvi.",
+    "group": "Getting paid",
+    "icon": "Timer",
+    "title": "Calcolo sconto per pagamento anticipato | Invoicor",
+    "meta_description": "Calcola uno sconto per pagamento anticipato: importo scontato, data limite e costo annuo per il cliente se non lo usa. Con l'IVA e la nota di variazione.",
+    "h1": "Calcolo sconto per pagamento anticipato",
+    "subtitle": "Inserisci l'imponibile, lo sconto e i due termini: vedi l'importo scontato, la data limite e quanto costa al cliente pagare più tardi.",
+    "sections": [
+      {
+        "title": "Come funziona il calcolo",
+        "paragraphs": [
+          "Lo sconto per pagamento anticipato si calcola sull'imponibile: imponibile × percentuale. Una fattura da 1.000 € con il 2% di sconto se pagata entro 10 giorni, altrimenti a 30 giorni, lascia al cliente la scelta tra 980 € entro 10 giorni e 1.000 € al trentesimo giorno. Lo strumento calcola entrambe le date dalla data della fattura.",
+          "Mostra anche quanto costa rinunciare. Pagare 20 giorni dopo per tenersi 980 € significa pagare 20 € di interessi: circa il 37% l'anno. È un buon argomento per un cliente con liquidità, e un costo vero per te: confrontalo con quello che ti costa aspettare."
+        ]
+      },
+      {
+        "title": "Sconto e IVA",
+        "paragraphs": [
+          "Uno sconto condizionato al pagamento anticipato non è ancora certo quando emetti la fattura. Se il cliente paga in tempo e lo applica, la base imponibile si riduce: lo documenti con una nota di variazione, che riporta lo sconto e l'IVA corrispondente.",
+          "Chiedi al commercialista come gestirlo nella tua contabilità. In Italia la fattura verso clienti italiani, aziende o privati, è una fattura elettronica trasmessa tramite il Sistema di Interscambio (SdI), anche in regime forfettario. Il PDF di Invoicor non la sostituisce: usalo come copia di cortesia, proforma o preventivo, o per clienti all'estero."
+        ]
+      },
+      {
+        "title": "Come scriverlo in fattura",
+        "paragraphs": [
+          "Scrivi la condizione con le date, non solo con i giorni: «Sconto del 2% per pagamento entro il 20 marzo 2026; altrimenti 1.000 € entro il 9 aprile 2026». Se il cliente paga dopo la data limite, è dovuto l'importo intero. Tra imprese, ricorda che oltre i 60 giorni il termine deve essere pattuito espressamente."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Come si calcola lo sconto per pagamento anticipato?",
+        "answer": "Imponibile × percentuale. Per 1.000 € e il 2%: 20 € di sconto e 980 € di imponibile, a cui si aggiunge l'IVA."
+      },
+      {
+        "question": "Cosa significa 2/10 netto 30?",
+        "answer": "Sconto del 2% se il cliente paga entro 10 giorni; altrimenti l'importo intero entro 30 giorni."
+      },
+      {
+        "question": "Lo sconto riduce l'IVA?",
+        "answer": "Sì, se viene applicato. Essendo condizionato, si documenta di solito con una nota di variazione dopo il pagamento."
+      },
+      {
+        "question": "Il cliente può applicarlo se paga in ritardo?",
+        "answer": "No. Dopo la data limite è dovuto l'importo intero. Puoi accettarlo come gesto commerciale, ma non sei obbligato."
+      },
+      {
+        "question": "Al cliente conviene un 2% per pagare prima?",
+        "answer": "Di solito sì: il 2% per pagare 20 giorni prima equivale a circa il 37% di interessi l'anno. Per te è il prezzo di incassare prima."
+      }
+    ],
+    "sources": [
+      {
+        "title": "DPR 26 ottobre 1972, n. 633 (IVA), artt. 6, 15, 21 e 26 (Normattiva)",
+        "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1972-10-26;633",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "D.Lgs. 9 ottobre 2002, n. 231 (ritardi di pagamento), artt. 4, 5 e 6 (Normattiva)",
+        "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2002-10-09;231",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "paypal_fee",
+    "slug": "calcolo-commissioni-paypal",
+    "name": "Calcolo commissioni PayPal",
+    "short": "Importo che chiedi o che vuoi ricevere: vedi la commissione PayPal e quanto ricevi, con la tariffa italiana.",
+    "group": "Getting paid",
+    "icon": "Wallet",
+    "title": "Calcolo commissioni PayPal per venditori in Italia | Invoicor",
+    "meta_description": "Calcola la commissione PayPal di un conto italiano: 3,40% + 0,35 €, maggiorazioni fuori dal SEE, e quanto chiedere per ricevere l'importo che vuoi.",
+    "h1": "Calcolo commissioni PayPal",
+    "subtitle": "Inserisci l'importo che chiedi, o quello che vuoi ricevere: lo strumento calcola la commissione PayPal con la tariffa di un conto italiano.",
+    "sections": [
+      {
+        "title": "La tariffa in Italia",
+        "paragraphs": [
+          "Per una transazione commerciale ricevuta su un conto PayPal italiano, la tariffa standard è del 3,40% più 0,35 € per pagamento, se chi paga è in Italia o nel SEE. Se il pagatore è nel Regno Unito si aggiunge l'1,29%, negli altri paesi l'1,99%. Un pagamento con carta di chi non ha un conto PayPal costa l'1,20% più 0,35 €.",
+          "Su una fattura da 500 € la commissione è di 17,35 €: ricevi 482,65 €. La tariffa fissa indicata vale per i pagamenti in euro; in altre valute cambia, e la conversione aggiunge un margine sul cambio."
+        ]
+      },
+      {
+        "title": "Ricevere un importo preciso",
+        "paragraphs": [
+          "Per ricevere esattamente 500 € non basta aggiungere il 3,40%, perché PayPal prende una percentuale anche su quello che aggiungi. Il calcolo giusto è (500 + 0,35) ÷ (1 − 0,034) = 517,96 €. PayPal trattiene 17,96 € e a te restano 500,00 €. Lo strumento lo calcola con «L'importo che voglio ricevere»."
+        ]
+      },
+      {
+        "title": "Far pagare la commissione al cliente?",
+        "paragraphs": [
+          "Al consumatore che paga con carta non puoi addebitare spese per il mezzo di pagamento. Invece di una riga «commissione PayPal», includi il costo nei tuoi prezzi oppure proponi il bonifico, che non ti costa nulla, come metodo principale. Scrivi l'IBAN nei tuoi documenti e lascia PayPal come opzione."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Quanto costa PayPal per un venditore in Italia?",
+        "answer": "3,40% + 0,35 € per pagamento commerciale dall'Italia o dal SEE, con l'1,29% in più dal Regno Unito e l'1,99% in più dagli altri paesi."
+      },
+      {
+        "question": "Come si calcola la commissione PayPal?",
+        "answer": "Importo × 3,40% + 0,35 €. Per 500 €: 17,00 + 0,35 = 17,35 €, e ricevi 482,65 €."
+      },
+      {
+        "question": "Quanto chiedo per ricevere 500 € netti?",
+        "answer": "(500 + 0,35) ÷ 0,966 = 517,96 €. Dopo 17,96 € di commissione ti restano 500,00 €."
+      },
+      {
+        "question": "Posso addebitare la commissione al cliente?",
+        "answer": "Non al consumatore che paga con carta. La via più sicura è includere il costo nei prezzi o proporre prima il bonifico."
+      }
+    ],
+    "sources": [
+      {
+        "title": "PayPal Italia: tariffe per commercianti (pdf, 4 novembre 2026)",
+        "url": "https://www.paypalobjects.com/marketing/ua/pdf/IT/it/it-it-merchant-fees-04-nov-2026.pdf",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "stripe_fee",
+    "slug": "calcolo-commissioni-stripe",
+    "name": "Calcolo commissioni Stripe",
+    "short": "Importo che chiedi o che vuoi ricevere: vedi la commissione Stripe e quanto ricevi, con la tariffa SEE.",
+    "group": "Getting paid",
+    "icon": "CreditCard",
+    "title": "Calcolo commissioni Stripe in Italia | Invoicor",
+    "meta_description": "Calcola la commissione Stripe in Italia: 1,5% + 0,25 € con carte standard del SEE, carte premium e internazionali, e Stripe Invoicing. Gratis.",
+    "h1": "Calcolo commissioni Stripe",
+    "subtitle": "Inserisci l'importo che chiedi, o quello che vuoi ricevere: lo strumento calcola la commissione Stripe con la tariffa standard per l'Italia e il SEE.",
+    "sections": [
+      {
+        "title": "La tariffa standard",
+        "paragraphs": [
+          "In Italia Stripe applica l'1,5% più 0,25 € per un pagamento con una carta standard emessa nel SEE, senza canone mensile né costi di attivazione. Le carte premium, quelle del Regno Unito e quelle internazionali costano di più, e la conversione di valuta aggiunge il 2%. Lo strumento mostra ogni caso.",
+          "Su una fattura da 500 € pagata con una carta standard del SEE la commissione è di 7,75 €: ricevi 492,25 €. Se rimborsi un pagamento, Stripe non ti restituisce la commissione del pagamento originale."
+        ]
+      },
+      {
+        "title": "Stripe Invoicing",
+        "paragraphs": [
+          "Se invii le fatture con Stripe Invoicing, alla commissione della carta si aggiunge lo 0,4% per fattura pagata con il piano Starter, lo 0,5% con il piano Plus. Se prepari il documento altrove, per esempio con Invoicor, e aggiungi solo un link di pagamento Stripe, paghi soltanto la commissione della carta. Ricorda che per i clienti italiani la fattura vera e propria passa dallo SdI."
+        ]
+      },
+      {
+        "title": "Ricevere un importo preciso",
+        "paragraphs": [
+          "Per ricevere esattamente 500 € con una carta standard del SEE: (500 + 0,25) ÷ (1 − 0,015) = 507,87 €. Stripe trattiene 7,87 € e a te restano 500,00 €. Come con PayPal, al consumatore che paga con carta non puoi addebitare spese per il mezzo di pagamento: meglio includere il costo nei prezzi."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Quanto costa Stripe in Italia?",
+        "answer": "1,5% + 0,25 € per pagamento con carta standard del SEE. Le carte premium, britanniche e internazionali costano di più, e la conversione di valuta il 2% in più."
+      },
+      {
+        "question": "Stripe Invoicing costa a parte?",
+        "answer": "Sì: lo 0,4% per fattura pagata con Starter o lo 0,5% con Plus, oltre alla commissione della carta."
+      },
+      {
+        "question": "Quanto chiedo per ricevere 500 € netti?",
+        "answer": "(500 + 0,25) ÷ 0,985 = 507,87 € con una carta standard del SEE."
+      },
+      {
+        "question": "Mi restituiscono la commissione se rimborso il cliente?",
+        "answer": "No, Stripe trattiene la commissione del pagamento originale."
+      },
+      {
+        "question": "Stripe ha un canone mensile?",
+        "answer": "No, la tariffa standard non ha canone né costi di attivazione: paghi solo sui pagamenti andati a buon fine."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Stripe: prezzi (Italia)",
+        "url": "https://stripe.com/it/pricing",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Stripe Invoicing: prezzi",
+        "url": "https://stripe.com/invoicing/pricing",
+        "checked": "2026-11-29"
+      }
+    ]
+  }
+]

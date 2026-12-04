@@ -1,0 +1,654 @@
+[
+  {
+    "key": "due_date",
+    "slug": "zahlungsziel-rechner",
+    "name": "Zahlungsziel-Rechner",
+    "short": "Rechnungsdatum und Zahlungsziel eingeben: Sie sehen das genaue Fälligkeitsdatum mit Wochentag.",
+    "group": "Invoice basics",
+    "icon": "CalendarDays",
+    "title": "Zahlungsziel-Rechner: Fälligkeit berechnen | Invoicor",
+    "meta_description": "Fälligkeitsdatum einer Rechnung berechnen: Rechnungsdatum und Zahlungsziel eingeben, Datum mit Wochentag sehen. Mit § 286 BGB zum Verzug. Kostenlos.",
+    "h1": "Zahlungsziel-Rechner",
+    "subtitle": "Wählen Sie Rechnungsdatum und Zahlungsziel: Sie sehen sofort, an welchem Tag die Rechnung fällig ist, und ob das ein Wochenende ist.",
+    "sections": [
+      {
+        "title": "So rechnet der Rechner",
+        "paragraphs": [
+          "Das Fälligkeitsdatum ist das Rechnungsdatum plus die Tage des Zahlungsziels. Eine Rechnung vom 10. März mit 14 Tagen Zahlungsziel ist am 24. März fällig, mit 30 Tagen am 9. April. „Zum Monatsende“ heißt: am letzten Tag des Rechnungsmonats, „Monatsende plus 30 Tage“: 30 Tage nach diesem Monatsende.",
+          "Der Rechner zählt Kalendertage, so wie es in Zahlungsbedingungen üblich ist. Fällt das Ergebnis auf einen Samstag oder Sonntag, weist er darauf hin. Für Fristen, die mit einer Leistung enden, verschiebt § 193 BGB das Ende auf den nächsten Werktag, wenn der letzte Tag ein Samstag, Sonntag oder Feiertag ist."
+        ]
+      },
+      {
+        "title": "Was das Gesetz sagt, wenn nichts vereinbart ist",
+        "paragraphs": [
+          "Steht auf der Rechnung kein Zahlungsziel, ist der Betrag nach § 271 BGB sofort fällig. In Verzug kommt der Kunde nach § 286 Abs. 3 BGB aber spätestens 30 Tage nach Fälligkeit und Zugang der Rechnung. Bei Verbrauchern gilt das nur, wenn die Rechnung auf diese Folge besonders hinweist.",
+          "Zwischen Unternehmen sind Zahlungsziele von mehr als 60 Tagen nach § 271a BGB nur wirksam, wenn sie ausdrücklich vereinbart und für den Gläubiger nicht grob unbillig sind. Für die meisten Aufträge sind 14 oder 30 Tage üblich."
+        ]
+      },
+      {
+        "title": "Datum statt Frist auf die Rechnung",
+        "paragraphs": [
+          "Schreiben Sie das Datum selbst auf die Rechnung, etwa „Zahlbar bis 24. März 2026“. Eine bloße Frist wie „30 Tage“ lässt offen, ab wann gezählt wird: ab Rechnungsdatum, ab Zugang oder ab Freigabe beim Kunden. Ein Datum beendet diese Diskussion, bevor sie beginnt, und macht die spätere Mahnung einfacher."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Ab wann zählt das Zahlungsziel?",
+        "answer": "In der Regel ab dem Rechnungsdatum, wenn nichts anderes vereinbart ist. Um Streit zu vermeiden, schreiben Sie das konkrete Fälligkeitsdatum auf die Rechnung."
+      },
+      {
+        "question": "Was passiert, wenn auf der Rechnung kein Zahlungsziel steht?",
+        "answer": "Dann ist der Betrag sofort fällig (§ 271 BGB). In Verzug kommt der Kunde spätestens 30 Tage nach Fälligkeit und Zugang der Rechnung, bei Verbrauchern nur mit entsprechendem Hinweis (§ 286 Abs. 3 BGB)."
+      },
+      {
+        "question": "Welches Zahlungsziel ist üblich?",
+        "answer": "14 oder 30 Tage sind in Deutschland am häufigsten. Bei Privatkunden und kleinen Beträgen sind auch 7 Tage verbreitet."
+      },
+      {
+        "question": "Darf ich ein Zahlungsziel von 90 Tagen vereinbaren?",
+        "answer": "Zwischen Unternehmen sind mehr als 60 Tage nur wirksam, wenn sie ausdrücklich vereinbart und für Sie als Gläubiger nicht grob unbillig sind (§ 271a BGB)."
+      },
+      {
+        "question": "Fällt die Frist auf ein Wochenende, verschiebt sie sich?",
+        "answer": "Für Fristen, die eine Leistung betreffen, gilt nach § 193 BGB der nächste Werktag. Schreiben Sie das Datum deshalb am besten gleich auf einen Werktag."
+      }
+    ],
+    "sources": [
+      {
+        "title": "§ 271 BGB: Leistungszeit",
+        "url": "https://www.gesetze-im-internet.de/bgb/__271.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "§ 286 BGB: Verzug des Schuldners",
+        "url": "https://www.gesetze-im-internet.de/bgb/__286.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "§ 271a BGB: Vereinbarungen über Zahlungsfristen",
+        "url": "https://www.gesetze-im-internet.de/bgb/__271a.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "§ 193 BGB: Sonn- und Feiertag; Sonnabend",
+        "url": "https://www.gesetze-im-internet.de/bgb/__193.html",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "invoice_number",
+    "slug": "rechnungsnummer-generator",
+    "name": "Rechnungsnummer-Generator",
+    "short": "Ein Nummernformat aus Präfix, Jahr und laufender Nummer bauen und die nächsten fünf Rechnungsnummern sehen.",
+    "group": "Invoice basics",
+    "icon": "Hash",
+    "title": "Rechnungsnummer-Generator: Format erstellen | Invoicor",
+    "meta_description": "Rechnungsnummern erstellen: Präfix, Jahr, Kundenkürzel und laufende Nummer wählen und die nächsten fünf sehen. Mit den Regeln aus § 14 UStG. Kostenlos.",
+    "h1": "Rechnungsnummer-Generator",
+    "subtitle": "Bauen Sie Ihr Nummernformat aus Präfix, Jahr, Kundenkürzel und laufender Nummer und sehen Sie sofort Ihre nächsten fünf Rechnungsnummern.",
+    "sections": [
+      {
+        "title": "Was das Gesetz verlangt",
+        "paragraphs": [
+          "Nach § 14 Abs. 4 Nr. 4 UStG braucht jede Rechnung eine fortlaufende Nummer mit einer oder mehreren Zahlenreihen, die zur Identifizierung der Rechnung einmalig vergeben wird. Entscheidend ist die Einmaligkeit: Eine Nummer darf nie zweimal vorkommen.",
+          "Mehrere Nummernkreise sind erlaubt, zum Beispiel einer pro Jahr, pro Standort oder pro Kunde. Buchstaben dürfen dazugehören. Ein Format wie RE-2026-0042 erfüllt die Vorgabe, solange jede Nummer nur einmal vergeben wird."
+        ]
+      },
+      {
+        "title": "So bauen Sie Ihr Format",
+        "paragraphs": [
+          "Ein Präfix wie RE macht auf einen Blick klar, dass es sich um eine Rechnung handelt, und trennt sie von Angeboten oder Gutschriften. Das Jahr hilft beim Ablegen und verhindert, dass Nummern über die Jahre durcheinandergeraten. Ein Kundenkürzel ist praktisch, wenn Sie wenige Stammkunden haben, aber es macht das Format länger.",
+          "Die Stellenzahl bestimmt, wie viele Rechnungen in die Reihe passen: Vier Stellen reichen bis 9999. Fangen Sie bei 0001 an, oder setzen Sie Ihre bisherige Nummer fort. Wechseln Sie das Format, beginnen Sie einen neuen Nummernkreis und vergeben Sie keine alte Nummer neu."
+        ]
+      },
+      {
+        "title": "Lücken, Neustart und Stornos",
+        "paragraphs": [
+          "Eine lückenlose Folge verlangt das Umsatzsteuergesetz nicht ausdrücklich, aber Lücken wirken bei einer Prüfung erklärungsbedürftig. Stornieren Sie eine Rechnung, bleibt ihre Nummer verbraucht; die Korrektur bekommt eine eigene Nummer.",
+          "Wenn Sie jedes Jahr neu mit 0001 beginnen, muss das Jahr in der Nummer stehen, sonst wiederholen sich die Nummern. Im kostenlosen Rechnungsgenerator tragen Sie die Nummer selbst ein; die Invoicor-App schlägt die nächste Nummer automatisch vor."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Muss die Rechnungsnummer fortlaufend sein?",
+        "answer": "Ja, sie muss fortlaufend und einmalig sein (§ 14 Abs. 4 Nr. 4 UStG). Mehrere Zahlenreihen sind erlaubt, solange keine Nummer doppelt vorkommt."
+      },
+      {
+        "question": "Darf ich jedes Jahr bei 1 anfangen?",
+        "answer": "Ja, wenn das Jahr Teil der Nummer ist, etwa RE-2026-0001. Ohne Jahr würden sich die Nummern wiederholen."
+      },
+      {
+        "question": "Dürfen Buchstaben in der Rechnungsnummer stehen?",
+        "answer": "Ja. Präfixe wie RE oder Kundenkürzel sind üblich, solange jede Nummer einmalig bleibt."
+      },
+      {
+        "question": "Was mache ich mit der Nummer einer stornierten Rechnung?",
+        "answer": "Sie bleibt verbraucht. Die Korrektur oder die neue Rechnung bekommt eine eigene, neue Nummer."
+      },
+      {
+        "question": "Vergibt Invoicor die Nummern automatisch?",
+        "answer": "Die Invoicor-App schlägt die nächste Nummer vor, auch wenn Sie eine Rechnung duplizieren. Im kostenlosen Generator tragen Sie sie selbst ein."
+      }
+    ],
+    "sources": [
+      {
+        "title": "§ 14 UStG: Ausstellung von Rechnungen",
+        "url": "https://www.gesetze-im-internet.de/ustg_1980/__14.html",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "prorated",
+    "slug": "anteilig-berechnen",
+    "name": "Anteilig berechnen",
+    "short": "Den Anteil eines Monats- oder Jahrespreises für einen Teilzeitraum berechnen, mit drei üblichen Methoden.",
+    "group": "Invoice basics",
+    "icon": "CalendarRange",
+    "title": "Anteilig berechnen: Rechner für Teilmonate | Invoicor",
+    "meta_description": "Monats- oder Jahrespreis anteilig berechnen: erster und letzter Tag eingeben, Methode wählen (Kalendertage, 30-Tage-Monat, Tagessatz). Kostenlos.",
+    "h1": "Anteilig berechnen",
+    "subtitle": "Berechnen Sie, was für einen Teil des Monats oder Jahres zu zahlen ist: für Verträge, die mitten im Monat beginnen oder enden.",
+    "sections": [
+      {
+        "title": "Drei Methoden, drei Ergebnisse",
+        "paragraphs": [
+          "Mit tatsächlichen Kalendertagen zählt jeder Monat mit seiner echten Länge: Vom 15. bis 31. März sind es 17 von 31 Tagen, bei 90 € Monatspreis also 49,35 €. Beim 30-Tage-Monat zählt jeder Monat 30 Tage, die gleiche Zeit ergibt 16 von 30 Tagen, also 48,00 €. Mit dem Tagessatz teilen Sie den Jahrespreis durch 365.",
+          "Welche Methode gilt, steht oft im Vertrag. Steht dort nichts, wählen Sie eine, nennen Sie sie auf der Rechnung und bleiben Sie dabei, damit Kunden die Beträge nachvollziehen können."
+        ]
+      },
+      {
+        "title": "Über mehrere Monate",
+        "paragraphs": [
+          "Läuft der Zeitraum über einen Monatswechsel, rechnet das Tool jeden Monat für sich und zeigt die Teilbeträge einzeln. Vom 20. Januar bis 10. Februar 2026 sind das bei 310 € Monatspreis 12 von 31 Januartagen und 10 von 28 Februartagen.",
+          "Beide Tage zählen mit: Wer vom 15. bis zum 31. nutzt, nutzt 17 Tage, nicht 16. Das ist eine häufige Fehlerquelle bei Hand-Rechnungen."
+        ]
+      },
+      {
+        "title": "Auf die Rechnung",
+        "paragraphs": [
+          "Nennen Sie den Zeitraum in der Position, etwa „Wartung, 20. Januar bis 10. Februar 2026 (anteilig)“. So sieht der Kunde, wofür er zahlt, und die Rechnung zeigt den Leistungszeitraum, den § 14 Abs. 4 UStG verlangt. Mit „Auf eine Rechnung übernehmen“ öffnet sich der kostenlose Rechnungsgenerator mit dieser Position."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Welche Methode ist richtig?",
+        "answer": "Die, die Ihr Vertrag vorsieht. Ohne Regelung sind tatsächliche Kalendertage am genauesten; der 30-Tage-Monat ist einfacher und im Geschäftsverkehr verbreitet."
+      },
+      {
+        "question": "Zählt der erste und der letzte Tag mit?",
+        "answer": "Ja, beide Tage zählen. Vom 15. bis zum 31. März sind es 17 Tage."
+      },
+      {
+        "question": "Wie rechne ich einen Jahrespreis anteilig?",
+        "answer": "Wählen Sie „Jahr“ und den Tagessatz: Der Jahrespreis wird durch 365 geteilt und mit den Tagen multipliziert."
+      },
+      {
+        "question": "Muss der Zeitraum auf der Rechnung stehen?",
+        "answer": "Ja, der Zeitpunkt oder Zeitraum der Leistung gehört nach § 14 Abs. 4 UStG auf die Rechnung."
+      }
+    ],
+    "sources": [
+      {
+        "title": "§ 14 UStG: Ausstellung von Rechnungen",
+        "url": "https://www.gesetze-im-internet.de/ustg_1980/__14.html",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "discount",
+    "slug": "rabattrechner",
+    "name": "Rabattrechner",
+    "short": "Rabatt in Prozent oder Euro vom Nettopreis abziehen und Umsatzsteuer und Gesamtbetrag sehen.",
+    "group": "Pricing and discounts",
+    "icon": "BadgePercent",
+    "title": "Rabattrechner: Rabatt auf der Rechnung berechnen | Invoicor",
+    "meta_description": "Rabatt berechnen: Prozent oder Euro vom Nettopreis abziehen, Umsatzsteuer und Gesamtbetrag sehen und direkt als Rechnungsposition übernehmen. Kostenlos.",
+    "h1": "Rabattrechner",
+    "subtitle": "Ziehen Sie einen Rabatt in Prozent oder Euro vom Nettopreis ab und sehen Sie Nettobetrag, Umsatzsteuer und Gesamtbetrag, wie sie auf die Rechnung gehören.",
+    "sections": [
+      {
+        "title": "So wird gerechnet",
+        "paragraphs": [
+          "Der Rabatt kommt vom Nettopreis, danach wird die Umsatzsteuer auf den verbleibenden Betrag gerechnet. 10 % Rabatt auf 1.200 € netto sind 120 €, es bleiben 1.080 € netto, dazu 19 % Umsatzsteuer, also 205,20 €, zusammen 1.285,20 €.",
+          "Der Rechner zeigt zum Vergleich auch, was übrig bliebe, wenn man den gleichen Rabatt vom Bruttobetrag abziehen würde. Bei einem Prozent-Rabatt kommt dasselbe heraus, bei einem festen Euro-Betrag nicht."
+        ]
+      },
+      {
+        "title": "Rabatt auf der Rechnung",
+        "paragraphs": [
+          "Nach § 14 Abs. 4 Nr. 7 UStG gehört jede im Voraus vereinbarte Minderung des Entgelts auf die Rechnung, soweit sie nicht schon im Preis steckt. Schreiben Sie den Rabatt deshalb sichtbar dazu, zum Beispiel als eigene Angabe „abzüglich 10 % Rabatt“ oder im Positionstext.",
+          "Ein Rabatt mindert die Bemessungsgrundlage der Umsatzsteuer. Wird ein Preisnachlass erst nach der Rechnung gewährt, ändert sich die Bemessungsgrundlage nachträglich, und die Umsatzsteuer ist nach § 17 UStG zu berichtigen, meist mit einer Rechnungskorrektur."
+        ]
+      },
+      {
+        "title": "Rabatt, Skonto, Nachlass",
+        "paragraphs": [
+          "Ein Rabatt ist ein Preisnachlass, der von vornherein gilt. Skonto ist ein Nachlass für schnelle Zahlung, der nur greift, wenn der Kunde innerhalb der Frist zahlt; dafür gibt es unseren Skonto-Rechner. Ein Nachlass nach Beanstandung ist eine nachträgliche Minderung und gehört auf eine Rechnungskorrektur."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Wird der Rabatt vom Brutto- oder Nettopreis abgezogen?",
+        "answer": "Üblich ist der Nettopreis: erst den Rabatt abziehen, dann die Umsatzsteuer auf den neuen Nettobetrag rechnen."
+      },
+      {
+        "question": "Muss der Rabatt auf der Rechnung stehen?",
+        "answer": "Ja, jede im Voraus vereinbarte Minderung des Entgelts gehört auf die Rechnung, wenn sie nicht schon im Preis berücksichtigt ist (§ 14 Abs. 4 Nr. 7 UStG)."
+      },
+      {
+        "question": "Was ist der Unterschied zwischen Rabatt und Skonto?",
+        "answer": "Rabatt gilt sofort, Skonto nur bei Zahlung innerhalb einer Frist. Für Skonto gibt es einen eigenen Rechner."
+      },
+      {
+        "question": "Kann ich mehrere Rabatte auf eine Rechnung geben?",
+        "answer": "Im kostenlosen Generator mit eigenen Positionen ja. In der Invoicor-App gibt es einen Rabatt pro Rechnung."
+      }
+    ],
+    "sources": [
+      {
+        "title": "§ 14 UStG: Ausstellung von Rechnungen",
+        "url": "https://www.gesetze-im-internet.de/ustg_1980/__14.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "§ 17 UStG: Änderung der Bemessungsgrundlage",
+        "url": "https://www.gesetze-im-internet.de/ustg_1980/__17.html",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "markup",
+    "slug": "aufschlag-rechner",
+    "name": "Aufschlag-Rechner",
+    "short": "Aus Einkaufspreis und Aufschlag den Verkaufspreis berechnen, mit der Marge, die daraus folgt.",
+    "group": "Pricing and discounts",
+    "icon": "Tag",
+    "title": "Aufschlag-Rechner: Verkaufspreis kalkulieren | Invoicor",
+    "meta_description": "Aufschlag berechnen: Einkaufspreis und Aufschlag in Prozent eingeben, Verkaufspreis und Marge sehen, oder den Aufschlag aus zwei Preisen. Kostenlos.",
+    "h1": "Aufschlag-Rechner",
+    "subtitle": "Rechnen Sie vom Einkaufspreis zum Verkaufspreis: mit Ihrem Aufschlag in Prozent, und sehen Sie gleich, welche Marge das ergibt.",
+    "sections": [
+      {
+        "title": "Aufschlag in einem Satz",
+        "paragraphs": [
+          "Der Aufschlag ist der Prozentsatz, den Sie auf den Einkaufspreis schlagen. 25 % Aufschlag auf 80 € ergeben 100 € Verkaufspreis und 20 € Gewinn. Die Formel lautet: Verkaufspreis = Einkaufspreis × (1 + Aufschlag in Prozent ÷ 100).",
+          "Umgekehrt berechnet der Rechner den Aufschlag aus zwei Preisen: Kaufen Sie für 80 € ein und verkaufen für 100 €, sind das 20 € Gewinn, also 25 % Aufschlag auf den Einkauf."
+        ]
+      },
+      {
+        "title": "Aufschlag ist nicht Marge",
+        "paragraphs": [
+          "Der häufigste Kalkulationsfehler: Aufschlag und Marge zu verwechseln. Der Aufschlag bezieht sich auf den Einkaufspreis, die Marge auf den Verkaufspreis. Dieselben 20 € Gewinn sind 25 % Aufschlag, aber nur 20 % Marge. Wer 25 % Marge will und 25 % aufschlägt, verdient weniger als geplant.",
+          "Rechnen Sie mit Margen, nutzen Sie den Margenrechner: Er rechnet aus Einkaufspreis und Zielmarge den Verkaufspreis. Beide Rechner zeigen die jeweils andere Größe mit an."
+        ]
+      },
+      {
+        "title": "Material auf der Handwerkerrechnung",
+        "paragraphs": [
+          "Viele Handwerksbetriebe geben Material mit Aufschlag weiter. Der Kunde sieht den Verkaufspreis, nicht Ihren Einkauf. Rechnen Sie den Aufschlag netto, also ohne Umsatzsteuer; die Umsatzsteuer kommt auf der Rechnung auf den Verkaufspreis. Mit „Auf eine Rechnung übernehmen“ öffnet sich der kostenlose Generator mit dem Preis als Position."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Was ist der Unterschied zwischen Aufschlag und Marge?",
+        "answer": "Der Aufschlag bezieht sich auf den Einkaufspreis, die Marge auf den Verkaufspreis. 25 % Aufschlag entsprechen 20 % Marge."
+      },
+      {
+        "question": "Rechne ich den Aufschlag mit oder ohne Umsatzsteuer?",
+        "answer": "Ohne. Aufschlag und Marge rechnet man netto; die Umsatzsteuer kommt erst auf der Rechnung dazu."
+      },
+      {
+        "question": "Wie hoch sollte mein Aufschlag sein?",
+        "answer": "Das hängt von Branche, Risiko und Aufwand ab. Er sollte Ihre Gemeinkosten und einen Gewinn decken; prüfen Sie ihn regelmäßig mit dem Margenrechner."
+      },
+      {
+        "question": "Darf ich Material mit Aufschlag weiterberechnen?",
+        "answer": "Ja, Material ist Teil Ihres Preises. Die Rechnung zeigt den Verkaufspreis, nicht Ihren Einkaufspreis."
+      },
+      {
+        "question": "Wie rechne ich vom Verkaufspreis zurück auf den Aufschlag?",
+        "answer": "Wählen Sie „Einkaufs- und Verkaufspreis“: Der Rechner teilt den Gewinn durch den Einkaufspreis. Kaufen Sie für 80 € ein und verkaufen für 100 €, sind das 25 % Aufschlag und 20 % Marge."
+      },
+      {
+        "question": "Gilt der Aufschlag auch für Fremdleistungen?",
+        "answer": "Viele Betriebe schlagen auch auf Subunternehmer- und Fremdleistungen auf, um Organisation und Gewährleistung abzudecken. Die Rechnung zeigt dem Kunden nur den Verkaufspreis."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "key": "margin",
+    "slug": "margenrechner",
+    "name": "Margenrechner",
+    "short": "Aus Verkaufs- und Einkaufspreis die Marge berechnen, oder aus einer Zielmarge den Preis.",
+    "group": "Pricing and discounts",
+    "icon": "PiggyBank",
+    "title": "Margenrechner: Marge und Preis berechnen | Invoicor",
+    "meta_description": "Marge berechnen: Verkaufs- und Einkaufspreis eingeben und Marge, Gewinn und Aufschlag sehen, oder aus einer Zielmarge den Verkaufspreis. Kostenlos.",
+    "h1": "Margenrechner",
+    "subtitle": "Sehen Sie, welcher Anteil Ihres Preises als Gewinn bleibt, oder welchen Preis Sie für eine bestimmte Marge verlangen müssen.",
+    "sections": [
+      {
+        "title": "Marge in einem Satz",
+        "paragraphs": [
+          "Die Marge ist der Gewinn als Anteil am Verkaufspreis. Verkaufen Sie für 1.000 € und kostet Sie die Leistung 650 €, bleiben 350 € Gewinn, also 35 % Marge. Die Formel lautet: Marge = (Verkaufspreis minus Einkaufspreis) ÷ Verkaufspreis × 100.",
+          "Der Rechner arbeitet auch rückwärts: Mit 650 € Einkaufspreis und 35 % Zielmarge brauchen Sie 650 € ÷ 0,65 = 1.000 € Verkaufspreis."
+        ]
+      },
+      {
+        "title": "Warum die Marge unter 100 % bleibt",
+        "paragraphs": [
+          "Weil die Marge ein Anteil am Preis ist, kann sie nie 100 % erreichen: Das hieße, die Leistung kostet Sie nichts. Der Aufschlag kennt diese Grenze nicht. Deshalb wirkt dieselbe Kalkulation als Aufschlag immer größer: 35 % Marge entsprechen rund 53,8 % Aufschlag.",
+          "Wenn Sie Ihre Preise mit Aufschlag kalkulieren, hilft der Aufschlag-Rechner. Beide zeigen die jeweils andere Größe gleich mit an."
+        ]
+      },
+      {
+        "title": "Marge im Alltag prüfen",
+        "paragraphs": [
+          "Rechnen Sie die Marge netto, also ohne Umsatzsteuer, und mit allen direkten Kosten: Material, Fremdleistungen, Anfahrt. Ihre Zeit und Gemeinkosten muss die Marge mittragen. Prüfen Sie nach größeren Aufträgen, ob die geplante Marge erreicht wurde; Nachträge und Mehraufwand fressen sie oft unbemerkt auf."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Wie berechne ich die Marge?",
+        "answer": "Gewinn geteilt durch Verkaufspreis mal 100. Bei 1.000 € Preis und 650 € Kosten sind das 35 %."
+      },
+      {
+        "question": "Was ist eine gute Marge?",
+        "answer": "Das hängt stark von der Branche ab. Vergleichen Sie Ihre Werte mit Betrieben Ihrer Branche, nicht mit allgemeinen Durchschnittszahlen."
+      },
+      {
+        "question": "Warum ist die Marge kleiner als der Aufschlag?",
+        "answer": "Weil sie sich auf den höheren Verkaufspreis bezieht. Derselbe Gewinn ist als Marge immer ein kleinerer Prozentsatz als als Aufschlag."
+      },
+      {
+        "question": "Rechne ich mit oder ohne Umsatzsteuer?",
+        "answer": "Ohne. Die Umsatzsteuer reichen Sie nur weiter; sie gehört weder zum Preis noch zu den Kosten Ihrer Marge."
+      },
+      {
+        "question": "Wie finde ich den Preis für eine bestimmte Marge?",
+        "answer": "Wählen Sie „Einkaufspreis und Zielmarge“: Der Rechner teilt den Einkaufspreis durch eins minus die Marge. Für 35 % Marge auf 650 € sind das 1.000 €."
+      },
+      {
+        "question": "Zählen meine Arbeitsstunden zu den Kosten?",
+        "answer": "Für eine ehrliche Marge ja: Setzen Sie Ihre Stunden mit einem kalkulierten Stundensatz an. Unser Stundensatz-Rechner hilft, diesen Satz zu finden."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "key": "deposit",
+    "slug": "anzahlung-berechnen",
+    "name": "Anzahlung berechnen",
+    "short": "Anzahlung und Restbetrag eines Auftrags berechnen und Anzahlungs- und Schlussrechnung mit einem Klick öffnen.",
+    "group": "Pricing and discounts",
+    "icon": "HandCoins",
+    "title": "Anzahlung berechnen: Anzahlungsrechner | Invoicor",
+    "meta_description": "Anzahlung berechnen: Auftragssumme und Prozentsatz eingeben, Anzahlung und Restbetrag sehen und Anzahlungs- und Schlussrechnung öffnen. Kostenlos.",
+    "h1": "Anzahlung berechnen",
+    "subtitle": "Berechnen Sie die Anzahlung und den Restbetrag eines Auftrags und öffnen Sie Anzahlungs- und Schlussrechnung direkt im Rechnungsgenerator.",
+    "sections": [
+      {
+        "title": "So wird gerechnet",
+        "paragraphs": [
+          "Die Anzahlung ist ein Anteil der Auftragssumme. 30 % von 4.800 € netto sind 1.440 €, der Restbetrag beträgt 3.360 €. Statt eines Prozentsatzes können Sie auch einen festen Betrag eingeben; der Rechner zeigt dann, wie viel Prozent das sind.",
+          "Rechnen Sie mit Nettobeträgen; die Umsatzsteuer kommt auf jeder Rechnung dazu. Mit „Anzahlungsrechnung erstellen“ öffnet sich der kostenlose Generator mit der Anzahlung als Position, mit „Schlussrechnung erstellen“ mit dem Restbetrag."
+        ]
+      },
+      {
+        "title": "Umsatzsteuer bei Anzahlungen",
+        "paragraphs": [
+          "Bei Anzahlungen entsteht die Umsatzsteuer bereits mit der Vereinnahmung, also wenn das Geld eingeht, nicht erst bei Fertigstellung (§ 13 Abs. 1 Nr. 1a Satz 4 UStG). Die Anzahlungsrechnung weist deshalb die Umsatzsteuer auf die Anzahlung aus.",
+          "In der Schlussrechnung führen Sie die gesamte Leistung auf und ziehen die Anzahlungen mit der darauf entfallenden Umsatzsteuer ab (§ 14 Abs. 5 UStG). Sonst zahlt der Kunde die Steuer doppelt."
+        ]
+      },
+      {
+        "title": "Wie viel Anzahlung ist üblich?",
+        "paragraphs": [
+          "Eine gesetzliche Höhe gibt es nicht; sie wird vereinbart. Im Handwerk sind Anzahlungen für Material verbreitet, oft rund ein Drittel. Bei Verbrauchern sollte die Anzahlung in einem vernünftigen Verhältnis zur Leistung stehen. Bei Bauverträgen mit Verbrauchern begrenzt das BGB Abschlagszahlungen und verlangt Sicherheiten; lassen Sie sich bei großen Aufträgen beraten."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Muss ich auf eine Anzahlung Umsatzsteuer berechnen?",
+        "answer": "Ja. Die Umsatzsteuer entsteht schon mit Eingang der Anzahlung (§ 13 Abs. 1 Nr. 1a Satz 4 UStG), deshalb weist die Anzahlungsrechnung sie aus."
+      },
+      {
+        "question": "Wie ziehe ich die Anzahlung in der Schlussrechnung ab?",
+        "answer": "Sie führen die gesamte Leistung auf und ziehen die Anzahlung und die darauf entfallende Umsatzsteuer ab (§ 14 Abs. 5 UStG)."
+      },
+      {
+        "question": "Wie hoch darf eine Anzahlung sein?",
+        "answer": "Das wird vereinbart. Üblich ist im Handwerk rund ein Drittel für das Material; bei Bauverträgen mit Verbrauchern gelten besondere Grenzen."
+      },
+      {
+        "question": "Gibt es eine Vorlage für die Anzahlungsrechnung?",
+        "answer": "Ja, unsere Anzahlungsrechnung-Vorlage zeigt, was darauf gehört; der Rechner öffnet sie direkt im Generator."
+      }
+    ],
+    "sources": [
+      {
+        "title": "§ 13 UStG: Entstehung der Steuer",
+        "url": "https://www.gesetze-im-internet.de/ustg_1980/__13.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "§ 14 UStG: Ausstellung von Rechnungen",
+        "url": "https://www.gesetze-im-internet.de/ustg_1980/__14.html",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "early_discount",
+    "slug": "skonto-rechner",
+    "name": "Skonto-Rechner",
+    "short": "Skontobetrag, Zahlbetrag, Skontofrist und den effektiven Jahreszins berechnen.",
+    "group": "Getting paid",
+    "icon": "Timer",
+    "title": "Skonto-Rechner: Skonto und Jahreszins berechnen | Invoicor",
+    "meta_description": "Skonto berechnen: Rechnungsbetrag, Skontosatz und Fristen eingeben, Skontobetrag, Zahlbetrag, Fristende und effektiven Jahreszins sehen. Kostenlos.",
+    "h1": "Skonto-Rechner",
+    "subtitle": "Berechnen Sie Skontobetrag, Zahlbetrag und Fristen, und sehen Sie, was es Ihren Kunden kostet, das Skonto nicht zu nutzen.",
+    "sections": [
+      {
+        "title": "So wird gerechnet",
+        "paragraphs": [
+          "„2 % Skonto bei Zahlung innerhalb von 10 Tagen, 30 Tage netto“: Auf 5.000 € sind das 100 € Skonto, der Kunde zahlt 4.900 €, wenn er bis zum 10. Tag nach Rechnungsdatum zahlt. Sonst ist der volle Betrag am 30. Tag fällig.",
+          "Der effektive Jahreszins zeigt, was der Verzicht auf Skonto kostet: Der Kunde behält 4.900 € 20 Tage länger und zahlt dafür 100 € mehr. Das entspricht rund 37 % im Jahr. Der Rechner rechnet mit 365 Tagen; manche Rechner nutzen die kaufmännischen 360 Tage und kommen auf einen etwas niedrigeren Wert."
+        ]
+      },
+      {
+        "title": "Skonto auf der Rechnung",
+        "paragraphs": [
+          "Ein Skonto ist eine im Voraus vereinbarte Minderung des Entgelts und gehört deshalb nach § 14 Abs. 4 Nr. 7 UStG auf die Rechnung. Es genügt eine klare Angabe wie „2 % Skonto bei Zahlung bis 20. März 2026“; den Skontobetrag müssen Sie nicht ausrechnen.",
+          "Zieht der Kunde Skonto ab, mindert sich nachträglich die Bemessungsgrundlage, und die Umsatzsteuer ist anteilig zu berichtigen (§ 17 UStG). Steht die Skontovereinbarung auf der Rechnung, brauchen Sie dafür keine neue Rechnung; Sie buchen die Minderung."
+        ]
+      },
+      {
+        "title": "Lohnt sich Skonto für Sie?",
+        "paragraphs": [
+          "Skonto bringt schneller Geld, kostet aber Marge. 2 % auf alle Rechnungen sind bei 10 % Marge ein Fünftel Ihres Gewinns. Bieten Sie Skonto gezielt an, etwa bei großen Beträgen oder Kunden, die sonst spät zahlen, und rechnen Sie es in Ihren Preis ein."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Wie berechne ich Skonto?",
+        "answer": "Rechnungsbetrag mal Skontosatz. 2 % von 5.000 € sind 100 €, der Kunde zahlt 4.900 €."
+      },
+      {
+        "question": "Muss Skonto auf der Rechnung stehen?",
+        "answer": "Ja, als im Voraus vereinbarte Entgeltminderung gehört es auf die Rechnung (§ 14 Abs. 4 Nr. 7 UStG). Eine klare Angabe zu Satz und Frist genügt."
+      },
+      {
+        "question": "Wird Skonto vom Brutto- oder Nettobetrag berechnet?",
+        "answer": "In der Praxis meist vom Bruttobetrag, also vom Zahlbetrag. Die Umsatzsteuer wird dann anteilig berichtigt."
+      },
+      {
+        "question": "Was bedeutet der effektive Jahreszins?",
+        "answer": "Er zeigt, was der Verzicht auf Skonto kostet, umgerechnet auf ein Jahr. Bei 2/10 netto 30 sind das rund 37 %; ein Kontokorrentkredit ist fast immer billiger."
+      },
+      {
+        "question": "Gibt es Skonto in der Invoicor-App?",
+        "answer": "Die App hat einen Rabatt pro Rechnung; Skontobedingungen schreiben Sie ins Hinweisfeld."
+      }
+    ],
+    "sources": [
+      {
+        "title": "§ 14 UStG: Ausstellung von Rechnungen",
+        "url": "https://www.gesetze-im-internet.de/ustg_1980/__14.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "§ 17 UStG: Änderung der Bemessungsgrundlage",
+        "url": "https://www.gesetze-im-internet.de/ustg_1980/__17.html",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "paypal_fee",
+    "slug": "paypal-gebuehrenrechner",
+    "name": "PayPal-Gebührenrechner",
+    "short": "PayPal-Gebühren für ein deutsches Konto berechnen, und wie viel Sie berechnen müssen, um einen Betrag zu erhalten.",
+    "group": "Getting paid",
+    "icon": "Wallet",
+    "title": "PayPal-Gebührenrechner für Rechnungen | Invoicor",
+    "meta_description": "PayPal-Gebühren berechnen: was PayPal bei einem deutschen Konto abzieht, was ankommt und welchen Betrag Sie berechnen müssen. Sätze von PayPal, geprüft.",
+    "h1": "PayPal-Gebührenrechner",
+    "subtitle": "Sehen Sie, was PayPal bei einer Zahlung auf Ihr deutsches Konto abzieht, was ankommt, und welchen Betrag Sie berechnen müssen, um eine Summe sicher zu erhalten.",
+    "sections": [
+      {
+        "title": "So rechnet PayPal",
+        "paragraphs": [
+          "PayPal nimmt einen Prozentsatz der Zahlung plus eine Festgebühr in der Währung, die Sie erhalten. Für ein deutsches Konto nennt PayPal für PayPal Checkout und andere gewerbliche Zahlungen 2,99 % plus 0,39 €. Bei 500 € sind das 14,95 € plus 0,39 €, also 15,34 € Gebühr; es kommen 484,66 € an.",
+          "Zahlt jemand aus dem Vereinigten Königreich, kommen 1,29 % hinzu, aus anderen Ländern außerhalb des EWR 1,99 %. Für Zahlungen aus dem EWR gibt es keinen Aufschlag. Rechnet PayPal Währungen um, kommt ein Aufschlag von rund 3 % auf den Wechselkurs dazu."
+        ]
+      },
+      {
+        "title": "Wie viel berechnen, damit ein Betrag ankommt",
+        "paragraphs": [
+          "Teilen Sie den gewünschten Betrag plus Festgebühr durch eins minus den Prozentsatz: (500 € + 0,39 €) ÷ (1 − 0,0299) = 515,82 €. Prüfung: 2,99 % von 515,82 € sind 15,42 €, plus 0,39 € ergibt 15,81 €; es bleiben 500,01 €. Der Rechner rundet auf den Cent auf, damit es nie knapp wird.",
+          "Ob Sie die Gebühr an Kunden weitergeben dürfen, ist begrenzt: Für SEPA-Überweisungen, Lastschriften und Verbraucher-Kartenzahlungen sind Aufschläge nach § 270a BGB unwirksam. Sicherer ist es, die Gebühr in Ihren Preis einzurechnen."
+        ]
+      },
+      {
+        "title": "PayPal-Link auf der Invoicor-Rechnung",
+        "paragraphs": [
+          "Invoicor erstellt die Rechnung, wickelt aber keine Zahlungen ab. Erstellen Sie die Zahlung in PayPal, kopieren Sie den Link und fügen Sie ihn in das Feld für den Zahlungslink ein, in der App oder im kostenlosen Rechnungsgenerator. Ihr Kunde zahlt direkt bei PayPal; die Gebühr betrifft nur Sie und PayPal. Ihr eigenes Konto kann andere Konditionen haben."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Wie hoch sind die PayPal-Gebühren für Händler in Deutschland?",
+        "answer": "PayPal nennt für PayPal Checkout und andere gewerbliche Zahlungen 2,99 % plus 0,39 € pro Zahlung in Euro, plus Aufschläge für Zahlungen aus dem Vereinigten Königreich und von außerhalb des EWR."
+      },
+      {
+        "question": "Berechnet PayPal die Gebühr auch auf die Umsatzsteuer?",
+        "answer": "Ja, der Prozentsatz gilt für den gesamten Zahlbetrag einschließlich Umsatzsteuer."
+      },
+      {
+        "question": "Darf ich PayPal-Gebühren an Kunden weitergeben?",
+        "answer": "Nur eingeschränkt. Für SEPA-Zahlungen und Verbraucher-Kartenzahlungen sind Aufschläge nach § 270a BGB unwirksam. Rechnen Sie die Gebühr lieber in den Preis ein."
+      },
+      {
+        "question": "Warum zeigt mein PayPal-Konto andere Gebühren?",
+        "answer": "Ihr Konto kann eigene Konditionen haben, oder die Zahlung kam aus dem Ausland oder in einer anderen Währung. PayPal ändert seine Seiten zudem regelmäßig; das Prüfdatum steht bei den Quellen."
+      }
+    ],
+    "sources": [
+      {
+        "title": "PayPal Deutschland: Gebühren für Händler",
+        "url": "https://www.paypal.com/de/business/paypal-business-fees",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "§ 270a BGB: Vereinbarungen über Entgelte für die Nutzung bargeldloser Zahlungsmittel",
+        "url": "https://www.gesetze-im-internet.de/bgb/__270a.html",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "stripe_fee",
+    "slug": "stripe-gebuehrenrechner",
+    "name": "Stripe-Gebührenrechner",
+    "short": "Stripe-Kartengebühren für Konten in Deutschland und dem EWR berechnen, mit der Invoicing-Gebühr.",
+    "group": "Getting paid",
+    "icon": "CreditCard",
+    "title": "Stripe-Gebührenrechner: Kartengebühren | Invoicor",
+    "meta_description": "Stripe-Gebühren berechnen: Kartenart wählen, Stripe Invoicing hinzufügen und sehen, was ankommt und was Sie berechnen müssen. Sätze von Stripe, geprüft.",
+    "h1": "Stripe-Gebührenrechner",
+    "subtitle": "Wählen Sie die Kartenart und ob die Zahlung über eine Stripe-Rechnung kommt: Sie sehen die Gebühr, die Auszahlung und den Betrag, den Sie berechnen müssen.",
+    "sections": [
+      {
+        "title": "Stripe-Preise für Deutschland",
+        "paragraphs": [
+          "Für ein Stripe-Konto in Deutschland nennt Stripe 1,5 % plus 0,25 € für Standard-Karten aus dem EWR, 2,8 % plus 0,25 € für Premium-Karten, 2,5 % plus 0,25 € für Karten aus dem Vereinigten Königreich und 3,15 % plus 0,25 € für internationale Karten. Muss umgerechnet werden, kommen 2 % hinzu.",
+          "Bei 2.000 € mit einer Standard-Karte aus dem EWR sind das 30 € plus 0,25 €, also 30,25 € Gebühr. Mit einer US-Karte steigt sie auf 63,25 €, mit Umrechnung auf 103,25 €."
+        ]
+      },
+      {
+        "title": "Stripe Invoicing kommt dazu",
+        "paragraphs": [
+          "Wird die Zahlung über eine Stripe-Rechnung abgewickelt, berechnet Stripe Invoicing zusätzlich 0,4 % pro bezahlter Rechnung im Starter-Tarif oder 0,5 % im Plus-Tarif. Stripe schreibt dazu, dass die Preise für Stripe Payments zusätzlich gelten.",
+          "Um einen festen Betrag zu erhalten, teilen Sie ihn plus Festgebühr durch eins minus beide Prozentsätze. Der Rechner macht das für Sie und rundet auf den Cent auf. Da Sie vorab nicht wissen, welche Karte der Kunde nutzt, kalkulieren Sie mit der wahrscheinlichsten Kartenart."
+        ]
+      },
+      {
+        "title": "Stripe-Link auf der Invoicor-Rechnung",
+        "paragraphs": [
+          "Invoicor wickelt keine Zahlungen ab und nimmt keine eigene Gebühr. Sie können die Rechnung mit Invoicor schreiben und einen Stripe-Zahlungslink in das Feld für den Zahlungslink einfügen; der Kunde zahlt bei Stripe. Zahlungslinks nutzen die normalen Stripe-Preise; die Invoicing-Gebühr fällt nur bei Stripe-Rechnungen an. Gebühren an Verbraucher weiterzugeben, ist bei Kartenzahlungen nach § 270a BGB unwirksam."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Was kostet Stripe in Deutschland?",
+        "answer": "Für Standard-Karten aus dem EWR nennt Stripe 1,5 % plus 0,25 € pro Zahlung, für Premium-Karten 2,8 % plus 0,25 €, für internationale Karten 3,15 % plus 0,25 €."
+      },
+      {
+        "question": "Was ist eine Premium-Karte?",
+        "answer": "Das legt Stripe anhand der Karte fest, nicht Sie. Premium-Karten aus dem EWR kosten 2,8 % statt 1,5 %."
+      },
+      {
+        "question": "Wann fällt die Stripe-Invoicing-Gebühr an?",
+        "answer": "Nur, wenn die Zahlung über eine Stripe-Rechnung kommt: 0,4 % (Starter) oder 0,5 % (Plus) pro bezahlter Rechnung, zusätzlich zur Kartengebühr."
+      },
+      {
+        "question": "Sind das die Preise meines Kontos?",
+        "answer": "Es sind Stripes veröffentlichte Standardpreise. Für große Volumen bietet Stripe individuelle Preise an."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Stripe Preise (Deutschland)",
+        "url": "https://stripe.com/de/pricing",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Stripe Invoicing Preise",
+        "url": "https://stripe.com/invoicing/pricing",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "§ 270a BGB: Vereinbarungen über Entgelte für die Nutzung bargeldloser Zahlungsmittel",
+        "url": "https://www.gesetze-im-internet.de/bgb/__270a.html",
+        "checked": "2026-11-29"
+      }
+    ]
+  }
+]

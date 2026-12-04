@@ -36,6 +36,7 @@ export const da: GeneratorDict = {
 
     detailsTitle: "Fakturaoplysninger",
     detailsHint: "Nummer, datoer og hvornår du vil have betaling",
+    documentType: "Dokument",
     invoiceNumber: "Fakturanummer",
     invoiceNumberHint: "Brug et fortløbende nummer, f.eks. 1001, 1002, 1003",
     issueDate: "Fakturadato",
@@ -212,7 +213,7 @@ export const da: GeneratorDict = {
       { title: "Kvittering", text: "Efter betaling: bevis for, at pengene er modtaget." },
     ],
     typesNote:
-      "Generatoren laver fakturaer. Mange virksomheder sender den samme faktura mærket “Betalt” som kvittering, når pengene er kommet.",
+      "Under “Dokument” i trin 2 vælger du faktura, kvittering, tilbud, proformafaktura eller kreditnota: overskrift, nummer og datoer tilpasses.",
 
     termsEyebrow: "Få betaling",
     termsTitle: "Betalingsbetingelser, der giver betaling til tiden",

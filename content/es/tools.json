@@ -1,0 +1,695 @@
+[
+  {
+    "key": "due_date",
+    "slug": "calcular-vencimiento-factura",
+    "name": "Calculadora de vencimiento",
+    "short": "Fecha de la factura y plazo de pago: ves la fecha de vencimiento exacta, con el día de la semana.",
+    "group": "Invoice basics",
+    "icon": "CalendarDays",
+    "title": "Calcular el vencimiento de una factura | Invoicor",
+    "meta_description": "Calcula la fecha de vencimiento de una factura: 30 o 60 días, fin de mes y plazos a medida. Con los límites de la Ley de morosidad entre empresas. Gratis.",
+    "h1": "Calcular el vencimiento de una factura",
+    "subtitle": "Elige la fecha de la factura y el plazo de pago: ves al momento qué día vence y si cae en fin de semana.",
+    "sections": [
+      {
+        "title": "Cómo funciona el cálculo",
+        "paragraphs": [
+          "La fecha de vencimiento es la fecha de la factura más los días del plazo. Una factura del 10 de marzo a 30 días vence el 9 de abril; una del 1 de abril a 60 días, el 31 de mayo. «Fin de mes» significa el último día del mes de la factura, y «fin de mes + 30 días» suma 30 días a ese último día.",
+          "La calculadora cuenta días naturales. El Código Civil lo dice así: en el cómputo civil de los plazos no se excluyen los días inhábiles. Si el resultado cae en sábado o domingo, la herramienta te avisa para que pongas una fecha clara antes de enviar la factura."
+        ]
+      },
+      {
+        "title": "Lo que dice la Ley de morosidad",
+        "paragraphs": [
+          "Entre empresas, y entre empresas y autónomos, si no se ha fijado plazo, el cliente tiene que pagar en 30 días naturales desde que recibe la mercancía o el servicio. Las partes pueden ampliar ese plazo, pero nunca más allá de 60 días naturales. Además, debes enviar la factura antes de que pasen 15 días desde la entrega.",
+          "Si el cliente se retrasa, debe intereses de demora sin que tengas que reclamarlos: lo pactado o, si no hay pacto, el tipo del Banco Central Europeo más ocho puntos. También tienes derecho a 40 euros fijos por costes de cobro por cada factura pagada tarde, y a reclamar más si demuestras costes mayores."
+        ]
+      },
+      {
+        "title": "Pon la fecha, no solo el plazo",
+        "paragraphs": [
+          "Escribe en la factura la fecha concreta, por ejemplo «Vencimiento: 9 de abril de 2026», y no solo «a 30 días». Un plazo deja abierto desde cuándo se cuenta; una fecha no deja dudas y te facilita el recordatorio si hace falta. Si el cliente es un particular, la Ley de morosidad no se aplica, así que el plazo que figure en el presupuesto o la factura es aún más importante."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Cuál es el plazo de pago máximo entre empresas?",
+        "answer": "60 días naturales. Sin pacto, el plazo es de 30 días naturales desde la entrega de la mercancía o la prestación del servicio, y ningún acuerdo puede superar los 60."
+      },
+      {
+        "question": "¿Se cuentan los fines de semana?",
+        "answer": "Sí. Los plazos en días se cuentan en días naturales, incluidos sábados, domingos y festivos. Si el vencimiento cae en fin de semana, conviene decir en la factura cómo se trata."
+      },
+      {
+        "question": "¿Qué pasa si el cliente paga tarde?",
+        "answer": "Entre empresas, debe intereses de demora desde el día siguiente al vencimiento, sin necesidad de reclamarlos, y 40 euros fijos por costes de cobro por cada factura."
+      },
+      {
+        "question": "¿Desde cuándo se cuenta el plazo?",
+        "answer": "El plazo legal de 30 días cuenta desde la entrega de la mercancía o la prestación del servicio. Para evitar discusiones, pon la fecha de vencimiento en la factura."
+      },
+      {
+        "question": "¿Se aplica a clientes particulares?",
+        "answer": "No, la Ley de morosidad regula las operaciones entre empresas y con la Administración. Con un particular vale lo que acordéis; ponlo por escrito."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ley 3/2004 de lucha contra la morosidad (BOE)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21830",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Código Civil (BOE)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "invoice_number",
+    "slug": "generador-numero-factura",
+    "name": "Generador de número de factura",
+    "short": "Elige serie, año y cifras: ves tus próximos números de factura, correlativos y listos para copiar.",
+    "group": "Invoice basics",
+    "icon": "Hash",
+    "title": "Generador de número de factura y serie | Invoicor",
+    "meta_description": "Crea el formato de numeración de tus facturas: serie, año, código de cliente y cifras. Con las reglas del Reglamento de facturación sobre series. Gratis.",
+    "h1": "Generador de número de factura",
+    "subtitle": "Elige la serie, el año y el número de cifras: la herramienta muestra tus cinco próximos números de factura, listos para copiar.",
+    "sections": [
+      {
+        "title": "Lo que exige el Reglamento de facturación",
+        "paragraphs": [
+          "Cada factura lleva un número y, en su caso, una serie. Dentro de cada serie, la numeración tiene que ser correlativa: sin saltos, sin repetir números, y una factura posterior no puede llevar un número anterior. Si te equivocas, no borres la factura ni reutilices el número: emite una factura rectificativa.",
+          "El primer número es libre. Puedes empezar por 1, por 100 o por 2026-0001; lo que cuenta es que después la serie siga sin huecos."
+        ]
+      },
+      {
+        "title": "Series: cuándo y cómo",
+        "paragraphs": [
+          "Puedes usar series separadas cuando haya razones que lo justifiquen, por ejemplo si tienes varios establecimientos o haces operaciones de distinta naturaleza. Las facturas rectificativas van siempre en una serie propia, y también las que emite tu cliente en tu nombre.",
+          "Muchas empresas y autónomos usan el año como serie: 2026-0001, 2026-0002, y en enero 2027-0001. Así cada año empieza de nuevo sin repetir números. Prevé cifras suficientes: con 001 se te quedará corto en cuanto pases de mil facturas."
+        ]
+      },
+      {
+        "title": "Verifactu y factura electrónica",
+        "paragraphs": [
+          "Con el calendario actual, a partir de 2028 las facturas hechas con un programa tendrán que salir de un sistema adaptado a Verifactu, y entre empresas llegará la factura electrónica. Cambia la forma de emitirlas, no la regla de numeración: cada serie seguirá siendo correlativa. Elegir hoy un formato claro te ahorra cambiarlo a mitad de año."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Es obligatorio numerar las facturas?",
+        "answer": "Sí. El número, y la serie si la usas, es un dato obligatorio de toda factura, y dentro de cada serie la numeración debe ser correlativa."
+      },
+      {
+        "question": "¿Puedo empezar de cero cada año?",
+        "answer": "Sí, si el año forma parte de la serie, por ejemplo 2026-0001 y 2027-0001. Así ningún número se repite."
+      },
+      {
+        "question": "¿Qué hago si me he equivocado en una factura?",
+        "answer": "No la borres ni reutilices el número. Emite una factura rectificativa, en su propia serie, que corrija o anule la original."
+      },
+      {
+        "question": "¿Puedo tener varias series?",
+        "answer": "Sí, cuando haya motivos, como varios establecimientos o actividades distintas. Las rectificativas siempre van en una serie aparte."
+      },
+      {
+        "question": "¿Los presupuestos entran en la numeración?",
+        "answer": "No. Un presupuesto no es una factura y puede tener su propia numeración, sin afectar a la serie de facturas."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Real Decreto 1619/2012, Reglamento de facturación (BOE)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-14696",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "prorated",
+    "slug": "calcular-prorrateo",
+    "name": "Calculadora de prorrateo",
+    "short": "Precio mensual o anual y periodo: ves el importe exacto a facturar por los días usados.",
+    "group": "Invoice basics",
+    "icon": "CalendarRange",
+    "title": "Calcular el prorrateo de una factura por días | Invoicor",
+    "meta_description": "Calcula un importe prorrateado: precio mensual o anual, primer y último día, días reales o meses de 30 días. Con la línea de factura lista. Gratis.",
+    "h1": "Calcular el prorrateo de una factura",
+    "subtitle": "Introduce el precio mensual o anual y el periodo real: la herramienta calcula el importe a facturar, mes a mes.",
+    "sections": [
+      {
+        "title": "Cómo se calcula",
+        "paragraphs": [
+          "Prorratear es ajustar un precio a los días realmente usados. Divides el precio del periodo entre sus días y lo multiplicas por los días que facturas. Una suscripción de 60 € al mes que empieza el día 17 de un mes de 30 días cubre 14 días: 60 × 14 ÷ 30 = 28 €.",
+          "El primer y el último día cuentan. Del 17 al 30 hay 14 días, no 13."
+        ]
+      },
+      {
+        "title": "Tres métodos",
+        "paragraphs": [
+          "Días reales: cada mes se divide entre sus propios días, 28, 30 o 31. Es el método más exacto y el más fácil de comprobar para tu cliente. Meses de 30 días: todos los meses cuentan 30 días, así que la tarifa diaria es la misma todo el año. Tarifa diaria: el precio anual se divide entre 365 y se multiplica por los días.",
+          "La diferencia entre métodos va de céntimos a unos pocos euros. Ninguna ley impone uno: elige uno, ponlo en el contrato o en tus condiciones y úsalo siempre."
+        ]
+      },
+      {
+        "title": "En la factura",
+        "paragraphs": [
+          "Indica el periodo exacto, por ejemplo «Suscripción del 17 al 30 de junio (prorrateada)», para que tu cliente entienda el importe sin tener que preguntar. La fecha de la operación es además un dato de la factura cuando no coincide con la de expedición. El importe prorrateado es la base imponible: el IVA se aplica sobre él al tipo habitual."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo se calcula un prorrateo por días?",
+        "answer": "Precio del periodo × días facturados ÷ días del periodo. Para 60 € al mes y 14 días de un mes de 30: 60 × 14 ÷ 30 = 28 €."
+      },
+      {
+        "question": "¿Se cuenta el primer y el último día?",
+        "answer": "Normalmente sí, los dos. Del 17 al 30 de un mes son 14 días."
+      },
+      {
+        "question": "¿Qué método es mejor?",
+        "answer": "Los días reales son los más exactos. Los meses de 30 días simplifican si facturas muchos periodos parciales. Lo importante es usar siempre el mismo y decirlo."
+      },
+      {
+        "question": "¿Cambia el IVA con el prorrateo?",
+        "answer": "No. El prorrateo reduce la base imponible, y el IVA se calcula sobre ella al mismo tipo que un mes completo."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Real Decreto 1619/2012, Reglamento de facturación (BOE)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-14696",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "discount",
+    "slug": "calculadora-descuento",
+    "name": "Calculadora de descuento",
+    "short": "Precio sin IVA, descuento en % o en euros e IVA: ves la base, el IVA y el total.",
+    "group": "Pricing and discounts",
+    "icon": "BadgePercent",
+    "title": "Calculadora de descuento con IVA para facturas | Invoicor",
+    "meta_description": "Calcula un descuento en porcentaje o en euros y el IVA sobre el precio descontado: base imponible, IVA y total, listos para la factura. Gratis.",
+    "h1": "Calculadora de descuento",
+    "subtitle": "Introduce el precio sin IVA, el descuento y el tipo de IVA: ves la base imponible, el IVA y el total, listos para una factura.",
+    "sections": [
+      {
+        "title": "Cómo funciona el cálculo",
+        "paragraphs": [
+          "El descuento se resta del precio sin IVA y el IVA se calcula después, sobre el precio ya descontado. Para 1.000 € con un 10 % de descuento y un IVA del 21 %: base 900 €, IVA 189 €, total 1.089 €. Es lo que marca la Ley del IVA: los descuentos concedidos antes o en el momento de la operación no forman parte de la base imponible.",
+          "Los descuentos sucesivos no se suman. Un 10 % y luego un 5 % hacen un 14,5 %, no un 15 %: 1.000 € × 0,90 × 0,95 = 855 €. Aplícalos uno tras otro."
+        ]
+      },
+      {
+        "title": "Descuentos antes y después de facturar",
+        "paragraphs": [
+          "Si el descuento se acuerda antes o al emitir la factura, la base ya sale descontada y no hay que hacer nada más. Si lo concedes después, por ejemplo un rappel por volumen al final del año, la base imponible se modifica y lo documentas con una factura rectificativa.",
+          "En la factura, muestra el precio de partida, el descuento y la base resultante en líneas separadas. Tu cliente ve lo que se ahorra y tu gestor también."
+        ]
+      },
+      {
+        "title": "Descuento y margen",
+        "paragraphs": [
+          "Un descuento sale de tu margen, no de tu facturación. Con un margen del 30 % sobre el precio de venta, un descuento del 10 % se come un tercio de tu beneficio. Antes de dar un descuento grande, comprueba con la calculadora de margen cuánto te queda de verdad."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿El IVA se calcula antes o después del descuento?",
+        "answer": "Después. Los descuentos concedidos antes o al realizar la operación se restan de la base imponible, y el IVA se calcula sobre lo que queda."
+      },
+      {
+        "question": "¿Cómo se calcula un precio con descuento?",
+        "answer": "Precio × (1 − descuento ÷ 100). Para 250 € con un 20 %: 250 × 0,80 = 200 €."
+      },
+      {
+        "question": "¿Cómo saco el porcentaje de descuento?",
+        "answer": "(Precio inicial − precio final) ÷ precio inicial × 100. De 120 € a 84 €, el descuento es del 30 %."
+      },
+      {
+        "question": "¿Qué hago si doy el descuento después de facturar?",
+        "answer": "La base imponible cambia, así que emites una factura rectificativa por el importe del descuento y su IVA."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ley 37/1992 del IVA (BOE)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Real Decreto 1619/2012, Reglamento de facturación (BOE)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-14696",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "markup",
+    "slug": "calcular-margen-sobre-coste",
+    "name": "Calculadora de margen sobre coste",
+    "short": "Coste y margen sobre coste, o coste y precio: ves el precio de venta, el beneficio y el margen.",
+    "group": "Pricing and discounts",
+    "icon": "Tag",
+    "title": "Calcular el margen sobre coste (markup) | Invoicor",
+    "meta_description": "Calcula el margen sobre coste (markup) y el precio de venta a partir del coste. Con la diferencia entre margen sobre coste y margen sobre venta. Gratis.",
+    "h1": "Calcular el margen sobre coste (markup)",
+    "subtitle": "Parte de tu coste: añade un margen sobre coste para ver el precio de venta, o introduce el precio para ver qué margen te queda.",
+    "sections": [
+      {
+        "title": "La fórmula",
+        "paragraphs": [
+          "El margen sobre coste, también llamado markup, se calcula sobre el coste: beneficio ÷ coste × 100. Un producto que te cuesta 60 € y vendes a 100 € deja 40 € de beneficio, un 66,67 % sobre el coste. Al revés, precio de venta = coste × (1 + margen sobre coste ÷ 100).",
+          "Con un coste de 100 € y un 30 % sobre coste, el precio es 130 € y el beneficio 30 €. Pero ese beneficio es solo el 23,08 % del precio de venta: por eso hay que saber siempre de qué margen se habla."
+        ]
+      },
+      {
+        "title": "Margen sobre coste o sobre venta",
+        "paragraphs": [
+          "Los dos parten del mismo beneficio, pero sobre bases distintas. El margen sobre coste se divide entre el coste; el margen sobre venta, entre el precio. Para la misma venta, el margen sobre coste siempre es mayor: 66,67 % frente a 40 % en el ejemplo de 60 € y 100 €.",
+          "Para pasar de uno a otro, con los porcentajes en decimales: margen sobre venta = markup ÷ (1 + markup), y markup = margen sobre venta ÷ (1 − margen sobre venta). Un markup del 25 % equivale a un margen sobre venta del 20 %, y un markup del 50 % a un margen del 33,3 %."
+        ]
+      },
+      {
+        "title": "Para fijar tus precios",
+        "paragraphs": [
+          "El margen sobre coste es práctico para poner precio a algo que compras: materiales, piezas, trabajos subcontratados. Pero tiene que cubrir tus gastos generales, las horas que no facturas y tu beneficio, no solo la mercancía. Si repercutes materiales en una factura, ponlos en una línea aparte: tu cliente ve lo que paga y tú no pierdes de vista tu margen. Recuerda que todo se calcula sin IVA."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo se calcula el margen sobre coste?",
+        "answer": "(Precio de venta − coste) ÷ coste × 100. Para un coste de 60 € y una venta de 100 €: 40 ÷ 60 = 66,67 %."
+      },
+      {
+        "question": "¿Qué diferencia hay entre markup y margen?",
+        "answer": "El markup se calcula sobre el coste y el margen sobre el precio de venta. Para la misma venta, el markup siempre es mayor."
+      },
+      {
+        "question": "¿Cómo calculo el precio de venta con un markup?",
+        "answer": "Coste × (1 + markup). Con un coste de 80 € y un 25 %: 80 × 1,25 = 100 €, sin IVA."
+      },
+      {
+        "question": "¿Un markup del 50 % es un margen del 50 %?",
+        "answer": "No. Un markup del 50 % sobre un coste de 100 € da un precio de 150 € y un margen sobre venta del 33,3 %."
+      },
+      {
+        "question": "¿Se incluye el IVA en el margen?",
+        "answer": "No. El IVA no es tuyo: lo ingresas en Hacienda. Coste, precio y margen se calculan siempre sin IVA."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "key": "margin",
+    "slug": "calcular-margen-beneficio",
+    "name": "Calculadora de margen de beneficio",
+    "short": "Precio y coste, o coste y margen objetivo: ves el beneficio y el precio sin IVA que debes cobrar.",
+    "group": "Pricing and discounts",
+    "icon": "PiggyBank",
+    "title": "Calcular el margen de beneficio sobre la venta | Invoicor",
+    "meta_description": "Calcula tu margen de beneficio sobre el precio de venta, o el precio que debes cobrar para un margen objetivo. Margen y markup no son lo mismo. Gratis.",
+    "h1": "Calcular el margen de beneficio",
+    "subtitle": "Introduce el precio y el coste para ver tu margen, o parte del coste y un margen objetivo para encontrar el precio correcto.",
+    "sections": [
+      {
+        "title": "La fórmula",
+        "paragraphs": [
+          "El margen de beneficio se calcula sobre el precio de venta: (precio − coste) ÷ precio × 100. Un producto que vendes a 100 € y te cuesta 60 € deja 40 € de beneficio, un margen del 40 %. Es la parte de cada venta que se queda contigo una vez pagado el coste.",
+          "Para encontrar el precio que da un margen objetivo: precio = coste ÷ (1 − margen ÷ 100). Con un coste de 60 € y un margen del 40 %: 60 ÷ 0,60 = 100 €. Sumar un 40 % al coste no basta: saldrían 84 €, y el margen sería solo del 28,6 %."
+        ]
+      },
+      {
+        "title": "Margen o markup",
+        "paragraphs": [
+          "El margen se calcula sobre el precio de venta; el markup, sobre el coste. Para la misma venta, el margen siempre es menor: 40 % frente a 66,67 % en el ejemplo. Los dos son correctos, pero no se pueden comparar entre sí.",
+          "Un margen nunca puede llegar al 100 %, porque eso querría decir que el coste es cero. Si te sale más, has usado el coste como base y lo que tienes es un markup. Cuando hables de márgenes con un socio, un banco o tu gestor, aclara siempre cuál de los dos usas."
+        ]
+      },
+      {
+        "title": "Por qué seguir el margen",
+        "paragraphs": [
+          "El margen se lee directamente en tu facturación: con un 40 %, de cada 100 € facturados te quedan 40 € para gastos y beneficio. También muestra el efecto real de un descuento: un 10 % de descuento sobre un precio con un 40 % de margen te quita una cuarta parte del beneficio. Haz la cuenta antes de negociar, no después."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo se calcula el margen de beneficio?",
+        "answer": "(Precio de venta − coste) ÷ precio de venta × 100. Para un precio de 100 € y un coste de 60 €: 40 %."
+      },
+      {
+        "question": "¿Cómo calculo el precio para un margen concreto?",
+        "answer": "Coste ÷ (1 − margen). Para un coste de 60 € y un margen del 40 %: 60 ÷ 0,6 = 100 €."
+      },
+      {
+        "question": "¿Por qué mi margen es menor que mi markup?",
+        "answer": "Porque el mismo beneficio se divide entre un número mayor: el precio en vez del coste. 40 € son el 40 % de 100 €, pero el 66,67 % de 60 €."
+      },
+      {
+        "question": "¿Puede un margen superar el 100 %?",
+        "answer": "No. Haría falta un coste negativo. Una cifra por encima del 100 % es un markup, calculado sobre el coste."
+      },
+      {
+        "question": "¿El margen se calcula con o sin IVA?",
+        "answer": "Sin IVA. El IVA lo ingresas en Hacienda y no forma parte de tu beneficio."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "key": "deposit",
+    "slug": "calcular-anticipo",
+    "name": "Calculadora de anticipo",
+    "short": "Importe total y anticipo en % o en euros: ves el anticipo y el resto, listos para facturar.",
+    "group": "Pricing and discounts",
+    "icon": "HandCoins",
+    "title": "Calcular un anticipo y su factura | Invoicor",
+    "meta_description": "Calcula un anticipo en porcentaje o en euros y lo que queda por cobrar, y haz la factura de anticipo y la factura final. Con el IVA del anticipo. Gratis.",
+    "h1": "Calcular un anticipo",
+    "subtitle": "Introduce el importe total y el anticipo: ves el anticipo y el resto, y puedes crear la factura de anticipo y después la factura final.",
+    "sections": [
+      {
+        "title": "Cómo funciona el cálculo",
+        "paragraphs": [
+          "El anticipo es una parte del total y el resto es lo que queda. Para una reforma de 8.000 € y un anticipo del 30 %, el anticipo es de 2.400 € y quedan 5.600 €. La factura final recoge el total, resta el anticipo ya facturado y cobra solo la diferencia.",
+          "En obras y reformas es habitual pedir una parte al aceptar el presupuesto, a menudo entre un 20 y un 30 %, a veces con pagos parciales durante el trabajo. Ninguna ley fija el porcentaje: se pacta y se escribe en el presupuesto, indicando si se calcula sobre la base o sobre el total con IVA."
+        ]
+      },
+      {
+        "title": "La factura de anticipo y el IVA",
+        "paragraphs": [
+          "Cuando cobras un anticipo, tienes que emitir factura por ese pago, igual que por la operación. El IVA se devenga en el momento del cobro por el importe cobrado, así que la factura de anticipo lleva su IVA: 2.400 € de base y 504 € de IVA al 21 %. La factura debe indicar la fecha en que recibiste el pago si no coincide con la de expedición.",
+          "La factura final incluye el total del trabajo, resta la base del anticipo con su número de factura y aplica el IVA solo a lo que queda. Si aplicas retención de IRPF, se calcula igualmente sobre la base de cada factura."
+        ]
+      },
+      {
+        "title": "Anticipo o arras",
+        "paragraphs": [
+          "Un anticipo es un pago a cuenta del precio: se descuenta del total y no da derecho a echarse atrás. Las arras o señal son otra cosa: en una compraventa, el comprador puede desistir perdiéndolas, o el vendedor devolviéndolas duplicadas. Si lo que pides es un anticipo, escríbelo así en el presupuesto y en la factura."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Qué porcentaje de anticipo se suele pedir?",
+        "answer": "A menudo entre el 20 y el 30 % en obras y reformas. La ley no fija un porcentaje: lo decides tú y lo pones en el presupuesto."
+      },
+      {
+        "question": "¿Hay que hacer factura del anticipo?",
+        "answer": "Sí. Por los pagos recibidos antes de realizar la operación también se expide factura, con su IVA."
+      },
+      {
+        "question": "¿Cuándo se paga el IVA de un anticipo?",
+        "answer": "En el momento del cobro, por el importe cobrado. Lo declaras en el trimestre en que recibes el anticipo, no cuando terminas el trabajo."
+      },
+      {
+        "question": "¿Cómo hago la factura final?",
+        "answer": "Pon el total del trabajo, resta la base del anticipo indicando su número de factura y aplica el IVA a la diferencia."
+      },
+      {
+        "question": "¿Qué diferencia hay entre anticipo y señal?",
+        "answer": "El anticipo es parte del precio y obliga a las dos partes. Las arras o señal permiten desistir: quien paga las pierde y quien cobra las devuelve duplicadas."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Real Decreto 1619/2012, Reglamento de facturación (BOE)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-14696",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Ley 37/1992 del IVA (BOE)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Código Civil (BOE)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "early_discount",
+    "slug": "descuento-pronto-pago",
+    "name": "Calculadora de descuento por pronto pago",
+    "short": "Base, descuento y plazos: ves el descuento, el importe a pagar y lo que le cuesta al cliente no usarlo.",
+    "group": "Getting paid",
+    "icon": "Timer",
+    "title": "Calculadora de descuento por pronto pago | Invoicor",
+    "meta_description": "Calcula un descuento por pronto pago: importe, fecha límite y coste anual para tu cliente si no lo aprovecha. Con el IVA y la factura rectificativa.",
+    "h1": "Calculadora de descuento por pronto pago",
+    "subtitle": "Introduce la base, el descuento y los dos plazos: ves el importe con descuento, la fecha límite y lo que le cuesta al cliente pagar más tarde.",
+    "sections": [
+      {
+        "title": "Cómo funciona el cálculo",
+        "paragraphs": [
+          "El descuento por pronto pago se calcula sobre la base imponible: base × porcentaje. Una factura de 1.000 € con un 2 % si paga en 10 días, y si no a 30 días, deja a tu cliente elegir entre 980 € en 10 días y 1.000 € el día 30. La herramienta muestra las dos fechas a partir de la fecha de la factura.",
+          "También muestra lo que cuesta no aprovecharlo. Pagar 20 días más tarde para quedarse 980 € supone pagar 20 € de intereses, unos 37 % al año. Es un buen argumento para un cliente con liquidez, y un coste real para ti: compáralo con lo que te cuesta esperar."
+        ]
+      },
+      {
+        "title": "Descuento por pronto pago e IVA",
+        "paragraphs": [
+          "Si el cliente paga a tiempo y aplica el descuento, la base imponible baja: la Ley del IVA trata los descuentos concedidos después de la operación como una modificación de la base. Lo habitual es documentarlo con una factura rectificativa por el descuento y su IVA, en su propia serie.",
+          "Si prefieres no emitir rectificativas, puedes facturar ya con el descuento cuando el cliente paga al contado. Habla con tu gestor sobre el método que mejor encaja con tu forma de cobrar."
+        ]
+      },
+      {
+        "title": "Cómo escribirlo en la factura",
+        "paragraphs": [
+          "Pon las condiciones con fechas, no solo con días: «2 % de descuento si se paga antes del 20 de marzo de 2026; importe total a pagar el 9 de abril de 2026». Entre empresas, recuerda que el plazo total no puede superar los 60 días. Si el cliente paga después de la fecha límite, debe el importe completo."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo se calcula el descuento por pronto pago?",
+        "answer": "Base imponible × porcentaje. Para 1.000 € y un 2 %: 20 € de descuento y 980 € de base, a la que se suma el IVA."
+      },
+      {
+        "question": "¿El descuento por pronto pago reduce el IVA?",
+        "answer": "Sí. Si se aplica después de facturar, la base imponible baja y se documenta con una factura rectificativa."
+      },
+      {
+        "question": "¿Qué diferencia hay con un descuento normal?",
+        "answer": "Un descuento comercial se da al vender. El de pronto pago depende de algo futuro: solo lo obtiene el cliente si paga antes de la fecha acordada."
+      },
+      {
+        "question": "¿Puede el cliente aplicarlo si paga tarde?",
+        "answer": "No. Pasada la fecha límite debe el importe completo. Puedes aceptarlo como gesto comercial, pero no estás obligado."
+      },
+      {
+        "question": "¿Le compensa al cliente un 2 % por pagar antes?",
+        "answer": "Normalmente sí: un 2 % por pagar 20 días antes equivale a unos intereses del 37 % anual. Para ti, es el precio de cobrar antes."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ley 37/1992 del IVA (BOE)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Real Decreto 1619/2012, Reglamento de facturación (BOE)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-14696",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Ley 3/2004 de lucha contra la morosidad (BOE)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21830",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "paypal_fee",
+    "slug": "calculadora-comisiones-paypal",
+    "name": "Calculadora de comisiones de PayPal",
+    "short": "Importe que cobras o que quieres recibir: ves la comisión de PayPal y lo que recibes, con la tarifa española.",
+    "group": "Getting paid",
+    "icon": "Wallet",
+    "title": "Calculadora de comisiones de PayPal en España | Invoicor",
+    "meta_description": "Calcula la comisión de PayPal para vendedores en España: 2,90 % + 0,35 €, recargos fuera del EEE, y cuánto facturar para recibir el importe que quieres.",
+    "h1": "Calculadora de comisiones de PayPal",
+    "subtitle": "Introduce el importe que cobras, o el que quieres recibir: la herramienta calcula la comisión de PayPal con la tarifa de una cuenta española.",
+    "sections": [
+      {
+        "title": "La tarifa en España",
+        "paragraphs": [
+          "Por una transacción comercial recibida en una cuenta PayPal española, la tarifa estándar es del 2,90 % más 0,35 € por pago, si quien paga está en España o en el EEE. Si el pagador está en el Reino Unido se suma un 1,29 %, y desde el resto de países un 1,99 %. Un pago con tarjeta de alguien sin cuenta PayPal cuesta un 1,20 % más 0,35 €.",
+          "En una factura de 500 €, la comisión es de 14,85 € y recibes 485,15 €. La tarifa fija indicada vale para pagos en euros; en otras divisas cambia, y la conversión añade un margen de un 3 a 4 %."
+        ]
+      },
+      {
+        "title": "Recibir un importe exacto",
+        "paragraphs": [
+          "Para recibir exactamente 500 € no basta con sumar un 2,90 %, porque PayPal también cobra un porcentaje sobre lo que añades. La cuenta correcta es (500 + 0,35) ÷ (1 − 0,029) = 515,29 €. PayPal se queda 15,29 € y a ti te llegan 500,00 €. La herramienta hace esta cuenta con la opción «El importe que quiero recibir»."
+        ]
+      },
+      {
+        "title": "¿Repercutir la comisión al cliente?",
+        "paragraphs": [
+          "A un consumidor que paga con tarjeta no puedes cobrarle un recargo por el medio de pago. En lugar de añadir una línea de «comisión PayPal», incluye el coste en tus precios u ofrece la transferencia, que no te cuesta nada, como forma de pago principal. Pon tu IBAN en la factura y deja PayPal como opción."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Cuánto cobra PayPal a un vendedor en España?",
+        "answer": "Un 2,90 % + 0,35 € por pago comercial desde España o el EEE, con un recargo del 1,29 % desde el Reino Unido y del 1,99 % desde otros países."
+      },
+      {
+        "question": "¿Cómo se calcula la comisión de PayPal?",
+        "answer": "Importe × 2,90 % + 0,35 €. Para 500 €: 14,50 € + 0,35 € = 14,85 €, y recibes 485,15 €."
+      },
+      {
+        "question": "¿Cuánto facturo para recibir 500 € netos?",
+        "answer": "(500 + 0,35) ÷ 0,971 = 515,29 €. Tras 15,29 € de comisión te quedan 500,00 €."
+      },
+      {
+        "question": "¿Puedo cobrar la comisión de PayPal a mi cliente?",
+        "answer": "A un consumidor que paga con tarjeta, no. Lo más seguro es incluir el coste en tus precios u ofrecer la transferencia primero."
+      }
+    ],
+    "sources": [
+      {
+        "title": "PayPal España: tarifas para vendedores (PDF, 4 de noviembre de 2026)",
+        "url": "https://www.paypalobjects.com/marketing/ua/pdf/ES/es/es-merchant-fees-04-nov-2026.pdf",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "stripe_fee",
+    "slug": "calculadora-comisiones-stripe",
+    "name": "Calculadora de comisiones de Stripe",
+    "short": "Importe que cobras o que quieres recibir: ves la comisión de Stripe y lo que recibes, con la tarifa del EEE.",
+    "group": "Getting paid",
+    "icon": "CreditCard",
+    "title": "Calculadora de comisiones de Stripe en España | Invoicor",
+    "meta_description": "Calcula la comisión de Stripe en España: 1,5 % + 0,25 € con tarjetas estándar del EEE, tarjetas premium e internacionales y Stripe Invoicing. Gratis.",
+    "h1": "Calculadora de comisiones de Stripe",
+    "subtitle": "Introduce el importe que cobras, o el que quieres recibir: la herramienta calcula la comisión de Stripe con la tarifa estándar para España y el EEE.",
+    "sections": [
+      {
+        "title": "La tarifa estándar",
+        "paragraphs": [
+          "En España, Stripe cobra un 1,5 % más 0,25 € por un pago con una tarjeta estándar emitida en el EEE, sin cuota mensual ni coste de alta. Las tarjetas premium, las del Reino Unido y las internacionales cuestan más, y la conversión de divisa añade un 2 %. La herramienta muestra cada caso.",
+          "En una factura de 500 € pagada con una tarjeta estándar del EEE, la comisión es de 7,75 € y recibes 492,25 €. Si devuelves un pago, Stripe no te devuelve la comisión del pago original."
+        ]
+      },
+      {
+        "title": "Stripe Invoicing",
+        "paragraphs": [
+          "Si envías tus facturas con Stripe Invoicing, se suma una comisión a la de la tarjeta: un 0,4 % por factura pagada con el plan Starter y un 0,5 % con el plan Plus. Si haces la factura en otro sitio, por ejemplo en Invoicor, y solo añades un enlace de pago de Stripe, pagas únicamente la comisión de la tarjeta."
+        ]
+      },
+      {
+        "title": "Recibir un importe exacto",
+        "paragraphs": [
+          "Para recibir exactamente 500 € con una tarjeta estándar del EEE: (500 + 0,25) ÷ (1 − 0,015) = 507,87 €. Stripe se queda 7,87 € y te llegan 500,00 €. Igual que con PayPal, a un consumidor que paga con tarjeta no puedes cobrarle un recargo: mejor incluye el coste en tus precios."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Cuánto cobra Stripe en España?",
+        "answer": "Un 1,5 % + 0,25 € por pago con tarjeta estándar del EEE. Las tarjetas premium, británicas e internacionales son más caras, y la conversión de divisa cuesta un 2 % más."
+      },
+      {
+        "question": "¿Stripe Invoicing cuesta aparte?",
+        "answer": "Sí: un 0,4 % por factura pagada con Starter o un 0,5 % con Plus, además de la comisión de la tarjeta."
+      },
+      {
+        "question": "¿Cuánto facturo para recibir 500 € netos?",
+        "answer": "(500 + 0,25) ÷ 0,985 = 507,87 € con una tarjeta estándar del EEE."
+      },
+      {
+        "question": "¿Me devuelven la comisión si reembolso al cliente?",
+        "answer": "No, Stripe se queda la comisión del pago original."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Stripe: precios (España)",
+        "url": "https://stripe.com/es/pricing",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Stripe Invoicing: precios",
+        "url": "https://stripe.com/invoicing/pricing",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "square_fee",
+    "slug": "calculadora-comisiones-square",
+    "name": "Calculadora de comisiones de Square",
+    "short": "Importe que cobras o que quieres recibir: ves la comisión de Square y lo que recibes, con la tarifa española.",
+    "group": "Getting paid",
+    "icon": "CreditCard",
+    "title": "Calculadora de comisiones de Square en España | Invoicor",
+    "meta_description": "Calcula la comisión de Square en España: factura pagada con tarjeta 2,5 %, en persona, online, tarjeta extranjera +1,5 %, y cuánto facturar. Gratis.",
+    "h1": "Calculadora de comisiones de Square",
+    "subtitle": "Introduce el importe que cobras, o el que quieres recibir: la herramienta calcula la comisión de Square con la tarifa española, según el tipo de pago.",
+    "sections": [
+      {
+        "title": "Las tarifas en España",
+        "paragraphs": [
+          "Square cobra un porcentaje por pago, sin cuota mensual obligatoria. Por una factura pagada con tarjeta, un 2,5 %. Los pagos en persona empiezan en un 1,25 % más 0,05 €, los pagos online o por enlace en un 1,4 % más 0,25 €, y una tarjeta introducida a mano cuesta un 2 %. Con una tarjeta emitida fuera de España se suma un 1,5 %.",
+          "En una factura de 500 € pagada con tarjeta, la comisión es de 12,50 € y recibes 487,50 €. Square descuenta la comisión de cada pago antes de transferir el dinero a tu cuenta."
+        ]
+      },
+      {
+        "title": "Comprueba tu tarifa",
+        "paragraphs": [
+          "La página de precios de Square para España muestra tarifas «desde» para los pagos en persona y online, y Square ofrece precios personalizados a negocios con mucho volumen. Mira la tarifa que tienes en tu panel antes de fijar precios. Si haces tus facturas en otro sitio, por ejemplo en Invoicor, y cobras por transferencia, Square no te cuesta nada."
+        ]
+      },
+      {
+        "title": "Recibir un importe exacto",
+        "paragraphs": [
+          "Para recibir exactamente 500 € por una factura pagada con tarjeta: 500 ÷ (1 − 0,025) = 512,82 €. Square se queda 12,82 € y te llegan 500,00 €. A un consumidor que paga con tarjeta no puedes cobrarle un recargo por el medio de pago: incluye el coste en tus precios en lugar de ponerlo en una línea aparte."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Cuánto cobra Square por una factura en España?",
+        "answer": "Un 2,5 % del importe cuando el cliente paga la factura con tarjeta, más un 1,5 % si la tarjeta es de fuera de España."
+      },
+      {
+        "question": "¿Square tiene cuota mensual?",
+        "answer": "No en su plan básico: pagas solo la comisión de cada pago con tarjeta."
+      },
+      {
+        "question": "¿Cuánto facturo para recibir 500 € netos?",
+        "answer": "500 ÷ 0,975 = 512,82 € por una factura pagada con tarjeta."
+      },
+      {
+        "question": "¿Cuánto cuesta cobrar en persona?",
+        "answer": "Desde un 1,25 % + 0,05 € por pago con tarjeta en persona, según la página de precios española de Square. Tu contrato puede tener otra tarifa."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Square: precios (España)",
+        "url": "https://squareup.com/es/es/pricing",
+        "checked": "2026-11-29"
+      }
+    ]
+  }
+]

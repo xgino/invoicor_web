@@ -1,0 +1,569 @@
+[
+  {
+    "key": "due_date",
+    "slug": "calcular-data-vencimento",
+    "name": "Calcular data de vencimento",
+    "short": "Data da fatura e prazo de pagamento: veja a data de vencimento exata, com o dia da semana.",
+    "group": "Invoice basics",
+    "icon": "CalendarDays",
+    "title": "Calcular a data de vencimento de uma fatura | Invoicor",
+    "meta_description": "Calcule a data de vencimento de uma fatura: 30 ou 60 dias, fim do mês ou prazo à escolha. Com os prazos do Decreto-Lei 62/2013 entre empresas. Grátis.",
+    "h1": "Calcular a data de vencimento de uma fatura",
+    "subtitle": "Escolha a data da fatura e o prazo de pagamento: veja logo em que dia vence e se calha num fim de semana.",
+    "sections": [
+      {
+        "title": "Como funciona o cálculo",
+        "paragraphs": [
+          "A data de vencimento é a data da fatura mais os dias do prazo. Uma fatura de 10 de março a 30 dias vence a 9 de abril; a 60 dias, a 9 de maio. «Fim do mês» é o último dia do mês da fatura, e «fim do mês + 30 dias» soma 30 dias a esse dia.",
+          "A calculadora conta dias de calendário, como é habitual nas condições de pagamento. Se o resultado calhar num sábado ou domingo, vê-o logo e pode indicar uma data clara."
+        ]
+      },
+      {
+        "title": "O que diz a lei entre empresas",
+        "paragraphs": [
+          "Nas transações entre empresas, se não houver prazo acordado, o pagamento é devido 30 dias após a receção da fatura. O prazo acordado não deve exceder 60 dias; um prazo mais longo só vale se for expressamente acordado e não for manifestamente abusivo para o credor. Com entidades públicas, a regra é 30 dias.",
+          "Em caso de atraso, o credor tem direito a juros de mora a partir do dia seguinte ao vencimento, sem necessidade de interpelação, à taxa supletiva para transações comerciais fixada em cada semestre. Tem ainda direito a uma indemnização de, pelo menos, 40 euros pelos custos de cobrança, e pode provar custos maiores."
+        ]
+      },
+      {
+        "title": "Escreva a data, não só o prazo",
+        "paragraphs": [
+          "Indique a data de vencimento no documento, por exemplo «Vencimento: 9 de abril de 2026», e não apenas «30 dias». Uma data não deixa dúvidas sobre quando começa a contar o prazo e facilita um lembrete, se for preciso. Em Portugal, as faturas, os recibos e também os orçamentos e as faturas pró-forma de uma empresa ou de um trabalhador independente com atividade no país têm de ser emitidos num programa certificado pela Autoridade Tributária ou no Portal das Finanças. Por isso esta calculadora não cria documentos: use os valores no seu programa de faturação."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Qual é o prazo de pagamento entre empresas?",
+        "answer": "Sem prazo acordado, 30 dias após a receção da fatura. O prazo acordado não deve exceder 60 dias, salvo acordo expresso e desde que não seja manifestamente abusivo."
+      },
+      {
+        "question": "Quando começam a contar os juros de mora?",
+        "answer": "No dia seguinte ao vencimento, sem necessidade de interpelação, à taxa supletiva fixada em cada semestre para as transações comerciais."
+      },
+      {
+        "question": "Posso cobrar uma indemnização pelo atraso?",
+        "answer": "Sim, entre empresas tem direito a pelo menos 40 euros pelos custos de cobrança, além dos juros."
+      },
+      {
+        "question": "Os fins de semana contam?",
+        "answer": "Sim, os prazos contam-se em dias de calendário. Se o vencimento calhar num fim de semana, deixe claro no documento o que se aplica."
+      },
+      {
+        "question": "Posso criar a fatura com o Invoicor?",
+        "answer": "Não, se a sua empresa estiver estabelecida em Portugal: as faturas têm de ser emitidas num programa certificado pela AT ou no Portal das Finanças."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Decreto-Lei n.º 62/2013 (atrasos de pagamento nas transações comerciais), Diário da República",
+        "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2013-261160",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Decreto-Lei n.º 28/2019 (faturas e documentos fiscalmente relevantes), Diário da República",
+        "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2019-119622094",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "prorated",
+    "slug": "calculo-proporcional",
+    "name": "Cálculo proporcional",
+    "short": "Preço mensal ou anual e período: veja o valor exato para os dias usados.",
+    "group": "Invoice basics",
+    "icon": "CalendarRange",
+    "title": "Cálculo proporcional (pro rata) para faturar | Invoicor",
+    "meta_description": "Calcule um valor proporcional aos dias: preço mensal ou anual, primeiro e último dia, dias reais ou meses de 30 dias. Grátis.",
+    "h1": "Cálculo proporcional (pro rata)",
+    "subtitle": "Introduza o preço mensal ou anual e o período real: a calculadora mostra o valor a faturar, mês a mês.",
+    "sections": [
+      {
+        "title": "Como funciona",
+        "paragraphs": [
+          "Calcular pro rata é ajustar um preço aos dias realmente usados. Divide o preço do período pelos seus dias e multiplica pelos dias que fatura. Uma subscrição de 60 € por mês que começa no dia 17 de um mês de 30 dias cobre 14 dias: 60 × 14 ÷ 30 = 28 €.",
+          "O primeiro e o último dia contam os dois. Do dia 17 ao dia 30 são 14 dias, não 13."
+        ]
+      },
+      {
+        "title": "Três métodos",
+        "paragraphs": [
+          "Dias reais: cada mês divide-se pelos seus próprios dias, 28, 30 ou 31. É o método mais exato e o mais fácil de verificar para o cliente. Meses de 30 dias: todos os meses contam 30 dias, por isso a tarifa diária é igual todo o ano. Tarifa diária: o preço anual a dividir por 365, vezes os dias.",
+          "A diferença entre métodos vai de cêntimos a poucos euros. Nenhuma lei impõe um deles: escolha um, escreva-o no contrato ou nas condições e use-o sempre."
+        ]
+      },
+      {
+        "title": "No documento",
+        "paragraphs": [
+          "Indique o período exato, por exemplo «Subscrição de 17 a 30 de junho (proporcional)», para que o cliente perceba o valor sem perguntar. O valor proporcional é o valor tributável: o IVA aplica-se sobre ele à taxa normal. Em Portugal, as faturas, os recibos e também os orçamentos e as faturas pró-forma de uma empresa ou de um trabalhador independente com atividade no país têm de ser emitidos num programa certificado pela Autoridade Tributária ou no Portal das Finanças. Por isso esta calculadora não cria documentos: use os valores no seu programa de faturação."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Como se faz um cálculo proporcional?",
+        "answer": "Preço do período × dias faturados ÷ dias do período. Para 60 € por mês e 14 dias de 30: 60 × 14 ÷ 30 = 28 €."
+      },
+      {
+        "question": "Contam o primeiro e o último dia?",
+        "answer": "Normalmente sim, os dois. Do dia 17 ao dia 30 são 14 dias."
+      },
+      {
+        "question": "Qual é o melhor método?",
+        "answer": "Os dias reais são os mais exatos. Os meses de 30 dias são práticos se faturar muitos períodos parciais. O importante é usar sempre o mesmo e indicá-lo."
+      },
+      {
+        "question": "O cálculo proporcional altera o IVA?",
+        "answer": "Não. Reduz o valor tributável, e o IVA calcula-se sobre ele à mesma taxa de um mês completo."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Decreto-Lei n.º 28/2019 (faturas e documentos fiscalmente relevantes), Diário da República",
+        "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2019-119622094",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "discount",
+    "slug": "calcular-desconto",
+    "name": "Calcular desconto",
+    "short": "Preço sem IVA, desconto em percentagem ou em euros e IVA: veja o valor tributável, o IVA e o total.",
+    "group": "Pricing and discounts",
+    "icon": "BadgePercent",
+    "title": "Calcular desconto com IVA | Invoicor",
+    "meta_description": "Calcule um desconto em percentagem ou em euros e o IVA sobre o preço com desconto: valor tributável, IVA e total. Grátis.",
+    "h1": "Calcular desconto",
+    "subtitle": "Introduza o preço sem IVA, o desconto e a taxa de IVA: veja o valor tributável, o IVA e o total.",
+    "sections": [
+      {
+        "title": "Como funciona o cálculo",
+        "paragraphs": [
+          "O desconto retira-se ao preço sem IVA e o IVA calcula-se depois, sobre o preço com desconto. Para 1.000 € com 10% de desconto e IVA a 23%: valor tributável 900 €, IVA 207 €, total 1.107 €. Um desconto evidenciado na fatura fica fora do valor tributável.",
+          "Descontos sucessivos não se somam. 10% e depois 5% dão 14,5%, não 15%: 1.000 × 0,90 × 0,95 = 855 €. Calcule-os um a um."
+        ]
+      },
+      {
+        "title": "Descontos depois da fatura",
+        "paragraphs": [
+          "Se o desconto for concedido depois da fatura, por exemplo um rappel de fim de ano, emite-se uma nota de crédito com referência às faturas a que diz respeito. A regularização do IVA a favor do fornecedor é facultativa e exige prova de que o cliente tomou conhecimento.",
+          "No documento, mostre o preço inicial, o desconto e o valor tributável em linhas separadas. O cliente vê quanto poupa e o contabilista vê que o IVA foi calculado sobre o valor certo. Em Portugal, as faturas, os recibos e também os orçamentos e as faturas pró-forma de uma empresa ou de um trabalhador independente com atividade no país têm de ser emitidos num programa certificado pela Autoridade Tributária ou no Portal das Finanças. Por isso esta calculadora não cria documentos: use os valores no seu programa de faturação."
+        ]
+      },
+      {
+        "title": "Desconto e margem",
+        "paragraphs": [
+          "Um desconto sai da sua margem, não da faturação. Com uma margem de 30% sobre o preço de venda, um desconto de 10% leva um terço do lucro. Antes de dar um desconto grande, confirme com a calculadora de margem quanto lhe fica realmente."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "O IVA calcula-se antes ou depois do desconto?",
+        "answer": "Depois. O desconto evidenciado na fatura fica fora do valor tributável, e o IVA calcula-se sobre o preço com desconto."
+      },
+      {
+        "question": "Como calculo um preço com desconto?",
+        "answer": "Preço × (1 − desconto ÷ 100). Para 250 € com 20%: 250 × 0,80 = 200 €."
+      },
+      {
+        "question": "Como descubro a percentagem de desconto?",
+        "answer": "(Preço inicial − preço com desconto) ÷ preço inicial × 100. De 120 € para 84 € são 30%."
+      },
+      {
+        "question": "E se o desconto vier depois da fatura?",
+        "answer": "Emite-se uma nota de crédito com referência às faturas. Regularizar o IVA a seu favor é facultativo e exige prova de que o cliente tomou conhecimento."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ordem dos Contabilistas Certificados: IVA e desconto financeiro (art. 16.º, n.º 6 e art. 78.º do CIVA)",
+        "url": "https://occ.pt/pt-pt/noticias/iva-desconto-financeiro",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Decreto-Lei n.º 28/2019 (faturas e documentos fiscalmente relevantes), Diário da República",
+        "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2019-119622094",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "markup",
+    "slug": "calcular-markup",
+    "name": "Calcular markup",
+    "short": "Custo e markup, ou custo e preço: veja o preço de venda, o lucro e a margem.",
+    "group": "Pricing and discounts",
+    "icon": "Tag",
+    "title": "Calcular markup e preço de venda | Invoicor",
+    "meta_description": "Calcule o markup em percentagem sobre o custo e o preço de venda que daí resulta. Com a diferença entre markup e margem de lucro. Grátis.",
+    "h1": "Calcular markup",
+    "subtitle": "Parta do seu custo: some um markup para obter o preço de venda, ou introduza o preço para ver que markup aplica.",
+    "sections": [
+      {
+        "title": "A fórmula",
+        "paragraphs": [
+          "O markup calcula-se sobre o custo: lucro ÷ custo × 100. Um artigo que custa 60 € e vende a 100 € deixa 40 € de lucro, um markup de 66,67%. Ao contrário, preço de venda = custo × (1 + markup ÷ 100).",
+          "Com um custo de 60 € e um markup de 50%, o preço fica em 90 €. O lucro é de 30 €, mas é só 33,3% do preço de venda. Por isso é preciso saber sempre de que percentagem se fala."
+        ]
+      },
+      {
+        "title": "Markup ou margem",
+        "paragraphs": [
+          "Partem do mesmo lucro mas dividem-no por números diferentes: o markup pelo custo, a margem pelo preço de venda. Para a mesma venda, o markup é sempre maior: 66,67% contra 40% no exemplo de 60 e 100 €.",
+          "Para passar de um para o outro, com as percentagens em decimais: margem = markup ÷ (1 + markup), e markup = margem ÷ (1 − margem). Um markup de 25% corresponde a uma margem de 20%, e um de 60% a uma margem de 37,5%."
+        ]
+      },
+      {
+        "title": "Definir preços",
+        "paragraphs": [
+          "O markup é prático quando dá preço a algo que compra: materiais, peças, trabalhos subcontratados. Tem de cobrir as despesas fixas, as horas que não fatura e o seu lucro, não só a mercadoria. Se refaturar materiais, ponha-os numa linha à parte: o cliente vê o que paga e o markup fica claro. Calcule sempre sem IVA, porque o IVA não é receita sua."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Como se calcula o markup?",
+        "answer": "(Preço de venda − custo) ÷ custo × 100. Com 60 € de custo e 100 € de preço: 40 ÷ 60 = 66,67%."
+      },
+      {
+        "question": "Qual é a diferença entre markup e margem?",
+        "answer": "O markup calcula-se sobre o custo, a margem sobre o preço de venda. Para a mesma venda, o markup é sempre maior."
+      },
+      {
+        "question": "Como calculo o preço de venda com um markup?",
+        "answer": "Custo × (1 + markup). Com 80 € de custo e 25%: 80 × 1,25 = 100 € sem IVA."
+      },
+      {
+        "question": "Um markup de 50% é uma margem de 50%?",
+        "answer": "Não. Um markup de 50% sobre 100 € de custo dá um preço de 150 € e uma margem de 33,3%."
+      },
+      {
+        "question": "O markup calcula-se com ou sem IVA?",
+        "answer": "Sem IVA. O IVA é entregue ao Estado e não faz parte da sua receita nem do lucro."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "key": "margin",
+    "slug": "calcular-margem-lucro",
+    "name": "Calcular margem de lucro",
+    "short": "Preço e custo, ou custo e margem pretendida: veja o lucro e o preço a praticar.",
+    "group": "Pricing and discounts",
+    "icon": "PiggyBank",
+    "title": "Calcular margem de lucro sobre o preço | Invoicor",
+    "meta_description": "Calcule a margem de lucro sobre o preço de venda, ou o preço necessário para a margem que pretende. Com a diferença entre margem e markup. Grátis.",
+    "h1": "Calcular margem de lucro",
+    "subtitle": "Introduza o preço e o custo para ver a sua margem, ou parta do custo e de uma margem pretendida para encontrar o preço certo.",
+    "sections": [
+      {
+        "title": "A fórmula",
+        "paragraphs": [
+          "A margem calcula-se sobre o preço de venda: (preço − custo) ÷ preço × 100. Um artigo que vende a 100 € e lhe custa 60 € deixa 40 € de lucro, uma margem de 40%. É a parte de cada venda que fica consigo depois de pagar o custo.",
+          "Para o preço que dá uma margem pretendida: preço = custo ÷ (1 − margem ÷ 100). Com 60 € de custo e 40% de margem: 60 ÷ 0,60 = 100 €. Somar 40% ao custo não chega: dava 84 €, e a margem seria só de 28,6%."
+        ]
+      },
+      {
+        "title": "Margem ou markup",
+        "paragraphs": [
+          "A margem refere-se ao preço de venda, o markup ao custo. Para a mesma venda, a margem é sempre menor: 40% contra 66,67% no exemplo. Ambas estão certas, mas não se comparam entre si.",
+          "Uma margem nunca pode chegar a 100%, porque isso quereria dizer custo zero. Se lhe der um número maior, usou o custo como base: é um markup. Quando falar de margens com um sócio, o banco ou o contabilista, diga sempre qual das duas está a usar."
+        ]
+      },
+      {
+        "title": "Porque acompanhar a margem",
+        "paragraphs": [
+          "A margem lê-se diretamente na faturação: com 40%, de cada 100 € faturados ficam 40 € para despesas e lucro. Mostra também o custo real de um desconto: 10% de desconto num preço com 40% de margem leva um quarto do lucro. Faça a conta antes de negociar, não depois."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Como se calcula a margem de lucro?",
+        "answer": "(Preço de venda − custo) ÷ preço de venda × 100. Com 100 € de preço e 60 € de custo: 40%."
+      },
+      {
+        "question": "Como calculo o preço para uma margem dada?",
+        "answer": "Custo ÷ (1 − margem). Com 60 € de custo e 40% de margem: 60 ÷ 0,6 = 100 €."
+      },
+      {
+        "question": "Porque é a margem menor do que o markup?",
+        "answer": "Porque o mesmo lucro se divide por um número maior: o preço em vez do custo. 40 € são 40% de 100 mas 66,67% de 60."
+      },
+      {
+        "question": "A margem pode passar de 100%?",
+        "answer": "Não. Seria preciso um custo negativo. Um número acima de 100% é um markup, calculado sobre o custo."
+      },
+      {
+        "question": "A margem calcula-se com ou sem IVA?",
+        "answer": "Sem IVA. O IVA não faz parte do seu lucro."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "key": "deposit",
+    "slug": "calcular-adiantamento",
+    "name": "Calcular adiantamento",
+    "short": "Valor total e adiantamento em percentagem ou em euros: veja o adiantamento e o restante.",
+    "group": "Pricing and discounts",
+    "icon": "HandCoins",
+    "title": "Calcular adiantamento e IVA | Invoicor",
+    "meta_description": "Calcule um adiantamento em percentagem ou em euros e o valor que falta. Com as regras do IVA: fatura no recebimento e fatura final pela diferença. Grátis.",
+    "h1": "Calcular adiantamento",
+    "subtitle": "Introduza o valor total e o adiantamento: veja o adiantamento e o restante, para emitir depois no seu programa certificado.",
+    "sections": [
+      {
+        "title": "Como funciona o cálculo",
+        "paragraphs": [
+          "O adiantamento é uma parte do total e o restante é o que falta. Para uma remodelação de 8.000 € com 30% de adiantamento, o adiantamento é de 2.400 € e o restante de 5.600 €. A percentagem acorda-se no orçamento ou no contrato, indicando se incide sobre o valor sem IVA ou com IVA.",
+          "Nenhuma lei fixa a percentagem: depende do trabalho e do que for combinado com o cliente."
+        ]
+      },
+      {
+        "title": "O IVA do adiantamento",
+        "paragraphs": [
+          "Quando recebe um pagamento antes de entregar os bens ou prestar o serviço, o IVA torna-se exigível no momento do recebimento, pelo valor recebido, e tem de emitir uma fatura de adiantamento. Sobre 2.400 € sem IVA, com IVA a 23%, são 552 € de IVA.",
+          "Na fatura final, indica o valor total da operação, refere a fatura de adiantamento e abate o valor já pago: o IVA incide só sobre a diferença. Assim, o IVA não é liquidado duas vezes."
+        ]
+      },
+      {
+        "title": "Onde emitir",
+        "paragraphs": [
+          "Em Portugal, as faturas, os recibos e também os orçamentos e as faturas pró-forma de uma empresa ou de um trabalhador independente com atividade no país têm de ser emitidos num programa certificado pela Autoridade Tributária ou no Portal das Finanças. Por isso esta calculadora não cria documentos: use os valores no seu programa de faturação. Os dois valores calculados aqui, o adiantamento e o restante, são os que introduz na fatura de adiantamento e na fatura final."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Que percentagem de adiantamento se pede?",
+        "answer": "Depende do trabalho: a lei não fixa uma percentagem. Acorda-se no orçamento ou no contrato."
+      },
+      {
+        "question": "Tenho de emitir fatura do adiantamento?",
+        "answer": "Sim. O recebimento antecipado obriga à emissão de fatura, e o IVA é exigível nesse momento pelo valor recebido."
+      },
+      {
+        "question": "Como faço a fatura final?",
+        "answer": "Indique o valor total, refira a fatura de adiantamento, abata o valor já pago e liquide o IVA só sobre a diferença."
+      },
+      {
+        "question": "Posso emitir estas faturas no Invoicor?",
+        "answer": "Não, se a sua empresa estiver estabelecida em Portugal: use um programa certificado pela AT ou o Portal das Finanças."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Portal das Finanças: informação vinculativa sobre adiantamentos (art. 8.º, n.º 1, al. c) do CIVA)",
+        "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/informacoes_vinculativas/despesa/civa/Documents/PIV_28112.pdf",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Ordem dos Contabilistas Certificados: IVA e adiantamentos",
+        "url": "https://occ.pt/pt-pt/noticias/adiantamento-iva",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Decreto-Lei n.º 28/2019 (faturas e documentos fiscalmente relevantes), Diário da República",
+        "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2019-119622094",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "early_discount",
+    "slug": "desconto-pronto-pagamento",
+    "name": "Desconto de pronto pagamento",
+    "short": "Valor, desconto e prazos: veja o desconto, o valor a pagar e quanto custa ao cliente prescindir dele.",
+    "group": "Getting paid",
+    "icon": "Timer",
+    "title": "Calcular desconto de pronto pagamento | Invoicor",
+    "meta_description": "Calcule um desconto de pronto pagamento: valor com desconto, data limite e custo anual para o cliente se não o aproveitar. Com o IVA. Grátis.",
+    "h1": "Calcular desconto de pronto pagamento",
+    "subtitle": "Introduza o valor, o desconto e os dois prazos: veja o valor com desconto, a data limite e quanto custa ao cliente pagar mais tarde.",
+    "sections": [
+      {
+        "title": "Como funciona o cálculo",
+        "paragraphs": [
+          "O desconto de pronto pagamento calcula-se sobre o valor sem IVA: valor × percentagem. Uma fatura de 1.000 € com 2% de desconto se for paga em 10 dias, e caso contrário a 30 dias, deixa o cliente escolher entre 980 € em 10 dias e 1.000 € ao trigésimo dia. A calculadora mostra as duas datas a partir da data da fatura.",
+          "Mostra também quanto custa prescindir. Pagar 20 dias mais tarde para ficar com 980 € é pagar 20 € de juros: cerca de 37% ao ano. É um bom argumento para um cliente com liquidez, e um custo real para si: compare-o com o que lhe custa esperar."
+        ]
+      },
+      {
+        "title": "Desconto e IVA",
+        "paragraphs": [
+          "Se o desconto ficar evidenciado na fatura, o valor tributável calcula-se depois de o deduzir. Se for concedido fora da fatura, quando o cliente paga, emite-se uma nota de crédito com referência à fatura; a regularização do IVA a seu favor é facultativa e exige prova de que o cliente tomou conhecimento.",
+          "O desconto de pronto pagamento tem natureza financeira: é uma redução pelo pagamento antecipado. Confirme com o seu contabilista a forma certa de o registar. Em Portugal, as faturas, os recibos e também os orçamentos e as faturas pró-forma de uma empresa ou de um trabalhador independente com atividade no país têm de ser emitidos num programa certificado pela Autoridade Tributária ou no Portal das Finanças. Por isso esta calculadora não cria documentos: use os valores no seu programa de faturação."
+        ]
+      },
+      {
+        "title": "Como o escrever",
+        "paragraphs": [
+          "Escreva a condição com datas, não só com dias: «Desconto de 2% para pagamento até 20 de março de 2026; caso contrário, 1.000 € até 9 de abril de 2026». Se o cliente pagar depois da data limite, é devido o valor total. Entre empresas, lembre-se de que o prazo acordado não deve exceder 60 dias."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Como se calcula o desconto de pronto pagamento?",
+        "answer": "Valor sem IVA × percentagem. Para 1.000 € e 2%: 20 € de desconto e 980 € de valor tributável, a que se soma o IVA."
+      },
+      {
+        "question": "O que quer dizer 2/10 líquido 30?",
+        "answer": "Desconto de 2% se o cliente pagar em 10 dias; caso contrário, o valor total em 30 dias."
+      },
+      {
+        "question": "O desconto reduz o IVA?",
+        "answer": "Sim. Na fatura, o valor tributável calcula-se depois do desconto. Fora da fatura, emite-se uma nota de crédito, e a regularização do IVA é facultativa."
+      },
+      {
+        "question": "O cliente pode aplicá-lo se pagar atrasado?",
+        "answer": "Não. Depois da data limite é devido o valor total. Pode aceitar como gesto comercial, mas não é obrigado."
+      },
+      {
+        "question": "Compensa ao cliente um desconto de 2%?",
+        "answer": "Normalmente sim: 2% por pagar 20 dias mais cedo equivale a cerca de 37% de juros ao ano. Para si, é o preço de receber mais cedo."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ordem dos Contabilistas Certificados: IVA e desconto financeiro (art. 16.º, n.º 6 e art. 78.º do CIVA)",
+        "url": "https://occ.pt/pt-pt/noticias/iva-desconto-financeiro",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Decreto-Lei n.º 62/2013 (atrasos de pagamento nas transações comerciais), Diário da República",
+        "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2013-261160",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "paypal_fee",
+    "slug": "calcular-comissoes-paypal",
+    "name": "Calcular comissões PayPal",
+    "short": "Valor que cobra ou que quer receber: veja a comissão do PayPal e quanto recebe, com a tarifa portuguesa.",
+    "group": "Getting paid",
+    "icon": "Wallet",
+    "title": "Calcular comissões PayPal para empresas | Invoicor",
+    "meta_description": "Calcule a comissão do PayPal de uma conta portuguesa: 2,90% + 0,35 €, comissões fora do EEE, e quanto cobrar para receber o valor que quer. Grátis.",
+    "h1": "Calcular comissões PayPal",
+    "subtitle": "Introduza o valor que cobra, ou o que quer receber: a calculadora mostra a comissão do PayPal com a tarifa de uma conta portuguesa.",
+    "sections": [
+      {
+        "title": "A tarifa em Portugal",
+        "paragraphs": [
+          "Para uma transação comercial recebida numa conta PayPal portuguesa, a tarifa padrão é de 2,90% mais 0,35 € por pagamento, se quem paga estiver em Portugal ou no EEE. Se o pagador estiver no Reino Unido acresce 1,29%, nos outros países 1,99%. Um pagamento com cartão de quem não tem conta PayPal custa 1,20% mais 0,35 €.",
+          "Numa cobrança de 500 €, a comissão é de 14,85 €: recebe 485,15 €. A comissão fixa indicada aplica-se a pagamentos em euros; noutras moedas é diferente, e a conversão acrescenta uma margem no câmbio."
+        ]
+      },
+      {
+        "title": "Receber um valor exato",
+        "paragraphs": [
+          "Para receber exatamente 500 € não basta somar 2,90%, porque o PayPal cobra também uma percentagem sobre o que acrescenta. A conta certa é (500 + 0,35) ÷ (1 − 0,029) = 515,29 €. O PayPal fica com 15,29 € e a si chegam 500,00 €. A calculadora faz esta conta com «O valor que quero receber»."
+        ]
+      },
+      {
+        "title": "Passar a comissão ao cliente?",
+        "paragraphs": [
+          "Ao consumidor que paga com cartão não pode cobrar encargos pelo meio de pagamento. Em vez de uma linha «comissão PayPal», inclua o custo nos seus preços ou proponha a transferência bancária ou o MB WAY como meio principal, e deixe o PayPal como opção. Em Portugal, as faturas, os recibos e também os orçamentos e as faturas pró-forma de uma empresa ou de um trabalhador independente com atividade no país têm de ser emitidos num programa certificado pela Autoridade Tributária ou no Portal das Finanças. Por isso esta calculadora não cria documentos: use os valores no seu programa de faturação."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Quanto custa o PayPal para uma empresa em Portugal?",
+        "answer": "2,90% + 0,35 € por pagamento comercial de Portugal ou do EEE, com mais 1,29% do Reino Unido e mais 1,99% dos outros países."
+      },
+      {
+        "question": "Como se calcula a comissão do PayPal?",
+        "answer": "Valor × 2,90% + 0,35 €. Para 500 €: 14,50 + 0,35 = 14,85 €, e recebe 485,15 €."
+      },
+      {
+        "question": "Quanto cobro para receber 500 € líquidos?",
+        "answer": "(500 + 0,35) ÷ 0,971 = 515,29 €. Depois de 15,29 € de comissão ficam-lhe 500,00 €."
+      },
+      {
+        "question": "Posso cobrar a comissão ao cliente?",
+        "answer": "Não ao consumidor que paga com cartão. O mais seguro é incluir o custo nos preços ou propor primeiro um meio sem comissão."
+      }
+    ],
+    "sources": [
+      {
+        "title": "PayPal Portugal: comissões para comerciantes (pdf, 4 de novembro de 2026)",
+        "url": "https://www.paypalobjects.com/marketing/ua/pdf/PT/pt/pt-pt-merchant-fees-4-november-2026.pdf",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "stripe_fee",
+    "slug": "calcular-comissoes-stripe",
+    "name": "Calcular comissões Stripe",
+    "short": "Valor que cobra ou que quer receber: veja a comissão da Stripe e quanto recebe, com a tarifa do EEE.",
+    "group": "Getting paid",
+    "icon": "CreditCard",
+    "title": "Calcular comissões Stripe em Portugal | Invoicor",
+    "meta_description": "Calcule a comissão da Stripe em Portugal: 1,5% + 0,25 € com cartões padrão do EEE, cartões premium e internacionais, e Stripe Invoicing. Grátis.",
+    "h1": "Calcular comissões Stripe",
+    "subtitle": "Introduza o valor que cobra, ou o que quer receber: a calculadora mostra a comissão da Stripe com a tarifa padrão para Portugal e o EEE.",
+    "sections": [
+      {
+        "title": "A tarifa padrão",
+        "paragraphs": [
+          "Em Portugal, a Stripe cobra 1,5% mais 0,25 € por pagamento com um cartão padrão emitido no EEE, sem mensalidade nem custos de adesão. Os cartões premium, os do Reino Unido e os internacionais custam mais, e a conversão de moeda acrescenta 2%. A calculadora mostra cada caso.",
+          "Numa cobrança de 500 € paga com um cartão padrão do EEE, a comissão é de 7,75 €: recebe 492,25 €. Se reembolsar um pagamento, a Stripe não devolve a comissão do pagamento original."
+        ]
+      },
+      {
+        "title": "Stripe Invoicing",
+        "paragraphs": [
+          "Se enviar faturas com o Stripe Invoicing, à comissão do cartão soma-se 0,4% por fatura paga no plano Starter e 0,5% no plano Plus. Para uma empresa estabelecida em Portugal, porém, a fatura tem de sair de um programa certificado pela AT; um link de pagamento da Stripe pode acompanhar essa fatura e paga só a comissão do cartão."
+        ]
+      },
+      {
+        "title": "Receber um valor exato",
+        "paragraphs": [
+          "Para receber exatamente 500 € com um cartão padrão do EEE: (500 + 0,25) ÷ (1 − 0,015) = 507,87 €. A Stripe fica com 7,87 € e a si chegam 500,00 €. Tal como com o PayPal, ao consumidor que paga com cartão não pode cobrar encargos pelo meio de pagamento: inclua o custo nos preços."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Quanto custa a Stripe em Portugal?",
+        "answer": "1,5% + 0,25 € por pagamento com cartão padrão do EEE. Os cartões premium, britânicos e internacionais custam mais, e a conversão de moeda mais 2%."
+      },
+      {
+        "question": "O Stripe Invoicing custa à parte?",
+        "answer": "Sim: 0,4% por fatura paga com Starter ou 0,5% com Plus, além da comissão do cartão."
+      },
+      {
+        "question": "Quanto cobro para receber 500 € líquidos?",
+        "answer": "(500 + 0,25) ÷ 0,985 = 507,87 € com um cartão padrão do EEE."
+      },
+      {
+        "question": "A Stripe devolve a comissão se eu reembolsar o cliente?",
+        "answer": "Não, a Stripe fica com a comissão do pagamento original."
+      },
+      {
+        "question": "A Stripe tem mensalidade?",
+        "answer": "Não, a tarifa padrão não tem mensalidade nem custos de adesão: paga só sobre os pagamentos concluídos."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Stripe: preços (Portugal)",
+        "url": "https://stripe.com/pt/pricing",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Stripe Invoicing: preços",
+        "url": "https://stripe.com/invoicing/pricing",
+        "checked": "2026-11-29"
+      }
+    ]
+  }
+]

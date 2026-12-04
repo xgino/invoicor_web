@@ -10,16 +10,19 @@ export function LegalPage({
   eyebrow,
   title,
   intro,
+  home = { name: "Home", href: "/" },
   children,
 }: {
   eyebrow: string;
   title: string;
   intro: ReactNode;
+  /** The breadcrumb's first link: the home page in the page's language. */
+  home?: { name: string; href: string };
   children: ReactNode;
 }) {
   return (
     <Container narrow className="pt-nav pb-section">
-      <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: title }]} className="pt-8" />
+      <Breadcrumbs items={[home, { name: title }]} className="pt-8" />
       <p className="text-eyebrow text-brand-700 mt-10 mb-3 uppercase">{eyebrow}</p>
       <h1 className="font-heading text-h1 text-ink">{title}</h1>
       <div className="text-small text-muted border-line mt-4 mb-12 border-b pb-6">{intro}</div>

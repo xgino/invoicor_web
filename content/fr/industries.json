@@ -1,1 +1,1706 @@
-[]
+[
+  {
+    "slug": "logiciel-facturation-plombier",
+    "translation_of": "plumbers-hvac",
+    "industry": "Plombiers et chauffagistes",
+    "icon": "Droplets",
+    "color": "blue",
+    "title": "Logiciel de facturation plombier sur iPhone | Invoicor",
+    "meta_description": "Logiciel de facturation pour plombiers et chauffagistes : déplacement, main-d'œuvre et pièces en lignes, TVA à 10 % ou 20 %, facture PDF depuis l'iPhone.",
+    "badge_text": "Plombiers et chauffagistes",
+    "h1": "Le logiciel de facturation du plombier : la facture remise avant de ranger la caisse à outils",
+    "subtitle": "Chez un particulier, la note détaillée se remet avant le paiement. Avec Invoicor, plombiers et chauffagistes la font sur l'iPhone, déplacement, temps et pièces en lignes séparées, pendant que le client vérifie que la fuite est réparée. Pensé pour les artisans seuls et les petites entreprises qui travaillent chez des particuliers : Invoicor fait des factures PDF, pas de devis ni de factures électroniques.",
+    "stats_label": "Plombiers en bref",
+    "industry_stats": [
+      {
+        "label": "TVA",
+        "value": "10 % en logement de plus de 2 ans, 20 % sinon"
+      },
+      {
+        "label": "Facturation",
+        "value": "Déplacement, heures, pièces"
+      },
+      {
+        "label": "Dépannage",
+        "value": "Devis avant, facture avant paiement"
+      }
+    ],
+    "industry_mistakes_title": "Erreurs fréquentes des plombiers",
+    "industry_mistake_1_title": "Un total sans détail.",
+    "industry_mistake_1_text": "« Réparation fuite : 247 € » ne dit pas ce qui a été changé. L'arrêté du 24 janvier 2017 demande, pour un dépannage chez un particulier, le détail de chaque prestation et de chaque pièce. Une ligne par pièce, une pour le temps, une pour le déplacement : le client paie sans discuter.",
+    "industry_mistake_2_title": "Chaudière et réparations au même taux.",
+    "industry_mistake_2_text": "Depuis le 1er mars 2025, fournir et poser une chaudière gaz ou fioul se facture à 20 %, même dans un logement ancien, alors que la réparation et l'entretien restent à 10 %. Mélanger les deux sur une facture à 10 % est un redressement en attente.",
+    "industry_mistake_3_title": "La mention du client oubliée.",
+    "industry_mistake_3_text": "L'attestation de TVA réduite a disparu en 2025 : le client certifie désormais les conditions par une mention sur le devis ou la facture. Sans elle, le taux de 10 % ne tient pas en cas de contrôle. Gardez-en une copie avec la facture.",
+    "features_title": "Comment les plombiers facturent avec Invoicor",
+    "feature_1_title": "Vos pièces et tarifs enregistrés",
+    "feature_1_text": "Enregistrez une fois le déplacement, l'heure de main-d'œuvre, la majoration de week-end et vos pièces courantes : mitigeur, flexible, groupe de sécurité. Sur place, vous choisissez les articles, saisissez les quantités, et Invoicor calcule le total HT, la TVA et le TTC.",
+    "feature_2_title": "Date d'intervention et mention de TVA dans les notes",
+    "feature_2_text": "Invoicor n'a pas de champ pour la date d'intervention : notez-la avec l'adresse dans les notes, avec la mention du client pour le taux réduit et la référence du devis. Le PDF porte le titre « Facture » et la ligne « TVA », avec votre logo sur l'un des 31 modèles.",
+    "feature_3_title": "L'entretien annuel par duplication",
+    "feature_3_text": "Chaque automne, les mêmes chaudières à entretenir : dupliquez la facture de l'an dernier, elle prend le numéro suivant, et vous changez la date. Envoyez le PDF par e-mail, iMessage ou WhatsApp et marquez la facture « Paid » au paiement.",
+    "expert_tip_title": "Le conseil du pro : photographiez la pièce remplacée",
+    "expert_tip_text": "Prenez en photo l'ancien mécanisme ou le flexible percé avant de le jeter, et joignez-la à l'e-mail de la facture. Le client voit pourquoi il paie la pièce, et son assureur aussi en cas de dégât des eaux.",
+    "real_scenario_title": "Une fuite un samedi matin",
+    "real_scenario_text": "Un particulier de Lyon vous appelle pour une fuite sous l'évier. Devis signé, vous remplacez le mitigeur et deux flexibles en une heure et demie. Avant de partir, vous ouvrez Invoicor et choisissez vos articles : déplacement 45,00 €, main-d'œuvre 1,5 h à 62,00 € (93,00 €), mitigeur 89,00 €, deux flexibles à 12,50 € (25,00 €). Total 252,00 € HT, TVA à 10 % 25,20 €, soit 277,20 € TTC. Dans les notes : date, adresse, référence du devis et la mention du client pour le taux réduit. Il reçoit le PDF avant que vous ayez refermé le placard.",
+    "line_items_title": "Lignes courantes sur une facture de plombier",
+    "common_line_items": [
+      {
+        "name": "Déplacement",
+        "desc": "Au forfait ou par zone.",
+        "type": "Forfait"
+      },
+      {
+        "name": "Main-d'œuvre",
+        "desc": "Heures et taux horaire HT, majoration éventuelle.",
+        "type": "Taux horaire"
+      },
+      {
+        "name": "Recherche de fuite",
+        "desc": "Méthode et durée.",
+        "type": "Forfait"
+      },
+      {
+        "name": "Mitigeur, robinet, flexible",
+        "desc": "Marque et référence.",
+        "type": "Pièce"
+      },
+      {
+        "name": "Ballon d'eau chaude",
+        "desc": "Capacité, fourni et posé.",
+        "type": "Pièce"
+      },
+      {
+        "name": "Entretien de chaudière",
+        "desc": "Visite annuelle, attestation remise.",
+        "type": "Forfait"
+      },
+      {
+        "name": "Petites fournitures",
+        "desc": "Joints, raccords, téflon.",
+        "type": "Fournitures"
+      }
+    ],
+    "industry_glossary_title": "Le vocabulaire de la plomberie",
+    "industry_glossary": [
+      {
+        "term": "Groupe de sécurité",
+        "definition": "La soupape montée sur l'arrivée d'un chauffe-eau, qui évacue la surpression."
+      },
+      {
+        "term": "Note de dépannage",
+        "definition": "La facture détaillée remise au particulier avant le paiement d'un dépannage (arrêté du 24 janvier 2017)."
+      },
+      {
+        "term": "Entretien annuel",
+        "definition": "La visite obligatoire des chaudières de 4 à 400 kW, avec une attestation remise au client."
+      },
+      {
+        "term": "Taux réduit",
+        "definition": "10 % pour les travaux dans un logement achevé depuis plus de deux ans, 5,5 % pour certains travaux de rénovation énergétique."
+      },
+      {
+        "term": "Mention du client",
+        "definition": "La déclaration du client qui remplace l'attestation de TVA depuis le 1er mars 2025."
+      }
+    ],
+    "tax_or_compliance_title": "TVA, dépannage et facture électronique",
+    "tax_or_compliance_text": "10 % pour entretenir, réparer ou améliorer un logement achevé depuis plus de deux ans ; 5,5 % pour certains équipements de rénovation énergétique ; 20 % en local professionnel, en logement neuf et pour une chaudière gaz ou fioul fournie et posée. Invoicor applique un seul taux par facture : chaudière à 20 % et réparations à 10 % font deux factures. En franchise en base, pas de TVA : choisissez 0 % et écrivez « TVA non applicable, article 293 B du CGI » dans les notes. Pour un dépannage chez un particulier, le devis détaillé précède l'intervention, sans seuil de montant, et la facture est remise avant le paiement. Vos références d'assurance figurent sur devis et factures. Pour vos clients particuliers et étrangers, le PDF reste possible. Depuis le 1er septembre 2026, toute entreprise doit pouvoir recevoir des factures électroniques ; une PME ou une micro-entreprise peut envoyer des factures PDF à ses clients professionnels jusqu'au 31 août 2027, puis elle les émet via une plateforme agréée et déclare ses ventes aux particuliers (e-reporting). Invoicor crée des factures PDF, pas de Factur-X, et ne se connecte à aucune plateforme agréée. Conservez vos factures 10 ans.",
+    "faq_title": "Questions de plombiers",
+    "faqs": [
+      {
+        "question": "À qui s'adresse Invoicor ?",
+        "answer": "Aux plombiers et chauffagistes seuls ou en petite équipe qui facturent sur place, surtout des particuliers. Invoicor ne fait ni devis, ni planning, ni comptabilité, et pas de facture électronique : pour vos clients professionnels, il faudra une plateforme agréée au plus tard le 1er septembre 2027."
+      },
+      {
+        "question": "Faut-il un devis pour un dépannage ?",
+        "answer": "Oui, chez un particulier : l'arrêté du 24 janvier 2017 impose un devis détaillé avant l'intervention, quel que soit le montant. Faites-le avec votre outil habituel, Invoicor ne fait que les factures, puis reprenez sa référence dans les notes."
+      },
+      {
+        "question": "Puis-je mettre 10 % et 20 % sur une seule facture ?",
+        "answer": "Non, Invoicor applique un taux par facture. Faites une facture pour la chaudière à 20 % et une pour les réparations à 10 %, ou voyez avec votre expert-comptable."
+      },
+      {
+        "question": "Le client fournit l'appareil : que facturer ?",
+        "answer": "La pose seule, au taux qui convient au logement, avec la mention « appareil fourni par le client » dans les notes. Il a payé l'appareil à 20 % chez son vendeur."
+      },
+      {
+        "question": "Comment envoyer la facture sur place ?",
+        "answer": "Depuis le PDF, par la feuille de partage de l'iPhone : e-mail, iMessage, WhatsApp. Ajoutez votre lien PayPal ou Stripe si vous en avez un : il s'affiche sur la facture, Invoicor ne touche pas à l'argent."
+      }
+    ],
+    "cta_title": "Votre prochaine facture de plombier depuis l'iPhone.",
+    "related": [
+      {
+        "name": "Électriciens",
+        "slug": "logiciel-facturation-electricien"
+      },
+      {
+        "name": "Carreleurs",
+        "slug": "logiciel-facturation-carreleur"
+      }
+    ]
+  },
+  {
+    "slug": "logiciel-facturation-electricien",
+    "translation_of": "electricians",
+    "industry": "Électriciens",
+    "icon": "Zap",
+    "color": "yellow",
+    "title": "Logiciel de facturation électricien sur iPhone | Invoicor",
+    "meta_description": "Logiciel de facturation pour électriciens : tableau, prises et main-d'œuvre en lignes, TVA à 10 % en rénovation, assurance citée, PDF depuis l'iPhone.",
+    "badge_text": "Électriciens",
+    "h1": "Le logiciel de facturation de l'électricien : facturez quand le disjoncteur est réarmé",
+    "subtitle": "Un tableau neuf ne se voit pas une fois la porte du placard fermée. Avec Invoicor, les électriciens détaillent matériel, points et main-d'œuvre sur l'iPhone et remettent la facture le jour de la mise en service. Pensé pour les artisans qui travaillent chez des particuliers : Invoicor fait des factures PDF, pas de devis ni de factures électroniques.",
+    "stats_label": "Électriciens en bref",
+    "industry_stats": [
+      {
+        "label": "TVA",
+        "value": "10 % en rénovation de logement, 20 % sinon"
+      },
+      {
+        "label": "Facturation",
+        "value": "Au point, à l'heure ou au forfait"
+      },
+      {
+        "label": "Assurance",
+        "value": "Références sur devis et factures"
+      }
+    ],
+    "industry_mistakes_title": "Erreurs fréquentes des électriciens",
+    "industry_mistake_1_title": "Le matériel noyé dans un forfait.",
+    "industry_mistake_1_text": "Un client compare votre « mise aux normes : 1 230 € » avec une offre en ligne qui annonce le seul tableau. Détaillez disjoncteurs, interrupteur différentiel, prises et heures : la facture montre ce qu'il a obtenu pour son argent.",
+    "industry_mistake_2_title": "Les travaux supplémentaires sans trace.",
+    "industry_mistake_2_text": "« Tant que vous êtes là, ajoutez une prise dans la cuisine. » Faites-le confirmer par message et facturez-le sur une ligne datée, pour que la facture corresponde au devis plus ce qui a été demandé.",
+    "industry_mistake_3_title": "Le mauvais taux sur un logement neuf.",
+    "industry_mistake_3_text": "Le taux de 10 % suppose un logement achevé depuis plus de deux ans. Dans une maison livrée l'an dernier ou dans un local commercial, c'est 20 %. Vérifiez la date d'achèvement avant de facturer.",
+    "features_title": "Comment les électriciens facturent avec Invoicor",
+    "feature_1_title": "Points, tableaux et heures enregistrés",
+    "feature_1_text": "Enregistrez une fois le point lumineux, la prise, le remplacement de tableau, l'heure de main-d'œuvre et le déplacement. Chez le client, vous choisissez les articles, entrez les quantités, et Invoicor calcule HT, TVA et TTC.",
+    "feature_2_title": "Mise en service et mention du client dans les notes",
+    "feature_2_text": "Pas de champ dédié à la date des travaux : écrivez-la dans les notes, avec la référence du devis et la mention du client pour le taux réduit. Le PDF porte le titre « Facture » et la ligne « TVA », votre logo sur l'un des 31 modèles.",
+    "feature_3_title": "Un chantier comparable en un geste",
+    "feature_3_text": "Trois appartements identiques chez le même bailleur ? Dupliquez la facture, elle prend le numéro suivant, et vous changez l'adresse et les quantités. Les factures payées passent en « Paid » : vous voyez ce qui reste dû.",
+    "expert_tip_title": "Le conseil du pro : laissez le schéma du tableau",
+    "expert_tip_text": "Collez l'étiquetage des circuits dans la porte du tableau et signalez-le dans les notes de la facture. Le client sait où trouver le disjoncteur de la cuisine, et c'est votre numéro qu'il retrouve sur la facture le jour où il en a besoin.",
+    "real_scenario_title": "Un tableau remplacé à Nantes",
+    "real_scenario_text": "Dans une maison des années 1980 à Nantes, vous remplacez le tableau électrique et ajoutez quatre prises. En fin de journée, vous ouvrez Invoicor et choisissez le client enregistré. Les lignes : tableau équipé avec interrupteurs différentiels 690,00 €, main-d'œuvre 6 h à 58,00 € (348,00 €), quatre prises à 38,00 € posées (152,00 €), déplacement 40,00 €. Total 1 230,00 € HT, TVA à 10 % 123,00 €, soit 1 353,00 € TTC. Dans les notes : date de mise en service, référence du devis et mention du client. Le PDF part avant que vous ayez rangé l'escabeau.",
+    "line_items_title": "Lignes courantes sur une facture d'électricien",
+    "common_line_items": [
+      {
+        "name": "Remplacement du tableau",
+        "desc": "Nombre de rangées, interrupteurs différentiels.",
+        "type": "Forfait"
+      },
+      {
+        "name": "Point lumineux ou prise",
+        "desc": "Fourni et posé, par pièce.",
+        "type": "Unité"
+      },
+      {
+        "name": "Main-d'œuvre",
+        "desc": "Heures et taux horaire HT.",
+        "type": "Taux horaire"
+      },
+      {
+        "name": "Recherche de panne",
+        "desc": "Durée et origine trouvée.",
+        "type": "Forfait"
+      },
+      {
+        "name": "Câble et gaines",
+        "desc": "Section et longueur.",
+        "type": "Au mètre"
+      },
+      {
+        "name": "Déplacement",
+        "desc": "Au forfait ou par zone.",
+        "type": "Forfait"
+      },
+      {
+        "name": "Petit matériel",
+        "desc": "Dominos, boîtes, chevilles.",
+        "type": "Fournitures"
+      }
+    ],
+    "industry_glossary_title": "Le vocabulaire de l'électricien",
+    "industry_glossary": [
+      {
+        "term": "Interrupteur différentiel",
+        "definition": "L'appareil qui coupe le courant en cas de fuite vers la terre ; 30 mA dans les logements."
+      },
+      {
+        "term": "NF C 15-100",
+        "definition": "La norme des installations électriques basse tension dans les logements."
+      },
+      {
+        "term": "Consuel",
+        "definition": "L'organisme qui délivre l'attestation de conformité d'une installation neuve ou entièrement rénovée avant sa mise sous tension."
+      },
+      {
+        "term": "Point lumineux",
+        "definition": "Une sortie pour luminaire, avec sa commande ; unité de prix courante."
+      },
+      {
+        "term": "Mention du client",
+        "definition": "La déclaration qui remplace l'attestation de TVA réduite depuis le 1er mars 2025."
+      }
+    ],
+    "tax_or_compliance_title": "TVA, assurance et facture électronique",
+    "tax_or_compliance_text": "10 % pour des travaux dans un logement achevé depuis plus de deux ans, 5,5 % pour certains travaux de rénovation énergétique, 20 % en logement neuf et en local professionnel. Le client certifie les conditions du taux réduit par une mention sur le devis ou la facture. Un seul taux par facture dans Invoicor. En franchise en base, pas de TVA : choisissez 0 % et écrivez « TVA non applicable, article 293 B du CGI » dans les notes. Votre assurance professionnelle, les coordonnées de l'assureur et la zone couverte figurent sur devis et factures ; l'attestation décennale accompagne la facture : envoyez-la dans le même e-mail que le PDF. Pour vos clients particuliers et étrangers, le PDF reste possible. Depuis le 1er septembre 2026, toute entreprise doit pouvoir recevoir des factures électroniques ; une PME ou une micro-entreprise peut envoyer des factures PDF à ses clients professionnels jusqu'au 31 août 2027, puis elle les émet via une plateforme agréée et déclare ses ventes aux particuliers (e-reporting). Invoicor crée des factures PDF, pas de Factur-X, et ne se connecte à aucune plateforme agréée. Conservez vos factures 10 ans.",
+    "faq_title": "Questions d'électriciens",
+    "faqs": [
+      {
+        "question": "À qui s'adresse Invoicor ?",
+        "answer": "Aux électriciens seuls ou en petite entreprise qui facturent des particuliers, souvent sur place. Devis, études et comptabilité restent dans vos autres outils ; pour vos clients professionnels, la facture électronique sera obligatoire au plus tard le 1er septembre 2027, et Invoicor ne la fait pas."
+      },
+      {
+        "question": "Puis-je joindre l'attestation décennale ?",
+        "answer": "Pas dans l'app : Invoicor n'a pas de pièce jointe. Envoyez le PDF et l'attestation dans le même e-mail, et écrivez « attestation décennale jointe à l'envoi » dans les notes."
+      },
+      {
+        "question": "Comment facturer un client qui a acheté ses luminaires ?",
+        "answer": "Facturez la pose, au point ou à l'heure, et notez « luminaires fournis par le client ». Le taux réduit s'applique à votre prestation si le logement remplit les conditions."
+      },
+      {
+        "question": "Puis-je faire un devis avec Invoicor ?",
+        "answer": "Non, Invoicor fait seulement des factures. Faites le devis avec votre outil habituel et reprenez sa référence dans la facture, pour que le client retrouve les mêmes lignes."
+      },
+      {
+        "question": "La facture peut-elle être en anglais pour un client étranger ?",
+        "answer": "Oui. Invoicor crée des factures en 11 langues et 38 devises. L'app elle-même est en anglais ; la facture sort dans la langue choisie pour le client."
+      }
+    ],
+    "cta_title": "Votre prochaine facture d'électricien depuis l'iPhone.",
+    "related": [
+      {
+        "name": "Plombiers et chauffagistes",
+        "slug": "logiciel-facturation-plombier"
+      },
+      {
+        "name": "Peintres",
+        "slug": "logiciel-facturation-peintre"
+      }
+    ]
+  },
+  {
+    "slug": "logiciel-facturation-couvreur",
+    "translation_of": "roofers",
+    "industry": "Couvreurs",
+    "icon": "Home",
+    "color": "orange",
+    "title": "Logiciel de facturation couvreur sur iPhone | Invoicor",
+    "meta_description": "Logiciel de facturation pour couvreurs : échafaudage, tuiles et main-d'œuvre en lignes, facture détaillée pour l'assureur après tempête. PDF sur iPhone.",
+    "badge_text": "Couvreurs et zingueurs",
+    "h1": "Le logiciel de facturation du couvreur : la facture avant que l'échafaudage soit démonté",
+    "subtitle": "Le client ne monte jamais sur son toit : votre facture est ce qu'il verra de votre travail, et souvent ce que verra son assureur. Avec Invoicor, les couvreurs détaillent échafaudage, matériaux et heures sur l'iPhone, à la fin du chantier. Pensé pour les artisans qui réparent et rénovent chez des particuliers : Invoicor fait des factures PDF, pas de devis, de situations de travaux ni de factures électroniques.",
+    "stats_label": "Couvreurs en bref",
+    "industry_stats": [
+      {
+        "label": "TVA",
+        "value": "10 % réparation, 5,5 % isolation sous conditions"
+      },
+      {
+        "label": "Facturation",
+        "value": "Au m², au mètre linéaire, à l'heure"
+      },
+      {
+        "label": "Assurance",
+        "value": "Décennale sur devis et factures"
+      }
+    ],
+    "industry_mistakes_title": "Erreurs fréquentes des couvreurs",
+    "industry_mistake_1_title": "Une facture de sinistre trop vague.",
+    "industry_mistake_1_text": "Après une tempête, votre client transmet la facture à son assureur, souvent avec le passage d'un expert. « Réparation toiture : 1 200 € » appelle des questions et retarde l'indemnisation. Date du sinistre, versant, nombre de tuiles, heures et échafaudage : l'expert peut vérifier sans vous appeler.",
+    "industry_mistake_2_title": "Isolation et réparation sur la même facture.",
+    "industry_mistake_2_text": "L'isolation de la toiture peut relever de 5,5 % au titre de la rénovation énergétique, quand le remplacement des tuiles est à 10 %. Invoicor applique un seul taux par facture : faites deux factures, et vérifiez les critères de performance avec votre expert-comptable.",
+    "industry_mistake_3_title": "L'échafaudage oublié.",
+    "industry_mistake_3_text": "Monté par vous ou loué, il a un coût dès le premier jour. S'il manque sur la facture, c'est vous qui le payez. Une ligne avec sa durée de pose évite la discussion.",
+    "features_title": "Comment les couvreurs facturent avec Invoicor",
+    "feature_1_title": "Vos ouvrages enregistrés",
+    "feature_1_text": "Enregistrez une fois la couverture au m², la gouttière au mètre, le faîtage, l'heure de main-d'œuvre et l'échafaudage. Après le métré, vous saisissez les quantités, même avec décimales comme 38,5, et Invoicor calcule HT, TVA et TTC.",
+    "feature_2_title": "Sinistre et dates dans les notes",
+    "feature_2_text": "Notez dans les notes la date du sinistre, le numéro de dossier de l'assureur si le client l'a, la période des travaux et vos références d'assurance. Le PDF porte le titre « Facture » et la ligne « TVA », avec votre logo sur l'un des 31 modèles.",
+    "feature_3_title": "Acompte puis solde, par duplication",
+    "feature_3_text": "Pour une réfection complète, facturez l'acompte à la commande des matériaux, puis dupliquez-le pour la facture de solde : elle prend le numéro suivant. Marquez « Paid » ce qui est réglé pour voir d'un coup d'œil ce qui reste dû.",
+    "expert_tip_title": "Le conseil du pro : avant, pendant, après",
+    "expert_tip_text": "Prenez trois photos du même angle du toit : avant, pendant, après. Envoyez-les avec le PDF de la facture. Le client voit enfin ce qu'il ne verra jamais d'en bas, et son assureur dispose des preuves qu'il demande presque toujours.",
+    "real_scenario_title": "Tuiles envolées à Brest",
+    "real_scenario_text": "Après le coup de vent de la semaine, une maison de Brest a perdu des tuiles sur le versant ouest et deux mètres de faîtage. Échafaudage posé, deux jours de travail à deux. Le soir, vous ouvrez Invoicor : échafaudage 280,00 €, main-d'œuvre 9 h à 55,00 € (495,00 €), 60 tuiles à 2,40 € (144,00 €), faîtage repris 6 ml à 32,00 € (192,00 €). Total 1 111,00 € HT, TVA à 10 % 111,10 €, soit 1 222,10 € TTC. Dans les notes : date du sinistre, versant, période des travaux et vos références d'assurance. Le propriétaire transmet le PDF à son assureur le soir même.",
+    "line_items_title": "Lignes courantes sur une facture de couvreur",
+    "common_line_items": [
+      {
+        "name": "Échafaudage",
+        "desc": "Pose, dépose, durée.",
+        "type": "Forfait"
+      },
+      {
+        "name": "Réfection de couverture",
+        "desc": "Tuiles ou ardoises, au métré.",
+        "type": "Au m²"
+      },
+      {
+        "name": "Remplacement de tuiles",
+        "desc": "Nombre et versant.",
+        "type": "Unité"
+      },
+      {
+        "name": "Faîtage ou rive",
+        "desc": "Longueur reprise.",
+        "type": "Au mètre linéaire"
+      },
+      {
+        "name": "Gouttière et descente",
+        "desc": "Matériau : zinc, PVC.",
+        "type": "Au mètre linéaire"
+      },
+      {
+        "name": "Démoussage et traitement",
+        "desc": "Surface traitée.",
+        "type": "Au m²"
+      },
+      {
+        "name": "Main-d'œuvre",
+        "desc": "Heures et taux horaire HT.",
+        "type": "Taux horaire"
+      }
+    ],
+    "industry_glossary_title": "Le vocabulaire du couvreur",
+    "industry_glossary": [
+      {
+        "term": "Faîtage",
+        "definition": "La ligne de crête du toit, où se rejoignent les versants."
+      },
+      {
+        "term": "Liteaux",
+        "definition": "Les tasseaux cloués sur les chevrons, sur lesquels reposent les tuiles."
+      },
+      {
+        "term": "Écran sous-toiture",
+        "definition": "La membrane sous les tuiles qui protège de l'eau et de la neige poudreuse."
+      },
+      {
+        "term": "Garantie décennale",
+        "definition": "L'assurance obligatoire qui couvre pendant dix ans les dommages compromettant la solidité de l'ouvrage."
+      },
+      {
+        "term": "Expert d'assurance",
+        "definition": "La personne mandatée par l'assureur pour évaluer un sinistre ; il s'appuie sur votre facture."
+      }
+    ],
+    "tax_or_compliance_title": "TVA, décennale et facture électronique",
+    "tax_or_compliance_text": "10 % pour réparer ou rénover la toiture d'un logement achevé depuis plus de deux ans, 5,5 % pour certains travaux d'isolation au titre de la rénovation énergétique, 20 % en logement neuf ou en local professionnel. Le client certifie les conditions du taux réduit par une mention sur le devis ou la facture. Un seul taux par facture dans Invoicor. En franchise en base, pas de TVA : choisissez 0 % et écrivez « TVA non applicable, article 293 B du CGI » dans les notes. Vos références d'assurance figurent sur devis et factures, et l'attestation décennale accompagne la facture. Pour vos clients particuliers et étrangers, le PDF reste possible. Depuis le 1er septembre 2026, toute entreprise doit pouvoir recevoir des factures électroniques ; une PME ou une micro-entreprise peut envoyer des factures PDF à ses clients professionnels jusqu'au 31 août 2027, puis elle les émet via une plateforme agréée et déclare ses ventes aux particuliers (e-reporting). Invoicor crée des factures PDF, pas de Factur-X, et ne se connecte à aucune plateforme agréée. Conservez vos factures 10 ans.",
+    "faq_title": "Questions de couvreurs",
+    "faqs": [
+      {
+        "question": "À qui s'adresse Invoicor ?",
+        "answer": "Aux couvreurs seuls ou en petite entreprise qui facturent réparations et rénovations à des particuliers. Devis, métrés, situations de travaux et comptabilité restent dans vos autres outils, et Invoicor ne fait pas de facture électronique pour vos clients professionnels."
+      },
+      {
+        "question": "Que doit contenir une facture pour l'assurance ?",
+        "answer": "En pratique : la date du sinistre, l'endroit du toit, les matériaux et leurs quantités, les heures et l'échafaudage. Mettez la date et le numéro de dossier dans les notes et joignez des photos à l'e-mail. Ce que l'assureur rembourse se règle entre lui et votre client."
+      },
+      {
+        "question": "Comment facturer un acompte ?",
+        "answer": "Par une facture d'acompte à la commande, au taux de l'opération finale. Pour le solde, Invoicor n'accepte pas de ligne négative : indiquez le reste à payer en ligne et l'acompte déjà facturé dans les notes. Le générateur web gratuit accepte, lui, un montant négatif."
+      },
+      {
+        "question": "Puis-je faire un devis avec Invoicor ?",
+        "answer": "Non, Invoicor ne fait que des factures. Faites le devis avec votre outil habituel et reprenez sa référence dans les notes de la facture."
+      },
+      {
+        "question": "Puis-je saisir des surfaces avec décimales ?",
+        "answer": "Oui. Une ligne « couverture au m² » accepte 38,5 en quantité ; Invoicor calcule le montant. Envoyez le métré avec le PDF dans le même e-mail."
+      }
+    ],
+    "cta_title": "Votre prochaine facture de couvreur depuis l'iPhone.",
+    "related": [
+      {
+        "name": "Maçons",
+        "slug": "logiciel-facturation-macon"
+      },
+      {
+        "name": "Menuisiers",
+        "slug": "logiciel-facturation-menuisier"
+      }
+    ]
+  },
+  {
+    "slug": "logiciel-facturation-peintre",
+    "translation_of": "painters",
+    "industry": "Peintres en bâtiment",
+    "icon": "Paintbrush",
+    "color": "blue",
+    "title": "Logiciel de facturation peintre en bâtiment | Invoicor",
+    "meta_description": "Logiciel de facturation pour peintres en bâtiment : préparation, murs et plafonds au m², fournitures à part, TVA à 10 % en rénovation, PDF depuis l'iPhone.",
+    "badge_text": "Peintres en bâtiment",
+    "h1": "Le logiciel de facturation du peintre : facturez à la réception, pas le dimanche soir",
+    "subtitle": "Le client voit des murs nets, pas le lessivage, l'enduit et le ponçage qui ont pris la moitié du temps. Avec Invoicor, les peintres en bâtiment détaillent préparation, surfaces et fournitures sur l'iPhone, le jour de la réception. Pensé pour les artisans seuls et les petites entreprises qui travaillent chez des particuliers : Invoicor fait des factures PDF, pas de devis ni de factures électroniques.",
+    "stats_label": "Peintres en bref",
+    "industry_stats": [
+      {
+        "label": "TVA",
+        "value": "10 % en logement de plus de 2 ans, 20 % sinon"
+      },
+      {
+        "label": "Facturation",
+        "value": "Au m² après métré, ou à l'heure"
+      },
+      {
+        "label": "Préparation",
+        "value": "Sur sa propre ligne"
+      }
+    ],
+    "industry_mistakes_title": "Erreurs fréquentes des peintres",
+    "industry_mistake_1_title": "La préparation cachée dans le prix au m².",
+    "industry_mistake_1_text": "Lessivage, rebouchage, enduit, ponçage, protection des sols : sur un mur abîmé, c'est autant de temps que la peinture. Dans un prix au m² unique, votre devis paraît cher face à celui qui l'oublie. Une ligne de préparation montre le travail réel.",
+    "industry_mistake_2_title": "Le métré fait à l'œil.",
+    "industry_mistake_2_text": "Facturer 70 m² quand le client en mesure 62, c'est une réclamation assurée. Mesurez à la fin, déduisez ou non les ouvertures selon ce que dit votre devis, et envoyez le métré avec la facture.",
+    "industry_mistake_3_title": "La teinte oubliée.",
+    "industry_mistake_3_text": "Dans deux ans, le client voudra raccorder une retouche. Si la référence de la teinte n'est nulle part, il appellera un autre peintre. Notez marque, teinte et finition par pièce.",
+    "features_title": "Comment les peintres facturent avec Invoicor",
+    "feature_1_title": "Surfaces et préparation enregistrées",
+    "feature_1_text": "Enregistrez une fois les murs en deux couches au m², les plafonds, les boiseries à l'unité, la préparation à l'heure et la protection. Après le métré, vous entrez les surfaces, même 61,5, et Invoicor calcule HT, TVA et TTC.",
+    "feature_2_title": "Teintes et période dans les notes",
+    "feature_2_text": "Pas de champ pour la date des travaux : notez la période, la référence du devis, la mention du client pour le taux réduit et les teintes par pièce. Le PDF porte le titre « Facture », votre logo sur l'un des 31 modèles.",
+    "feature_3_title": "Les appartements d'un même bailleur",
+    "feature_3_text": "Même immeuble, même gestionnaire, trois logements à rafraîchir ? Dupliquez la dernière facture, elle prend le numéro suivant, et changez l'adresse et les surfaces. Marquez « Paid » ce qui est payé.",
+    "expert_tip_title": "Le conseil du pro : laissez un pot étiqueté",
+    "expert_tip_text": "Laissez au client un fond de pot fermé, étiqueté avec la pièce et la teinte, et signalez-le dans les notes de la facture. La retouche se fera avec la bonne couleur, et c'est vous qu'on rappellera pour le prochain chantier.",
+    "real_scenario_title": "Salon et chambre à Bordeaux",
+    "real_scenario_text": "Dans un appartement ancien à Bordeaux, vous avez refait le salon et une chambre en quatre jours. À la réception, vous ouvrez Invoicor et choisissez le client : préparation des supports 8 h à 45,00 € (360,00 €), murs deux couches 62 m² à 14,00 € (868,00 €), plafonds 24 m² à 16,00 € (384,00 €), peinture et fournitures 185,00 €. Total 1 797,00 € HT, TVA à 10 % 179,70 €, soit 1 976,70 € TTC. Dans les notes : période des travaux, teintes par pièce, référence du devis et mention du client. Elle a le PDF avant que vous ayez enlevé la dernière bâche.",
+    "line_items_title": "Lignes courantes sur une facture de peintre",
+    "common_line_items": [
+      {
+        "name": "Préparation des supports",
+        "desc": "Lessivage, rebouchage, ponçage.",
+        "type": "Taux horaire"
+      },
+      {
+        "name": "Murs, deux couches",
+        "desc": "Après métré, teinte par pièce.",
+        "type": "Au m²"
+      },
+      {
+        "name": "Plafonds",
+        "desc": "Après métré.",
+        "type": "Au m²"
+      },
+      {
+        "name": "Portes et boiseries",
+        "desc": "Ponçage, sous-couche, laque.",
+        "type": "Unité"
+      },
+      {
+        "name": "Pose de toile de verre",
+        "desc": "Fournie et posée.",
+        "type": "Au m²"
+      },
+      {
+        "name": "Protection et nettoyage",
+        "desc": "Bâches, adhésif, évacuation.",
+        "type": "Forfait"
+      },
+      {
+        "name": "Peinture et fournitures",
+        "desc": "Marque et quantités.",
+        "type": "Fournitures"
+      }
+    ],
+    "industry_glossary_title": "Le vocabulaire du peintre",
+    "industry_glossary": [
+      {
+        "term": "Métré",
+        "definition": "La mesure des surfaces réalisées, base de la facture au m²."
+      },
+      {
+        "term": "Impression",
+        "definition": "La première couche qui fixe le support et égalise son absorption."
+      },
+      {
+        "term": "Enduit de lissage",
+        "definition": "Le produit qui rend un mur plan avant la peinture."
+      },
+      {
+        "term": "Finition",
+        "definition": "L'aspect de la peinture : mat, velours, satin ou brillant."
+      },
+      {
+        "term": "Ravalement",
+        "definition": "La remise en état d'une façade ; à 10 % en logement ancien, sous conditions."
+      }
+    ],
+    "tax_or_compliance_title": "TVA et facture électronique pour les peintres",
+    "tax_or_compliance_text": "10 % pour des travaux de peinture dans un logement achevé depuis plus de deux ans, y compris les fournitures que vous posez ; 20 % en logement neuf et en local professionnel (bureau, boutique, parties d'immeuble non résidentiel). Le client certifie les conditions par une mention sur le devis ou la facture depuis le 1er mars 2025. Un seul taux par facture dans Invoicor. En franchise en base, pas de TVA : choisissez 0 % et écrivez « TVA non applicable, article 293 B du CGI » dans les notes. Pour un client professionnel : échéance, pénalités de retard et indemnité de 40 € dans les notes. Pour vos clients particuliers et étrangers, le PDF reste possible. Depuis le 1er septembre 2026, toute entreprise doit pouvoir recevoir des factures électroniques ; une PME ou une micro-entreprise peut envoyer des factures PDF à ses clients professionnels jusqu'au 31 août 2027, puis elle les émet via une plateforme agréée et déclare ses ventes aux particuliers (e-reporting). Invoicor crée des factures PDF, pas de Factur-X, et ne se connecte à aucune plateforme agréée. Conservez vos factures 10 ans.",
+    "faq_title": "Questions de peintres",
+    "faqs": [
+      {
+        "question": "À qui s'adresse Invoicor ?",
+        "answer": "Aux peintres seuls ou en petite équipe qui facturent des particuliers, des locataires et des propriétaires. Devis, planning et comptabilité restent ailleurs, et Invoicor ne fait pas de facture électronique pour les syndics et entreprises."
+      },
+      {
+        "question": "Puis-je facturer au m² ?",
+        "answer": "Oui. Enregistrez « murs deux couches, au m² » et saisissez la surface mesurée, même avec décimales. Invoicor calcule le montant ; envoyez le métré avec le PDF."
+      },
+      {
+        "question": "Le client a acheté sa peinture : quel taux ?",
+        "answer": "Vous facturez la main-d'œuvre seule, au taux réduit si le logement remplit les conditions, et notez « peinture fournie par le client ». Il a payé la peinture à 20 % en magasin."
+      },
+      {
+        "question": "Comment faire la facture de solde après un acompte ?",
+        "answer": "Invoicor n'accepte pas de ligne négative : facturez le reste à payer en ligne et rappelez la facture d'acompte dans les notes. Le générateur web gratuit accepte un acompte déduit en négatif."
+      },
+      {
+        "question": "Où mettre mon SIRET ?",
+        "answer": "Dans le champ « SIRET » de votre profil : il s'imprime sur chaque facture, avec votre forme juridique ou « EI » à côté du nom."
+      }
+    ],
+    "cta_title": "Votre prochaine facture de peintre depuis l'iPhone.",
+    "related": [
+      {
+        "name": "Carreleurs",
+        "slug": "logiciel-facturation-carreleur"
+      },
+      {
+        "name": "Électriciens",
+        "slug": "logiciel-facturation-electricien"
+      }
+    ]
+  },
+  {
+    "slug": "logiciel-facturation-menuisier",
+    "translation_of": "carpenters",
+    "industry": "Menuisiers",
+    "icon": "Hammer",
+    "color": "orange",
+    "title": "Logiciel de facturation menuisier sur iPhone | Invoicor",
+    "meta_description": "Logiciel de facturation pour menuisiers : fabrication et pose en lignes, acompte à la commande, fenêtres à 5,5 % sous conditions, PDF depuis l'iPhone.",
+    "badge_text": "Menuisiers et agenceurs",
+    "h1": "Le logiciel de facturation du menuisier : de l'atelier à la pose, une facture claire",
+    "subtitle": "Un placard sur mesure se dessine, se fabrique à l'atelier et se pose en une journée chez le client. Avec Invoicor, les menuisiers facturent l'acompte à la commande et le solde le jour de la pose, sur l'iPhone, avec fabrication, pose et fournitures en lignes séparées. Pensé pour les artisans et petits ateliers qui travaillent pour des particuliers : Invoicor fait des factures PDF, pas de devis ni de factures électroniques.",
+    "stats_label": "Menuisiers en bref",
+    "industry_stats": [
+      {
+        "label": "TVA",
+        "value": "10 % en logement de plus de 2 ans, fenêtres 5,5 % sous conditions"
+      },
+      {
+        "label": "Facturation",
+        "value": "Forfait de fabrication, pose à l'heure"
+      },
+      {
+        "label": "Acompte",
+        "value": "À la commande des matériaux"
+      }
+    ],
+    "industry_mistakes_title": "Erreurs fréquentes des menuisiers",
+    "industry_mistake_1_title": "Lancer la fabrication sans acompte.",
+    "industry_mistake_1_text": "Bois, panneaux et quincaillerie sont achetés des semaines avant la pose. Si le client change d'avis, ils restent dans votre atelier. Une facture d'acompte dès la commande, avec numéro et mentions, vous protège.",
+    "industry_mistake_2_title": "Fenêtres et portes au même taux.",
+    "industry_mistake_2_text": "Remplacer des fenêtres isolantes dans un logement ancien peut relever de 5,5 % au titre de la rénovation énergétique, quand une porte intérieure est à 10 %. Les critères de performance comptent : faites-les confirmer, et faites deux factures.",
+    "industry_mistake_3_title": "Les modifications sans trace.",
+    "industry_mistake_3_text": "« Finalement, mettez des façades en chêne. » Après la commande, cela change le bois et le temps. Faites-le confirmer par écrit et facturez la différence sur une ligne datée.",
+    "features_title": "Comment les menuisiers facturent avec Invoicor",
+    "feature_1_title": "Fabrication, pose et fournitures en articles",
+    "feature_1_text": "Enregistrez une fois l'heure de pose, le déplacement, la prise de cotes et vos fournitures courantes. Le prix de fabrication du devis se saisit en ligne, avec sa référence. Invoicor calcule HT, remise, TVA et TTC.",
+    "feature_2_title": "Essence, finition et entretien dans les notes",
+    "feature_2_text": "Pas de champ pour la date de pose : notez-la dans les notes, avec l'essence de bois, la finition, le conseil d'entretien et la mention du client pour le taux réduit. Le PDF porte le titre « Facture », votre logo sur l'un des 31 modèles.",
+    "feature_3_title": "L'acompte devient le solde",
+    "feature_3_text": "Dupliquez la facture d'acompte pour préparer le solde : elle prend le numéro suivant, vous changez les lignes et rappelez l'acompte dans les notes. Les factures réglées passent en « Paid ».",
+    "expert_tip_title": "Le conseil du pro : écrivez l'entretien sur la facture",
+    "expert_tip_text": "Ajoutez dans les notes comment entretenir la finition, par exemple « huilé : une couche d'huile par an ». La facture est le papier que le client garde ; il y retrouvera l'essence, l'entretien et votre numéro pour le prochain aménagement.",
+    "real_scenario_title": "Un placard sous l'escalier à Rennes",
+    "real_scenario_text": "Pour une maison ancienne à Rennes, vous avez fabriqué à l'atelier un placard sous l'escalier, posé en une journée. L'acompte de 800,00 € a été facturé à la commande. Le soir, vous ouvrez Invoicor : placard sur mesure, fabrication selon devis 1 950,00 €, pose 5 h à 52,00 € (260,00 €), déplacement 35,00 €. Total 2 245,00 € HT, TVA à 10 % 224,50 €, soit 2 469,50 € TTC. Dans les notes : la facture d'acompte déjà réglée, le reste à payer, l'essence et la finition, la date de pose et la mention du client. Elle reçoit le PDF pendant que vous chargez l'outillage.",
+    "line_items_title": "Lignes courantes sur une facture de menuisier",
+    "common_line_items": [
+      {
+        "name": "Fabrication sur mesure",
+        "desc": "Selon devis, essence et finition.",
+        "type": "Forfait"
+      },
+      {
+        "name": "Pose",
+        "desc": "Ajustage et fixation chez le client.",
+        "type": "Taux horaire"
+      },
+      {
+        "name": "Prise de cotes",
+        "desc": "Visite et relevé.",
+        "type": "Forfait"
+      },
+      {
+        "name": "Fenêtre ou porte-fenêtre",
+        "desc": "Dimensions et performance.",
+        "type": "Unité"
+      },
+      {
+        "name": "Réglage de portes et fenêtres",
+        "desc": "Dépannage chez le client.",
+        "type": "Taux horaire"
+      },
+      {
+        "name": "Déplacement",
+        "desc": "Au forfait ou par zone.",
+        "type": "Forfait"
+      },
+      {
+        "name": "Quincaillerie et fournitures",
+        "desc": "Charnières, coulisses, poignées.",
+        "type": "Fournitures"
+      }
+    ],
+    "industry_glossary_title": "Le vocabulaire du menuisier",
+    "industry_glossary": [
+      {
+        "term": "Agencement",
+        "definition": "L'aménagement intérieur sur mesure : placards, dressings, bibliothèques."
+      },
+      {
+        "term": "Façade",
+        "definition": "La porte ou le devant de tiroir d'un meuble, souvent la partie la plus visible."
+      },
+      {
+        "term": "Prise de cotes",
+        "definition": "Le relevé précis des dimensions chez le client avant la fabrication."
+      },
+      {
+        "term": "Menuiserie extérieure",
+        "definition": "Fenêtres, portes d'entrée et volets ; elle engage la décennale."
+      },
+      {
+        "term": "Facture d'acompte",
+        "definition": "La facture émise quand le client verse une avance ; la TVA est due à l'encaissement."
+      }
+    ],
+    "tax_or_compliance_title": "TVA, acompte et facture électronique",
+    "tax_or_compliance_text": "10 % pour des ouvrages posés dans un logement achevé depuis plus de deux ans, 5,5 % pour certaines fenêtres et portes isolantes au titre de la rénovation énergétique, 20 % en logement neuf ou en local professionnel. Un meuble simplement livré sans pose ne suit pas forcément le taux des travaux : vérifiez avec votre expert-comptable. Un seul taux par facture dans Invoicor. En franchise en base, pas de TVA : choisissez 0 % et écrivez « TVA non applicable, article 293 B du CGI » dans les notes. L'acompte se facture au taux de l'opération finale. Vos références d'assurance figurent sur devis et factures. Pour vos clients particuliers et étrangers, le PDF reste possible. Depuis le 1er septembre 2026, toute entreprise doit pouvoir recevoir des factures électroniques ; une PME ou une micro-entreprise peut envoyer des factures PDF à ses clients professionnels jusqu'au 31 août 2027, puis elle les émet via une plateforme agréée et déclare ses ventes aux particuliers (e-reporting). Invoicor crée des factures PDF, pas de Factur-X, et ne se connecte à aucune plateforme agréée. Conservez vos factures 10 ans.",
+    "faq_title": "Questions de menuisiers",
+    "faqs": [
+      {
+        "question": "À qui s'adresse Invoicor ?",
+        "answer": "Aux menuisiers et agenceurs seuls ou en petit atelier qui facturent des particuliers. Plans, débits, devis et comptabilité restent dans vos autres outils ; pour vos clients professionnels, la facture électronique arrive au plus tard le 1er septembre 2027."
+      },
+      {
+        "question": "Comment facturer le solde après un acompte ?",
+        "answer": "Facturez le reste à payer en ligne et rappelez la facture d'acompte dans les notes : l'app n'accepte pas de ligne négative. Le générateur web gratuit permet, lui, de déduire l'acompte en négatif."
+      },
+      {
+        "question": "Quel taux pour des fenêtres ?",
+        "answer": "5,5 % pour des fenêtres qui remplissent les critères de performance de la rénovation énergétique dans un logement de plus de deux ans, sinon 10 %, et 20 % en neuf. Faites confirmer les critères par votre fournisseur et votre expert-comptable."
+      },
+      {
+        "question": "Puis-je faire un devis avec Invoicor ?",
+        "answer": "Non, Invoicor ne fait que des factures. Reprenez la référence de votre devis dans la ligne de fabrication pour que le client retrouve le même prix."
+      },
+      {
+        "question": "Puis-je ajouter une remise ?",
+        "answer": "Oui, en pourcentage ou en montant fixe sur la facture. Elle apparaît avant la TVA, et le total se recalcule."
+      }
+    ],
+    "cta_title": "Votre prochaine facture de menuisier depuis l'iPhone.",
+    "related": [
+      {
+        "name": "Carreleurs",
+        "slug": "logiciel-facturation-carreleur"
+      },
+      {
+        "name": "Couvreurs",
+        "slug": "logiciel-facturation-couvreur"
+      }
+    ]
+  },
+  {
+    "slug": "logiciel-facturation-carreleur",
+    "translation_of": "tile-installers",
+    "industry": "Carreleurs",
+    "icon": "Grid3x3",
+    "color": "cyan",
+    "title": "Logiciel de facturation carreleur sur iPhone | Invoicor",
+    "meta_description": "Logiciel de facturation pour carreleurs : dépose, ragréage, pose au m², plinthes au mètre, étanchéité de douche en lignes, PDF depuis l'iPhone.",
+    "badge_text": "Carreleurs et faïenciers",
+    "h1": "Le logiciel de facturation du carreleur : du joint sec à la facture envoyée",
+    "subtitle": "Le client voit un carrelage droit, pas la dépose, le ragréage et l'étanchéité dessous. Avec Invoicor, les carreleurs détaillent chaque étape au m² ou au mètre sur l'iPhone et remettent la facture à la réception de la salle de bain. Pensé pour les artisans qui travaillent chez des particuliers : Invoicor fait des factures PDF, pas de devis ni de factures électroniques.",
+    "stats_label": "Carreleurs en bref",
+    "industry_stats": [
+      {
+        "label": "TVA",
+        "value": "10 % en logement de plus de 2 ans, 20 % sinon"
+      },
+      {
+        "label": "Facturation",
+        "value": "Au m², plinthes au mètre linéaire"
+      },
+      {
+        "label": "Douche",
+        "value": "Étanchéité sur sa propre ligne"
+      }
+    ],
+    "industry_mistakes_title": "Erreurs fréquentes des carreleurs",
+    "industry_mistake_1_title": "Le support compris dans la pose.",
+    "industry_mistake_1_text": "Dépose de l'ancien carrelage, ragréage, primaire : sur une salle de bain ancienne, c'est une journée. Noyés dans le prix de pose, ils rendent votre devis impossible à comparer. Une ligne par étape montre pourquoi le sol tiendra.",
+    "industry_mistake_2_title": "La casse non expliquée.",
+    "industry_mistake_2_text": "Le client a mesuré 6,5 m² et voit 7,2 m² de carreaux achetés. Sans explication, cela ressemble à une erreur. Écrivez « chutes et coupes comprises » dans la ligne et laissez les carreaux restants au client.",
+    "industry_mistake_3_title": "L'étanchéité invisible.",
+    "industry_mistake_3_text": "Sous une douche à l'italienne, le système d'étanchéité est la partie qui évite le dégât des eaux. S'il n'apparaît pas, le client ne sait pas qu'il l'a payé, et vous n'avez rien à montrer en cas de litige.",
+    "features_title": "Comment les carreleurs facturent avec Invoicor",
+    "feature_1_title": "Vos étapes enregistrées",
+    "feature_1_text": "Enregistrez la dépose au m², le ragréage, la pose au sol et au mur, les plinthes au mètre et l'étanchéité de douche. Sur le chantier, vous entrez les surfaces, même 6,5, et Invoicor calcule HT, TVA et TTC.",
+    "feature_2_title": "Référence des carreaux dans les notes",
+    "feature_2_text": "Notez la marque, la référence et le lot des carreaux dans les notes, avec la période des travaux et la mention du client pour le taux réduit. Le PDF porte le titre « Facture » et la ligne « TVA », votre logo sur l'un des 31 modèles.",
+    "feature_3_title": "Des salles de bain en série",
+    "feature_3_text": "Même promoteur, mêmes salles de bain dans un petit immeuble ? Dupliquez la facture précédente, elle prend le numéro suivant, et changez l'adresse et les surfaces. Marquez « Paid » ce qui est payé.",
+    "expert_tip_title": "Le conseil du pro : notez le lot des carreaux",
+    "expert_tip_text": "Écrivez la référence et le numéro de lot des carreaux dans les notes. Si un carreau se fend dans trois ans, le client retrouvera la bonne teinte sur votre facture, et c'est vous qu'il appellera pour le remplacer.",
+    "real_scenario_title": "Une douche à l'italienne à Toulouse",
+    "real_scenario_text": "Dans un appartement des années 1970 à Toulouse, vous avez transformé une baignoire en douche à l'italienne. À la réception, vous ouvrez Invoicor : dépose et évacuation 180,00 €, ragréage 6,5 m² à 18,00 € (117,00 €), pose au sol 6,5 m² à 48,00 € (312,00 €), faïence murale 18 m² à 52,00 € (936,00 €), système d'étanchéité de douche 290,00 €. Total 1 835,00 € HT, TVA à 10 % 183,50 €, soit 2 018,50 € TTC. Les carreaux ont été achetés par le client, ce que disent les notes, avec le lot, la période et la mention du client. Il a le PDF avant que les joints soient secs.",
+    "line_items_title": "Lignes courantes sur une facture de carreleur",
+    "common_line_items": [
+      {
+        "name": "Dépose de l'ancien revêtement",
+        "desc": "Avec évacuation des gravats.",
+        "type": "Au m²"
+      },
+      {
+        "name": "Ragréage",
+        "desc": "Épaisseur et produit.",
+        "type": "Au m²"
+      },
+      {
+        "name": "Pose de carrelage au sol",
+        "desc": "Format des carreaux, calepinage.",
+        "type": "Au m²"
+      },
+      {
+        "name": "Faïence murale",
+        "desc": "Hauteur et pièces.",
+        "type": "Au m²"
+      },
+      {
+        "name": "Plinthes",
+        "desc": "Coupe et pose.",
+        "type": "Au mètre linéaire"
+      },
+      {
+        "name": "Étanchéité de douche",
+        "desc": "Système sous carrelage.",
+        "type": "Forfait"
+      },
+      {
+        "name": "Carreaux, colle et joints",
+        "desc": "Chutes et coupes comprises.",
+        "type": "Fournitures"
+      }
+    ],
+    "industry_glossary_title": "Le vocabulaire du carreleur",
+    "industry_glossary": [
+      {
+        "term": "Ragréage",
+        "definition": "Un mortier fluide qui rend le sol plan avant la pose."
+      },
+      {
+        "term": "Calepinage",
+        "definition": "Le plan de pose qui définit la place des carreaux et des coupes."
+      },
+      {
+        "term": "SPEC",
+        "definition": "Système de protection à l'eau sous carrelage, pour les murs et sols de douche."
+      },
+      {
+        "term": "Double encollage",
+        "definition": "La colle étalée sur le support et sur le dos du carreau, pour les grands formats."
+      },
+      {
+        "term": "Lot",
+        "definition": "Le numéro de fabrication des carreaux ; d'un lot à l'autre, la teinte peut varier."
+      }
+    ],
+    "tax_or_compliance_title": "TVA, assurance et facture électronique",
+    "tax_or_compliance_text": "10 % pour des travaux dans un logement achevé depuis plus de deux ans, fournitures posées comprises ; 20 % en logement neuf et en local professionnel. Si le client achète lui-même ses carreaux, il les paie à 20 % en magasin et vous facturez la pose. Le taux réduit suppose la mention du client sur le devis ou la facture. Un seul taux par facture dans Invoicor. En franchise en base, pas de TVA : choisissez 0 % et écrivez « TVA non applicable, article 293 B du CGI » dans les notes. Vos références d'assurance figurent sur devis et factures ; l'attestation décennale accompagne la facture. Pour vos clients particuliers et étrangers, le PDF reste possible. Depuis le 1er septembre 2026, toute entreprise doit pouvoir recevoir des factures électroniques ; une PME ou une micro-entreprise peut envoyer des factures PDF à ses clients professionnels jusqu'au 31 août 2027, puis elle les émet via une plateforme agréée et déclare ses ventes aux particuliers (e-reporting). Invoicor crée des factures PDF, pas de Factur-X, et ne se connecte à aucune plateforme agréée. Conservez vos factures 10 ans.",
+    "faq_title": "Questions de carreleurs",
+    "faqs": [
+      {
+        "question": "À qui s'adresse Invoicor ?",
+        "answer": "Aux carreleurs seuls ou en petite entreprise qui facturent des particuliers à la fin du chantier. Devis, métrés et comptabilité restent dans vos autres outils ; Invoicor ne fait pas de facture électronique pour les clients professionnels."
+      },
+      {
+        "question": "Comment indiquer la casse ?",
+        "answer": "Dans la ligne des fournitures : « carreaux 7,2 m², chutes et coupes comprises ». Le client comprend pourquoi la quantité dépasse la surface, sans ligne à défendre."
+      },
+      {
+        "question": "Puis-je joindre l'attestation décennale ?",
+        "answer": "Pas dans l'app, qui n'a pas de pièce jointe : envoyez le PDF et l'attestation dans le même e-mail et signalez-le dans les notes."
+      },
+      {
+        "question": "Le client fournit les carreaux : quel taux ?",
+        "answer": "Vous facturez la pose et vos fournitures (colle, joints) au taux qui convient au logement, souvent 10 %. Notez que les carreaux sont fournis par le client."
+      },
+      {
+        "question": "Puis-je facturer en dehors de la métropole ?",
+        "answer": "Invoicor laisse choisir le taux de TVA de la facture, y compris ceux d'outre-mer. Lequel s'applique, voyez-le avec votre expert-comptable."
+      }
+    ],
+    "cta_title": "Votre prochaine facture de carreleur depuis l'iPhone.",
+    "related": [
+      {
+        "name": "Peintres",
+        "slug": "logiciel-facturation-peintre"
+      },
+      {
+        "name": "Plombiers et chauffagistes",
+        "slug": "logiciel-facturation-plombier"
+      }
+    ]
+  },
+  {
+    "slug": "logiciel-facturation-macon",
+    "translation_of": "masons",
+    "industry": "Maçons",
+    "icon": "BrickWall",
+    "color": "red",
+    "title": "Logiciel de facturation maçon sur iPhone | Invoicor",
+    "meta_description": "Logiciel de facturation pour maçons : fondations au mètre, murs au m², matériaux et benne en lignes, autoliquidation en sous-traitance. PDF sur iPhone.",
+    "badge_text": "Maçons et petits entrepreneurs du gros œuvre",
+    "h1": "Le logiciel de facturation du maçon : facturez ce qui est fait, quand c'est fait",
+    "subtitle": "Un mur de clôture, une ouverture dans un mur porteur, une petite extension : la maçonnerie se paie en matériaux, en heures et en bennes. Avec Invoicor, les maçons détaillent tout cela sur l'iPhone, à la fin de chaque chantier ou étape. Pensé pour les artisans qui travaillent pour des particuliers : Invoicor fait des factures PDF, pas de devis, de situations de travaux ni de factures électroniques.",
+    "stats_label": "Maçons en bref",
+    "industry_stats": [
+      {
+        "label": "TVA",
+        "value": "10 % en rénovation et clôture, 20 % en neuf"
+      },
+      {
+        "label": "Facturation",
+        "value": "Au m², au mètre linéaire, au forfait"
+      },
+      {
+        "label": "Sous-traitance",
+        "value": "Autoliquidation de la TVA"
+      }
+    ],
+    "industry_mistakes_title": "Erreurs fréquentes des maçons",
+    "industry_mistake_1_title": "La benne et les engins oubliés.",
+    "industry_mistake_1_text": "Mini-pelle, bétonnière, benne à gravats : ils coûtent dès le premier jour. Absents de la facture, ils sortent de votre marge. Enregistrez-les comme articles pour qu'ils apparaissent sur chaque chantier.",
+    "industry_mistake_2_title": "Une extension facturée à 10 %.",
+    "industry_mistake_2_text": "Agrandir une maison, surélever ou construire une annexe relève en général de 20 %, même si la maison est ancienne. Le taux réduit vise les travaux sur l'existant. En cas de doute, demandez à votre expert-comptable avant de facturer, pas après.",
+    "industry_mistake_3_title": "La TVA facturée à l'entreprise générale.",
+    "industry_mistake_3_text": "Sous-traitant d'une autre entreprise du bâtiment, vous ne facturez pas la TVA : elle est autoliquidée par le donneur d'ordre (art. 283-2 nonies du CGI). Une facture avec TVA est à refaire, et le paiement attend.",
+    "features_title": "Comment les maçons facturent avec Invoicor",
+    "feature_1_title": "Ouvrages, engins et benne enregistrés",
+    "feature_1_text": "Enregistrez une fois le mur en parpaings au m², la fondation au mètre linéaire, la chape, l'heure de main-d'œuvre, la mini-pelle à la journée et la benne. Vous entrez les quantités, même 16,8, et Invoicor calcule HT, TVA et TTC.",
+    "feature_2_title": "Autoliquidation et références dans les notes",
+    "feature_2_text": "Pour un donneur d'ordre du bâtiment, choisissez 0 % et écrivez « Autoliquidation » dans les notes : le PDF affiche une TVA à 0 %. Pour un particulier, notez la période, la référence du devis et la mention du client pour le taux réduit.",
+    "feature_3_title": "Une facture par étape",
+    "feature_3_text": "Invoicor ne gère pas les situations de travaux cumulées. Pour un chantier long, faites une facture par étape terminée et dupliquez la précédente : elle prend le numéro suivant, et vous rappelez les étapes déjà facturées dans les notes.",
+    "expert_tip_title": "Le conseil du pro : faites constater les surprises",
+    "expert_tip_text": "Quand le terrassement révèle un sol plus mauvais que prévu, montrez-le au client, prenez une photo et faites confirmer la reprise par message avant de continuer. La ligne correspondante sur la facture, datée, ne sera pas contestée.",
+    "real_scenario_title": "Un mur de clôture à Montpellier",
+    "real_scenario_text": "Pour une maison de Montpellier, vous avez construit un mur de clôture en parpaings enduits, sur 14 mètres. En fin de chantier, vous ouvrez Invoicor : fondation 14 ml à 65,00 € (910,00 €), mur en parpaings 16,8 m² à 88,00 € (1 478,40 €), chaperon 14 ml à 24,00 € (336,00 €), parpaings, ciment et acier 612,00 €, benne à gravats 240,00 €. Total 3 576,40 € HT, TVA à 10 % 357,64 €, soit 3 934,04 € TTC : un mur de clôture d'un terrain entourant une maison d'habitation relève du taux réduit. Dans les notes : période, référence du devis, mention du client et références d'assurance. Le propriétaire a le PDF le soir même.",
+    "line_items_title": "Lignes courantes sur une facture de maçon",
+    "common_line_items": [
+      {
+        "name": "Terrassement et fouilles",
+        "desc": "Volume et évacuation.",
+        "type": "Au m³"
+      },
+      {
+        "name": "Fondations",
+        "desc": "Béton armé, dimensions.",
+        "type": "Au mètre linéaire"
+      },
+      {
+        "name": "Mur en parpaings ou briques",
+        "desc": "Épaisseur et finition.",
+        "type": "Au m²"
+      },
+      {
+        "name": "Ouverture dans un mur porteur",
+        "desc": "Linteau ou IPN, étaiement.",
+        "type": "Forfait"
+      },
+      {
+        "name": "Chape ou dalle",
+        "desc": "Épaisseur.",
+        "type": "Au m²"
+      },
+      {
+        "name": "Mini-pelle et benne",
+        "desc": "Durée de location.",
+        "type": "À la journée"
+      },
+      {
+        "name": "Matériaux",
+        "desc": "Parpaings, ciment, acier.",
+        "type": "Fournitures"
+      }
+    ],
+    "industry_glossary_title": "Le vocabulaire du maçon",
+    "industry_glossary": [
+      {
+        "term": "Chaperon",
+        "definition": "Le couronnement d'un mur de clôture qui évacue l'eau de pluie."
+      },
+      {
+        "term": "Linteau",
+        "definition": "La pièce qui reprend la charge au-dessus d'une ouverture."
+      },
+      {
+        "term": "Situation de travaux",
+        "definition": "La facture d'avancement d'un chantier long, cumulant ce qui est fait ; Invoicor ne la gère pas."
+      },
+      {
+        "term": "Retenue de garantie",
+        "definition": "Jusqu'à 5 % du marché retenus par le client pendant un an pour garantir les réserves."
+      },
+      {
+        "term": "Autoliquidation",
+        "definition": "En sous-traitance du bâtiment, c'est le donneur d'ordre qui déclare la TVA."
+      }
+    ],
+    "tax_or_compliance_title": "TVA, sous-traitance et facture électronique",
+    "tax_or_compliance_text": "10 % pour des travaux sur un logement achevé depuis plus de deux ans, y compris le mur de clôture du terrain qui l'entoure ; 20 % pour une construction neuve, une extension qui crée de la surface et un local professionnel. Le client certifie les conditions par une mention sur le devis ou la facture. Un seul taux par facture dans Invoicor. En franchise en base, pas de TVA : choisissez 0 % et écrivez « TVA non applicable, article 293 B du CGI » dans les notes. En sous-traitance du bâtiment : facture HT et mention « Autoliquidation » (art. 283-2 nonies du CGI). Vos références d'assurance figurent sur devis et factures ; l'attestation décennale accompagne la facture. Pour vos clients particuliers et étrangers, le PDF reste possible. Depuis le 1er septembre 2026, toute entreprise doit pouvoir recevoir des factures électroniques ; une PME ou une micro-entreprise peut envoyer des factures PDF à ses clients professionnels jusqu'au 31 août 2027, puis elle les émet via une plateforme agréée et déclare ses ventes aux particuliers (e-reporting). Invoicor crée des factures PDF, pas de Factur-X, et ne se connecte à aucune plateforme agréée. Conservez vos factures 10 ans.",
+    "faq_title": "Questions de maçons",
+    "faqs": [
+      {
+        "question": "À qui s'adresse Invoicor ?",
+        "answer": "Aux maçons seuls ou en petite entreprise qui facturent des travaux à des particuliers. Les gros chantiers avec situations cumulées, retenues de garantie et facture électronique pour les entreprises demandent un logiciel de bâtiment, ce qu'Invoicor n'est pas."
+      },
+      {
+        "question": "Comment facturer en sous-traitance ?",
+        "answer": "Sans TVA : choisissez 0 % et écrivez « Autoliquidation » dans les notes, avec le numéro de TVA du donneur d'ordre. Le PDF affiche une ligne TVA à 0 %, que la mention explique. En franchise en base, c'est la mention 293 B."
+      },
+      {
+        "question": "Puis-je faire des situations de travaux ?",
+        "answer": "Pas au sens d'un logiciel de bâtiment, avec cumul et pourcentage d'avancement. Vous pouvez faire une facture par étape terminée et rappeler les précédentes dans les notes."
+      },
+      {
+        "question": "Quel taux pour un mur de clôture ?",
+        "answer": "10 % pour la clôture d'un terrain entourant une maison d'habitation achevée depuis plus de deux ans, sauf les haies vives. Pour un terrain nu ou un local professionnel, 20 %."
+      },
+      {
+        "question": "Puis-je faire un devis avec Invoicor ?",
+        "answer": "Non, Invoicor ne fait que des factures. Faites le devis avec votre outil habituel et reprenez sa référence dans la facture."
+      }
+    ],
+    "cta_title": "Votre prochaine facture de maçon depuis l'iPhone.",
+    "related": [
+      {
+        "name": "Couvreurs",
+        "slug": "logiciel-facturation-couvreur"
+      },
+      {
+        "name": "Carreleurs",
+        "slug": "logiciel-facturation-carreleur"
+      }
+    ]
+  },
+  {
+    "slug": "logiciel-facturation-paysagiste",
+    "translation_of": "landscaping-lawn-care",
+    "industry": "Paysagistes",
+    "icon": "Leaf",
+    "color": "green",
+    "title": "Logiciel de facturation paysagiste sur iPhone | Invoicor",
+    "meta_description": "Logiciel de facturation pour paysagistes : création de jardin, gazon, végétaux et évacuation en lignes, 20 % ou 10 % pour la clôture. PDF sur iPhone.",
+    "badge_text": "Paysagistes et jardiniers",
+    "h1": "Le logiciel de facturation du paysagiste : la facture au portail, pas le soir au bureau",
+    "subtitle": "Un jardin créé se paie en terre préparée, en gazon semé, en végétaux plantés et en déchets évacués. Avec Invoicor, les paysagistes détaillent tout cela sur l'iPhone et remettent la facture à la fin du chantier. Pensé pour la création et l'aménagement chez des particuliers : Invoicor ne fait ni l'attestation fiscale des services à la personne, ni l'avance immédiate, ni la facture électronique.",
+    "stats_label": "Paysagistes en bref",
+    "industry_stats": [
+      {
+        "label": "TVA",
+        "value": "20 % espaces verts, 10 % clôture et accès"
+      },
+      {
+        "label": "Facturation",
+        "value": "Au m², à l'unité, au forfait"
+      },
+      {
+        "label": "Entretien SAP",
+        "value": "Crédit d'impôt : hors Invoicor"
+      }
+    ],
+    "industry_mistakes_title": "Erreurs fréquentes des paysagistes",
+    "industry_mistake_1_title": "Le portail au taux du gazon.",
+    "industry_mistake_1_text": "Les espaces verts relèvent de 20 %, même autour d'une maison ancienne. Mais le mur de clôture, le portail et l'allée d'accès principale à la maison peuvent relever de 10 %. Sur une seule facture, l'un des deux taux est faux : faites deux factures.",
+    "industry_mistake_2_title": "Les végétaux sans détail.",
+    "industry_mistake_2_text": "« Plantations : 1 100 € » ne dit pas combien d'arbustes, de quelle variété, en quel conditionnement. Le jour où un sujet meurt, personne ne sait ce qui était garanti. Une ligne par variété, avec la taille, règle la question.",
+    "industry_mistake_3_title": "L'évacuation des déchets verts oubliée.",
+    "industry_mistake_3_text": "Branches, souches, terre : le passage en déchetterie coûte du temps, du carburant et parfois une redevance. Absent de la facture, il est payé par vous.",
+    "features_title": "Comment les paysagistes facturent avec Invoicor",
+    "feature_1_title": "Vos travaux et végétaux enregistrés",
+    "feature_1_text": "Enregistrez une fois la préparation du sol au m², l'engazonnement, la plantation à l'unité, l'heure de main-d'œuvre, l'évacuation et vos végétaux courants. Sur place, vous entrez les quantités, et Invoicor calcule HT, TVA et TTC.",
+    "feature_2_title": "Variétés et conseils dans les notes",
+    "feature_2_text": "Notez les variétés plantées, la période des travaux et les conseils d'arrosage de la première saison dans les notes. Le PDF porte le titre « Facture » et la ligne « TVA », avec votre logo sur l'un des 31 modèles.",
+    "feature_3_title": "Clôture d'un côté, jardin de l'autre",
+    "feature_3_text": "Un seul taux par facture : facturez le jardin à 20 %, puis dupliquez la facture pour la clôture à 10 %, elle prend le numéro suivant. Marquez « Paid » ce qui est réglé pour voir ce qui reste dû.",
+    "expert_tip_title": "Le conseil du pro : la fiche d'arrosage",
+    "expert_tip_text": "Ajoutez dans les notes un calendrier d'arrosage pour les premiers mois. Le gazon lève, les arbustes reprennent, et en cas de souci vous savez ce qui a été recommandé, noir sur blanc, sur la facture que le client a gardée.",
+    "real_scenario_title": "Un jardin créé à Angers",
+    "real_scenario_text": "Derrière une maison d'Angers, vous avez préparé 120 m², semé le gazon et planté un massif d'arbustes. Le dernier jour, vous ouvrez Invoicor : préparation du sol 120 m² à 4,50 € (540,00 €), engazonnement 120 m² à 3,80 € (456,00 €), création du massif 680,00 €, arbustes et vivaces 425,60 €, évacuation des déchets verts 90,00 €. Total 2 191,60 € HT, TVA à 20 % 438,32 €, soit 2 629,92 € TTC. Dans les notes : variétés, période des travaux et conseils d'arrosage. Les propriétaires ont le PDF avant que vous ayez rechargé la remorque.",
+    "line_items_title": "Lignes courantes sur une facture de paysagiste",
+    "common_line_items": [
+      {
+        "name": "Préparation du sol",
+        "desc": "Décompactage, terre végétale.",
+        "type": "Au m²"
+      },
+      {
+        "name": "Engazonnement ou gazon en rouleaux",
+        "desc": "Surface et type de gazon.",
+        "type": "Au m²"
+      },
+      {
+        "name": "Plantation",
+        "desc": "Variété, taille, conditionnement.",
+        "type": "Unité"
+      },
+      {
+        "name": "Taille de haie",
+        "desc": "Longueur et hauteur.",
+        "type": "Au mètre linéaire"
+      },
+      {
+        "name": "Main-d'œuvre",
+        "desc": "Heures et taux horaire HT.",
+        "type": "Taux horaire"
+      },
+      {
+        "name": "Évacuation des déchets verts",
+        "desc": "Volume ou voyages.",
+        "type": "Forfait"
+      },
+      {
+        "name": "Végétaux et fournitures",
+        "desc": "Arbustes, paillage, terreau.",
+        "type": "Fournitures"
+      }
+    ],
+    "industry_glossary_title": "Le vocabulaire du paysagiste",
+    "industry_glossary": [
+      {
+        "term": "Engazonnement",
+        "definition": "Le semis d'un gazon sur un sol préparé."
+      },
+      {
+        "term": "Paillage",
+        "definition": "La couche de copeaux ou de toile qui protège le pied des plantes et limite les herbes."
+      },
+      {
+        "term": "Conteneur",
+        "definition": "Un végétal vendu en pot, que l'on peut planter presque toute l'année."
+      },
+      {
+        "term": "Racines nues",
+        "definition": "Un végétal vendu sans motte, à planter en repos végétatif, d'automne à fin d'hiver."
+      },
+      {
+        "term": "Services à la personne",
+        "definition": "Le régime qui donne au client un crédit d'impôt pour l'entretien du jardin, avec des obligations propres."
+      }
+    ],
+    "tax_or_compliance_title": "TVA, services à la personne et facture électronique",
+    "tax_or_compliance_text": "La création et l'entretien des espaces verts relèvent de 20 %, arrosage intégré et abattage compris. Le mur de clôture (sauf les haies vives), le portail et l'allée d'accès principale d'une maison achevée depuis plus de deux ans peuvent relever de 10 %. Invoicor applique un seul taux par facture. En franchise en base, pas de TVA : choisissez 0 % et écrivez « TVA non applicable, article 293 B du CGI » dans les notes. Si vous êtes déclaré en services à la personne pour l'entretien du jardin, votre client particulier a droit à un crédit d'impôt de 50 % (dans la limite de 5 000 € par an pour le jardinage) : la facture suit des mentions propres, et vous envoyez une attestation fiscale annuelle ; Invoicor ne fait ni cette attestation ni l'avance immédiate. Pour vos clients particuliers et étrangers, le PDF reste possible. Depuis le 1er septembre 2026, toute entreprise doit pouvoir recevoir des factures électroniques ; une PME ou une micro-entreprise peut envoyer des factures PDF à ses clients professionnels jusqu'au 31 août 2027, puis elle les émet via une plateforme agréée et déclare ses ventes aux particuliers (e-reporting). Invoicor crée des factures PDF, pas de Factur-X, et ne se connecte à aucune plateforme agréée. Conservez vos factures 10 ans.",
+    "faq_title": "Questions de paysagistes",
+    "faqs": [
+      {
+        "question": "À qui s'adresse Invoicor ?",
+        "answer": "Aux paysagistes qui créent et aménagent des jardins pour des particuliers et facturent à la fin du chantier. Pour l'entretien en services à la personne, avec crédit d'impôt, attestation fiscale et avance immédiate, un logiciel spécialisé convient mieux."
+      },
+      {
+        "question": "Quel taux pour une clôture ?",
+        "answer": "10 % pour le mur de clôture et le portail d'un terrain entourant une maison d'habitation de plus de deux ans, 20 % pour les haies vives et les espaces verts. Faites deux factures dans Invoicor, qui applique un seul taux."
+      },
+      {
+        "question": "Les végétaux suivent-ils le taux des travaux ?",
+        "answer": "Fournis et plantés dans le cadre de vos travaux, ils suivent en général le taux de la prestation. Vendus seuls, sans plantation, le taux peut être différent : voyez avec votre expert-comptable."
+      },
+      {
+        "question": "Puis-je faire un devis avec Invoicor ?",
+        "answer": "Non, Invoicor ne fait que des factures. Faites le devis avec votre outil habituel et reprenez sa référence dans les notes."
+      },
+      {
+        "question": "Comment facturer un entretien régulier ?",
+        "answer": "Invoicor n'envoie pas de factures récurrentes : dupliquez la facture du passage précédent et changez la date. Si vous êtes en services à la personne, vérifiez que vos factures portent les mentions de ce régime."
+      }
+    ],
+    "cta_title": "Votre prochaine facture de paysagiste depuis l'iPhone.",
+    "related": [
+      {
+        "name": "Maçons",
+        "slug": "logiciel-facturation-macon"
+      },
+      {
+        "name": "Couvreurs",
+        "slug": "logiciel-facturation-couvreur"
+      }
+    ]
+  },
+  {
+    "slug": "logiciel-facturation-photographe",
+    "translation_of": "photographers-videographers",
+    "industry": "Photographes",
+    "icon": "Camera",
+    "color": "purple",
+    "title": "Logiciel de facturation photographe sur iPhone | Invoicor",
+    "meta_description": "Logiciel de facturation pour photographes : reportage, album, déplacement et cession de droits en lignes, acompte à la réservation, PDF avec votre logo.",
+    "badge_text": "Photographes et vidéastes",
+    "h1": "Le logiciel de facturation du photographe : une facture aussi soignée que vos images",
+    "subtitle": "Vos clients jugent votre travail à l'image, et votre facture est le dernier document qu'ils reçoivent de vous. Avec Invoicor, les photographes facturent acompte, reportage, album et droits sur l'iPhone, avec leur logo sur un modèle soigné. Invoicor fait des factures PDF, un taux de TVA par facture, et ni devis ni facture électronique.",
+    "stats_label": "Photographes en bref",
+    "industry_stats": [
+      {
+        "label": "TVA",
+        "value": "20 % prestations, 10 % cession de droits, 5,5 % œuvres d'art"
+      },
+      {
+        "label": "Facturation",
+        "value": "Forfait, demi-journée, à l'image"
+      },
+      {
+        "label": "Réservation",
+        "value": "Acompte à la signature"
+      }
+    ],
+    "industry_mistakes_title": "Erreurs fréquentes des photographes",
+    "industry_mistake_1_title": "Réserver une date sans acompte.",
+    "industry_mistake_1_text": "Un samedi de juin réservé, c'est une date refusée à d'autres couples. Sans acompte facturé à la signature, une annulation tardive vous coûte la journée. La facture d'acompte, numérotée, fixe l'engagement.",
+    "industry_mistake_2_title": "Des droits d'utilisation flous.",
+    "industry_mistake_2_text": "Un mariage, c'est un usage privé. Une entreprise qui publie vos photos dans une campagne, c'est une cession de droits, avec sa durée, ses supports et son prix. Sans ligne claire, le client utilisera les images partout.",
+    "industry_mistake_3_title": "Prestation et droits au même taux.",
+    "industry_mistake_3_text": "Le reportage relève en principe de 20 %, la cession de droits d'auteur de 10 %, la vente d'un tirage d'art signé de 5,5 %. Invoicor applique un seul taux par facture : séparez les opérations, et faites valider le classement par votre expert-comptable.",
+    "features_title": "Comment les photographes facturent avec Invoicor",
+    "feature_1_title": "Vos formules enregistrées",
+    "feature_1_text": "Enregistrez une fois vos forfaits mariage, séance portrait, demi-journée entreprise, album, tirages et frais de déplacement. Pour chaque client, vous choisissez la formule et ajustez la description ; Invoicor calcule HT, remise, TVA et TTC.",
+    "feature_2_title": "Votre logo sur l'un des 31 modèles",
+    "feature_2_text": "Choisissez un modèle qui ressemble à votre univers et ajoutez votre logo. Notez la date de la séance, les droits accordés et le délai de livraison dans les notes. Pour un client étranger, la facture sort en anglais ou dans 9 autres langues.",
+    "feature_3_title": "Acompte puis solde, lien de paiement",
+    "feature_3_text": "Dupliquez la facture d'acompte pour le solde : elle prend le numéro suivant. Ajoutez votre lien PayPal ou Stripe, il s'affiche sur le PDF ; Invoicor ne touche pas à l'argent. Marquez « Paid » ce qui est réglé.",
+    "expert_tip_title": "Le conseil du pro : la galerie après paiement",
+    "expert_tip_text": "Envoyez une sélection en basse définition avec la facture de solde et la galerie complète à réception du paiement, et dites-le dans les notes. C'est courtois, clair, et le règlement arrive plus vite.",
+    "real_scenario_title": "Un mariage près d'Annecy",
+    "real_scenario_text": "Vous avez photographié un mariage au bord du lac, près d'Annecy ; l'acompte de 600,00 € TTC a été facturé à la réservation. Deux semaines plus tard, la galerie est prête, et vous ouvrez Invoicor : reportage journée complète 1 900,00 €, album 30 × 30 240,00 €, déplacement 80,00 €. Total 2 220,00 € HT, TVA à 20 % 444,00 €, soit 2 664,00 € TTC. Dans les notes : la facture d'acompte déjà réglée, un reste à payer de 2 064,00 €, la date du mariage et l'usage privé des images. Les mariés reçoivent le PDF avec le lien de la sélection.",
+    "line_items_title": "Lignes courantes sur une facture de photographe",
+    "common_line_items": [
+      {
+        "name": "Reportage mariage",
+        "desc": "Durée de présence, nombre d'images livrées.",
+        "type": "Forfait"
+      },
+      {
+        "name": "Séance portrait ou famille",
+        "desc": "Lieu et durée.",
+        "type": "Forfait"
+      },
+      {
+        "name": "Demi-journée entreprise",
+        "desc": "Produits, équipes, locaux.",
+        "type": "Demi-journée"
+      },
+      {
+        "name": "Retouche avancée",
+        "desc": "Nombre d'images.",
+        "type": "À l'image"
+      },
+      {
+        "name": "Album ou tirages",
+        "desc": "Format et finition.",
+        "type": "Unité"
+      },
+      {
+        "name": "Cession de droits",
+        "desc": "Supports, durée, territoire.",
+        "type": "Forfait"
+      },
+      {
+        "name": "Déplacement",
+        "desc": "Kilomètres ou forfait.",
+        "type": "Forfait"
+      }
+    ],
+    "industry_glossary_title": "Le vocabulaire du photographe",
+    "industry_glossary": [
+      {
+        "term": "Cession de droits",
+        "definition": "L'autorisation donnée au client d'utiliser vos images, limitée en supports, durée et territoire."
+      },
+      {
+        "term": "Artiste-auteur",
+        "definition": "Le statut des photographes dont les revenus sont des droits d'auteur, avec un régime social et fiscal propre."
+      },
+      {
+        "term": "Tirage d'art",
+        "definition": "Un tirage signé et numéroté, limité à 30 exemplaires, tous formats confondus, qui peut relever de 5,5 %."
+      },
+      {
+        "term": "Post-production",
+        "definition": "Le tri, l'étalonnage et la retouche des images après la prise de vue."
+      },
+      {
+        "term": "Galerie privée",
+        "definition": "L'espace en ligne où le client consulte et télécharge ses images."
+      }
+    ],
+    "tax_or_compliance_title": "TVA, droits d'auteur et facture électronique",
+    "tax_or_compliance_text": "Un reportage, une séance ou une commande pour une entreprise relève en principe de 20 %. La cession de droits d'auteur relève de 10 %, et la livraison d'un tirage d'art par son auteur de 5,5 %, sous conditions. Le taux suit la nature réelle de l'opération, pas son intitulé : faites valider votre cas par votre expert-comptable. Invoicor applique un seul taux par facture. En franchise en base, pas de TVA : choisissez 0 % et écrivez « TVA non applicable, article 293 B du CGI » dans les notes. Si vous êtes artiste-auteur, vos droits suivent un régime social propre (précompte par le diffuseur, déclarations à l'Urssaf). Pour vos clients particuliers et étrangers, le PDF reste possible. Depuis le 1er septembre 2026, toute entreprise doit pouvoir recevoir des factures électroniques ; une PME ou une micro-entreprise peut envoyer des factures PDF à ses clients professionnels jusqu'au 31 août 2027, puis elle les émet via une plateforme agréée et déclare ses ventes aux particuliers (e-reporting). Invoicor crée des factures PDF, pas de Factur-X, et ne se connecte à aucune plateforme agréée. Conservez vos factures 10 ans.",
+    "faq_title": "Questions de photographes",
+    "faqs": [
+      {
+        "question": "À qui s'adresse Invoicor ?",
+        "answer": "Aux photographes et vidéastes indépendants qui facturent surtout des particuliers, des mariés, des familles, et des entreprises de temps en temps. Planning, galeries et comptabilité restent ailleurs, et Invoicor ne fait pas de facture électronique pour les clients professionnels."
+      },
+      {
+        "question": "Quel taux de TVA sur un mariage ?",
+        "answer": "En principe 20 % : c'est une prestation de services. La cession de droits (10 %) et le tirage d'art (5,5 %) obéissent à des règles propres ; vérifiez votre cas avec votre expert-comptable."
+      },
+      {
+        "question": "Comment facturer un acompte ?",
+        "answer": "Par une facture d'acompte à la réservation, au taux du reportage. Pour le solde, l'app n'accepte pas de ligne négative : rappelez l'acompte dans les notes et indiquez le reste à payer. Le générateur web gratuit permet de déduire l'acompte en négatif."
+      },
+      {
+        "question": "Puis-je mettre mon lien de paiement ?",
+        "answer": "Oui, collez votre lien PayPal, Stripe ou autre : il s'affiche sur la facture. Invoicor n'est pas un service de paiement et ne prend rien sur le montant."
+      },
+      {
+        "question": "Puis-je facturer en dollars ou en livres ?",
+        "answer": "Oui. Invoicor propose 38 devises et 11 langues de facture, l'app elle-même étant en anglais."
+      }
+    ],
+    "cta_title": "Votre prochaine facture de photographe depuis l'iPhone.",
+    "related": [
+      {
+        "name": "Wedding planners",
+        "slug": "logiciel-facturation-wedding-planner"
+      },
+      {
+        "name": "Architectes d'intérieur",
+        "slug": "logiciel-facturation-architecte-interieur"
+      }
+    ]
+  },
+  {
+    "slug": "logiciel-facturation-traducteur",
+    "translation_of": "translators",
+    "industry": "Traducteurs et interprètes",
+    "icon": "Languages",
+    "color": "cyan",
+    "title": "Logiciel de facturation traducteur sur iPhone | Invoicor",
+    "meta_description": "Logiciel de facturation pour traducteurs : au mot ou à la page, traductions assermentées, clients étrangers en autoliquidation, factures en 11 langues.",
+    "badge_text": "Traducteurs et interprètes",
+    "h1": "Le logiciel de facturation du traducteur : facturez dans la langue de votre client",
+    "subtitle": "Une agence à Berlin, un particulier à Strasbourg, un cabinet à Londres : chaque client a sa langue, sa devise et sa règle de TVA. Avec Invoicor, les traducteurs facturent au mot, à la page ou à l'heure, sur l'iPhone, et la facture sort dans la langue du client. Invoicor fait des factures PDF ; il ne compte pas les mots et ne fait pas de facture électronique.",
+    "stats_label": "Traducteurs en bref",
+    "industry_stats": [
+      {
+        "label": "TVA",
+        "value": "20 %, ou franchise en base"
+      },
+      {
+        "label": "Facturation",
+        "value": "Au mot, à la page, à l'heure"
+      },
+      {
+        "label": "Clients UE",
+        "value": "Autoliquidation"
+      }
+    ],
+    "industry_mistakes_title": "Erreurs fréquentes des traducteurs",
+    "industry_mistake_1_title": "Ne pas dire ce qui a été compté.",
+    "industry_mistake_1_text": "Mots du texte source ou du texte cible, avec ou sans répétitions : le client recompte et ne trouve pas votre chiffre. « 4 820 mots source, analyse jointe » évite la question avant qu'elle soit posée.",
+    "industry_mistake_2_title": "De la TVA française à une agence européenne.",
+    "industry_mistake_2_text": "Pour une entreprise établie dans un autre pays de l'Union, la prestation est taxée chez le client : pas de TVA française, son numéro de TVA et la mention « Autoliquidation ». Une facture avec 20 % vous sera renvoyée.",
+    "industry_mistake_3_title": "La traduction assermentée sans détail.",
+    "industry_mistake_3_text": "Le particulier compare des prix par document. Traduction, certification, exemplaire supplémentaire et envoi en recommandé sur des lignes séparées montrent ce que coûte la certification.",
+    "features_title": "Comment les traducteurs facturent avec Invoicor",
+    "feature_1_title": "Vos tarifs enregistrés",
+    "feature_1_text": "Enregistrez une fois la traduction au mot, la page de traduction assermentée, la relecture à l'heure, la majoration d'urgence et l'heure d'interprétation. Pour chaque commande, vous entrez la quantité, et Invoicor calcule le total.",
+    "feature_2_title": "11 langues, 38 devises",
+    "feature_2_text": "La facture sort en français, en anglais, en allemand ou dans 8 autres langues, en euros, en livres ou en francs suisses. L'app elle-même est en anglais ; seule la facture change de langue.",
+    "feature_3_title": "Paire de langues et référence dans les notes",
+    "feature_3_text": "Notez la paire de langues, le document, la date de livraison et la référence de commande de l'agence dans les notes. Marquez « Paid » ce qui est réglé : vous voyez quelle agence est en retard.",
+    "expert_tip_title": "Le conseil du pro : joignez l'analyse",
+    "expert_tip_text": "Exportez l'analyse de votre outil de TAO et envoyez-la avec le PDF de la facture, dans le même e-mail. L'agence rapproche les chiffres au lieu de vous écrire, et vous êtes payé à la première échéance.",
+    "real_scenario_title": "Des actes pour un dossier de visa",
+    "real_scenario_text": "Une cliente de Strasbourg a besoin de son acte de naissance et de son diplôme traduits de l'allemand, avec certification. Vous êtes expert près la cour d'appel et micro-entrepreneur en franchise. Une fois les traductions signées et tamponnées, vous ouvrez Invoicor : acte de naissance, 1 page, 45,00 € ; diplôme, 2 pages à 40,00 € (80,00 €) ; exemplaire certifié supplémentaire 10,00 € ; envoi en recommandé 6,50 €. Total 141,50 €, TVA à 0 % et la mention « TVA non applicable, article 293 B du CGI » dans les notes, avec la paire de langues et la date de remise. Elle reçoit le PDF avant que vous ayez fermé l'enveloppe.",
+    "line_items_title": "Lignes courantes sur une facture de traducteur",
+    "common_line_items": [
+      {
+        "name": "Traduction",
+        "desc": "Paire de langues, mots source ou cible.",
+        "type": "Au mot"
+      },
+      {
+        "name": "Traduction assermentée",
+        "desc": "Document et nombre de pages.",
+        "type": "À la page"
+      },
+      {
+        "name": "Exemplaire certifié supplémentaire",
+        "desc": "Nombre d'exemplaires.",
+        "type": "Unité"
+      },
+      {
+        "name": "Relecture ou révision",
+        "desc": "Volume et durée.",
+        "type": "Taux horaire"
+      },
+      {
+        "name": "Majoration d'urgence",
+        "desc": "Délai de livraison.",
+        "type": "Forfait"
+      },
+      {
+        "name": "Interprétation",
+        "desc": "Date, lieu, durée.",
+        "type": "Demi-journée"
+      },
+      {
+        "name": "Envoi postal",
+        "desc": "Recommandé pour les originaux.",
+        "type": "Frais"
+      }
+    ],
+    "industry_glossary_title": "Le vocabulaire de la traduction",
+    "industry_glossary": [
+      {
+        "term": "Traducteur expert",
+        "definition": "Un traducteur inscrit sur la liste d'une cour d'appel, habilité à certifier ses traductions."
+      },
+      {
+        "term": "Traduction assermentée",
+        "definition": "La traduction certifiée conforme par un traducteur expert, avec cachet et signature."
+      },
+      {
+        "term": "TAO",
+        "definition": "La traduction assistée par ordinateur, avec mémoire de traduction et analyse des mots."
+      },
+      {
+        "term": "Mot source",
+        "definition": "Un mot du texte à traduire ; base de prix la plus courante en agence."
+      },
+      {
+        "term": "Autoliquidation",
+        "definition": "Pour un client professionnel établi dans un autre pays de l'Union, c'est lui qui déclare la TVA."
+      }
+    ],
+    "tax_or_compliance_title": "TVA, clients étrangers et facture électronique",
+    "tax_or_compliance_text": "Une traduction pour un client en France relève de 20 %. En franchise en base, pas de TVA : choisissez 0 % et écrivez « TVA non applicable, article 293 B du CGI » dans les notes ; beaucoup de traducteurs démarrent ainsi. Pour une entreprise établie dans un autre pays de l'Union, la prestation est imposable chez le client : facture hors taxe, votre numéro de TVA et le sien, mention « Autoliquidation » ; le PDF affiche une TVA à 0 %. Pour un client hors de l'Union, voyez la mention à porter avec votre expert-comptable. Les traducteurs littéraires qui cèdent des droits d'auteur relèvent d'un régime propre. Pour vos clients particuliers et étrangers, le PDF reste possible. Depuis le 1er septembre 2026, toute entreprise doit pouvoir recevoir des factures électroniques ; une PME ou une micro-entreprise peut envoyer des factures PDF à ses clients professionnels jusqu'au 31 août 2027, puis elle les émet via une plateforme agréée et déclare ses ventes aux particuliers (e-reporting). Invoicor crée des factures PDF, pas de Factur-X, et ne se connecte à aucune plateforme agréée. Conservez vos factures 10 ans.",
+    "faq_title": "Questions de traducteurs",
+    "faqs": [
+      {
+        "question": "À qui s'adresse Invoicor ?",
+        "answer": "Aux traducteurs et interprètes indépendants qui facturent des particuliers, des agences et des clients à l'étranger, dans plusieurs langues et devises. Gestion de projets, analyse des mots et comptabilité restent dans vos autres outils."
+      },
+      {
+        "question": "Invoicor compte-t-il les mots ?",
+        "answer": "Non. Vous comptez dans votre outil de TAO ou de traitement de texte et saisissez le nombre comme quantité ; Invoicor calcule le montant. Joignez l'analyse à l'e-mail."
+      },
+      {
+        "question": "Comment facturer une agence en Allemagne ?",
+        "answer": "Sans TVA française : choisissez 0 %, écrivez « Autoliquidation » dans les notes, avec votre numéro de TVA intracommunautaire et celui de l'agence. La facture peut sortir en allemand."
+      },
+      {
+        "question": "Ma facture à une agence française doit-elle être électronique ?",
+        "answer": "À partir du 1er septembre 2027 pour une PME ou une micro-entreprise, oui, via une plateforme agréée, ce qu'Invoicor ne fait pas. Pour les particuliers et les clients étrangers, le PDF reste possible."
+      },
+      {
+        "question": "Puis-je facturer en livres sterling ?",
+        "answer": "Oui. Choisissez la devise de chaque facture parmi 38 ; la conversion pour votre comptabilité se voit avec votre expert-comptable."
+      }
+    ],
+    "cta_title": "Votre prochaine facture de traduction depuis l'iPhone.",
+    "related": [
+      {
+        "name": "Photographes",
+        "slug": "logiciel-facturation-photographe"
+      },
+      {
+        "name": "Wedding planners",
+        "slug": "logiciel-facturation-wedding-planner"
+      }
+    ]
+  },
+  {
+    "slug": "logiciel-facturation-architecte-interieur",
+    "translation_of": "interior-designers",
+    "industry": "Architectes d'intérieur et décorateurs",
+    "icon": "Sofa",
+    "color": "purple",
+    "title": "Logiciel de facturation architecte d'intérieur | Invoicor",
+    "meta_description": "Logiciel de facturation pour architectes d'intérieur et décorateurs : honoraires par phase, visites, achats et débours en lignes. PDF sur iPhone.",
+    "badge_text": "Architectes d'intérieur et décorateurs",
+    "h1": "Le logiciel de facturation de l'architecte d'intérieur : une phase validée, une facture envoyée",
+    "subtitle": "Un projet d'intérieur se déroule par phases : esquisse, avant-projet, plans, suivi de chantier. Avec Invoicor, architectes d'intérieur et décorateurs facturent chaque phase validée sur l'iPhone, avec les visites et les achats en lignes séparées. Pensé pour les indépendants qui travaillent pour des particuliers : Invoicor fait des factures PDF, pas de devis, de suivi de temps ni de facture électronique.",
+    "stats_label": "Architectes d'intérieur en bref",
+    "industry_stats": [
+      {
+        "label": "TVA",
+        "value": "20 % en général"
+      },
+      {
+        "label": "Honoraires",
+        "value": "Par phase, forfait ou pourcentage des travaux"
+      },
+      {
+        "label": "Achats",
+        "value": "Débours ou revente, à distinguer"
+      }
+    ],
+    "industry_mistakes_title": "Erreurs fréquentes des architectes d'intérieur",
+    "industry_mistake_1_title": "Tout facturer à la fin.",
+    "industry_mistake_1_text": "Un projet de six mois facturé à la livraison, c'est six mois de trésorerie avancée et un client qui découvre un gros montant d'un coup. Facturez chaque phase validée, comme prévu dans votre contrat.",
+    "industry_mistake_2_title": "Débours et achats revendus confondus.",
+    "industry_mistake_2_text": "Un achat fait au nom et pour le compte du client, refacturé au centime avec son justificatif, est un débours hors TVA. Un meuble acheté par vous et revendu, avec ou sans marge, entre dans votre chiffre d'affaires et porte la TVA. La facture doit dire lequel des deux.",
+    "industry_mistake_3_title": "Les visites supplémentaires gratuites.",
+    "industry_mistake_3_text": "Le contrat prévoit six visites de chantier, l'entreprise en demande dix. Sans ligne pour les visites en plus, ce sont des heures offertes. Comptez-les et facturez-les à leur date.",
+    "features_title": "Comment les architectes d'intérieur facturent avec Invoicor",
+    "feature_1_title": "Vos phases et visites enregistrées",
+    "feature_1_text": "Enregistrez une fois l'esquisse, l'avant-projet, le dossier de plans, la visite de chantier et l'heure de conseil. Pour chaque projet, vous ajustez le prix de la phase ; Invoicor calcule HT, remise, TVA et TTC.",
+    "feature_2_title": "Votre logo sur l'un des 31 modèles",
+    "feature_2_text": "Un modèle sobre, votre logo, et les factures ressemblent à vos planches. Notez le projet, l'adresse, la phase validée et sa date dans les notes ; le PDF porte le titre « Facture ».",
+    "feature_3_title": "Une phase, puis la suivante",
+    "feature_3_text": "Dupliquez la facture de la phase précédente : elle prend le numéro suivant, vous changez la ligne et rappelez les phases déjà facturées dans les notes. Marquez « Paid » ce qui est réglé.",
+    "expert_tip_title": "Le conseil du pro : faites valider chaque phase par écrit",
+    "expert_tip_text": "Avant de facturer une phase, envoyez les plans ou planches et demandez une validation par e-mail. Citez la date de cette validation dans les notes de la facture : le client règle ce qu'il a déjà approuvé.",
+    "real_scenario_title": "Un séjour-cuisine à Paris",
+    "real_scenario_text": "Pour un appartement haussmannien à Paris, vous avez conçu l'ouverture de la cuisine sur le séjour et suivi les travaux. À la réception, vous ouvrez Invoicor pour la dernière facture : avant-projet validé 1 400,00 €, plans et descriptif 1 100,00 €, six visites de chantier à 120,00 € (720,00 €). Total 3 220,00 € HT, TVA à 20 % 644,00 €, soit 3 864,00 € TTC. Dans les notes : la date de validation de chaque phase, la facture d'esquisse déjà réglée et l'adresse du projet. Les clients reçoivent le PDF avec les plans définitifs.",
+    "line_items_title": "Lignes courantes sur une facture d'architecte d'intérieur",
+    "common_line_items": [
+      {
+        "name": "Esquisse",
+        "desc": "Planches d'ambiance, plan de principe.",
+        "type": "Forfait"
+      },
+      {
+        "name": "Avant-projet",
+        "desc": "Plans, matériaux, estimation.",
+        "type": "Forfait"
+      },
+      {
+        "name": "Dossier de plans",
+        "desc": "Plans d'exécution et descriptif.",
+        "type": "Forfait"
+      },
+      {
+        "name": "Visite de chantier",
+        "desc": "Date et compte rendu.",
+        "type": "Unité"
+      },
+      {
+        "name": "Conseil en décoration",
+        "desc": "Séance chez le client.",
+        "type": "Taux horaire"
+      },
+      {
+        "name": "Mobilier et objets revendus",
+        "desc": "Achat à votre nom, revente.",
+        "type": "Unité"
+      },
+      {
+        "name": "Débours",
+        "desc": "Achats au nom du client, justificatifs joints.",
+        "type": "Débours"
+      }
+    ],
+    "industry_glossary_title": "Le vocabulaire de l'architecture intérieure",
+    "industry_glossary": [
+      {
+        "term": "Esquisse",
+        "definition": "La première phase : idées, ambiance et plan de principe."
+      },
+      {
+        "term": "Avant-projet",
+        "definition": "La phase qui fixe les choix d'aménagement, de matériaux et le budget."
+      },
+      {
+        "term": "Débours",
+        "definition": "Une dépense engagée au nom et pour le compte du client, refacturée à l'identique, hors base de TVA."
+      },
+      {
+        "term": "Architecte",
+        "definition": "Un titre protégé, réservé aux architectes inscrits à l'Ordre ; « architecte d'intérieur » ne l'est pas."
+      },
+      {
+        "term": "Mission de suivi de chantier",
+        "definition": "Les visites et la coordination des entreprises pendant les travaux."
+      }
+    ],
+    "tax_or_compliance_title": "TVA, débours et facture électronique",
+    "tax_or_compliance_text": "Vos honoraires relèvent en général de 20 %. Si votre mission porte sur des travaux d'un logement éligibles au taux réduit, demandez à votre expert-comptable si une part peut suivre ce taux. Les débours, payés au nom et pour le compte du client et refacturés à l'identique avec justificatif, n'entrent pas dans la base de TVA (art. 267 du CGI) ; un achat que vous revendez, si. Invoicor applique un seul taux par facture. En franchise en base, pas de TVA : choisissez 0 % et écrivez « TVA non applicable, article 293 B du CGI » dans les notes. Le titre d'architecte est réservé aux inscrits à l'Ordre : écrivez « architecte d'intérieur » ou « décorateur ». Pour vos clients particuliers et étrangers, le PDF reste possible. Depuis le 1er septembre 2026, toute entreprise doit pouvoir recevoir des factures électroniques ; une PME ou une micro-entreprise peut envoyer des factures PDF à ses clients professionnels jusqu'au 31 août 2027, puis elle les émet via une plateforme agréée et déclare ses ventes aux particuliers (e-reporting). Invoicor crée des factures PDF, pas de Factur-X, et ne se connecte à aucune plateforme agréée. Conservez vos factures 10 ans.",
+    "faq_title": "Questions d'architectes d'intérieur",
+    "faqs": [
+      {
+        "question": "À qui s'adresse Invoicor ?",
+        "answer": "Aux architectes d'intérieur et décorateurs indépendants qui facturent surtout des particuliers, par phase ou par séance. Suivi du temps, gestion de projets et comptabilité restent ailleurs, et Invoicor ne fait pas de facture électronique pour les clients professionnels."
+      },
+      {
+        "question": "Comment facturer des débours ?",
+        "answer": "Sur une ligne distincte, au montant exact payé au nom du client, avec les justificatifs joints à l'e-mail. Comme Invoicor applique un taux par facture, mettez les débours sur une facture à 0 % avec la mention « Débours » dans les notes, ou voyez avec votre expert-comptable."
+      },
+      {
+        "question": "Puis-je facturer un pourcentage des travaux ?",
+        "answer": "Oui : calculez le montant de votre pourcentage et saisissez-le en ligne, avec la base et le taux dans la description, par exemple « 10 % de 38 000 € HT de travaux »."
+      },
+      {
+        "question": "Puis-je faire un devis ou une proposition ?",
+        "answer": "Non, Invoicor ne fait que des factures. Reprenez la référence de votre contrat ou de votre proposition dans les notes."
+      },
+      {
+        "question": "Puis-je accorder une remise ?",
+        "answer": "Oui, en pourcentage ou en montant fixe sur la facture ; elle s'applique avant la TVA."
+      }
+    ],
+    "cta_title": "Votre prochaine facture d'architecte d'intérieur depuis l'iPhone.",
+    "related": [
+      {
+        "name": "Wedding planners",
+        "slug": "logiciel-facturation-wedding-planner"
+      },
+      {
+        "name": "Peintres",
+        "slug": "logiciel-facturation-peintre"
+      }
+    ]
+  },
+  {
+    "slug": "logiciel-facturation-wedding-planner",
+    "translation_of": "event-planners",
+    "industry": "Wedding planners",
+    "icon": "CalendarHeart",
+    "color": "orange",
+    "title": "Logiciel de facturation wedding planner | Invoicor",
+    "meta_description": "Logiciel de facturation pour wedding planners : acomptes échelonnés, honoraires, prestataires et débours en lignes, solde après le jour J. PDF sur iPhone.",
+    "badge_text": "Wedding planners et organisateurs d'événements",
+    "h1": "Le logiciel de facturation du wedding planner : des acomptes clairs, un solde sans surprise",
+    "subtitle": "Un mariage se prépare pendant un an et se facture en plusieurs fois : réservation, acomptes, solde après le jour J. Avec Invoicor, les wedding planners font chaque facture sur l'iPhone, honoraires et frais en lignes séparées, et voient d'un coup d'œil ce qui est réglé. Invoicor fait des factures PDF ; il ne fait ni devis, ni échéancier automatique, ni paiement en ligne.",
+    "stats_label": "Wedding planners en bref",
+    "industry_stats": [
+      {
+        "label": "TVA",
+        "value": "20 % sur vos honoraires"
+      },
+      {
+        "label": "Facturation",
+        "value": "Forfait, pourcentage du budget, coordination"
+      },
+      {
+        "label": "Calendrier",
+        "value": "Acompte, échéances, solde"
+      }
+    ],
+    "industry_mistakes_title": "Erreurs fréquentes des wedding planners",
+    "industry_mistake_1_title": "Des acomptes sans factures.",
+    "industry_mistake_1_text": "Un virement de 1 200 € reçu sans facture d'acompte, c'est de la TVA due à l'encaissement sans document, et des mariés qui ne savent plus ce qu'ils ont payé. Chaque versement a sa facture numérotée.",
+    "industry_mistake_2_title": "Les prestataires mélangés aux honoraires.",
+    "industry_mistake_2_text": "Le traiteur et le fleuriste payés au nom des mariés et refacturés à l'identique sont des débours. Les prestations que vous achetez et revendez font partie de votre chiffre d'affaires. Les mélanger fausse la TVA et la confiance.",
+    "industry_mistake_3_title": "Le solde réclamé de mémoire.",
+    "industry_mistake_3_text": "Après un week-end de mariage, retrouver les acomptes déjà payés dans les e-mails prend du temps et crée des erreurs. Rappelez sur chaque facture ce qui a déjà été facturé et réglé.",
+    "features_title": "Comment les wedding planners facturent avec Invoicor",
+    "feature_1_title": "Vos formules enregistrées",
+    "feature_1_text": "Enregistrez une fois l'organisation complète, la coordination du jour J, l'heure de conseil et les frais de repérage. Pour chaque couple, vous ajustez le prix ; Invoicor calcule HT, remise, TVA et TTC.",
+    "feature_2_title": "Chaque échéance par duplication",
+    "feature_2_text": "Dupliquez la facture d'acompte pour l'échéance suivante : elle prend le numéro suivant, vous changez le montant et l'échéance. Les factures réglées passent en « Paid », et la liste montre ce qui reste dû.",
+    "feature_3_title": "Votre lien de paiement sur la facture",
+    "feature_3_text": "Collez votre lien PayPal ou Stripe : il s'affiche sur le PDF. Invoicor ne touche pas à l'argent et ne prend rien sur les montants. Envoyez la facture par e-mail, iMessage ou WhatsApp.",
+    "expert_tip_title": "Le conseil du pro : l'échéancier dans les notes",
+    "expert_tip_text": "Écrivez l'échéancier complet dans les notes de chaque facture : acompte payé, échéances à venir, solde. Les mariés ont toujours la vue d'ensemble, et vos relances deviennent rares.",
+    "real_scenario_title": "Le solde d'un mariage en Provence",
+    "real_scenario_text": "Un mariage dans un mas près d'Aix-en-Provence, organisé de A à Z. Les deux acomptes, 2 400,00 € TTC au total, ont été facturés au fil de l'année. Le lundi suivant, vous ouvrez Invoicor pour le solde : organisation complète et coordination du jour J 3 600,00 €, frais de repérage et de déplacement 180,00 €. Total 3 780,00 € HT, TVA à 20 % 756,00 €, soit 4 536,00 € TTC. Dans les notes : les deux factures d'acompte réglées et un reste à payer de 2 136,00 €. Les prestataires ont facturé les mariés directement. Le PDF part avec un mot de remerciement.",
+    "line_items_title": "Lignes courantes sur une facture de wedding planner",
+    "common_line_items": [
+      {
+        "name": "Organisation complète",
+        "desc": "De la recherche du lieu au jour J.",
+        "type": "Forfait"
+      },
+      {
+        "name": "Coordination du jour J",
+        "desc": "Présence, planning, équipe.",
+        "type": "Forfait"
+      },
+      {
+        "name": "Conseil et accompagnement partiel",
+        "desc": "Séances, recherche de prestataires.",
+        "type": "Taux horaire"
+      },
+      {
+        "name": "Décoration et scénographie",
+        "desc": "Conception, location, installation.",
+        "type": "Forfait"
+      },
+      {
+        "name": "Repérages et déplacements",
+        "desc": "Visites de lieux, kilomètres.",
+        "type": "Frais"
+      },
+      {
+        "name": "Prestations revendues",
+        "desc": "Achetées à votre nom.",
+        "type": "Unité"
+      },
+      {
+        "name": "Débours",
+        "desc": "Payés au nom des mariés, justificatifs joints.",
+        "type": "Débours"
+      }
+    ],
+    "industry_glossary_title": "Le vocabulaire du wedding planner",
+    "industry_glossary": [
+      {
+        "term": "Coordination du jour J",
+        "definition": "La gestion du mariage le jour même, sans l'organisation en amont."
+      },
+      {
+        "term": "Rétroplanning",
+        "definition": "Le calendrier des tâches à rebours depuis la date du mariage."
+      },
+      {
+        "term": "Débours",
+        "definition": "Une dépense payée au nom et pour le compte des mariés, refacturée à l'identique, hors base de TVA."
+      },
+      {
+        "term": "Acompte",
+        "definition": "Un versement qui engage les deux parties ; il donne lieu à une facture et à la TVA à l'encaissement."
+      },
+      {
+        "term": "Prestataires",
+        "definition": "Lieu, traiteur, fleuriste, photographe, musique : ils facturent les mariés ou vous."
+      }
+    ],
+    "tax_or_compliance_title": "TVA, acomptes et facture électronique",
+    "tax_or_compliance_text": "Vos honoraires relèvent de 20 %. Chaque acompte encaissé donne lieu à une facture, et la TVA est due à l'encaissement. Les débours, payés au nom et pour le compte des mariés et refacturés à l'identique avec justificatif, sortent de la base de TVA ; une prestation que vous achetez et revendez y entre. Invoicor applique un seul taux par facture. En franchise en base, pas de TVA : choisissez 0 % et écrivez « TVA non applicable, article 293 B du CGI » dans les notes. Pour une entreprise cliente (séminaire, soirée) : pénalités de retard et indemnité de 40 € dans les notes. Pour vos clients particuliers et étrangers, le PDF reste possible. Depuis le 1er septembre 2026, toute entreprise doit pouvoir recevoir des factures électroniques ; une PME ou une micro-entreprise peut envoyer des factures PDF à ses clients professionnels jusqu'au 31 août 2027, puis elle les émet via une plateforme agréée et déclare ses ventes aux particuliers (e-reporting). Invoicor crée des factures PDF, pas de Factur-X, et ne se connecte à aucune plateforme agréée. Conservez vos factures 10 ans.",
+    "faq_title": "Questions de wedding planners",
+    "faqs": [
+      {
+        "question": "À qui s'adresse Invoicor ?",
+        "answer": "Aux wedding planners et organisateurs indépendants qui facturent surtout des particuliers, en plusieurs échéances. Rétroplanning, gestion des prestataires et comptabilité restent ailleurs, et Invoicor ne fait pas de facture électronique pour les entreprises."
+      },
+      {
+        "question": "Comment faire la facture de solde ?",
+        "answer": "Facturez vos prestations, puis rappelez les acomptes déjà facturés et le reste à payer dans les notes : l'app n'accepte pas de ligne négative. Le générateur web gratuit permet, lui, de déduire les acomptes en négatif."
+      },
+      {
+        "question": "Invoicor envoie-t-il les échéances automatiquement ?",
+        "answer": "Non, il n'y a pas de factures programmées. Dupliquez la facture précédente à chaque échéance et changez le montant ; c'est l'affaire d'une minute."
+      },
+      {
+        "question": "Puis-je refacturer un prestataire ?",
+        "answer": "Oui, de deux façons selon le contrat : en débours, à l'identique et hors TVA, avec la facture du prestataire au nom des mariés ; ou en revente, à votre nom, avec la TVA. Votre expert-comptable vous dira laquelle convient."
+      },
+      {
+        "question": "Les mariés peuvent-ils payer par carte ?",
+        "answer": "Invoicor n'encaisse rien, mais vous pouvez coller votre propre lien de paiement (PayPal, Stripe…) sur la facture, et les mariés paient par ce lien."
+      }
+    ],
+    "cta_title": "Votre prochaine facture de wedding planner depuis l'iPhone.",
+    "related": [
+      {
+        "name": "Photographes",
+        "slug": "logiciel-facturation-photographe"
+      },
+      {
+        "name": "Architectes d'intérieur",
+        "slug": "logiciel-facturation-architecte-interieur"
+      }
+    ]
+  }
+]

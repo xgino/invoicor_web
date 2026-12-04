@@ -9,7 +9,7 @@
 |---|---|---|
 | Google Analytics 4 (`G-DX0880SW9D`) | traffic, sources, pages | Google, US. Consent Mode: ads storage always denied |
 | PostHog (`us.i.posthog.com`) | events and funnels; session replay **off** | PostHog US cloud. Moving to the EU cloud is Y12 |
-| Meta Pixel (`2066424177401548`) | visits from Meta ads, App Store clicks as `Lead` (what the ads optimise for), retargeting audiences | Meta, joint controller for collecting it (privacy policy §6). Since R94 |
+| Meta Pixel (`2066424177401548`) | visits from Meta ads, App Store clicks as `Lead` (what the ads optimise for), retargeting audiences | Meta, joint controller for collecting it (privacy policy §6). Since M1 |
 | Google Search Console, Bing Webmaster | search queries, indexing | not on the site, no cookies |
 | App Store Connect | installs per campaign link | Apple, needs the provider token (Y6) |
 
@@ -17,7 +17,7 @@ Code: `components/analytics/Analytics.tsx` (loading), `lib/analytics.ts` (`track
 `trackAppStoreClick()`, the only places that send events), `components/analytics/ClickTracker.tsx`
 (clicks).
 
-The consent is stored as `invoicor-consent-v2` since the Meta Pixel (R94): an Accept given under v1
+The consent is stored as `invoicor-consent-v2` since the Meta Pixel (M1): an Accept given under v1
 was for analytics only, so those visitors are asked again; a v1 Decline is carried over with its date.
 
 ## Events
@@ -62,7 +62,7 @@ show installs per placement. **This only works once the provider token is set** 
 | `gen_success`, `qr_gen_success`, `gen-locked` | generator: after a download, QR code, locked template |
 | `meta-…` (e.g. `meta-hero`, `meta-template-plumbing`) | the same placement, for a visit that landed with `utm_source=meta` (or facebook, fb, instagram, ig) |
 
-**Installs from ads, without cookies (R96):** when a visit starts from an ad link with
+**Installs from ads, without cookies (M2):** when a visit starts from an ad link with
 `utm_source=meta`, every App Store link clicked during that visit gets `meta-` in front of its
 campaign (`lib/ad-campaign.ts`, `components/analytics/AdCampaign.tsx`). This runs for every
 visitor, also without consent: nothing is stored in the browser (the source is kept in memory for

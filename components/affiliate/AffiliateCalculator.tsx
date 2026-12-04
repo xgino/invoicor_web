@@ -3,18 +3,28 @@
 import { useId, useState } from "react";
 import { InvoicePaper, LineItems, PaperLabel } from "@/components/ui/invoice";
 import { cx } from "@/components/ui/cx";
-import { PRICING } from "@/lib/pricing";
+import { CHROME } from "@/lib/i18n/chrome";
+import type { Locale } from "@/lib/i18n/config";
+import type { AffiliateDict } from "@/lib/i18n/pages/affiliate/en";
 import { AFFILIATE } from "./config";
+import { affiliateAmount, affiliateCount } from "./money";
 
 const MIN = 1;
 const MAX = 2000;
 const { commission, plans } = AFFILIATE;
 
-const money = (n: number) =>
-  `${PRICING.symbol}${n.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+const fill = (s: string, v: Record<string, string | number>) =>
+  s.replace(/\{(\w+)\}/g, (m, k: string) => (k in v ? String(v[k]) : m));
 
-/** Earnings calculator, written as a statement (ROADMAP chunk 24c). */
-export function AffiliateCalculator() {
+/** Earnings calculator, written as a statement (ROADMAP chunk 24c), in the page's language. */
+export function AffiliateCalculator({
+  t,
+  locale = "en",
+}: {
+  t: AffiliateDict["calc"];
+  locale?: Locale;
+}) {
+  const money = (n: number) => affiliateAmount(n, locale);
   const [referrals, setReferrals] = useState(100);
   const [planIndex, setPlanIndex] = useState(plans.length - 1);
   const sliderId = useId();
@@ -25,11 +35,11 @@ export function AffiliateCalculator() {
 
   return (
     <InvoicePaper highlight edge="perforated" className="p-6 sm:p-8">
-      <PaperLabel>Your commission statement</PaperLabel>
+      <PaperLabel>{t.label}</PaperLabel>
 
       <div className="mt-6 grid gap-6">
         <fieldset>
-          <legend className="text-small text-ink mb-2 font-bold">Plan they subscribe to</legend>
+          <legend className="text-small text-ink mb-2 font-bold">{t.planLegend}</legend>
           <div className="bg-tint ring-line inline-flex gap-1 rounded-xl p-1 ring-1">
             {plans.map((p, i) => (
               <button
@@ -42,7 +52,8 @@ export function AffiliateCalculator() {
                   planIndex === i ? "bg-surface text-ink shadow-soft" : "text-muted hover:text-ink",
                 )}
               >
-                {p.name} · {money(p.price)}/mo
+                {p.name} · {money(p.price)}
+                {t.perMonth}
               </button>
             ))}
           </div>
@@ -50,10 +61,10 @@ export function AffiliateCalculator() {
         <div>
           <div className="text-small flex justify-between">
             <label htmlFor={sliderId} className="text-ink font-bold">
-              Paying subscribers you refer
+              {t.subscribers}
             </label>
             <output htmlFor={sliderId} className="text-ink font-bold tabular-nums">
-              {referrals.toLocaleString("en-US")}
+              {affiliateCount(referrals, locale)}
             </output>
           </div>
           <input
@@ -72,23 +83,21 @@ export function AffiliateCalculator() {
         className="mt-8"
         items={[
           {
-            description: `${commission}% of ${plan.name}`,
-            detail: `${money(plan.price)}/mo per subscriber`,
+            description: fill(t.ofPlan, { c: commission, plan: plan.name }),
+            detail: fill(t.perSubscriber, { price: money(plan.price) }),
             amount: money(perSub),
           },
           {
-            description: `× ${referrals.toLocaleString("en-US")} subscribers`,
-            detail: "Every month they stay subscribed",
+            description: fill(t.times, { k: affiliateCount(referrals, locale) }),
+            detail: t.timesDetail,
             amount: money(monthly),
           },
         ]}
-        totals={[{ label: "Per year", amount: money(monthly * 12) }]}
-        total={{ label: "You earn per month", amount: money(monthly) }}
+        headers={CHROME[locale].invoice}
+        totals={[{ label: t.perYear, amount: money(monthly * 12) }]}
+        total={{ label: t.total, amount: money(monthly) }}
       />
-      <p className="text-small text-subtle mt-4">
-        Commission is {commission}% of the subscription price excluding applicable taxes. Actual
-        amounts may vary.
-      </p>
+      <p className="text-small text-subtle mt-4">{fill(t.note, { c: commission })}</p>
     </InvoicePaper>
   );
 }

@@ -3,31 +3,24 @@
 > **Generated, don't edit by hand.** Rules: [RULES.md](../RULES.md); pages and briefs:
 > `seo/pages/`; then `npm run pages`. Back to the [plan](../PLAN.md).
 
-**50 done · 263 planned**
+**65 done · 247 planned**
 
 ## Direction
 
 URL, key, sections, what these pages can and can't do, links and languages: [RULES.md § T · Trade templates](../RULES.md#t--trade-templates).
 
-## Done (50): don't build these again
+## Done (65): don't build these again
 
-**T1** `photography` photography invoice template · **T2** `plumbing` plumbing invoice template · **T3** `hvac` hvac invoice template · **T4** `freelance-design` graphic design invoice template · **T5** `handyman` handyman invoice template · **T6** `videography` videography invoice template · **T7** `landscaping` landscaping invoice template · **T8** `consulting` consulting invoice template · **T9** `cleaning-services` cleaning invoice template · **T10** `auto-detailing` auto detailing invoice template · **T11** `electrician` electrician invoice template · **T12** `construction` construction invoice template · **T13** `roofing` roofing invoice template · **T14** `painting` painting invoice template · **T15** `web-development` web development invoice template · **T16** `personal-training` personal trainer invoice template · **T17** `tutoring` tutoring invoice template · **T18** `catering` catering invoice template · **T19** `moving` moving company invoice template · **T20** `pest-control` pest control invoice template · **T21** `virtual-assistant` virtual assistant invoice template · **T22** `pet-sitting` pet sitting invoice template · **T23** `makeup-artist` makeup artist invoice template · **T24** `carpentry` carpentry invoice template · **T25** `flooring` flooring invoice template · **T26** `tile-installation` tile installation invoice template · **T27** `drywall` drywall invoice template · **T28** `masonry` masonry invoice template · **T29** `fence-installation` fence installation invoice template · **T30** `pool-service` pool service invoice template · **T31** `window-cleaning` window cleaning invoice template · **T32** `pressure-washing` pressure washing invoice template · **T33** `tree-service` tree service invoice template · **T34** `snow-removal` snow removal invoice template · **T35** `locksmith` locksmith invoice template · **T36** `appliance-repair` appliance repair invoice template · **T37** `junk-removal` junk removal invoice template · **T38** `carpet-cleaning` carpet cleaning invoice template · **T39** `interior-design` interior design invoice template · **T40** `remodeling` remodeling invoice template · **T41** `garage-door-repair` garage door repair invoice template · **T42** `dj` dj invoice template · **T43** `event-planning` event planner invoice template · **T44** `florist` florist invoice template · **T45** `massage-therapy` massage therapy invoice template · **T46** `translation` translation invoice template · **T47** `copywriting` copywriter invoice template · **T48** `social-media-management` social media manager invoice template · **T49** `music-lessons` music teacher invoice template · **T50** `bookkeeping` bookkeeping invoice template
+**T1** `photography` photography invoice template · **T2** `plumbing` plumbing invoice template · **T3** `hvac` hvac invoice template · **T4** `freelance-design` graphic design invoice template · **T5** `handyman` handyman invoice template · **T6** `videography` videography invoice template · **T7** `landscaping` landscaping invoice template · **T8** `consulting` consulting invoice template · **T9** `cleaning-services` cleaning invoice template · **T10** `auto-detailing` auto detailing invoice template · **T11** `electrician` electrician invoice template · **T12** `construction` construction invoice template · **T13** `roofing` roofing invoice template · **T14** `painting` painting invoice template · **T15** `web-development` web development invoice template · **T16** `personal-training` personal trainer invoice template · **T17** `tutoring` tutoring invoice template · **T18** `catering` catering invoice template · **T19** `moving` moving company invoice template · **T20** `pest-control` pest control invoice template · **T21** `virtual-assistant` virtual assistant invoice template · **T22** `pet-sitting` pet sitting invoice template · **T23** `makeup-artist` makeup artist invoice template · **T24** `carpentry` carpentry invoice template · **T25** `flooring` flooring invoice template · **T26** `tile-installation` tile installation invoice template · **T27** `drywall` drywall invoice template · **T28** `masonry` masonry invoice template · **T29** `fence-installation` fence installation invoice template · **T30** `pool-service` pool service invoice template · **T31** `window-cleaning` window cleaning invoice template · **T32** `pressure-washing` pressure washing invoice template · **T33** `tree-service` tree service invoice template · **T34** `snow-removal` snow removal invoice template · **T35** `locksmith` locksmith invoice template · **T36** `appliance-repair` appliance repair invoice template · **T37** `junk-removal` junk removal invoice template · **T38** `carpet-cleaning` carpet cleaning invoice template · **T39** `interior-design` interior design invoice template · **T40** `remodeling` remodeling invoice template · **T41** `garage-door-repair` garage door repair invoice template · **T42** `dj` dj invoice template · **T43** `event-planning` event planner invoice template · **T44** `florist` florist invoice template · **T45** `massage-therapy` massage therapy invoice template · **T46** `translation` translation invoice template · **T47** `copywriting` copywriter invoice template · **T48** `social-media-management` social media manager invoice template · **T49** `music-lessons` music teacher invoice template · **T50** `bookkeeping` bookkeeping invoice template · **T141** `auto-repair` auto repair invoice template · **T142** `auto-body` auto body invoice template · **T143** `dog-grooming` dog grooming invoice template · **T144** `hair-salon` hair salon invoice template · **T145** `architect` architect invoice template · **T146** `real-estate` real estate invoice template · **T147** `equipment-rental` equipment rental invoice template · **T148** `private-investigator` private investigator invoice template · **T149** `phone-repair` phone repair invoice template · **T151** `upholstery` upholstery invoice template · **T152** `life-coaching` life coach invoice template · **T153** `bartending` bartending invoice template · **T154** `plastering` plastering invoice template · **T155** `concrete` concrete invoice template · **T156** `event-venue` event venue invoice template
 
-## Planned (263)
+## Planned (247)
 
 ### T51–T60: 10 trades: notary, home inspection, IT services … (10)
-
-#### T51 · /templates/notary
-
-- **Key:** notary invoice template · also: mobile notary invoice; loan signing invoice
-- **Group:** T51–T60 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** en-only
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Mobile notaries and loan signing agents: fees per notarial act are capped by state law (each state publishes its maximum; check and say "check your state's fee schedule"), travel fees billed separately, loan signings paid by signing services or title companies (often net 30), printing and courier fees. Sample: a loan signing with travel and printing. FAQs: can I charge travel, what's the maximum fee, who pays a loan signing, what to put on the invoice.
-- **Notes:** industry: notaries; en-only: in DE, FR, ES, IT and NL a notary is a state-appointed lawyer with fees set by law, not a mobile signing service
 
 #### T52 · /templates/home-inspection
 
 - **Key:** home inspection invoice template · also: home inspector invoice; inspection report invoice
-- **Group:** T51–T60 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
+- **Group:** T51–T60 · **Score:** 4 (search results 2026-11-28: many dedicated pages (waveapps.com, freshbooks.com, invoicequick.com)) · **Intent:** template (download/fill) · **Languages:** yes
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Home inspectors: the base fee by square footage and age, add-ons (radon, sewer scope, mold, wood-destroying insects), re-inspection fees, payment due at or before the inspection, buyer vs agent paying, report delivery terms. Sample: a 2,400 sq ft inspection with radon and a sewer scope.
 - **Don't write about:** Pest treatment itself (owned by /templates/pest-control): a wood-destroying insect report is mentioned, not explained.
 - **Notes:** industry: home-inspectors
@@ -35,11 +28,18 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 #### T53 · /templates/it-services
 
 - **Key:** it services invoice template · also: computer repair invoice template; it support invoice
-- **Group:** T51–T60 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
+- **Group:** T51–T60 · **Score:** 4 (search results 2026-11-28: many dedicated pages (quickbooks.intuit.com, invoicesimple.com, getharvest.com); split across IT support, consulting, managed IT) · **Intent:** template (download/fill) · **Languages:** yes
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. IT support and computer repair: hourly support (remote vs on-site, minimum charge), managed services per device or user per month, hardware and licenses resold (with markup, warranty), project work. Sample: a small-office month with 12 managed devices, an on-site visit and a laptop.
 - **Don't write about:** Websites and web projects (owned by /templates/web-development).
 - **Already covered (link, don't repeat):** /templates/service-invoice (“service invoice template”) · /templates/pool-service (“pool service invoice template”) · /templates/tree-service (“tree service invoice template”)
 - **Notes:** industry: it-technicians
+
+#### T51 · /templates/notary
+
+- **Key:** notary invoice template · also: mobile notary invoice; loan signing invoice
+- **Group:** T51–T60 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** en-only
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Mobile notaries and loan signing agents: fees per notarial act are capped by state law (each state publishes its maximum; check and say "check your state's fee schedule"), travel fees billed separately, loan signings paid by signing services or title companies (often net 30), printing and courier fees. Sample: a loan signing with travel and printing. FAQs: can I charge travel, what's the maximum fee, who pays a loan signing, what to put on the invoice.
+- **Notes:** industry: notaries; en-only: in DE, FR, ES, IT and NL a notary is a state-appointed lawyer with fees set by law, not a mobile signing service
 
 #### T54 · /templates/drone-services
 
@@ -53,7 +53,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 #### T55 · /templates/tattoo
 
 - **Key:** tattoo invoice template · also: tattoo artist invoice; tattoo receipt
-- **Group:** T51–T60 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
+- **Group:** T51–T60 · **Score:** 3 (search results 2026-11-28: some dedicated pages (novo.co, paperform.co, invoicebloom.io); deposit-focused; drifts to receipts) · **Intent:** template (download/fill) · **Languages:** yes
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Tattoo artists and studios: hourly vs a set price per piece, the booking deposit (non-refundable, applied to the final price), touch-up policy, design fees for custom work, multi-session pieces, cash tips. Sample: a two-session half sleeve with a deposit applied.
 - **Don't write about:** Makeup and beauty services (owned by /templates/makeup-artist).
 - **Notes:** industry: tattoo-artists
@@ -81,6 +81,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Group:** T51–T60 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Dog trainers: session packages (6 sessions paid up front), private vs group classes, board-and-train programs, behavior consults, travel. Sample: a 6-session package plus an evaluation.
 - **Don't write about:** Walks, sitting and grooming (owned by /templates/pet-sitting).
+- **Already covered (link, don't repeat):** /templates/dog-grooming (“dog grooming invoice template”)
 - **Notes:** industry: dog-trainers
 
 #### T59 · /templates/musician
@@ -251,6 +252,20 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 
 ### T81–T100: Makers, repair, transport, events (20)
 
+#### T91 · /templates/towing
+
+- **Key:** towing invoice template · also: tow truck invoice
+- **Group:** T81–T100 · **Score:** 4 (search results 2026-11-28: many dedicated pages (waveapps.com, freshbooks.com, invoicesimple.com)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Hook-up fee, per mile, storage per day, after-hours and winching; rates are capped in some cities and states (hedge).
+- **Notes:** industry: towing-companies
+
+#### T93 · /templates/trucking
+
+- **Key:** trucking invoice template · also: owner operator invoice; freight invoice
+- **Group:** T81–T100 · **Score:** 4 (search results 2026-11-28: many dedicated pages (xero.com, freshbooks.com, waveapps.com)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Rate confirmation and load number, detention, lumper fees, fuel surcharge, the bill of lading number; factoring companies (mention).
+- **Notes:** industry: owner-operators
+
 #### T81 · /templates/welding
 
 - **Key:** welding invoice template · also: mobile welding invoice
@@ -291,7 +306,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Key:** jewelry repair invoice template · also: jeweler invoice
 - **Group:** T81–T100 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Sizing, stone setting, soldering, cleaning, the item's description and insured value on the invoice (hedge appraisals).
-- **Already covered (link, don't repeat):** /templates/appliance-repair (“appliance repair invoice template”)
+- **Already covered (link, don't repeat):** /templates/appliance-repair (“appliance repair invoice template”) · /templates/auto-repair (“auto repair invoice template”) · /templates/phone-repair (“phone repair invoice template”)
 - **Notes:** industry: jewelers
 
 #### T87 · /templates/bike-repair
@@ -299,7 +314,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Key:** bike repair invoice template · also: bicycle repair invoice
 - **Group:** T81–T100 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Tune-up levels, parts and labor, e-bike work, pickup and delivery.
-- **Already covered (link, don't repeat):** /templates/appliance-repair (“appliance repair invoice template”)
+- **Already covered (link, don't repeat):** /templates/appliance-repair (“appliance repair invoice template”) · /templates/auto-repair (“auto repair invoice template”) · /templates/phone-repair (“phone repair invoice template”)
 - **Notes:** industry: bike-mechanics
 
 #### T88 · /templates/small-engine-repair
@@ -314,7 +329,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Key:** boat repair invoice template · also: marine service invoice
 - **Group:** T81–T100 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Haul-out and launch, engine hours, bottom paint, winterization, storage per month.
-- **Already covered (link, don't repeat):** /templates/appliance-repair (“appliance repair invoice template”)
+- **Already covered (link, don't repeat):** /templates/appliance-repair (“appliance repair invoice template”) · /templates/auto-repair (“auto repair invoice template”) · /templates/phone-repair (“phone repair invoice template”)
 - **Notes:** industry: marine-mechanics
 
 #### T90 · /templates/rv-repair
@@ -322,15 +337,8 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Key:** rv repair invoice template · also: mobile rv repair invoice
 - **Group:** T81–T100 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Mobile trip charge, roof sealing, appliances, parts with lead times.
-- **Already covered (link, don't repeat):** /templates/appliance-repair (“appliance repair invoice template”)
+- **Already covered (link, don't repeat):** /templates/appliance-repair (“appliance repair invoice template”) · /templates/auto-repair (“auto repair invoice template”) · /templates/phone-repair (“phone repair invoice template”)
 - **Notes:** industry: rv-technicians
-
-#### T91 · /templates/towing
-
-- **Key:** towing invoice template · also: tow truck invoice
-- **Group:** T81–T100 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Hook-up fee, per mile, storage per day, after-hours and winching; rates are capped in some cities and states (hedge).
-- **Notes:** industry: towing-companies
 
 #### T92 · /templates/courier
 
@@ -338,13 +346,6 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Group:** T81–T100 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per delivery or zone, mileage, waiting time, rush and after-hours, monthly statements for business clients.
 - **Notes:** industry: couriers
-
-#### T93 · /templates/trucking
-
-- **Key:** trucking invoice template · also: owner operator invoice; freight invoice
-- **Group:** T81–T100 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Rate confirmation and load number, detention, lumper fees, fuel surcharge, the bill of lading number; factoring companies (mention).
-- **Notes:** industry: owner-operators
 
 #### T94 · /templates/limousine-service
 
@@ -366,14 +367,8 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Key:** party rental invoice template · also: event rental invoice
 - **Group:** T81–T100 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Items per day (tents, tables, chairs), delivery and setup, a damage deposit, late returns.
+- **Already covered (link, don't repeat):** /templates/equipment-rental (“equipment rental invoice template”)
 - **Notes:** industry: party-rental-companies
-
-#### T97 · /templates/wedding-officiant
-
-- **Key:** wedding officiant invoice template · also: officiant invoice
-- **Group:** T81–T100 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Ceremony fee, rehearsal, travel, custom ceremony writing, filing the license (rules vary).
-- **Notes:** industry: officiants
 
 #### T98 · /templates/illustration
 
@@ -398,7 +393,44 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per episode, editing and mixing, show notes, hosting passed through.
 - **Notes:** industry: podcast-producers
 
+#### T97 · /templates/wedding-officiant
+
+- **Key:** wedding officiant invoice template · also: officiant invoice
+- **Group:** T81–T100 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Ceremony fee, rehearsal, travel, custom ceremony writing, filing the license (rules vary).
+- **Notes:** industry: officiants
+
 ### T101–T120: Professional, wellness, care (20)
+
+#### T107 · /templates/attorney
+
+- **Key:** attorney invoice template · also: legal invoice; law firm invoice
+- **Group:** T101–T120 · **Score:** 4 (search results 2026-11-28: many dedicated pages (waveapps.com, freshbooks.com, invoicesimple.com); 'legal invoice' variants too) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Hourly in tenths of an hour, costs advanced, flat-fee matters; client trust (IOLTA) accounting is not something Invoicor does: say so; ethics rules vary by state.
+- **Notes:** industry: lawyers
+
+#### T108 · /templates/property-management
+
+- **Key:** property management invoice template · also: property manager invoice
+- **Group:** T101–T120 · **Score:** 4 (search results 2026-11-28: many dedicated pages (quickbooks.intuit.com, hellobonsai.com, clickup.com); managers billing owners) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Management fee as a % of rent, leasing fees, maintenance passed through, owner statements.
+- **Notes:** industry: property-managers
+
+#### T109 · /templates/rent
+
+- **Key:** rent invoice template · also: rent receipt; monthly rent invoice
+- **Group:** T101–T120 · **Score:** 4 (search results 2026-11-28: many dedicated pages (waveapps.com, freshbooks.com, smallpdf.com); landlords billing tenants) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Monthly rent, utilities, late fees (state caps; hedge), deposits; in the app, duplicate each month.
+- **Don't write about:** Property management fees (owned by /templates/property-management).
+- **Notes:** industry: landlords
+
+#### T111 · /templates/therapy
+
+- **Key:** therapist invoice template · also: counseling invoice; superbill template
+- **Group:** T101–T120 · **Score:** 4 (search results 2026-11-28: many dedicated pages (waveapps.com, getharvest.com, hellobonsai.com); private-pay therapy) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Session fees, a superbill for out-of-network clients (diagnosis and procedure codes; hedge), minimal health details; never claim HIPAA compliance.
+- **Already covered (link, don't repeat):** /industries/massage-therapists (“invoice app for massage therapists”)
+- **Notes:** industry: therapists
 
 #### T101 · /templates/seo-services
 
@@ -443,32 +475,10 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 #### T106 · /templates/tax-preparation
 
 - **Key:** tax preparation invoice template · also: tax preparer invoice
-- **Group:** T101–T120 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** en-only
+- **Group:** T101–T120 · **Score:** 3 (search results 2026-11-28: some dedicated pages (clickup.com, invoicequick.com, signnow.com); drifts to generic 'tax invoice' designs) · **Intent:** template (download/fill) · **Languages:** en-only
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per return and per form or schedule, state returns, e-filing; preparers need a PTIN in the US (hedge).
 - **Don't write about:** Bookkeeping (owned by /templates/bookkeeping).
 - **Notes:** industry: tax-preparers; en-only: US-style tax preparation; elsewhere fees are often regulated (Germany: StBVV)
-
-#### T107 · /templates/attorney
-
-- **Key:** attorney invoice template · also: legal invoice; law firm invoice
-- **Group:** T101–T120 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Hourly in tenths of an hour, costs advanced, flat-fee matters; client trust (IOLTA) accounting is not something Invoicor does: say so; ethics rules vary by state.
-- **Notes:** industry: lawyers
-
-#### T108 · /templates/property-management
-
-- **Key:** property management invoice template · also: property manager invoice
-- **Group:** T101–T120 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Management fee as a % of rent, leasing fees, maintenance passed through, owner statements.
-- **Notes:** industry: property-managers
-
-#### T109 · /templates/rent
-
-- **Key:** rent invoice template · also: rent receipt; monthly rent invoice
-- **Group:** T101–T120 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Monthly rent, utilities, late fees (state caps; hedge), deposits; in the app, duplicate each month.
-- **Don't write about:** Property management fees (owned by /templates/property-management).
-- **Notes:** industry: landlords
 
 #### T110 · /templates/security-guard
 
@@ -476,14 +486,6 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Group:** T101–T120 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Hourly per guard, armed or unarmed, overtime and holidays, event security.
 - **Notes:** industry: security-companies
-
-#### T111 · /templates/therapy
-
-- **Key:** therapist invoice template · also: counseling invoice; superbill template
-- **Group:** T101–T120 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Session fees, a superbill for out-of-network clients (diagnosis and procedure codes; hedge), minimal health details; never claim HIPAA compliance.
-- **Already covered (link, don't repeat):** /industries/massage-therapists (“invoice app for massage therapists”)
-- **Notes:** industry: therapists
 
 #### T112 · /templates/nutrition
 
@@ -520,12 +522,13 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Group:** T101–T120 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Private sessions, camps and clinics, team fees.
 - **Don't write about:** Personal training (owned by /templates/personal-training).
+- **Already covered (link, don't repeat):** /templates/life-coaching (“life coach invoice template”)
 - **Notes:** industry: sports-coaches
 
 #### T117 · /templates/babysitting
 
 - **Key:** babysitting invoice template · also: nanny invoice
-- **Group:** T101–T120 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
+- **Group:** T101–T120 · **Score:** 3 (search results 2026-11-28: some dedicated pages (clickup.com, hellobonsai.com, template.net); no big invoicing brand: better odds) · **Intent:** template (download/fill) · **Languages:** yes
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Hourly, extra children, late nights; a nanny working regularly for one family may be a household employee (hedge: check the tax rules).
 - **Notes:** industry: babysitters
 
@@ -536,22 +539,29 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Non-medical home care by the hour, overnights, mileage, errands; no medical claims.
 - **Notes:** industry: caregivers
 
-#### T119 · /templates/doula
-
-- **Key:** doula invoice template · also: birth doula invoice
-- **Group:** T101–T120 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. The birth package, the deposit, on-call period, postpartum hours.
-- **Notes:** industry: doulas
-
 #### T120 · /templates/barber
 
 - **Key:** barber invoice template · also: barbershop invoice
-- **Group:** T101–T120 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
+- **Group:** T101–T120 · **Score:** 3 (search results 2026-11-28: some dedicated pages (clickup.com, novo.co, invoicequick.com); drifts to hair stylist and unrelated pages) · **Intent:** template (download/fill) · **Languages:** yes
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Chair rental vs commission, house calls and events, products.
 - **Don't write about:** Hair and makeup for events (owned by /templates/makeup-artist).
 - **Notes:** industry: barbers
 
+#### T119 · /templates/doula
+
+- **Key:** doula invoice template · also: birth doula invoice
+- **Group:** T101–T120 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. The birth package, the deposit, on-call period, postpartum hours.
+- **Notes:** industry: doulas
+
 ### T121–T140: Beauty, creative, specialist (20)
+
+#### T128 · /templates/content-creator
+
+- **Key:** content creator invoice template · also: influencer invoice; ugc invoice
+- **Group:** T121–T140 · **Score:** 4 (search results 2026-11-28 for its secondary key 'influencer invoice template': many dedicated pages (invoicesimple.com, hellobonsai.com, clickup.com); consider it as the primary key at the gate) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Deliverables per post or video, usage rights and term, exclusivity, whitelisting.
+- **Notes:** industry: content-creators
 
 #### T121 · /templates/nail-technician
 
@@ -603,13 +613,6 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Group:** T121–T140 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Day rates for events, equipment, load-in and overtime.
 - **Notes:** industry: sound-engineers
-
-#### T128 · /templates/content-creator
-
-- **Key:** content creator invoice template · also: influencer invoice; ugc invoice
-- **Group:** T121–T140 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Deliverables per post or video, usage rights and term, exclusivity, whitelisting.
-- **Notes:** industry: content-creators
 
 #### T129 · /templates/proofreading
 
@@ -668,7 +671,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Group:** T121–T140 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Glass by size and type, labor, board-ups and emergencies.
 - **Don't write about:** Window installation (owned by /templates/window-installation).
-- **Already covered (link, don't repeat):** /templates/appliance-repair (“appliance repair invoice template”)
+- **Already covered (link, don't repeat):** /templates/appliance-repair (“appliance repair invoice template”) · /templates/auto-repair (“auto repair invoice template”) · /templates/phone-repair (“phone repair invoice template”)
 - **Notes:** industry: glaziers
 
 #### T137 · /templates/wildlife-removal
@@ -679,13 +682,6 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Don't write about:** Insects and rodents (owned by /templates/pest-control).
 - **Already covered (link, don't repeat):** /templates/snow-removal (“snow removal invoice template”) · /templates/junk-removal (“junk removal invoice template”)
 - **Notes:** industry: wildlife-removal-companies
-
-#### T138 · /templates/aquarium-maintenance
-
-- **Key:** aquarium maintenance invoice template · also: aquarium service invoice
-- **Group:** T121–T140 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Monthly service visits, livestock and equipment, setups.
-- **Notes:** industry: aquarium-services
 
 #### T139 · /templates/land-surveying
 
@@ -701,139 +697,12 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Hourly or per project, products bought, donation runs.
 - **Notes:** industry: professional-organizers
 
-### T141–T156: Trades with demand of their own: auto repair, auto body, architect … (16)
+#### T138 · /templates/aquarium-maintenance
 
-#### T141 · /templates/auto-repair
-
-- **Key:** auto repair invoice template · also: mechanic invoice template; car repair invoice; garage invoice template
-- **Group:** T141–T156 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Shop or mobile mechanic: parts with part numbers (new, used, OEM or aftermarket), labor by book hours vs actual hours, diagnostic fee, shop supplies fee, the vehicle (year, make, model, VIN, odometer in and out), parts and labor warranty, old parts returned; some states require itemized repair invoices (hedge; e.g. California BAR: cite and date). When it goes live, move the mechanic content off /templates/auto-detailing.
-- **Don't write about:** Detailing (/templates/auto-detailing); body and paint (/templates/auto-body).
-- **Already covered (link, don't repeat):** /templates/auto-detailing (“auto detailing invoice template”) · /templates/appliance-repair (“appliance repair invoice template”)
-- **Notes:** industry: auto-detailing-mechanics
-
-#### T142 · /templates/auto-body
-
-- **Key:** auto body invoice template · also: collision repair invoice; body shop invoice
-- **Group:** T141–T156 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Collision and paint: the insurance claim number and adjuster, the estimate vs supplements, the deductible the customer pays vs the insurer's share, paint and materials per hour, frame time, sublet work (glass, alignment), refinish hours. Sample: an insured repair with a $500 deductible.
-- **Don't write about:** Mechanical repair (/templates/auto-repair); detailing (/templates/auto-detailing).
-- **Already covered (link, don't repeat):** /templates/auto-detailing (“auto detailing invoice template”)
-- **Notes:** industry: auto-body-shops
-
-#### T143 · /templates/dog-grooming
-
-- **Key:** dog grooming invoice template · also: pet grooming invoice; grooming invoice
-- **Group:** T141–T156 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per dog by size and coat (bath, full groom, hand strip), add-ons (nails, teeth, de-shedding, flea bath), matting and behaviour surcharges, the mobile van fee, no-show policy, a multi-dog discount. Sample: two dogs.
-- **Don't write about:** Pet sitting and walking (/templates/pet-sitting); training (/templates/dog-training).
-- **Notes:** industry: dog-groomers
-
-#### T144 · /templates/hair-salon
-
-- **Key:** hair salon invoice template · also: salon invoice; hair stylist invoice
-- **Group:** T141–T156 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. When a salon or stylist invoices instead of ringing up at the till: bridal and event hair on location, B2B work (shoots, theatre), weekly booth or chair rent the owner invoices to renters, product sales taxed apart. Say plainly that everyday salon sales are till receipts. Sample: 4 weeks of booth rent + a wedding party.
-- **Don't write about:** Makeup (/templates/makeup-artist); barbering (/templates/barber).
-- **Notes:** industry: hair-stylists
-
-#### T145 · /templates/architect
-
-- **Key:** architect invoice template · also: architectural services invoice; architecture invoice
-- **Group:** T141–T156 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Fees by phase (schematic design, design development, construction documents, bidding, construction administration) as a % of a fixed fee or of construction cost, or hourly; reimbursables at cost or with a multiplier; additional services by agreement. Sample: phase 2 at 40% of a $30,000 fee. Fee rules vary by country (Germany's HOAI: the local version; hedge).
-- **Don't write about:** Interior design (/templates/interior-design); construction billing (/templates/construction-progress-invoice).
-- **Notes:** industry: architects
-
-#### T146 · /templates/real-estate
-
-- **Key:** real estate invoice template · also: real estate commission invoice; realtor invoice template; commission invoice
-- **Group:** T141–T156 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Agents and brokers invoicing a brokerage, a seller or a developer: the property, sale price, commission rate and split (agent and brokerage, co-op), referral fees, closing date; or flat-fee services. Who pays and how much is negotiated and varies by state and country (US: buyer-agent pay since the 2024 NAR settlement: cite and date). Sample: a 2.5% side on a $400,000 sale, a 70/30 split.
-- **Don't write about:** Property management (/templates/property-management); rent (/templates/rent); the math (the commission calculator).
-- **Notes:** industry: real-estate-agents
-
-#### T147 · /templates/equipment-rental
-
-- **Key:** equipment rental invoice template · also: rental equipment invoice; tool rental invoice
-- **Group:** T141–T156 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Construction and tool rental: day, week and 4-week rates (and when the cheaper rate applies), delivery and pickup, fuel and cleaning charges, damage waiver, hour meter in and out, the deposit, late returns. Sample: a mini excavator for 9 days (a week + 2 days).
-- **Don't write about:** Party and event rentals (/templates/party-rentals); photo booths (/templates/photo-booth-rental).
-- **Notes:** industry: equipment-rental-companies
-
-#### T148 · /templates/private-investigator
-
-- **Key:** private investigator invoice template · also: pi invoice; investigation invoice
-- **Group:** T141–T156 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. A retainer, then hourly: surveillance hours, report writing, mileage, database search fees, court time; the licence number many US states require on documents (hedge per state); describe the work without exposing the subject. Sample: 12 h surveillance, 2 h report, 140 miles, database fees.
-- **Don't write about:** Security guards (/templates/security-guard).
-- **Notes:** industry: private-investigators
-
-#### T149 · /templates/phone-repair
-
-- **Key:** phone repair invoice template · also: cell phone repair invoice; screen repair invoice
-- **Group:** T141–T156 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per repair: the device (model, IMEI or serial), the fault, parts (OEM or aftermarket screen, battery), labor or a flat price, a diagnostic fee if not repaired, the part's warranty, data-loss and water-damage disclaimers. Sample: a screen + battery.
-- **Don't write about:** IT support for businesses (/templates/it-services); appliance repair (/templates/appliance-repair).
-- **Already covered (link, don't repeat):** /templates/appliance-repair (“appliance repair invoice template”)
-- **Notes:** industry: it-technicians
-
-#### T150 · /templates/furniture-assembly
-
-- **Key:** furniture assembly invoice template · also: flat pack assembly invoice
-- **Group:** T141–T156 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per item (bed, wardrobe, desk: the box's piece count as a guide) or hourly with a minimum, wall anchoring, packaging removal, travel; client-supplied items and missing parts in the terms. Sample: 4 items for a move-in.
-- **Don't write about:** Handyman work in general (/templates/handyman); custom furniture making (/templates/custom-furniture).
-- **Notes:** industry: none (link /templates/handyman as related)
-
-#### T151 · /templates/upholstery
-
-- **Key:** upholstery invoice template · also: reupholstery invoice; upholsterer invoice
-- **Group:** T141–T156 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Labor per piece by type (dining seat, armchair, sofa), fabric by the yard or metre (supplied, or the customer's own with a COM fee), foam and webbing, pickup and delivery, a deposit for the fabric. Sample: a sofa + 6 dining seats.
-- **Don't write about:** Furniture making (/templates/custom-furniture).
-- **Notes:** industry: furniture-makers
-
-#### T152 · /templates/life-coaching
-
-- **Key:** life coach invoice template · also: coaching invoice template; coaching session invoice
-- **Group:** T141–T156 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Packages (6 or 12 sessions), single sessions, programmes paid in instalments, cancellation and no-show rules, VAT on coaching (hedge). Not therapy: no health claims. Sample: a 6-session package in 2 instalments.
-- **Don't write about:** Business consulting (/templates/consulting); therapy (/templates/therapy); sports coaching (/templates/sports-coaching).
-- **Notes:** industry: life-coaches
-
-#### T153 · /templates/bartending
-
-- **Key:** bartending invoice template · also: bartender invoice; mobile bar invoice
-- **Group:** T141–T156 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Event bartending: hours × bartenders with a minimum, setup and breakdown, a bar package per guest when the bartender supplies the drinks (licensing rules vary: hedge), mixers and ice, glassware rental, travel, a gratuity line. Sample: a 120-guest wedding, 2 bartenders, 5 hours.
-- **Don't write about:** Catering food service (/templates/catering).
-- **Notes:** industry: bartenders
-
-#### T154 · /templates/plastering
-
-- **Key:** plastering invoice template · also: plasterer invoice; stucco invoice
-- **Group:** T141–T156 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Skim coat vs full replaster by area, patching per item, ceilings and coving, drying time between coats, materials (bags, beads), access and scaffolding; UK and EU plastering, US stucco and veneer plaster. Sample: replaster a room and skim the ceiling.
-- **Don't write about:** Drywall hanging and taping (/templates/drywall).
-- **Notes:** industry: plasterers
-
-#### T155 · /templates/concrete
-
-- **Key:** concrete invoice template · also: concrete contractor invoice; concrete work invoice
-- **Group:** T141–T156 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Flatwork: slab or driveway by square foot and thickness, cubic yards poured, rebar or mesh, forms, finish (broom, stamped, exposed aggregate), removing the old slab, pump-truck and short-load fees, curing time. Sample: a 600 sq ft driveway.
-- **Don't write about:** Brick, block and stone (/templates/masonry); the volume math (/tools/concrete-cost-calculator).
-- **Notes:** industry: concrete-contractors
-
-#### T156 · /templates/event-venue
-
-- **Key:** event venue invoice template · also: venue rental invoice; venue hire invoice
-- **Group:** T141–T156 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Venue hire: date and hours (setup and breakdown time), the fee by day or hour, a food and beverage minimum, service charge vs gratuity, security and cleaning fees, the damage deposit, the payment schedule (deposit at booking, balance before the event). Sample: a Saturday wedding.
-- **Don't write about:** Event planning (/templates/event-planning); party rentals (/templates/party-rentals).
-- **Already covered (link, don't repeat):** /templates/event-planning (“event planner invoice template”)
-- **Notes:** industry: event-venues
+- **Key:** aquarium maintenance invoice template · also: aquarium service invoice
+- **Group:** T121–T140 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Monthly service visits, livestock and equipment, setups.
+- **Notes:** industry: aquarium-services
 
 ### T157–T174: Home systems and specialist contractors (18)
 
@@ -868,7 +737,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Group:** T157–T174 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Piers per unit (push, helical), crack repair per linear foot, engineer's report, permits, the transferable warranty, progress or deposit billing on big jobs (link B items). Sample: 8 helical piers.
 - **Don't write about:** Waterproofing (/templates/basement-waterproofing); concrete flatwork (/templates/concrete).
-- **Already covered (link, don't repeat):** /templates/appliance-repair (“appliance repair invoice template”)
+- **Already covered (link, don't repeat):** /templates/appliance-repair (“appliance repair invoice template”) · /templates/auto-repair (“auto repair invoice template”) · /templates/phone-repair (“phone repair invoice template”)
 - **Notes:** industry: foundation-repair-companies
 
 #### T161 · /templates/basement-waterproofing
@@ -877,23 +746,6 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Group:** T157–T174 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Interior drain tile per linear foot, sump pump and battery backup, wall membrane, exterior excavation if any, crawl space encapsulation, warranty terms. Sample: 60 ft drain tile + sump.
 - **Don't write about:** Foundation repair (/templates/foundation-repair); water damage cleanup (/templates/water-damage-restoration).
-- **Notes:** industry: general-contractors
-
-#### T162 · /templates/radon-mitigation
-
-- **Key:** radon mitigation invoice template · also: radon system installation invoice; radon testing invoice
-- **Group:** T157–T174 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Testing (short-term kit vs continuous monitor), the sub-slab system (fan, piping, sealing), post-mitigation test, the licence or certification many states and countries require (hedge; e.g. US EPA guidance, Sweden's radon rules: cite and date). Sample: test + system + retest.
-- **Don't write about:** Home inspection (/templates/home-inspection).
-- **Notes:** industry: general-contractors
-
-#### T163 · /templates/asbestos-removal
-
-- **Key:** asbestos removal invoice template · also: asbestos abatement invoice; asbestos survey invoice
-- **Group:** T157–T174 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Survey and sampling (lab fees per sample), containment, removal per square foot, licensed disposal with the waste consignment note, air clearance testing; licensing and notification rules (hedge, cite the regulator). Sample: survey + removal of a ceiling.
-- **Don't write about:** Demolition (/templates/demolition); mold (/templates/mold-remediation).
-- **Already covered (link, don't repeat):** /templates/snow-removal (“snow removal invoice template”) · /templates/junk-removal (“junk removal invoice template”)
 - **Notes:** industry: general-contractors
 
 #### T164 · /templates/wallpaper-installation
@@ -921,14 +773,6 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Don't write about:** Window installation (/templates/window-installation); interior design (/templates/interior-design).
 - **Already covered (link, don't repeat):** /templates/window-cleaning (“window cleaning invoice template”)
 - **Notes:** industry: none (link 2 related templates)
-
-#### T167 · /templates/christmas-light-installation
-
-- **Key:** christmas light installation invoice template · also: holiday lighting invoice; christmas lights invoice
-- **Group:** T157–T174 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** en-only
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per linear foot of roofline, trees per wrap, lease vs purchase of the lights, takedown and storage in January, a timer, the seasonal deposit. Sample: roofline + 2 trees, takedown included.
-- **Don't write about:** Landscaping (/templates/landscaping); electrical work (/templates/electrician).
-- **Notes:** industry: christmas-light-installers
 
 #### T168 · /templates/fire-protection
 
@@ -962,14 +806,6 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Don't write about:** Chimney cleaning (/templates/chimney-sweep); masonry (/templates/masonry).
 - **Notes:** industry: chimney-sweeps
 
-#### T172 · /templates/home-energy-audit
-
-- **Key:** home energy audit invoice template · also: energy assessment invoice; blower door test invoice
-- **Group:** T157–T174 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. The audit fee by home size, blower door and thermal imaging, the report with recommendations, rebate paperwork (programmes vary: hedge, cite); in the EU the energy certificate (Energieausweis, energielabel) as a local angle. Sample: a full audit + report.
-- **Don't write about:** Insulation work (/templates/insulation); home inspection (/templates/home-inspection).
-- **Notes:** industry: none (link 2 related templates)
-
 #### T173 · /templates/sealcoating
 
 - **Key:** sealcoating invoice template · also: driveway sealing invoice; asphalt sealcoating invoice
@@ -978,10 +814,43 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Don't write about:** New asphalt (/templates/asphalt-paving); line striping (/templates/parking-lot-striping).
 - **Notes:** industry: paving-contractors
 
+#### T162 · /templates/radon-mitigation
+
+- **Key:** radon mitigation invoice template · also: radon system installation invoice; radon testing invoice
+- **Group:** T157–T174 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Testing (short-term kit vs continuous monitor), the sub-slab system (fan, piping, sealing), post-mitigation test, the licence or certification many states and countries require (hedge; e.g. US EPA guidance, Sweden's radon rules: cite and date). Sample: test + system + retest.
+- **Don't write about:** Home inspection (/templates/home-inspection).
+- **Notes:** industry: general-contractors
+
+#### T163 · /templates/asbestos-removal
+
+- **Key:** asbestos removal invoice template · also: asbestos abatement invoice; asbestos survey invoice
+- **Group:** T157–T174 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Survey and sampling (lab fees per sample), containment, removal per square foot, licensed disposal with the waste consignment note, air clearance testing; licensing and notification rules (hedge, cite the regulator). Sample: survey + removal of a ceiling.
+- **Don't write about:** Demolition (/templates/demolition); mold (/templates/mold-remediation).
+- **Already covered (link, don't repeat):** /templates/snow-removal (“snow removal invoice template”) · /templates/junk-removal (“junk removal invoice template”)
+- **Notes:** industry: general-contractors
+
+#### T167 · /templates/christmas-light-installation
+
+- **Key:** christmas light installation invoice template · also: holiday lighting invoice; christmas lights invoice
+- **Group:** T157–T174 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** en-only
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per linear foot of roofline, trees per wrap, lease vs purchase of the lights, takedown and storage in January, a timer, the seasonal deposit. Sample: roofline + 2 trees, takedown included.
+- **Don't write about:** Landscaping (/templates/landscaping); electrical work (/templates/electrician).
+- **Notes:** industry: christmas-light-installers
+
+#### T172 · /templates/home-energy-audit
+
+- **Key:** home energy audit invoice template · also: energy assessment invoice; blower door test invoice
+- **Group:** T157–T174 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. The audit fee by home size, blower door and thermal imaging, the report with recommendations, rebate paperwork (programmes vary: hedge, cite); in the EU the energy certificate (Energieausweis, energielabel) as a local angle. Sample: a full audit + report.
+- **Don't write about:** Insulation work (/templates/insulation); home inspection (/templates/home-inspection).
+- **Notes:** industry: none (link 2 related templates)
+
 #### T174 · /templates/parking-lot-striping
 
 - **Key:** parking lot striping invoice template · also: line striping invoice; pavement marking invoice
-- **Group:** T157–T174 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
+- **Group:** T157–T174 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per stall or per linear foot, accessible stalls and signage (ADA in the US: hedge), stencils, arrows, curb painting, night work. Sample: a 60-stall lot restripe.
 - **Don't write about:** Sealcoating (/templates/sealcoating); paving (/templates/asphalt-paving).
 - **Notes:** industry: paving-contractors
@@ -991,7 +860,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 #### T175 · /templates/janitorial
 
 - **Key:** janitorial invoice template · also: commercial cleaning invoice; office cleaning invoice
-- **Group:** T175–T192 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
+- **Group:** T175–T192 · **Score:** 4 (search results 2026-11-28: many dedicated pages (youraspire.com, hellobonsai.com, workyard.com); commercial-cleaning software vendors) · **Intent:** template (download/fill) · **Languages:** yes
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Contract cleaning for businesses: the monthly contract price by square footage and frequency, supplies included or billed, extra services (carpets, windows, floor stripping) as lines, the service period. Repeat monthly by duplicating the invoice. Sample: an office, 5 nights a week.
 - **Don't write about:** House cleaning (/templates/cleaning-services); the monthly invoice in general (/templates/monthly-invoice).
 - **Notes:** industry: janitorial-companies
@@ -1028,6 +897,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Group:** T175–T192 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. By container size and rental period, tonnage included and overage per ton, prohibited items fees, extra days, the permit for street placement (UK: skip permit). Sample: a 20-yard for 7 days, 1.4 tons over.
 - **Don't write about:** Junk removal (/templates/junk-removal); equipment rental (/templates/equipment-rental).
+- **Already covered (link, don't repeat):** /templates/equipment-rental (“equipment rental invoice template”)
 - **Notes:** industry: dumpster-rental-companies
 
 #### T180 · /templates/portable-toilet-rental
@@ -1038,21 +908,13 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Don't write about:** Septic pumping (/templates/septic-service); party rentals (/templates/party-rentals).
 - **Notes:** industry: portable-toilet-companies
 
-#### T181 · /templates/home-watch
-
-- **Key:** home watch invoice template · also: home watch service invoice; vacation home check invoice
-- **Group:** T175–T192 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** en-only
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Visits per month at a set price, the checklist and report per visit, storm checks, key holding, extra visits and vendor meet-ups billed apart. Sample: a winter season, 2 visits a month.
-- **Don't write about:** Property management (/templates/property-management); house sitting (/templates/house-sitting).
-- **Notes:** industry: property-managers
-
 #### T182 · /templates/estate-sale
 
 - **Key:** estate sale invoice template · also: estate sale company invoice; estate liquidation invoice
 - **Group:** T175–T192 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** en-only
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Commission on gross sales (the rate and any minimum), sale prep and pricing, advertising, clean-out after the sale, the settlement statement to the family. Sample: a 3-day sale, 35% commission.
 - **Don't write about:** Auctions (/templates/auctioneer); senior moves (/templates/senior-move-management).
-- **Already covered (link, don't repeat):** /templates/sales-invoice (“sales invoice template”)
+- **Already covered (link, don't repeat):** /templates/sales-invoice (“sales invoice template”) · /templates/real-estate (“real estate invoice template”)
 - **Notes:** industry: none (link 2 related templates)
 
 #### T183 · /templates/self-storage
@@ -1069,32 +931,8 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Group:** T175–T192 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Hosts billing guests directly (repeat guests, company stays): nights × rate, cleaning fee, deposit, tourist or occupancy tax as its own line (rules vary by city: hedge), the cancellation terms. Sample: 5 nights + cleaning + city tax.
 - **Don't write about:** Long-term rent (/templates/rent); property management fees (/templates/property-management).
+- **Already covered (link, don't repeat):** /templates/equipment-rental (“equipment rental invoice template”)
 - **Notes:** industry: landlords
-
-#### T185 · /templates/graffiti-removal
-
-- **Key:** graffiti removal invoice template · also: graffiti cleaning invoice; anti graffiti coating invoice
-- **Group:** T175–T192 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per square foot by surface, the method (chemical, soda blasting, paint-out with colour match), anti-graffiti coating, recurring removal contracts for businesses and councils. Sample: a shopfront + coating.
-- **Don't write about:** Pressure washing (/templates/pressure-washing).
-- **Already covered (link, don't repeat):** /templates/snow-removal (“snow removal invoice template”) · /templates/junk-removal (“junk removal invoice template”)
-- **Notes:** industry: pressure-washing
-
-#### T186 · /templates/property-preservation
-
-- **Key:** property preservation invoice template · also: foreclosure cleanout invoice; reo property invoice
-- **Group:** T175–T192 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** en-only
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Work orders from banks and servicers: the work order number, before-during-after photos, cleanout per cubic yard, lock changes, winterisation, lawn cuts, bids for repairs; pricing per the client's price sheet. Sample: an initial secure + cleanout.
-- **Don't write about:** Junk removal (/templates/junk-removal); property management (/templates/property-management).
-- **Notes:** industry: property-preservation-companies
-
-#### T187 · /templates/auctioneer
-
-- **Key:** auctioneer invoice template · also: auction services invoice; buyer's premium invoice
-- **Group:** T175–T192 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. The seller's commission, the buyer's premium (who pays what), lotting and cataloguing fees, advertising, the settlement to the seller after the sale; the licence where required (hedge). Sample: an equipment auction settlement.
-- **Don't write about:** Estate sales (/templates/estate-sale).
-- **Notes:** industry: none (link 2 related templates)
 
 #### T188 · /templates/appraisal
 
@@ -1103,23 +941,6 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. The appraisal fee by property type and report form, rush fee, travel, the licence number, who ordered it (lender, AMC, private client); the fee must not depend on the value (hedge). Sample: a private single-family appraisal.
 - **Don't write about:** Home inspection (/templates/home-inspection); real estate agents (/templates/real-estate).
 - **Notes:** industry: appraisers
-
-#### T189 · /templates/concierge
-
-- **Key:** concierge invoice template · also: concierge service invoice; lifestyle management invoice
-- **Group:** T175–T192 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. A monthly membership or hourly, errands and bookings as lines, purchases passed on at cost (receipts; link the reimbursement invoice), a markup only by agreement. Sample: a monthly retainer + 4 errands.
-- **Don't write about:** Virtual assistants (/templates/virtual-assistant); personal shopping (/templates/personal-shopper).
-- **Notes:** industry: none (link 2 related templates)
-
-#### T190 · /templates/personal-shopper
-
-- **Key:** personal shopper invoice template · also: personal styling invoice; wardrobe consultation invoice
-- **Group:** T175–T192 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Hourly or per session, purchases on the client's card vs paid by you and rebilled, the wardrobe edit, returns handled. Sample: a 3-hour shopping session + items rebilled.
-- **Don't write about:** Fashion styling for shoots (/templates/stylist); concierge (/templates/concierge).
-- **Already covered (link, don't repeat):** /templates/personal-training (“personal trainer invoice template”)
-- **Notes:** industry: fashion-stylists
 
 #### T191 · /templates/house-sitting
 
@@ -1130,10 +951,60 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Already covered (link, don't repeat):** /templates/pet-sitting (“pet sitting invoice template”)
 - **Notes:** industry: pet-care
 
+#### T181 · /templates/home-watch
+
+- **Key:** home watch invoice template · also: home watch service invoice; vacation home check invoice
+- **Group:** T175–T192 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** en-only
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Visits per month at a set price, the checklist and report per visit, storm checks, key holding, extra visits and vendor meet-ups billed apart. Sample: a winter season, 2 visits a month.
+- **Don't write about:** Property management (/templates/property-management); house sitting (/templates/house-sitting).
+- **Notes:** industry: property-managers
+
+#### T185 · /templates/graffiti-removal
+
+- **Key:** graffiti removal invoice template · also: graffiti cleaning invoice; anti graffiti coating invoice
+- **Group:** T175–T192 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per square foot by surface, the method (chemical, soda blasting, paint-out with colour match), anti-graffiti coating, recurring removal contracts for businesses and councils. Sample: a shopfront + coating.
+- **Don't write about:** Pressure washing (/templates/pressure-washing).
+- **Already covered (link, don't repeat):** /templates/snow-removal (“snow removal invoice template”) · /templates/junk-removal (“junk removal invoice template”)
+- **Notes:** industry: pressure-washing
+
+#### T186 · /templates/property-preservation
+
+- **Key:** property preservation invoice template · also: foreclosure cleanout invoice; reo property invoice
+- **Group:** T175–T192 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** en-only
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Work orders from banks and servicers: the work order number, before-during-after photos, cleanout per cubic yard, lock changes, winterisation, lawn cuts, bids for repairs; pricing per the client's price sheet. Sample: an initial secure + cleanout.
+- **Don't write about:** Junk removal (/templates/junk-removal); property management (/templates/property-management).
+- **Notes:** industry: property-preservation-companies
+
+#### T187 · /templates/auctioneer
+
+- **Key:** auctioneer invoice template · also: auction services invoice; buyer's premium invoice
+- **Group:** T175–T192 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. The seller's commission, the buyer's premium (who pays what), lotting and cataloguing fees, advertising, the settlement to the seller after the sale; the licence where required (hedge). Sample: an equipment auction settlement.
+- **Don't write about:** Estate sales (/templates/estate-sale).
+- **Notes:** industry: none (link 2 related templates)
+
+#### T189 · /templates/concierge
+
+- **Key:** concierge invoice template · also: concierge service invoice; lifestyle management invoice
+- **Group:** T175–T192 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. A monthly membership or hourly, errands and bookings as lines, purchases passed on at cost (receipts; link the reimbursement invoice), a markup only by agreement. Sample: a monthly retainer + 4 errands.
+- **Don't write about:** Virtual assistants (/templates/virtual-assistant); personal shopping (/templates/personal-shopper).
+- **Notes:** industry: none (link 2 related templates)
+
+#### T190 · /templates/personal-shopper
+
+- **Key:** personal shopper invoice template · also: personal styling invoice; wardrobe consultation invoice
+- **Group:** T175–T192 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Hourly or per session, purchases on the client's card vs paid by you and rebilled, the wardrobe edit, returns handled. Sample: a 3-hour shopping session + items rebilled.
+- **Don't write about:** Fashion styling for shoots (/templates/stylist); concierge (/templates/concierge).
+- **Already covered (link, don't repeat):** /templates/personal-training (“personal trainer invoice template”)
+- **Notes:** industry: fashion-stylists
+
 #### T192 · /templates/senior-move-management
 
 - **Key:** senior move management invoice template · also: senior move manager invoice; downsizing services invoice
-- **Group:** T175–T192 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** en-only
+- **Group:** T175–T192 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** en-only
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Hourly by team member, floor plans for the new home, sorting and downsizing, coordinating movers (their bill apart), unpacking and setup, estate sale or donation handling. Sample: a 3-day downsizing move.
 - **Don't write about:** Moving (/templates/moving); professional organizing (/templates/professional-organizing).
 - **Notes:** industry: movers
@@ -1155,16 +1026,8 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Group:** T193–T207 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Windshield replacement or chip repair, the glass part (OEM or aftermarket), moulding and adhesive, ADAS camera calibration, mobile service, insurance claim and deductible. Sample: a windshield with calibration, insured.
 - **Don't write about:** Window tint (/templates/window-tinting); body shop (/templates/auto-body).
-- **Already covered (link, don't repeat):** /templates/auto-detailing (“auto detailing invoice template”)
+- **Already covered (link, don't repeat):** /templates/auto-detailing (“auto detailing invoice template”) · /templates/auto-repair (“auto repair invoice template”) · /templates/auto-body (“auto body invoice template”)
 - **Notes:** industry: auto-glass-shops
-
-#### T195 · /templates/paintless-dent-repair
-
-- **Key:** paintless dent repair invoice template · also: pdr invoice; hail damage repair invoice
-- **Group:** T193–T207 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per dent by size and location, hail damage per panel from a dent matrix, R&I of trims, insurance claims (supplements). Sample: a hail claim, 4 panels.
-- **Don't write about:** Body and paint (/templates/auto-body).
-- **Notes:** industry: pdr-technicians
 
 #### T196 · /templates/tire-service
 
@@ -1188,7 +1051,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Group:** T193–T207 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Labor by the hour or by book time, parts, tyres, scheduled service by mileage, storage fees, pickup. Sample: a major service + tyres.
 - **Don't write about:** Car repair (/templates/auto-repair); small engines (/templates/small-engine-repair).
-- **Already covered (link, don't repeat):** /templates/appliance-repair (“appliance repair invoice template”)
+- **Already covered (link, don't repeat):** /templates/appliance-repair (“appliance repair invoice template”) · /templates/auto-repair (“auto repair invoice template”) · /templates/phone-repair (“phone repair invoice template”)
 - **Notes:** industry: auto-detailing-mechanics
 
 #### T199 · /templates/heavy-equipment-repair
@@ -1223,14 +1086,6 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Don't write about:** Driving lessons (/templates/driving-instructor).
 - **Notes:** industry: flight-instructors
 
-#### T203 · /templates/valet-parking
-
-- **Key:** valet parking invoice template · also: valet service invoice; event valet invoice
-- **Group:** T193–T207 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Events: attendants × hours with a minimum, the supervisor, signage and podium, insurance certificate, hosted vs guest-paid, gratuity line. Sample: a wedding, 4 attendants, 6 hours.
-- **Don't write about:** Event venue (/templates/event-venue); security (/templates/security-guard).
-- **Notes:** industry: none (link 2 related templates)
-
 #### T204 · /templates/bus-charter
 
 - **Key:** bus charter invoice template · also: coach hire invoice; charter bus invoice
@@ -1239,22 +1094,6 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Don't write about:** Limousines and chauffeurs (/templates/limousine-service).
 - **Notes:** industry: limo-services
 
-#### T205 · /templates/car-audio-installation
-
-- **Key:** car audio installation invoice template · also: car stereo installation invoice; remote start installation invoice
-- **Group:** T193–T207 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Equipment (head unit, amp, speakers, wiring kits), labor per install, dash kits and harnesses, remote starters, the warranty on labor. Sample: head unit + amp + sub.
-- **Don't write about:** Repair (/templates/auto-repair).
-- **Notes:** industry: auto-detailing-mechanics
-
-#### T206 · /templates/aircraft-maintenance
-
-- **Key:** aircraft maintenance invoice template · also: a&p mechanic invoice; aircraft annual inspection invoice
-- **Group:** T193–T207 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Annual or 100-hour inspections, squawks found and fixed, parts with traceability, labor hours, the logbook entry and the mechanic's certificate number (hedge on regulations). Sample: an annual + 3 squawks.
-- **Don't write about:** Flight lessons (/templates/flight-instruction).
-- **Notes:** industry: none (link 2 related templates)
-
 #### T207 · /templates/crane-services
 
 - **Key:** crane service invoice template · also: crane rental invoice; crane hire invoice
@@ -1262,6 +1101,38 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per hour with a minimum (portal to portal), the operator and rigger, travel and setup time, permits, lift plans, overtime. Sample: a 4-hour minimum lift with rigger.
 - **Don't write about:** Equipment rental without an operator (/templates/equipment-rental).
 - **Already covered (link, don't repeat):** /templates/service-invoice (“service invoice template”) · /templates/pool-service (“pool service invoice template”) · /templates/tree-service (“tree service invoice template”)
+- **Notes:** industry: none (link 2 related templates)
+
+#### T195 · /templates/paintless-dent-repair
+
+- **Key:** paintless dent repair invoice template · also: pdr invoice; hail damage repair invoice
+- **Group:** T193–T207 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per dent by size and location, hail damage per panel from a dent matrix, R&I of trims, insurance claims (supplements). Sample: a hail claim, 4 panels.
+- **Don't write about:** Body and paint (/templates/auto-body).
+- **Notes:** industry: pdr-technicians
+
+#### T203 · /templates/valet-parking
+
+- **Key:** valet parking invoice template · also: valet service invoice; event valet invoice
+- **Group:** T193–T207 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Events: attendants × hours with a minimum, the supervisor, signage and podium, insurance certificate, hosted vs guest-paid, gratuity line. Sample: a wedding, 4 attendants, 6 hours.
+- **Don't write about:** Event venue (/templates/event-venue); security (/templates/security-guard).
+- **Notes:** industry: none (link 2 related templates)
+
+#### T205 · /templates/car-audio-installation
+
+- **Key:** car audio installation invoice template · also: car stereo installation invoice; remote start installation invoice
+- **Group:** T193–T207 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Equipment (head unit, amp, speakers, wiring kits), labor per install, dash kits and harnesses, remote starters, the warranty on labor. Sample: head unit + amp + sub.
+- **Don't write about:** Repair (/templates/auto-repair).
+- **Notes:** industry: auto-detailing-mechanics
+
+#### T206 · /templates/aircraft-maintenance
+
+- **Key:** aircraft maintenance invoice template · also: a&p mechanic invoice; aircraft annual inspection invoice
+- **Group:** T193–T207 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Annual or 100-hour inspections, squawks found and fixed, parts with traceability, labor hours, the logbook entry and the mechanic's certificate number (hedge on regulations). Sample: an annual + 3 squawks.
+- **Don't write about:** Flight lessons (/templates/flight-instruction).
 - **Notes:** industry: none (link 2 related templates)
 
 ### T208–T222: Workshops, repair and industrial trades (15)
@@ -1298,22 +1169,6 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Don't write about:** Equipment rental (/templates/equipment-rental); roofing (/templates/roofing).
 - **Notes:** industry: scaffolding-companies
 
-#### T212 · /templates/millwright
-
-- **Key:** millwright invoice template · also: industrial maintenance invoice; machinery installation invoice
-- **Group:** T208–T222 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Machinery moving and installation, alignment (laser), shutdown work at overtime rates, crew hours, rigging equipment, per diem on travel jobs. Sample: a conveyor install during a weekend shutdown.
-- **Don't write about:** Heavy equipment repair (/templates/heavy-equipment-repair); crane services (/templates/crane-services).
-- **Notes:** industry: none (link 2 related templates)
-
-#### T213 · /templates/concrete-cutting
-
-- **Key:** concrete cutting invoice template · also: core drilling invoice; concrete sawing invoice
-- **Group:** T208–T222 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per linear foot by depth (wall sawing, flat sawing), core holes per diameter, water and slurry management, a minimum charge, scanning for rebar first. Sample: 3 cores + 20 ft of slab cut.
-- **Don't write about:** Pouring and flatwork (/templates/concrete); demolition (/templates/demolition).
-- **Notes:** industry: masons
-
 #### T214 · /templates/environmental-consulting
 
 - **Key:** environmental consulting invoice template · also: environmental consultant invoice; phase 1 esa invoice
@@ -1340,32 +1195,6 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Don't write about:** Home appliances (/templates/appliance-repair); refrigeration (/templates/commercial-refrigeration).
 - **Notes:** industry: appliance-repair
 
-#### T217 · /templates/shoe-repair
-
-- **Key:** shoe repair invoice template · also: cobbler invoice; shoe repair ticket
-- **Group:** T208–T222 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per job (heels, soles, stitching, stretching, polishing), boots and bags, the claim ticket number, pickup date and unclaimed-item policy, B2B work for shops. Sample: soles + heels on 2 pairs.
-- **Don't write about:** Alterations (/templates/alterations); leather furniture (/templates/upholstery).
-- **Already covered (link, don't repeat):** /templates/appliance-repair (“appliance repair invoice template”)
-- **Notes:** industry: none (link 2 related templates)
-
-#### T218 · /templates/piano-tuning
-
-- **Key:** piano tuning invoice template · also: piano technician invoice; piano repair invoice
-- **Group:** T208–T222 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Tuning per visit, pitch raise, repairs and regulation per hour, travel zones, schools and venues on contract. Sample: a pitch raise + tuning.
-- **Don't write about:** Lessons (/templates/music-lessons); instrument repair (/templates/instrument-repair).
-- **Notes:** industry: music-teachers
-
-#### T219 · /templates/instrument-repair
-
-- **Key:** instrument repair invoice template · also: luthier invoice; guitar repair invoice
-- **Group:** T208–T222 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Setups, fretwork, electronics, brass and woodwind repad, parts, the instrument's make and serial, rush fees. Sample: a guitar setup + refret.
-- **Don't write about:** Piano tuning (/templates/piano-tuning).
-- **Already covered (link, don't repeat):** /templates/appliance-repair (“appliance repair invoice template”)
-- **Notes:** industry: musicians
-
 #### T220 · /templates/furniture-refinishing
 
 - **Key:** furniture refinishing invoice template · also: furniture restoration invoice; antique restoration invoice
@@ -1374,10 +1203,53 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Don't write about:** Upholstery (/templates/upholstery); new furniture (/templates/custom-furniture).
 - **Notes:** industry: furniture-makers
 
+#### T212 · /templates/millwright
+
+- **Key:** millwright invoice template · also: industrial maintenance invoice; machinery installation invoice
+- **Group:** T208–T222 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Machinery moving and installation, alignment (laser), shutdown work at overtime rates, crew hours, rigging equipment, per diem on travel jobs. Sample: a conveyor install during a weekend shutdown.
+- **Don't write about:** Heavy equipment repair (/templates/heavy-equipment-repair); crane services (/templates/crane-services).
+- **Notes:** industry: none (link 2 related templates)
+
+#### T213 · /templates/concrete-cutting
+
+- **Key:** concrete cutting invoice template · also: core drilling invoice; concrete sawing invoice
+- **Group:** T208–T222 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per linear foot by depth (wall sawing, flat sawing), core holes per diameter, water and slurry management, a minimum charge, scanning for rebar first. Sample: 3 cores + 20 ft of slab cut.
+- **Don't write about:** Pouring and flatwork (/templates/concrete); demolition (/templates/demolition).
+- **Already covered (link, don't repeat):** /templates/concrete (“concrete invoice template”)
+- **Notes:** industry: masons
+
+#### T217 · /templates/shoe-repair
+
+- **Key:** shoe repair invoice template · also: cobbler invoice; shoe repair ticket
+- **Group:** T208–T222 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per job (heels, soles, stitching, stretching, polishing), boots and bags, the claim ticket number, pickup date and unclaimed-item policy, B2B work for shops. Sample: soles + heels on 2 pairs.
+- **Don't write about:** Alterations (/templates/alterations); leather furniture (/templates/upholstery).
+- **Already covered (link, don't repeat):** /templates/appliance-repair (“appliance repair invoice template”) · /templates/auto-repair (“auto repair invoice template”) · /templates/phone-repair (“phone repair invoice template”)
+- **Notes:** industry: none (link 2 related templates)
+
+#### T218 · /templates/piano-tuning
+
+- **Key:** piano tuning invoice template · also: piano technician invoice; piano repair invoice
+- **Group:** T208–T222 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Tuning per visit, pitch raise, repairs and regulation per hour, travel zones, schools and venues on contract. Sample: a pitch raise + tuning.
+- **Don't write about:** Lessons (/templates/music-lessons); instrument repair (/templates/instrument-repair).
+- **Notes:** industry: music-teachers
+
+#### T219 · /templates/instrument-repair
+
+- **Key:** instrument repair invoice template · also: luthier invoice; guitar repair invoice
+- **Group:** T208–T222 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Setups, fretwork, electronics, brass and woodwind repad, parts, the instrument's make and serial, rush fees. Sample: a guitar setup + refret.
+- **Don't write about:** Piano tuning (/templates/piano-tuning).
+- **Already covered (link, don't repeat):** /templates/appliance-repair (“appliance repair invoice template”) · /templates/auto-repair (“auto repair invoice template”) · /templates/phone-repair (“phone repair invoice template”)
+- **Notes:** industry: musicians
+
 #### T221 · /templates/gunsmith
 
 - **Key:** gunsmith invoice template · also: gunsmithing invoice; firearm repair invoice
-- **Group:** T208–T222 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** en-only
+- **Group:** T208–T222 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** en-only
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per job (cleaning, repair, scope mounting, cerakote), parts, test firing, the serial number and the transfer rules (hedge: licensing varies by state). Sample: a scope mount + trigger job.
 - **Don't write about:** Knife sharpening (/templates/knife-sharpening).
 - **Notes:** industry: none (link 2 related templates)
@@ -1385,29 +1257,12 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 #### T222 · /templates/knife-sharpening
 
 - **Key:** knife sharpening invoice template · also: sharpening service invoice; mobile knife sharpening invoice
-- **Group:** T208–T222 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
+- **Group:** T208–T222 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per blade by type (kitchen, serrated, scissors, tools), restaurant routes on a rotation (knife rental vs sharpening), repairs of tips and chips. Sample: a restaurant's weekly rotation.
 - **Don't write about:** Restaurant equipment (/templates/restaurant-equipment-repair).
 - **Notes:** industry: none (link 2 related templates)
 
 ### T223–T237: Events, food, travel and entertainment (15)
-
-#### T223 · /templates/balloon-decor
-
-- **Key:** balloon decor invoice template · also: balloon garland invoice; balloon arch invoice
-- **Group:** T223–T237 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per piece (garland per foot, arches, columns), setup and teardown time, delivery, venue restrictions, the deposit on booking. Sample: a 20 ft garland + 2 columns.
-- **Don't write about:** Event decor in general (/templates/event-decor); party rentals (/templates/party-rentals).
-- **Notes:** industry: balloon-artists
-
-#### T224 · /templates/face-painting
-
-- **Key:** face painting invoice template · also: face painter invoice; kids party entertainer invoice
-- **Group:** T223–T237 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per hour with a minimum (faces per hour as a guide), travel, glitter tattoos as add-on, public events vs private parties, the deposit. Sample: a 2-hour birthday.
-- **Don't write about:** Henna (/templates/henna); entertainers (/templates/entertainer).
-- **Already covered (link, don't repeat):** /templates/painting (“painting invoice template”)
-- **Notes:** industry: event-planners
 
 #### T225 · /templates/entertainer
 
@@ -1425,37 +1280,13 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Don't write about:** Home theater installs (/templates/home-theater-installation); DJ (/templates/dj).
 - **Notes:** industry: av-installers
 
-#### T227 · /templates/calligraphy
-
-- **Key:** calligraphy invoice template · also: calligrapher invoice; envelope addressing invoice
-- **Group:** T223–T237 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per envelope or per piece, place cards, signage, live event calligraphy per hour, proof rounds, rush fees, client-supplied materials. Sample: 120 envelopes + 8 signs.
-- **Don't write about:** Wedding invitations (/templates/wedding-invitations); illustration (/templates/illustration).
-- **Notes:** industry: none (link 2 related templates)
-
-#### T228 · /templates/wedding-invitations
-
-- **Key:** wedding invitation invoice template · also: stationery invoice; invitation design invoice
-- **Group:** T223–T237 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Design fee, printing per piece by method (digital, letterpress, foil), envelopes, proofs, rush, postage; the deposit on ordering. Sample: 100 invitations + RSVP cards.
-- **Don't write about:** Graphic design (/templates/freelance-design); printing (/templates/print-shop).
-- **Notes:** industry: none (link 2 related templates)
-
-#### T229 · /templates/henna
-
-- **Key:** henna invoice template · also: henna artist invoice; bridal henna invoice
-- **Group:** T223–T237 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Bridal henna per hands and feet, guests per hour, travel, aftercare, the deposit. Sample: bridal + 2 hours of guests.
-- **Don't write about:** Face painting (/templates/face-painting); tattoos (/templates/tattoo).
-- **Notes:** industry: none (link 2 related templates)
-
 #### T230 · /templates/event-decor
 
 - **Key:** event decor invoice template · also: event decorator invoice; wedding decor invoice
 - **Group:** T223–T237 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Design fee, rentals from your stock (linens, centrepieces, backdrops) per item, florals bought in, setup and teardown, damage and loss. Sample: a wedding reception for 120.
 - **Don't write about:** Event planning (/templates/event-planning); balloons (/templates/balloon-decor); florists (/templates/florist).
-- **Already covered (link, don't repeat):** /templates/event-planning (“event planner invoice template”)
+- **Already covered (link, don't repeat):** /templates/event-planning (“event planner invoice template”) · /templates/event-venue (“event venue invoice template”)
 - **Notes:** industry: event-decorators
 
 #### T231 · /templates/food-truck
@@ -1482,22 +1313,6 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Don't write about:** Private chef (/templates/personal-chef); catering (/templates/catering).
 - **Notes:** industry: meal-prep-businesses
 
-#### T234 · /templates/meat-processing
-
-- **Key:** meat processing invoice template · also: deer processing invoice; custom butcher invoice
-- **Group:** T223–T237 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per pound hanging weight, kill fee, cut and wrap, sausage and jerky per pound, smoking, the animal's tag number; game vs livestock rules (hedge). Sample: a deer with 10 lb of sausage.
-- **Don't write about:** Farm sales (/templates/farm).
-- **Notes:** industry: farmers
-
-#### T235 · /templates/referee
-
-- **Key:** referee invoice template · also: sports official invoice; umpire invoice
-- **Group:** T223–T237 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per game by level, mileage, tournaments per day, the assigner's fee, the league or school's vendor details. Sample: 6 youth games in a weekend.
-- **Don't write about:** Coaching (/templates/sports-coaching).
-- **Notes:** industry: sports-coaches
-
 #### T236 · /templates/tour-guide
 
 - **Key:** tour guide invoice template · also: tour guide invoice; private tour invoice
@@ -1513,6 +1328,63 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Planning fees, bookings passed on at cost vs commission from suppliers, service fees per ticket, deposits and final payment dates; seller of travel rules where they exist (hedge). Sample: a planning fee + a booked trip.
 - **Don't write about:** Tour guiding (/templates/tour-guide).
 - **Notes:** industry: travel-agents
+
+#### T223 · /templates/balloon-decor
+
+- **Key:** balloon decor invoice template · also: balloon garland invoice; balloon arch invoice
+- **Group:** T223–T237 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per piece (garland per foot, arches, columns), setup and teardown time, delivery, venue restrictions, the deposit on booking. Sample: a 20 ft garland + 2 columns.
+- **Don't write about:** Event decor in general (/templates/event-decor); party rentals (/templates/party-rentals).
+- **Notes:** industry: balloon-artists
+
+#### T224 · /templates/face-painting
+
+- **Key:** face painting invoice template · also: face painter invoice; kids party entertainer invoice
+- **Group:** T223–T237 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per hour with a minimum (faces per hour as a guide), travel, glitter tattoos as add-on, public events vs private parties, the deposit. Sample: a 2-hour birthday.
+- **Don't write about:** Henna (/templates/henna); entertainers (/templates/entertainer).
+- **Already covered (link, don't repeat):** /templates/painting (“painting invoice template”)
+- **Notes:** industry: event-planners
+
+#### T227 · /templates/calligraphy
+
+- **Key:** calligraphy invoice template · also: calligrapher invoice; envelope addressing invoice
+- **Group:** T223–T237 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per envelope or per piece, place cards, signage, live event calligraphy per hour, proof rounds, rush fees, client-supplied materials. Sample: 120 envelopes + 8 signs.
+- **Don't write about:** Wedding invitations (/templates/wedding-invitations); illustration (/templates/illustration).
+- **Notes:** industry: none (link 2 related templates)
+
+#### T228 · /templates/wedding-invitations
+
+- **Key:** wedding invitation invoice template · also: stationery invoice; invitation design invoice
+- **Group:** T223–T237 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Design fee, printing per piece by method (digital, letterpress, foil), envelopes, proofs, rush, postage; the deposit on ordering. Sample: 100 invitations + RSVP cards.
+- **Don't write about:** Graphic design (/templates/freelance-design); printing (/templates/print-shop).
+- **Notes:** industry: none (link 2 related templates)
+
+#### T229 · /templates/henna
+
+- **Key:** henna invoice template · also: henna artist invoice; bridal henna invoice
+- **Group:** T223–T237 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Bridal henna per hands and feet, guests per hour, travel, aftercare, the deposit. Sample: bridal + 2 hours of guests.
+- **Don't write about:** Face painting (/templates/face-painting); tattoos (/templates/tattoo).
+- **Notes:** industry: none (link 2 related templates)
+
+#### T234 · /templates/meat-processing
+
+- **Key:** meat processing invoice template · also: deer processing invoice; custom butcher invoice
+- **Group:** T223–T237 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per pound hanging weight, kill fee, cut and wrap, sausage and jerky per pound, smoking, the animal's tag number; game vs livestock rules (hedge). Sample: a deer with 10 lb of sausage.
+- **Don't write about:** Farm sales (/templates/farm).
+- **Notes:** industry: farmers
+
+#### T235 · /templates/referee
+
+- **Key:** referee invoice template · also: sports official invoice; umpire invoice
+- **Group:** T223–T237 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per game by level, mileage, tournaments per day, the assigner's fee, the league or school's vendor details. Sample: 6 youth games in a weekend.
+- **Don't write about:** Coaching (/templates/sports-coaching).
+- **Notes:** industry: sports-coaches
 
 ### T238–T252: Professional services II (15)
 
@@ -1580,14 +1452,6 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Don't write about:** Court reporting (/templates/court-reporter); translation (/templates/translation).
 - **Notes:** industry: virtual-assistants
 
-#### T246 · /templates/court-reporter
-
-- **Key:** court reporter invoice template · also: court reporting invoice; deposition transcript invoice
-- **Group:** T238–T252 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** en-only
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Appearance fee, per page for the original and copies, expedited delivery, exhibits, realtime, the case name and number. Sample: a deposition, 180 pages, 2 copies.
-- **Don't write about:** General transcription (/templates/transcription).
-- **Notes:** industry: court-reporters
-
 #### T247 · /templates/interpreter
 
 - **Key:** interpreter invoice template · also: interpreting invoice; interpreter services invoice
@@ -1612,22 +1476,6 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Don't write about:** Attorneys (/templates/attorney).
 - **Notes:** industry: mediators
 
-#### T250 · /templates/expert-witness
-
-- **Key:** expert witness invoice template · also: expert witness fee invoice; litigation consulting invoice
-- **Group:** T238–T252 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. The retainer, review hours, report writing, deposition and trial time at different rates, travel, the case caption. Sample: a retainer drawdown + 10 review hours.
-- **Don't write about:** Consulting (/templates/consulting).
-- **Notes:** industry: none (link 2 related templates)
-
-#### T251 · /templates/process-server
-
-- **Key:** process server invoice template · also: process serving invoice; service of process invoice
-- **Group:** T238–T252 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** en-only
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per serve by area and rush level, attempts, skip tracing, the affidavit of service, mileage, the case number. Sample: 2 serves, one rush.
-- **Don't write about:** Private investigation (/templates/private-investigator).
-- **Notes:** industry: process-servers
-
 #### T252 · /templates/engineering
 
 - **Key:** engineering invoice template · also: engineering services invoice; structural engineer invoice
@@ -1635,6 +1483,30 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Consulting engineers: inspections and calculations as fixed fees, hourly design work, site visits, stamped drawings, reimbursables, project numbers. Sample: a structural inspection + beam calculation.
 - **Don't write about:** Architects (/templates/architect); land surveying (/templates/land-surveying).
 - **Notes:** industry: engineering-firms
+
+#### T246 · /templates/court-reporter
+
+- **Key:** court reporter invoice template · also: court reporting invoice; deposition transcript invoice
+- **Group:** T238–T252 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** en-only
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Appearance fee, per page for the original and copies, expedited delivery, exhibits, realtime, the case name and number. Sample: a deposition, 180 pages, 2 copies.
+- **Don't write about:** General transcription (/templates/transcription).
+- **Notes:** industry: court-reporters
+
+#### T250 · /templates/expert-witness
+
+- **Key:** expert witness invoice template · also: expert witness fee invoice; litigation consulting invoice
+- **Group:** T238–T252 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. The retainer, review hours, report writing, deposition and trial time at different rates, travel, the case caption. Sample: a retainer drawdown + 10 review hours.
+- **Don't write about:** Consulting (/templates/consulting).
+- **Notes:** industry: none (link 2 related templates)
+
+#### T251 · /templates/process-server
+
+- **Key:** process server invoice template · also: process serving invoice; service of process invoice
+- **Group:** T238–T252 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** en-only
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per serve by area and rush level, attempts, skip tracing, the affidavit of service, mileage, the case number. Sample: 2 serves, one rush.
+- **Don't write about:** Private investigation (/templates/private-investigator).
+- **Notes:** industry: process-servers
 
 ### T253–T262: Digital and tech services (10)
 
@@ -1715,7 +1587,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 #### T262 · /templates/virtual-tours
 
 - **Key:** virtual tour invoice template · also: 360 tour invoice; matterport invoice
-- **Group:** T253–T262 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
+- **Group:** T253–T262 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per property by square footage, hosting per month or year, floor plans, extra photos, travel. Sample: a 2,500 sq ft listing + hosting.
 - **Don't write about:** Real estate photography in general (/templates/photography); drones (/templates/drone-services).
 - **Already covered (link, don't repeat):** /templates/virtual-assistant (“virtual assistant invoice template”)
@@ -1764,22 +1636,6 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Don't write about:** Hair styling (/templates/hair-salon); personal shopping (/templates/personal-shopper).
 - **Notes:** industry: fashion-stylists
 
-#### T268 · /templates/muralist
-
-- **Key:** muralist invoice template · also: mural artist invoice; mural painting invoice
-- **Group:** T263–T274 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per square foot or a project fee, the design fee and sketch rounds, materials and lifts, anti-graffiti coat, deposit and stage payments. Sample: a 300 sq ft exterior mural.
-- **Don't write about:** Commissions on canvas (/templates/art-commission); house painting (/templates/painting).
-- **Notes:** industry: artists
-
-#### T269 · /templates/pottery
-
-- **Key:** pottery invoice template · also: ceramics invoice; pottery wholesale invoice
-- **Group:** T263–T274 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Wholesale orders to shops and restaurants (minimums, per-piece prices, lead times), custom commissions, classes, shipping and breakage terms. Sample: a restaurant order of 60 plates.
-- **Don't write about:** Selling goods in general (/templates/sales-invoice).
-- **Notes:** industry: crafters
-
 #### T270 · /templates/jewelry-making
 
 - **Key:** jewelry making invoice template · also: jewelry designer invoice; custom jewelry invoice
@@ -1787,14 +1643,6 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Custom pieces: design fee, metal by weight at the day's price, stones with certificates, labour, a deposit for materials, wholesale to shops. Sample: a custom ring with a client's stone.
 - **Don't write about:** Repairs (/templates/jewelry-repair).
 - **Notes:** industry: jewelers
-
-#### T271 · /templates/picture-framing
-
-- **Key:** picture framing invoice template · also: custom framing invoice; framing shop invoice
-- **Group:** T263–T274 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Moulding per foot, mats, glazing (standard, UV, museum), mounting, hardware, art hanging, corporate orders. Sample: 3 pieces with museum glass.
-- **Don't write about:** Art commissions (/templates/art-commission).
-- **Notes:** industry: none (link 2 related templates)
 
 #### T272 · /templates/crafts
 
@@ -1810,12 +1658,37 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Group:** T263–T274 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per hour with a minimum, equipment add-ons (lights, backdrops), overtime, cleaning fee, the damage deposit. Sample: a 4-hour shoot with lighting.
 - **Don't write about:** Recording studios (/templates/recording-studio); event venues (/templates/event-venue).
+- **Already covered (link, don't repeat):** /templates/equipment-rental (“equipment rental invoice template”)
 - **Notes:** industry: recording-studios
+
+#### T268 · /templates/muralist
+
+- **Key:** muralist invoice template · also: mural artist invoice; mural painting invoice
+- **Group:** T263–T274 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per square foot or a project fee, the design fee and sketch rounds, materials and lifts, anti-graffiti coat, deposit and stage payments. Sample: a 300 sq ft exterior mural.
+- **Don't write about:** Commissions on canvas (/templates/art-commission); house painting (/templates/painting).
+- **Notes:** industry: artists
+
+#### T269 · /templates/pottery
+
+- **Key:** pottery invoice template · also: ceramics invoice; pottery wholesale invoice
+- **Group:** T263–T274 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Wholesale orders to shops and restaurants (minimums, per-piece prices, lead times), custom commissions, classes, shipping and breakage terms. Sample: a restaurant order of 60 plates.
+- **Don't write about:** Selling goods in general (/templates/sales-invoice).
+- **Notes:** industry: crafters
+
+#### T271 · /templates/picture-framing
+
+- **Key:** picture framing invoice template · also: custom framing invoice; framing shop invoice
+- **Group:** T263–T274 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Moulding per foot, mats, glazing (standard, UV, museum), mounting, hardware, art hanging, corporate orders. Sample: 3 pieces with museum glass.
+- **Don't write about:** Art commissions (/templates/art-commission).
+- **Notes:** industry: none (link 2 related templates)
 
 #### T274 · /templates/stained-glass
 
 - **Key:** stained glass invoice template · also: stained glass artist invoice; glass restoration invoice
-- **Group:** T263–T274 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
+- **Group:** T263–T274 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Commissions per square foot, design drawings, restoration (releading) of old windows, installation and protective glazing, deposits. Sample: a restored church panel.
 - **Don't write about:** Window glass (/templates/glazier).
 - **Notes:** industry: artists
@@ -1865,46 +1738,6 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Already covered (link, don't repeat):** /templates/massage-therapy (“massage therapy invoice template”)
 - **Notes:** industry: occupational-therapists
 
-#### T280 · /templates/reiki
-
-- **Key:** reiki invoice template · also: reiki practitioner invoice; energy healing invoice
-- **Group:** T275–T289 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Sessions, distance sessions, packages, classes and attunements; wording without health claims. Sample: 3 sessions + a level 1 class.
-- **Don't write about:** Massage (/templates/massage-therapy); coaching (/templates/life-coaching).
-- **Notes:** industry: holistic-practitioners
-
-#### T281 · /templates/spray-tanning
-
-- **Key:** spray tan invoice template · also: spray tanning invoice; mobile spray tan invoice
-- **Group:** T275–T289 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per session, mobile fee, bridal parties, packages, the patch-test note. Sample: a bridal party of 6, mobile.
-- **Don't write about:** Skin care (/templates/esthetician).
-- **Notes:** industry: spray-tan-artists
-
-#### T282 · /templates/microblading
-
-- **Key:** microblading invoice template · also: permanent makeup invoice; brow artist invoice
-- **Group:** T275–T289 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. The procedure, the touch-up included or later, the deposit to book, consent forms, licensing (hedge per state or country). Sample: microblading + a 6-week touch-up.
-- **Don't write about:** Lashes (/templates/lash-extensions); makeup (/templates/makeup-artist).
-- **Notes:** industry: pmu-artists
-
-#### T283 · /templates/hair-braiding
-
-- **Key:** hair braiding invoice template · also: braider invoice; braiding service invoice
-- **Group:** T275–T289 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per style by length and size, hair included or brought, take-down, the booking deposit, late and no-show policy. Sample: medium knotless + hair.
-- **Don't write about:** Salon services (/templates/hair-salon).
-- **Notes:** industry: hair-makeup-artists
-
-#### T284 · /templates/locum
-
-- **Key:** locum invoice template · also: locum doctor invoice; locum gp invoice
-- **Group:** T275–T289 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Self-employed doctors, pharmacists or vets covering shifts: sessions or hours by date, the practice, travel, the registration number; pension and tax notes (UK: hedge, cite NHS guidance). Sample: 6 sessions in a month.
-- **Don't write about:** Nursing (/templates/nursing).
-- **Notes:** industry: locums
-
 #### T285 · /templates/nursing
 
 - **Key:** nursing invoice template · also: nurse invoice; independent nurse invoice
@@ -1921,10 +1754,51 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Don't write about:** Doulas (/templates/doula).
 - **Notes:** industry: midwives
 
+#### T280 · /templates/reiki
+
+- **Key:** reiki invoice template · also: reiki practitioner invoice; energy healing invoice
+- **Group:** T275–T289 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Sessions, distance sessions, packages, classes and attunements; wording without health claims. Sample: 3 sessions + a level 1 class.
+- **Don't write about:** Massage (/templates/massage-therapy); coaching (/templates/life-coaching).
+- **Notes:** industry: holistic-practitioners
+
+#### T281 · /templates/spray-tanning
+
+- **Key:** spray tan invoice template · also: spray tanning invoice; mobile spray tan invoice
+- **Group:** T275–T289 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per session, mobile fee, bridal parties, packages, the patch-test note. Sample: a bridal party of 6, mobile.
+- **Don't write about:** Skin care (/templates/esthetician).
+- **Notes:** industry: spray-tan-artists
+
+#### T282 · /templates/microblading
+
+- **Key:** microblading invoice template · also: permanent makeup invoice; brow artist invoice
+- **Group:** T275–T289 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. The procedure, the touch-up included or later, the deposit to book, consent forms, licensing (hedge per state or country). Sample: microblading + a 6-week touch-up.
+- **Don't write about:** Lashes (/templates/lash-extensions); makeup (/templates/makeup-artist).
+- **Notes:** industry: pmu-artists
+
+#### T283 · /templates/hair-braiding
+
+- **Key:** hair braiding invoice template · also: braider invoice; braiding service invoice
+- **Group:** T275–T289 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per style by length and size, hair included or brought, take-down, the booking deposit, late and no-show policy. Sample: medium knotless + hair.
+- **Don't write about:** Salon services (/templates/hair-salon).
+- **Already covered (link, don't repeat):** /templates/hair-salon (“hair salon invoice template”)
+- **Notes:** industry: hair-makeup-artists
+
+#### T284 · /templates/locum
+
+- **Key:** locum invoice template · also: locum doctor invoice; locum gp invoice
+- **Group:** T275–T289 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Self-employed doctors, pharmacists or vets covering shifts: sessions or hours by date, the practice, travel, the registration number; pension and tax notes (UK: hedge, cite NHS guidance). Sample: 6 sessions in a month.
+- **Don't write about:** Nursing (/templates/nursing).
+- **Notes:** industry: locums
+
 #### T287 · /templates/lactation-consultant
 
 - **Key:** lactation consultant invoice template · also: ibclc invoice; breastfeeding consultant invoice
-- **Group:** T275–T289 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
+- **Group:** T275–T289 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Home or virtual consults, follow-ups, pump rentals, the certification; a superbill for insurance where it applies (link /templates/therapy). Sample: a home visit + a virtual follow-up.
 - **Don't write about:** Doulas (/templates/doula).
 - **Notes:** industry: doulas
@@ -1932,7 +1806,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 #### T288 · /templates/sleep-consultant
 
 - **Key:** sleep consultant invoice template · also: baby sleep consultant invoice; sleep coaching invoice
-- **Group:** T275–T289 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
+- **Group:** T275–T289 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Packages (plan + 2 weeks of support), virtual or in-home, follow-up calls, extra weeks. Sample: a 2-week package.
 - **Don't write about:** Coaching (/templates/life-coaching).
 - **Notes:** industry: holistic-practitioners
@@ -1940,7 +1814,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 #### T289 · /templates/hypnotherapy
 
 - **Key:** hypnotherapy invoice template · also: hypnotherapist invoice; hypnosis session invoice
-- **Group:** T275–T289 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
+- **Group:** T275–T289 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Sessions, programmes (smoking, weight) as packages, recordings, cancellations; no medical claims. Sample: a 4-session programme.
 - **Don't write about:** Counselling (/templates/therapy).
 - **Notes:** industry: therapists
@@ -2003,14 +1877,6 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Don't write about:** Training workshops (/templates/corporate-training).
 - **Notes:** industry: speakers
 
-#### T297 · /templates/horse-riding-lessons
-
-- **Key:** riding lessons invoice template · also: horse riding lesson invoice; equestrian lessons invoice
-- **Group:** T290–T301 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per lesson (private, group), packages, horse use vs own horse, arena fees, shows and coaching at events. Sample: 8 lessons, school horse.
-- **Don't write about:** Boarding (/templates/horse-boarding).
-- **Notes:** industry: riding-instructors
-
 #### T298 · /templates/martial-arts
 
 - **Key:** martial arts invoice template · also: martial arts school invoice; karate class invoice
@@ -2028,10 +1894,18 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Already covered (link, don't repeat):** /templates/consulting (“consulting invoice template”)
 - **Notes:** industry: tutors
 
+#### T297 · /templates/horse-riding-lessons
+
+- **Key:** riding lessons invoice template · also: horse riding lesson invoice; equestrian lessons invoice
+- **Group:** T290–T301 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per lesson (private, group), packages, horse use vs own horse, arena fees, shows and coaching at events. Sample: 8 lessons, school horse.
+- **Don't write about:** Boarding (/templates/horse-boarding).
+- **Notes:** industry: riding-instructors
+
 #### T300 · /templates/cpr-training
 
 - **Key:** cpr training invoice template · also: first aid training invoice; cpr instructor invoice
-- **Group:** T290–T301 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
+- **Group:** T290–T301 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per participant with a class minimum, certification cards and the issuing body's fees, on-site group classes, equipment. Sample: a workplace class for 12.
 - **Don't write about:** Corporate training (/templates/corporate-training).
 - **Notes:** industry: cpr-instructors
@@ -2039,7 +1913,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 #### T301 · /templates/music-therapy
 
 - **Key:** music therapy invoice template · also: music therapist invoice; music therapy session invoice
-- **Group:** T290–T301 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
+- **Group:** T290–T301 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Sessions (individual, group), facility contracts per hour, assessments and reports, the credential (MT-BC in the US: hedge), funding or insurance notes. Sample: a care home's monthly group sessions.
 - **Don't write about:** Music lessons (/templates/music-lessons); counselling (/templates/therapy).
 - **Already covered (link, don't repeat):** /templates/massage-therapy (“massage therapy invoice template”) · /templates/music-lessons (“music teacher invoice template”)
@@ -2056,22 +1930,6 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Already covered (link, don't repeat):** /templates/pet-sitting (“pet sitting invoice template”)
 - **Notes:** industry: kennels
 
-#### T303 · /templates/horse-boarding
-
-- **Key:** horse boarding invoice template · also: stable invoice; livery invoice
-- **Group:** T302–T313 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Monthly board by type (full, partial, pasture), feed and bedding extras, turnout, blanketing, farrier and vet visits passed on, the board agreement. Sample: a month of full board + farrier.
-- **Don't write about:** Farriers (/templates/farrier); lessons (/templates/horse-riding-lessons).
-- **Notes:** industry: stables
-
-#### T304 · /templates/farrier
-
-- **Key:** farrier invoice template · also: horseshoeing invoice; farrier service invoice
-- **Group:** T302–T313 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per horse: trim, front shoes, full set, specialty shoes, pads, a barn call fee shared across horses, missed appointments. Sample: 4 horses at one barn.
-- **Don't write about:** Horse boarding (/templates/horse-boarding).
-- **Notes:** industry: farriers
-
 #### T305 · /templates/pet-waste-removal
 
 - **Key:** pet waste removal invoice template · also: pooper scooper invoice; dog waste removal invoice
@@ -2079,14 +1937,6 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Weekly or twice-weekly service by number of dogs, initial cleanup fee, deodorising, commercial sites (HOAs, apartments); monthly by duplicating the invoice. Sample: a month, weekly, 2 dogs.
 - **Don't write about:** Pet sitting (/templates/pet-sitting); lawn care (/templates/landscaping).
 - **Notes:** industry: pooper-scooper-businesses
-
-#### T306 · /templates/hunting-guide
-
-- **Key:** hunting guide invoice template · also: outfitter invoice; guided hunt invoice
-- **Group:** T302–T313 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Guided hunts per day or package, lodging and meals, trophy fees, processing passed on, licences and tags (the client buys them: hedge), the deposit and cancellation. Sample: a 3-day guided hunt.
-- **Don't write about:** Meat processing (/templates/meat-processing); fishing charters (/templates/fishing-charter).
-- **Notes:** industry: outfitters
 
 #### T307 · /templates/fishing-charter
 
@@ -2096,14 +1946,6 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Don't write about:** Hunting guides (/templates/hunting-guide); boat repair (/templates/boat-repair).
 - **Notes:** industry: fishing-charters
 
-#### T308 · /templates/custom-harvesting
-
-- **Key:** custom harvesting invoice template · also: custom farming invoice; harvesting services invoice
-- **Group:** T302–T313 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
-- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per acre by crop, per bushel or tonne hauling, fuel surcharge, the field names and acres, combine and trucks; contractor work for farms (Lohnunternehmer, loonwerker in local versions). Sample: 300 acres of wheat + hauling.
-- **Don't write about:** Farm sales (/templates/farm); land clearing (/templates/land-clearing).
-- **Notes:** industry: custom-harvesters
-
 #### T309 · /templates/land-clearing
 
 - **Key:** land clearing invoice template · also: forestry mulching invoice; brush clearing invoice
@@ -2112,10 +1954,42 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 - **Don't write about:** Tree removal (/templates/tree-service); excavation (/templates/excavation).
 - **Notes:** industry: tree-service
 
+#### T303 · /templates/horse-boarding
+
+- **Key:** horse boarding invoice template · also: stable invoice; livery invoice
+- **Group:** T302–T313 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Monthly board by type (full, partial, pasture), feed and bedding extras, turnout, blanketing, farrier and vet visits passed on, the board agreement. Sample: a month of full board + farrier.
+- **Don't write about:** Farriers (/templates/farrier); lessons (/templates/horse-riding-lessons).
+- **Notes:** industry: stables
+
+#### T304 · /templates/farrier
+
+- **Key:** farrier invoice template · also: horseshoeing invoice; farrier service invoice
+- **Group:** T302–T313 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per horse: trim, front shoes, full set, specialty shoes, pads, a barn call fee shared across horses, missed appointments. Sample: 4 horses at one barn.
+- **Don't write about:** Horse boarding (/templates/horse-boarding).
+- **Notes:** industry: farriers
+
+#### T306 · /templates/hunting-guide
+
+- **Key:** hunting guide invoice template · also: outfitter invoice; guided hunt invoice
+- **Group:** T302–T313 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Guided hunts per day or package, lodging and meals, trophy fees, processing passed on, licences and tags (the client buys them: hedge), the deposit and cancellation. Sample: a 3-day guided hunt.
+- **Don't write about:** Meat processing (/templates/meat-processing); fishing charters (/templates/fishing-charter).
+- **Notes:** industry: outfitters
+
+#### T308 · /templates/custom-harvesting
+
+- **Key:** custom harvesting invoice template · also: custom farming invoice; harvesting services invoice
+- **Group:** T302–T313 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
+- **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per acre by crop, per bushel or tonne hauling, fuel surcharge, the field names and acres, combine and trucks; contractor work for farms (Lohnunternehmer, loonwerker in local versions). Sample: 300 acres of wheat + hauling.
+- **Don't write about:** Farm sales (/templates/farm); land clearing (/templates/land-clearing).
+- **Notes:** industry: custom-harvesters
+
 #### T310 · /templates/logging
 
 - **Key:** logging invoice template · also: timber harvesting invoice; logging contractor invoice
-- **Group:** T302–T313 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
+- **Group:** T302–T313 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per tonne or per cord, stumpage paid to the owner vs cutting and hauling fees, scale tickets, the harvest plan. Sample: a timber sale settlement.
 - **Don't write about:** Tree service (/templates/tree-service); firewood (/templates/firewood).
 - **Notes:** industry: loggers
@@ -2123,7 +1997,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 #### T311 · /templates/firewood
 
 - **Key:** firewood invoice template · also: firewood delivery invoice; firewood sales invoice
-- **Group:** T302–T313 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
+- **Group:** T302–T313 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per cord or cubic metre (face cord vs full cord: define it), seasoned vs green, delivery and stacking, kiln-dried. Sample: 2 cords delivered and stacked.
 - **Don't write about:** Logging (/templates/logging).
 - **Notes:** industry: tree-service
@@ -2131,7 +2005,7 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 #### T312 · /templates/pond-maintenance
 
 - **Key:** pond maintenance invoice template · also: pond cleaning invoice; water feature maintenance invoice
-- **Group:** T302–T313 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
+- **Group:** T302–T313 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Spring and autumn cleanouts, monthly service, pumps and filters, plants and fish, algae treatment. Sample: a spring cleanout + monthly service.
 - **Don't write about:** Aquariums (/templates/aquarium-maintenance); pool service (/templates/pool-service).
 - **Notes:** industry: landscaping-lawn-care
@@ -2139,7 +2013,13 @@ URL, key, sections, what these pages can and can't do, links and languages: [RUL
 #### T313 · /templates/taxidermy
 
 - **Key:** taxidermy invoice template · also: taxidermist invoice; taxidermy deposit invoice
-- **Group:** T302–T313 · **Score:** not scored · **Intent:** template (download/fill) · **Languages:** yes
+- **Group:** T302–T313 · **Score:** 2 (niche trade: a small search at best; build last, the demand gate decides (plan review 2026-11-28, unchecked)) · **Intent:** template (download/fill) · **Languages:** yes
 - **Write about:** Same fields and depth as the live templates (content/templates.json), with a filled-in sample invoice. Per mount type (shoulder, full body, European, fish per inch), the deposit at drop-off, tanning, shipping, the tag or permit number (hedge: wildlife rules), pickup policy. Sample: a shoulder mount with deposit.
 - **Don't write about:** Meat processing (/templates/meat-processing).
 - **Notes:** industry: none (link 2 related templates)
+
+## Parked (1): not built, key reserved
+
+No proven demand, or the parent page covers it. Unpark (`status: planned`) only with new evidence.
+
+- **T150** `/templates/furniture-assembly` furniture assembly invoice template: industry: none (link /templates/handyman as related); demand gate 2026-11-28: only two pages dedicated to 'furniture assembly invoice template' (clickup.com, aroundwire.com), the rest are furniture-store invoices, and FreshBooks pitches its handyman template for the job: a sub-niche of /templates/handyman (RULES.md §5 T)

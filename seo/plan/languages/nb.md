@@ -20,371 +20,176 @@
 
 ## T1–T20 in Norwegian (Bokmål)
 
-[ ] Trade templates 1–20 (built) · 0/20 live in nb
+[x] Trade templates 1–20 (built) · 9/9 live in nb
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
 ### T1-nb · /templates/photography → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [x] **Live in nb**: /nb/maler/faktura-fotograf
 - **English page:** [photography invoice template](https://invoicor.com/templates/photography) (live: use it as the source)
 - **Search words:** "fakturamal [photography, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T2-nb · /templates/plumbing → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [x] **Live in nb**: /nb/maler/faktura-rorlegger
 - **English page:** [plumbing invoice template](https://invoicor.com/templates/plumbing) (live: use it as the source)
 - **Search words:** "fakturamal [plumbing, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### T3-nb · /templates/hvac → Norwegian (Bokmål)
+- ~~**T3-nb** /templates/hvac~~ skipped in nb: parked 2026-11-28 (demand gate, nb): weak; covered by rørlegger/elektriker
 
-- [ ] **Live in nb**
-- **English page:** [hvac invoice template](https://invoicor.com/templates/hvac) (live: use it as the source)
-- **Search words:** "fakturamal [hvac, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T4-nb** /templates/freelance-design~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no Norwegian trade-specific demand above score 2, and the clients are businesses (EHF from 1 January 2027 for ELMA-registered buyers, R28)
 
-### T4-nb · /templates/freelance-design → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [graphic design invoice template](https://invoicor.com/templates/freelance-design) (live: use it as the source)
-- **Search words:** "fakturamal [graphic design, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T5-nb · /templates/handyman → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [handyman invoice template](https://invoicor.com/templates/handyman) (live: use it as the source)
-- **Search words:** "fakturamal [handyman, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T5-nb** /templates/handyman~~ skipped in nb: parked 2026-11-30 (demand gate, nb): nothing Norwegian; the håndverker templates and faktura arbeid og materialer cover it
 
 ### T6-nb · /templates/videography → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [x] **Live in nb**: /nb/maler/faktura-videograf
 - **English page:** [videography invoice template](https://invoicor.com/templates/videography) (live: use it as the source)
 - **Search words:** "fakturamal [videography, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### T7-nb · /templates/landscaping → Norwegian (Bokmål)
+- ~~**T7-nb** /templates/landscaping~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no demand; clients are mostly businesses, borettslag and public buyers (EHF)
 
-- [ ] **Live in nb**
-- **English page:** [landscaping invoice template](https://invoicor.com/templates/landscaping) (live: use it as the source)
-- **Search words:** "fakturamal [landscaping, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T8-nb · /templates/consulting → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [consulting invoice template](https://invoicor.com/templates/consulting) (live: use it as the source)
-- **Search words:** "fakturamal [consulting, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T8-nb** /templates/consulting~~ skipped in nb: parked 2026-11-30 (demand gate, nb): only Danish and Swedish pages, and the clients are businesses and public bodies (EHF, R28)
 
 ### T9-nb · /templates/cleaning-services → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [x] **Live in nb**: /nb/maler/faktura-vaskehjelp
 - **English page:** [cleaning invoice template](https://invoicor.com/templates/cleaning-services) (live: use it as the source)
 - **Search words:** "fakturamal [cleaning, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T10-nb · /templates/auto-detailing → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [x] **Live in nb**: /nb/maler/faktura-bilverksted
 - **English page:** [auto detailing invoice template](https://invoicor.com/templates/auto-detailing) (live: use it as the source)
 - **Search words:** "fakturamal [auto detailing, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T11-nb · /templates/electrician → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [x] **Live in nb**: /nb/maler/faktura-elektriker
 - **English page:** [electrician invoice template](https://invoicor.com/templates/electrician) (live: use it as the source)
 - **Search words:** "fakturamal [electrician, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### T12-nb · /templates/construction → Norwegian (Bokmål)
+- ~~**T12-nb** /templates/construction~~ skipped in nb: parked 2026-11-30 (demand gate, nb): consumer interest but no template pages; staged billing under bustadoppføringslova and a-konto (D3-nb held for EHF); same call as I5 in other languages
 
-- [ ] **Live in nb**
-- **English page:** [construction invoice template](https://invoicor.com/templates/construction) (live: use it as the source)
-- **Search words:** "fakturamal [construction, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T13-nb · /templates/roofing → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [roofing invoice template](https://invoicor.com/templates/roofing) (live: use it as the source)
-- **Search words:** "fakturamal [roofing, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T13-nb** /templates/roofing~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no demand; many clients are borettslag/sameie
 
 ### T14-nb · /templates/painting → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [x] **Live in nb**: /nb/maler/faktura-malerfirma
 - **English page:** [painting invoice template](https://invoicor.com/templates/painting) (live: use it as the source)
 - **Search words:** "fakturamal [painting, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### T15-nb · /templates/web-development → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [web development invoice template](https://invoicor.com/templates/web-development) (live: use it as the source)
-- **Search words:** "fakturamal [web development, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T15-nb** /templates/web-development~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no invoice-for-this-trade intent, and the clients are businesses (EHF, R28)
 
 ### T16-nb · /templates/personal-training → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [x] **Live in nb**: /nb/maler/faktura-personlig-trener
 - **English page:** [personal trainer invoice template](https://invoicor.com/templates/personal-training) (live: use it as the source)
 - **Search words:** "fakturamal [personal trainer, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T17-nb · /templates/tutoring → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [x] **Live in nb**: /nb/maler/faktura-privatundervisning
 - **English page:** [tutoring invoice template](https://invoicor.com/templates/tutoring) (live: use it as the source)
 - **Search words:** "fakturamal [tutoring, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### T18-nb · /templates/catering → Norwegian (Bokmål)
+- ~~**T18-nb** /templates/catering~~ skipped in nb: parked 2026-11-30 (demand gate, nb): mixed rates (food delivered 15 %, served 25 %), one rate per invoice; same call as other languages
 
-- [ ] **Live in nb**
-- **English page:** [catering invoice template](https://invoicor.com/templates/catering) (live: use it as the source)
-- **Search words:** "fakturamal [catering, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T19-nb** /templates/moving~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no demand signal
 
-### T19-nb · /templates/moving → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [moving company invoice template](https://invoicor.com/templates/moving) (live: use it as the source)
-- **Search words:** "fakturamal [moving company, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T20-nb · /templates/pest-control → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [pest control invoice template](https://invoicor.com/templates/pest-control) (live: use it as the source)
-- **Search words:** "fakturamal [pest control, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T20-nb** /templates/pest-control~~ skipped in nb: parked 2026-11-28 (demand gate, nb): weak; contract-heavy business clients
 
 ## T21–T35 in Norwegian (Bokmål)
 
-[ ] Trade templates 21–35 (built) · 0/15 live in nb
+[x] Trade templates 21–35 (built) · 1/1 live in nb
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
-### T21-nb · /templates/virtual-assistant → Norwegian (Bokmål)
+- ~~**T21-nb** /templates/virtual-assistant~~ skipped in nb: parked 2026-11-28 (demand gate, nb): weak; term barely used; business clients
 
-- [ ] **Live in nb**
-- **English page:** [virtual assistant invoice template](https://invoicor.com/templates/virtual-assistant) (live: use it as the source)
-- **Search words:** "fakturamal [virtual assistant, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T22-nb** /templates/pet-sitting~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no demand, and 'hundepass' mostly means a dog passport
 
-### T22-nb · /templates/pet-sitting → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [pet sitting invoice template](https://invoicor.com/templates/pet-sitting) (live: use it as the source)
-- **Search words:** "fakturamal [pet sitting, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T23-nb · /templates/makeup-artist → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [makeup artist invoice template](https://invoicor.com/templates/makeup-artist) (live: use it as the source)
-- **Search words:** "fakturamal [makeup artist, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T23-nb** /templates/makeup-artist~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no demand signal
 
 ### T24-nb · /templates/carpentry → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [x] **Live in nb**: /nb/maler/faktura-snekker
 - **English page:** [carpentry invoice template](https://invoicor.com/templates/carpentry) (live: use it as the source)
 - **Search words:** "fakturamal [carpentry, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### T25-nb · /templates/flooring → Norwegian (Bokmål)
+- ~~**T25-nb** /templates/flooring~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no template pages; covered by faktura snekker and faktura arbeid og materialer
 
-- [ ] **Live in nb**
-- **English page:** [flooring invoice template](https://invoicor.com/templates/flooring) (live: use it as the source)
-- **Search words:** "fakturamal [flooring, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T26-nb** /templates/tile-installation~~ skipped in nb: parked 2026-11-28 (demand gate, nb): covered by the planned murer page
 
-### T26-nb · /templates/tile-installation → Norwegian (Bokmål)
+- ~~**T27-nb** /templates/drywall~~ skipped in nb: parked 2026-11-28 (demand gate, nb): not a separate trade; covered by faktura-snekker
 
-- [ ] **Live in nb**
-- **English page:** [tile installation invoice template](https://invoicor.com/templates/tile-installation) (live: use it as the source)
-- **Search words:** "fakturamal [tile installation, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T28-nb** /templates/masonry~~ skipped in nb: parked 2026-11-30 (demand gate, nb): the only template is Danish; covered by the håndverker templates
 
-### T27-nb · /templates/drywall → Norwegian (Bokmål)
+- ~~**T29-nb** /templates/fence-installation~~ skipped in nb: parked 2026-11-28 (demand gate, nb): covered by the planned anleggsgartner page
 
-- [ ] **Live in nb**
-- **English page:** [drywall invoice template](https://invoicor.com/templates/drywall) (live: use it as the source)
-- **Search words:** "fakturamal [drywall, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T30-nb** /templates/pool-service~~ skipped in nb: parked 2026-11-28 (demand gate, nb): weak, niche
 
-### T28-nb · /templates/masonry → Norwegian (Bokmål)
+- ~~**T31-nb** /templates/window-cleaning~~ skipped in nb: parked 2026-11-28 (demand gate, nb): covered by faktura-vaskehjelp
 
-- [ ] **Live in nb**
-- **English page:** [masonry invoice template](https://invoicor.com/templates/masonry) (live: use it as the source)
-- **Search words:** "fakturamal [masonry, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T32-nb** /templates/pressure-washing~~ skipped in nb: parked 2026-11-28 (demand gate, nb): weak
 
-### T29-nb · /templates/fence-installation → Norwegian (Bokmål)
+- ~~**T33-nb** /templates/tree-service~~ skipped in nb: parked 2026-11-30 (demand gate, nb): forum threads only
 
-- [ ] **Live in nb**
-- **English page:** [fence installation invoice template](https://invoicor.com/templates/fence-installation) (live: use it as the source)
-- **Search words:** "fakturamal [fence installation, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T34-nb** /templates/snow-removal~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no demand; clients are mostly borettslag/sameie, private småjobber need no invoice
 
-### T30-nb · /templates/pool-service → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [pool service invoice template](https://invoicor.com/templates/pool-service) (live: use it as the source)
-- **Search words:** "fakturamal [pool service, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T31-nb · /templates/window-cleaning → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [window cleaning invoice template](https://invoicor.com/templates/window-cleaning) (live: use it as the source)
-- **Search words:** "fakturamal [window cleaning, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T32-nb · /templates/pressure-washing → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [pressure washing invoice template](https://invoicor.com/templates/pressure-washing) (live: use it as the source)
-- **Search words:** "fakturamal [pressure washing, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T33-nb · /templates/tree-service → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [tree service invoice template](https://invoicor.com/templates/tree-service) (live: use it as the source)
-- **Search words:** "fakturamal [tree service, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T34-nb · /templates/snow-removal → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [snow removal invoice template](https://invoicor.com/templates/snow-removal) (live: use it as the source)
-- **Search words:** "fakturamal [snow removal, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T35-nb · /templates/locksmith → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [locksmith invoice template](https://invoicor.com/templates/locksmith) (live: use it as the source)
-- **Search words:** "fakturamal [locksmith, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T35-nb** /templates/locksmith~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no demand; card payment on site, many sameie/business clients
 
 ## T36–T50 in Norwegian (Bokmål)
 
-[ ] Trade templates 36–50 (built) · 0/15 live in nb
+[x] Trade templates 36–50 (built) · 1/1 live in nb
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
-### T36-nb · /templates/appliance-repair → Norwegian (Bokmål)
+- ~~**T36-nb** /templates/appliance-repair~~ skipped in nb: parked 2026-11-28 (demand gate, nb): weak; often via dealer or insurer
 
-- [ ] **Live in nb**
-- **English page:** [appliance repair invoice template](https://invoicor.com/templates/appliance-repair) (live: use it as the source)
-- **Search words:** "fakturamal [appliance repair, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T37-nb** /templates/junk-removal~~ skipped in nb: parked 2026-11-30 (demand gate, nb): directory and ad pages only; often offset against buying the contents
 
-### T37-nb · /templates/junk-removal → Norwegian (Bokmål)
+- ~~**T38-nb** /templates/carpet-cleaning~~ skipped in nb: parked 2026-11-28 (demand gate, nb): weak
 
-- [ ] **Live in nb**
-- **English page:** [junk removal invoice template](https://invoicor.com/templates/junk-removal) (live: use it as the source)
-- **Search words:** "fakturamal [junk removal, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T39-nb** /templates/interior-design~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no demand signal
 
-### T38-nb · /templates/carpet-cleaning → Norwegian (Bokmål)
+- ~~**T40-nb** /templates/remodeling~~ skipped in nb: parked 2026-11-28 (demand gate, nb): covered by faktura-snekker and the planned byggmester page
 
-- [ ] **Live in nb**
-- **English page:** [carpet cleaning invoice template](https://invoicor.com/templates/carpet-cleaning) (live: use it as the source)
-- **Search words:** "fakturamal [carpet cleaning, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T41-nb** /templates/garage-door-repair~~ skipped in nb: parked 2026-11-28 (demand gate, nb): weak
 
-### T39-nb · /templates/interior-design → Norwegian (Bokmål)
+- ~~**T42-nb** /templates/dj~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no demand, and a DJ set with a personal touch can be VAT-exempt as performing art (mval § 3-7): an unclear fit (same call as da)
 
-- [ ] **Live in nb**
-- **English page:** [interior design invoice template](https://invoicor.com/templates/interior-design) (live: use it as the source)
-- **Search words:** "fakturamal [interior design, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T43-nb** /templates/event-planning~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no demand; mostly business clients (EHF)
 
-### T40-nb · /templates/remodeling → Norwegian (Bokmål)
+- ~~**T44-nb** /templates/florist~~ skipped in nb: parked 2026-11-28 (demand gate, nb): weak; retail, mostly receipts
 
-- [ ] **Live in nb**
-- **English page:** [remodeling invoice template](https://invoicor.com/templates/remodeling) (live: use it as the source)
-- **Search words:** "fakturamal [remodeling, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T45-nb** /templates/massage-therapy~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no demand; booking/kassasystem counter trade (25 % unless authorised health personnel)
 
-### T41-nb · /templates/garage-door-repair → Norwegian (Bokmål)
+- ~~**T46-nb** /templates/translation~~ skipped in nb: parked 2026-11-30 (demand gate, nb): the query mostly means translating an invoice; clients are agencies and publishers (EHF, R28)
 
-- [ ] **Live in nb**
-- **English page:** [garage door repair invoice template](https://invoicor.com/templates/garage-door-repair) (live: use it as the source)
-- **Search words:** "fakturamal [garage door repair, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T47-nb** /templates/copywriting~~ skipped in nb: parked 2026-11-30 (demand gate, nb): one Dropbox page only, and the clients are businesses (EHF, R28)
 
-### T42-nb · /templates/dj → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [dj invoice template](https://invoicor.com/templates/dj) (live: use it as the source)
-- **Search words:** "fakturamal [dj, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T43-nb · /templates/event-planning → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [event planner invoice template](https://invoicor.com/templates/event-planning) (live: use it as the source)
-- **Search words:** "fakturamal [event planner, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T44-nb · /templates/florist → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [florist invoice template](https://invoicor.com/templates/florist) (live: use it as the source)
-- **Search words:** "fakturamal [florist, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T45-nb · /templates/massage-therapy → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [massage therapy invoice template](https://invoicor.com/templates/massage-therapy) (live: use it as the source)
-- **Search words:** "fakturamal [massage therapy, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T46-nb · /templates/translation → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [translation invoice template](https://invoicor.com/templates/translation) (live: use it as the source)
-- **Search words:** "fakturamal [translation, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T47-nb · /templates/copywriting → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [copywriter invoice template](https://invoicor.com/templates/copywriting) (live: use it as the source)
-- **Search words:** "fakturamal [copywriter, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T48-nb · /templates/social-media-management → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [social media manager invoice template](https://invoicor.com/templates/social-media-management) (live: use it as the source)
-- **Search words:** "fakturamal [social media manager, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T48-nb** /templates/social-media-management~~ skipped in nb: parked 2026-11-28 (demand gate, nb): weak; business clients
 
 ### T49-nb · /templates/music-lessons → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [x] **Live in nb**: /nb/maler/faktura-musikklaerer
 - **English page:** [music teacher invoice template](https://invoicor.com/templates/music-lessons) (live: use it as the source)
 - **Search words:** "fakturamal [music teacher, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### T50-nb · /templates/bookkeeping → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [bookkeeping invoice template](https://invoicor.com/templates/bookkeeping) (live: use it as the source)
-- **Search words:** "fakturamal [bookkeeping, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T50-nb** /templates/bookkeeping~~ skipped in nb: parked 2026-11-30 (demand gate, nb): results are about invoicing on behalf of clients; authorised profession with its own systems; business clients (EHF)
 
 ## T51–T60 in Norwegian (Bokmål)
 
@@ -1061,137 +866,39 @@
 
 ## T141–T156 in Norwegian (Bokmål)
 
-[ ] Trades with demand of their own: auto repair, auto body, architect … · 0/16 live in nb
+[ ] Trades with demand of their own: auto repair, auto body, architect … · 0/0 live in nb
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
-### T141-nb · /templates/auto-repair → Norwegian (Bokmål)
+- ~~**T141-nb** /templates/auto-repair~~ skipped in nb: parked 2026-11-30 (demand gate, nb): covered by the live /nb/maler/faktura-bilverksted
 
-- [ ] **Live in nb**
-- **English page:** [auto repair invoice template](../templates.md#t141--templatesauto-repair) (planned: write the English page first)
-- **Search words:** "fakturamal [auto repair, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Shop or mobile mechanic: parts with part numbers (new, used, OEM or aftermarket), labor by book hours vs actual hours, diagnostic fee, shop supplies fee, the vehicle (year, make, model, VIN, odometer in and out), parts and labor warranty, old parts returned; some states require itemized repair invoices (hedge; e.g. California BAR: cite and date). When it goes live, move the mechanic content off /templates/auto-detailing.
-- **Don't:** Detailing (/templates/auto-detailing); body and paint (/templates/auto-body).
+- ~~**T142-nb** /templates/auto-body~~ skipped in nb: parked 2026-11-30 (demand gate, nb): the insurer usually pays (a business, EHF); the consumer only pays the egenandel
 
-### T142-nb · /templates/auto-body → Norwegian (Bokmål)
+- ~~**T143-nb** /templates/dog-grooming~~ skipped in nb: parked 2026-11-30 (demand gate, nb): counter trade (card, Vipps); nothing Norwegian
 
-- [ ] **Live in nb**
-- **English page:** [auto body invoice template](../templates.md#t142--templatesauto-body) (planned: write the English page first)
-- **Search words:** "fakturamal [auto body, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Collision and paint: the insurance claim number and adjuster, the estimate vs supplements, the deductible the customer pays vs the insurer's share, paint and materials per hour, frame time, sublet work (glass, alignment), refinish hours. Sample: an insured repair with a $500 deductible.
-- **Don't:** Mechanical repair (/templates/auto-repair); detailing (/templates/auto-detailing).
+- ~~**T144-nb** /templates/hair-salon~~ skipped in nb: parked 2026-11-30 (demand gate, nb): counter trade with kassasystem
 
-### T143-nb · /templates/dog-grooming → Norwegian (Bokmål)
+- ~~**T145-nb** /templates/architect~~ skipped in nb: parked 2026-11-30 (demand gate, nb): only Danish and English pages; many clients are developers and businesses (EHF)
 
-- [ ] **Live in nb**
-- **English page:** [dog grooming invoice template](../templates.md#t143--templatesdog-grooming) (planned: write the English page first)
-- **Search words:** "fakturamal [dog grooming, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per dog by size and coat (bath, full groom, hand strip), add-ons (nails, teeth, de-shedding, flea bath), matting and behaviour surcharges, the mobile van fee, no-show policy, a multi-dog discount. Sample: two dogs.
-- **Don't:** Pet sitting and walking (/templates/pet-sitting); training (/templates/dog-training).
+- ~~**T146-nb** /templates/real-estate~~ skipped in nb: parked 2026-11-30 (demand gate, nb): regulated; the fee is settled through the client account at the sale
 
-### T144-nb · /templates/hair-salon → Norwegian (Bokmål)
+- ~~**T147-nb** /templates/equipment-rental~~ skipped in nb: parked 2026-11-30 (demand gate, nb): searches want rental contracts; clients are mostly contractors (EHF)
 
-- [ ] **Live in nb**
-- **English page:** [hair salon invoice template](../templates.md#t144--templateshair-salon) (planned: write the English page first)
-- **Search words:** "fakturamal [hair salon, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): When a salon or stylist invoices instead of ringing up at the till: bridal and event hair on location, B2B work (shoots, theatre), weekly booth or chair rent the owner invoices to renters, product sales taxed apart. Say plainly that everyday salon sales are till receipts. Sample: 4 weeks of booth rent + a wedding party.
-- **Don't:** Makeup (/templates/makeup-artist); barbering (/templates/barber).
+- ~~**T148-nb** /templates/private-investigator~~ skipped in nb: parked 2026-11-30 (demand gate, nb): tiny niche, no demand
 
-### T145-nb · /templates/architect → Norwegian (Bokmål)
+- ~~**T149-nb** /templates/phone-repair~~ skipped in nb: parked 2026-11-30 (demand gate, nb): counter trade with kassasystem
 
-- [ ] **Live in nb**
-- **English page:** [architect invoice template](../templates.md#t145--templatesarchitect) (planned: write the English page first)
-- **Search words:** "fakturamal [architect, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Fees by phase (schematic design, design development, construction documents, bidding, construction administration) as a % of a fixed fee or of construction cost, or hourly; reimbursables at cost or with a multiplier; additional services by agreement. Sample: phase 2 at 40% of a $30,000 fee. Fee rules vary by country (Germany's HOAI: the local version; hedge).
-- **Don't:** Interior design (/templates/interior-design); construction billing (/templates/construction-progress-invoice).
+- ~~**T151-nb** /templates/upholstery~~ skipped in nb: parked 2026-11-30 (demand gate, nb): very small niche, no demand
 
-### T146-nb · /templates/real-estate → Norwegian (Bokmål)
+- ~~**T152-nb** /templates/life-coaching~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no Norwegian results; VAT depends on the service
 
-- [ ] **Live in nb**
-- **English page:** [real estate invoice template](../templates.md#t146--templatesreal-estate) (planned: write the English page first)
-- **Search words:** "fakturamal [real estate, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Agents and brokers invoicing a brokerage, a seller or a developer: the property, sale price, commission rate and split (agent and brokerage, co-op), referral fees, closing date; or flat-fee services. Who pays and how much is negotiated and varies by state and country (US: buyer-agent pay since the 2024 NAR settlement: cite and date). Sample: a 2.5% side on a $400,000 sale, a 70/30 split.
-- **Don't:** Property management (/templates/property-management); rent (/templates/rent); the math (the commission calculator).
+- ~~**T153-nb** /templates/bartending~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no demand; gig work is often paid as wages
 
-### T147-nb · /templates/equipment-rental → Norwegian (Bokmål)
+- ~~**T154-nb** /templates/plastering~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no demand; queries return material ads
 
-- [ ] **Live in nb**
-- **English page:** [equipment rental invoice template](../templates.md#t147--templatesequipment-rental) (planned: write the English page first)
-- **Search words:** "fakturamal [equipment rental, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Construction and tool rental: day, week and 4-week rates (and when the cheaper rate applies), delivery and pickup, fuel and cleaning charges, damage waiver, hour meter in and out, the deposit, late returns. Sample: a mini excavator for 9 days (a week + 2 days).
-- **Don't:** Party and event rentals (/templates/party-rentals); photo booths (/templates/photo-booth-rental).
+- ~~**T155-nb** /templates/concrete~~ skipped in nb: parked 2026-11-30 (demand gate, nb): forum threads only; clients are mostly contractors (EHF)
 
-### T148-nb · /templates/private-investigator → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [private investigator invoice template](../templates.md#t148--templatesprivate-investigator) (planned: write the English page first)
-- **Search words:** "fakturamal [private investigator, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A retainer, then hourly: surveillance hours, report writing, mileage, database search fees, court time; the licence number many US states require on documents (hedge per state); describe the work without exposing the subject. Sample: 12 h surveillance, 2 h report, 140 miles, database fees.
-- **Don't:** Security guards (/templates/security-guard).
-
-### T149-nb · /templates/phone-repair → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [phone repair invoice template](../templates.md#t149--templatesphone-repair) (planned: write the English page first)
-- **Search words:** "fakturamal [phone repair, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per repair: the device (model, IMEI or serial), the fault, parts (OEM or aftermarket screen, battery), labor or a flat price, a diagnostic fee if not repaired, the part's warranty, data-loss and water-damage disclaimers. Sample: a screen + battery.
-- **Don't:** IT support for businesses (/templates/it-services); appliance repair (/templates/appliance-repair).
-
-### T150-nb · /templates/furniture-assembly → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [furniture assembly invoice template](../templates.md#t150--templatesfurniture-assembly) (planned: write the English page first)
-- **Search words:** "fakturamal [furniture assembly, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per item (bed, wardrobe, desk: the box's piece count as a guide) or hourly with a minimum, wall anchoring, packaging removal, travel; client-supplied items and missing parts in the terms. Sample: 4 items for a move-in.
-- **Don't:** Handyman work in general (/templates/handyman); custom furniture making (/templates/custom-furniture).
-
-### T151-nb · /templates/upholstery → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [upholstery invoice template](../templates.md#t151--templatesupholstery) (planned: write the English page first)
-- **Search words:** "fakturamal [upholstery, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Labor per piece by type (dining seat, armchair, sofa), fabric by the yard or metre (supplied, or the customer's own with a COM fee), foam and webbing, pickup and delivery, a deposit for the fabric. Sample: a sofa + 6 dining seats.
-- **Don't:** Furniture making (/templates/custom-furniture).
-
-### T152-nb · /templates/life-coaching → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [life coach invoice template](../templates.md#t152--templateslife-coaching) (planned: write the English page first)
-- **Search words:** "fakturamal [life coach, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Packages (6 or 12 sessions), single sessions, programmes paid in instalments, cancellation and no-show rules, VAT on coaching (hedge). Not therapy: no health claims. Sample: a 6-session package in 2 instalments.
-- **Don't:** Business consulting (/templates/consulting); therapy (/templates/therapy); sports coaching (/templates/sports-coaching).
-
-### T153-nb · /templates/bartending → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [bartending invoice template](../templates.md#t153--templatesbartending) (planned: write the English page first)
-- **Search words:** "fakturamal [bartending, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Event bartending: hours × bartenders with a minimum, setup and breakdown, a bar package per guest when the bartender supplies the drinks (licensing rules vary: hedge), mixers and ice, glassware rental, travel, a gratuity line. Sample: a 120-guest wedding, 2 bartenders, 5 hours.
-- **Don't:** Catering food service (/templates/catering).
-
-### T154-nb · /templates/plastering → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [plastering invoice template](../templates.md#t154--templatesplastering) (planned: write the English page first)
-- **Search words:** "fakturamal [plastering, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Skim coat vs full replaster by area, patching per item, ceilings and coving, drying time between coats, materials (bags, beads), access and scaffolding; UK and EU plastering, US stucco and veneer plaster. Sample: replaster a room and skim the ceiling.
-- **Don't:** Drywall hanging and taping (/templates/drywall).
-
-### T155-nb · /templates/concrete → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [concrete invoice template](../templates.md#t155--templatesconcrete) (planned: write the English page first)
-- **Search words:** "fakturamal [concrete, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Flatwork: slab or driveway by square foot and thickness, cubic yards poured, rebar or mesh, forms, finish (broom, stamped, exposed aggregate), removing the old slab, pump-truck and short-load fees, curing time. Sample: a 600 sq ft driveway.
-- **Don't:** Brick, block and stone (/templates/masonry); the volume math (/tools/concrete-cost-calculator).
-
-### T156-nb · /templates/event-venue → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [event venue invoice template](../templates.md#t156--templatesevent-venue) (planned: write the English page first)
-- **Search words:** "fakturamal [event venue, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Venue hire: date and hours (setup and breakdown time), the fee by day or hour, a food and beverage minimum, service charge vs gratuity, security and cleaning fees, the damage deposit, the payment schedule (deposit at booking, balance before the event). Sample: a Saturday wedding.
-- **Don't:** Event planning (/templates/event-planning); party rentals (/templates/party-rentals).
+- ~~**T156-nb** /templates/event-venue~~ skipped in nb: parked 2026-11-30 (demand gate, nb): a tax topic, not a template: renting premises is VAT-exempt (mval § 3-11) unless voluntarily registered
 
 ## T157–T174 in Norwegian (Bokmål)
 
@@ -2421,322 +2128,112 @@
 
 ## I1–I20 in Norwegian (Bokmål)
 
-[ ] Industry pages 1–20 (built) · 0/20 live in nb
+[ ] Industry pages 1–20 (built) · 0/1 live in nb
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
-### I1-nb · /industries/plumbers-hvac → Norwegian (Bokmål)
+- ~~**I1-nb** /industries/plumbers-hvac~~ skipped in nb: parked 2026-11-30 (demand gate, nb): thin alone (one specialist vendor); the håndverker page covers rørleggere and the rørlegger template links it
 
-- [ ] **Live in nb**
-- **English page:** [invoice app for plumbers](https://invoicor.com/industries/plumbers-hvac) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [plumbers, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I2-nb** /industries/freelance-designers~~ skipped in nb: parked 2026-11-30 (demand gate, nb): weak Norwegian demand and business clients (EHF)
 
-### I2-nb · /industries/freelance-designers → Norwegian (Bokmål)
+- ~~**I3-nb** /industries/landscaping-lawn-care~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no dedicated pages; many clients are borettslag and municipalities (EHF)
 
-- [ ] **Live in nb**
-- **English page:** [invoicing app for freelance designers](https://invoicor.com/industries/freelance-designers) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [invoicing app for freelance designers, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I4-nb** /industries/electricians~~ skipped in nb: parked 2026-11-30 (demand gate, nb): specialist systems own it; the håndverker page covers small private-customer electricians
 
-### I3-nb · /industries/landscaping-lawn-care → Norwegian (Bokmål)
+- ~~**I5-nb** /industries/general-contractors~~ skipped in nb: parked 2026-11-30 (demand gate, nb): B2B with EHF and project software expected
 
-- [ ] **Live in nb**
-- **English page:** [landscaping invoicing software](https://invoicor.com/industries/landscaping-lawn-care) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [landscaping invoicing software, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I4-nb · /industries/electricians → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for electricians](https://invoicor.com/industries/electricians) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [electricians, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I5-nb · /industries/general-contractors → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for contractors](https://invoicor.com/industries/general-contractors) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [contractors, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I6-nb · /industries/photographers-videographers → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoicing software for photographers](https://invoicor.com/industries/photographers-videographers) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [invoicing software for photographers, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I6-nb** /industries/photographers-videographers~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no Norwegian demand signal; the fotograf template serves the document
 
 ### I7-nb · /industries/consultants-coaches → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [ ] **Live in nb**: /nb/bransjer/faktureringsprogram-konsulent
 - **English page:** [invoicing software for consultants](https://invoicor.com/industries/consultants-coaches) (live: use it as the source)
 - **Search words:** "faktureringsprogram for [invoicing software for consultants, in Norwegian (Bokmål)]"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### I8-nb · /industries/cleaning-services → Norwegian (Bokmål)
+- ~~**I8-nb** /industries/cleaning-services~~ skipped in nb: parked 2026-11-30 (demand gate, nb): recurring contracts and booking; office cleaning is B2B (EHF)
 
-- [ ] **Live in nb**
-- **English page:** [invoice app for cleaning business](https://invoicor.com/industries/cleaning-services) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [cleaning business, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I9-nb** /industries/personal-trainers~~ skipped in nb: parked 2026-11-30 (demand gate, nb): booking and recurring-payment platforms own it (PT Pro, Vipps subscriptions)
 
-### I9-nb · /industries/personal-trainers → Norwegian (Bokmål)
+- ~~**I10-nb** /industries/auto-detailing-mechanics~~ skipped in nb: parked 2026-11-30 (demand gate, nb): verkstedsystem and kassasystem (kassaloven)
 
-- [ ] **Live in nb**
-- **English page:** [invoicing for personal trainers](https://invoicor.com/industries/personal-trainers) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [invoicing for personal trainers, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I11-nb** /industries/roofers~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no demand; covered by the håndverker page
 
-### I10-nb · /industries/auto-detailing-mechanics → Norwegian (Bokmål)
+- ~~**I12-nb** /industries/painters~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no Norwegian demand signal; the håndverker page and the malerfirma template cover it
 
-- [ ] **Live in nb**
-- **English page:** [invoice app for mechanics](https://invoicor.com/industries/auto-detailing-mechanics) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [mechanics, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I13-nb** /industries/web-developers~~ skipped in nb: parked 2026-11-30 (demand gate, nb): generic frilanser intent (held for EHF); clients are businesses
 
-### I11-nb · /industries/roofers → Norwegian (Bokmål)
+- ~~**I14-nb** /industries/tutors~~ skipped in nb: parked 2026-11-30 (demand gate, nb): VAT-exempt teaching and no demand; the privatundervisning template serves it
 
-- [ ] **Live in nb**
-- **English page:** [roofing invoice app](https://invoicor.com/industries/roofers) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [roofing invoice app, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I15-nb** /industries/caterers~~ skipped in nb: parked 2026-11-30 (demand gate, nb): 15/25 % on one order and B2B events
 
-### I12-nb · /industries/painters → Norwegian (Bokmål)
+- ~~**I16-nb** /industries/movers~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no Norwegian demand
 
-- [ ] **Live in nb**
-- **English page:** [invoice app for painters](https://invoicor.com/industries/painters) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [painters, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I17-nb** /industries/pest-control~~ skipped in nb: parked 2026-11-30 (demand gate, nb): B2B service contracts, no demand
 
-### I13-nb · /industries/web-developers → Norwegian (Bokmål)
+- ~~**I18-nb** /industries/virtual-assistants~~ skipped in nb: parked 2026-11-30 (demand gate, nb): query means AI assistants; B2B
 
-- [ ] **Live in nb**
-- **English page:** [invoice app for freelance developers](https://invoicor.com/industries/web-developers) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [freelance developers, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I19-nb** /industries/pet-care~~ skipped in nb: parked 2026-11-30 (demand gate, nb): booking and kassasystem
 
-### I14-nb · /industries/tutors → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for tutors](https://invoicor.com/industries/tutors) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [tutors, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I15-nb · /industries/caterers → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for caterers](https://invoicor.com/industries/caterers) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [caterers, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I16-nb · /industries/movers → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for movers](https://invoicor.com/industries/movers) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [movers, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I17-nb · /industries/pest-control → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [pest control invoicing software](https://invoicor.com/industries/pest-control) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [pest control invoicing software, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I18-nb · /industries/virtual-assistants → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for virtual assistants](https://invoicor.com/industries/virtual-assistants) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [virtual assistants, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I19-nb · /industries/pet-care → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for dog walkers](https://invoicor.com/industries/pet-care) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [dog walkers, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I20-nb · /industries/hair-makeup-artists → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for makeup artists](https://invoicor.com/industries/hair-makeup-artists) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [makeup artists, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I20-nb** /industries/hair-makeup-artists~~ skipped in nb: parked 2026-11-30 (demand gate, nb): kassasystem and booking under kassaloven
 
 ## I21–I32 in Norwegian (Bokmål)
 
-[ ] Industry pages 21–32 (built) · 0/12 live in nb
+[ ] Industry pages 21–32 (built) · 0/0 live in nb
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
-### I21-nb · /industries/carpenters → Norwegian (Bokmål)
+- ~~**I21-nb** /industries/carpenters~~ skipped in nb: parked 2026-11-30 (demand gate, nb): the largest private-customer trade, but little Norwegian vendor content; the håndverker page covers snekkere and the snekker template links it
 
-- [ ] **Live in nb**
-- **English page:** [invoice app for carpenters](https://invoicor.com/industries/carpenters) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [carpenters, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I22-nb** /industries/flooring-installers~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no demand; covered by the håndverker page
 
-### I22-nb · /industries/flooring-installers → Norwegian (Bokmål)
+- ~~**I23-nb** /industries/tile-installers~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no demand; covered by the håndverker page
 
-- [ ] **Live in nb**
-- **English page:** [invoice app for flooring installers](https://invoicor.com/industries/flooring-installers) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [flooring installers, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I24-nb** /industries/masons~~ skipped in nb: parked 2026-11-30 (demand gate, nb): thin; covered by the håndverker page
 
-### I23-nb · /industries/tile-installers → Norwegian (Bokmål)
+- ~~**I25-nb** /industries/pool-service~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no demand
 
-- [ ] **Live in nb**
-- **English page:** [invoice app for tile installers](https://invoicor.com/industries/tile-installers) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [tile installers, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I26-nb** /industries/window-cleaners~~ skipped in nb: parked 2026-11-30 (demand gate, nb): route software and recurring rounds; offices are B2B
 
-### I24-nb · /industries/masons → Norwegian (Bokmål)
+- ~~**I27-nb** /industries/pressure-washing~~ skipped in nb: parked 2026-11-30 (demand gate, nb): product pages only
 
-- [ ] **Live in nb**
-- **English page:** [invoice app for masons](https://invoicor.com/industries/masons) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [masons, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I28-nb** /industries/tree-service~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no Norwegian demand
 
-### I25-nb · /industries/pool-service → Norwegian (Bokmål)
+- ~~**I29-nb** /industries/snow-removal~~ skipped in nb: parked 2026-11-30 (demand gate, nb): sameier, borettslag and kommuner (EHF) on recurring contracts
 
-- [ ] **Live in nb**
-- **English page:** [invoice app for pool service companies](https://invoicor.com/industries/pool-service) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [pool service companies, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I30-nb** /industries/locksmiths~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no demand
 
-### I26-nb · /industries/window-cleaners → Norwegian (Bokmål)
+- ~~**I31-nb** /industries/appliance-repair~~ skipped in nb: parked 2026-11-30 (demand gate, nb): warranty repairs billed to manufacturers; no software intent
 
-- [ ] **Live in nb**
-- **English page:** [invoice app for window cleaners](https://invoicor.com/industries/window-cleaners) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [window cleaners, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I27-nb · /industries/pressure-washing → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for pressure washing businesses](https://invoicor.com/industries/pressure-washing) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [pressure washing businesses, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I28-nb · /industries/tree-service → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for tree service companies](https://invoicor.com/industries/tree-service) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [tree service companies, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I29-nb · /industries/snow-removal → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for snow removal businesses](https://invoicor.com/industries/snow-removal) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [snow removal businesses, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I30-nb · /industries/locksmiths → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for locksmiths](https://invoicor.com/industries/locksmiths) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [locksmiths, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I31-nb · /industries/appliance-repair → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for appliance repair technicians](https://invoicor.com/industries/appliance-repair) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [appliance repair technicians, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I32-nb · /industries/junk-removal → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for junk removal businesses](https://invoicor.com/industries/junk-removal) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [junk removal businesses, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I32-nb** /industries/junk-removal~~ skipped in nb: parked 2026-11-30 (demand gate, nb): service listings only
 
 ## I33–I43 in Norwegian (Bokmål)
 
-[ ] Industry pages 33–43 (built) · 0/11 live in nb
+[ ] Industry pages 33–43 (built) · 0/0 live in nb
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
-### I33-nb · /industries/carpet-cleaners → Norwegian (Bokmål)
+- ~~**I33-nb** /industries/carpet-cleaners~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no demand
 
-- [ ] **Live in nb**
-- **English page:** [invoice app for carpet cleaners](https://invoicor.com/industries/carpet-cleaners) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [carpet cleaners, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I34-nb** /industries/interior-designers~~ skipped in nb: parked 2026-11-30 (demand gate, nb): English-only demand, specialist software
 
-### I34-nb · /industries/interior-designers → Norwegian (Bokmål)
+- ~~**I35-nb** /industries/djs~~ skipped in nb: parked 2026-11-30 (demand gate, nb): booking-led; weak Norwegian demand
 
-- [ ] **Live in nb**
-- **English page:** [invoice app for interior designers](https://invoicor.com/industries/interior-designers) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [interior designers, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I36-nb** /industries/event-planners~~ skipped in nb: parked 2026-11-30 (demand gate, nb): tiny market; deposits and milestones
 
-### I35-nb · /industries/djs → Norwegian (Bokmål)
+- ~~**I37-nb** /industries/florists~~ skipped in nb: parked 2026-11-30 (demand gate, nb): kassaloven and POS
 
-- [ ] **Live in nb**
-- **English page:** [invoice app for djs](https://invoicor.com/industries/djs) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [djs, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I38-nb** /industries/massage-therapists~~ skipped in nb: parked 2026-11-30 (demand gate, nb): booking and kassaloven
 
-### I36-nb · /industries/event-planners → Norwegian (Bokmål)
+- ~~**I39-nb** /industries/translators~~ skipped in nb: parked 2026-11-30 (demand gate, nb): weak demand and business clients (EHF)
 
-- [ ] **Live in nb**
-- **English page:** [invoice app for event planners](https://invoicor.com/industries/event-planners) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [event planners, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I40-nb** /industries/copywriters~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no demand; B2B
 
-### I37-nb · /industries/florists → Norwegian (Bokmål)
+- ~~**I41-nb** /industries/social-media-managers~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no demand; B2B retainers
 
-- [ ] **Live in nb**
-- **English page:** [invoice app for florists](https://invoicor.com/industries/florists) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [florists, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I42-nb** /industries/music-teachers~~ skipped in nb: parked 2026-11-30 (demand gate, nb): recurring, VAT-exempt teaching; the musikklærer template serves it
 
-### I38-nb · /industries/massage-therapists → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for massage therapists](https://invoicor.com/industries/massage-therapists) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [massage therapists, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I39-nb · /industries/translators → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for translators](https://invoicor.com/industries/translators) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [translators, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I40-nb · /industries/copywriters → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for copywriters](https://invoicor.com/industries/copywriters) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [copywriters, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I41-nb · /industries/social-media-managers → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for social media managers](https://invoicor.com/industries/social-media-managers) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [social media managers, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I42-nb · /industries/music-teachers → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for music teachers](https://invoicor.com/industries/music-teachers) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [music teachers, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I43-nb · /industries/bookkeepers → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for bookkeepers](https://invoicor.com/industries/bookkeepers) (live: use it as the source)
-- **Search words:** "faktureringsprogram for [bookkeepers, in Norwegian (Bokmål)]"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I43-nb** /industries/bookkeepers~~ skipped in nb: parked 2026-11-30 (demand gate, nb): practice software intent; B2B
 
 ## I44–I53 in Norwegian (Bokmål)
 
@@ -2809,7 +2306,7 @@
 
 ## I54–I73 in Norwegian (Bokmål)
 
-[ ] Industry pages for T61–T80's trades · 0/20 live in nb
+[ ] Industry pages for T61–T80's trades · 0/17 live in nb
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -2911,26 +2408,12 @@
 - **Search words:** "faktureringsprogram for [solar installers, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: system size in kW, panels and inverter, racking, permits and interconnection, progress payments; incentives change (hedge, check the current rules). Show it as their real week of invoicing from the iPhone.
 
-### I68-nb · /industries/home-stagers → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for home stagers](../industries.md#i68--industrieshome-stagers) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [home stagers, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: consultation fee, furniture and decor rental per month, install and de-stage, extending the rental when a house doesn't sell. Show it as their real week of invoicing from the iPhone.
-
 ### I69-nb · /industries/security-system-installers → Norwegian (Bokmål)
 
 - [ ] **Live in nb**
 - **English page:** [invoice app for security system installers](../industries.md#i69--industriessecurity-system-installers) (planned: write the English page first)
 - **Search words:** "faktureringsprogram for [security system installers, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: equipment (cameras, panels, sensors), install labor, monitoring per month (in the app: duplicate monthly), licensing in some states (hedge). Show it as their real week of invoicing from the iPhone.
-
-### I70-nb · /industries/av-installers → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for av installers](../industries.md#i70--industriesav-installers) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [av installers, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: TV mounting, in-wall wiring, speakers, calibration, equipment supplied or resold. Show it as their real week of invoicing from the iPhone.
 
 ### I71-nb · /industries/mold-remediation-companies → Norwegian (Bokmål)
 
@@ -2946,16 +2429,9 @@
 - **Search words:** "faktureringsprogram for [restoration companies, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: extraction, drying equipment per day (air movers, dehumidifiers), moisture logs, insurance-claim pricing (many insurers use Xactimate; mention, don't explain). Show it as their real week of invoicing from the iPhone.
 
-### I73-nb · /industries/duct-cleaners → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for duct cleaners](../industries.md#i73--industriesduct-cleaners) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [duct cleaners, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: per system or per vent, dryer vent add-on, sanitizing, before/after photos sent with the invoice (not attached in the app). Show it as their real week of invoicing from the iPhone.
-
 ## I74–I93 in Norwegian (Bokmål)
 
-[ ] Industry pages for T81–T100's trades · 0/20 live in nb
+[ ] Industry pages for T81–T100's trades · 0/10 live in nb
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -2980,54 +2456,12 @@
 - **Search words:** "faktureringsprogram for [screen printers, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: price per piece by quantity break, screen setup per color, garments supplied or bought, rush fees. Show it as their real week of invoicing from the iPhone.
 
-### I77-nb · /industries/embroidery-businesses → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for embroidery businesses](../industries.md#i77--industriesembroidery-businesses) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [embroidery businesses, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: stitch count, the digitizing fee, per piece by quantity, customer-supplied garments. Show it as their real week of invoicing from the iPhone.
-
 ### I78-nb · /industries/tailors → Norwegian (Bokmål)
 
 - [ ] **Live in nb**
 - **English page:** [invoice app for tailors](../industries.md#i78--industriestailors) (planned: write the English page first)
 - **Search words:** "faktureringsprogram for [tailors, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: per garment and alteration (hem, take in, zipper), rush, wedding dress fittings in stages. Show it as their real week of invoicing from the iPhone.
-
-### I79-nb · /industries/jewelers → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for jewelers](../industries.md#i79--industriesjewelers) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [jewelers, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: sizing, stone setting, soldering, cleaning, the item's description and insured value on the invoice (hedge appraisals). Show it as their real week of invoicing from the iPhone.
-
-### I80-nb · /industries/bike-mechanics → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for bike mechanics](../industries.md#i80--industriesbike-mechanics) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [bike mechanics, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: tune-up levels, parts and labor, e-bike work, pickup and delivery. Show it as their real week of invoicing from the iPhone.
-
-### I81-nb · /industries/small-engine-mechanics → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for small engine mechanics](../industries.md#i81--industriessmall-engine-mechanics) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [small engine mechanics, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: diagnostic fee, parts, labor, seasonal tune-ups, pickup fees. Show it as their real week of invoicing from the iPhone.
-
-### I82-nb · /industries/marine-mechanics → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for marine mechanics](../industries.md#i82--industriesmarine-mechanics) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [marine mechanics, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: haul-out and launch, engine hours, bottom paint, winterization, storage per month. Show it as their real week of invoicing from the iPhone.
-
-### I83-nb · /industries/rv-technicians → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for rv technicians](../industries.md#i83--industriesrv-technicians) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [rv technicians, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: mobile trip charge, roof sealing, appliances, parts with lead times. Show it as their real week of invoicing from the iPhone.
 
 ### I84-nb · /industries/towing-companies → Norwegian (Bokmål)
 
@@ -3050,33 +2484,12 @@
 - **Search words:** "faktureringsprogram for [owner operators, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: rate confirmation and load number, detention, lumper fees, fuel surcharge, the bill of lading number; factoring companies (mention). Show it as their real week of invoicing from the iPhone.
 
-### I87-nb · /industries/limo-services → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for limo services](../industries.md#i87--industrieslimo-services) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [limo services, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: hourly with a minimum, gratuity, tolls and parking, waiting time, airport transfers. Show it as their real week of invoicing from the iPhone.
-
-### I88-nb · /industries/photo-booth-rentals → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for photo booth rentals](../industries.md#i88--industriesphoto-booth-rentals) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [photo booth rentals, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: hours, prints, props and backdrops, setup and travel, the date-hold deposit. Show it as their real week of invoicing from the iPhone.
-
 ### I89-nb · /industries/party-rental-companies → Norwegian (Bokmål)
 
 - [ ] **Live in nb**
 - **English page:** [invoice app for party rental companies](../industries.md#i89--industriesparty-rental-companies) (planned: write the English page first)
 - **Search words:** "faktureringsprogram for [party rental companies, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: items per day (tents, tables, chairs), delivery and setup, a damage deposit, late returns. Show it as their real week of invoicing from the iPhone.
-
-### I90-nb · /industries/officiants → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for wedding officiants](../industries.md#i90--industriesofficiants) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [wedding officiants, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: ceremony fee, rehearsal, travel, custom ceremony writing, filing the license (rules vary). Show it as their real week of invoicing from the iPhone.
 
 ### I91-nb · /industries/illustrators → Norwegian (Bokmål)
 
@@ -3092,16 +2505,9 @@
 - **Search words:** "faktureringsprogram for [video editors, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: per hour or per finished minute, revision rounds, footage storage, rush delivery. Show it as their real week of invoicing from the iPhone.
 
-### I93-nb · /industries/podcast-producers → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for podcast producers](../industries.md#i93--industriespodcast-producers) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [podcast producers, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: per episode, editing and mixing, show notes, hosting passed through. Show it as their real week of invoicing from the iPhone.
-
 ## I94–I113 in Norwegian (Bokmål)
 
-[ ] Industry pages for T101–T120's trades · 0/19 live in nb
+[ ] Industry pages for T101–T120's trades · 0/15 live in nb
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -3119,26 +2525,12 @@
 - **Search words:** "faktureringsprogram for [marketing agencies, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: retainer plus campaigns, ad spend passed through, creative production. Show it as their real week of invoicing from the iPhone.
 
-### I96-nb · /industries/ux-designers → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for ux designers](../industries.md#i96--industriesux-designers) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [ux designers, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: research, wireframes, prototypes and testing by phase or sprint. Show it as their real week of invoicing from the iPhone.
-
 ### I97-nb · /industries/app-developers → Norwegian (Bokmål)
 
 - [ ] **Live in nb**
 - **English page:** [invoice app for app developers](../industries.md#i97--industriesapp-developers) (planned: write the English page first)
 - **Search words:** "faktureringsprogram for [app developers, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: milestones, app store fees passed through, maintenance after launch. Show it as their real week of invoicing from the iPhone.
-
-### I98-nb · /industries/data-analysts → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for data analysts](../industries.md#i98--industriesdata-analysts) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [data analysts, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: hourly or per project, dashboards and reports as deliverables, data access terms. Show it as their real week of invoicing from the iPhone.
 
 ### I100-nb · /industries/lawyers → Norwegian (Bokmål)
 
@@ -3196,13 +2588,6 @@
 - **Search words:** "faktureringsprogram for [dance teachers, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: monthly tuition, private lessons, costume and recital fees. Show it as their real week of invoicing from the iPhone.
 
-### I108-nb · /industries/swim-instructors → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for swim instructors](../industries.md#i108--industriesswim-instructors) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [swim instructors, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: per lesson and packages, pool rental, group vs private. Show it as their real week of invoicing from the iPhone.
-
 ### I109-nb · /industries/sports-coaches → Norwegian (Bokmål)
 
 - [ ] **Live in nb**
@@ -3224,13 +2609,6 @@
 - **Search words:** "faktureringsprogram for [caregivers, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: non-medical home care by the hour, overnights, mileage, errands; no medical claims. Show it as their real week of invoicing from the iPhone.
 
-### I112-nb · /industries/doulas → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for doulas](../industries.md#i112--industriesdoulas) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [doulas, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: the birth package, the deposit, on-call period, postpartum hours. Show it as their real week of invoicing from the iPhone.
-
 ### I113-nb · /industries/barbers → Norwegian (Bokmål)
 
 - [ ] **Live in nb**
@@ -3240,7 +2618,7 @@
 
 ## I114–I133 in Norwegian (Bokmål)
 
-[ ] Industry pages for T121–T140's trades · 0/20 live in nb
+[ ] Industry pages for T121–T140's trades · 0/10 live in nb
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -3258,13 +2636,6 @@
 - **Search words:** "faktureringsprogram for [estheticians, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: facials and treatments, packages, products sold. Show it as their real week of invoicing from the iPhone.
 
-### I116-nb · /industries/lash-technicians → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for lash technicians](../industries.md#i116--industrieslash-technicians) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [lash technicians, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: full sets and fills, removal, deposits for bookings. Show it as their real week of invoicing from the iPhone.
-
 ### I117-nb · /industries/artists → Norwegian (Bokmål)
 
 - [ ] **Live in nb**
@@ -3279,33 +2650,12 @@
 - **Search words:** "faktureringsprogram for [music producers, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: per track, mixing and mastering, beat leases vs exclusive rights, studio time. Show it as their real week of invoicing from the iPhone.
 
-### I119-nb · /industries/recording-studios → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for recording studios](../industries.md#i119--industriesrecording-studios) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [recording studios, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: hourly or day rates, engineer, mixing, file delivery. Show it as their real week of invoicing from the iPhone.
-
-### I120-nb · /industries/sound-engineers → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for sound engineers](../industries.md#i120--industriessound-engineers) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [sound engineers, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: day rates for events, equipment, load-in and overtime. Show it as their real week of invoicing from the iPhone.
-
 ### I121-nb · /industries/content-creators → Norwegian (Bokmål)
 
 - [ ] **Live in nb**
 - **English page:** [invoice app for content creators](../industries.md#i121--industriescontent-creators) (planned: write the English page first)
 - **Search words:** "faktureringsprogram for [content creators, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: deliverables per post or video, usage rights and term, exclusivity, whitelisting. Show it as their real week of invoicing from the iPhone.
-
-### I122-nb · /industries/proofreaders → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for proofreaders](../industries.md#i122--industriesproofreaders) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [proofreaders, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: per word or per page, levels of editing, turnaround. Show it as their real week of invoicing from the iPhone.
 
 ### I123-nb · /industries/driving-instructors → Norwegian (Bokmål)
 
@@ -3328,20 +2678,6 @@
 - **Search words:** "faktureringsprogram for [print shops, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: quantities and paper, design and proofs, finishing, delivery. Show it as their real week of invoicing from the iPhone.
 
-### I126-nb · /industries/3d-printing-services → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for 3d printing services](../industries.md#i126--industries3d-printing-services) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [3d printing services, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: per part by material and hours, design or modeling, setup. Show it as their real week of invoicing from the iPhone.
-
-### I127-nb · /industries/engravers → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for engravers](../industries.md#i127--industriesengravers) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [engravers, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: per item, setup and artwork, materials supplied or not. Show it as their real week of invoicing from the iPhone.
-
 ### I128-nb · /industries/furniture-makers → Norwegian (Bokmål)
 
 - [ ] **Live in nb**
@@ -3349,40 +2685,12 @@
 - **Search words:** "faktureringsprogram for [furniture makers, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: the design, the deposit, materials, finishing, delivery. Show it as their real week of invoicing from the iPhone.
 
-### I129-nb · /industries/glaziers → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for glaziers](../industries.md#i129--industriesglaziers) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [glaziers, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: glass by size and type, labor, board-ups and emergencies. Show it as their real week of invoicing from the iPhone.
-
-### I130-nb · /industries/wildlife-removal-companies → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for wildlife removal companies](../industries.md#i130--industrieswildlife-removal-companies) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [wildlife removal companies, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: inspection, trapping per visit, exclusion work, cleanup; local wildlife rules (hedge). Show it as their real week of invoicing from the iPhone.
-
-### I131-nb · /industries/aquarium-services → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for aquarium services](../industries.md#i131--industriesaquarium-services) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [aquarium services, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: monthly service visits, livestock and equipment, setups. Show it as their real week of invoicing from the iPhone.
-
 ### I132-nb · /industries/surveyors → Norwegian (Bokmål)
 
 - [ ] **Live in nb**
 - **English page:** [invoice app for surveyors](../industries.md#i132--industriessurveyors) (planned: write the English page first)
 - **Search words:** "faktureringsprogram for [surveyors, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: boundary, topographic and ALTA surveys, field crew hours, recording fees. Show it as their real week of invoicing from the iPhone.
-
-### I133-nb · /industries/professional-organizers → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for professional organizers](../industries.md#i133--industriesprofessional-organizers) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [professional organizers, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: hourly or per project, products bought, donation runs. Show it as their real week of invoicing from the iPhone.
 
 ## I134–I137 in Norwegian (Bokmål)
 
@@ -3478,69 +2786,37 @@
 
 ## I144–I152 in Norwegian (Bokmål)
 
-[ ] Who invoices: self-employed, freelancers, sellers · 0/7 live in nb
+[ ] Who invoices: self-employed, freelancers, sellers · 2/3 live in nb
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
 ### I144-nb · /industries/self-employed → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
-- **English page:** [invoice app for self employed](../industries.md#i144--industriesself-employed) (planned: write the English page first)
+- [x] **Live in nb**: /nb/bransjer/faktura-app-enkeltpersonforetak
+- **English page:** [invoice app for self employed](https://invoicor.com/industries/self-employed) (live: use it as the source)
 - **Search words:** "faktureringsprogram for [self employed, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The self-employed and UK/AU sole traders in any trade: a professional invoice from the phone, the no-VAT note below the threshold, numbering that survives a tax inspection, invoices in the client's currency. Honest: no bookkeeping or tax returns (link accounting compares).
 - **Don't:** The template's content (/templates/freelance-invoice, /templates/no-vat-invoice): link it, don't repeat it; features outside BRAND.md §10.
 
 ### I145-nb · /industries/freelancers → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
-- **English page:** [invoice app for freelancers](../industries.md#i145--industriesfreelancers) (planned: write the English page first)
+- [ ] **Live in nb**: /nb/bransjer/faktura-app-frilanser
+- **English page:** [invoice app for freelancers](https://invoicor.com/industries/freelancers) (live: use it as the source)
 - **Search words:** "faktureringsprogram for [freelancers, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Freelancers across fields: foreign clients (currencies, languages, reverse charge), project, hourly and day-rate invoices, chasing payment by re-sending the PDF. Parent of the field pages (designers, developers, writers): link them.
 - **Don't:** The template's content (/templates/freelance-invoice, /templates/hourly-invoice, /templates/day-rate-invoice): link it, don't repeat it; features outside BRAND.md §10.
 
 ### I147-nb · /industries/tradespeople → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
-- **English page:** [invoice app for tradespeople](../industries.md#i147--industriestradespeople) (planned: write the English page first)
+- [x] **Live in nb**: /nb/bransjer/fakturaprogram-handverker
+- **English page:** [invoice app for tradespeople](https://invoicor.com/industries/tradespeople) (live: use it as the source)
 - **Search words:** "faktureringsprogram for [tradespeople, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): UK, Irish, Australian and NZ tradespeople (the word they search): labour and materials, CIS or GST notes (hedge, link the country pages), invoicing on site before leaving. Link the trade pages (plumbers, electricians, carpenters).
 - **Don't:** The template's content (/templates/labor-and-materials-invoice): link it, don't repeat it; features outside BRAND.md §10.
 
-### I149-nb · /industries/gig-workers → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for gig workers](../industries.md#i149--industriesgig-workers) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [gig workers, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Side jobs and gig work (deliveries, odd jobs, tutoring, events): when an invoice is needed at all, a simple free one, and when side income must be registered (hedge per country).
-- **Don't:** The template's content (/templates/personal-invoice, /templates/freelance-invoice): link it, don't repeat it; features outside BRAND.md §10.
-
-### I150-nb · /industries/crafters → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for crafters](../industries.md#i150--industriescrafters) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [crafters, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Makers and crafters selling wholesale to shops, at markets and on commission: per-item lines, deposits on custom work, shipping, VAT on goods. Honest: no inventory or shop integration.
-- **Don't:** The template's content (/templates/crafts, /templates/pottery, /templates/sales-invoice): link it, don't repeat it; features outside BRAND.md §10.
-
-### I151-nb · /industries/online-sellers → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for online sellers](../industries.md#i151--industriesonline-sellers) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [online sellers, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): When a marketplace order needs a proper invoice (a business buyer asks for one, VAT invoice for EU buyers, a B2B order outside the platform). Honest: no store integration; each invoice is made by hand.
-- **Don't:** The template's content (/templates/sales-invoice, /templates/commercial-invoice): link it, don't repeat it; features outside BRAND.md §10.
-
-### I152-nb · /industries/wholesalers → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for wholesalers](../industries.md#i152--industrieswholesalers) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [wholesalers, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Small wholesalers and distributors: price lists by customer, case quantities, delivery dates, net terms, B2B VAT. Honest: no inventory, price lists or EDI.
-- **Don't:** The template's content (/templates/sales-invoice): link it, don't repeat it; features outside BRAND.md §10.
-
 ## I153–I162 in Norwegian (Bokmål)
 
-[ ] Specialist contractors · 0/8 live in nb
+[ ] Specialist contractors · 0/4 live in nb
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -3568,14 +2844,6 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): UK and EU heating engineers: boiler services, landlord safety certificates, parts and call-out fees, the registration number on every invoice (hedge). Honest: the app doesn't make gas safety certificates.
 - **Don't:** The template's content (/templates/gas-engineer): link it, don't repeat it; features outside BRAND.md §10.
 
-### I156-nb · /industries/plasterers → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for plasterers](../industries.md#i156--industriesplasterers) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [plasterers, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per room or per square metre, skim vs replaster, materials, day rates, invoicing at the end of a job (UK and EU first).
-- **Don't:** The template's content (/templates/plastering): link it, don't repeat it; features outside BRAND.md §10.
-
 ### I157-nb · /industries/concrete-contractors → Norwegian (Bokmål)
 
 - [ ] **Live in nb**
@@ -3584,33 +2852,9 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Flatwork by square foot, yards poured, pump and short-load fees passed on, deposits before the pour, progress billing on larger jobs.
 - **Don't:** The template's content (/templates/concrete, /templates/concrete-cutting): link it, don't repeat it; features outside BRAND.md §10.
 
-### I158-nb · /industries/low-voltage-contractors → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for low voltage contractors](../industries.md#i158--industrieslow-voltage-contractors) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [low voltage contractors, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per drop, certification reports, office jobs after hours, POs from GCs and IT firms.
-- **Don't:** The template's content (/templates/low-voltage-cabling): link it, don't repeat it; features outside BRAND.md §10.
-
-### I159-nb · /industries/fire-protection-companies → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for fire protection companies](../industries.md#i159--industriesfire-protection-companies) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [fire protection companies, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Inspection routes on a schedule, deficiency work invoiced separately, the report and licence number. Honest: no inspection reports or scheduling in the app.
-- **Don't:** The template's content (/templates/fire-protection, /templates/hood-cleaning): link it, don't repeat it; features outside BRAND.md §10.
-
-### I160-nb · /industries/scaffolding-companies → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for scaffolding companies](../industries.md#i160--industriesscaffolding-companies) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [scaffolding companies, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Erect and dismantle as a fixed price, weekly hire after the included period (duplicate the invoice each week), alterations, invoicing main contractors.
-- **Don't:** The template's content (/templates/scaffolding): link it, don't repeat it; features outside BRAND.md §10.
-
 ## I163–I169 in Norwegian (Bokmål)
 
-[ ] Cleaning, waste and property services · 0/3 live in nb
+[ ] Cleaning, waste and property services · 0/2 live in nb
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -3630,17 +2874,9 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per haul, tonnage overages, extra days, prohibited items, invoicing after the dump ticket comes back. Honest: no dispatch or container tracking.
 - **Don't:** The template's content (/templates/dumpster-rental): link it, don't repeat it; features outside BRAND.md §10.
 
-### I169-nb · /industries/appraisers → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for appraisers](../industries.md#i169--industriesappraisers) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [appraisers, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Private appraisals invoiced on delivery, AMC and lender orders, rush fees, the licence number.
-- **Don't:** The template's content (/templates/appraisal): link it, don't repeat it; features outside BRAND.md §10.
-
 ## I170–I179 in Norwegian (Bokmål)
 
-[ ] Auto shops and transport · 0/8 live in nb
+[ ] Auto shops and transport · 0/3 live in nb
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -3652,14 +2888,6 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Insurance jobs with deductibles and supplements, customer-pay work, sublets, invoicing at pickup. Honest: no estimating software (CCC, Mitchell).
 - **Don't:** The template's content (/templates/auto-body, /templates/paintless-dent-repair): link it, don't repeat it; features outside BRAND.md §10.
 
-### I171-nb · /industries/auto-glass-shops → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for auto glass shops](../industries.md#i171--industriesauto-glass-shops) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [auto glass shops, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Mobile installs, insurance claims and deductibles, calibration lines, invoicing at the car.
-- **Don't:** The template's content (/templates/auto-glass): link it, don't repeat it; features outside BRAND.md §10.
-
 ### I172-nb · /industries/tire-shops → Norwegian (Bokmål)
 
 - [ ] **Live in nb**
@@ -3667,30 +2895,6 @@
 - **Search words:** "faktureringsprogram for [tire shops, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Tyres, mounting, disposal fees, seasonal changeovers and storage (EU), fleet accounts monthly.
 - **Don't:** The template's content (/templates/tire-service): link it, don't repeat it; features outside BRAND.md §10.
-
-### I173-nb · /industries/window-tint-shops → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for window tint shops](../industries.md#i173--industrieswindow-tint-shops) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [window tint shops, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Vehicle and residential film, warranties by film, dealer accounts billed weekly.
-- **Don't:** The template's content (/templates/window-tinting): link it, don't repeat it; features outside BRAND.md §10.
-
-### I174-nb · /industries/pdr-technicians → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for pdr technicians](../industries.md#i174--industriespdr-technicians) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [pdr technicians, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hail work for dealers and body shops, per-panel pricing from a dent matrix, travelling hail teams invoicing from the road.
-- **Don't:** The template's content (/templates/paintless-dent-repair): link it, don't repeat it; features outside BRAND.md §10.
-
-### I175-nb · /industries/heavy-equipment-mechanics → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for heavy equipment mechanics](../industries.md#i175--industriesheavy-equipment-mechanics) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [heavy equipment mechanics, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Field calls with travel time, machine hours and serials, parts, invoicing on site so the customer signs off the job.
-- **Don't:** The template's content (/templates/heavy-equipment-repair): link it, don't repeat it; features outside BRAND.md §10.
 
 ### I177-nb · /industries/freight-brokers → Norwegian (Bokmål)
 
@@ -3700,17 +2904,9 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Invoicing shippers per load with accessorials, after the POD. Honest: no TMS, load board or carrier payments.
 - **Don't:** The template's content (/templates/freight-broker): link it, don't repeat it; features outside BRAND.md §10.
 
-### I179-nb · /industries/flight-instructors → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for flight instructors](../industries.md#i179--industriesflight-instructors) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [flight instructors, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Independent instructors: flight and ground hours, aircraft time if renting your own plane, invoices after each lesson or weekly.
-- **Don't:** The template's content (/templates/flight-instruction): link it, don't repeat it; features outside BRAND.md §10.
-
 ## I180–I190 in Norwegian (Bokmål)
 
-[ ] Professional services · 0/8 live in nb
+[ ] Professional services · 0/6 live in nb
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -3746,14 +2942,6 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Weekly invoices from approved timesheets per client. Honest: no timesheets or payroll; small agencies with a few clients.
 - **Don't:** The template's content (/templates/staffing-agency): link it, don't repeat it; features outside BRAND.md §10.
 
-### I184-nb · /industries/mediators → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for mediators](../industries.md#i184--industriesmediators) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [mediators, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Sessions split between parties (one invoice each), prep time, agreements.
-- **Don't:** The template's content (/templates/mediation): link it, don't repeat it; features outside BRAND.md §10.
-
 ### I188-nb · /industries/msps → Norwegian (Bokmål)
 
 - [ ] **Live in nb**
@@ -3770,35 +2958,11 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Small consulting engineers: inspection fees, project phases, stamped drawings, reimbursables.
 - **Don't:** The template's content (/templates/engineering): link it, don't repeat it; features outside BRAND.md §10.
 
-### I190-nb · /industries/environmental-consultants → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for environmental consultants](../industries.md#i190--industriesenvironmental-consultants) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [environmental consultants, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Phase I/II reports as fixed fees, lab costs passed through, project numbers for lenders.
-- **Don't:** The template's content (/templates/environmental-consulting): link it, don't repeat it; features outside BRAND.md §10.
-
 ## I191–I200 in Norwegian (Bokmål)
 
-[ ] Events, food and travel · 0/10 live in nb
+[ ] Events, food and travel · 0/5 live in nb
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
-
-### I191-nb · /industries/balloon-artists → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for balloon artists](../industries.md#i191--industriesballoon-artists) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [balloon artists, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposits on booking, garlands per foot, delivery and teardown, invoicing on site.
-- **Don't:** The template's content (/templates/balloon-decor): link it, don't repeat it; features outside BRAND.md §10.
-
-### I192-nb · /industries/entertainers → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for entertainers](../industries.md#i192--industriesentertainers) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [entertainers, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Shows per booking, deposits, travel, corporate POs; invoices sent from the venue.
-- **Don't:** The template's content (/templates/entertainer, /templates/face-painting): link it, don't repeat it; features outside BRAND.md §10.
 
 ### I193-nb · /industries/travel-agents → Norwegian (Bokmål)
 
@@ -3816,14 +2980,6 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Private tours and agency bookings, group tiers, entrance fees passed on. Honest: no booking system.
 - **Don't:** The template's content (/templates/tour-guide): link it, don't repeat it; features outside BRAND.md §10.
 
-### I195-nb · /industries/meal-prep-businesses → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for meal prep businesses](../industries.md#i195--industriesmeal-prep-businesses) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [meal prep businesses, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Weekly plans by duplicating the invoice, corporate orders, delivery fees.
-- **Don't:** The template's content (/templates/meal-prep): link it, don't repeat it; features outside BRAND.md §10.
-
 ### I196-nb · /industries/food-trucks → Norwegian (Bokmål)
 
 - [ ] **Live in nb**
@@ -3832,14 +2988,6 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Private events with minimums and deposits; the POS handles walk-up sales.
 - **Don't:** The template's content (/templates/food-truck): link it, don't repeat it; features outside BRAND.md §10.
 
-### I197-nb · /industries/event-decorators → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for event decorators](../industries.md#i197--industriesevent-decorators) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [event decorators, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Design fees, rental items from stock, damage and loss, deposits and balances.
-- **Don't:** The template's content (/templates/event-decor): link it, don't repeat it; features outside BRAND.md §10.
-
 ### I198-nb · /industries/wedding-vendors → Norwegian (Bokmål)
 
 - [ ] **Live in nb**
@@ -3847,14 +2995,6 @@
 - **Search words:** "faktureringsprogram for [wedding vendors, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The umbrella page for wedding businesses (planners, florists, DJs, photographers, decorators): deposit at booking, balance before the date, a final invoice that subtracts the deposit. Link each trade's page.
 - **Don't:** The template's content (/templates/deposit-invoice, /templates/final-invoice): link it, don't repeat it; features outside BRAND.md §10.
-
-### I199-nb · /industries/bartenders → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for bartenders](../industries.md#i199--industriesbartenders) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [bartenders, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Event packages per guest or per hour, licensing (hedge), gratuity lines.
-- **Don't:** The template's content (/templates/bartending): link it, don't repeat it; features outside BRAND.md §10.
 
 ### I200-nb · /industries/event-venues → Norwegian (Bokmål)
 
@@ -3866,7 +3006,7 @@
 
 ## I201–I209 in Norwegian (Bokmål)
 
-[ ] Creative and media · 0/9 live in nb
+[ ] Creative and media · 0/2 live in nb
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -3878,54 +3018,6 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Small production companies: shoot days, crew and kit, post-production milestones, POs and job numbers.
 - **Don't:** The template's content (/templates/film-production): link it, don't repeat it; features outside BRAND.md §10.
 
-### I202-nb · /industries/animators → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for animators](../industries.md#i202--industriesanimators) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [animators, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per project or per second, revision rounds, usage rights, international studio clients.
-- **Don't:** The template's content (/templates/animation): link it, don't repeat it; features outside BRAND.md §10.
-
-### I203-nb · /industries/3d-artists → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for 3d artists](../industries.md#i203--industries3d-artists) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [3d artists, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per render or per animation second, architects and agencies as clients, rush fees.
-- **Don't:** The template's content (/templates/3d-rendering): link it, don't repeat it; features outside BRAND.md §10.
-
-### I204-nb · /industries/fashion-designers → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for fashion designers](../industries.md#i204--industriesfashion-designers) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [fashion designers, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Design fees, samples, production runs with fabric deposits, wholesale orders.
-- **Don't:** The template's content (/templates/fashion-design): link it, don't repeat it; features outside BRAND.md §10.
-
-### I205-nb · /industries/fashion-stylists → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for fashion stylists](../industries.md#i205--industriesfashion-stylists) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [fashion stylists, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Shoot days, prep days, wardrobe budgets passed on with receipts.
-- **Don't:** The template's content (/templates/stylist, /templates/personal-shopper): link it, don't repeat it; features outside BRAND.md §10.
-
-### I206-nb · /industries/actors → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for actors](../industries.md#i206--industriesactors) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [actors, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Day rates, buyouts, the agent's commission, expenses; invoices in the production's currency.
-- **Don't:** The template's content (/templates/actor): link it, don't repeat it; features outside BRAND.md §10.
-
-### I207-nb · /industries/models → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for models](../industries.md#i207--industriesmodels) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [models, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Bookings with usage, overtime and travel, direct clients vs agency bookings.
-- **Don't:** The template's content (/templates/model): link it, don't repeat it; features outside BRAND.md §10.
-
 ### I208-nb · /industries/creative-agencies → Norwegian (Bokmål)
 
 - [ ] **Live in nb**
@@ -3934,17 +3026,9 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Small branding and design studios: project milestones, retainers, third-party costs. Distinct from marketing agencies (/industries/marketing-agencies: link).
 - **Don't:** The template's content (/templates/milestone-invoice, /templates/retainer-invoice): link it, don't repeat it; features outside BRAND.md §10.
 
-### I209-nb · /industries/game-developers → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for game developers](../industries.md#i209--industriesgame-developers) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [game developers, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Contract work for studios, milestones with publishers, asset sales.
-- **Don't:** The template's content (/templates/game-development): link it, don't repeat it; features outside BRAND.md §10.
-
 ## I210–I220 in Norwegian (Bokmål)
 
-[ ] Health, wellness and beauty · 0/11 live in nb
+[ ] Health, wellness and beauty · 0/2 live in nb
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -3964,81 +3048,9 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Cash-pay practices, packages, superbills for insurance (link /templates/therapy).
 - **Don't:** The template's content (/templates/chiropractic): link it, don't repeat it; features outside BRAND.md §10.
 
-### I212-nb · /industries/acupuncturists → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for acupuncturists](../industries.md#i212--industriesacupuncturists) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [acupuncturists, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Sessions and herbs, superbills for clients who claim (link).
-- **Don't:** The template's content (/templates/acupuncture): link it, don't repeat it; features outside BRAND.md §10.
-
-### I213-nb · /industries/speech-therapists → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for speech therapists](../industries.md#i213--industriesspeech-therapists) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [speech therapists, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Private clients and school contracts, evaluations, teletherapy sessions.
-- **Don't:** The template's content (/templates/speech-therapy): link it, don't repeat it; features outside BRAND.md §10.
-
-### I214-nb · /industries/occupational-therapists → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for occupational therapists](../industries.md#i214--industriesoccupational-therapists) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [occupational therapists, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Assessments, reports for funders, home visits with mileage.
-- **Don't:** The template's content (/templates/occupational-therapy): link it, don't repeat it; features outside BRAND.md §10.
-
-### I215-nb · /industries/locums → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for locums](../industries.md#i215--industrieslocums) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [locums, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Sessions across practices, monthly invoices per practice, registration numbers; pension and tax notes hedged.
-- **Don't:** The template's content (/templates/locum): link it, don't repeat it; features outside BRAND.md §10.
-
-### I216-nb · /industries/nurses → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for nurses](../industries.md#i216--industriesnurses) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [nurses, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Shifts per facility or private client, mileage, licence numbers.
-- **Don't:** The template's content (/templates/nursing): link it, don't repeat it; features outside BRAND.md §10.
-
-### I217-nb · /industries/midwives → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for midwives](../industries.md#i217--industriesmidwives) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [midwives, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Care packages in stages, birth supplies, payment plans; insurance billing differs by country (hedge).
-- **Don't:** The template's content (/templates/midwife, /templates/lactation-consultant): link it, don't repeat it; features outside BRAND.md §10.
-
-### I218-nb · /industries/holistic-practitioners → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for holistic practitioners](../industries.md#i218--industriesholistic-practitioners) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [holistic practitioners, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Reiki, hypnotherapy, sound healing and similar: sessions, packages, classes; no health claims.
-- **Don't:** The template's content (/templates/reiki, /templates/hypnotherapy, /templates/sleep-consultant): link it, don't repeat it; features outside BRAND.md §10.
-
-### I219-nb · /industries/spray-tan-artists → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for spray tan artists](../industries.md#i219--industriesspray-tan-artists) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [spray tan artists, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Mobile sessions, bridal parties, packages.
-- **Don't:** The template's content (/templates/spray-tanning): link it, don't repeat it; features outside BRAND.md §10.
-
-### I220-nb · /industries/pmu-artists → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for pmu artists](../industries.md#i220--industriespmu-artists) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [pmu artists, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposits to book, touch-ups, consent handled separately.
-- **Don't:** The template's content (/templates/microblading): link it, don't repeat it; features outside BRAND.md §10.
-
 ## I221–I230 in Norwegian (Bokmål)
 
-[ ] Education and childcare · 0/9 live in nb
+[ ] Education and childcare · 0/3 live in nb
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -4058,14 +3070,6 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): UK and EU home-based childminders: hours per child, funded hours vs paid hours (hedge), meals and outings.
 - **Don't:** The template's content (/templates/daycare, /templates/after-school-program): link it, don't repeat it; features outside BRAND.md §10.
 
-### I224-nb · /industries/summer-camps → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for summer camps](../industries.md#i224--industriessummer-camps) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [summer camps, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Weekly registrations, deposits, extended care. Honest: no registration forms.
-- **Don't:** The template's content (/templates/summer-camp): link it, don't repeat it; features outside BRAND.md §10.
-
 ### I225-nb · /industries/language-teachers → Norwegian (Bokmål)
 
 - [ ] **Live in nb**
@@ -4074,49 +3078,9 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Lesson packages, company classes, online students abroad (currencies).
 - **Don't:** The template's content (/templates/language-lessons): link it, don't repeat it; features outside BRAND.md §10.
 
-### I226-nb · /industries/corporate-trainers → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for corporate trainers](../industries.md#i226--industriescorporate-trainers) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [corporate trainers, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Day rates, per-participant fees, materials, POs.
-- **Don't:** The template's content (/templates/corporate-training): link it, don't repeat it; features outside BRAND.md §10.
-
-### I227-nb · /industries/speakers → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for speakers](../industries.md#i227--industriesspeakers) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [speakers, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposits and balances, travel, bureau commissions.
-- **Don't:** The template's content (/templates/public-speaking): link it, don't repeat it; features outside BRAND.md §10.
-
-### I228-nb · /industries/riding-instructors → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for riding instructors](../industries.md#i228--industriesriding-instructors) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [riding instructors, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Lesson packages, horse use, show coaching.
-- **Don't:** The template's content (/templates/horse-riding-lessons): link it, don't repeat it; features outside BRAND.md §10.
-
-### I229-nb · /industries/martial-arts-schools → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for martial arts schools](../industries.md#i229--industriesmartial-arts-schools) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [martial arts schools, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Monthly memberships (duplicate), belt tests, gear. Honest: no automatic membership billing.
-- **Don't:** The template's content (/templates/martial-arts): link it, don't repeat it; features outside BRAND.md §10.
-
-### I230-nb · /industries/cpr-instructors → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for cpr instructors](../industries.md#i230--industriescpr-instructors) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [cpr instructors, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Workplace classes per participant, certification card fees.
-- **Don't:** The template's content (/templates/cpr-training): link it, don't repeat it; features outside BRAND.md §10.
-
 ## I231–I239 in Norwegian (Bokmål)
 
-[ ] Animals, farms and outdoors · 0/9 live in nb
+[ ] Animals, farms and outdoors · 0/1 live in nb
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -4128,83 +3092,11 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Takes 'dog grooming invoice' from /industries/pet-care (dog walkers and sitters stay there): per dog by size and coat, add-ons, mobile vans invoicing in the driveway.
 - **Don't:** The template's content (/templates/dog-grooming): link it, don't repeat it; features outside BRAND.md §10.
 
-### I232-nb · /industries/kennels → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for kennels](../industries.md#i232--industrieskennels) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [kennels, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Nightly stays, holiday surcharges, daycare days, invoicing at checkout. Honest: no booking calendar.
-- **Don't:** The template's content (/templates/pet-boarding): link it, don't repeat it; features outside BRAND.md §10.
-
-### I233-nb · /industries/farriers → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for farriers](../industries.md#i233--industriesfarriers) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [farriers, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Barn visits with several horses (one invoice per owner), shoeing cycles every 6–8 weeks by duplicating the invoice.
-- **Don't:** The template's content (/templates/farrier): link it, don't repeat it; features outside BRAND.md §10.
-
-### I234-nb · /industries/stables → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for stables](../industries.md#i234--industriesstables) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [stables, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Monthly board per horse (duplicate), extras, farrier and vet costs passed on.
-- **Don't:** The template's content (/templates/horse-boarding): link it, don't repeat it; features outside BRAND.md §10.
-
-### I235-nb · /industries/horse-trainers → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for horse trainers](../industries.md#i235--industrieshorse-trainers) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [horse trainers, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Training board per month, rides per week, shows and hauling.
-- **Don't:** The template's content (/templates/horse-boarding, /templates/horse-riding-lessons): link it, don't repeat it; features outside BRAND.md §10.
-
-### I236-nb · /industries/outfitters → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for outfitters](../industries.md#i236--industriesoutfitters) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [outfitters, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposits a season ahead, trophy fees, lodging; invoicing from camp.
-- **Don't:** The template's content (/templates/hunting-guide): link it, don't repeat it; features outside BRAND.md §10.
-
-### I237-nb · /industries/fishing-charters → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for fishing charters](../industries.md#i237--industriesfishing-charters) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [fishing charters, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Trip deposits, balances on the dock, fuel surcharges.
-- **Don't:** The template's content (/templates/fishing-charter): link it, don't repeat it; features outside BRAND.md §10.
-
-### I238-nb · /industries/custom-harvesters → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for custom harvesters](../industries.md#i238--industriescustom-harvesters) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [custom harvesters, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per acre or hectare, hauling, fuel; invoicing farmers field by field (Lohnunternehmer, loonwerker in the local versions).
-- **Don't:** The template's content (/templates/custom-harvesting): link it, don't repeat it; features outside BRAND.md §10.
-
-### I239-nb · /industries/loggers → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice app for loggers](../industries.md#i239--industriesloggers) (planned: write the English page first)
-- **Search words:** "faktureringsprogram for [loggers, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Timber sales settlements, per-tonne hauling, firewood sales.
-- **Don't:** The template's content (/templates/logging, /templates/firewood, /templates/land-clearing): link it, don't repeat it; features outside BRAND.md §10.
-
 ## B1–B20 in Norwegian (Bokmål)
 
-[ ] Billing types I · 0/20 live in nb
+[ ] Billing types I · 0/17 live in nb
 
 - **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B1-nb · /templates/photography-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [photography deposit invoice](../billing.md#b1--templatesphotography-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "photography deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The deposit (retainer) invoice a photographer sends when a client books a date: what it secures (the date, prep time), usual sizes (25–50%), non-refundable wording and the cancellation and reschedule policy, due before the date is held. Sample: a wedding booking deposit. Show how the balance invoice later lists the deposit as a negative line. FAQs: deposit vs retainer, refundable or not, rescheduling, how it appears on the final invoice.
-- **Don't:** General photography invoice fields, usage rights and licensing (owned by /templates/photography): one sentence and a link.
 
 ### B2-nb · /templates/catering-deposit-invoice → Norwegian (Bokmål)
 
@@ -4237,14 +3129,6 @@
 - **Search words:** the Norwegian (Bokmål) term for "painting deposit invoice"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The deposit a painter takes for paint and the booked days: color selection before ordering, change orders after the deposit, interior vs exterior weather terms. Sample: an exterior repaint deposit.
 - **Don't:** Per-room and per-square-foot pricing, prep lines (owned by /templates/painting).
-
-### B6-nb · /templates/dj-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [dj deposit invoice](../billing.md#b6--templatesdj-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "dj deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The date-hold deposit for a DJ booking: deposit size, what it covers, non-refundable terms, balance due before the event, overtime rate agreed in advance. Sample: a wedding DJ deposit.
-- **Don't:** Full DJ invoice lines (hours, equipment, travel; owned by /templates/dj).
 
 ### B7-nb · /templates/construction-progress-invoice → Norwegian (Bokmål)
 
@@ -4301,14 +3185,6 @@
 - **Search words:** the Norwegian (Bokmål) term for "bookkeeping hourly invoice"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hourly bookkeeping: catch-up and clean-up work billed by the hour vs the usual monthly fixed fee, what to list per entry, year-end extras. Sample: a catch-up project of 3 months of books.
 - **Don't:** The monthly fixed-fee bookkeeping invoice (owned by /templates/bookkeeping).
-
-### B14-nb · /templates/plumbing-labor-and-materials-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [plumbing labor and materials invoice](../billing.md#b14--templatesplumbing-labor-and-materials-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "plumbing labor and materials invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Separating labor and parts: labor as hours × rate or a flat fee, each part on its own line, markup on parts (be transparent), parts vs workmanship warranty; sales tax on parts vs labor differs by state, and the app applies one tax rate per invoice (say how to handle it). Sample: a water heater replacement.
-- **Don't:** General plumbing invoice fields (owned by /templates/plumbing).
 
 ### B15-nb · /templates/electrical-labor-and-materials-invoice → Norwegian (Bokmål)
 
@@ -4524,1180 +3400,6 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Weekly visits per month, chemicals, repairs extra; duplicate monthly.
 - **Don't:** General fields of the trade (owned by /templates/pool-service): one sentence and a link.
 
-## B41–B60 in Norwegian (Bokmål)
-
-[ ] Billing types III · 0/19 live in nb
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B41-nb · /templates/monthly-lawn-care-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [monthly lawn care invoice](../billing.md#b41--templatesmonthly-lawn-care-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "monthly lawn care invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Visits per month, seasonal extras; duplicate monthly.
-- **Don't:** General fields of the trade (owned by /templates/landscaping): one sentence and a link.
-
-### B42-nb · /templates/commercial-cleaning-monthly-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [monthly cleaning invoice](../billing.md#b42--templatescommercial-cleaning-monthly-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "monthly cleaning invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The monthly contract price, extra services, supplies.
-- **Don't:** General fields of the trade (owned by /templates/cleaning-services): one sentence and a link.
-
-### B43-nb · /templates/seasonal-snow-removal-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [seasonal snow removal invoice](../billing.md#b43--templatesseasonal-snow-removal-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "seasonal snow removal invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Seasonal contract vs per push, installments.
-- **Don't:** General fields of the trade (owned by /templates/snow-removal): one sentence and a link.
-
-### B44-nb · /templates/quarterly-pest-control-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [quarterly pest control invoice](../billing.md#b44--templatesquarterly-pest-control-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "quarterly pest control invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The plan price per quarter, callbacks included.
-- **Don't:** General fields of the trade (owned by /templates/pest-control): one sentence and a link.
-
-### B45-nb · /templates/personal-training-package-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [personal training package invoice](../billing.md#b45--templatespersonal-training-package-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "personal training package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Prepaid packs, sessions used, expiry.
-- **Don't:** General fields of the trade (owned by /templates/personal-training): one sentence and a link.
-
-### B46-nb · /templates/dog-training-package-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [dog training package invoice](../billing.md#b46--templatesdog-training-package-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "dog training package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Packages and board-and-train.
-- **Don't:** General fields of the trade (owned by /templates/dog-training): one sentence and a link.
-
-### B47-nb · /templates/monthly-music-lesson-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [monthly music lesson invoice](../billing.md#b47--templatesmonthly-music-lesson-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "monthly music lesson invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Lessons per month, missed lessons, recital fees.
-- **Don't:** General fields of the trade (owned by /templates/music-lessons): one sentence and a link.
-
-### B48-nb · /templates/photography-final-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [photography final invoice](../billing.md#b48--templatesphotography-final-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "photography final invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The balance after the deposit, extras, gallery delivery on payment.
-- **Don't:** General fields of the trade (owned by /templates/photography): one sentence and a link.
-
-### B49-nb · /templates/videography-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [videography deposit invoice](../billing.md#b49--templatesvideography-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "videography deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The date-hold deposit, balance before delivery.
-- **Don't:** General fields of the trade (owned by /templates/videography): one sentence and a link.
-
-### B50-nb · /templates/catering-final-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [catering final invoice](../billing.md#b50--templatescatering-final-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "catering final invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The final headcount, extras, the deposit subtracted.
-- **Don't:** General fields of the trade (owned by /templates/catering): one sentence and a link.
-
-### B51-nb · /templates/emergency-plumbing-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [emergency plumbing invoice](../billing.md#b51--templatesemergency-plumbing-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "emergency plumbing invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): After-hours rates, call-out fee, temporary fixes.
-- **Don't:** General fields of the trade (owned by /templates/plumbing): one sentence and a link.
-
-### B52-nb · /templates/hvac-maintenance-plan-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [hvac maintenance plan invoice](../billing.md#b52--templateshvac-maintenance-plan-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "hvac maintenance plan invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The yearly plan, visits included, discounts on repairs.
-- **Don't:** General fields of the trade (owned by /templates/hvac): one sentence and a link.
-
-### B53-nb · /templates/electrician-service-call-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [electrician service call invoice](../billing.md#b53--templateselectrician-service-call-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "electrician service call invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The trip and diagnostic fee, credited if hired.
-- **Don't:** General fields of the trade (owned by /templates/electrician): one sentence and a link.
-
-### B54-nb · /templates/appliance-repair-service-call-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [appliance repair service call invoice](../billing.md#b54--templatesappliance-repair-service-call-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "appliance repair service call invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The diagnostic fee, parts ordered, second visit.
-- **Don't:** General fields of the trade (owned by /templates/appliance-repair): one sentence and a link.
-
-### B55-nb · /templates/emergency-locksmith-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [emergency locksmith invoice](../billing.md#b55--templatesemergency-locksmith-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "emergency locksmith invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): After-hours call-out, lockout vs rekey.
-- **Don't:** General fields of the trade (owned by /templates/locksmith): one sentence and a link.
-
-### B56-nb · /templates/moving-hourly-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [moving hourly invoice](../billing.md#b56--templatesmoving-hourly-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "moving hourly invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Crew size × hours, travel time, minimums.
-- **Don't:** General fields of the trade (owned by /templates/moving): one sentence and a link.
-
-### B58-nb · /templates/graphic-design-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [graphic design deposit invoice](../billing.md#b58--templatesgraphic-design-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "graphic design deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Same fields as the templates, with a sample invoice of this billing type; link the trade's template both ways. 50% upfront, rounds of revisions, files on final payment.
-- **Don't:** General fields of the trade (owned by /templates/freelance-design): one sentence and a link.
-
-### B59-nb · /templates/virtual-assistant-retainer-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [virtual assistant retainer invoice](../billing.md#b59--templatesvirtual-assistant-retainer-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "virtual assistant retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Monthly hours block, rollover, overage.
-- **Don't:** General fields of the trade (owned by /templates/virtual-assistant): one sentence and a link.
-
-### B60-nb · /templates/handyman-labor-and-materials-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [handyman labor and materials invoice](../billing.md#b60--templateshandyman-labor-and-materials-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "handyman labor and materials invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Materials at cost or markup, labor, trip charge.
-- **Don't:** General fields of the trade (owned by /templates/handyman): one sentence and a link.
-
-## B61–B71 in Norwegian (Bokmål)
-
-[ ] Deposits: events and weddings · 0/11 live in nb
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B61-nb · /templates/photo-booth-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [photo booth deposit invoice](../billing.md#b61--templatesphoto-booth-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "photo booth deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A booking fee to hold the date (often non-refundable), the package and hours, the balance due before the event; the final invoice subtracts it.
-- **Don't:** General fields of the trade (owned by /templates/photo-booth-rental): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B62-nb · /templates/party-rental-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [party rental deposit invoice](../billing.md#b62--templatesparty-rental-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "party rental deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Two kinds on one page: the booking deposit (part of the price) and the refundable damage deposit (returned after inspection) — keep them on separate lines.
-- **Don't:** General fields of the trade (owned by /templates/party-rentals): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B63-nb · /templates/wedding-officiant-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [wedding officiant deposit invoice](../billing.md#b63--templateswedding-officiant-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "wedding officiant deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The retainer that holds the date, rehearsal and travel later, the balance before the ceremony.
-- **Don't:** General fields of the trade (owned by /templates/wedding-officiant): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B64-nb · /templates/venue-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [venue deposit invoice](../billing.md#b64--templatesvenue-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "venue deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Booking deposit plus the separate security deposit, the payment schedule to the event date, cancellation tiers by notice.
-- **Don't:** General fields of the trade (owned by /templates/event-venue): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B65-nb · /templates/balloon-decor-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [balloon decor deposit invoice](../billing.md#b65--templatesballoon-decor-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "balloon decor deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Same fields as the templates, with a sample invoice of this billing type; link the trade's template both ways and the general /templates/deposit-invoice up. 50% to book (balloons are bought for the order), the balance on delivery, rush orders paid in full.
-- **Don't:** General fields of the trade (owned by /templates/balloon-decor): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B66-nb · /templates/bartending-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [bartending deposit invoice](../billing.md#b66--templatesbartending-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "bartending deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit to book staff and stock, the final headcount date, the balance before the event.
-- **Don't:** General fields of the trade (owned by /templates/bartending): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B67-nb · /templates/limo-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [limo deposit invoice](../billing.md#b67--templateslimo-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "limo deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit on the booking, the minimum hours, overtime and gratuity settled on the final invoice.
-- **Don't:** General fields of the trade (owned by /templates/limousine-service): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B68-nb · /templates/entertainer-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [entertainer deposit invoice](../billing.md#b68--templatesentertainer-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "entertainer deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The deposit in the performance agreement, cancellation by notice period, the balance on the day.
-- **Don't:** General fields of the trade (owned by /templates/entertainer): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B69-nb · /templates/food-truck-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [food truck deposit invoice](../billing.md#b69--templatesfood-truck-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "food truck deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit against the guaranteed minimum, the final guest count, the balance after the event if sales fall short.
-- **Don't:** General fields of the trade (owned by /templates/food-truck): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B70-nb · /templates/event-decor-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [event decor deposit invoice](../billing.md#b70--templatesevent-decor-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "event decor deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A design fee plus a deposit for rentals and florals bought in, the balance two weeks before, the damage deposit on its own line.
-- **Don't:** General fields of the trade (owned by /templates/event-decor): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B71-nb · /templates/wedding-invitation-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [wedding invitation deposit invoice](../billing.md#b71--templateswedding-invitation-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "wedding invitation deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The design deposit, approval of proofs, the balance before printing (custom print can't be returned).
-- **Don't:** General fields of the trade (owned by /templates/wedding-invitations): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-## B72–B84 in Norwegian (Bokmål)
-
-[ ] Deposits: custom and made-to-order work · 0/13 live in nb
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B72-nb · /templates/custom-furniture-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [custom furniture deposit invoice](../billing.md#b72--templatescustom-furniture-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "custom furniture deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Same fields as the templates, with a sample invoice of this billing type; link the trade's template both ways and the general /templates/deposit-invoice up. 50% to start (materials), the balance on delivery, changes after approval as a new line.
-- **Don't:** General fields of the trade (owned by /templates/custom-furniture): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B73-nb · /templates/cabinet-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [cabinet deposit invoice](../billing.md#b73--templatescabinet-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "cabinet deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit when the cabinets are ordered (lead time), the install invoice later, what happens if the client cancels after ordering.
-- **Don't:** General fields of the trade (owned by /templates/cabinet-installation): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B74-nb · /templates/countertop-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [countertop deposit invoice](../billing.md#b74--templatescountertop-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "countertop deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The deposit at templating (the slab is cut to size), the balance at install, sinks and cut-outs on the final invoice.
-- **Don't:** General fields of the trade (owned by /templates/countertop-installation): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B75-nb · /templates/upholstery-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [upholstery deposit invoice](../billing.md#b75--templatesupholstery-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "upholstery deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit for fabric ordered for the piece, the balance on pickup, customer's own material (COM) without a fabric deposit.
-- **Don't:** General fields of the trade (owned by /templates/upholstery): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B76-nb · /templates/custom-jewelry-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [custom jewelry deposit invoice](../billing.md#b76--templatescustom-jewelry-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "custom jewelry deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The deposit covers metal and stones at the day's price, the balance on collection; a resize later as its own invoice.
-- **Don't:** General fields of the trade (owned by /templates/jewelry-making): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B77-nb · /templates/fashion-design-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [fashion design deposit invoice](../billing.md#b77--templatesfashion-design-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "fashion design deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Fabric and pattern deposit, fittings, the balance at the final fitting.
-- **Don't:** General fields of the trade (owned by /templates/fashion-design): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B78-nb · /templates/art-commission-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [art commission deposit invoice](../billing.md#b78--templatesart-commission-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "art commission deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A non-refundable deposit to start the sketch, the balance before delivery of the final file or piece, usage rights stated.
-- **Don't:** General fields of the trade (owned by /templates/art-commission): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B79-nb · /templates/mural-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [mural deposit invoice](../billing.md#b79--templatesmural-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "mural deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The design fee and a deposit for paint and lifts, stage payments on large walls.
-- **Don't:** General fields of the trade (owned by /templates/muralist): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B80-nb · /templates/taxidermy-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [taxidermy deposit invoice](../billing.md#b80--templatestaxidermy-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "taxidermy deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposit at drop-off (often half), the balance at pickup, the unclaimed-mount policy.
-- **Don't:** General fields of the trade (owned by /templates/taxidermy): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B81-nb · /templates/sign-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [sign deposit invoice](../billing.md#b81--templatessign-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "sign deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Same fields as the templates, with a sample invoice of this billing type; link the trade's template both ways and the general /templates/deposit-invoice up. 50% on approval of the proof, the balance on install; permits and install on the final invoice.
-- **Don't:** General fields of the trade (owned by /templates/sign-making): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B82-nb · /templates/window-treatment-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [blinds deposit invoice](../billing.md#b82--templateswindow-treatment-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "blinds deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit when custom blinds or shutters are ordered (made to measure), the balance at install.
-- **Don't:** General fields of the trade (owned by /templates/window-treatments): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B83-nb · /templates/screen-printing-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [screen printing deposit invoice](../billing.md#b83--templatesscreen-printing-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "screen printing deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Same fields as the templates, with a sample invoice of this billing type; link the trade's template both ways and the general /templates/deposit-invoice up. 50% on order (blanks bought), screens and setup in the deposit, the balance on pickup.
-- **Don't:** General fields of the trade (owned by /templates/screen-printing): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B84-nb · /templates/embroidery-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [embroidery deposit invoice](../billing.md#b84--templatesembroidery-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "embroidery deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Digitising fee and a deposit on bulk orders, the balance on delivery.
-- **Don't:** General fields of the trade (owned by /templates/embroidery): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-## B85–B97 in Norwegian (Bokmål)
-
-[ ] Deposits: contractors and home projects · 0/13 live in nb
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B85-nb · /templates/fence-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [fence deposit invoice](../billing.md#b85--templatesfence-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "fence deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit for materials before the dig, the balance on completion; state limits on contractor deposits (hedge: some states cap them).
-- **Don't:** General fields of the trade (owned by /templates/fence-installation): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B86-nb · /templates/deck-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [deck deposit invoice](../billing.md#b86--templatesdeck-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "deck deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposit for lumber or composite, permit fees on their own line, the balance after inspection; deposit caps by state (hedge).
-- **Don't:** General fields of the trade (owned by /templates/deck-building): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B87-nb · /templates/solar-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [solar deposit invoice](../billing.md#b87--templatessolar-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "solar deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The deposit at signing, equipment ordered, the next payments at install and at interconnection (progress: link /templates/solar-installation-progress-invoice).
-- **Don't:** General fields of the trade (owned by /templates/solar-installation): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B88-nb · /templates/siding-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [siding deposit invoice](../billing.md#b88--templatessiding-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "siding deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit for siding ordered by colour, the balance at completion, rot repairs found on site as a new line.
-- **Don't:** General fields of the trade (owned by /templates/siding): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B89-nb · /templates/window-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [window installation deposit invoice](../billing.md#b89--templateswindow-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "window installation deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Custom windows are made to measure: the deposit at ordering, the balance after install.
-- **Don't:** General fields of the trade (owned by /templates/window-installation): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B90-nb · /templates/remodeling-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [remodeling deposit invoice](../billing.md#b90--templatesremodeling-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "remodeling deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The deposit at signing (and its legal cap, hedge), then progress invoices (link the remodeling progress page).
-- **Don't:** General fields of the trade (owned by /templates/remodeling): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B91-nb · /templates/flooring-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [flooring deposit invoice](../billing.md#b91--templatesflooring-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "flooring deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit for material ordered by the box, the balance after install, leftover boxes returned or left.
-- **Don't:** General fields of the trade (owned by /templates/flooring): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B92-nb · /templates/tile-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [tile deposit invoice](../billing.md#b92--templatestile-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "tile deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit for tile and setting materials, the balance at grout and seal.
-- **Don't:** General fields of the trade (owned by /templates/tile-installation): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B93-nb · /templates/foundation-repair-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [foundation repair deposit invoice](../billing.md#b93--templatesfoundation-repair-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "foundation repair deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposit at signing, engineer's report and permits, the balance after the final inspection.
-- **Don't:** General fields of the trade (owned by /templates/foundation-repair): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B94-nb · /templates/well-drilling-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [well drilling deposit invoice](../billing.md#b94--templateswell-drilling-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "well drilling deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A mobilisation deposit, drilling billed per foot after, what's owed for a dry hole.
-- **Don't:** General fields of the trade (owned by /templates/well-drilling): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B95-nb · /templates/masonry-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [masonry deposit invoice](../billing.md#b95--templatesmasonry-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "masonry deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposit for stone or brick ordered, the balance at completion, weather delays.
-- **Don't:** General fields of the trade (owned by /templates/masonry): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B96-nb · /templates/concrete-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [concrete deposit invoice](../billing.md#b96--templatesconcrete-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "concrete deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposit before the pour (the plant is booked), the balance after finishing, extra yards on the final invoice.
-- **Don't:** General fields of the trade (owned by /templates/concrete): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B97-nb · /templates/paving-deposit-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [paving deposit invoice](../billing.md#b97--templatespaving-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "paving deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposit to book the crew and plant, the balance on completion, tonnage over the estimate.
-- **Don't:** General fields of the trade (owned by /templates/asphalt-paving): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-## B98–B106 in Norwegian (Bokmål)
-
-[ ] Progress invoices: construction trades · 0/9 live in nb
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B98-nb · /templates/excavation-progress-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [excavation progress invoice](../billing.md#b98--templatesexcavation-progress-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "excavation progress invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Monthly progress by quantities (cubic yards moved, trench feet) against the schedule of values, retainage.
-- **Don't:** General fields of the trade (owned by /templates/excavation): one sentence and a link; the general progress invoice (owned by /templates/construction-progress-invoice); any claim that the app tracks deposits, payments or time.
-
-### B99-nb · /templates/solar-installation-progress-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [solar progress invoice](../billing.md#b99--templatessolar-installation-progress-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "solar progress invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Payments at equipment delivery, install complete and interconnection approval; link the deposit page.
-- **Don't:** General fields of the trade (owned by /templates/solar-installation): one sentence and a link; the general progress invoice (owned by /templates/construction-progress-invoice); any claim that the app tracks deposits, payments or time.
-
-### B100-nb · /templates/drywall-progress-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [drywall progress invoice](../billing.md#b100--templatesdrywall-progress-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "drywall progress invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Billing a GC by stage (hang, tape, finish) or % complete, retainage held, change orders by number.
-- **Don't:** General fields of the trade (owned by /templates/drywall): one sentence and a link; the general progress invoice (owned by /templates/construction-progress-invoice); any claim that the app tracks deposits, payments or time.
-
-### B101-nb · /templates/insulation-progress-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [insulation progress invoice](../billing.md#b101--templatesinsulation-progress-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "insulation progress invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Commercial jobs billed by area completed per floor, retainage.
-- **Don't:** General fields of the trade (owned by /templates/insulation): one sentence and a link; the general progress invoice (owned by /templates/construction-progress-invoice); any claim that the app tracks deposits, payments or time.
-
-### B102-nb · /templates/carpentry-progress-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [carpentry progress invoice](../billing.md#b102--templatescarpentry-progress-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "carpentry progress invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Framing and finish carpentry billed by stage to a GC or owner, retainage, extras by change order.
-- **Don't:** General fields of the trade (owned by /templates/carpentry): one sentence and a link; the general progress invoice (owned by /templates/construction-progress-invoice); any claim that the app tracks deposits, payments or time.
-
-### B103-nb · /templates/window-installation-progress-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [window installation progress invoice](../billing.md#b103--templateswindow-installation-progress-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "window installation progress invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Larger jobs: windows installed per floor or elevation against the contract, retainage.
-- **Don't:** General fields of the trade (owned by /templates/window-installation): one sentence and a link; the general progress invoice (owned by /templates/construction-progress-invoice); any claim that the app tracks deposits, payments or time.
-
-### B104-nb · /templates/architect-progress-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [architect progress invoice](../billing.md#b104--templatesarchitect-progress-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "architect progress invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Fees by phase completed (schematic, design development, documents, construction administration) as % of the fee, reimbursables.
-- **Don't:** General fields of the trade (owned by /templates/architect): one sentence and a link; the general progress invoice (owned by /templates/construction-progress-invoice); any claim that the app tracks deposits, payments or time.
-
-### B105-nb · /templates/demolition-progress-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [demolition progress invoice](../billing.md#b105--templatesdemolition-progress-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "demolition progress invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Progress by area demolished and loads hauled, abatement subcontracted, retainage.
-- **Don't:** General fields of the trade (owned by /templates/demolition): one sentence and a link; the general progress invoice (owned by /templates/construction-progress-invoice); any claim that the app tracks deposits, payments or time.
-
-### B106-nb · /templates/fabrication-progress-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [steel fabrication progress invoice](../billing.md#b106--templatesfabrication-progress-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "steel fabrication progress invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Fabrication jobs billed at drawings approved, material purchased, fabrication and erection complete.
-- **Don't:** General fields of the trade (owned by /templates/welding): one sentence and a link; the general progress invoice (owned by /templates/construction-progress-invoice); any claim that the app tracks deposits, payments or time.
-
-## B107–B119 in Norwegian (Bokmål)
-
-[ ] Monthly and seasonal service invoices · 0/13 live in nb
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B107-nb · /templates/monthly-window-cleaning-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [monthly window cleaning invoice](../billing.md#b107--templatesmonthly-window-cleaning-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "monthly window cleaning invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Storefront routes: visits that month, inside or outside, skipped visits credited.
-- **Don't:** General fields of the trade (owned by /templates/window-cleaning): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B108-nb · /templates/monthly-dog-walking-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [monthly dog walking invoice](../billing.md#b108--templatesmonthly-dog-walking-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "monthly dog walking invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Walks per week × weeks, holidays at a higher rate, cancellations inside 24 hours charged.
-- **Don't:** General fields of the trade (owned by /templates/pet-sitting): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B109-nb · /templates/monthly-aquarium-maintenance-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [monthly aquarium maintenance invoice](../billing.md#b109--templatesmonthly-aquarium-maintenance-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "monthly aquarium maintenance invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Visits per month, livestock and supplies as extra lines, emergency visits.
-- **Don't:** General fields of the trade (owned by /templates/aquarium-maintenance): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B110-nb · /templates/monthly-bookkeeping-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [monthly bookkeeping invoice](../billing.md#b110--templatesmonthly-bookkeeping-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "monthly bookkeeping invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A fixed monthly fee by transaction volume, catch-up work and payroll as extras.
-- **Don't:** General fields of the trade (owned by /templates/bookkeeping): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B111-nb · /templates/monthly-seo-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [monthly seo invoice](../billing.md#b111--templatesmonthly-seo-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "monthly seo invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A monthly SEO fee, the deliverables that month, tools passed on, minimum terms.
-- **Don't:** General fields of the trade (owned by /templates/seo-services): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B112-nb · /templates/monthly-security-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [monthly security guard invoice](../billing.md#b112--templatesmonthly-security-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "monthly security guard invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hours per post per month at the contract rate, overtime and holiday rates, extra cover.
-- **Don't:** General fields of the trade (owned by /templates/security-guard): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B113-nb · /templates/property-management-fee-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [property management fee invoice](../billing.md#b113--templatesproperty-management-fee-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "property management fee invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The monthly fee (% of rent collected), leasing fees, maintenance coordination; the owner statement vs the invoice.
-- **Don't:** General fields of the trade (owned by /templates/property-management): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B114-nb · /templates/monthly-dance-class-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [monthly dance class invoice](../billing.md#b114--templatesmonthly-dance-class-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "monthly dance class invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Monthly tuition by classes per week, costume and recital fees, sibling discounts.
-- **Don't:** General fields of the trade (owned by /templates/dance-lessons): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B115-nb · /templates/weekly-home-care-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [weekly home care invoice](../billing.md#b115--templatesweekly-home-care-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "weekly home care invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hours per day × days that week, overnight and weekend rates, mileage for errands.
-- **Don't:** General fields of the trade (owned by /templates/caregiving): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B116-nb · /templates/monthly-courier-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [monthly courier invoice](../billing.md#b116--templatesmonthly-courier-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "monthly courier invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Business accounts: every delivery that month by date and job number, waiting time, fuel surcharge.
-- **Don't:** General fields of the trade (owned by /templates/courier): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B117-nb · /templates/pool-opening-closing-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [pool opening and closing invoice](../billing.md#b117--templatespool-opening-closing-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "pool opening and closing invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Seasonal openings and closings with chemicals, cover handling and winterising; the monthly service invoice is separate.
-- **Don't:** General fields of the trade (owned by /templates/pool-service): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B118-nb · /templates/sprinkler-winterization-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [sprinkler winterization invoice](../billing.md#b118--templatessprinkler-winterization-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "sprinkler winterization invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Autumn blowouts and spring start-ups per zone, repairs found during start-up.
-- **Don't:** General fields of the trade (owned by /templates/irrigation): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B119-nb · /templates/seasonal-gutter-cleaning-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [seasonal gutter cleaning invoice](../billing.md#b119--templatesseasonal-gutter-cleaning-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "seasonal gutter cleaning invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Spring and autumn visits on one contract, billed per visit or as a season.
-- **Don't:** General fields of the trade (owned by /templates/gutter-cleaning): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-## B120–B129 in Norwegian (Bokmål)
-
-[ ] Retainers for professionals · 0/10 live in nb
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B120-nb · /templates/legal-retainer-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [legal retainer invoice](../billing.md#b120--templateslegal-retainer-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "legal retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The advance into the client trust account, hours drawn against it, the remaining balance, replenishment; trust-account rules hedged (no legal advice).
-- **Don't:** General fields of the trade (owned by /templates/attorney): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-### B121-nb · /templates/marketing-retainer-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [marketing agency retainer invoice](../billing.md#b121--templatesmarketing-retainer-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "marketing agency retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A monthly retainer for a scope of work, out-of-scope work billed apart, ad spend not included.
-- **Don't:** General fields of the trade (owned by /templates/marketing-agency): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-### B122-nb · /templates/copywriting-retainer-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [copywriting retainer invoice](../billing.md#b122--templatescopywriting-retainer-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "copywriting retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A monthly number of pieces or words, unused work by the agreement, rush pieces as extras.
-- **Don't:** General fields of the trade (owned by /templates/copywriting): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-### B123-nb · /templates/graphic-design-retainer-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [graphic design retainer invoice](../billing.md#b123--templatesgraphic-design-retainer-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "graphic design retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A monthly block of design hours, the request log as lines, overage at the hourly rate.
-- **Don't:** General fields of the trade (owned by /templates/freelance-design): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-### B124-nb · /templates/ux-retainer-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [ux design retainer invoice](../billing.md#b124--templatesux-retainer-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "ux design retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A monthly product-design retainer by days per month, sprints delivered.
-- **Don't:** General fields of the trade (owned by /templates/ux-design): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-### B125-nb · /templates/private-investigator-retainer-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [private investigator retainer invoice](../billing.md#b125--templatesprivate-investigator-retainer-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "private investigator retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The retainer paid upfront, hours and expenses drawn against it, the refund of what's unused.
-- **Don't:** General fields of the trade (owned by /templates/private-investigator): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-### B126-nb · /templates/financial-advisor-retainer-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [financial advisor retainer invoice](../billing.md#b126--templatesfinancial-advisor-retainer-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "financial advisor retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A flat annual or quarterly retainer for ongoing planning (duplicate each quarter), what's included.
-- **Don't:** General fields of the trade (owned by /templates/financial-advisor): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-### B127-nb · /templates/accounting-retainer-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [accounting retainer invoice](../billing.md#b127--templatesaccounting-retainer-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "accounting retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A fixed monthly fee for a package (bookkeeping review, payroll, quarterly returns), out-of-scope work billed apart.
-- **Don't:** General fields of the trade (owned by /templates/accounting): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-### B128-nb · /templates/expert-witness-retainer-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [expert witness retainer invoice](../billing.md#b128--templatesexpert-witness-retainer-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "expert witness retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The initial retainer, hours drawn against it, deposition and trial days at their own rates.
-- **Don't:** General fields of the trade (owned by /templates/expert-witness): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-### B129-nb · /templates/video-editing-retainer-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [video editing retainer invoice](../billing.md#b129--templatesvideo-editing-retainer-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "video editing retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A monthly number of videos for a creator or brand, extra revisions, rush edits.
-- **Don't:** General fields of the trade (owned by /templates/video-editing): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-## B130–B136 in Norwegian (Bokmål)
-
-[ ] Hourly billing for professionals and care · 0/7 live in nb
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B130-nb · /templates/legal-hourly-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [legal hourly invoice](../billing.md#b130--templateslegal-hourly-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "legal hourly invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Time entries in tenths of an hour per task, rates per lawyer or paralegal, costs advanced; link the retainer page.
-- **Don't:** General fields of the trade (owned by /templates/attorney): one sentence and a link; the general hourly invoice (owned by /templates/hourly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B131-nb · /templates/it-hourly-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [it services hourly invoice](../billing.md#b131--templatesit-hourly-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "it services hourly invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Ad hoc support by the hour with a minimum, remote vs on-site rates, after-hours.
-- **Don't:** General fields of the trade (owned by /templates/it-services): one sentence and a link; the general hourly invoice (owned by /templates/hourly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B132-nb · /templates/translation-hourly-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [translation hourly invoice](../billing.md#b132--templatestranslation-hourly-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "translation hourly invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Work that isn't per word (editing, review, DTP, project management) by the hour; link the per-word page.
-- **Don't:** General fields of the trade (owned by /templates/translation): one sentence and a link; the general hourly invoice (owned by /templates/hourly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B133-nb · /templates/video-editing-hourly-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [video editing hourly invoice](../billing.md#b133--templatesvideo-editing-hourly-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "video editing hourly invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Edit hours by day, revision rounds included, render and export time.
-- **Don't:** General fields of the trade (owned by /templates/video-editing): one sentence and a link; the general hourly invoice (owned by /templates/hourly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B134-nb · /templates/home-care-hourly-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [home care hourly invoice](../billing.md#b134--templateshome-care-hourly-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "home care hourly invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hours per visit with a minimum, rates by time of day, mileage; link the weekly page.
-- **Don't:** General fields of the trade (owned by /templates/caregiving): one sentence and a link; the general hourly invoice (owned by /templates/hourly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B135-nb · /templates/data-analysis-hourly-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [data analysis hourly invoice](../billing.md#b135--templatesdata-analysis-hourly-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "data analysis hourly invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hours per task (cleaning, modelling, dashboards), meetings, tools passed on.
-- **Don't:** General fields of the trade (owned by /templates/data-analysis): one sentence and a link; the general hourly invoice (owned by /templates/hourly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B136-nb · /templates/ux-design-hourly-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [ux design hourly invoice](../billing.md#b136--templatesux-design-hourly-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "ux design hourly invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hours per phase (research, wireframes, testing), workshops at a day rate.
-- **Don't:** General fields of the trade (owned by /templates/ux-design): one sentence and a link; the general hourly invoice (owned by /templates/hourly-invoice); any claim that the app tracks deposits, payments or time.
-
-## B137–B146 in Norwegian (Bokmål)
-
-[ ] Packages: lessons, wellness and coaching · 0/10 live in nb
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B137-nb · /templates/swim-lesson-package-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [swim lesson package invoice](../billing.md#b137--templatesswim-lesson-package-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "swim lesson package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A block of lessons paid upfront, make-ups for missed lessons, pool fees.
-- **Don't:** General fields of the trade (owned by /templates/swim-lessons): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B138-nb · /templates/yoga-class-pack-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [yoga class pack invoice](../billing.md#b138--templatesyoga-class-pack-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "yoga class pack invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Class packs and private series, expiry dates, studio vs private.
-- **Don't:** General fields of the trade (owned by /templates/yoga): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B139-nb · /templates/massage-package-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [massage package invoice](../billing.md#b139--templatesmassage-package-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "massage package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Prepaid series (5 or 10 sessions) at a discount, expiry, sessions used so far.
-- **Don't:** General fields of the trade (owned by /templates/massage-therapy): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B140-nb · /templates/driving-lesson-package-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [driving lesson package invoice](../billing.md#b140--templatesdriving-lesson-package-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "driving lesson package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Blocks of lessons, the test-day fee, missed-lesson charges.
-- **Don't:** General fields of the trade (owned by /templates/driving-instructor): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B141-nb · /templates/riding-lesson-package-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [riding lesson package invoice](../billing.md#b141--templatesriding-lesson-package-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "riding lesson package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Lesson blocks, school horse vs own horse, expiry.
-- **Don't:** General fields of the trade (owned by /templates/horse-riding-lessons): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B142-nb · /templates/nutrition-package-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [nutrition package invoice](../billing.md#b142--templatesnutrition-package-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "nutrition package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A programme (assessment + follow-ups + meal plans) in one or more payments.
-- **Don't:** General fields of the trade (owned by /templates/nutrition): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B143-nb · /templates/facial-package-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [facial package invoice](../billing.md#b143--templatesfacial-package-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "facial package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Treatment series (peels, microneedling) paid upfront, products separate.
-- **Don't:** General fields of the trade (owned by /templates/esthetician): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B144-nb · /templates/coaching-package-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [sports coaching package invoice](../billing.md#b144--templatescoaching-package-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "sports coaching package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Private sessions in blocks, team clinics per player.
-- **Don't:** General fields of the trade (owned by /templates/sports-coaching): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B145-nb · /templates/language-lesson-package-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [language lesson package invoice](../billing.md#b145--templateslanguage-lesson-package-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "language lesson package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Lesson blocks, company courses per participant, materials.
-- **Don't:** General fields of the trade (owned by /templates/language-lessons): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B146-nb · /templates/physiotherapy-package-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [physiotherapy package invoice](../billing.md#b146--templatesphysiotherapy-package-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "physiotherapy package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A treatment plan of sessions paid upfront, health-insurance claims per session (hedge).
-- **Don't:** General fields of the trade (owned by /templates/physiotherapy): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-## B147–B157 in Norwegian (Bokmål)
-
-[ ] Service calls, emergencies and insurance jobs · 0/11 live in nb
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B147-nb · /templates/garage-door-service-call-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [garage door service call invoice](../billing.md#b147--templatesgarage-door-service-call-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "garage door service call invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The service call fee, credited if repaired, parts, after-hours rates.
-- **Don't:** General fields of the trade (owned by /templates/garage-door-repair): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B148-nb · /templates/emergency-towing-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [emergency towing invoice](../billing.md#b148--templatesemergency-towing-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "emergency towing invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hook-up fee, mileage, after-hours and winching, motor club or insurance billing.
-- **Don't:** General fields of the trade (owned by /templates/towing): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B149-nb · /templates/emergency-tree-removal-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [emergency tree removal invoice](../billing.md#b149--templatesemergency-tree-removal-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "emergency tree removal invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Storm call-outs at emergency rates, crane and crew hours, insurance claims (hedge).
-- **Don't:** General fields of the trade (owned by /templates/tree-service): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B150-nb · /templates/emergency-drain-cleaning-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [emergency drain cleaning invoice](../billing.md#b150--templatesemergency-drain-cleaning-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "emergency drain cleaning invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): After-hours call-outs, the trip fee, camera inspection offered after.
-- **Don't:** General fields of the trade (owned by /templates/drain-cleaning): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B151-nb · /templates/emergency-board-up-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [emergency board up invoice](../billing.md#b151--templatesemergency-board-up-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "emergency board up invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Board-up after a break-in or storm, the return visit to glaze, insurance billing.
-- **Don't:** General fields of the trade (owned by /templates/glazier): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B152-nb · /templates/refrigeration-service-call-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [refrigeration service call invoice](../billing.md#b152--templatesrefrigeration-service-call-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "refrigeration service call invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Emergency rates, refrigerant by weight, stock-loss risk noted, the maintenance contract offered.
-- **Don't:** General fields of the trade (owned by /templates/commercial-refrigeration): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B153-nb · /templates/restaurant-equipment-service-call-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [restaurant equipment service call invoice](../billing.md#b153--templatesrestaurant-equipment-service-call-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "restaurant equipment service call invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Trip charge, diagnosis, parts on order and the return visit.
-- **Don't:** General fields of the trade (owned by /templates/restaurant-equipment-repair): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B154-nb · /templates/field-service-call-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [field service call invoice](../billing.md#b154--templatesfield-service-call-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "field service call invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Travel time both ways, the service truck rate, labor on site, parts.
-- **Don't:** General fields of the trade (owned by /templates/heavy-equipment-repair): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B155-nb · /templates/call-out-charge-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [call out charge invoice](../billing.md#b155--templatescall-out-charge-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "call out charge invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The call-out charge (UK), the first hour, parts, out-of-hours rates.
-- **Don't:** General fields of the trade (owned by /templates/gas-engineer): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B156-nb · /templates/water-damage-insurance-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [water damage insurance invoice](../billing.md#b156--templateswater-damage-insurance-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "water damage insurance invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Emergency extraction, drying equipment per day, the claim number, the deductible and the insurer's share on one invoice.
-- **Don't:** General fields of the trade (owned by /templates/water-damage-restoration): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B157-nb · /templates/mold-remediation-insurance-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [mold remediation insurance invoice](../billing.md#b157--templatesmold-remediation-insurance-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "mold remediation insurance invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Containment and removal, testing, the claim number and what the policy covers (hedge).
-- **Don't:** General fields of the trade (owned by /templates/mold-remediation): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-## B158–B166 in Norwegian (Bokmål)
-
-[ ] Milestones: creative, tech and engineering projects · 0/9 live in nb
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B158-nb · /templates/game-development-milestone-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [game development milestone invoice](../billing.md#b158--templatesgame-development-milestone-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "game development milestone invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Publisher milestones (prototype, alpha, beta, gold), acceptance criteria, advances against royalties (hedge).
-- **Don't:** General fields of the trade (owned by /templates/game-development): one sentence and a link; the general milestone invoice (owned by /templates/milestone-invoice); any claim that the app tracks deposits, payments or time.
-
-### B159-nb · /templates/animation-milestone-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [animation milestone invoice](../billing.md#b159--templatesanimation-milestone-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "animation milestone invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Script and storyboard, animatic, final animation, delivery; revisions per stage.
-- **Don't:** General fields of the trade (owned by /templates/animation): one sentence and a link; the general milestone invoice (owned by /templates/milestone-invoice); any claim that the app tracks deposits, payments or time.
-
-### B160-nb · /templates/film-production-milestone-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [film production milestone invoice](../billing.md#b160--templatesfilm-production-milestone-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "film production milestone invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Pre-production, shoot, rough cut, final delivery; the production's PO.
-- **Don't:** General fields of the trade (owned by /templates/film-production): one sentence and a link; the general milestone invoice (owned by /templates/milestone-invoice); any claim that the app tracks deposits, payments or time.
-
-### B161-nb · /templates/engineering-milestone-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [engineering milestone invoice](../billing.md#b161--templatesengineering-milestone-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "engineering milestone invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Phases (study, design, permitting, construction support) as % of the fee.
-- **Don't:** General fields of the trade (owned by /templates/engineering): one sentence and a link; the general milestone invoice (owned by /templates/milestone-invoice); any claim that the app tracks deposits, payments or time.
-
-### B162-nb · /templates/illustration-milestone-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [illustration milestone invoice](../billing.md#b162--templatesillustration-milestone-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "illustration milestone invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Book projects: sketches, final art, delivery, the advance and kill fee.
-- **Don't:** General fields of the trade (owned by /templates/illustration): one sentence and a link; the general milestone invoice (owned by /templates/milestone-invoice); any claim that the app tracks deposits, payments or time.
-
-### B163-nb · /templates/music-production-milestone-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [music production milestone invoice](../billing.md#b163--templatesmusic-production-milestone-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "music production milestone invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Pre-production, tracking, mixing, mastering per song or album, points or royalties (hedge).
-- **Don't:** General fields of the trade (owned by /templates/music-production): one sentence and a link; the general milestone invoice (owned by /templates/milestone-invoice); any claim that the app tracks deposits, payments or time.
-
-### B164-nb · /templates/marketing-project-milestone-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [marketing project milestone invoice](../billing.md#b164--templatesmarketing-project-milestone-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "marketing project milestone invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Campaign projects: strategy, creative, launch, report; link the retainer page.
-- **Don't:** General fields of the trade (owned by /templates/marketing-agency): one sentence and a link; the general milestone invoice (owned by /templates/milestone-invoice); any claim that the app tracks deposits, payments or time.
-
-### B165-nb · /templates/technical-writing-milestone-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [technical writing milestone invoice](../billing.md#b165--templatestechnical-writing-milestone-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "technical writing milestone invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Outline, first draft, review, final; documentation sets per release.
-- **Don't:** General fields of the trade (owned by /templates/technical-writing): one sentence and a link; the general milestone invoice (owned by /templates/milestone-invoice); any claim that the app tracks deposits, payments or time.
-
-### B166-nb · /templates/environmental-consulting-phase-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [environmental consulting phase invoice](../billing.md#b166--templatesenvironmental-consulting-phase-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "environmental consulting phase invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Phase II sampling and lab results, reporting, remediation oversight by phase.
-- **Don't:** General fields of the trade (owned by /templates/environmental-consulting): one sentence and a link; the general milestone invoice (owned by /templates/milestone-invoice); any claim that the app tracks deposits, payments or time.
-
-## B167–B173 in Norwegian (Bokmål)
-
-[ ] Final invoices: events and custom work · 0/7 live in nb
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B167-nb · /templates/dj-final-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [dj final invoice](../billing.md#b167--templatesdj-final-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "dj final invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The balance after the deposit, overtime played on the night, the final invoice before or after the event.
-- **Don't:** General fields of the trade (owned by /templates/dj): one sentence and a link; the general final invoice (owned by /templates/final-invoice); any claim that the app tracks deposits, payments or time.
-
-### B168-nb · /templates/event-planner-final-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [event planner final invoice](../billing.md#b168--templatesevent-planner-final-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "event planner final invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The planning fee balance, vendor payments passed on, the deposit subtracted.
-- **Don't:** General fields of the trade (owned by /templates/event-planning): one sentence and a link; the general final invoice (owned by /templates/final-invoice); any claim that the app tracks deposits, payments or time.
-
-### B169-nb · /templates/florist-final-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [florist final invoice](../billing.md#b169--templatesflorist-final-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "florist final invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Final counts two weeks out, the deposit subtracted, rentals and delivery.
-- **Don't:** General fields of the trade (owned by /templates/florist): one sentence and a link; the general final invoice (owned by /templates/final-invoice); any claim that the app tracks deposits, payments or time.
-
-### B170-nb · /templates/band-final-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [band final invoice](../billing.md#b170--templatesband-final-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "band final invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The balance due on the day, overtime sets, travel.
-- **Don't:** General fields of the trade (owned by /templates/musician): one sentence and a link; the general final invoice (owned by /templates/final-invoice); any claim that the app tracks deposits, payments or time.
-
-### B171-nb · /templates/venue-final-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [venue final invoice](../billing.md#b171--templatesvenue-final-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "venue final invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The final bill after the event: F&B over the minimum, overtime, damage from the security deposit.
-- **Don't:** General fields of the trade (owned by /templates/event-venue): one sentence and a link; the general final invoice (owned by /templates/final-invoice); any claim that the app tracks deposits, payments or time.
-
-### B172-nb · /templates/party-rental-final-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [party rental final invoice](../billing.md#b172--templatesparty-rental-final-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "party rental final invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): After pickup: missing or damaged items, late returns, the deposit settled.
-- **Don't:** General fields of the trade (owned by /templates/party-rentals): one sentence and a link; the general final invoice (owned by /templates/final-invoice); any claim that the app tracks deposits, payments or time.
-
-### B173-nb · /templates/custom-furniture-final-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [custom furniture final invoice](../billing.md#b173--templatescustom-furniture-final-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "custom furniture final invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The balance on delivery, approved changes, delivery and install.
-- **Don't:** General fields of the trade (owned by /templates/custom-furniture): one sentence and a link; the general final invoice (owned by /templates/final-invoice); any claim that the app tracks deposits, payments or time.
-
-## B174–B178 in Norwegian (Bokmål)
-
-[ ] Per-unit billing: per word, mile and minute · 0/5 live in nb
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B174-nb · /templates/proofreading-per-word-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [proofreading per word invoice](../billing.md#b174--templatesproofreading-per-word-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "proofreading per word invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per word or per 1,000 words by level (proofread, copy-edit), turnaround tiers.
-- **Don't:** General fields of the trade (owned by /templates/proofreading): one sentence and a link; the general service invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B175-nb · /templates/voice-over-per-word-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [voice over per word invoice](../billing.md#b175--templatesvoice-over-per-word-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "voice over per word invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per word or per finished minute, usage and buyouts, pickups.
-- **Don't:** General fields of the trade (owned by /templates/voice-over): one sentence and a link; the general service invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B176-nb · /templates/courier-per-mile-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [courier per mile invoice](../billing.md#b176--templatescourier-per-mile-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "courier per mile invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per mile with a base fee, waiting time, weight surcharges; link the monthly account page.
-- **Don't:** General fields of the trade (owned by /templates/courier): one sentence and a link; the general service invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B177-nb · /templates/towing-per-mile-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [towing per mile invoice](../billing.md#b177--templatestowing-per-mile-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "towing per mile invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hook-up fee + per mile loaded, storage per day; link the emergency page.
-- **Don't:** General fields of the trade (owned by /templates/towing): one sentence and a link; the general service invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B178-nb · /templates/trucking-rate-per-mile-invoice → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [trucking rate per mile invoice](../billing.md#b178--templatestrucking-rate-per-mile-invoice) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "trucking rate per mile invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Loaded miles × rate, deadhead, fuel surcharge, detention; the rate confirmation number.
-- **Don't:** General fields of the trade (owned by /templates/trucking): one sentence and a link; the general service invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
 ## D1–D20 in Norwegian (Bokmål)
 
 [ ] Invoice types: the general documents · 3/10 live in nb
@@ -5898,7 +3600,7 @@
 
 ## TL5–TL15 in Norwegian (Bokmål)
 
-[ ] Free tools I · 0/9 live in nb
+[ ] Free tools I · 6/9 live in nb
 
 - **For every tool page:** The local rates and presets (number format, currency, VAT), local units (metric), the local slug in the route table.
 
@@ -5918,45 +3620,45 @@
 
 ### TL7-nb · /tools/due-date-calculator → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
-- **English page:** [invoice due date calculator](../tools.md#tl7--toolsdue-date-calculator) (planned: write the English page first)
+- [x] **Live in nb**: /nb/verktoy/beregn-forfallsdato
+- **English page:** [invoice due date calculator](https://invoicor.com/tools/due-date-calculator) (live: use it as the source)
 - **Search words:** "kalkulator [invoice due date, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. Invoice date + terms (due on receipt, Net 7/15/30/60, end of month, end of month + 30) = the due date, with the weekday; explain each term in one line.
 - **Don't:** What payment terms mean in depth (not this page's topic).
 
 ### TL8-nb · /tools/invoice-number-generator → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
-- **English page:** [invoice number generator](../tools.md#tl8--toolsinvoice-number-generator) (planned: write the English page first)
+- [x] **Live in nb**: /nb/verktoy/fakturanummer-generator
+- **English page:** [invoice number generator](https://invoicor.com/tools/invoice-number-generator) (live: use it as the source)
 - **Search words:** "kalkulator [invoice number, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. Build an invoice number format (prefix, year, client code, sequence) and show the next 5 numbers; the rules in one paragraph (unique, sequential; in the EU no gaps). Copy to the generator.
 - **Don't:** How to number invoices in general (/tools/invoice-number-generator: link it).
 
 ### TL9-nb · /tools/discount-calculator → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
-- **English page:** [discount calculator](../tools.md#tl9--toolsdiscount-calculator) (planned: write the English page first)
+- [x] **Live in nb**: /nb/verktoy/beregn-rabatt
+- **English page:** [discount calculator](https://invoicor.com/tools/discount-calculator) (live: use it as the source)
 - **Search words:** "kalkulator [discount, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. A discount as a percentage or an amount, before or after tax, with the new total; explain early-payment discounts (e.g. 2/10 net 30).
 
 ### TL10-nb · /tools/markup-calculator → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
-- **English page:** [markup calculator](../tools.md#tl10--toolsmarkup-calculator) (planned: write the English page first)
+- [x] **Live in nb**: /nb/verktoy/beregn-paslag
+- **English page:** [markup calculator](https://invoicor.com/tools/markup-calculator) (live: use it as the source)
 - **Search words:** "kalkulator [markup, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. Cost + markup % = price, and the margin that gives; the difference between markup and margin in plain words (link the margin calculator). Useful for parts and materials on trade invoices.
 
 ### TL11-nb · /tools/profit-margin-calculator → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
-- **English page:** [profit margin calculator](../tools.md#tl11--toolsprofit-margin-calculator) (planned: write the English page first)
+- [x] **Live in nb**: /nb/verktoy/beregn-dekningsgrad
+- **English page:** [profit margin calculator](https://invoicor.com/tools/profit-margin-calculator) (live: use it as the source)
 - **Search words:** "kalkulator [profit margin, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. Price and cost = margin % and profit; or cost and target margin = price. Link the markup calculator both ways.
 
 ### TL12-nb · /tools/deposit-calculator → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
-- **English page:** [deposit calculator](../tools.md#tl12--toolsdeposit-calculator) (planned: write the English page first)
+- [x] **Live in nb**: /nb/verktoy/beregn-forskudd
+- **English page:** [deposit calculator](https://invoicor.com/tools/deposit-calculator) (live: use it as the source)
 - **Search words:** "kalkulator [deposit, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The deposit (% or amount) of a job total, the balance due, and both as invoice lines: the deposit invoice and the final invoice with the deposit subtracted, each one click into the generator. Link the deposit templates.
 
@@ -5969,16 +3671,9 @@
 
 ## TL16–TL25 in Norwegian (Bokmål)
 
-[ ] Free tools II · 0/8 live in nb
+[ ] Free tools II · 0/5 live in nb
 
 - **For every tool page:** The local rates and presets (number format, currency, VAT), local units (metric), the local slug in the route table.
-
-### TL17-nb · /tools/hourly-to-salary-calculator → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [hourly to salary calculator](../tools.md#tl17--toolshourly-to-salary-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [hourly to salary, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hourly rate × hours × weeks = yearly, and back; link the hourly rate calculator (that one is for freelancers setting a rate).
 
 ### TL18-nb · /tools/day-rate-calculator → Norwegian (Bokmål)
 
@@ -5986,20 +3681,6 @@
 - **English page:** [day rate calculator](../tools.md#tl18--toolsday-rate-calculator) (planned: write the English page first)
 - **Search words:** "kalkulator [day rate, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A day rate from an hourly rate or a yearly target; half days; link the hourly rate calculator.
-
-### TL19-nb · /tools/overtime-calculator → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [overtime calculator](../tools.md#tl19--toolsovertime-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [overtime, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Regular and overtime hours and the multiplier (1.5×, 2×) = the amount; the rules for employees differ by country (hedge); for invoicing contractors' overtime.
-
-### TL20-nb · /tools/price-per-square-foot-calculator → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [price per square foot calculator](../tools.md#tl20--toolsprice-per-square-foot-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [price per square foot, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Area (with a rooms helper) × price, or total ÷ area; square meters in metric languages; for trades (flooring, painting).
 
 ### TL21-nb · /tools/break-even-calculator → Norwegian (Bokmål)
 
@@ -6031,7 +3712,7 @@
 
 ## TL26–TL45 in Norwegian (Bokmål)
 
-[ ] Pricing calculators for trades · 0/20 live in nb
+[ ] Pricing calculators for trades · 0/14 live in nb
 
 - **For every tool page:** The local rates and presets (number format, currency, VAT), local units (metric), the local slug in the route table.
 
@@ -6123,38 +3804,6 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Sheets from wall and ceiling area + waste, mud, tape and screws per sheet (stated assumptions), hang and finish labor per sheet or square foot, a price step per finish level.
 - **Don't:** The drywall template's content (link it: /templates/drywall); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
 
-### TL37-nb · /tools/flooring-installation-cost-calculator → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [flooring installation cost calculator](../tools.md#tl37--toolsflooring-installation-cost-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [flooring installation cost, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Area + waste by layout (straight, diagonal, herringbone), material per square foot (pro- or client-supplied), underlayment, removing the old floor, labor per square foot, transitions and stairs.
-- **Don't:** The flooring template's content (link it: /templates/flooring); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
-
-### TL38-nb · /tools/tile-installation-cost-calculator → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [tile installation cost calculator](../tools.md#tl38--toolstile-installation-cost-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [tile installation cost, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Area + waste by tile size and pattern, tiles per box, thinset and grout bags (assumptions), labor per square foot by surface (floor, wall, shower), prep (backer board, waterproofing).
-- **Don't:** The tile-installation template's content (link it: /templates/tile-installation); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
-
-### TL39-nb · /tools/fence-installation-cost-calculator → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [fence installation cost calculator](../tools.md#tl39--toolsfence-installation-cost-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [fence installation cost, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Length → posts at a spacing, panels or pickets, concrete bags per post, gates; material per foot at the pro's prices, labor per foot, removing the old fence, a permit line.
-- **Don't:** The fence-installation template's content (link it: /templates/fence-installation); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
-
-### TL40-nb · /tools/deck-building-cost-calculator → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [deck cost calculator](../tools.md#tl40--toolsdeck-building-cost-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [deck cost, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Deck area, joists at spacing, decking boards, footings, railing per linear foot, stairs per step; material at the pro's prices (pressure-treated or composite), labor per square foot, permit.
-- **Don't:** The deck-building template's content (link it: /templates/deck-building); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
-
 ### TL41-nb · /tools/roofing-estimate-calculator → Norwegian (Bokmål)
 
 - [ ] **Live in nb**
@@ -6163,14 +3812,6 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Footprint × pitch factor → squares, waste by roof complexity, bundles per square, underlayment, tear-off layers, flashing and ridge, labor per square.
 - **Don't:** The roofing template's content (link it: /templates/roofing); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
 
-### TL42-nb · /tools/concrete-cost-calculator → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [concrete cost calculator](../tools.md#tl42--toolsconcrete-cost-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [concrete cost, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Slab volume (length × width × thickness → cubic yards or m³, + waste), ready-mix per yard or bags, rebar or mesh, forms, finish, labor per square foot, a short-load fee under the supplier's minimum.
-- **Don't:** The concrete template's content (link it: /templates/concrete); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
-
 ### TL43-nb · /tools/pool-cleaning-pricing-calculator → Norwegian (Bokmål)
 
 - [ ] **Live in nb**
@@ -6178,14 +3819,6 @@
 - **Search words:** "kalkulator [pool cleaning pricing, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. A monthly route price: visits a month × time per visit × rate, chemicals included or billed, pool size and screen enclosure, travel; a green-to-clean as its own price.
 - **Don't:** The pool-service template's content (link it: /templates/pool-service); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
-
-### TL44-nb · /tools/catering-cost-calculator → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [catering cost calculator](../tools.md#tl44--toolscatering-cost-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [catering cost, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Per guest: food cost per head ÷ the target food-cost share (e.g. 30%) → menu price, staff hours × rate, rentals, travel, service charge and gratuity as their own lines, the deposit share.
-- **Don't:** The catering template's content (link it: /templates/catering); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
 
 ### TL45-nb · /tools/cake-pricing-calculator → Norwegian (Bokmål)
 
@@ -6227,33 +3860,27 @@
 
 ## TL63–TL75 in Norwegian (Bokmål)
 
-[ ] Payment fees, terms and payment details · 0/13 live in nb
+[ ] Payment fees, terms and payment details · 4/7 live in nb
 
 - **For every tool page:** The local rates and presets (number format, currency, VAT), local units (metric), the local slug in the route table.
 
 ### TL63-nb · /tools/paypal-fee-calculator → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
-- **English page:** [paypal fee calculator](../tools.md#tl63--toolspaypal-fee-calculator) (planned: write the English page first)
+- [x] **Live in nb**: /nb/verktoy/paypal-gebyrer
+- **English page:** [paypal fee calculator](https://invoicor.com/tools/paypal-fee-calculator) (live: use it as the source)
 - **Search words:** "kalkulator [paypal fee, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. PayPal's fees by country and payment type (invoices, goods and services, international, currency conversion), and the reverse: how much to invoice to receive X. Fees from PayPal's own fee page with the date.
 - **Don't:** Rates without a source and date; claims the tool can't back up.
 
 ### TL64-nb · /tools/stripe-fee-calculator → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
-- **English page:** [stripe fee calculator](../tools.md#tl64--toolsstripe-fee-calculator) (planned: write the English page first)
+- [x] **Live in nb**: /nb/verktoy/stripe-gebyrer
+- **English page:** [stripe fee calculator](https://invoicor.com/tools/stripe-fee-calculator) (live: use it as the source)
 - **Search words:** "kalkulator [stripe fee, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Stripe's card fees by country, international and currency surcharges, invoicing fees, the gross-up. From Stripe's pricing page, dated.
 - **Don't:** What /compare/stripe-invoices already explains (link it); rates without a source and date.
 
-### TL65-nb · /tools/square-fee-calculator → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [square fee calculator](../tools.md#tl65--toolssquare-fee-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [square fee, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Square's fees for invoices, card-present and online, by country, the gross-up. From Square's pricing page, dated.
-- **Don't:** What /compare/square-invoices already explains (link it); rates without a source and date.
+- ~~**TL65-nb** /tools/square-fee-calculator~~ skipped in nb: parked 2026-11-29 (nb): Square doesn't offer its service in Norway (its markets: US, UK, CA, AU, IE, FR, ES, JP)
 
 ### TL66-nb · /tools/credit-card-surcharge-calculator → Norwegian (Bokmål)
 
@@ -6265,43 +3892,19 @@
 
 ### TL67-nb · /tools/early-payment-discount-calculator → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
-- **English page:** [early payment discount calculator](../tools.md#tl67--toolsearly-payment-discount-calculator) (planned: write the English page first)
+- [x] **Live in nb**: /nb/verktoy/beregn-kontantrabatt
+- **English page:** [early payment discount calculator](https://invoicor.com/tools/early-payment-discount-calculator) (live: use it as the source)
 - **Search words:** "kalkulator [early payment discount, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Terms like 2/10 net 30: the discounted amount, the last discount date, and the effective annual cost of not taking it.
 - **Don't:** What /tools/due-date-calculator already explains (link it); rates without a source and date.
 
-### TL68-nb · /tools/invoice-factoring-calculator → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice factoring calculator](../tools.md#tl68--toolsinvoice-factoring-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [invoice factoring, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Advance rate, factoring fee per 30 days, reserve released on payment → what you receive and the effective cost. Not advice; terms vary.
-- **Don't:** What /templates/trucking already explains (link it); rates without a source and date.
-
 ### TL69-nb · /tools/prorated-invoice-calculator → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
-- **English page:** [prorated invoice calculator](../tools.md#tl69--toolsprorated-invoice-calculator) (planned: write the English page first)
+- [x] **Live in nb**: /nb/verktoy/beregn-forholdsmessig-belop
+- **English page:** [prorated invoice calculator](https://invoicor.com/tools/prorated-invoice-calculator) (live: use it as the source)
 - **Search words:** "kalkulator [prorated invoice, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. A monthly or yearly price for part of a period: by days in the month or a 30-day month, start and end dates, the amount to invoice.
 - **Don't:** What /templates/monthly-invoice already explains (link it); rates without a source and date.
-
-### TL70-nb · /tools/business-days-calculator → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [business days calculator](../tools.md#tl70--toolsbusiness-days-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [business days, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Business days between two dates or N business days from a date, without weekends and the public holidays of the chosen country (holiday lists sourced, per year).
-- **Don't:** What /tools/due-date-calculator already explains (link it); rates without a source and date.
-
-### TL71-nb · /tools/dso-calculator → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [days sales outstanding calculator](../tools.md#tl71--toolsdso-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [days sales outstanding, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Receivables ÷ credit sales × days, what it means for a small business, a target by payment terms.
-- **Don't:** What /tools/late-payment-interest-calculator already explains (link it); rates without a source and date.
 
 ### TL72-nb · /tools/sepa-qr-code-generator → Norwegian (Bokmål)
 
@@ -6319,25 +3922,9 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. The Swiss QR-bill payment part: creditor, QR-IBAN or IBAN, reference, amount → the payment slip as PDF/PNG. Spec: SIX Swiss Payment Standards, dated.
 - **Don't:** What /invoice-generator-switzerland already explains (link it); rates without a source and date.
 
-### TL74-nb · /tools/amount-in-words-converter → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [amount in words converter](../tools.md#tl74--toolsamount-in-words-converter) (planned: write the English page first)
-- **Search words:** "kalkulator [amount in words converter, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. An amount → words with the currency ('one thousand two hundred euros and 50 cents'), in the page's language, for invoices and cheques where the words are expected.
-- **Don't:** Rates without a source and date; claims the tool can't back up.
-
-### TL75-nb · /tools/invoice-currency-converter → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoice currency converter](../tools.md#tl75--toolsinvoice-currency-converter) (planned: write the English page first)
-- **Search words:** "kalkulator [invoice currency converter, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Needs a decision first: the rate source (ECB daily reference rates are free). An amount at the day's reference rate with the date and source, for the 'converted at' note on an invoice.
-- **Don't:** What /templates/international-invoice already explains (link it); rates without a source and date.
-
 ## TL76–TL90 in Norwegian (Bokmål)
 
-[ ] Job costing and materials for contractors · 0/13 live in nb
+[ ] Job costing and materials for contractors · 0/4 live in nb
 
 - **For every tool page:** The local rates and presets (number format, currency, VAT), local units (metric), the local slug in the route table.
 
@@ -6372,78 +3959,6 @@
 - **Search words:** "kalkulator [equipment cost per hour, in Norwegian (Bokmål)]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Purchase price, life, resale, fuel, maintenance, insurance ÷ hours a year → the hourly rate to charge for a machine.
 - **Don't:** What /templates/equipment-rental already explains (link it); rates without a source and date.
-
-### TL82-nb · /tools/insulation-cost-calculator → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [insulation cost calculator](../tools.md#tl82--toolsinsulation-cost-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [insulation cost, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Area × the depth for the target R-value (or U-value) by material (batts, blown), bags or rolls needed, labour per square foot.
-- **Don't:** What /templates/insulation already explains (link it); rates without a source and date.
-
-### TL83-nb · /tools/siding-cost-calculator → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [siding cost calculator](../tools.md#tl83--toolssiding-cost-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [siding cost, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Wall area minus openings → squares + waste, trim and J-channel by linear foot, removal of old siding, labour per square.
-- **Don't:** What /templates/siding already explains (link it); rates without a source and date.
-
-### TL84-nb · /tools/paver-cost-calculator → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [paver cost calculator](../tools.md#tl84--toolspaver-cost-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [paver cost, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Area → pavers by size + waste, base gravel and sand by depth, edging, labour per square foot.
-- **Don't:** What /templates/masonry already explains (link it); rates without a source and date.
-
-### TL85-nb · /tools/retaining-wall-cost-calculator → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [retaining wall cost calculator](../tools.md#tl85--toolsretaining-wall-cost-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [retaining wall cost, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Length × height → blocks, caps, base and drainage gravel, labour per face foot; walls over a set height need an engineer (hedge).
-- **Don't:** What /templates/masonry already explains (link it); rates without a source and date.
-
-### TL86-nb · /tools/landscape-material-calculator → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [landscape material calculator](../tools.md#tl86--toolslandscape-material-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [landscape material, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Area × depth → cubic yards or m³ of mulch, gravel or topsoil, bags vs bulk, delivery, the price to put on the invoice.
-- **Don't:** What /templates/landscaping already explains (link it); rates without a source and date.
-
-### TL87-nb · /tools/sod-cost-calculator → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [sod cost calculator](../tools.md#tl87--toolssod-cost-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [sod cost, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Area → pallets or rolls of sod, soil prep, labour per square foot, watering in.
-- **Don't:** What /templates/landscaping already explains (link it); rates without a source and date.
-
-### TL88-nb · /tools/gutter-installation-cost-calculator → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [gutter installation cost calculator](../tools.md#tl88--toolsgutter-installation-cost-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [gutter installation cost, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Linear feet by material, downspouts by count and height, guards, removal of old gutters.
-- **Don't:** What /templates/gutter-installation already explains (link it); rates without a source and date.
-
-### TL89-nb · /tools/epoxy-floor-cost-calculator → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [epoxy floor cost calculator](../tools.md#tl89--toolsepoxy-floor-cost-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [epoxy floor cost, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Area → kits or gallons by system and coats, grinding and crack repair, flakes, labour per square foot.
-- **Don't:** What /templates/epoxy-flooring already explains (link it); rates without a source and date.
-
-### TL90-nb · /tools/wallpaper-calculator → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [wallpaper calculator](../tools.md#tl90--toolswallpaper-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [wallpaper, in Norwegian (Bokmål)]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Wall area, roll size and pattern repeat → rolls needed + waste, removal and hanging labour per roll.
-- **Don't:** What /templates/wallpaper-installation already explains (link it); rates without a source and date.
 
 ## TL91–TL106 in Norwegian (Bokmål)
 
@@ -6640,109 +4155,149 @@
 
 ## G2–G5 in Norwegian (Bokmål)
 
-[ ] Document generators (receipt, estimate, proforma, credit note) · 0/4 live in nb
+[x] Document generators (receipt, estimate, proforma, credit note) · 3/3 live in nb
 
 - **For every generator page:** The local document name and its rules there; the local generator presets.
 
-### G2-nb · /free-receipt-generator → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [free receipt generator](../generators.md#g2--free-receipt-generator) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "free receipt generator"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The page says plainly that the app itself makes invoices, not receipts.
+- ~~**G2-nb** /free-receipt-generator~~ skipped in nb: parked 2026-11-29 at the demand gate (nb): weak: results are WPS templates and Danish pages
 
 ### G3-nb · /free-estimate-generator → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
-- **English page:** [free estimate generator](../generators.md#g3--free-estimate-generator) (planned: write the English page first)
+- [x] **Live in nb**: /nb/lage-tilbud
+- **English page:** [free estimate generator](https://invoicor.com/free-estimate-generator) (live: use it as the source)
 - **Search words:** the Norwegian (Bokmål) term for "free estimate generator"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The page says plainly that the app has no estimates or quotes.
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The generator's estimate mode exists (task S6, lib/generator/documents.ts): the page's tool opens /free-invoice-generator?doc=estimate (or embeds the generator in that mode). The page says plainly that the app has no estimates or quotes.
 
 ### G4-nb · /free-proforma-invoice-generator → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
-- **English page:** [proforma invoice generator](../generators.md#g4--free-proforma-invoice-generator) (planned: write the English page first)
+- [x] **Live in nb**: /nb/proformafaktura
+- **English page:** [proforma invoice generator](https://invoicor.com/free-proforma-invoice-generator) (live: use it as the source)
 - **Search words:** the Norwegian (Bokmål) term for "proforma invoice generator"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Explain when a proforma is used (prepayment, customs, quotes for imports). The app itself makes invoices only.
 - **Don't:** What a proforma invoice is in depth: link /free-proforma-invoice-generator.
 
 ### G5-nb · /free-credit-note-generator → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
-- **English page:** [credit note generator](../generators.md#g5--free-credit-note-generator) (planned: write the English page first)
+- [x] **Live in nb**: /nb/lage-kreditnota
+- **English page:** [credit note generator](https://invoicor.com/free-credit-note-generator) (live: use it as the source)
 - **Search words:** the Norwegian (Bokmål) term for "credit note generator"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The app has no credit notes: say so; in the app you cancel and duplicate.
 - **Don't:** What a credit note is in depth: link /free-credit-note-generator.
 
 ## G6–G10 in Norwegian (Bokmål)
 
-[ ] Document generators II (purchase order, delivery note, statement, debit note, work order) · 0/5 live in nb
+[ ] Document generators II (purchase order, delivery note, statement, debit note, work order) · 0/0 live in nb
 
 - **For every generator page:** The local document name and its rules there; the local generator presets.
 
-### G6-nb · /free-purchase-order-generator → Norwegian (Bokmål)
+- ~~**G6-nb** /free-purchase-order-generator~~ skipped in nb: parked 2026-11-29 (nb): weak: the Swedish check found only ClickUp roundups; not searched separately (re-check with Search Console)
 
-- [ ] **Live in nb**
-- **English page:** [purchase order generator](../generators.md#g6--free-purchase-order-generator) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "purchase order generator"; known local terms: Bestellung (de), bon de commande (fr), inkooporder (nl): check the local word
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Same blueprint as the invoice generator page. The page says plainly that the app itself makes invoices only. A PO a small business sends to a supplier: PO number, supplier and ship-to address, items with quantities and agreed prices, delivery date, terms; no tax invoice wording. Show how the supplier's invoice then quotes the PO number (link /templates/purchase-order-invoice).
-- **Don't:** Invoicing against a PO (/templates/purchase-order-invoice: link it both ways).
+- ~~**G7-nb** /free-delivery-note-generator~~ skipped in nb: parked 2026-11-29 at the demand gate (nb): none: no Norwegian følgeseddel templates found
 
-### G7-nb · /free-delivery-note-generator → Norwegian (Bokmål)
+- ~~**G8-nb** /free-statement-of-account-generator~~ skipped in nb: parked 2026-11-29 (nb): not searched: statement demand was weak in de, fr, es and nl (software help and reminder letters)
 
-- [ ] **Live in nb**
-- **English page:** [delivery note generator](../generators.md#g7--free-delivery-note-generator) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "delivery note generator"; known local terms: Lieferschein (de), bon de livraison (fr), pakbon (nl), albarán (es): big local searches
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Same blueprint as the invoice generator page. The page says plainly that the app itself makes invoices only. A delivery note or packing slip: what was delivered, quantities, the order or PO number, no prices (or an option to show them), a line for the receiver's signature and date (printed, not e-signed: the generator has no e-signatures). How it differs from the invoice that follows.
-- **Don't:** Customs documents (/templates/commercial-invoice: link it).
+- ~~**G10-nb** /free-work-order-generator~~ skipped in nb: parked 2026-11-29 (nb): weak: no Norwegian templates, results are contracts (huseierne.no, wonder.legal) and English templates
 
-### G8-nb · /free-statement-of-account-generator → Norwegian (Bokmål)
+## GU1–GU10 in Norwegian (Bokmål)
 
-- [ ] **Live in nb**
-- **English page:** [statement of account generator](../generators.md#g8--free-statement-of-account-generator) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "statement of account generator"; known local terms: Kontoauszug means a bank statement in German: use Offene-Posten-Liste / Saldenbestätigung (check)
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Same blueprint as the invoice generator page. The page says plainly that the app itself makes invoices only. A statement for one client over a period: opening balance, each invoice and payment by date and number, the balance due, an ageing line (current, 30, 60, 90+ days). The user types the invoices in (no link to the app's data: say so). When to send one (month end, before chasing).
-- **Don't:** Re-sending one overdue invoice (/templates/past-due-invoice: link it); DSO math (/tools/dso-calculator).
+[ ] Guides I: writing, sending and getting paid for an invoice · 8/9 live in nb
 
-### G9-nb · /free-debit-note-generator → Norwegian (Bokmål)
+- **For every guide page:** The question as people in that country ask it (their search words), answered under that country's rules and habits (payment terms, reminders, the documents they use), with the local sources and dates; local templates and tools linked.
 
-- [ ] **Live in nb**
-- **English page:** [debit note generator](../generators.md#g9--free-debit-note-generator) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "debit note generator"; known local terms: note de débit (fr, Belgium), debetnota (nl), nota de débito (es)
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Same blueprint as the invoice generator page. The page says plainly that the app itself makes invoices only. A debit note: raising the amount of an earlier invoice (an extra charge, a price correction upward) or, in some countries, the buyer's note to the seller for a return (India GST: both uses, check; say which one the page means). It refers to the original invoice number. Pair it with the credit note.
-- **Don't:** Credit notes (/free-credit-note-generator: link it both ways); revised invoices (/templates/revised-invoice).
+### GU1-nb · /guides/how-to-write-an-invoice → Norwegian (Bokmål)
 
-### G10-nb · /free-work-order-generator → Norwegian (Bokmål)
+- [x] **Live in nb**: /nb/guider/hvordan-lage-en-faktura
+- **English page:** [how to write an invoice](https://invoicor.com/guides/how-to-write-an-invoice) (live: use it as the source)
+- **Search words:** the Norwegian (Bokmål) term for "how to write an invoice"; known local terms: rechnung schreiben (de), factuur maken (nl), comment faire une facture (fr), cómo hacer una factura (es)
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). The parent guide: the things every invoice needs (seller and buyer details, invoice number, issue and due date, line items with qty × rate, subtotal, tax, total, payment details, terms), in order, with a worked example (math checked); the extra fields some clients or countries require (PO number, VAT or tax ID, supply date), hedged, linking the country pages once they exist; three ways to make one (the free generator, a template, the app on iPhone), honest about each. FAQ: can I write an invoice by hand, do I need a business to invoice, what if I make a mistake (credit note, revised invoice).
+- **Don't:** Trade fields (the trade templates: link 3); each invoice type in depth (D pages: link deposit, final, freelance); country rules (CT and LO pages); numbering (/tools/invoice-number-generator).
 
-- [ ] **Live in nb**
-- **English page:** [work order generator](../generators.md#g10--free-work-order-generator) (planned: write the English page first)
-- **Search words:** the Norwegian (Bokmål) term for "work order generator"; known local terms: Arbeitsauftrag / Auftragszettel (de), bon d'intervention (fr), werkbon (nl): check
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Same blueprint as the invoice generator page. The page says plainly that the app itself makes invoices only. A work order for a job: client and site, the work to do, parts and hours used, the technician, a line for the client's signature on paper; then turn it into an invoice in one click (prefill the invoice generator with the lines). For trades: plumbing, HVAC, repairs.
-- **Don't:** The estimate before the job (/free-estimate-generator); labor and materials invoices (/templates/labor-and-materials-invoice: link it).
+### GU2-nb · /guides/what-is-an-invoice → Norwegian (Bokmål)
+
+- [x] **Live in nb**: /nb/guider/hva-er-en-faktura
+- **English page:** [what is an invoice](https://invoicor.com/guides/what-is-an-invoice) (live: use it as the source)
+- **Search words:** the Norwegian (Bokmål) term for "what is an invoice"
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). The definition in two sentences, then: who sends one and when (after the work, before payment), how it differs from a quote, a receipt and a bill (one line each, linking the two comparison guides), the kinds of invoices (a short list linking the D pages: deposit, final, hourly, commercial …), an annotated real sample, and why it matters (the record for tax, getting paid). FAQ: is an invoice a legal document, is an invoice the same as a bill, who keeps the invoice.
+- **Don't:** The step by step (/guides/how-to-write-an-invoice: link it); the comparisons in depth (/guides/invoice-vs-receipt, /guides/quote-vs-invoice); each type in depth (the D pages).
+
+### GU3-nb · /guides/invoice-vs-receipt → Norwegian (Bokmål)
+
+- [x] **Live in nb**: /nb/guider/faktura-eller-kvittering
+- **English page:** [invoice vs receipt](https://invoicor.com/guides/invoice-vs-receipt) (live: use it as the source)
+- **Search words:** the Norwegian (Bokmål) term for "invoice vs receipt"; known local terms: Rechnung oder Quittung (de), factuur of kwitantie (nl), facture ou reçu (fr), factura o recibo (es)
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). A side-by-side table (when it's sent, what it asks for or proves, the fields, who keeps it), the order in a real sale (quote → invoice → payment → receipt), when you need both and when a paid invoice is enough (marking an invoice paid: the app does that), the same job as an invoice and as a receipt. FAQ: can an invoice be a receipt, does a receipt need a number, which one do I need for taxes (hedged).
+- **Don't:** Making a receipt (/free-receipt-generator once it exists: link it); the paid invoice document (/templates/paid-invoice).
+
+### GU4-nb · /guides/quote-vs-invoice → Norwegian (Bokmål)
+
+- [x] **Live in nb**: /nb/guider/tilbud-eller-faktura
+- **English page:** [quote vs invoice](https://invoicor.com/guides/quote-vs-invoice) (live: use it as the source)
+- **Search words:** the Norwegian (Bokmål) term for "quote vs invoice"; known local terms: Angebot vs Rechnung (de), offerte vs factuur (nl), devis vs facture (fr), presupuesto vs factura (es)
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). A table (before or after the work, binding or not, what it asks for), quote vs estimate in one paragraph (a fixed price vs a best guess), how a quote turns into an invoice (the same lines, the deposit, changes as change orders), the same job as a quote and as the final invoice. Honest: the app makes invoices, not quotes; the free estimate generator once it exists (G3). FAQ: is a quote binding (hedged), can I invoice more than the quote, does a quote need a number.
+- **Don't:** Making an estimate (/free-estimate-generator: link it); deposits (/templates/deposit-invoice); change orders (/templates/change-order-invoice).
+
+### GU5-nb · /guides/net-30 → Norwegian (Bokmål)
+
+- [x] **Live in nb**: /nb/guider/betalingsfrist-faktura
+- **English page:** [net 30 payment terms](https://invoicor.com/guides/net-30) (live: use it as the source)
+- **Search words:** the Norwegian (Bokmål) term for "net 30 payment terms"; known local terms: Zahlungsziel (de), betalingstermijn (nl), délai de paiement (fr: LO60–LO66 has a local page, run the key check), plazo de pago (es)
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). Net 30 in one sentence (due 30 days after the invoice date), then the other terms (due on receipt, net 7/15/60/90, EOM, 2/10 net 30) in a table with what each means and who uses it; how to write terms on the invoice (the wording plus a real due date); choosing terms for small jobs vs business clients; legal limits where they exist (EU Late Payment Directive, sourced and dated); a worked example with dates. FAQ: does net 30 include weekends, when does it start, can I charge a late fee after it.
+- **Don't:** Due date math (/tools/due-date-calculator), early-payment discounts (/tools/early-payment-discount-calculator), late fees and interest (/tools/late-fee-calculator, /tools/late-payment-interest-calculator): link them, don't compute.
+
+### GU6-nb · /guides/how-to-send-an-invoice → Norwegian (Bokmål)
+
+- [x] **Live in nb**: /nb/guider/sende-faktura
+- **English page:** [how to send an invoice](https://invoicor.com/guides/how-to-send-an-invoice) (live: use it as the source)
+- **Search words:** the Norwegian (Bokmål) term for "how to send an invoice"; known local terms: Rechnung per E-Mail versenden (de), factuur versturen (nl), envoyer une facture (fr), enviar una factura (es)
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). The ways (email with a PDF, a link, a message app, post) and when each fits; three sample invoice emails with subject lines (a new client, a regular client, a large job with a deposit already paid); naming the PDF; when to send. One hedged paragraph on B2B e-invoicing coming in Europe. Honest app facts: the app shares the PDF by email or any app from the iPhone share sheet (BRAND.md §10). FAQ: should the invoice be in the email body, how do I know they got it, can I send it by WhatsApp.
+- **Don't:** Reminders after the due date (/guides/unpaid-invoice); e-invoicing rules per country (the LO pages).
+
+### GU8-nb · /guides/how-to-invoice-as-a-freelancer → Norwegian (Bokmål)
+
+- [ ] **Live in nb**: /nb/guider/fakturere-som-frilanser
+- **English page:** [how to invoice as a freelancer](https://invoicor.com/guides/how-to-invoice-as-a-freelancer) (live: use it as the source)
+- **Search words:** the Norwegian (Bokmål) term for "how to invoice as a freelancer"; known local terms: als Freiberufler Rechnung schreiben (de), factureren als zzp'er (nl), facturer en freelance (fr), cómo facturar como autónomo (es)
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). The process from the first client: agree the rate and terms in writing, what to ask the client for (legal name, billing email, PO number, tax ID), how to bill (per project, hourly, day rate, deposit then final: link the D pages), send and track, set money aside for tax (hedged per country), foreign clients (currency, reverse charge: link). A worked first freelance invoice. Only what BRAND.md §10 backs up. FAQ: do I need a business to invoice, a client asks for a W-9 or a tax number, how much to charge (link /tools/hourly-rate-calculator).
+- **Don't:** The freelance invoice document (/templates/freelance-invoice), the app pitch (/industries/freelancers once it exists), the field templates (design, writing, web): link them.
+
+### GU9-nb · /guides/how-to-make-an-invoice-on-iphone → Norwegian (Bokmål)
+
+- [x] **Live in nb**: /nb/guider/lage-faktura-pa-iphone
+- **English page:** [how to make an invoice on iphone](https://invoicor.com/guides/how-to-make-an-invoice-on-iphone) (live: use it as the source)
+- **Search words:** the Norwegian (Bokmål) term for "how to make an invoice on iphone"
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). The honest options on an iPhone: a Pages or Numbers template, a web generator in Safari (ours, free), an invoice app (Invoicor: the steps with real app screens, from a new client to sending the PDF). A comparison table (time, look, saved clients, numbering, paid status). Only what BRAND.md §10 backs up; say what the app doesn't do (no estimates, reminders or recurring invoices). FAQ: is it free, can I add my logo, can I send it by WhatsApp.
+- **Don't:** The feature list (/features once it exists), pricing (/#pricing), the help pages per screen (/help).
+
+### GU10-nb · /guides/how-to-track-invoices → Norwegian (Bokmål)
+
+- [x] **Live in nb**: /nb/guider/hold-oversikt-over-fakturaer
+- **English page:** [how to track invoices](https://invoicor.com/guides/how-to-track-invoices) (live: use it as the source)
+- **Search words:** the Norwegian (Bokmål) term for "how to track invoices"; known local terms: Rechnungen im Blick behalten / offene Posten (de), facturen bijhouden (nl), suivi des factures (fr), control de facturas (es)
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). Seller's side: the statuses an invoice goes through (draft, sent, paid, overdue, cancelled), three ways to keep track (a spreadsheet with the columns to use, accounting software, an invoice app) with what each costs in time, a weekly 10-minute routine (what's due, what's late, who to chase), numbering so nothing goes missing, what to keep for tax and for how long (hedged, link the country rules). Honest app facts: the app shows each invoice's paid status and keeps the history (BRAND.md §10); it doesn't sync with a bank or send reminders. FAQ: how long to keep invoices, spreadsheet or app, what counts as overdue.
+- **Don't:** Chasing a late payment (/guides/unpaid-invoice); numbering math (/tools/invoice-number-generator); accounts payable (bills you receive): not our angle.
 
 ## CT1–CT7 in Norwegian (Bokmål)
 
-[ ] Country pages I (English-speaking countries + EU reverse charge) · 0/1 live in nb
+[x] Country pages I (English-speaking countries + EU reverse charge) · 1/1 live in nb
 
 - **For every country page:** That country's own terms for the rule (the local terms list), with the local official source.
 
 ### CT7-nb · /reverse-charge-invoice → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
-- **English page:** [eu reverse charge invoice](../country.md#ct7--reverse-charge-invoice) (planned: write the English page first)
+- [x] **Live in nb**: /nb/faktura-uten-mva-til-utlandet
+- **English page:** [eu reverse charge invoice](https://invoicor.com/reverse-charge-invoice) (live: use it as the source)
 - **Search words:** the Norwegian (Bokmål) term for "eu reverse charge invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A generator preset with 0% and the note filled in. Sources: the EU's Your Europe pages, dated.
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S3): write it in content/countries.json (countrySchema in lib/content-countries.ts, a dated source for every rule) and add its route file (tests/unit/countries.test.ts says what goes in it; the first one also adds the /countries hub): EU business-to-business invoices across borders: when the reverse charge applies (services and goods between VAT-registered businesses in different EU countries), both VAT numbers, no VAT charged, the reverse-charge note (VAT Directive art. 196), checking the client's VAT number in VIES. A generator preset with 0% and the note filled in. Sources: the EU's Your Europe pages, dated.
 - **Don't:** Country VAT rates (owned by /tools/vat-calculator); the Irish rules (/invoice-generator-ireland).
 
 ## P1–P9 in Norwegian (Bokmål)
 
-[ ] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 4/8 live in nb
+[x] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 5/5 live in nb
 
 - **For every home page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every hub page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every support page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every program page:** The same facts (BRAND.md §10), written naturally in that language.
-- **For every legal page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every android page:** The same facts (BRAND.md §10), written naturally in that language.
 
 ### P1-nb · / → Norwegian (Bokmål)
@@ -6761,7 +4316,7 @@
 
 ### P3-nb · /industries → Norwegian (Bokmål)
 
-- [ ] **Live in nb**
+- [x] **Live in nb**: /nb/bransjer
 - **English page:** [invoicing software by industry](https://invoicor.com/industries) (live: use it as the source)
 - **Search words:** the Norwegian (Bokmål) term for "invoicing software by industry"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -6773,26 +4328,7 @@
 - **Search words:** the Norwegian (Bokmål) term for "invoicor help"
 - **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### P6-nb · /affiliate → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoicor affiliate program](https://invoicor.com/affiliate) (live: use it as the source)
-- **Search words:** the Norwegian (Bokmål) term for "invoicor affiliate program"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### P7-nb · /terms → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoicor terms of service](https://invoicor.com/terms) (live: use it as the source)
-- **Search words:** the Norwegian (Bokmål) term for "invoicor terms of service"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### P8-nb · /privacy → Norwegian (Bokmål)
-
-- [ ] **Live in nb**
-- **English page:** [invoicor privacy policy](https://invoicor.com/privacy) (live: use it as the source)
-- **Search words:** the Norwegian (Bokmål) term for "invoicor privacy policy"
-- **Write:** the live page rewritten for Norway: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**P6-nb** /affiliate~~ skipped in nb: parked 2026-11-30 (demand gate, nb): no Fiken, Tripletex or Conta affiliate program; only accountant partner programs and foreign vendors
 
 ### P9-nb · /android → Norwegian (Bokmål)
 
@@ -6843,3 +4379,17 @@
 - **Search words:** the Norwegian (Bokmål) term for "invoicor data security"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Where the data lives (servers in Germany: BRAND.md), that Invoicor never handles payments (you paste your own payment link), how to export or delete your data and account (check the app and the privacy policy), who can see it. Only what's true today; no certificates or audits unless we have them.
 - **Don't:** The privacy policy text (/privacy: link it, don't repeat it).
+
+## P20–P20 in Norwegian (Bokmål)
+
+[x] The guides hub · 1/1 live in nb
+
+- **For every hub page:** The same facts (BRAND.md §10), written naturally in that language.
+
+### P20-nb · /guides → Norwegian (Bokmål)
+
+- [x] **Live in nb**: /nb/guider
+- **English page:** [invoicing guides](https://invoicor.com/guides) (live: use it as the source)
+- **Search words:** the Norwegian (Bokmål) term for "invoicing guides"
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). The hub of the GU guides (RULES.md §5 P, hubs): H1, a 2–3 sentence intro, a card per guide (from the data), a short explainer that walks an invoice from quote to payment and links each guide at its step, FAQ (3–5), one CTA. JSON-LD CollectionPage with an ItemList.
+- **Don't:** The templates hub (/templates) and the tools hub (/tools): link them.

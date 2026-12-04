@@ -38,6 +38,7 @@ export const pl: GeneratorDict = {
 
     detailsTitle: "Dane faktury",
     detailsHint: "Numer, daty i termin płatności",
+    documentType: "Dokument",
     invoiceNumber: "Numer faktury",
     invoiceNumberHint: "Numeruj po kolei, np. FV/1/2026, FV/2/2026",
     issueDate: "Data wystawienia",
@@ -214,7 +215,7 @@ export const pl: GeneratorDict = {
       { title: "Paragon", text: "Przy sprzedaży konsumentom: potwierdzenie z kasy fiskalnej." },
     ],
     typesNote:
-      "Ten generator tworzy faktury w PDF. Na fakturze pro forma wpisz w uwagach, że jest to „pro forma”, i nadaj jej osobną numerację, np. PF/1/2026.",
+      "W kroku 2, w polu „Dokument”, wybierasz fakturę, pokwitowanie, kosztorys, fakturę proforma lub notę kredytową. Faktura proforma dostaje własną numerację (np. PRO-0001); faktury VAT dla firm wystawia się w KSeF.",
 
     termsEyebrow: "Zapłata na czas",
     termsTitle: "Termin płatności, który działa",

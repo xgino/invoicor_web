@@ -1,0 +1,1165 @@
+[
+  {
+    "slug": "hur-skriver-man-en-faktura",
+    "translation_of": "how-to-write-an-invoice",
+    "title": "Hur skriver man en faktura? Steg och exempel | Invoicor",
+    "meta_description": "Så skriver du en faktura som följer momslagen: alla uppgifter i rätt ordning, F-skatt, ett räknat exempel och vanliga misstag.",
+    "h1": "Hur skriver man en faktura?",
+    "subtitle": "Det som ska stå på varje faktura, i den ordning kunden väntar sig, med ett exempel att utgå från.",
+    "answer": "Överst står ditt och kundens namn och adress, ditt momsregistreringsnummer och fakturadatum med ett unikt löpnummer. Sedan vad du sålt och när, med pris utan moms, momssats och momsbelopp, och till sist att betala, förfallodatum och hur kunden betalar. Skriv också \"Godkänd för F-skatt\" om du har F-skatt.",
+    "sections": [
+      {
+        "id": "uppgifter",
+        "heading": "Det här ska stå på varje faktura",
+        "paragraphs": [
+          "En faktura är ett betalningskrav, men också ett underlag: företagskunden drar av momsen med den och Skatteverket kan granska den. Därför säger momslagen vad en fullständig faktura ska innehålla. Saknas något kan kunden inte dra av momsen och ber om en ny faktura."
+        ],
+        "points": [
+          {
+            "title": "Ditt och kundens namn och adress",
+            "text": "Fullständiga uppgifter för båda parter."
+          },
+          {
+            "title": "Ditt momsregistreringsnummer",
+            "text": "Till exempel SE556677889901: SE, organisations- eller personnumret och 01."
+          },
+          {
+            "title": "Fakturadatum och löpnummer",
+            "text": "Ett unikt nummer i en eller flera serier."
+          },
+          {
+            "title": "Vad du sålt, och när",
+            "text": "Mängd och art av varorna eller omfattning och art av tjänsterna, och leveransdatum."
+          },
+          {
+            "title": "Pris, momssats och momsbelopp",
+            "text": "Beskattningsunderlaget per momssats, normalt 25 %, och momsen att betala."
+          },
+          {
+            "title": "Förfallodatum och betalsätt",
+            "text": "Inget krav i momslagen, men utan datum och bankgiro eller kontonummer betalar ingen i tid."
+          }
+        ]
+      },
+      {
+        "id": "steg",
+        "heading": "Steg för steg",
+        "paragraphs": [
+          "Börja med huvudet: din logga om du har en, dina uppgifter och kundens bredvid eller under. Fakturanummer, fakturadatum och förfallodatum syns tydligt uppe till höger.",
+          "Sedan raderna. Beskriv arbetet så att kunden känner igen det: \"Byte av blandare i köket, inklusive packning\" i stället för \"VVS-arbete\". Skriv antal och pris per enhet även vid fast pris (1 × 4 500,00 kr).",
+          "Därefter summorna: belopp utan moms, eventuell rabatt, moms med rätt sats och att betala. Räkna efter: en felaktig summa är det snabbaste sättet att få betalt sent.",
+          "Avsluta med förfallodatum, bankgiro eller kontonummer, \"Godkänd för F-skatt\" och ett tack. Spara fakturan som PDF och skicka den samma dag som jobbet är klart."
+        ],
+        "points": []
+      },
+      {
+        "id": "specialfall",
+        "heading": "Förenklad faktura, momsbefrielse och rot",
+        "paragraphs": [
+          "Är beloppet högst 4 000 kronor inklusive moms räcker en förenklad faktura med färre uppgifter. Säljer du för högst 120 000 kronor om året exklusive moms kan du vara befriad från moms; då tar du inte ut moms och skriver att försäljningen är undantagen från moms. Gör du rot- eller rutarbete ska fakturan visa skattereduktionen och vad kunden själv ska betala, vilket Invoicors faktura inte kan: för de jobben behöver du ett annat program.",
+          "Till företag och privatpersoner fungerar en PDF-faktura. Säljer du till en myndighet, kommun eller region efter en offentlig upphandling måste du skicka e-faktura, i regel Peppol BIS Billing 3 via Peppol-nätverket, och det gör inte Invoicor."
+        ],
+        "points": []
+      },
+      {
+        "id": "satt",
+        "heading": "Tre sätt att skapa en faktura",
+        "paragraphs": [
+          "Du kan skriva en faktura i Word eller Excel, med en gratis fakturagenerator på nätet eller i en faktureringsapp. Word fungerar för en faktura, men vid den tionde blir numreringen och de kopierade raderna ett problem."
+        ],
+        "points": [],
+        "table": [
+          ["Sätt", "Passar för", "Tänk på"],
+          ["Word eller Excel", "Någon enstaka faktura", "Nummer och summor för hand"],
+          ["Gratis generator", "Fakturor då och då", "Spara varje PDF själv"],
+          ["Faktureringsapp", "Fakturor varje vecka", "Ett abonnemang när gratisplanen inte räcker"]
+        ]
+      }
+    ],
+    "example": {
+      "title": "Ett exempel",
+      "intro": "Ett mindre VVS-jobb hos ett café, fakturerat samma eftermiddag.",
+      "body": "FAKTURA 2026-042\nFakturadatum: 2026-11-30 · Leveransdatum: 2026-11-30\nFörfallodatum: 2026-12-30\n\nFrån: Lindqvist VVS, Lindvägen 14, 753 20 Uppsala · Momsreg.nr SE800101123401 · Godkänd för F-skatt\nTill: Café Linden AB, Storgatan 22, 753 31 Uppsala\n\nByte av blandare i köket, inkl. packning   1 × 1 850,00 kr = 1 850,00 kr\nFramkörning och första timmen              1 × 750,00 kr   = 750,00 kr\nYtterligare arbete                       0,5 × 600,00 kr   = 300,00 kr\n\nBelopp exkl. moms 2 900,00 kr · Moms 25 % 725,00 kr · Att betala 3 625,00 kr\n\nBetala senast 2026-12-30 till bankgiro 123-4567, ange fakturanummer 2026-042. Tack för uppdraget!"
+    },
+    "mistakes": [
+      {
+        "title": "Inget förfallodatum",
+        "text": "Utan datum hamnar fakturan längst ner i högen. Skriv ett datum, inte bara \"30 dagar\"."
+      },
+      {
+        "title": "Ändra en skickad faktura",
+        "text": "Ett fel rättar du med en kreditfaktura och en ny faktura med nytt nummer."
+      },
+      {
+        "title": "Glömma F-skatten",
+        "text": "Utan \"Godkänd för F-skatt\" kan en kund som köper tjänster bli tvungen att dra skatt på ersättningen."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Får man skriva en faktura för hand?",
+        "answer": "Ja, om alla uppgifter finns med. En PDF är ändå lättare att skicka och spara."
+      },
+      {
+        "question": "Måste \"Godkänd för F-skatt\" stå på fakturan?",
+        "answer": "Det är inget krav i momslagen, men Skatteverket säger att du visar din F-skatt så, och för kunden som köper tjänster spelar det roll."
+      },
+      {
+        "question": "Hur numrerar jag mina fakturor?",
+        "answer": "Med ett unikt löpnummer, till exempel 2026-001, 2026-002. Flera serier går bra så länge varje nummer bara finns en gång."
+      },
+      {
+        "question": "Hur länge ska jag spara fakturorna?",
+        "answer": "Till och med det sjunde året efter utgången av det kalenderår då räkenskapsåret avslutades."
+      }
+    ],
+    "templates": [
+      "faktura-tjanster",
+      "faktura-frilans",
+      "forskottsfaktura",
+      "faktura-arbete-och-material"
+    ],
+    "tools": ["/sv/verktyg/momsraknare", "/sv/verktyg/fakturanummer-generator"],
+    "related": [
+      {
+        "slug": "vad-ar-en-faktura",
+        "name": "Vad är en faktura?"
+      },
+      {
+        "slug": "skicka-faktura",
+        "name": "Skicka en faktura"
+      }
+    ],
+    "links": [
+      {
+        "title": "Skapa en faktura gratis",
+        "href": "/sv/skapa-faktura"
+      },
+      {
+        "title": "Vad ska stå på en faktura?",
+        "href": "/sv/vad-ska-sta-pa-en-faktura"
+      },
+      {
+        "title": "Kreditfaktura",
+        "href": "/sv/kreditfaktura"
+      }
+    ]
+  },
+  {
+    "slug": "vad-ar-en-faktura",
+    "translation_of": "what-is-an-invoice",
+    "title": "Vad är en faktura? Betydelse och olika typer | Invoicor",
+    "meta_description": "Vad en faktura är, när du måste skicka en, skillnaden mot offert, kvitto och följesedel och vilka olika typer av fakturor som finns. Kort och tydligt.",
+    "h1": "Vad är en faktura?",
+    "subtitle": "Vad en faktura är till för, när du ska skicka en och hur den skiljer sig från offert, kvitto och följesedel.",
+    "answer": "En faktura är det dokument du använder för att få betalt för en vara eller tjänst: vem som säljer, till vem, vad, när och för hur mycket. För en företagskund är den också underlaget för att dra av momsen. Därför bestämmer momslagen vad den ska innehålla.",
+    "sections": [
+      {
+        "id": "syfte",
+        "heading": "Vad en faktura är till för",
+        "paragraphs": [
+          "En faktura gör tre saker samtidigt. Den kräver kunden på betalning, med belopp och förfallodatum. Den är ditt underlag i bokföringen, som du sparar i sju år. Och för en företagskund är den beviset som gör att momsen kan dras av.",
+          "En faktura visar inte att du fått betalt, bara vad kunden är skyldig. Betalningen syns på kontoutdraget, i ett kvitto eller genom att fakturan markeras som betald."
+        ],
+        "points": []
+      },
+      {
+        "id": "nar",
+        "heading": "Vem som skickar faktura, och när",
+        "paragraphs": [
+          "Säljer du till ett annat företag behövs en fullständig faktura för varje affär. Säljer du till privatpersoner räcker ofta ett kvitto, men många skickar ändå en faktura, till exempel när kunden ska betala i efterhand.",
+          "Får du betalt direkt vid köpet kallas fakturan ibland kontantfaktura. Tar du emot kontanter eller kort på plats kan du dessutom behöva ett kassaregister, beroende på hur mycket du säljer."
+        ],
+        "points": []
+      },
+      {
+        "id": "skillnader",
+        "heading": "Faktura, offert, kvitto och följesedel",
+        "paragraphs": ["Dokumenten liknar varandra men hör till olika tillfällen."],
+        "points": [],
+        "table": [
+          ["Dokument", "När", "Till vad"],
+          ["Offert", "Före uppdraget", "Föreslå pris; accepterad blir den ett avtal"],
+          ["Följesedel", "Vid leveransen", "Visa vad som levererats"],
+          ["Faktura", "Efter leveransen", "Kräva betalning, ge underlag för momsavdrag"],
+          ["Kvitto", "Efter betalningen", "Visa att betalningen är gjord"]
+        ]
+      },
+      {
+        "id": "typer",
+        "heading": "Olika typer av fakturor",
+        "paragraphs": ["Utöver den vanliga fakturan finns varianter för särskilda situationer:"],
+        "points": [
+          {
+            "title": "Förskottsfaktura",
+            "text": "För betalning innan jobbet görs; momsen ska redovisas när förskottet tas emot."
+          },
+          {
+            "title": "Delfaktura och slutfaktura",
+            "text": "För större uppdrag i etapper; slutfakturan drar av det som redan fakturerats."
+          },
+          {
+            "title": "Kreditfaktura",
+            "text": "För att rätta eller makulera en faktura."
+          },
+          {
+            "title": "Förenklad faktura",
+            "text": "Högst 4 000 kronor inklusive moms, med färre uppgifter."
+          },
+          {
+            "title": "E-faktura",
+            "text": "En strukturerad fil, krav vid försäljning till offentlig sektor."
+          }
+        ]
+      }
+    ],
+    "example": {
+      "title": "En faktura i en mening",
+      "intro": "Vad de viktigaste uppgifterna säger tillsammans.",
+      "body": "\"Lindqvist VVS (momsreg.nr SE800101123401) bytte en blandare hos Café Linden AB den 2026-11-30 och kräver med faktura 2026-042 från samma dag 3 625,00 kr, varav 725,00 kr moms, att betala senast 2026-12-30.\""
+    },
+    "mistakes": [
+      {
+        "title": "Skicka offerten som faktura",
+        "text": "En offert är ett erbjudande, inte ett betalningskrav. Skicka en riktig faktura med eget nummer efter jobbet."
+      },
+      {
+        "title": "Blanda ihop proforma och faktura",
+        "text": "En proformafaktura räknas inte i bokföringen. Den riktiga fakturan kommer sedan med ett nummer i din fakturaserie."
+      },
+      {
+        "title": "Utelämna uppgifter",
+        "text": "En företagskund behöver alla uppgifter för momsavdraget; en ofullständig faktura försenar betalningen."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Måste man skicka faktura?",
+        "answer": "Till företag ska varje affär ha en fullständig faktura. Till privatpersoner räcker ofta ett kvitto."
+      },
+      {
+        "question": "Är faktura och räkning samma sak?",
+        "answer": "I vardagligt tal ja: båda är ett skriftligt krav på betalning."
+      },
+      {
+        "question": "Är en PDF en e-faktura?",
+        "answer": "Nej. En e-faktura är en strukturerad fil som skickas mellan system, till exempel via Peppol."
+      },
+      {
+        "question": "Hur länge ska fakturor sparas?",
+        "answer": "Till och med det sjunde året efter utgången av det kalenderår då räkenskapsåret avslutades."
+      }
+    ],
+    "templates": ["forskottsfaktura", "delfaktura", "slutfaktura", "handelsfaktura"],
+    "tools": ["/sv/verktyg/momsraknare"],
+    "related": [
+      {
+        "slug": "hur-skriver-man-en-faktura",
+        "name": "Hur skriver man en faktura?"
+      },
+      {
+        "slug": "faktura-eller-kvitto",
+        "name": "Faktura eller kvitto: skillnaden"
+      },
+      {
+        "slug": "offert-eller-faktura",
+        "name": "Offert eller faktura: skillnaden"
+      }
+    ],
+    "links": [
+      {
+        "title": "Skapa en faktura gratis",
+        "href": "/sv/skapa-faktura"
+      },
+      {
+        "title": "Vad ska stå på en faktura?",
+        "href": "/sv/vad-ska-sta-pa-en-faktura"
+      },
+      {
+        "title": "Kreditfaktura",
+        "href": "/sv/kreditfaktura"
+      }
+    ]
+  },
+  {
+    "slug": "faktura-eller-kvitto",
+    "translation_of": "invoice-vs-receipt",
+    "title": "Faktura eller kvitto: vad är skillnaden? | Invoicor",
+    "meta_description": "Faktura eller kvitto? Fakturan kräver betalning, kvittot visar att den är gjord. När du behöver vilket och vad ett kvitto ska innehålla.",
+    "h1": "Faktura eller kvitto: skillnaden",
+    "subtitle": "När du skickar faktura, när du ger kvitto, när en betald faktura räcker och vad som ska stå på ett kvitto.",
+    "answer": "Fakturan kommer före betalningen och kräver pengar. Kvittot kommer efter och visar att betalningen är gjord. Betalar kunden direkt kan ett och samma dokument göra båda: en faktura märkt \"Betald\" med datum och betalsätt. Mellan företag behövs alltid en fullständig faktura.",
+    "sections": [
+      {
+        "id": "jamforelse",
+        "heading": "Faktura och kvitto sida vid sida",
+        "paragraphs": [
+          "Båda nämner dig, kunden, vad det gäller och beloppet. Skillnaden är tidpunkten och syftet."
+        ],
+        "points": [],
+        "table": [
+          ["", "Faktura", "Kvitto"],
+          ["Tidpunkt", "Före betalningen", "Efter betalningen"],
+          ["Syfte", "Kräva betalning", "Visa att det är betalt"],
+          ["Förfallodatum", "Ja", "Nej"],
+          ["För momsavdrag", "Ja, om den är fullständig", "Bara om det har fakturans uppgifter"]
+        ]
+      },
+      {
+        "id": "ordning",
+        "heading": "Var de hör hemma i en affär",
+        "paragraphs": [
+          "Fakturerar du i efterhand skickar du fakturan när jobbet är klart. Kunden betalar till ditt bankgiro, och kontoutdraget visar betalningen; ett separat kvitto behövs sällan.",
+          "Betalar kunden på plats, kontant eller med kort, sker allt på en gång. Då ger du en faktura märkt som betald, en så kallad kontantfaktura, eller ett kvitto."
+        ],
+        "points": []
+      },
+      {
+        "id": "betald-faktura",
+        "heading": "När en betald faktura räcker",
+        "paragraphs": [
+          "En faktura med \"Betald kontant 2026-11-30\" är både faktura och betalningsbevis. För en företagskund är det oftast bäst: den har uppgifterna för momsavdraget och ser att inget är kvar att betala.",
+          "Säljer du till privatpersoner räcker ofta ett kvitto. Tänk på att en kortslip inte är ett kvitto, och att du kan behöva ett kassaregister om du säljer mot kontanter eller kort på plats i större omfattning."
+        ],
+        "points": []
+      },
+      {
+        "id": "innehall",
+        "heading": "Det här ska stå på ett kvitto",
+        "paragraphs": [
+          "Ett kvitto visar att en betalning är gjord. För din och kundens bokföring bör det innehålla:"
+        ],
+        "points": [
+          {
+            "title": "Vem som betalade och vem som tog emot",
+            "text": "Med företagsnamn, adress och organisations- eller momsregistreringsnummer."
+          },
+          {
+            "title": "Beloppet",
+            "text": "Gärna med moms angiven för sig."
+          },
+          {
+            "title": "Vad det gäller",
+            "text": "Fakturanumret eller vad som köpts."
+          },
+          {
+            "title": "Datum och betalsätt",
+            "text": "Kontant, kort eller Swish."
+          }
+        ]
+      }
+    ],
+    "example": {
+      "title": "Ett kvitto till en faktura",
+      "intro": "Kunden betalar fakturan kontant.",
+      "body": "KVITTO K-0012\n\nMottaget från Café Linden AB, Storgatan 22, 753 31 Uppsala: 3 625,00 kr (varav moms 725,00 kr), kontant, som betalning för faktura 2026-042 av 2026-11-30.\n\nUppsala 2026-12-02\nLindqvist VVS, Lindvägen 14, 753 20 Uppsala · Momsreg.nr SE800101123401"
+    },
+    "mistakes": [
+      {
+        "title": "Ett kvitto utan uppgift om vad det gäller",
+        "text": "\"Mottaget 2 000 kr\" utan fakturanummer eller vara säger inte mycket. Skriv vad betalningen avser."
+      },
+      {
+        "title": "Kvitto i stället för faktura till ett företag",
+        "text": "Mellan företag ska varje affär ha en fullständig faktura; ett enkelt kvitto räcker inte för momsavdraget."
+      },
+      {
+        "title": "Samma nummerserie för kvitton och fakturor",
+        "text": "Ge kvittona ett eget prefix, till exempel K-0001, så att de inte krockar med fakturanumren."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Är ett kvitto en faktura?",
+        "answer": "Inte i sig. Ett kvitto visar att betalningen är gjord; det räknas som faktura bara om det har alla fakturans uppgifter."
+      },
+      {
+        "question": "Måste jag ge kvitto?",
+        "answer": "Betalar kunden på plats är det praxis, och med kassaregister ska du erbjuda kvitto. Vid betalning till bankgiro räcker oftast kontoutdraget."
+      },
+      {
+        "question": "Kan fakturan fungera som kvitto?",
+        "answer": "Ja, om den tydligt markeras som betald med datum och betalsätt."
+      },
+      {
+        "question": "Är en kortslip ett kvitto?",
+        "answer": "Nej, enligt Skatteverket är kortslipen inte samma sak som ett kvitto."
+      }
+    ],
+    "templates": ["faktura-tjanster", "faktura-utan-moms", "handelsfaktura"],
+    "tools": ["/sv/verktyg/momsraknare"],
+    "related": [
+      {
+        "slug": "vad-ar-en-faktura",
+        "name": "Vad är en faktura?"
+      },
+      {
+        "slug": "offert-eller-faktura",
+        "name": "Offert eller faktura: skillnaden"
+      }
+    ],
+    "links": [
+      {
+        "title": "Skapa ett kvitto gratis",
+        "href": "/sv/skapa-kvitto"
+      },
+      {
+        "title": "Skapa en faktura gratis",
+        "href": "/sv/skapa-faktura"
+      }
+    ]
+  },
+  {
+    "slug": "offert-eller-faktura",
+    "translation_of": "quote-vs-invoice",
+    "title": "Offert eller faktura: vad är skillnaden? | Invoicor",
+    "meta_description": "Offert och faktura sida vid sida: när vilken används, varför en offert är bindande, ungefärligt pris och 15 procent, och hur offerten blir en faktura.",
+    "h1": "Offert eller faktura: skillnaden",
+    "subtitle": "Offert och faktura sida vid sida: vad som binder, vad konsumenttjänstlagen säger och hur en accepterad offert blir en faktura.",
+    "answer": "Offerten kommer före uppdraget: den är ett anbud med pris och villkor som enligt avtalslagen är bindande för dig under den tid du anger. Säger kunden ja i tid är avtalet klart. Fakturan kommer efter jobbet och kräver betalning, med ett nummer i din fakturaserie och alla uppgifter som momslagen kräver.",
+    "sections": [
+      {
+        "id": "jamforelse",
+        "heading": "Offert och faktura sida vid sida",
+        "paragraphs": ["De handlar om samma jobb men kommer vid olika tillfällen."],
+        "points": [],
+        "table": [
+          ["", "Offert", "Faktura"],
+          ["När", "Före uppdraget", "Efter leveransen"],
+          ["Pris", "Erbjudet; bindande under giltighetstiden", "Slutligt"],
+          ["Syfte", "Få uppdraget", "Få betalt"],
+          ["Numrering", "Fri", "Unikt löpnummer"],
+          ["Lagkrav på innehållet", "Inga fasta", "Momslagens krav"]
+        ]
+      },
+      {
+        "id": "bindande",
+        "heading": "Vad som binder",
+        "paragraphs": [
+          "Enligt avtalslagen är en offert ett anbud och som huvudregel bindande för den som lämnar det. Kunden måste svara inom den tid du anger; har du inte angett någon tid gäller den tid du rimligen kunde räkna med. Skriv därför alltid hur länge offerten gäller.",
+          "Gör du ett jobb åt en konsument gäller konsumenttjänstlagen. Har du angett ett ungefärligt pris får slutpriset inte överstiga det med mer än 15 procent, om inte annat följer av avtalet. Be kunden godkänna tilläggsarbeten innan du gör dem."
+        ],
+        "points": []
+      },
+      {
+        "id": "bra-offert",
+        "heading": "Det här bör stå i en offert",
+        "paragraphs": ["En tydlig offert förebygger diskussioner om fakturan:"],
+        "points": [
+          {
+            "title": "Arbetet i detalj",
+            "text": "Vad som ingår och inte, med antal och priser."
+          },
+          {
+            "title": "Priser med och utan moms",
+            "text": "Med momssatsen, så att en privatperson ser slutpriset."
+          },
+          {
+            "title": "Fast eller ungefärligt pris",
+            "text": "Och hur länge offerten gäller."
+          },
+          {
+            "title": "Betalningsvillkor och F-skatt",
+            "text": "Till exempel förskott vid beställning, betalningstid och \"Godkänd för F-skatt\"."
+          }
+        ]
+      },
+      {
+        "id": "fran-offert-till-faktura",
+        "heading": "Från offert till faktura",
+        "paragraphs": [
+          "När offerten är accepterad och jobbet klart gör du fakturan: ta med raderna från offerten, lägg till godkända tilläggsarbeten och hänvisa till offerten (\"enligt offert O-2026-017 av 2026-11-03\").",
+          "Fakturan får ett nummer i din fakturaserie, leveransdatum, moms och förfallodatum. Vid ett större jobb kan du ta ett förskott med en förskottsfaktura, fakturera delar under arbetet och avsluta med en slutfaktura som drar av det som redan fakturerats. Gör du rot- eller rutarbete ska fakturan visa skattereduktionen och vad kunden själv ska betala, vilket Invoicors faktura inte kan: för de jobben behöver du ett annat program."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "Från offert till faktura",
+      "intro": "En målare fakturerar ett accepterat jobb hos ett företag.",
+      "body": "Offert O-2026-017 av 2026-11-03: målning av konferensrum, 42 m², 10 500,00 kr exkl. moms, fast pris, gäller till 2026-11-30, accepterad 2026-11-05.\n\nFaktura 2026-061 av 2026-11-24, arbetet utfört 2026-11-17 till 2026-11-21, enligt offert O-2026-017:\nMålning av konferensrum, 42 m²                     10 500,00 kr\nTilläggsarbete: lackning av två dörrkarmar (godkänt 2026-11-18)   1 200,00 kr\nBelopp exkl. moms 11 700,00 kr · Moms 25 % 2 925,00 kr · Att betala 14 625,00 kr\nFörfallodatum 2026-12-28. Godkänd för F-skatt."
+    },
+    "mistakes": [
+      {
+        "title": "En offert utan giltighetstid",
+        "text": "Utan datum är det oklart hur länge priset gäller. Skriv \"gäller till …\"."
+      },
+      {
+        "title": "Offertnumret som fakturanummer",
+        "text": "Offerter och fakturor har egna nummer. Fakturan följer din löpande fakturaserie."
+      },
+      {
+        "title": "Tilläggsarbeten först på fakturan",
+        "text": "Låt kunden godkänna tilläggsarbeten innan du gör dem; en överraskning på fakturan ger diskussion och sen betalning."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Är en offert bindande?",
+        "answer": "Ja, enligt avtalslagen är den som huvudregel bindande för dig under den tid du anger. Säger kunden ja i tid är avtalet klart."
+      },
+      {
+        "question": "Hur mycket får slutpriset överstiga ett ungefärligt pris?",
+        "answer": "Mot en konsument högst 15 procent enligt konsumenttjänstlagen, om inte annat följer av avtalet."
+      },
+      {
+        "question": "Måste jag hänvisa till offerten på fakturan?",
+        "answer": "Nej, men det hjälper kunden att stämma av fakturan."
+      },
+      {
+        "question": "Får fakturan avvika från offerten?",
+        "answer": "Bara för tilläggsarbeten som kunden har godkänt, som egna rader."
+      }
+    ],
+    "templates": ["forskottsfaktura", "delfaktura", "slutfaktura", "faktura-arbete-och-material"],
+    "tools": ["/sv/verktyg/rakna-ut-forskott"],
+    "related": [
+      {
+        "slug": "vad-ar-en-faktura",
+        "name": "Vad är en faktura?"
+      },
+      {
+        "slug": "hur-skriver-man-en-faktura",
+        "name": "Hur skriver man en faktura?"
+      }
+    ],
+    "links": [
+      {
+        "title": "Skriv en offert gratis",
+        "href": "/sv/skriva-offert"
+      },
+      {
+        "title": "Skapa en faktura gratis",
+        "href": "/sv/skapa-faktura"
+      },
+      {
+        "title": "Arbetsorder",
+        "href": "/sv/arbetsorder"
+      }
+    ]
+  },
+  {
+    "slug": "30-dagar-netto",
+    "translation_of": "net-30",
+    "title": "30 dagar netto: betydelse och vad lagen säger | Invoicor",
+    "meta_description": "Vad 30 dagar netto betyder, vad räntelagen säger mellan företag, när dröjsmålsränta och 450 kr i förseningsersättning gäller och hur du skriver villkoret.",
+    "h1": "30 dagar netto: vad det betyder",
+    "subtitle": "Vad \"30 dagar netto\" betyder, när betalningstiden börjar, vad räntelagen säger och vad som händer om kunden betalar sent.",
+    "answer": "\"30 dagar netto\" betyder att kunden ska betala hela beloppet, utan avdrag, inom 30 dagar, normalt räknat från fakturadatum. Mellan företag är 30 dagar också huvudregeln i räntelagen om ni inte uttryckligen har avtalat något annat. Skriv förfallodatumet på fakturan så slipper ni diskutera.",
+    "sections": [
+      {
+        "id": "villkor",
+        "heading": "Vanliga betalningsvillkor",
+        "paragraphs": ["Betalningstiden avtalar ni, inom ramen för räntelagen."],
+        "points": [],
+        "table": [
+          ["Villkor", "Betydelse"],
+          ["Kontant eller vid leverans", "Betalning direkt, vanligt vid försäljning på plats"],
+          ["10 eller 15 dagar", "Vanligt till privatpersoner och mindre företag"],
+          ["30 dagar netto", "Hela beloppet inom 30 dagar, utan kassarabatt"],
+          [
+            "2 % kassarabatt inom 10 dagar, 30 dagar netto",
+            "Ett skäl för kunden att betala tidigare"
+          ],
+          ["Mer än 30 dagar", "Mellan företag bara om du uttryckligen gått med på det"]
+        ]
+      },
+      {
+        "id": "borjar",
+        "heading": "När de 30 dagarna börjar",
+        "paragraphs": [
+          "Har ni inte avtalat något ska kunden enligt huvudregeln betala när du begär det, och dröjsmålsränta kan du ta ut från 30 dagar efter att du skickade fakturan. Skriv därför förfallodatumet på fakturan: \"Betalas senast 2026-12-30\" i stället för bara \"30 dagar\". Förfallodatumräknaren räknar åt dig.",
+          "Mellan företag säger räntelagen att kunden ska betala senast 30 dagar efter kravet; en senare förfallodag gäller bara om du som säljare uttryckligen har gått med på den."
+        ],
+        "points": []
+      },
+      {
+        "id": "valja",
+        "heading": "Välja betalningstid",
+        "paragraphs": [
+          "En kort betalningstid hjälper din likviditet, en längre kan passa större kunder. Till privatpersoner är 10 till 15 dagar vanligt, mellan företag 30 dagar. Vill du få betalt snabbare kan du erbjuda kassarabatt eller ta ett förskott vid större uppdrag."
+        ],
+        "points": []
+      },
+      {
+        "id": "sent",
+        "heading": "Om kunden betalar sent",
+        "paragraphs": [
+          "Är förfallodatumet bestämt i förväg har du rätt till dröjsmålsränta från förfallodagen: referensräntan plus åtta procentenheter. Mellan företag har du dessutom rätt till 450 kronor i förseningsersättning när betalningen kommer för sent. En påminnelseavgift på högst 60 kronor får du bara ta ut om ni har avtalat om den i förväg."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "Så står det på fakturan",
+      "intro": "En faktura av 2026-11-30 till ett företag.",
+      "body": "Fakturadatum: 2026-11-30\nBetalningsvillkor: 30 dagar netto\nFörfallodatum: 2026-12-30\nVid betalning senast 2026-12-10: 2 % kassarabatt (11 662,00 kr i stället för 11 900,00 kr).\nVid försenad betalning debiteras dröjsmålsränta enligt räntelagen."
+    },
+    "mistakes": [
+      {
+        "title": "Bara \"30 dagar\" utan datum",
+        "text": "Då är det oklart när tiden börjar. Skriv förfallodatumet."
+      },
+      {
+        "title": "Gå med på 60 dagar utan att tänka efter",
+        "text": "Mellan företag gäller 30 dagar om du inte uttryckligen accepterar längre; tänk på din likviditet innan du gör det."
+      },
+      {
+        "title": "Påminnelseavgift som inte avtalats",
+        "text": "En påminnelseavgift får du bara ta ut om ni kommit överens om den i förväg."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vad betyder 30 dagar netto?",
+        "answer": "Att hela beloppet ska betalas inom 30 dagar, utan avdrag. Skriv förfallodatumet på fakturan."
+      },
+      {
+        "question": "Vad säger lagen om betalningstid mellan företag?",
+        "answer": "Räntelagen: senast 30 dagar efter kravet, om du inte uttryckligen gått med på en senare förfallodag."
+      },
+      {
+        "question": "Hur hög är dröjsmålsräntan?",
+        "answer": "Referensräntan plus åtta procentenheter, från förfallodagen om den är bestämd i förväg."
+      },
+      {
+        "question": "Vad är förseningsersättning?",
+        "answer": "450 kronor som ett företag har rätt till när ett annat företag betalar för sent."
+      }
+    ],
+    "templates": ["aterkommande-faktura", "faktura-tjanster", "handelsfaktura"],
+    "tools": ["/sv/verktyg/rakna-ut-forfallodatum", "/sv/verktyg/rakna-ut-kassarabatt"],
+    "related": [
+      {
+        "slug": "hur-skriver-man-en-faktura",
+        "name": "Hur skriver man en faktura?"
+      },
+      {
+        "slug": "hall-koll-pa-fakturor",
+        "name": "Håll koll på dina fakturor"
+      }
+    ],
+    "links": [
+      {
+        "title": "Skapa en faktura gratis",
+        "href": "/sv/skapa-faktura"
+      },
+      {
+        "title": "Vad ska stå på en faktura?",
+        "href": "/sv/vad-ska-sta-pa-en-faktura"
+      }
+    ]
+  },
+  {
+    "slug": "skicka-faktura",
+    "translation_of": "how-to-send-an-invoice",
+    "title": "Skicka faktura via mejl, post eller e-faktura | Invoicor",
+    "meta_description": "Så skickar du en faktura: som PDF via mejl, per post, till Kivra eller som e-faktura via Peppol. Ett mejl att utgå från och kraven för offentlig sektor.",
+    "h1": "Skicka en faktura",
+    "subtitle": "Via mejl, post, Kivra eller som e-faktura: vilket sätt som passar, vad mejlet ska innehålla och vad offentlig sektor kräver.",
+    "answer": "De flesta fakturor skickas som PDF via mejl, med tydlig ämnesrad och en kort text. Till företag och privatpersoner fungerar en PDF-faktura. Säljer du till en myndighet, kommun eller region efter en offentlig upphandling måste du skicka e-faktura, i regel Peppol BIS Billing 3 via Peppol-nätverket, och det gör inte Invoicor.",
+    "sections": [
+      {
+        "id": "satt",
+        "heading": "Sätten att skicka",
+        "paragraphs": ["Vilket sätt som passar beror på kunden."],
+        "points": [],
+        "table": [
+          ["Sätt", "För vem", "Tänk på"],
+          [
+            "PDF via mejl",
+            "De flesta företag och privatpersoner",
+            "Skicka till rätt fakturaadress"
+          ],
+          ["Post", "Kunder utan mejl", "Tar längre tid och kostar porto"],
+          [
+            "Kivra eller e-faktura i banken",
+            "Privatpersoner som vill ha det så",
+            "Kräver en tjänst som skickar dit"
+          ],
+          [
+            "E-faktura via Peppol",
+            "Myndigheter, kommuner, regioner",
+            "Krav efter offentlig upphandling"
+          ]
+        ]
+      },
+      {
+        "id": "mejl",
+        "heading": "Det här ska stå i mejlet",
+        "paragraphs": [
+          "Mejlet är kort och innehåller allt mottagaren behöver för att betala utan att fråga:"
+        ],
+        "points": [
+          {
+            "title": "En ämnesrad med numret",
+            "text": "\"Faktura 2026-042 – Lindqvist VVS\"."
+          },
+          {
+            "title": "Belopp och förfallodatum",
+            "text": "I texten, så att de syns utan att bilagan öppnas."
+          },
+          {
+            "title": "Fakturan som PDF",
+            "text": "Med tydligt filnamn, till exempel Faktura-2026-042.pdf."
+          },
+          {
+            "title": "Rätt adress",
+            "text": "Hos företag ofta en gemensam adress för fakturor, inte din kontaktperson."
+          }
+        ]
+      },
+      {
+        "id": "nar",
+        "heading": "När du skickar fakturan",
+        "paragraphs": [
+          "Samma dag som jobbet är klart: kunden minns vad du gjorde och betalningstiden börjar tidigare. Vid löpande uppdrag hjälper ett fast datum, till exempel i slutet av varje månad. Har ni inte avtalat betalningstid räknas dröjsmålsräntan från 30 dagar efter att du skickade fakturan, så skicka den tidigt."
+        ],
+        "points": []
+      },
+      {
+        "id": "e-faktura",
+        "heading": "PDF eller e-faktura",
+        "paragraphs": [
+          "Till företag och privatpersoner finns inget krav på e-faktura i Sverige: en PDF fungerar. Säljer du till en myndighet, kommun eller region efter en offentlig upphandling som påbörjats den 1 april 2019 eller senare måste du skicka e-faktura enligt lagen om elektroniska fakturor till följd av offentlig upphandling. DIGG rekommenderar Peppol BIS Billing 3 via Peppol-nätverket.",
+          "Invoicor skapar PDF-fakturor och skickar inte e-fakturor, inte heller till Kivra. Till offentliga kunder behöver du en Peppol-tjänst; till andra kunder fungerar PDF:en."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "Ett mejl med fakturan",
+      "intro": "Till en ny företagskund.",
+      "body": "Ämne: Faktura 2026-042 – Lindqvist VVS\n\nHej!\n\nHär kommer faktura 2026-042 på 3 625,00 kr för bytet av blandare den 2026-11-30. Betala senast 2026-12-30 till bankgiro 123-4567 och ange fakturanumret.\n\nHör av dig på 070-123 45 67 om du har frågor.\n\nVänliga hälsningar\nErik Lindqvist"
+    },
+    "mistakes": [
+      {
+        "title": "Fakturan till fel person",
+        "text": "Din kontaktperson betalar ofta inte själv. Fråga efter företagets fakturaadress."
+      },
+      {
+        "title": "En Word-fil",
+        "text": "En Word-fil ser annorlunda ut hos kunden och går att ändra. Skicka alltid PDF."
+      },
+      {
+        "title": "PDF till en kommun",
+        "text": "Efter en offentlig upphandling krävs e-faktura; en PDF via mejl räcker inte."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Får man skicka faktura via mejl?",
+        "answer": "Ja, som PDF till företag och privatpersoner. Till offentlig sektor efter upphandling krävs e-faktura."
+      },
+      {
+        "question": "Är en PDF en e-faktura?",
+        "answer": "Nej. En e-faktura är en strukturerad fil som skickas mellan system, till exempel via Peppol."
+      },
+      {
+        "question": "Kan jag skicka fakturan till kundens Kivra?",
+        "answer": "Ja, med en tjänst som skickar till Kivra. Invoicor gör inte det; du mejlar PDF:en."
+      },
+      {
+        "question": "Kan jag skicka fakturan via sms?",
+        "answer": "Det går om kunden vill det och PDF:en är komplett. Spara alltid en kopia själv."
+      }
+    ],
+    "templates": ["faktura-tjanster", "forskottsfaktura", "slutfaktura"],
+    "tools": ["/sv/verktyg/rakna-ut-forfallodatum"],
+    "related": [
+      {
+        "slug": "hur-skriver-man-en-faktura",
+        "name": "Hur skriver man en faktura?"
+      },
+      {
+        "slug": "hall-koll-pa-fakturor",
+        "name": "Håll koll på dina fakturor"
+      }
+    ],
+    "links": [
+      {
+        "title": "Skapa en faktura gratis",
+        "href": "/sv/skapa-faktura"
+      },
+      {
+        "title": "Vad ska stå på en faktura?",
+        "href": "/sv/vad-ska-sta-pa-en-faktura"
+      }
+    ]
+  },
+  {
+    "slug": "fakturera-som-frilansare",
+    "translation_of": "how-to-invoice-as-a-freelancer",
+    "title": "Fakturera som frilansare: så gör du rätt | Invoicor",
+    "meta_description": "Fakturera som frilansare: egen firma med F-skatt eller egenanställning, momsbefrielse, timpris eller fast pris, EU-kunder och betalning i tid.",
+    "h1": "Fakturera som frilansare",
+    "subtitle": "Det du ordnar före första fakturan, det som ska stå på den och hur du får betalt i tid.",
+    "answer": "Som frilansare med egen firma fakturerar du som alla företag: momsregistreringsnummer, unikt löpnummer, vad du gjort och när, moms och \"Godkänd för F-skatt\". Har du inget företag kan du fakturera via ett egenanställningsföretag. Kom överens om pris, sätt att fakturera och betalningstid innan du börjar.",
+    "sections": [
+      {
+        "id": "innan",
+        "heading": "Innan du börjar",
+        "paragraphs": [
+          "Med en enskild firma ansöker du om F-skatt och, om du ska ta ut moms, momsregistrering hos Skatteverket. Säljer du för högst 120 000 kronor om året exklusive moms kan du vara befriad från moms; då tar du inte ut moms och skriver att försäljningen är undantagen från moms.",
+          "Vill du inte starta företag kan du gå med i ett egenanställningsföretag som fakturerar dina uppdrag och betalar ut lön till dig. Det är enkelt, men företaget tar en avgift på varje faktura och du får färre avdrag."
+        ],
+        "points": []
+      },
+      {
+        "id": "fran-kunden",
+        "heading": "Det du behöver från kunden",
+        "paragraphs": ["Fråga när uppdraget börjar, inte när du ska fakturera:"],
+        "points": [
+          {
+            "title": "Rätt namn och adress",
+            "text": "Som de står i kundens bokföring."
+          },
+          {
+            "title": "En referens eller ett ordernummer",
+            "text": "Många företag betalar bara om referensen står på fakturan."
+          },
+          {
+            "title": "Mejladressen för fakturor",
+            "text": "Ofta en gemensam adress för leverantörsfakturor."
+          },
+          {
+            "title": "Momsregistreringsnumret hos en EU-kund",
+            "text": "För en faktura med omvänd betalningsskyldighet."
+          }
+        ]
+      },
+      {
+        "id": "pris",
+        "heading": "Timpris, dagpris eller fast pris",
+        "paragraphs": ["Hur du tar betalt avgör hur fakturan ser ut."],
+        "points": [],
+        "table": [
+          ["Sätt", "På fakturan", "Passar för"],
+          ["Fast pris", "En rad med det avtalade uppdraget", "Avgränsade uppdrag"],
+          ["Timpris", "Timmar × timpris, gärna med tidrapport", "Öppna uppdrag, rådgivning"],
+          ["Dagpris", "Dagar × dagpris", "Uppdrag på plats hos kunden"],
+          ["Fast månadsbelopp", "Samma belopp varje månad", "Löpande uppdrag"]
+        ]
+      },
+      {
+        "id": "moms",
+        "heading": "Moms på fakturan",
+        "paragraphs": [
+          "Är du momsregistrerad tar du normalt ut 25 % moms. Säljer du en tjänst till ett företag i ett annat EU-land gäller oftast omvänd betalningsskyldighet: ingen svensk moms, båda momsregistreringsnumren på fakturan och texten \"Omvänd betalningsskyldighet\"."
+        ],
+        "points": []
+      },
+      {
+        "id": "betalt",
+        "heading": "Få betalt i tid",
+        "paragraphs": [
+          "Fakturera samma dag som uppdraget är klart, skriv ett förfallodatum och skicka en vänlig påminnelse strax efter. Vid långa uppdrag hjälper det att fakturera varje månad eller ta ett förskott. Mellan företag gäller 30 dagar om du inte uttryckligen gått med på längre, och betalar kunden sent har du rätt till dröjsmålsränta och 450 kronor i förseningsersättning."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "En frilansfaktura",
+      "intro": "En copywriter med enskild firma, momsregistrerad, fakturerar ett fast pris plus extra timmar.",
+      "body": "Faktura 2026-031 · Fakturadatum 2026-11-30 · Period 2026-11-03 till 2026-11-27\nEr referens: Anna Berg, order 4500-1187\nSara Holm Text · Momsreg.nr SE850101123401 · Godkänd för F-skatt\n\nTexter till produktlansering, fast pris enligt offert   18 000,00 kr\nExtra korrekturrunda, 3 tim × 850,00 kr                  2 550,00 kr\n\nBelopp exkl. moms 20 550,00 kr · Moms 25 % 5 137,50 kr · Att betala 25 687,50 kr\nFörfallodatum 2026-12-30, bankgiro 765-4321."
+    },
+    "mistakes": [
+      {
+        "title": "Glömma F-skatten",
+        "text": "Utan \"Godkänd för F-skatt\" kan kunden bli skyldig att dra skatt på din ersättning."
+      },
+      {
+        "title": "Gömma extraarbete i det fasta priset",
+        "text": "Lägg extra timmar som egen rad, efter att kunden godkänt dem."
+      },
+      {
+        "title": "Fakturera först i slutet av kvartalet",
+        "text": "Ju längre du väntar med att fakturera, desto längre väntar du på pengarna."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Kan jag fakturera utan företag?",
+        "answer": "Ja, via ett egenanställningsföretag som fakturerar åt dig mot en avgift. Med egen firma behöver du F-skatt."
+      },
+      {
+        "question": "Måste jag ta ut moms som frilansare?",
+        "answer": "Ja, om du inte är befriad från moms: försäljning på högst 120 000 kronor om året exklusive moms."
+      },
+      {
+        "question": "Hur fakturerar jag en kund i ett annat EU-land?",
+        "answer": "Oftast utan svensk moms, med båda momsregistreringsnumren och texten \"Omvänd betalningsskyldighet\"."
+      },
+      {
+        "question": "Timpris eller fast pris?",
+        "answer": "Fast pris för avgränsade uppdrag, timpris för öppna. Båda kan stå på samma faktura."
+      }
+    ],
+    "templates": ["faktura-frilans", "faktura-tjanster", "faktura-utan-moms", "forskottsfaktura"],
+    "tools": ["/sv/verktyg/rakna-ut-timpris", "/sv/verktyg/timraknare"],
+    "related": [
+      {
+        "slug": "hur-skriver-man-en-faktura",
+        "name": "Hur skriver man en faktura?"
+      },
+      {
+        "slug": "30-dagar-netto",
+        "name": "30 dagar netto: vad det betyder"
+      }
+    ],
+    "links": [
+      {
+        "title": "Skapa en faktura gratis",
+        "href": "/sv/skapa-faktura"
+      },
+      {
+        "title": "Omvänd betalningsskyldighet på fakturan",
+        "href": "/sv/omvand-betalningsskyldighet-faktura"
+      }
+    ]
+  },
+  {
+    "slug": "skapa-faktura-i-iphone",
+    "translation_of": "how-to-make-an-invoice-on-iphone",
+    "title": "Skapa en faktura i iPhone: tre sätt | Invoicor",
+    "meta_description": "Skapa en faktura i iPhone: med en mall i Numbers, en gratis generator i Safari eller en faktureringsapp. Vad som passar dig och vad du ställer in först.",
+    "h1": "Skapa en faktura i iPhone",
+    "subtitle": "Tre sätt att skapa en faktura i iPhone, vad varje sätt klarar och vad du ställer in först.",
+    "answer": "I iPhone skapar du en faktura med en mall i Numbers, med en gratis fakturagenerator i webbläsaren eller med en faktureringsapp. För en enstaka faktura räcker generatorn; fakturerar du ofta sparar en app tid, eftersom den kommer ihåg kunder, artiklar och fakturanummer.",
+    "sections": [
+      {
+        "id": "numbers",
+        "heading": "Sätt 1: en mall i Numbers",
+        "paragraphs": [
+          "Apples Numbers har fakturamallar. Du fyller i dina uppgifter, ändrar raderna och exporterar en PDF. Det är gratis, men summor, moms och nummer håller du koll på själv, och på en liten skärm blir det pilligt."
+        ],
+        "points": []
+      },
+      {
+        "id": "generator",
+        "heading": "Sätt 2: en gratis generator i Safari",
+        "paragraphs": [
+          "En fakturagenerator som Invoicors fungerar i webbläsaren: du fyller i ett formulär, fakturan räknar summor och moms och du får en PDF. Utan konto, bra för fakturor då och då. Spara varje PDF själv, generatorn är inget arkiv."
+        ],
+        "points": []
+      },
+      {
+        "id": "app",
+        "heading": "Sätt 3: en faktureringsapp",
+        "paragraphs": [
+          "En app kommer ihåg kunder, artiklar och nummerserie, så nästa faktura är klar på en minut. Invoicor visar också vilka fakturor som är betalda, obetalda eller förfallna, och skickar PDF:en via mejl eller meddelande. Den är gratis upp till ett visst antal fakturor."
+        ],
+        "points": []
+      },
+      {
+        "id": "jamforelse",
+        "heading": "Vilket sätt passar",
+        "paragraphs": ["Det beror mest på hur ofta du fakturerar."],
+        "points": [],
+        "table": [
+          ["Sätt", "Passar för", "Begränsning"],
+          ["Numbers", "Du som redan använder Numbers", "Summor och nummer för hand"],
+          ["Generator i Safari", "Fakturor då och då", "Inget arkiv eller kundregister"],
+          ["Faktureringsapp", "Fakturor varje vecka", "Kostar över ett visst antal"]
+        ]
+      },
+      {
+        "id": "installningar",
+        "heading": "Det här ställer du in först",
+        "paragraphs": [
+          "Oavsett sätt: lägg in dina företagsuppgifter en gång, med namn, adress, momsregistreringsnummer, \"Godkänd för F-skatt\", bankgiro, logga och nummerserie, till exempel 2026-001. Kontrollera momssatsen. Gör du rot- eller rutarbete ska fakturan visa skattereduktionen och vad kunden själv ska betala, vilket Invoicors faktura inte kan: för de jobben behöver du ett annat program. Och till offentlig sektor krävs e-faktura, som Invoicor inte skickar."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "En faktura mellan två jobb",
+      "intro": "En städfirma fakturerar direkt efter uppdraget.",
+      "body": "1. Välj kunden i listan: Brf Solgården.\n2. Tryck på sparade artiklar: \"Trappstädning, månadsvis\" 1 × 1 800,00 kr, \"Fönsterputs entré\" 1 × 260,00 kr.\n3. Appen räknar: 2 060,00 kr exkl. moms, 515,00 kr moms, 2 575,00 kr att betala, nummer 2026-118, 30 dagar netto.\n4. Mejla PDF:en till föreningens fakturaadress: status obetald."
+    },
+    "mistakes": [
+      {
+        "title": "Hålla reda på numren för hand",
+        "text": "På språng glömmer man lätt vilket nummer som var det senaste. En app håller ordning på serien."
+      },
+      {
+        "title": "Inte spara någon kopia",
+        "text": "Fakturor från en generator sparar du själv, i sju år."
+      },
+      {
+        "title": "Skriva in uppgifterna varje gång",
+        "text": "Ett skrivfel i bankgiro eller momsregistreringsnummer kostar tid. Lägg in dem en gång."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Kan jag skapa en faktura gratis i iPhone?",
+        "answer": "Ja, med Numbers eller en gratis generator i webbläsaren. Många appar har också en gratisplan."
+      },
+      {
+        "question": "Är en faktura från iPhone giltig?",
+        "answer": "Ja, om alla uppgifter finns med. Enheten spelar ingen roll."
+      },
+      {
+        "question": "Klarar Invoicor rot- och rutavdrag?",
+        "answer": "Nej. Fakturan kan inte visa skattereduktionen, så för rot- och rutjobb behöver du ett annat program."
+      },
+      {
+        "question": "Behöver jag ett konto för Invoicor?",
+        "answer": "Inte för generatorn i webbläsaren. Appen sparar dina uppgifter i ett konto så att inget försvinner."
+      }
+    ],
+    "templates": ["faktura-frilans", "faktura-tjanster", "aterkommande-faktura"],
+    "tools": ["/sv/verktyg/momsraknare"],
+    "related": [
+      {
+        "slug": "hur-skriver-man-en-faktura",
+        "name": "Hur skriver man en faktura?"
+      },
+      {
+        "slug": "skicka-faktura",
+        "name": "Skicka en faktura"
+      }
+    ],
+    "links": [
+      {
+        "title": "Skapa en faktura gratis",
+        "href": "/sv/skapa-faktura"
+      }
+    ]
+  },
+  {
+    "slug": "hall-koll-pa-fakturor",
+    "translation_of": "how-to-track-invoices",
+    "title": "Håll koll på fakturor: enkel kundreskontra | Invoicor",
+    "meta_description": "Håll koll på dina kundfakturor: statusarna som räknas, tre sätt att föra kundreskontra, en rutin på tio minuter i veckan och hur länge fakturor sparas.",
+    "h1": "Håll koll på dina fakturor",
+    "subtitle": "Vilka fakturor som är betalda, obetalda eller förfallna: statusarna som räknas, verktygen och en enkel rutin.",
+    "answer": "Ge varje faktura en status: utkast, skickad, betald eller förfallen. En gång i veckan stämmer du av obetalda fakturor mot kontot och påminner direkt om det som är förfallet. Det är din kundreskontra. Med löpnummer och fakturorna sparade i sju år är också bokföringen i ordning.",
+    "sections": [
+      {
+        "id": "status",
+        "heading": "Statusarna som räknas",
+        "paragraphs": ["Fler än fyra behövs sällan:"],
+        "points": [
+          {
+            "title": "Utkast",
+            "text": "Inte skickad än."
+          },
+          {
+            "title": "Skickad",
+            "text": "Hos kunden, betalningstiden löper."
+          },
+          {
+            "title": "Betald",
+            "text": "Pengarna har kommit in, med datum."
+          },
+          {
+            "title": "Förfallen",
+            "text": "Förfallodatumet har passerat utan betalning: dags för en påminnelse."
+          }
+        ]
+      },
+      {
+        "id": "satt",
+        "heading": "Tre sätt att föra kundreskontra",
+        "paragraphs": ["Vad som passar beror på hur många fakturor du skickar."],
+        "points": [],
+        "table": [
+          ["Sätt", "Passar för", "Begränsning"],
+          [
+            "Kalkylblad i Excel eller Numbers",
+            "Några fakturor i månaden",
+            "Status för hand, inga påminnelser"
+          ],
+          ["Faktureringsapp", "Fakturor varje vecka", "Kostar över ett visst antal"],
+          ["Bokföringsprogram", "Med bankkoppling och redovisningskonsult", "Mer att ställa in"]
+        ]
+      },
+      {
+        "id": "rutin",
+        "heading": "En rutin på tio minuter i veckan",
+        "paragraphs": [
+          "Välj en fast tid, till exempel fredag förmiddag. Stäm av inbetalningarna på kontot mot dina obetalda fakturor och markera det som är betalt. Skicka en vänlig påminnelse med fakturanummer, belopp och förfallodatum för varje faktura som är förfallen.",
+          "Anteckna delbetalningar med belopp och datum så att resten är tydlig. Och fakturera varje jobb så snart det är klart, så att inget blir liggande."
+        ],
+        "points": []
+      },
+      {
+        "id": "nummer-arkiv",
+        "heading": "Löpnummer och arkivering",
+        "paragraphs": [
+          "Dina fakturor har unika löpnummer. En felaktig faktura raderar du inte: du rättar den med en kreditfaktura och gör vid behov en ny. Spara fakturorna till och med det sjunde året efter utgången av det kalenderår då räkenskapsåret avslutades, läsbara och oförändrade."
+        ],
+        "points": []
+      },
+      {
+        "id": "sena-betalare",
+        "heading": "Hitta de som betalar sent",
+        "paragraphs": [
+          "Efter ett tag visar reskontran vem som alltid betalar sent. Med de kunderna kan du korta betalningstiden, ta förskott eller erbjuda kassarabatt för snabb betalning. Betalar ett företag för sent har du rätt till dröjsmålsränta och 450 kronor i förseningsersättning."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "En enkel kundreskontra",
+      "intro": "Ett litet företags obetalda fakturor den 2026-11-30.",
+      "body": "Nr        Kund                    Belopp        Förfaller    Status\n2026-112  Brf Solgården            2 575,00 kr   2026-11-13   förfallen (17 dagar)\n2026-115  Café Linden AB           3 625,00 kr   2026-12-30   skickad\n2026-117  Norrgården AB           11 900,00 kr   2026-12-30   skickad\n2026-110  Mäklarhuset Prins        5 950,00 kr   2026-11-20   betald 2026-11-18"
+    },
+    "mistakes": [
+      {
+        "title": "Bara titta i mejlen",
+        "text": "Ett skickat mejl säger inget om betalningen. Stäm av mot kontoutdraget."
+      },
+      {
+        "title": "Vänta med påminnelsen",
+        "text": "Ju längre en faktura är obetald, desto mindre sannolikt blir det att den betalas. Påminn strax efter förfallodatum."
+      },
+      {
+        "title": "Radera en faktura",
+        "text": "Ett fel rättar du med en kreditfaktura; att radera ger ett hål i nummerserien."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hur håller jag koll på mina fakturor?",
+        "answer": "Med en status per faktura och en avstämning mot kontot varje vecka, i ett kalkylblad eller en app."
+      },
+      {
+        "question": "Vad är kundreskontra?",
+        "answer": "En förteckning över dina kundfakturor och om de är betalda, obetalda eller förfallna."
+      },
+      {
+        "question": "Hur länge ska jag spara fakturor?",
+        "answer": "Till och med det sjunde året efter utgången av det kalenderår då räkenskapsåret avslutades."
+      },
+      {
+        "question": "Får jag radera en felaktig faktura?",
+        "answer": "Nej. Du rättar den med en kreditfaktura så att nummerserien förblir hel."
+      }
+    ],
+    "templates": ["aterkommande-faktura", "faktura-tjanster", "slutfaktura"],
+    "tools": ["/sv/verktyg/rakna-ut-forfallodatum", "/sv/verktyg/fakturanummer-generator"],
+    "related": [
+      {
+        "slug": "30-dagar-netto",
+        "name": "30 dagar netto: vad det betyder"
+      },
+      {
+        "slug": "skicka-faktura",
+        "name": "Skicka en faktura"
+      }
+    ],
+    "links": [
+      {
+        "title": "Skapa en faktura gratis",
+        "href": "/sv/skapa-faktura"
+      },
+      {
+        "title": "Kreditfaktura",
+        "href": "/sv/kreditfaktura"
+      }
+    ]
+  }
+]

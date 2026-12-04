@@ -1,0 +1,1161 @@
+[
+  {
+    "slug": "hvordan-laver-man-en-faktura",
+    "translation_of": "how-to-write-an-invoice",
+    "title": "Hvordan laver man en faktura? Trin og eksempel | Invoicor",
+    "meta_description": "Sådan laver du en faktura, der opfylder momsreglerne: alle oplysninger i den rigtige rækkefølge, et regnet eksempel og de fejl, der forsinker betalingen.",
+    "h1": "Hvordan laver man en faktura?",
+    "subtitle": "Det, der skal stå på hver faktura, i den rækkefølge kunden forventer, med et eksempel at tage udgangspunkt i.",
+    "answer": "Øverst står dit og kundens navn og adresse, dit CVR-nummer, fakturadatoen og et fortløbende nummer. Så kommer, hvad du har leveret, med pris pr. enhed uden moms, momssatsen og momsbeløbet hver for sig, og til sidst totalen, forfaldsdatoen og dit kontonummer. Under 3.000 kr. kan en forenklet faktura være nok.",
+    "sections": [
+      {
+        "id": "oplysninger",
+        "heading": "Det skal stå på hver faktura",
+        "paragraphs": [
+          "En faktura er et krav om betaling, men også et bilag: din erhvervskunde trækker momsen fra med den, og Skattestyrelsen kan kontrollere den. Derfor siger momsbekendtgørelsen, hvad en fuld faktura skal indeholde. Mangler der noget, kan kunden ikke trække momsen fra og beder om en ny faktura."
+        ],
+        "points": [
+          {
+            "title": "Dit og kundens navn og adresse",
+            "text": "Fulde oplysninger for begge parter."
+          },
+          {
+            "title": "Dit CVR- eller SE-nummer",
+            "text": "For eksempel \"CVR-nr. DK 12345678\"."
+          },
+          {
+            "title": "Fakturadato og fortløbende nummer",
+            "text": "Et nummer i en eller flere serier, så fakturaen kan identificeres."
+          },
+          {
+            "title": "Mængde og art",
+            "text": "Af varerne, eller omfang og art af ydelserne, og leveringsdatoen hvis den er en anden end fakturadatoen."
+          },
+          {
+            "title": "Enhedspris, momssats og momsbeløb",
+            "text": "Prisen uden moms, 25 % moms og momsbeløbet, hver for sig."
+          },
+          {
+            "title": "Forfaldsdato og kontonummer",
+            "text": "Ikke et krav i momsreglerne, men uden dato og konto betaler ingen til tiden."
+          }
+        ]
+      },
+      {
+        "id": "trin",
+        "heading": "Trin for trin",
+        "paragraphs": [
+          "Start med toppen: dit logo, hvis du har et, dine oplysninger og kundens ved siden af eller nedenunder. Fakturanummer, fakturadato og forfaldsdato skal stå tydeligt øverst til højre.",
+          "Så linjerne. Beskriv arbejdet, så kunden kan genkende det: \"Udskiftning af køkkenarmatur inkl. pakning\" i stedet for \"VVS-arbejde\". Skriv antal og enhedspris, også ved fast pris (1 × 4.500,00 kr.).",
+          "Derefter beløbene: pris uden moms, eventuel rabat, moms med 25 % og total. Regn efter: en forkert total er den hurtigste vej til en sen betaling.",
+          "Afslut med forfaldsdato, reg.- og kontonummer og en tak. Gem fakturaen som PDF, og send den samme dag, som arbejdet er færdigt."
+        ],
+        "points": []
+      },
+      {
+        "id": "saerlige",
+        "heading": "Forenklet faktura, moms og håndværkerfradrag",
+        "paragraphs": [
+          "Under 3.000 kr. kan du udstede en forenklet faktura med færre oplysninger. Har du under 50.000 kr. i omsætning pr. kalenderår, er momsregistrering frivillig; er du ikke registreret, viser fakturaen ingen moms, og du skriver, at du ikke er momsregistreret. Laver du arbejde, kunden kan få håndværkerfradrag for, skal arbejdslønnen stå for sig, adskilt fra materialer og kørsel.",
+          "Til private og virksomheder er en PDF-faktura fin. Fakturaer til offentlige myndigheder skal sendes som e-faktura via Nemhandel til myndighedens EAN-nummer, og det kan Invoicor ikke. Er din virksomhed omfattet af kravet om digital bogføring, skal du selv lægge PDF'en ind som bilag i dit bogføringssystem: Invoicor er ikke et registreret bogføringssystem."
+        ],
+        "points": []
+      },
+      {
+        "id": "maader",
+        "heading": "Tre måder at lave en faktura på",
+        "paragraphs": [
+          "Du kan lave en faktura i Word eller Excel, med en gratis fakturagenerator på nettet eller i en fakturaapp. Word er fint til én faktura, men ved den tiende går det galt med numrene og de kopierede linjer."
+        ],
+        "points": [],
+        "table": [
+          ["Måde", "Passer til", "Pas på"],
+          ["Word eller Excel", "En enkelt faktura", "Numre og beløb i hånden"],
+          ["Gratis generator", "Fakturaer en gang imellem", "Gem selv hver PDF"],
+          ["Fakturaapp", "Fakturaer hver uge", "Et abonnement, når gratisplanen ikke slår til"]
+        ]
+      }
+    ],
+    "example": {
+      "title": "Et eksempel",
+      "intro": "En mindre VVS-opgave hos en café, faktureret samme eftermiddag.",
+      "body": "FAKTURA 2026-042\nFakturadato: 30.11.2026 · Leveringsdato: 30.11.2026\nForfaldsdato: 14.12.2026\n\nFra: Jensen VVS, Lindevej 14, 8000 Aarhus C · CVR-nr. DK 12345678\nTil: Café Linden ApS, Storegade 22, 8000 Aarhus C\n\nUdskiftning af køkkenarmatur inkl. pakning   1 × 1.850,00 kr. = 1.850,00 kr.\nKørsel og første time                        1 × 750,00 kr.   = 750,00 kr.\nYderligere arbejde                         0,5 × 600,00 kr.   = 300,00 kr.\n\nI alt uden moms 2.900,00 kr. · Moms 25 % 725,00 kr. · I alt 3.625,00 kr.\n\nBetales senest 14.12.2026 til reg.nr. 1234, konto 0012345678, mærket 2026-042. Tak for opgaven!"
+    },
+    "mistakes": [
+      {
+        "title": "Ingen forfaldsdato",
+        "text": "Uden dato havner fakturaen nederst i bunken. Skriv en dato, ikke kun \"30 dage\"."
+      },
+      {
+        "title": "Momsen som en procent af totalen",
+        "text": "På en fuld faktura skal momsbeløbet og momssatsen stå hver for sig; det er ikke nok at skrive, at momsen udgør 20 % af totalen."
+      },
+      {
+        "title": "Rette en sendt faktura",
+        "text": "En fejl retter du med en kreditnota og en ny faktura med nyt nummer."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Må man skrive en faktura i hånden?",
+        "answer": "Ja, hvis alle oplysninger er med. En PDF er dog nemmere at sende og gemme, og er du omfattet af digital bogføring, skal bilaget ligge digitalt."
+      },
+      {
+        "question": "Skal mit CVR-nummer stå på fakturaen?",
+        "answer": "Ja, dit CVR- eller SE-nummer skal stå på en fuld faktura."
+      },
+      {
+        "question": "Hvordan nummererer jeg mine fakturaer?",
+        "answer": "Fortløbende, fx 2026-001, 2026-002. Flere serier er i orden, så længe hvert nummer kun findes én gang."
+      },
+      {
+        "question": "Hvor længe skal jeg gemme fakturaerne?",
+        "answer": "I 5 år fra udgangen af det regnskabsår, de vedrører."
+      }
+    ],
+    "templates": ["faktura-ydelser", "salgsfaktura", "acontofaktura", "faktura-vvs"],
+    "tools": ["/da/vaerktoejer/momsberegner", "/da/vaerktoejer/fakturanummer-generator"],
+    "related": [
+      {
+        "slug": "hvad-er-en-faktura",
+        "name": "Hvad er en faktura?"
+      },
+      {
+        "slug": "send-en-faktura",
+        "name": "Send en faktura"
+      }
+    ],
+    "links": [
+      {
+        "title": "Lav en faktura gratis",
+        "href": "/da/lav-faktura"
+      },
+      {
+        "title": "Krav til en faktura i Danmark",
+        "href": "/da/krav-til-faktura"
+      },
+      {
+        "title": "Lav en kreditnota",
+        "href": "/da/lav-kreditnota"
+      }
+    ]
+  },
+  {
+    "slug": "hvad-er-en-faktura",
+    "translation_of": "what-is-an-invoice",
+    "title": "Hvad er en faktura? Betydning og typer | Invoicor",
+    "meta_description": "Hvad en faktura er, hvornår du skal sende en, forskellen på tilbud, kvittering og følgeseddel, og hvilke typer fakturaer der findes. Kort og klart.",
+    "h1": "Hvad er en faktura?",
+    "subtitle": "Hvad en faktura bruges til, hvornår du skal sende en, og hvordan den adskiller sig fra tilbud, kvittering og følgeseddel.",
+    "answer": "En faktura er det dokument, du bruger til at få betaling for en vare eller ydelse: hvem der sælger, til hvem, hvad, hvornår og til hvilken pris. For en erhvervskunde er den også bilaget, der giver ret til at trække momsen fra. Derfor siger momsreglerne, hvad den skal indeholde.",
+    "sections": [
+      {
+        "id": "formaal",
+        "heading": "Hvad en faktura bruges til",
+        "paragraphs": [
+          "En faktura gør tre ting på én gang. Den kræver betaling af kunden, med beløb og forfaldsdato. Den er dit bilag i bogføringen, som du gemmer i 5 år. Og for en erhvervskunde er den dokumentationen for den moms, kunden trækker fra.",
+          "En faktura viser ikke, at der er betalt, kun hvad kunden skylder. Betalingen kan ses på kontoudtoget, på en kvittering eller ved at fakturaen markeres som betalt."
+        ],
+        "points": []
+      },
+      {
+        "id": "hvornaar",
+        "heading": "Hvem sender faktura, og hvornår",
+        "paragraphs": [
+          "Sælger du til en anden virksomhed, sender du en faktura efter leveringen. Sælger du til private, er en kvittering eller en forenklet faktura ofte nok, men mange sender en faktura alligevel, når kunden skal betale bagefter.",
+          "Sælger du til en offentlig myndighed, skal fakturaen være en e-faktura, sendt via Nemhandel til myndighedens EAN-nummer."
+        ],
+        "points": []
+      },
+      {
+        "id": "forskelle",
+        "heading": "Faktura, tilbud, kvittering og følgeseddel",
+        "paragraphs": ["Dokumenterne ligner hinanden, men hører til forskellige tidspunkter."],
+        "points": [],
+        "table": [
+          ["Dokument", "Hvornår", "Til hvad"],
+          ["Tilbud", "Før opgaven", "Foreslå en fast pris; accepteret er det en aftale"],
+          ["Følgeseddel", "Ved leveringen", "Vise, hvad der er leveret"],
+          ["Faktura", "Efter leveringen", "Kræve betaling, give fradrag for moms"],
+          ["Kvittering", "Efter betalingen", "Vise, at der er betalt"]
+        ]
+      },
+      {
+        "id": "typer",
+        "heading": "Typer af fakturaer",
+        "paragraphs": [
+          "Ud over den almindelige faktura findes der varianter til bestemte situationer:"
+        ],
+        "points": [
+          {
+            "title": "Acontofaktura",
+            "text": "Til betaling undervejs i en større opgave; momsen skal betales, når beløbet modtages."
+          },
+          {
+            "title": "Delfaktura",
+            "text": "Til en opgave, der faktureres i etaper."
+          },
+          {
+            "title": "Kreditnota",
+            "text": "Til at rette eller annullere en faktura."
+          },
+          {
+            "title": "Forenklet faktura",
+            "text": "Under 3.000 kr., med færre oplysninger."
+          },
+          {
+            "title": "EAN-faktura",
+            "text": "En e-faktura til det offentlige, sendt via Nemhandel."
+          }
+        ]
+      }
+    ],
+    "example": {
+      "title": "En faktura i én sætning",
+      "intro": "Hvad de vigtigste oplysninger siger tilsammen.",
+      "body": "\"Jensen VVS (CVR-nr. DK 12345678) skiftede den 30.11.2026 et køkkenarmatur hos Café Linden ApS og kræver med faktura 2026-042 af samme dato 3.625,00 kr., heraf 725,00 kr. i moms, betalt senest 14.12.2026.\""
+    },
+    "mistakes": [
+      {
+        "title": "Sende tilbuddet som faktura",
+        "text": "Et tilbud er et forslag, ikke et krav om betaling. Send en rigtig faktura med eget nummer efter opgaven."
+      },
+      {
+        "title": "Forveksle proformafaktura og faktura",
+        "text": "En proformafaktura er ikke et krav om betaling. Den rigtige faktura kommer bagefter med et nummer i din fakturaserie."
+      },
+      {
+        "title": "Udelade oplysninger",
+        "text": "En erhvervskunde skal bruge alle oplysninger for at trække momsen fra; en mangelfuld faktura forsinker betalingen."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Er en faktura det samme som en regning?",
+        "answer": "I daglig tale ja: begge er et skriftligt krav om betaling. Fakturaen bruges typisk mellem virksomheder."
+      },
+      {
+        "question": "Er en PDF en e-faktura?",
+        "answer": "Nej. En e-faktura er en struktureret fil i OIOUBL eller Peppol BIS, sendt via Nemhandel."
+      },
+      {
+        "question": "Er e-faktura et krav mellem virksomheder?",
+        "answer": "Nej, kun over for offentlige myndigheder. Til virksomheder og private er en PDF fin."
+      },
+      {
+        "question": "Hvor længe skal fakturaer gemmes?",
+        "answer": "I 5 år fra udgangen af det regnskabsår, de vedrører."
+      }
+    ],
+    "templates": ["acontofaktura", "delfaktura", "salgsfaktura", "handelsfaktura"],
+    "tools": ["/da/vaerktoejer/momsberegner"],
+    "related": [
+      {
+        "slug": "hvordan-laver-man-en-faktura",
+        "name": "Hvordan laver man en faktura?"
+      },
+      {
+        "slug": "faktura-eller-kvittering",
+        "name": "Faktura eller kvittering: forskellen"
+      },
+      {
+        "slug": "tilbud-eller-faktura",
+        "name": "Tilbud, overslag eller faktura: forskellen"
+      }
+    ],
+    "links": [
+      {
+        "title": "Lav en faktura gratis",
+        "href": "/da/lav-faktura"
+      },
+      {
+        "title": "Krav til en faktura i Danmark",
+        "href": "/da/krav-til-faktura"
+      },
+      {
+        "title": "Proformafaktura",
+        "href": "/da/proformafaktura"
+      }
+    ]
+  },
+  {
+    "slug": "faktura-eller-kvittering",
+    "translation_of": "invoice-vs-receipt",
+    "title": "Faktura eller kvittering: hvad er forskellen? | Invoicor",
+    "meta_description": "Faktura eller kvittering? Fakturaen kræver betaling, kvitteringen viser, at der er betalt. Hvornår du bruger hvad, og hvad en kvittering skal vise.",
+    "h1": "Faktura eller kvittering: forskellen",
+    "subtitle": "Hvornår du sender en faktura, hvornår du giver en kvittering, hvornår en betalt faktura er nok, og hvad der skal stå på en kvittering.",
+    "answer": "Fakturaen kommer før betalingen og kræver penge. Kvitteringen kommer efter og viser, at der er betalt. Betaler kunden med det samme, kan ét dokument klare begge dele: en faktura mærket \"Betalt\" med dato og betalingsmåde. Under 3.000 kr. kan en kvittering samtidig være en forenklet faktura.",
+    "sections": [
+      {
+        "id": "sammenligning",
+        "heading": "Faktura og kvittering side om side",
+        "paragraphs": [
+          "Begge nævner dig, kunden, hvad det drejer sig om, og beløbet. Forskellen er tidspunktet og formålet."
+        ],
+        "points": [],
+        "table": [
+          ["", "Faktura", "Kvittering"],
+          ["Tidspunkt", "Før betalingen", "Efter betalingen"],
+          ["Formål", "Kræve betaling", "Vise, at der er betalt"],
+          ["Dato", "Forfaldsdato", "Betalingsdato"],
+          ["Til momsfradrag", "Ja, en fuld faktura", "Kun som forenklet faktura under 3.000 kr."]
+        ]
+      },
+      {
+        "id": "raekkefoelge",
+        "heading": "Hvor de hører til i et salg",
+        "paragraphs": [
+          "Fakturerer du bagud, sender du fakturaen, når opgaven er færdig. Kunden betaler til din konto, og kontoudtoget viser betalingen; en separat kvittering er sjældent nødvendig.",
+          "Betaler kunden på stedet, kontant, med kort eller MobilePay, sker det hele på én gang. Så giver du en faktura mærket som betalt eller en kvittering."
+        ],
+        "points": []
+      },
+      {
+        "id": "betalt-faktura",
+        "heading": "Hvornår en betalt faktura er nok",
+        "paragraphs": [
+          "En faktura med \"Betalt kontant 30.11.2026\" er både faktura og betalingsbevis. For en erhvervskunde er det som regel det bedste: kunden har oplysningerne til momsfradraget og kan se, at der ikke mangler noget.",
+          "Er beløbet under 3.000 kr., kan en kvittering med dit navn, adresse og CVR-nummer, nummer, dato, hvad der er solgt, totalen og momsbeløbet fungere som forenklet faktura. Over 3.000 kr. skal en erhvervskunde have en fuld faktura."
+        ],
+        "points": []
+      },
+      {
+        "id": "indhold",
+        "heading": "Det skal stå på en kvittering",
+        "paragraphs": [
+          "En kvittering viser, at en betaling er sket. Til dit og kundens regnskab bør den indeholde:"
+        ],
+        "points": [
+          {
+            "title": "Hvem der betalte, og hvem der modtog",
+            "text": "Med dit firmanavn, adresse og CVR-nummer."
+          },
+          {
+            "title": "Beløbet",
+            "text": "Gerne med momsen for sig."
+          },
+          {
+            "title": "Hvad det drejer sig om",
+            "text": "Fakturanummeret eller hvad der er købt."
+          },
+          {
+            "title": "Dato og betalingsmåde",
+            "text": "Kontant, kort, MobilePay eller bankoverførsel."
+          }
+        ]
+      }
+    ],
+    "example": {
+      "title": "En kvittering til en faktura",
+      "intro": "Kunden betaler fakturaen kontant.",
+      "body": "KVITTERING K-0012\n\nModtaget fra Café Linden ApS, Storegade 22, 8000 Aarhus C: 3.625,00 kr. (heraf moms 725,00 kr.), kontant, som betaling af faktura 2026-042 af 30.11.2026.\n\nAarhus, 02.12.2026\nJensen VVS, Lindevej 14, 8000 Aarhus C · CVR-nr. DK 12345678"
+    },
+    "mistakes": [
+      {
+        "title": "En kvittering uden oplysning om hvad",
+        "text": "\"Modtaget 2.000 kr.\" uden fakturanummer eller vare siger ikke meget. Skriv, hvad betalingen gælder."
+      },
+      {
+        "title": "Kvittering i stedet for faktura til en virksomhed",
+        "text": "Over 3.000 kr. skal en erhvervskunde have en fuld faktura for at trække momsen fra."
+      },
+      {
+        "title": "Samme nummerserie til kvitteringer og fakturaer",
+        "text": "Giv kvitteringer et eget præfiks, fx K-0001, så de ikke kolliderer med fakturanumrene."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Er en kvittering en faktura?",
+        "answer": "Ikke i sig selv. Under 3.000 kr. kan den fungere som en forenklet faktura, hvis den har de krævede oplysninger."
+      },
+      {
+        "question": "Skal jeg give en kvittering?",
+        "answer": "Betaler kunden på stedet, er det god skik. Ved bankoverførsel er kontoudtoget som regel nok."
+      },
+      {
+        "question": "Kan fakturaen bruges som kvittering?",
+        "answer": "Ja, hvis den tydeligt er mærket som betalt med dato og betalingsmåde."
+      },
+      {
+        "question": "Hvad er forskellen på forfaldsdato og betalingsdato?",
+        "answer": "Fakturaen har en forfaldsdato, hvor der senest skal betales; kvitteringen har betalingsdatoen, hvor der blev betalt."
+      }
+    ],
+    "templates": ["faktura-ydelser", "faktura-uden-moms", "salgsfaktura"],
+    "tools": ["/da/vaerktoejer/momsberegner"],
+    "related": [
+      {
+        "slug": "hvad-er-en-faktura",
+        "name": "Hvad er en faktura?"
+      },
+      {
+        "slug": "tilbud-eller-faktura",
+        "name": "Tilbud, overslag eller faktura: forskellen"
+      }
+    ],
+    "links": [
+      {
+        "title": "Lav en kvittering gratis",
+        "href": "/da/lav-kvittering"
+      },
+      {
+        "title": "Lav en faktura gratis",
+        "href": "/da/lav-faktura"
+      }
+    ]
+  },
+  {
+    "slug": "tilbud-eller-faktura",
+    "translation_of": "quote-vs-invoice",
+    "title": "Tilbud, overslag eller faktura: forskellen | Invoicor",
+    "meta_description": "Tilbud, overslag og faktura side om side: hvad der er bindende, og hvordan et accepteret tilbud bliver til en faktura.",
+    "h1": "Tilbud, overslag eller faktura: forskellen",
+    "subtitle": "Tilbud, overslag og faktura side om side: hvad der binder, hvad der står i et godt tilbud, og hvordan et accepteret tilbud bliver til en faktura.",
+    "answer": "Et tilbud kommer før opgaven og nævner en fast pris, som du er bundet af, så længe tilbuddet gælder. Et overslag er en anslået pris, og arbejdet udføres efter regning. Fakturaen kommer efter opgaven og kræver betaling, med et nummer i din fakturaserie og alle de oplysninger, momsreglerne kræver.",
+    "sections": [
+      {
+        "id": "sammenligning",
+        "heading": "Tilbud, overslag og faktura side om side",
+        "paragraphs": ["De handler om samme opgave, men på forskellige tidspunkter."],
+        "points": [],
+        "table": [
+          ["", "Tilbud", "Overslag", "Faktura"],
+          ["Hvornår", "Før opgaven", "Før opgaven", "Efter leveringen"],
+          ["Pris", "Fast", "Anslået", "Endelig"],
+          [
+            "Bindende",
+            "Ja, i acceptfristen",
+            "Nej, men må ikke overskrides urimeligt",
+            "Kravet på betaling"
+          ],
+          ["Nummer", "Frit", "Frit", "Fortløbende"]
+        ]
+      },
+      {
+        "id": "bindende",
+        "heading": "Hvad der binder",
+        "paragraphs": [
+          "Efter aftaleloven er et tilbud bindende for dig i den frist, du har sat. Siger kunden ja inden for fristen, er aftalen indgået til den pris, du har skrevet. Skriv derfor altid, hvor længe tilbuddet gælder.",
+          "Et overslag er ikke et tilbud til fast pris: arbejdet udføres efter regning, og den endelige pris må gerne afvige. Der er ingen fast procentgrænse, men en væsentlig overskridelse skal du som udgangspunkt varsle kunden om i god tid, og prisen må ikke afvige urimeligt."
+        ],
+        "points": []
+      },
+      {
+        "id": "godt-tilbud",
+        "heading": "Det skal stå i et godt tilbud",
+        "paragraphs": ["Et tydeligt tilbud forebygger diskussioner om fakturaen:"],
+        "points": [
+          {
+            "title": "Opgaven i detaljer",
+            "text": "Hvad der er med, og hvad der ikke er, med antal og priser."
+          },
+          {
+            "title": "Priser med og uden moms",
+            "text": "Så en privatkunde kan se slutprisen."
+          },
+          {
+            "title": "Fast pris eller overslag",
+            "text": "Og hvor længe tilbuddet gælder."
+          },
+          {
+            "title": "Betalingsbetingelser",
+            "text": "Fx aconto undervejs, betalingsfrist og eventuelt dine handelsbetingelser."
+          }
+        ]
+      },
+      {
+        "id": "fra-tilbud-til-faktura",
+        "heading": "Fra tilbud til faktura",
+        "paragraphs": [
+          "Når tilbuddet er accepteret og opgaven færdig, laver du fakturaen: tag linjerne fra tilbuddet med, tilføj godkendt ekstraarbejde, og henvis til tilbuddet (\"iht. tilbud T-2026-017 af 03.11.2026\").",
+          "Fakturaen får et nummer i din fakturaserie, leveringsdato, moms og forfaldsdato. Ved en større opgave kan du sende acontofakturaer undervejs og en slutfaktura, der trækker det allerede betalte fra. Kan kunden få håndværkerfradrag, skal arbejdslønnen stå for sig på fakturaen."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "Fra tilbud til faktura",
+      "intro": "En maler fakturerer en accepteret opgave hos en virksomhed.",
+      "body": "Tilbud T-2026-017 af 03.11.2026: maling af mødelokale, 42 m², 10.500,00 kr. uden moms, fast pris, gælder til 30.11.2026, accepteret 05.11.2026.\n\nFaktura 2026-061 af 24.11.2026, arbejdet udført 17.–21.11.2026, iht. tilbud T-2026-017:\nMaling af mødelokale, 42 m²                     10.500,00 kr.\nEkstraarbejde: lakering af to dørkarme (godkendt 18.11)   1.200,00 kr.\nI alt uden moms 11.700,00 kr. · Moms 25 % 2.925,00 kr. · I alt 14.625,00 kr.\nForfaldsdato 08.12.2026."
+    },
+    "mistakes": [
+      {
+        "title": "Et tilbud uden frist",
+        "text": "Uden dato er det uklart, hvor længe prisen gælder. Skriv \"gælder til …\"."
+      },
+      {
+        "title": "Tilbudsnummeret som fakturanummer",
+        "text": "Tilbud og fakturaer har hver deres numre. Fakturaen følger din fortløbende fakturaserie."
+      },
+      {
+        "title": "Overskride et overslag uden at sige det",
+        "text": "Varsl kunden, så snart du kan se, at prisen bliver væsentligt højere end overslaget."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Er et tilbud bindende?",
+        "answer": "Ja, efter aftaleloven er du bundet i den frist, du har sat. Siger kunden ja inden da, er aftalen indgået."
+      },
+      {
+        "question": "Hvad er forskellen på et tilbud og et overslag?",
+        "answer": "Et tilbud er en fast pris; et overslag er en anslået pris, og arbejdet udføres efter regning."
+      },
+      {
+        "question": "Hvor meget må et overslag overskrides?",
+        "answer": "Der er ingen fast procentgrænse, men prisen må ikke afvige urimeligt, og en væsentlig overskridelse bør du varsle i god tid."
+      },
+      {
+        "question": "Må fakturaen afvige fra tilbuddet?",
+        "answer": "Kun for ekstraarbejde, som kunden har godkendt, på egne linjer."
+      }
+    ],
+    "templates": [
+      "acontofaktura",
+      "delfaktura",
+      "faktura-arbejdsloen-og-materialer",
+      "faktura-maler"
+    ],
+    "tools": ["/da/vaerktoejer/beregn-forudbetaling"],
+    "related": [
+      {
+        "slug": "hvad-er-en-faktura",
+        "name": "Hvad er en faktura?"
+      },
+      {
+        "slug": "hvordan-laver-man-en-faktura",
+        "name": "Hvordan laver man en faktura?"
+      }
+    ],
+    "links": [
+      {
+        "title": "Lav et tilbud gratis",
+        "href": "/da/lav-tilbud"
+      },
+      {
+        "title": "Lav en faktura gratis",
+        "href": "/da/lav-faktura"
+      },
+      {
+        "title": "Faktura til håndværkerfradrag",
+        "href": "/da/haandvaerkerfradrag-faktura"
+      }
+    ]
+  },
+  {
+    "slug": "netto-30-dage",
+    "translation_of": "net-30",
+    "title": "Netto 30 dage og løbende måned: betydning | Invoicor",
+    "meta_description": "Hvad netto 30 dage og løbende måned + 30 dage betyder, hvad renteloven siger, morarente, 310 kr. i kompensation og rykkergebyrer. Med eksempler.",
+    "h1": "Netto 30 dage: hvad det betyder",
+    "subtitle": "Hvad \"netto 30 dage\" og \"løbende måned + 30 dage\" betyder, hvornår fristen løber fra, og hvad renteloven siger, hvis kunden betaler for sent.",
+    "answer": "\"Netto 30 dage\" betyder, at kunden skal betale hele beløbet inden 30 dage fra fakturadatoen. \"Løbende måned + 30 dage\" giver kunden resten af fakturamåneden og derefter 30 dage. Har I ikke aftalt en frist, løber der rente fra 30 dage efter, at du har bedt om betaling. Skriv forfaldsdatoen på fakturaen, så er der ingen tvivl.",
+    "sections": [
+      {
+        "id": "betingelser",
+        "heading": "Almindelige betalingsbetingelser",
+        "paragraphs": ["Betalingsfristen aftaler I selv, inden for rentelovens rammer."],
+        "points": [],
+        "table": [
+          ["Betingelse", "Betydning"],
+          ["Kontant eller netto 8 dage", "Almindeligt over for private og ved små beløb"],
+          ["Netto 14 dage", "Almindeligt for små virksomheder og freelancere"],
+          ["Netto 30 dage", "Hele beløbet inden 30 dage fra fakturadatoen"],
+          ["Løbende måned + 30 dage", "Resten af fakturamåneden plus 30 dage"],
+          ["2 % kontantrabat inden 10 dage, netto 30", "En grund til at betale før"]
+        ]
+      },
+      {
+        "id": "loeber-fra",
+        "heading": "Netto eller løbende måned",
+        "paragraphs": [
+          "Ved netto tæller du fra fakturadatoen. Ved løbende måned tæller du fra udgangen af den måned, fakturaen er dateret i. En faktura af 16.11.2026 med netto 30 dage forfalder 16.12.2026; med løbende måned + 30 dage forfalder den 30.12.2026. Skriv derfor altid forfaldsdatoen på fakturaen; forfaldsberegneren regner den ud for dig.",
+          "Mellem virksomheder er 30 dage hovedreglen. En længere frist kan gælde, hvis du udtrykkeligt har sagt ja til den, og den ikke er urimelig. Offentlige myndigheder må højst tage 30 dage."
+        ],
+        "points": []
+      },
+      {
+        "id": "vaelge",
+        "heading": "Vælg den rigtige frist",
+        "paragraphs": [
+          "En kort frist hjælper din likviditet, en længere passer til store kunder. Over for private er 8 til 14 dage almindeligt, mellem virksomheder 14 til 30 dage. Vil du have pengene hurtigere, kan du give kontantrabat eller sende acontofakturaer på større opgaver."
+        ],
+        "points": []
+      },
+      {
+        "id": "for-sent",
+        "heading": "Hvis kunden betaler for sent",
+        "paragraphs": [
+          "Efter renteloven er morarenten Nationalbankens udlånsrente plus 8 procentpoint. Har I aftalt en forfaldsdato, løber renten fra den; ellers fra 30 dage efter, at du har sendt fakturaen. Over for virksomheder kan du desuden kræve en fast kompensation på 310 kr. én gang pr. faktura.",
+          "Rykkergebyrer er højst 100 kr. pr. rykker og højst tre rykkere for samme beløb, med mindst 10 dage imellem."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "Sådan står det på fakturaen",
+      "intro": "En faktura af 16.11.2026 til en virksomhed.",
+      "body": "Fakturadato: 16.11.2026\nBetalingsbetingelser: netto 30 dage\nForfaldsdato: 16.12.2026\nVed betaling senest 26.11.2026: 2 % kontantrabat (11.662,00 kr. i stedet for 11.900,00 kr.).\nVed for sen betaling beregnes morarente efter renteloven."
+    },
+    "mistakes": [
+      {
+        "title": "Kun \"30 dage\" uden dato",
+        "text": "Så er det uklart, om du mener netto eller løbende måned. Skriv forfaldsdatoen."
+      },
+      {
+        "title": "Rykkergebyr uden grænse",
+        "text": "Højst 100 kr. pr. rykker og højst tre rykkere, med mindst 10 dage imellem."
+      },
+      {
+        "title": "Sige ja til 60 dage uden at tænke over det",
+        "text": "Mellem virksomheder er 30 dage hovedreglen; en længere frist gælder kun, hvis du udtrykkeligt accepterer den."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hvad betyder netto 30 dage?",
+        "answer": "At hele beløbet skal betales inden 30 dage fra fakturadatoen."
+      },
+      {
+        "question": "Hvad betyder løbende måned + 30 dage?",
+        "answer": "At fristen løber fra udgangen af fakturamåneden og 30 dage frem."
+      },
+      {
+        "question": "Hvor høj er morarenten?",
+        "answer": "Nationalbankens udlånsrente plus 8 procentpoint efter renteloven."
+      },
+      {
+        "question": "Hvad er kompensationen på 310 kr.?",
+        "answer": "Et fast beløb, du kan kræve én gang pr. faktura, når en virksomhed betaler for sent."
+      }
+    ],
+    "templates": ["abonnementsfaktura", "faktura-ydelser", "salgsfaktura"],
+    "tools": ["/da/vaerktoejer/beregn-forfaldsdato", "/da/vaerktoejer/beregn-kontantrabat"],
+    "related": [
+      {
+        "slug": "hvordan-laver-man-en-faktura",
+        "name": "Hvordan laver man en faktura?"
+      },
+      {
+        "slug": "hold-styr-paa-fakturaer",
+        "name": "Hold styr på dine fakturaer"
+      }
+    ],
+    "links": [
+      {
+        "title": "Lav en faktura gratis",
+        "href": "/da/lav-faktura"
+      },
+      {
+        "title": "Krav til en faktura i Danmark",
+        "href": "/da/krav-til-faktura"
+      }
+    ]
+  },
+  {
+    "slug": "send-en-faktura",
+    "translation_of": "how-to-send-an-invoice",
+    "title": "Send en faktura på mail, brev eller som EAN | Invoicor",
+    "meta_description": "Sådan sender du en faktura: som PDF på mail, med brev eller som e-faktura via Nemhandel. En mail at bruge og kravene fra det offentlige.",
+    "h1": "Send en faktura",
+    "subtitle": "På mail, med brev eller som e-faktura: hvilken måde passer, hvad mailen skal indeholde, og hvad det offentlige kræver.",
+    "answer": "De fleste fakturaer sendes som PDF på mail med en tydelig emnelinje og en kort tekst. Til private og virksomheder er en PDF-faktura fin. Fakturaer til offentlige myndigheder skal sendes som e-faktura via Nemhandel til myndighedens EAN-nummer, og det kan Invoicor ikke.",
+    "sections": [
+      {
+        "id": "maader",
+        "heading": "Måderne at sende på",
+        "paragraphs": ["Hvilken måde der passer, afhænger af kunden."],
+        "points": [],
+        "table": [
+          ["Måde", "Til hvem", "Husk"],
+          ["PDF på mail", "Private og virksomheder", "Send til den rigtige fakturaadresse"],
+          ["Brev", "Kunder uden mail", "Tager længere tid og koster porto"],
+          [
+            "E-faktura via Nemhandel (EAN)",
+            "Offentlige myndigheder",
+            "Lovkrav siden 2005, OIOUBL eller Peppol BIS"
+          ],
+          ["Kundens portal", "Store virksomheder", "Efter kundens anvisninger"]
+        ]
+      },
+      {
+        "id": "mail",
+        "heading": "Det skal stå i mailen",
+        "paragraphs": [
+          "Mailen er kort og indeholder alt, modtageren skal bruge for at betale uden at spørge:"
+        ],
+        "points": [
+          {
+            "title": "En emnelinje med nummeret",
+            "text": "\"Faktura 2026-042 – Jensen VVS\"."
+          },
+          {
+            "title": "Beløb og forfaldsdato",
+            "text": "I teksten, så de kan ses uden at åbne bilaget."
+          },
+          {
+            "title": "Fakturaen som PDF",
+            "text": "Med et tydeligt filnavn, fx Faktura-2026-042.pdf."
+          },
+          {
+            "title": "Den rigtige adresse",
+            "text": "Hos virksomheder ofte en fælles adresse til fakturaer, ikke din kontaktperson."
+          }
+        ]
+      },
+      {
+        "id": "hvornaar",
+        "heading": "Hvornår du sender fakturaen",
+        "paragraphs": [
+          "Samme dag som opgaven er færdig: kunden kan huske, hvad du lavede, og betalingsfristen begynder at løbe tidligere. Ved løbende opgaver hjælper en fast dag, fx sidst på måneden. Har I ikke aftalt en frist, løber der først rente 30 dage efter, at du har sendt fakturaen, så send den tidligt."
+        ],
+        "points": []
+      },
+      {
+        "id": "e-faktura",
+        "heading": "PDF, e-faktura og digital bogføring",
+        "paragraphs": [
+          "E-faktura mellem danske virksomheder er ikke et lovkrav: en PDF er fin. Erhvervsstyrelsen oplyser, at udbydere af registrerede bogføringssystemer skal tilmelde deres kunder til e-fakturering, så virksomheder kan sende og modtage e-fakturaer fra foråret 2027, og EU's regler gør e-faktura obligatorisk ved handel mellem virksomheder på tværs af grænser senest 1. juli 2030.",
+          "Invoicor laver PDF-fakturaer og sender ikke OIOUBL- eller Peppol-fakturaer. Til offentlige myndigheder skal du bruge et system, der kan sende via Nemhandel. Er din virksomhed omfattet af kravet om digital bogføring, skal du selv lægge PDF'en ind som bilag i dit bogføringssystem: Invoicor er ikke et registreret bogføringssystem."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "En mail med fakturaen",
+      "intro": "Til en ny erhvervskunde.",
+      "body": "Emne: Faktura 2026-042 – Jensen VVS\n\nHej,\n\nHer er faktura 2026-042 på 3.625,00 kr. for udskiftningen af køkkenarmaturet den 30.11.2026. Betal venligst senest 14.12.2026 til kontoen på fakturaen, mærket med fakturanummeret.\n\nRing endelig på 20 12 34 56, hvis du har spørgsmål.\n\nVenlig hilsen\nMads Jensen"
+    },
+    "mistakes": [
+      {
+        "title": "Fakturaen til den forkerte",
+        "text": "Din kontaktperson betaler ofte ikke selv. Spørg efter virksomhedens fakturaadresse."
+      },
+      {
+        "title": "En Word-fil",
+        "text": "En Word-fil ser anderledes ud hos kunden og kan ændres. Send altid en PDF."
+      },
+      {
+        "title": "PDF til en kommune",
+        "text": "Offentlige myndigheder kræver e-faktura via Nemhandel til deres EAN-nummer; en PDF på mail bliver ikke betalt."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Må man sende en faktura på mail?",
+        "answer": "Ja, som PDF til private og virksomheder. Til offentlige myndigheder kræves e-faktura via Nemhandel."
+      },
+      {
+        "question": "Er en PDF en e-faktura?",
+        "answer": "Nej. En e-faktura er en struktureret fil i OIOUBL eller Peppol BIS."
+      },
+      {
+        "question": "Hvad er en EAN-faktura?",
+        "answer": "En e-faktura til en offentlig myndighed, sendt via Nemhandel til myndighedens EAN-nummer."
+      },
+      {
+        "question": "Kan jeg sende fakturaen på sms?",
+        "answer": "Ja, hvis kunden vil have det, og PDF'en er komplet. Gem altid selv en kopi."
+      }
+    ],
+    "templates": ["faktura-ydelser", "acontofaktura", "abonnementsfaktura"],
+    "tools": ["/da/vaerktoejer/beregn-forfaldsdato"],
+    "related": [
+      {
+        "slug": "hvordan-laver-man-en-faktura",
+        "name": "Hvordan laver man en faktura?"
+      },
+      {
+        "slug": "hold-styr-paa-fakturaer",
+        "name": "Hold styr på dine fakturaer"
+      }
+    ],
+    "links": [
+      {
+        "title": "Lav en faktura gratis",
+        "href": "/da/lav-faktura"
+      },
+      {
+        "title": "Krav til en faktura i Danmark",
+        "href": "/da/krav-til-faktura"
+      }
+    ]
+  },
+  {
+    "slug": "fakturere-som-freelancer",
+    "translation_of": "how-to-invoice-as-a-freelancer",
+    "title": "Fakturere som freelancer: sådan gør du | Invoicor",
+    "meta_description": "Fakturere som freelancer: CVR-nummer eller honorarservice, moms eller ej under 50.000 kr., timepris eller fast pris, EU-kunder og betaling til tiden.",
+    "h1": "Fakturere som freelancer",
+    "subtitle": "Det, du ordner før den første faktura, det, der skal stå på den, og hvordan du bliver betalt til tiden.",
+    "answer": "Som freelancer med CVR-nummer fakturerer du som enhver virksomhed: CVR-nummer, fortløbende nummer, hvad du har lavet, og moms, hvis du er momsregistreret. Uden CVR-nummer kan du bruge en honorarservice, der fakturerer for dig. Aftal pris, faktureringsmåde og betalingsfrist, før du går i gang.",
+    "sections": [
+      {
+        "id": "foer",
+        "heading": "Før du går i gang",
+        "paragraphs": [
+          "En enkeltmandsvirksomhed registrerer du på virk.dk og får et CVR-nummer. Har du over 50.000 kr. i omsætning pr. kalenderår, skal du momsregistreres; under grænsen er det frivilligt, og er du ikke registreret, viser fakturaen ingen moms.",
+          "Vil du ikke have en virksomhed, kan du bruge en honorar- eller lønservice som fx Factofly, der fakturerer kunden og udbetaler løn til dig mod et gebyr. Det er nemt, men gebyret går fra hver faktura."
+        ],
+        "points": []
+      },
+      {
+        "id": "fra-kunden",
+        "heading": "Det skal du have fra kunden",
+        "paragraphs": ["Spørg, når opgaven starter, ikke når du skal fakturere:"],
+        "points": [
+          {
+            "title": "Det rigtige navn og adressen",
+            "text": "Som de står i kundens bogføring."
+          },
+          {
+            "title": "En reference eller et ordrenummer",
+            "text": "Mange virksomheder betaler kun, hvis referencen står på fakturaen."
+          },
+          {
+            "title": "Mailadressen til fakturaer",
+            "text": "Tit en fælles adresse til leverandørfakturaer."
+          },
+          {
+            "title": "EAN-nummer eller momsnummer",
+            "text": "EAN-nummeret hos en offentlig kunde, momsnummeret hos en kunde i et andet EU-land."
+          }
+        ]
+      },
+      {
+        "id": "pris",
+        "heading": "Timepris, dagspris eller fast pris",
+        "paragraphs": ["Hvordan du tager betaling, bestemmer, hvordan fakturaen ser ud."],
+        "points": [],
+        "table": [
+          ["Måde", "På fakturaen", "Passer til"],
+          ["Fast pris", "Én linje med den aftalte opgave", "Afgrænsede opgaver"],
+          ["Timepris", "Timer × timepris, gerne med timeopgørelse", "Åbne opgaver, rådgivning"],
+          ["Dagspris", "Dage × dagspris", "Opgaver hos kunden"],
+          ["Fast månedsbeløb", "Samme beløb hver måned", "Løbende opgaver"]
+        ]
+      },
+      {
+        "id": "moms",
+        "heading": "Moms på fakturaen",
+        "paragraphs": [
+          "Er du momsregistreret, lægger du 25 % moms på. Sælger du en ydelse til en virksomhed i et andet EU-land, gælder som regel omvendt betalingspligt: ingen dansk moms, kundens momsnummer på fakturaen og teksten \"Omvendt betalingspligt\"."
+        ],
+        "points": []
+      },
+      {
+        "id": "betalt",
+        "heading": "Bliv betalt til tiden",
+        "paragraphs": [
+          "Fakturér samme dag, som opgaven er færdig, skriv en forfaldsdato, og send en venlig påmindelse lige efter. Ved lange opgaver hjælper det at fakturere hver måned eller sende acontofakturaer. Betaler en virksomhed for sent, kan du kræve morarente og en kompensation på 310 kr. én gang pr. faktura."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "En freelancefaktura",
+      "intro": "En tekstforfatter med enkeltmandsvirksomhed, momsregistreret, fakturerer en fast pris plus ekstra timer.",
+      "body": "Faktura 2026-031 · Fakturadato 30.11.2026 · Periode 03.11.–27.11.2026\nJeres reference: Anna Berg, ordre 4500-1187\nSara Holm Tekst · CVR-nr. DK 87654321\n\nTekster til produktlancering, fast pris iht. tilbud   18.000,00 kr.\nEkstra korrekturrunde, 3 timer × 850,00 kr.              2.550,00 kr.\n\nI alt uden moms 20.550,00 kr. · Moms 25 % 5.137,50 kr. · I alt 25.687,50 kr.\nForfaldsdato 30.12.2026, reg.nr. 1234, konto 0087654321."
+    },
+    "mistakes": [
+      {
+        "title": "Glemme EAN-nummeret",
+        "text": "Til en offentlig kunde skal fakturaen sendes via Nemhandel til EAN-nummeret; det kan en PDF fra Invoicor ikke."
+      },
+      {
+        "title": "Gemme ekstraarbejde i den faste pris",
+        "text": "Skriv ekstra timer på en egen linje, efter at kunden har godkendt dem."
+      },
+      {
+        "title": "Fakturere først ved kvartalets slutning",
+        "text": "Jo længere du venter med at fakturere, jo længere venter du på pengene."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Kan jeg fakturere uden CVR-nummer?",
+        "answer": "Du kan bruge en honorar- eller lønservice, der fakturerer for dig mod et gebyr. Med eget CVR-nummer sender du selv fakturaen."
+      },
+      {
+        "question": "Skal jeg lægge moms på som freelancer?",
+        "answer": "Ja, hvis du er momsregistreret. Under 50.000 kr. i omsætning pr. kalenderår er registrering frivillig."
+      },
+      {
+        "question": "Hvordan fakturerer jeg en kunde i et andet EU-land?",
+        "answer": "Som regel uden dansk moms, med kundens momsnummer og teksten \"Omvendt betalingspligt\"."
+      },
+      {
+        "question": "Timepris eller fast pris?",
+        "answer": "Fast pris til afgrænsede opgaver, timepris til åbne. Begge kan stå på samme faktura."
+      }
+    ],
+    "templates": ["freelance-faktura", "faktura-konsulent", "faktura-uden-moms", "faktura-timer"],
+    "tools": ["/da/vaerktoejer/beregn-timepris", "/da/vaerktoejer/timeberegner"],
+    "related": [
+      {
+        "slug": "hvordan-laver-man-en-faktura",
+        "name": "Hvordan laver man en faktura?"
+      },
+      {
+        "slug": "netto-30-dage",
+        "name": "Netto 30 dage: hvad det betyder"
+      }
+    ],
+    "links": [
+      {
+        "title": "Lav en faktura gratis",
+        "href": "/da/lav-faktura"
+      },
+      {
+        "title": "Omvendt betalingspligt på fakturaen",
+        "href": "/da/omvendt-betalingspligt-faktura"
+      }
+    ]
+  },
+  {
+    "slug": "lav-faktura-paa-iphone",
+    "translation_of": "how-to-make-an-invoice-on-iphone",
+    "title": "Lav en faktura på iPhone: tre måder | Invoicor",
+    "meta_description": "Lav en faktura på iPhone: med en skabelon i Numbers, en gratis generator i Safari eller en fakturaapp. Hvad der passer til dig.",
+    "h1": "Lav en faktura på iPhone",
+    "subtitle": "Tre måder at lave en faktura på iPhone, hvad hver af dem kan, og hvad du indstiller først.",
+    "answer": "På iPhone laver du en faktura med en skabelon i Numbers, med en gratis fakturagenerator i browseren eller med en fakturaapp. Til en enkelt faktura er generatoren nok; fakturerer du ofte, sparer en app tid, fordi den husker kunder, varer og fakturanumre.",
+    "sections": [
+      {
+        "id": "numbers",
+        "heading": "Måde 1: en skabelon i Numbers",
+        "paragraphs": [
+          "Apples Numbers har fakturaskabeloner. Du udfylder dine oplysninger, retter linjerne og eksporterer en PDF. Det er gratis, men beløb, moms og numre holder du selv styr på, og på en lille skærm er det besværligt."
+        ],
+        "points": []
+      },
+      {
+        "id": "generator",
+        "heading": "Måde 2: en gratis generator i Safari",
+        "paragraphs": [
+          "En fakturagenerator som Invoicors kører i browseren: du udfylder en formular, fakturaen regner beløb og moms ud, og du får en PDF. Uden konto, godt til fakturaer en gang imellem. Gem selv hver PDF, generatoren er ikke et arkiv."
+        ],
+        "points": []
+      },
+      {
+        "id": "app",
+        "heading": "Måde 3: en fakturaapp",
+        "paragraphs": [
+          "En app husker kunder, varer og nummerserie, så den næste faktura er klar på et minut. Invoicor viser også, hvilke fakturaer der er betalt, ubetalt eller forfaldne, og sender PDF'en på mail eller som besked. Den er gratis op til et vist antal fakturaer."
+        ],
+        "points": []
+      },
+      {
+        "id": "sammenligning",
+        "heading": "Hvilken måde passer",
+        "paragraphs": ["Det afhænger mest af, hvor tit du fakturerer."],
+        "points": [],
+        "table": [
+          ["Måde", "Passer til", "Begrænsning"],
+          ["Numbers", "Dig, der allerede bruger Numbers", "Beløb og numre i hånden"],
+          ["Generator i Safari", "Fakturaer en gang imellem", "Intet arkiv eller kunderegister"],
+          ["Fakturaapp", "Fakturaer hver uge", "Koster over et vist antal"]
+        ]
+      },
+      {
+        "id": "indstil",
+        "heading": "Det indstiller du først",
+        "paragraphs": [
+          "Uanset måde: læg dine firmaoplysninger ind én gang, med navn, adresse, CVR-nummer, reg.- og kontonummer, logo og nummerserie, fx 2026-001. Tjek momssatsen, eller skriv, at du ikke er momsregistreret. Til private og virksomheder er en PDF-faktura fin. Fakturaer til offentlige myndigheder skal sendes som e-faktura via Nemhandel til myndighedens EAN-nummer, og det kan Invoicor ikke. Er din virksomhed omfattet af kravet om digital bogføring, skal du selv lægge PDF'en ind som bilag i dit bogføringssystem: Invoicor er ikke et registreret bogføringssystem."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "En faktura mellem to opgaver",
+      "intro": "Et rengøringsfirma fakturerer lige efter opgaven.",
+      "body": "1. Vælg kunden på listen: Ejerforeningen Solgården.\n2. Tryk på gemte varer: \"Trappevask, månedlig\" 1 × 1.800,00 kr., \"Vinduespudsning, indgang\" 1 × 260,00 kr.\n3. Appen regner: 2.060,00 kr. uden moms, 515,00 kr. moms, 2.575,00 kr. i alt, nummer 2026-118, netto 14 dage.\n4. Send PDF'en til foreningens fakturaadresse: status ubetalt."
+    },
+    "mistakes": [
+      {
+        "title": "Holde styr på numrene i hånden",
+        "text": "På farten glemmer man let, hvilket nummer der var det sidste. En app holder styr på serien."
+      },
+      {
+        "title": "Ikke gemme en kopi",
+        "text": "Fakturaer fra en generator gemmer du selv, i 5 år."
+      },
+      {
+        "title": "Skrive oplysningerne ind hver gang",
+        "text": "En slåfejl i kontonummer eller CVR-nummer koster tid. Læg dem ind én gang."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Kan jeg lave en faktura gratis på iPhone?",
+        "answer": "Ja, med Numbers eller en gratis generator i browseren. Mange apps har også en gratisplan."
+      },
+      {
+        "question": "Er en faktura fra iPhone gyldig?",
+        "answer": "Ja, hvis alle oplysninger er med. Enheden er ligegyldig."
+      },
+      {
+        "question": "Kan Invoicor sende EAN-fakturaer?",
+        "answer": "Nej. Til offentlige myndigheder skal du bruge et system, der kan sende via Nemhandel."
+      },
+      {
+        "question": "Skal jeg have en konto til Invoicor?",
+        "answer": "Ikke til generatoren i browseren. Appen gemmer dine oplysninger i en konto, så intet går tabt."
+      }
+    ],
+    "templates": ["freelance-faktura", "faktura-rengoering", "faktura-vvs"],
+    "tools": ["/da/vaerktoejer/momsberegner"],
+    "related": [
+      {
+        "slug": "hvordan-laver-man-en-faktura",
+        "name": "Hvordan laver man en faktura?"
+      },
+      {
+        "slug": "send-en-faktura",
+        "name": "Send en faktura"
+      }
+    ],
+    "links": [
+      {
+        "title": "Lav en faktura gratis",
+        "href": "/da/lav-faktura"
+      }
+    ]
+  },
+  {
+    "slug": "hold-styr-paa-fakturaer",
+    "translation_of": "how-to-track-invoices",
+    "title": "Hold styr på fakturaer: enkel debitoroversigt | Invoicor",
+    "meta_description": "Hold styr på dine fakturaer: de statusser, der tæller, tre måder at føre en debitoroversigt, en ugentlig rutine og hvor længe fakturaer gemmes.",
+    "h1": "Hold styr på dine fakturaer",
+    "subtitle": "Hvilke fakturaer der er betalt, ubetalt eller forfaldne: statusserne, værktøjerne og en enkel rutine.",
+    "answer": "Giv hver faktura en status: kladde, sendt, betalt eller forfalden. Én gang om ugen afstemmer du de ubetalte fakturaer med kontoen og rykker med det samme for det, der er forfaldent. Det er din debitoroversigt. Med fortløbende numre og fakturaerne gemt i 5 år er bogføringen også i orden.",
+    "sections": [
+      {
+        "id": "status",
+        "heading": "De statusser, der tæller",
+        "paragraphs": ["Flere end fire har du sjældent brug for:"],
+        "points": [
+          {
+            "title": "Kladde",
+            "text": "Ikke sendt endnu."
+          },
+          {
+            "title": "Sendt",
+            "text": "Hos kunden, betalingsfristen løber."
+          },
+          {
+            "title": "Betalt",
+            "text": "Pengene er kommet, med dato."
+          },
+          {
+            "title": "Forfalden",
+            "text": "Forfaldsdatoen er passeret uden betaling: tid til en påmindelse."
+          }
+        ]
+      },
+      {
+        "id": "maader",
+        "heading": "Tre måder at føre en debitoroversigt",
+        "paragraphs": ["Hvad der passer, afhænger af, hvor mange fakturaer du sender."],
+        "points": [],
+        "table": [
+          ["Måde", "Passer til", "Begrænsning"],
+          [
+            "Regneark i Excel eller Numbers",
+            "Få fakturaer om måneden",
+            "Status i hånden, ingen påmindelser"
+          ],
+          ["Fakturaapp", "Fakturaer hver uge", "Koster over et vist antal"],
+          ["Bogføringssystem", "Med bankafstemning og revisor", "Mere at sætte op"]
+        ]
+      },
+      {
+        "id": "rutine",
+        "heading": "En rutine på ti minutter om ugen",
+        "paragraphs": [
+          "Vælg et fast tidspunkt, fx fredag formiddag. Afstem indbetalingerne på kontoen med dine ubetalte fakturaer, og markér det, der er betalt. Send en venlig påmindelse med fakturanummer, beløb og forfaldsdato for hver faktura, der er forfalden.",
+          "Notér delbetalinger med beløb og dato, så restbeløbet er tydeligt. Og fakturér hver opgave, så snart den er færdig, så intet bliver liggende."
+        ],
+        "points": []
+      },
+      {
+        "id": "numre-opbevaring",
+        "heading": "Numre, opbevaring og digital bogføring",
+        "paragraphs": [
+          "Dine fakturaer har fortløbende numre. En forkert faktura sletter du ikke: du retter den med en kreditnota og laver en ny, hvis det er nødvendigt. Fakturaer gemmes i 5 år fra udgangen af det regnskabsår, de vedrører. Er din virksomhed omfattet af kravet om digital bogføring, skal du selv lægge PDF'en ind som bilag i dit bogføringssystem: Invoicor er ikke et registreret bogføringssystem."
+        ],
+        "points": []
+      },
+      {
+        "id": "sene-betalere",
+        "heading": "Find dem, der betaler sent",
+        "paragraphs": [
+          "Efter et stykke tid viser oversigten, hvem der altid betaler sent. Med dem kan du forkorte fristen, sende acontofakturaer eller give kontantrabat for hurtig betaling. Rykkergebyrer er højst 100 kr. pr. rykker og højst tre rykkere, og over for virksomheder kan du kræve 310 kr. i kompensation én gang pr. faktura."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "En enkel debitoroversigt",
+      "intro": "En lille virksomheds ubetalte fakturaer den 30.11.2026.",
+      "body": "Nr.       Kunde                       Beløb          Forfalder    Status\n2026-112  Ejerforeningen Solgården    2.575,00 kr.    13.11.2026   forfalden (17 dage)\n2026-115  Café Linden ApS             3.625,00 kr.    14.12.2026   sendt\n2026-117  Nordgaarden ApS            11.900,00 kr.    30.12.2026   sendt\n2026-110  Ejendomsmægler Prins        5.950,00 kr.    20.11.2026   betalt 18.11.2026"
+    },
+    "mistakes": [
+      {
+        "title": "Kun kigge i mailen",
+        "text": "En sendt mail siger intet om betalingen. Afstem med kontoudtoget."
+      },
+      {
+        "title": "Vente med påmindelsen",
+        "text": "Jo længere en faktura er ubetalt, jo mindre sandsynligt bliver det, at den bliver betalt. Mind kunden om det lige efter forfaldsdatoen."
+      },
+      {
+        "title": "Slette en faktura",
+        "text": "En fejl retter du med en kreditnota; at slette giver et hul i nummerserien."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hvordan holder jeg styr på mine fakturaer?",
+        "answer": "Med en status pr. faktura og en ugentlig afstemning med kontoen, i et regneark eller en app."
+      },
+      {
+        "question": "Hvad er en debitoroversigt?",
+        "answer": "En oversigt over dine kunder med ubetalte beløb og hvornår de forfalder."
+      },
+      {
+        "question": "Hvor længe skal jeg gemme fakturaer?",
+        "answer": "I 5 år fra udgangen af det regnskabsår, de vedrører."
+      },
+      {
+        "question": "Må jeg slette en forkert faktura?",
+        "answer": "Nej. Du retter den med en kreditnota, så nummerserien forbliver hel."
+      }
+    ],
+    "templates": ["abonnementsfaktura", "faktura-ydelser", "delfaktura"],
+    "tools": ["/da/vaerktoejer/beregn-forfaldsdato", "/da/vaerktoejer/fakturanummer-generator"],
+    "related": [
+      {
+        "slug": "netto-30-dage",
+        "name": "Netto 30 dage: hvad det betyder"
+      },
+      {
+        "slug": "send-en-faktura",
+        "name": "Send en faktura"
+      }
+    ],
+    "links": [
+      {
+        "title": "Lav en faktura gratis",
+        "href": "/da/lav-faktura"
+      },
+      {
+        "title": "Lav en kreditnota",
+        "href": "/da/lav-kreditnota"
+      }
+    ]
+  }
+]

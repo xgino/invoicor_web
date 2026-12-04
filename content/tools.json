@@ -1,0 +1,1113 @@
+[
+  {
+    "key": "due_date",
+    "slug": "due-date-calculator",
+    "name": "Due date calculator",
+    "short": "Pick the invoice date and payment terms to get the exact due date, its weekday and a weekend warning.",
+    "group": "Invoice basics",
+    "icon": "CalendarDays",
+    "title": "Invoice Due Date Calculator: Net 30, EOM | Invoicor",
+    "meta_description": "Free invoice due date calculator: enter the invoice date and terms (Net 7 to Net 90, EOM, EOM + 30 or custom days) to get the due date and its weekday.",
+    "h1": "Invoice due date calculator",
+    "subtitle": "Enter the invoice date and the payment terms, and see the exact day the money is due, with its weekday. If it lands on a Saturday or Sunday, you know before you send.",
+    "sections": [
+      {
+        "title": "How the due date is counted",
+        "paragraphs": [
+          "Net terms count calendar days from the invoice date, not working days. Net 30 on an invoice dated Thursday 12 November 2026 is Saturday 12 December 2026: the calculator shows that date, its weekday, and a flag because it falls on a weekend. Net 14 on the same invoice is Thursday 26 November; Net 60 is Monday 11 January 2027.",
+          "Due on receipt means the invoice date itself. Custom days work like any Net term: type 21 and you get the date 21 calendar days later."
+        ]
+      },
+      {
+        "title": "End of month terms",
+        "paragraphs": [
+          "EOM moves the due date to the last day of the month the invoice is dated in. An invoice from 12 November 2026 on EOM terms is due Monday 30 November. EOM + 30 starts counting at that month end, so the same invoice is due Wednesday 30 December 2026. Clients with one payment run a month often ask for these terms, because every invoice from the same month then falls due on the same day."
+        ]
+      },
+      {
+        "title": "Write the date, not just the terms",
+        "paragraphs": [
+          "Put both on the invoice: 'Payment due 12 December 2026 (Net 30)'. A bare 'Net 30' leaves the client to count, and people count from different days: the day they opened the email, the day someone approved the invoice. A printed date ends that discussion before it starts. The free invoice generator has a due date field on every invoice."
+        ]
+      },
+      {
+        "title": "Payment periods in EU law",
+        "paragraphs": [
+          "Between businesses in the EU, Directive 2011/7/EU says the payment period fixed in a contract should not exceed 60 calendar days, unless the contract expressly agrees otherwise and that is not grossly unfair to the supplier. Where no date or period was agreed, interest for late payment can start 30 calendar days after the client receives the invoice. Each country writes the directive into its own law, and some set tighter limits, so check yours before offering Net 90."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What does Net 30 mean?",
+        "answer": "The full amount is due 30 calendar days after the invoice date. Weekends and public holidays count as days. Net 30 on its own offers no discount; terms with a discount for paying early look like 2/10 net 30."
+      },
+      {
+        "question": "What if the due date falls on a weekend?",
+        "answer": "The calculator flags it but does not move it. Whether a payment due on a Saturday counts as late when it arrives on Monday depends on your contract and the law that applies to it. To avoid the question, choose terms that land on a weekday, or write a weekday date by hand."
+      },
+      {
+        "question": "Is EOM + 30 the same as Net 60?",
+        "answer": "No. With EOM + 30 the time the client gets depends on when in the month you invoice: an invoice dated 1 November 2026 is due 30 December, 59 days later, while one dated 30 November is due on the same day, only 30 days later. Net 60 always gives 60 days."
+      },
+      {
+        "question": "Should I count from the invoice date or the delivery date?",
+        "answer": "The calculator counts from the date you enter, and most terms mean the invoice date. If your contract counts from delivery or from acceptance of the work, enter that date instead."
+      },
+      {
+        "question": "Does it know public holidays?",
+        "answer": "No. Holidays differ by country and even by region, so it only checks for Saturday and Sunday. If the due date is a holiday where your client is, expect the money a day or two later."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Directive 2011/7/EU on combating late payment in commercial transactions, article 3 (EUR-Lex)",
+        "url": "https://eur-lex.europa.eu/eli/dir/2011/7/oj/eng",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "invoice_number",
+    "slug": "invoice-number-generator",
+    "name": "Invoice number generator",
+    "short": "Build an invoice numbering format with a prefix, year and client code, and see your next five numbers.",
+    "group": "Invoice basics",
+    "icon": "Hash",
+    "title": "Invoice Number Generator: Format & Next Numbers | Invoicor",
+    "meta_description": "Free invoice number generator: choose a prefix, separator, year, client code and padding, then copy your next five invoice numbers. Runs in your browser.",
+    "h1": "Invoice number generator",
+    "subtitle": "Decide how your invoice numbers look and see the next five in that format, ready to copy. Set the format once, then keep counting.",
+    "sections": [
+      {
+        "title": "How a number is put together",
+        "paragraphs": [
+          "The parts always come in the same order: prefix, year, client code, then the running number, with your separator between them. Prefix INV, separator '-', year as YYYY, client code ACME, starting number 42 and 4 digits gives INV-2026-ACME-0042, followed by 0043, 0044, 0045 and 0046. Leave the client code empty and the first number is INV-2026-0042; switch to YY and it becomes INV-26-0042.",
+          "Digits only adds leading zeros. With 4 digits, 42 prints as 0042, and 10000 still prints in full. Numbers of equal length sort in the right order in a folder or a spreadsheet, which saves you hunting for invoice 0100 between 0010 and 0011."
+        ]
+      },
+      {
+        "title": "What the rules ask for",
+        "paragraphs": [
+          "For VAT invoices in the EU, Directive 2006/112/EC, article 226(2), requires 'a sequential number, based on one or more series, which uniquely identifies the invoice'. Two invoices with the same number, or numbers that jump around, are among the first things an auditor notices. In the UK, GOV.UK lists 'a unique identification number' among the things every invoice must include.",
+          "The words 'one or more series' are why a separate series per year or per prefix can be acceptable, but national rules differ on how much freedom you get. Before you start a series per client, ask your tax authority or your accountant."
+        ]
+      },
+      {
+        "title": "Choosing a format you can keep",
+        "paragraphs": [
+          "Pick the format before your first invoice and stick with it. A year in the number makes a fresh count each January look tidy (INV-2027-0001), but only if your country accepts a yearly series, and the running number must never repeat within it. Keep it short, too: clients often type your invoice number into the reference of their bank transfer, and every extra character is a chance for a typo that makes the payment hard to match."
+        ]
+      },
+      {
+        "title": "Mistakes that break a sequence",
+        "paragraphs": [
+          "Never reuse the number of a cancelled invoice. Keep that invoice, cancel it with a credit note that has its own number, and issue a new invoice with the next number. Don't keep two counters, say one on your laptop and one on your phone, or you will sooner or later send the same number twice. This page shows what the next numbers will be, but it does not keep count for you."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can my first invoice start at a number other than 1?",
+        "answer": "The generator lets you start anywhere. Whether your tax authority minds depends on the country; what every rule cares about is that each number is used once and the series carries on without repeats."
+      },
+      {
+        "question": "Should the year be part of the number?",
+        "answer": "It helps when you look back over several years and makes a yearly restart obvious. If your country expects one unbroken series, keep counting across January even with the year in front: INV-2026-0187 is then followed by INV-2027-0188."
+      },
+      {
+        "question": "Which separator is best?",
+        "answer": "A hyphen is the safest choice. A slash can't be used in file names on most computers, which is awkward when you save each invoice as a PDF named after its number."
+      },
+      {
+        "question": "I sent an invoice with a mistake. Can I fix it and keep the number?",
+        "answer": "Don't edit an invoice that has already been sent and send it again under the same number. Cancel it with a credit note and issue a corrected invoice with the next number, so both versions stay on record."
+      },
+      {
+        "question": "Does this tool remember my last number?",
+        "answer": "No. It runs in your browser and forgets everything when you close the page. Write down the last number you used, or let invoicing software keep the count."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Council Directive 2006/112/EC, article 226 (EUR-Lex)",
+        "url": "https://eur-lex.europa.eu/eli/dir/2006/112/oj/eng",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "GOV.UK: Invoicing and taking payment from customers, what invoices must include",
+        "url": "https://www.gov.uk/invoicing-and-taking-payment-from-customers/invoices-what-they-must-include",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "prorated",
+    "slug": "prorated-invoice-calculator",
+    "name": "Prorated invoice calculator",
+    "short": "Bill part of a month or a year: enter the price, the dates and a method, and see the amount with every step.",
+    "group": "Invoice basics",
+    "icon": "CalendarRange",
+    "title": "Prorated Invoice Calculator: Partial Months | Invoicor",
+    "meta_description": "Free prorated invoice calculator: a monthly or yearly price, start and end dates and a method (actual days, 30-day months, 365-day rate) give the amount.",
+    "h1": "Prorated invoice calculator",
+    "subtitle": "Charge for part of a period: a client who starts mid-month, a contract that ends early, a service added halfway through. Enter the price, the dates and a method, and see the amount to invoice with each step shown.",
+    "sections": [
+      {
+        "title": "Three ways to count days",
+        "paragraphs": [
+          "Both the start date and the end date count as days used. Actual days prices each month by its own length, so a day in October is 1/31 of the monthly price and a day in November is 1/30. 30-day months treat every month as 30 days: a whole month always costs the full price, and the 31st counts as the 30th. Daily rate from 365 days takes the yearly price, 12 times the monthly one, divided by 365, so every day costs the same."
+        ]
+      },
+      {
+        "title": "One example, three answers",
+        "paragraphs": [
+          "A 600.00 monthly service from 20 to 31 October 2026 covers 12 days. Actual days: 600.00 × 12 ÷ 31 = 232.26. 30-day months: the 20th to the 30th counts as 11 days, 600.00 × 11 ÷ 30 = 220.00. Daily rate from 365 days: 7,200.00 ÷ 365 × 12 = 236.71. Each is defensible, and they differ by 16.71 on one invoice. Pick one method, write it into your contract, and use it every time."
+        ]
+      },
+      {
+        "title": "Yearly prices and periods across months",
+        "paragraphs": [
+          "With a yearly price the calculator works month by month on a twelfth of it. A 2,400.00 yearly licence from 10 March to 30 April 2026 is 22 days of March plus all of April. Actual days: 200.00 × 22 ÷ 31 + 200.00 = 341.94. 30-day months: 140.00 + 200.00 = 340.00. Daily rate: 2,400.00 ÷ 365 × 52 = 341.92. The steps list each month's days and amount, ready to copy into the line description."
+        ]
+      },
+      {
+        "title": "On the invoice",
+        "paragraphs": [
+          "Name the period on the line so the client can check it: 'Support, 20 to 31 October 2026 (12 of 31 days)'. The Put on an invoice button opens the free invoice generator with the amount on one line. When a client changes plan mid-period, bill the new plan's prorated amount and credit the unused part of the old one as separate figures; netting them in one number makes both hard to check."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Which method is fairest?",
+        "answer": "Actual days follows the calendar exactly, but makes a day in February dearer than a day in March. 30-day months keep every whole month at the full price. The 365-day rate gives each day the same price. Use what your contract says; if it says nothing, agree a method with the client before the first invoice."
+      },
+      {
+        "question": "Is the end date included?",
+        "answer": "Yes. 20 to 31 October is 12 days, not 11. If the service stops at the start of a day, enter the day before as the end date."
+      },
+      {
+        "question": "How does February work with 30-day months?",
+        "answer": "A period that runs to the end of February counts up to the 30th, so a whole February costs the full monthly price, and 15 to 28 February counts as 16 days out of 30."
+      },
+      {
+        "question": "What is the daily price of a yearly fee?",
+        "answer": "With the 365-day method, the yearly price divided by 365: 2,400.00 a year is about 6.58 a day. The calculator multiplies before it rounds, so a long period doesn't drift by a few cents."
+      },
+      {
+        "question": "What about leap years?",
+        "answer": "The daily rate always divides by 365. Actual days uses each month's real length, so February 2028 counts 29 days."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "key": "discount",
+    "slug": "discount-calculator",
+    "name": "Discount calculator",
+    "short": "Take a percentage or fixed discount off a price before tax and see the new subtotal, tax and total.",
+    "group": "Pricing and discounts",
+    "icon": "BadgePercent",
+    "title": "Discount Calculator for Invoices: Before Tax | Invoicor",
+    "meta_description": "Free discount calculator for invoices: take a % or a fixed amount off the price before tax and get the discount, new subtotal, tax and total in one step.",
+    "h1": "Discount calculator",
+    "subtitle": "Take a percentage or a fixed amount off a price, then add tax to what is left. You get the discount, the new subtotal, the tax and the total for your invoice.",
+    "sections": [
+      {
+        "title": "Discount first, then tax",
+        "paragraphs": [
+          "The calculator takes the discount off the price excluding tax and works out the tax on the reduced subtotal. A 1,250.00 job with 10% off and a 20% tax rate: discount 125.00, subtotal 1,125.00, tax 225.00, total 1,350.00. A fixed discount of 100.00 on the same job gives a subtotal of 1,150.00, tax of 230.00 and a total of 1,380.00."
+        ]
+      },
+      {
+        "title": "The same discount off the total including tax",
+        "paragraphs": [
+          "The calculator also shows what happens if the discount comes off the tax-inclusive total instead. With a percentage it makes no difference: 10% off 1,500.00 is 1,350.00 either way. With a fixed amount it does. 100.00 off 1,500.00 leaves 1,400.00, so the client saves 100.00 rather than 120.00, and the tax inside that total is 233.33 instead of 230.00. Agree which one you mean before you write 'less 100' on a quote."
+        ]
+      },
+      {
+        "title": "How a discount should appear on the invoice",
+        "paragraphs": [
+          "EU VAT law leaves price discounts granted at the time of supply out of the taxable amount, so tax is charged on the discounted price (Directive 2006/112/EC, article 79(b)). An EU VAT invoice must also show the unit price excluding VAT and any discounts or rebates not already included in it (article 226(8)). One clear way is a single line at the reduced price with the discount named in the description, such as 'Website redesign, 10% loyalty discount'. The Put on an invoice button sends the discounted price to the generator as one line, ready for that description."
+        ]
+      },
+      {
+        "title": "Pitfalls",
+        "paragraphs": [
+          "Don't take a discount off a tax-inclusive total and then add tax again on top: you end up discounting the tax and charging it twice. Round at each step, as the calculator does to the cent, so the lines on your invoice add up exactly. A fixed discount larger than the price is capped at the price, so the subtotal never drops below zero."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How do I work out a 15% discount?",
+        "answer": "Multiply the price by 0.15 and subtract the result. 15% off 840.00 is 126.00, leaving 714.00. Then add tax to 714.00, not to 840.00."
+      },
+      {
+        "question": "My prices include tax. What do I enter?",
+        "answer": "Enter the price without tax. If you only know the tax-inclusive price, take the tax out first with the VAT calculator, then come back with the net figure."
+      },
+      {
+        "question": "Percentage or fixed amount: which is better?",
+        "answer": "A percentage scales with the job and reads the same before and after tax. A fixed amount is easier to promise ('100 off your first project') but, as shown above, it changes the total depending on whether it comes off before or after tax."
+      },
+      {
+        "question": "Is an early payment discount the same thing?",
+        "answer": "No. A discount for paying early depends on when the client pays, so it isn't known when you issue the invoice. For terms like 2/10 net 30 there is a separate early payment discount calculator."
+      },
+      {
+        "question": "Can I show the full price and the discount separately?",
+        "answer": "Many invoices do: the full price on one line, the discount on the next. The calculator gives you every figure either layout needs; its button uses the simpler one, a single line at the discounted price."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Council Directive 2006/112/EC, articles 79 and 226 (EUR-Lex)",
+        "url": "https://eur-lex.europa.eu/eli/dir/2006/112/oj/eng",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "markup",
+    "slug": "markup-calculator",
+    "name": "Markup calculator",
+    "short": "Turn a cost and a markup percentage into a selling price, or work out the markup from a cost and a price.",
+    "group": "Pricing and discounts",
+    "icon": "Tag",
+    "title": "Markup Calculator: Cost to Selling Price | Invoicor",
+    "meta_description": "Free markup calculator: add a markup % to your cost to get the price, profit and resulting margin, or find the markup between a cost and a price.",
+    "h1": "Markup calculator",
+    "subtitle": "Start from what something costs you and add your markup to get the price to charge. Or enter a cost and a price to see the markup between them.",
+    "sections": [
+      {
+        "title": "Markup is added to the cost",
+        "paragraphs": [
+          "Markup is profit measured against cost. Price = cost × (1 + markup ÷ 100). Parts that cost you 80.00, sold with a 50% markup, go for 120.00 and earn 40.00. The calculator also shows the margin that price gives, 33.33%, because the same 40.00 is a smaller share of the price than of the cost."
+        ]
+      },
+      {
+        "title": "From a cost and a price back to the markup",
+        "paragraphs": [
+          "Enter both and it works the other way: markup = (price - cost) ÷ cost × 100. Bought for 80.00 and sold for 100.00 is 20.00 profit, a 25% markup and a 20% margin. Handy when a supplier puts a price up and you want to know what your current selling price still earns."
+        ]
+      },
+      {
+        "title": "Where markup shows up on an invoice",
+        "paragraphs": [
+          "Tradespeople and contractors often pass materials on with a markup: the client sees your price, not your cost. The Put on an invoice button sends that marked-up price to the free invoice generator as the unit price. If your contract says materials are billed at cost plus 15%, that is a markup the client may check against receipts, so keep them with the job file."
+        ]
+      },
+      {
+        "title": "Markup or margin?",
+        "paragraphs": [
+          "Both describe the same profit from different sides, and confusing them is the classic pricing error. A 30% markup is only a 23.08% margin. If your goal is to keep a set share of every sale, for example 30% of the price, use the profit margin calculator, which works out the price from the margin directly."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How do I add a 25% markup?",
+        "answer": "Multiply the cost by 1.25. A cost of 360.00 becomes a price of 450.00, which is 90.00 profit."
+      },
+      {
+        "question": "Why is the margin always lower than the markup?",
+        "answer": "Both divide the same profit, but margin divides it by the price, which is larger than the cost. A 100% markup doubles the cost and gives a 50% margin."
+      },
+      {
+        "question": "Can a markup be more than 100%?",
+        "answer": "Yes. A 150% markup on an item that costs 20.00 gives a price of 50.00. A margin, on the other hand, can never reach 100%."
+      },
+      {
+        "question": "Should I mark up the cost before or after tax?",
+        "answer": "Use the cost without any VAT or sales tax you can reclaim; tax you can't reclaim is part of your cost. Then add the tax that applies to your own sale on the invoice."
+      },
+      {
+        "question": "Does the markup cover my overheads?",
+        "answer": "Only if you build them in. The calculator counts profit as price minus the cost you enter. If rent, insurance and your own hours aren't in that cost, a healthy-looking markup can still lose money."
+      },
+      {
+        "question": "What markup gives me a 25% margin?",
+        "answer": "Markup = margin ÷ (1 - margin). A 25% margin needs a 33.33% markup, and a 50% margin needs 100%. If you think in margins, the profit margin calculator does this step for you and goes straight to the price."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "key": "margin",
+    "slug": "profit-margin-calculator",
+    "name": "Profit margin calculator",
+    "short": "See the margin, profit and markup between a price and a cost, or find the price that hits a target margin.",
+    "group": "Pricing and discounts",
+    "icon": "PiggyBank",
+    "title": "Profit Margin Calculator: Margin, Price, Markup | Invoicor",
+    "meta_description": "Free profit margin calculator: enter a price and cost to get margin %, profit and markup, or enter a cost and a target margin to get the price to charge.",
+    "h1": "Profit margin calculator",
+    "subtitle": "Find out how much of each sale you keep, or set a price from the margin you want. Profit, margin and markup side by side.",
+    "sections": [
+      {
+        "title": "Margin is profit as a share of the price",
+        "paragraphs": [
+          "Margin = (price - cost) ÷ price × 100. A project billed at 2,400.00 that cost you 1,500.00 in subcontractors and materials leaves 900.00 profit: a 37.5% margin. The same figures are a 60% markup, because 900.00 is 60% of the cost. You can always convert one into the other: divide the margin by what is left of the price after it, so 37.5% ÷ 62.5% = 60%."
+        ]
+      },
+      {
+        "title": "Pricing from a target margin",
+        "paragraphs": [
+          "To keep a set share of every sale, divide the cost by (1 - margin ÷ 100). For a 40% margin on 1,500.00 of cost: 1,500.00 ÷ 0.60 = 2,500.00, which is 1,000.00 profit and a 66.67% markup. Adding 40% to the cost would give only 2,100.00, a 28.57% margin. That gap is why the calculator asks which number you are aiming for."
+        ]
+      },
+      {
+        "title": "Check it when you quote, not after",
+        "paragraphs": [
+          "Run the numbers while you price the job. Once you know the price that gives your margin, the Put on an invoice button opens the free invoice generator with it as the unit price. If you also give a discount, check the margin on the reduced price: 10% off 2,500.00 is 2,250.00, and on 1,500.00 of cost that is a 33.33% margin, not 40%."
+        ]
+      },
+      {
+        "title": "What this margin leaves out",
+        "paragraphs": [
+          "This is the gross margin on one sale: price minus the direct cost you enter. Your time, software, insurance and tax on profits are not in it unless you add them to the cost, so a good margin per job can still add up to a thin year. To go the other way, starting from cost and adding a percentage, use the markup calculator."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is a good profit margin?",
+        "answer": "There is no single figure. It depends on your trade, how much of the price is materials and how much of your own time goes unpaid. Comparing your margin across your own jobs over a year tells you more than any industry average."
+      },
+      {
+        "question": "Can a margin be 100% or more?",
+        "answer": "No. A 100% margin would mean the cost is zero. The calculator won't accept a target of 100% or more, because no price can reach it."
+      },
+      {
+        "question": "What is the difference between margin and markup?",
+        "answer": "Same profit, different base. Margin divides the profit by the price; markup divides it by the cost. A 200.00 sale that cost 150.00 makes 50.00: a 25% margin and a 33.33% markup."
+      },
+      {
+        "question": "Should tax be in the price and cost?",
+        "answer": "Leave out the VAT or sales tax you charge your client; you collect it, you don't earn it. On the cost side, include tax only if you can't reclaim it."
+      },
+      {
+        "question": "What happens if the cost is higher than the price?",
+        "answer": "The calculator shows the profit and the margin as negative numbers, so a loss-making price is obvious before it reaches an invoice."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "key": "deposit",
+    "slug": "deposit-calculator",
+    "name": "Deposit calculator",
+    "short": "Work out a deposit and the balance left on a job, then open the deposit and final invoices in one click each.",
+    "group": "Pricing and discounts",
+    "icon": "HandCoins",
+    "title": "Deposit Calculator: Deposit and Balance Invoices | Invoicor",
+    "meta_description": "Free deposit calculator for jobs: enter the total and a % or amount to get the deposit and balance, then open the deposit invoice and the final invoice.",
+    "h1": "Deposit calculator",
+    "subtitle": "Enter the job total and the deposit you want up front, as a percentage or an amount. You get the deposit, the balance left to pay, and an invoice for each.",
+    "sections": [
+      {
+        "title": "Deposit and balance",
+        "paragraphs": [
+          "Deposit = total × percentage ÷ 100, and balance = total - deposit. A 4,800.00 kitchen fit-out with a 30% deposit means 1,440.00 up front and 3,360.00 at the end. Enter an amount instead, say 1,000.00, and the calculator shows what share that is, 20.83%, with 3,800.00 left to pay."
+        ]
+      },
+      {
+        "title": "Two invoices, two buttons",
+        "paragraphs": [
+          "The first button opens the free invoice generator with one line, 'Deposit (30%) for kitchen fit-out', at 1,440.00. The second opens the final invoice with 'Balance for kitchen fit-out: total 4,800.00 less deposit 1,440.00' at 3,360.00, so the client sees the deposit was counted. Each invoice gets its own number. For a layout made for this, see the deposit invoice template at the deposit invoice template."
+        ]
+      },
+      {
+        "title": "Tax on a deposit",
+        "paragraphs": [
+          "In the EU, where a payment is made before the goods or services are supplied, VAT becomes chargeable when you receive it, on the amount received (Directive 2006/112/EC, article 65), and a payment on account from a business needs its own invoice (article 220). Member states may set a different moment in some cases (article 66), so check locally. In practice: enter the job total excluding tax and set the rate in the generator. The deposit invoice then carries tax on 1,440.00 and the final invoice on 3,360.00."
+        ]
+      },
+      {
+        "title": "Pitfalls",
+        "paragraphs": [
+          "If you write the final invoice for the full 4,800.00, deduct the deposit and the tax already charged on it, or the client pays tax twice; the balance line from the second button avoids that. Say on the quote whether the deposit is refundable and what happens to it if the client cancels. The calculator splits the money, it can't settle that for you."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How big should a deposit be?",
+        "answer": "Big enough to cover what you spend before the job starts, such as materials you order for the client, and the risk you can't afford to carry. There is no single right percentage."
+      },
+      {
+        "question": "Is a deposit the same as a retainer?",
+        "answer": "Not quite. A deposit is part of the price of one job and is counted against the final invoice. A retainer usually pays in advance for ongoing time or availability, and is invoiced per period."
+      },
+      {
+        "question": "Can I take more than one advance payment?",
+        "answer": "This calculator handles one deposit and one balance. For staged payments, run it once per stage. For progress billing on a US construction contract, use the retainage calculator."
+      },
+      {
+        "question": "Is this for rent or bank deposits?",
+        "answer": "No. It splits the price of work you will invoice. A rental security deposit or a savings deposit follows different rules and isn't invoiced this way."
+      },
+      {
+        "question": "What if the job total changes after the deposit?",
+        "answer": "Keep the deposit invoice as it is and run the calculator again with the new total and the deposit already paid as an amount. The balance invoice then uses the new figures."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Council Directive 2006/112/EC, articles 65, 66 and 220 (EUR-Lex)",
+        "url": "https://eur-lex.europa.eu/eli/dir/2006/112/oj/eng",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "retainage",
+    "slug": "retainage-calculator",
+    "name": "Retainage calculator",
+    "short": "Work out retainage, the amount earned to date and the current payment due on a construction pay application.",
+    "group": "Pricing and discounts",
+    "icon": "HardHat",
+    "title": "Retainage Calculator for Pay Applications | Invoicor",
+    "meta_description": "Free retainage calculator for US construction: contract value, % complete, retainage % and previous billing give the current payment due, G702 style.",
+    "h1": "Retainage calculator",
+    "subtitle": "For progress billing on US construction jobs: enter the contract value, how far along the work is, the retainage rate and what you've already billed. Get the current payment due, worked out the way an AIA G702 pay application does it.",
+    "sections": [
+      {
+        "title": "The math, step by step",
+        "paragraphs": [
+          "Work completed to date = contract value × percent complete. Retainage held = work completed × retainage rate. Earned less retainage = work completed - retainage. Current payment due = earned less retainage - previous billings net of retainage. On a $250,000 contract that is 40% complete, with 10% retainage and $63,000 billed before: $100,000 completed, $10,000 held, $90,000 earned less retainage, and $27,000 due now. The calculator also shows the $150,000 of work still to do.",
+          "The $63,000 is what was billed after retainage: the previous application was at 28% complete, $70,000 of work less $7,000 held."
+        ]
+      },
+      {
+        "title": "How it lines up with AIA G702",
+        "paragraphs": [
+          "AIA Document G702, Application and Certificate for Payment, follows the same chain: line 4, total completed and stored to date; line 5, retainage; line 6, total earned less retainage (line 4 minus line 5); line 7, less previous certificates for payment; line 8, current payment due. The architect certifies the amount and may certify a different figure than you applied for. This calculator uses one percent complete for the whole contract. It does not replace the G703 continuation sheet, which tracks each line of the schedule of values and stored materials separately."
+        ]
+      },
+      {
+        "title": "Limits on retainage",
+        "paragraphs": [
+          "The rate comes from your contract, within the law. On federal contracts, FAR 32.103 lets a contracting officer withhold retainage when progress is not satisfactory, says it shall not exceed 10 percent of the approved estimated amount in the progress payment, and requires retained amounts to be paid promptly once the contract is complete. States set their own rules for public works. Texas, for example, caps retainage on public works contracts at 10% when the contract is under $5 million and 5% at $5 million or more, with some exceptions (Texas Government Code section 2252.032). Check the law where the project is, and your contract, before entering a rate."
+        ]
+      },
+      {
+        "title": "Pitfalls",
+        "paragraphs": [
+          "Use the contract sum to date, including approved change orders, not the original contract value. Enter previous billings net of retainage, the amounts actually certified, or the retainage gets deducted twice. Retainage is not a discount: it is billed when the contract allows its release, often at substantial completion. If you bill without a G702, the Put on an invoice button puts the current payment due on an invoice as one line."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is retainage?",
+        "answer": "A share of each progress payment the owner holds back until the work is finished, as security that the contractor completes the job and fixes defects. It is paid later under the terms of the contract."
+      },
+      {
+        "question": "Is retainage taken on the whole contract or on work completed?",
+        "answer": "On work completed to date, so it grows as the job moves along. At 40% complete with 10% retainage on $250,000, $10,000 is held; at 100% complete it would be $25,000."
+      },
+      {
+        "question": "What does 'net of retainage' mean for previous billings?",
+        "answer": "The amounts approved in earlier applications after retainage was taken off. On a G702 that is line 7, less previous certificates for payment."
+      },
+      {
+        "question": "Can retainage go down near the end of a job?",
+        "answer": "Some contracts and laws allow it. FAR 32.103, for instance, says the amount may be adjusted as the contract approaches completion. Enter the rate that applies to this application."
+      },
+      {
+        "question": "Do subcontractors deal with retainage too?",
+        "answer": "Often, because a general contractor may hold back from subcontractors what the owner holds back from them. The math is the same; enter your subcontract value and rate."
+      }
+    ],
+    "sources": [
+      {
+        "title": "AIA Document G702-1992, Application and Certificate for Payment (AIA preview)",
+        "url": "https://contractdocs.aia.org/PreviewFiles/Preview_G702-1992.pdf",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "AIA Contract Documents: Instructions, G702-1992 Application and Certificate for Payment",
+        "url": "https://help.aiacontracts.com/hc/en-us/articles/1500009308242",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Federal Acquisition Regulation 32.103, Progress payments under construction contracts",
+        "url": "https://www.acquisition.gov/far/32.103",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Texas Government Code, chapter 2252, section 2252.032 Retainage",
+        "url": "https://statutes.capitol.texas.gov/Docs/GV/htm/GV.2252.htm",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "sales_tax",
+    "slug": "sales-tax-calculator",
+    "name": "Sales tax calculator",
+    "short": "Add US sales tax to a price at your combined state and local rate, or take the tax out of a total.",
+    "group": "Pricing and discounts",
+    "icon": "Receipt",
+    "title": "Sales Tax Calculator: Add or Remove Sales Tax | Invoicor",
+    "meta_description": "Free US sales tax calculator: enter an amount and your combined state and local rate to get tax and total, or back the tax out of a tax-inclusive price.",
+    "h1": "Sales tax calculator",
+    "subtitle": "Enter an amount and the combined sales tax rate where the sale is taxed. See the tax and the total, or work backward from a total to the price before tax.",
+    "sections": [
+      {
+        "title": "Adding sales tax",
+        "paragraphs": [
+          "Tax = amount × rate ÷ 100, rounded to the cent, and total = amount + tax. A $1,200.00 job taxed at 8.25% has $99.00 in tax and a $1,299.00 total. With several taxable items, add them up first and apply the rate to the subtotal; rounding the tax line by line can leave the total a cent or two off."
+        ]
+      },
+      {
+        "title": "Backing tax out of a total",
+        "paragraphs": [
+          "When a price already includes tax, divide by 1 plus the rate: $541.25 ÷ 1.0825 = $500.00 before tax, so the tax is $41.25. Subtracting 8.25% of $541.25 would give $496.60, which is wrong. Use this when you quoted a customer an all-in price and need the tax on the invoice."
+        ]
+      },
+      {
+        "title": "Why you type the rate yourself",
+        "paragraphs": [
+          "In the US, sales tax is set by states, and many let cities, counties and special districts add their own. Texas, for example, charges a 6.25% state rate, and local jurisdictions can add up to 2%, for a maximum combined rate of 8.25%. The rate that applies depends on where the sale is taxed, and whether what you sell is taxable at all varies by state, especially for services. That is too much to guess from a dropdown, so there are no state presets here: look up the combined rate with your state revenue department and enter it."
+        ]
+      },
+      {
+        "title": "On the invoice",
+        "paragraphs": [
+          "Show the subtotal, the rate, the tax and the total as separate lines, so the customer can see exactly what goes to tax. The free invoice generator and the Invoicor app use one tax rate per invoice, so if a sale mixes taxable and exempt items, put them on separate invoices. Invoicing a customer in a VAT country? Use the VAT calculator instead."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How do I find my combined sales tax rate?",
+        "answer": "Start with the revenue department of the state where the sale is taxed. The combined rate is the state rate plus every local rate that applies at that location, which is why two addresses in one state can have different rates."
+      },
+      {
+        "question": "Do I charge sales tax on services?",
+        "answer": "It depends on the state and the service. Some states tax many services, others very few. Check with your state before you add tax to a service invoice."
+      },
+      {
+        "question": "Do I charge sales tax to customers in other states?",
+        "answer": "That depends on whether you are required to collect in their state, and each state sets its own rules. If you are not sure, ask that state's revenue department or an accountant before you invoice."
+      },
+      {
+        "question": "How is the tax rounded?",
+        "answer": "To the nearest cent, with half a cent rounded up. If your state publishes its own rounding rule, follow it."
+      },
+      {
+        "question": "Is sales tax the same as VAT?",
+        "answer": "No. They work differently and come with different invoice rules. For a sale taxed under VAT, use the VAT calculator, which adds or removes VAT at the standard rates of 19 countries."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Texas Comptroller of Public Accounts: Sales and Use Tax",
+        "url": "https://comptroller.texas.gov/taxes/sales/",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "early_discount",
+    "slug": "early-payment-discount-calculator",
+    "name": "Early payment discount calculator",
+    "short": "Turn terms like 2/10 net 30 into the discounted amount, the last discount day, the due date and the real cost.",
+    "group": "Getting paid",
+    "icon": "Timer",
+    "title": "Early Payment Discount Calculator: 2/10 Net 30 | Invoicor",
+    "meta_description": "Free early payment discount calculator: enter the amount, terms like 2/10 net 30 and the invoice date to get the discount, both dates and the annual cost.",
+    "h1": "Early payment discount calculator",
+    "subtitle": "Enter the invoice amount, the discount terms and the invoice date. See what the client pays if they pay early, the last day for the discount, the final due date, and what skipping the discount costs as a yearly rate.",
+    "sections": [
+      {
+        "title": "Reading 2/10 net 30",
+        "paragraphs": [
+          "The terms read as discount percent, discount days, then net days. 2/10 net 30 means: take 2% off if you pay within 10 days of the invoice date, otherwise pay the full amount within 30 days. A 3,000.00 invoice dated Monday 2 November 2026 on those terms: 60.00 discount, 2,940.00 to pay by Thursday 12 November, or 3,000.00 by Wednesday 2 December."
+        ]
+      },
+      {
+        "title": "The yearly cost of skipping the discount",
+        "paragraphs": [
+          "A client who passes on the discount keeps 2,940.00 for 20 more days and pays 60.00 for the privilege. As a yearly rate: d ÷ (1 - d) × 365 ÷ (net days - discount days) = 0.02 ÷ 0.98 × 365 ÷ 20 = 37.24%. That is a simple rate, not compounded. Set it beside what the client pays to borrow and you see why buyers with cash to spare tend to pay early. 1/10 net 30 works out at 18.43%, and 2/10 net 60 at 14.90%."
+        ]
+      },
+      {
+        "title": "Is it worth offering?",
+        "paragraphs": [
+          "For you, the same figure is the price of being paid 20 days sooner. It makes sense when money now is worth more to you than 2% of the invoice, for example when a big job has tied up cash in materials. Spell out both options and both dates on the invoice so nobody has to calculate: '2% discount, pay 2,940.00 by 12 November 2026; otherwise 3,000.00 due 2 December 2026'."
+        ]
+      },
+      {
+        "title": "Rules worth knowing",
+        "paragraphs": [
+          "US federal agencies count the discount period from the date the vendor puts on the invoice, and take a discount only when it is economically justified (5 CFR 1315.7). In the EU, VAT law leaves discounts for early payment out of the taxable amount (Directive 2006/112/EC, article 79(a)) and lets member states set the conditions for reducing it when a price is cut after the supply (article 90). Countries handle the VAT on an early payment discount in different ways, so ask your accountant how to word it."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do the discount days include weekends?",
+        "answer": "The calculator counts calendar days from the invoice date, weekends included, which is the usual reading of terms like 2/10 net 30. If the last discount day is a Saturday, decide in advance whether a Monday payment still gets the discount."
+      },
+      {
+        "question": "What if the client takes the discount after the deadline?",
+        "answer": "Then they have underpaid, in the example by 60.00, and you can ask for the difference. For US federal agencies, taking a discount late means owing an interest penalty on the unpaid amount (5 CFR 1315.7(b))."
+      },
+      {
+        "question": "Is the 2% taken off the amount with or without tax?",
+        "answer": "The calculator takes it off the amount you enter. Whether that should be the total including tax or the net amount depends on your terms and, in VAT countries, on local rules, so say which on the invoice."
+      },
+      {
+        "question": "Why is the yearly rate so high?",
+        "answer": "Because the discount buys only a few days. There are about 18 periods of 20 days in a year, and the 2% is measured against the 98% the client actually keeps."
+      },
+      {
+        "question": "Is this the same as a normal discount?",
+        "answer": "No. A normal discount is fixed when you issue the invoice; this one depends on when the client pays. For a discount that always applies, use the discount calculator."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Electronic Code of Federal Regulations: 5 CFR 1315.7, Discounts",
+        "url": "https://www.ecfr.gov/current/title-5/chapter-III/subchapter-B/part-1315/section-1315.7",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Council Directive 2006/112/EC, articles 79 and 90 (EUR-Lex)",
+        "url": "https://eur-lex.europa.eu/eli/dir/2006/112/oj/eng",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "paypal_fee",
+    "slug": "paypal-fee-calculator",
+    "name": "PayPal fee calculator",
+    "short": "Work out PayPal's fee on an invoice payment, what you receive, and what to invoice to net a set amount.",
+    "group": "Getting paid",
+    "icon": "Wallet",
+    "title": "PayPal Fee Calculator for Invoices | Invoicor",
+    "meta_description": "PayPal fee calculator: pick your country, payment type and amount to see the fee and your net, or what to invoice to receive a set sum. Rates from PayPal.",
+    "h1": "PayPal fee calculator",
+    "subtitle": "Pick the country of your PayPal account, how the client pays and the amount. You get PayPal's fee, the amount you keep, and the invoice total that leaves you with the sum you want.",
+    "sections": [
+      {
+        "title": "How PayPal works out the fee",
+        "paragraphs": [
+          "PayPal takes a percentage of the payment plus a fixed fee in the currency you receive. On a US account, an invoice paid through PayPal Checkout, Venmo or PayPal Guest Checkout costs 3.49% + $0.49, and the same invoice paid by card, Apple Pay or another wallet costs 2.99% + $0.49 (PayPal US fee page, last updated 4 November 2026).",
+          "Worked example: a $500 invoice paid from a PayPal account. 3.49% of $500 is $17.45, plus $0.49 makes a $17.94 fee, so $482.06 reaches you. Paid by card, the fee is $14.95 + $0.49 = $15.44 and you keep $484.56. A payer outside the US adds 1.50%, so a PayPal Checkout payment costs 4.99%: $24.95 + $0.49 = $25.44."
+        ]
+      },
+      {
+        "title": "Rates differ a lot by country",
+        "paragraphs": [
+          "The calculator follows each country's own PayPal fee page, and they are not alike. In the UK the standard commercial rate is 2.9% + £0.30, plus 1.29% when the payer is in the EEA and 1.99% from other markets. Germany charges 2.99% + €0.39 for PayPal Checkout and nothing extra for payers in the EEA. The Netherlands and Italy list 3.40% + €0.35, France, Spain and Portugal 2.90% + €0.35, Poland 2.90% + PLN 1.35, Sweden 3.40% + SEK 3.25, Denmark 3.40% + DKK 2.60, Norway 3.40% + NOK 2.80, Australia 2.90% + A$0.30 with 1.00% for international payments, and Canada 2.90% + C$0.30 with 0.80% extra from the US and 1.00% from elsewhere.",
+          "Outside the US, those pages show no separate invoicing line, so the general commercial rate is used. Some European pages list a lower rate for a card payment from someone without a PayPal account (1.2% in the UK, France, Spain, Italy and Portugal, 1.80% in the Netherlands, 1.90% in Sweden, Denmark, Norway and Poland), but PayPal decides which category a payment falls into. All figures are standard rates; the UK page also offers an optional tiered plan for higher volumes."
+        ]
+      },
+      {
+        "title": "How much to invoice to receive a set amount",
+        "paragraphs": [
+          "To end up with a fixed sum, add the fixed fee and divide by one minus the percentage: (X + fixed) / (1 - percent). To net exactly $500 from a US PayPal Checkout payment: (500 + 0.49) / (1 - 0.0349) = $518.59. Check it: 3.49% of $518.59 is $18.10, plus $0.49 is $18.59, leaving $500.00. Round up to the next cent, never down.",
+          "Currency conversion comes on top. When PayPal converts money it adds a spread to the exchange rate: 3% on the UK, German, Dutch, French and Australian pages for business conversions, and 3.00% or 4.00% on the US and Canadian pages depending on the kind of transaction."
+        ]
+      },
+      {
+        "title": "Can you pass the fee on to your client?",
+        "paragraphs": [
+          "Often not when the client is a consumer. In the EU, traders may not charge consumers extra for paying by credit or debit card; business and corporate cards are an exception, limited to your actual cost. In the UK it has been unlawful since 13 January 2018 to add a surcharge for paying by card or through payment systems like PayPal. Other countries and business clients have their own rules, so check where you and your client are before adding a fee line."
+        ]
+      },
+      {
+        "title": "Putting your PayPal link on an Invoicor invoice",
+        "paragraphs": [
+          "Invoicor makes the invoice; it does not take payments or touch the money. Create the payment in PayPal, copy the link, and paste it into the payment link field in the app or in the free invoice generator. Your client pays PayPal directly, and the fee stays between you and PayPal. Put on an invoice adds the amount you worked out as one line."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is the PayPal fee charged on the tax as well?",
+        "answer": "Yes. The percentage applies to the whole amount the client pays, so on an invoice with VAT or sales tax the fee is worked out on the total including tax."
+      },
+      {
+        "question": "Which fixed fee applies if I invoice in another currency?",
+        "answer": "The fixed fee depends on the currency you receive. A US account pays €0.39, £0.39, A$0.59 or C$0.59 per invoice payment in those currencies; a UK account pays €0.35 or $0.30."
+      },
+      {
+        "question": "Is there a cheaper way to be paid through a US PayPal invoice?",
+        "answer": "PayPal lists Pay by Bank (ACH) on invoices at 1%, capped at $10.00 per transaction, against 2.99% or more for cards and PayPal Checkout."
+      },
+      {
+        "question": "Why does my PayPal activity show a different fee?",
+        "answer": "Your account may have its own pricing, or the payment came by another method, from abroad, or with conversion. PayPal also updates its pages; the date checked is under sources."
+      }
+    ],
+    "sources": [
+      {
+        "title": "PayPal US: Merchant fees",
+        "url": "https://www.paypal.com/us/business/paypal-business-fees",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "PayPal UK: Merchant fees",
+        "url": "https://www.paypal.com/uk/business/paypal-business-fees",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "PayPal Germany: Fees",
+        "url": "https://www.paypal.com/de/business/paypal-business-fees",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "PayPal Netherlands: Fees",
+        "url": "https://www.paypal.com/nl/business/paypal-business-fees",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "PayPal France: Fees",
+        "url": "https://www.paypal.com/fr/business/paypal-business-fees",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "PayPal Spain: Merchant fees (PDF, updated 4 November 2026)",
+        "url": "https://www.paypalobjects.com/marketing/ua/pdf/ES/es/es-merchant-fees-04-nov-2026.pdf",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "PayPal Italy: Merchant fees (PDF, updated 4 November 2026)",
+        "url": "https://www.paypalobjects.com/marketing/ua/pdf/IT/it/it-it-merchant-fees-04-nov-2026.pdf",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "PayPal Portugal: Merchant fees (PDF, updated 4 November 2026)",
+        "url": "https://www.paypalobjects.com/marketing/ua/pdf/PT/pt/pt-pt-merchant-fees-4-november-2026.pdf",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "PayPal Poland: Merchant fees (PDF, updated 4 November 2026)",
+        "url": "https://www.paypalobjects.com/marketing/ua/pdf/PL/pl/pl-merchant-fees-4-november-2026.pdf",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "PayPal Sweden: Merchant fees (PDF, updated 4 November 2026)",
+        "url": "https://www.paypalobjects.com/marketing/ua/pdf/SE/sv/se-sv-merchant-fees-4-november-2026.pdf",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "PayPal Denmark: Merchant fees (PDF, updated 4 November 2026)",
+        "url": "https://www.paypalobjects.com/marketing/ua/pdf/DK/da/dk-da-merchant-fees-04-nov-2026.pdf",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "PayPal Norway: Merchant fees (PDF, updated 4 November 2026)",
+        "url": "https://www.paypalobjects.com/marketing/ua/pdf/NO/no/no-no-merchant-fees-04-nov-2026.pdf",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "PayPal Australia: Merchant fees",
+        "url": "https://www.paypal.com/au/business/paypal-business-fees",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "PayPal Canada: Merchant fees",
+        "url": "https://www.paypal.com/ca/business/paypal-business-fees",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Your Europe: Pricing and payments (card surcharges)",
+        "url": "https://europa.eu/youreurope/citizens/consumers/shopping/pricing-payments/index_en.htm",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "GOV.UK: Card surcharge ban means no more nasty surprises for shoppers",
+        "url": "https://www.gov.uk/government/news/card-surcharge-ban-means-no-more-nasty-surprises-for-shoppers",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "stripe_fee",
+    "slug": "stripe-fee-calculator",
+    "name": "Stripe fee calculator",
+    "short": "Stripe's card fee by country and card type, plus the optional Invoicing fee, and what to bill to net a set amount.",
+    "group": "Getting paid",
+    "icon": "CreditCard",
+    "title": "Stripe Fee Calculator with Invoicing Fee | Invoicor",
+    "meta_description": "Stripe fee calculator: card fee by country and card type, plus the Stripe Invoicing 0.4% or 0.5%. See your payout and what to bill to keep a set amount.",
+    "h1": "Stripe fee calculator",
+    "subtitle": "Choose your Stripe country and the kind of card, then add the Stripe Invoicing fee if the payment comes through a Stripe invoice. You see the total fee, the payout, and the amount to bill.",
+    "sections": [
+      {
+        "title": "Two charges when the invoice is a Stripe invoice",
+        "paragraphs": [
+          "A card payment on Stripe costs a percentage plus a fixed amount. When the payment arrives through a Stripe invoice, Stripe Invoicing adds its own percentage per paid invoice: 0.4% on Starter and 0.5% on Plus. Stripe's Invoicing pricing page says it has no fixed fees or setup costs, \"but Stripe Payments pricing will apply\".",
+          "Example on a US account: a $1,000 invoice paid with a US card through Invoicing Starter. Card fee: 2.9% + $0.30 = $29.30. Invoicing fee: 0.4% = $4.00. Total $33.30, so $966.70 is paid out. On Plus the total is $34.30."
+        ]
+      },
+      {
+        "title": "Domestic, international and conversion",
+        "paragraphs": [
+          "In the US and Canada the extras stack on the domestic rate. US: 2.9% + 30¢, plus 1.5% for international cards, 1% if currency conversion is needed and 0.5% for manually entered cards. Canada: 2.9% + C$0.30, plus 0.8% for international cards, 2% for conversion and 0.5% for manual entry.",
+          "Elsewhere Stripe quotes a full rate by where the card was issued. UK accounts: 1.5% + 20p for standard UK cards, 2.8% + 20p for premium UK cards, 2.5% + 20p for EEA cards, 3.15% + 20p for other international cards. EEA accounts (the Irish, German, French and Dutch pages match): 1.5% + €0.25 for standard EEA cards, 2.8% + €0.25 premium, 2.5% + €0.25 UK cards, 3.15% + €0.25 international. Sweden and Denmark price the same cards in kronor: 1.5% + 1.80 kr standard EEA, 2.8% + 1.80 kr premium, 2.5% + 1.80 kr UK, 3.15% + 1.80 kr international. Norway: 2.4% + NOK 2.00 for Norwegian and EEA cards, 3.25% + NOK 2.00 international. Poland: 1.5% + PLN 1.00 standard EEA, 1.9% + PLN 1.00 premium EEA, 2.5% + PLN 1.00 UK, 3.25% + PLN 1.00 international. Australia: 1.65% + A$0.30 domestic and 3.5% + A$0.30 international, GST included, with lower international pricing announced from 1 April 2027. Switzerland: 2.9% + CHF 0.30 for Swiss cards, 3.25% + CHF 0.30 for international ones. Outside the US, conversion adds 2%.",
+          "So the same €2,000 invoice on an Irish account costs €30.25 from a standard EEA card, €63.25 from a US card, and €103.25 from a US card that also needs conversion (5.15% + €0.25)."
+        ]
+      },
+      {
+        "title": "Gross-up: billing so you keep the full amount",
+        "paragraphs": [
+          "Both percentages are charged on the invoice total, so the formula is (X + fixed) / (1 - card percent - invoicing percent). To keep $1,000 from a US card on Starter: 1,000.30 / (1 - 0.029 - 0.004) = 1,000.30 / 0.967 = $1,034.44, rounded up. Check: 2.9% is $30.00, plus $0.30, plus 0.4% ($4.14) makes $34.44, leaving $1,000.00.",
+          "You don't know the client's card until they pay, so gross up for the card you expect and accept a small gap if a premium or foreign card turns up."
+        ]
+      },
+      {
+        "title": "Adding a card fee line",
+        "paragraphs": [
+          "Check the rules first. The EU bars surcharges on consumer credit and debit cards (business cards are an exception, limited to cost), and the UK has banned card surcharges for consumers since January 2018. In the US, card network rules apply: Visa, for one, asks merchants to tell their acquirer 30 days before they start surcharging, and some states add conditions. In Australia the Reserve Bank decided to remove surcharging on eftpos, Mastercard and Visa cards, mostly from 1 October 2026."
+        ]
+      },
+      {
+        "title": "Using a Stripe link with Invoicor",
+        "paragraphs": [
+          "Invoicor doesn't process payments and adds no fee of its own. You can write the invoice in Invoicor and paste a Stripe Payment Link into the payment link field; the client pays on Stripe and Stripe deducts its fee. Payment Links use Stripe's per-transaction pricing, while the Invoicing percentage is charged per paid Stripe invoice; your Stripe dashboard shows what each payment cost. Our comparison of Stripe Invoicing and Invoicor puts the two side by side."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Starter or Plus: which Invoicing fee do I enter?",
+        "answer": "Whichever plan your Stripe account uses. Starter is 0.4% per paid invoice; Plus is 0.5% and adds quotes. Leave it off if the client pays through a link rather than a Stripe invoice."
+      },
+      {
+        "question": "What makes a card premium?",
+        "answer": "Stripe classifies the card, not you. On UK and EEA accounts premium cards cost 2.8% instead of 1.5%."
+      },
+      {
+        "question": "Do I get the fee back if I refund?",
+        "answer": "No. On standard pricing Stripe charges nothing extra to refund a card payment, but the processing and conversion fees from the original payment are not returned."
+      },
+      {
+        "question": "Is ACH cheaper for a US invoice?",
+        "answer": "Stripe lists ACH Direct Debit at 0.8% with a $5.00 cap, so on larger invoices it costs far less than a card."
+      },
+      {
+        "question": "Are these the rates on my account?",
+        "answer": "They are Stripe's standard published rates. Stripe offers custom pricing for large volumes or unusual business models, so your agreement may differ."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Stripe pricing (United States)",
+        "url": "https://stripe.com/pricing",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Stripe Invoicing pricing",
+        "url": "https://stripe.com/invoicing/pricing",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Stripe pricing (United Kingdom)",
+        "url": "https://stripe.com/gb/pricing",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Stripe pricing (Ireland)",
+        "url": "https://stripe.com/ie/pricing",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Stripe pricing (Germany)",
+        "url": "https://stripe.com/de/pricing",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Stripe pricing (Sweden)",
+        "url": "https://stripe.com/se/pricing",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Stripe pricing (Denmark)",
+        "url": "https://stripe.com/dk/pricing",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Stripe pricing (Norway)",
+        "url": "https://stripe.com/no/pricing",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Stripe pricing (Poland)",
+        "url": "https://stripe.com/pl/pricing",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Stripe pricing (Australia)",
+        "url": "https://stripe.com/au/pricing",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Stripe pricing (Canada)",
+        "url": "https://stripe.com/ca/pricing",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Stripe pricing (Switzerland)",
+        "url": "https://stripe.com/ch/pricing",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Stripe Payment Links",
+        "url": "https://stripe.com/checkout/payment-links",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Your Europe: Pricing and payments (card surcharges)",
+        "url": "https://europa.eu/youreurope/citizens/consumers/shopping/pricing-payments/index_en.htm",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "GOV.UK: Card surcharge ban",
+        "url": "https://www.gov.uk/government/news/card-surcharge-ban-means-no-more-nasty-surprises-for-shoppers",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Visa: Regulations and fees (surcharging)",
+        "url": "https://www.visa.com/en-us/support/business/regulation-fees",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Reserve Bank of Australia: Review of Merchant Card Payment Costs and Surcharging (media release, 31 March 2026)",
+        "url": "https://www.rba.gov.au/media-releases/2026/mr-26-10.html",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "square_fee",
+    "slug": "square-fee-calculator",
+    "name": "Square fee calculator",
+    "short": "Square's cut on an invoice paid online, a tap or chip payment, or a keyed card, and what to bill to keep a set amount.",
+    "group": "Getting paid",
+    "icon": "CreditCard",
+    "title": "Square Fee Calculator for Invoices | Invoicor",
+    "meta_description": "Square fee calculator: invoice paid online, card present or keyed in, by country and US plan. See Square's fee, your net and the amount that covers it.",
+    "h1": "Square fee calculator",
+    "subtitle": "Choose your Square country and how the client pays: an invoice paid by card online, a card in person, or a card typed in or saved on file. See Square's cut, your net, and the total that covers it.",
+    "sections": [
+      {
+        "title": "What Square charges on an invoice",
+        "paragraphs": [
+          "Square sets one rate per payment method, and in the US it also depends on your plan. On Square Free, the online rate, which \"applies to card payments made online or through an invoice\", is 3.3% + 30¢. Square Plus ($49 a month per location) and Premium ($149) bring it down to 2.9% + 30¢. A card typed in by hand or charged from a card on file is 3.5% + 15¢ on every plan, and cards issued outside the US add 1.5%.",
+          "Example: a $750 invoice paid online on Square Free. 3.3% of $750 is $24.75, plus $0.30 gives $25.05, so $724.95 is yours. On Plus the fee drops to $21.75 + $0.30 = $22.05. Charge the client's saved card instead and it becomes $26.25 + $0.15 = $26.40."
+        ]
+      },
+      {
+        "title": "Square's invoice rates by country",
+        "paragraphs": [
+          "UK: invoices 2.5%, with 1.5% more for non-UK cards; in person 1.75%; manually entered 2.5%. Canada: an invoice paid online counts as card not present at 2.8% + 30¢; credit cards in person 2.5%, debit in person 0.75% + 7¢, keyed or card on file 3.3% + 15¢, plus 1.5% for cards from outside Canada. Australia: 2.2% for an invoice paid online or keyed in, 1.6% in person for sellers who joined on or after 30 May 2024 (1.9% for earlier sellers on some hardware).",
+          "Ireland: 2.5% + VAT for invoices, 1.75% + VAT in person, 2% + VAT keyed, plus 1.5% + VAT for cards from outside the EU/EEA. France and Spain: invoices 2.5%, manual entry 2%, in person from 1.65% in France and 1.25% + €0.05 in Spain, plus 1.5% for non-EU/EEA cards. Japan: Square Invoices 3.25%, keyed or saved cards 3.75%, in person 2.5% for sellers under ¥30 million a year.",
+          "Two things to watch. Irish percentages are before VAT, so the real cost is higher than the rate shown. And a Square payment link can be priced differently from a Square invoice: the UK page lists online payments at 1.4% + 25p for UK cards against 2.5% for invoices, so check which rate your link uses."
+        ]
+      },
+      {
+        "title": "Gross-up for a Square invoice",
+        "paragraphs": [
+          "Use (X + fixed) / (1 - percent). To keep $750 from an invoice paid online on Square Free: 750.30 / 0.967 = $775.91 after rounding up. Check: 3.3% is $25.61, plus $0.30 is $25.91, and $775.91 - $25.91 = $750.00. With no fixed fee, as on UK invoices at 2.5%, it is simply X / 0.975: £585 / 0.975 = £600."
+        ]
+      },
+      {
+        "title": "Should Square's fee go on the invoice?",
+        "paragraphs": [
+          "A fee line is risky with consumers. The EU allows no extra charge for consumer credit and debit cards, and the UK has banned card surcharges for consumers since 13 January 2018. In Australia the Reserve Bank decided to remove surcharging on eftpos, Mastercard and Visa cards, mostly from 1 October 2026. In the US the card networks and some states set conditions. Business clients can be treated differently, so confirm the rule for your client's location; a slightly higher price or a bank transfer option is the simpler route."
+        ]
+      },
+      {
+        "title": "Square links on an Invoicor invoice",
+        "paragraphs": [
+          "Invoicor has a payment link field for a link you create yourself. Make a Square payment link, paste it into the field in the app or the free invoice generator, and the client pays Square. Invoicor never sees the card or the money and adds no fee. Our comparison of Square Invoices and Invoicor puts the two side by side."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do I need a paid Square plan to send invoices?",
+        "answer": "No. US Square Free costs $0 a month; paid plans lower the online rate. In France an optional Factures Square Plus plan costs €20 excl. VAT a month, and Spain lists an upgrade from €20 + VAT."
+      },
+      {
+        "question": "Is bank transfer cheaper on a US Square invoice?",
+        "answer": "ACH bank transfer on an invoice is 1% with a $1 minimum, capped at $10 on Plus and Premium. The Free plan column shows no cap."
+      },
+      {
+        "question": "Does the fee apply to the sales tax on the invoice?",
+        "answer": "Yes. Square works out its percentage on the full amount charged, tax included, so a taxed invoice pays a little more in fees."
+      },
+      {
+        "question": "Could my rate be lower than this?",
+        "answer": "Possibly. Square offers custom pricing above $250,000 a year in the US and Australia and above £200k in the UK, and long-standing sellers may be on older rates."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Square pricing (US)",
+        "url": "https://squareup.com/us/en/pricing",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Square pricing (UK)",
+        "url": "https://squareup.com/gb/en/pricing",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Square pricing (Canada)",
+        "url": "https://squareup.com/ca/en/pricing",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Square pricing (Australia)",
+        "url": "https://squareup.com/au/en/pricing",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Square pricing (Ireland)",
+        "url": "https://squareup.com/ie/en/pricing",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Square pricing (France)",
+        "url": "https://squareup.com/fr/fr/pricing",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Square pricing (Spain)",
+        "url": "https://squareup.com/es/es/pricing",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Square pricing (Japan)",
+        "url": "https://squareup.com/jp/ja/pricing",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Your Europe: Pricing and payments (card surcharges)",
+        "url": "https://europa.eu/youreurope/citizens/consumers/shopping/pricing-payments/index_en.htm",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "GOV.UK: Card surcharge ban",
+        "url": "https://www.gov.uk/government/news/card-surcharge-ban-means-no-more-nasty-surprises-for-shoppers",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Reserve Bank of Australia: Review of Merchant Card Payment Costs and Surcharging (media release, 31 March 2026)",
+        "url": "https://www.rba.gov.au/media-releases/2026/mr-26-10.html",
+        "checked": "2026-11-29"
+      }
+    ]
+  }
+]

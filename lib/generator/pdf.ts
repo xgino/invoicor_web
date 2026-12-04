@@ -1,4 +1,5 @@
 import type { Draft } from "./draft";
+import { documentName } from "./documents";
 import { fillDraft, loadFillData, loadTemplate } from "./fill";
 
 /**
@@ -63,7 +64,8 @@ export async function makePdf(draft: Draft): Promise<Blob> {
 
     const pdf = new jsPDF({ unit: "mm", format: "a4", orientation: "portrait", compress: true });
     pdf.setProperties({
-      title: `Invoice ${draft.invoice_number}`.trim(),
+      title:
+        `${documentName(draft.document_type ?? "invoice", draft.language)} ${draft.invoice_number}`.trim(),
       creator: "invoicor.com",
     });
     // White underneath, so any transparent pixel stays white (JPEG would turn it black).

@@ -8,16 +8,24 @@
     "hash": "b16e2970bc6b3959"
   },
   "/affiliate": {
-    "updated": "2026-11-18",
-    "hash": "4af0e72654ec8f7e"
+    "updated": "2026-11-30",
+    "hash": "4d2acc57e93643c4"
   },
   "/android": {
     "updated": "2026-11-18",
     "hash": "c81c69cbb7eb8c97"
   },
   "/compare": {
-    "updated": "2026-11-18",
-    "hash": "cc03be4ec1e8bcde"
+    "updated": "2026-11-28",
+    "hash": "734079d7c0babe64"
+  },
+  "/compare/17hats": {
+    "updated": "2026-11-28",
+    "hash": "ddb6efc4a4bd223d"
+  },
+  "/compare/akaunting": {
+    "updated": "2026-11-28",
+    "hash": "7cdaaef3bcd32c3b"
   },
   "/compare/billdu": {
     "updated": "2026-11-18",
@@ -31,6 +39,14 @@
     "updated": "2026-11-18",
     "hash": "78f7aedd7945e275"
   },
+  "/compare/dubsado": {
+    "updated": "2026-11-28",
+    "hash": "8a41fa3f30c3744d"
+  },
+  "/compare/fieldpulse": {
+    "updated": "2026-11-28",
+    "hash": "697e67072253e7d4"
+  },
   "/compare/freshbooks": {
     "updated": "2026-11-18",
     "hash": "be2f3a4c39623339"
@@ -38,6 +54,10 @@
   "/compare/harvest": {
     "updated": "2026-11-18",
     "hash": "628b80aa94942927"
+  },
+  "/compare/hiveage": {
+    "updated": "2026-11-28",
+    "hash": "44a5b6c04f28d16d"
   },
   "/compare/honeybook": {
     "updated": "2026-11-18",
@@ -51,13 +71,33 @@
     "updated": "2026-11-18",
     "hash": "c5b3ca09f388158b"
   },
+  "/compare/invoice-home": {
+    "updated": "2026-11-28",
+    "hash": "b5a46e802e4b70e7"
+  },
   "/compare/invoice-ninja": {
     "updated": "2026-11-18",
     "hash": "53d94a2be401177a"
   },
+  "/compare/invoice-simple": {
+    "updated": "2026-11-28",
+    "hash": "a3a325e1f08155e5"
+  },
   "/compare/invoice2go": {
     "updated": "2026-11-18",
     "hash": "6be7001bc6e14855"
+  },
+  "/compare/invoiceberry": {
+    "updated": "2026-11-28",
+    "hash": "7cfef9013135158a"
+  },
+  "/compare/invoicely": {
+    "updated": "2026-11-28",
+    "hash": "ab1ec8dd74a83a67"
+  },
+  "/compare/invoicera": {
+    "updated": "2026-11-28",
+    "hash": "21c3b1fb31ef0611"
   },
   "/compare/jobber": {
     "updated": "2026-11-18",
@@ -66,6 +106,22 @@
   "/compare/joist": {
     "updated": "2026-11-18",
     "hash": "e602a75853b072a9"
+  },
+  "/compare/kashoo": {
+    "updated": "2026-11-28",
+    "hash": "1ef873055a18e186"
+  },
+  "/compare/moon-invoice": {
+    "updated": "2026-11-28",
+    "hash": "527a948cdf96943b"
+  },
+  "/compare/paypal-invoicing": {
+    "updated": "2026-11-28",
+    "hash": "9335d1f4f1c75cf0"
+  },
+  "/compare/plutio": {
+    "updated": "2026-11-28",
+    "hash": "10c48f5ac7df7465"
   },
   "/compare/quickbooks": {
     "updated": "2026-11-18",
@@ -82,6 +138,14 @@
   "/compare/stripe-invoices": {
     "updated": "2026-11-18",
     "hash": "1ae05c37fc588943"
+  },
+  "/compare/sumup-invoices": {
+    "updated": "2026-11-28",
+    "hash": "85c50b19c294b087"
+  },
+  "/compare/tradify": {
+    "updated": "2026-11-28",
+    "hash": "27430642af9e3b3a"
   },
   "/compare/wave": {
     "updated": "2026-11-18",
@@ -103,33 +167,161 @@
     "updated": "2026-11-28",
     "hash": "0303e3184d714992"
   },
+  "/countries": {
+    "updated": "2026-11-29",
+    "hash": "87c5fca9ff80da51"
+  },
   "/da": {
     "updated": "2026-11-18",
     "hash": "d011b05c4963e3df"
   },
+  "/da/affiliateprogram": {
+    "updated": "2026-11-30",
+    "hash": "2527a1bff8f25405"
+  },
   "/da/android": {
     "updated": "2026-11-18",
     "hash": "fc0f2ed51d886e35"
+  },
+  "/da/brancher": {
+    "updated": "2026-11-30",
+    "hash": "15ca5e0a0a362f05"
+  },
+  "/da/brancher/fakturaprogram-haandvaerker": {
+    "updated": "2026-11-30",
+    "hash": "b68af87208e76c94"
+  },
+  "/da/brancher/faktureringsprogram-elektriker": {
+    "updated": "2026-11-30",
+    "hash": "192d351bdbcf1f87"
+  },
+  "/da/brancher/faktureringsprogram-enkeltmandsvirksomhed": {
+    "updated": "2026-11-30",
+    "hash": "41ca3d3de7b8073f"
+  },
+  "/da/brancher/faktureringsprogram-fotograf": {
+    "updated": "2026-11-30",
+    "hash": "ebea1cd7cefe32a8"
+  },
+  "/da/brancher/faktureringsprogram-freelancer": {
+    "updated": "2026-11-30",
+    "hash": "fac2db1d7e524bde"
+  },
+  "/da/brancher/faktureringsprogram-grafisk-designer": {
+    "updated": "2026-11-30",
+    "hash": "08a433346219722a"
+  },
+  "/da/brancher/faktureringsprogram-konsulent": {
+    "updated": "2026-11-30",
+    "hash": "d93e3c43a13f5003"
+  },
+  "/da/brancher/faktureringsprogram-maler": {
+    "updated": "2026-11-30",
+    "hash": "c1955856c453fd44"
+  },
+  "/da/brancher/faktureringsprogram-rengoeringsfirma": {
+    "updated": "2026-11-30",
+    "hash": "fc93316b4c1f0364"
+  },
+  "/da/brancher/faktureringsprogram-toemrer": {
+    "updated": "2026-11-30",
+    "hash": "547ca68dbd599a8d"
+  },
+  "/da/brancher/faktureringsprogram-vinduespudser": {
+    "updated": "2026-11-30",
+    "hash": "909ff2070d58e2d8"
+  },
+  "/da/brancher/faktureringsprogram-vvs": {
+    "updated": "2026-11-30",
+    "hash": "33f8bc44d445263e"
+  },
+  "/da/guides": {
+    "updated": "2026-11-29",
+    "hash": "59de32c32bb5edab"
+  },
+  "/da/guides/faktura-eller-kvittering": {
+    "updated": "2026-11-29",
+    "hash": "abd3d40d73a3a4d6"
+  },
+  "/da/guides/fakturere-som-freelancer": {
+    "updated": "2026-11-29",
+    "hash": "97118c6662f05d2c"
+  },
+  "/da/guides/hold-styr-paa-fakturaer": {
+    "updated": "2026-11-29",
+    "hash": "0ae71413e6d88230"
+  },
+  "/da/guides/hvad-er-en-faktura": {
+    "updated": "2026-11-29",
+    "hash": "68523688172fd00e"
+  },
+  "/da/guides/hvordan-laver-man-en-faktura": {
+    "updated": "2026-11-29",
+    "hash": "ec365c1676018b60"
+  },
+  "/da/guides/lav-faktura-paa-iphone": {
+    "updated": "2026-11-29",
+    "hash": "ec64806a95626003"
+  },
+  "/da/guides/netto-30-dage": {
+    "updated": "2026-11-29",
+    "hash": "715f68c4a3dcfc3a"
+  },
+  "/da/guides/send-en-faktura": {
+    "updated": "2026-11-29",
+    "hash": "6a8b8e37d507866a"
+  },
+  "/da/guides/tilbud-eller-faktura": {
+    "updated": "2026-11-29",
+    "hash": "d0e0feef5f38d5a8"
+  },
+  "/da/haandvaerkerfradrag-faktura": {
+    "updated": "2026-11-29",
+    "hash": "b76e44015dbd36c9"
   },
   "/da/hjaelp": {
     "updated": "2026-11-18",
     "hash": "7812039cd9af67ea"
   },
   "/da/kontakt": {
-    "updated": "2026-11-28",
-    "hash": "ed512db37f2a758c"
+    "updated": "2026-11-30",
+    "hash": "ab382c533511b501"
+  },
+  "/da/krav-til-faktura": {
+    "updated": "2026-11-29",
+    "hash": "a25e83344284e035"
   },
   "/da/lav-faktura": {
-    "updated": "2026-11-18",
-    "hash": "d96d49f43905a2cf"
+    "updated": "2026-11-28",
+    "hash": "2b4b0be06312d40e"
+  },
+  "/da/lav-kreditnota": {
+    "updated": "2026-11-29",
+    "hash": "424a67c29999935e"
+  },
+  "/da/lav-kvittering": {
+    "updated": "2026-11-29",
+    "hash": "d2787ec9c29a0ef1"
+  },
+  "/da/lav-tilbud": {
+    "updated": "2026-11-29",
+    "hash": "576a6c8bf2c53dfc"
   },
   "/da/om-os": {
     "updated": "2026-11-28",
     "hash": "daa7834f4cb21108"
   },
+  "/da/omvendt-betalingspligt-faktura": {
+    "updated": "2026-11-29",
+    "hash": "92960a81b7d7e5d4"
+  },
+  "/da/proformafaktura": {
+    "updated": "2026-11-29",
+    "hash": "3539ee46282a8917"
+  },
   "/da/skabeloner": {
-    "updated": "2026-11-28",
-    "hash": "f02f5dc57aa53805"
+    "updated": "2026-11-30",
+    "hash": "fa10679485c68d02"
   },
   "/da/skabeloner/abonnementsfaktura": {
     "updated": "2026-11-28",
@@ -143,17 +335,85 @@
     "updated": "2026-11-28",
     "hash": "0148a34fe460b98c"
   },
+  "/da/skabeloner/faktura-anlaegsgartner": {
+    "updated": "2026-11-28",
+    "hash": "fdb9dcb669c518af"
+  },
   "/da/skabeloner/faktura-arbejdsloen-og-materialer": {
     "updated": "2026-11-28",
     "hash": "a599b1a87a0da95d"
+  },
+  "/da/skabeloner/faktura-arkitekt": {
+    "updated": "2026-11-30",
+    "hash": "086bd234272ecbd4"
+  },
+  "/da/skabeloner/faktura-elektriker": {
+    "updated": "2026-11-30",
+    "hash": "9d6ebf4406980271"
+  },
+  "/da/skabeloner/faktura-fotograf": {
+    "updated": "2026-11-30",
+    "hash": "76fc2ca59693c019"
+  },
+  "/da/skabeloner/faktura-grafisk-designer": {
+    "updated": "2026-11-30",
+    "hash": "a52dc8bb6d7b59d5"
+  },
+  "/da/skabeloner/faktura-hvidevarereparation": {
+    "updated": "2026-11-30",
+    "hash": "a830abbfd4ba7b85"
+  },
+  "/da/skabeloner/faktura-konsulent": {
+    "updated": "2026-11-28",
+    "hash": "3a70f60215b04f13"
+  },
+  "/da/skabeloner/faktura-maler": {
+    "updated": "2026-11-30",
+    "hash": "ca688e89e89e6218"
+  },
+  "/da/skabeloner/faktura-massoer": {
+    "updated": "2026-11-30",
+    "hash": "0e8d3c353342eb9d"
+  },
+  "/da/skabeloner/faktura-murer": {
+    "updated": "2026-11-28",
+    "hash": "27cb0cc74d0a396a"
+  },
+  "/da/skabeloner/faktura-personlig-traener": {
+    "updated": "2026-11-28",
+    "hash": "222ef5912f4dd0a7"
+  },
+  "/da/skabeloner/faktura-privatundervisning": {
+    "updated": "2026-11-30",
+    "hash": "ed77825896c186eb"
+  },
+  "/da/skabeloner/faktura-rengoering": {
+    "updated": "2026-11-30",
+    "hash": "4d2f38b60cfa20dc"
   },
   "/da/skabeloner/faktura-timer": {
     "updated": "2026-11-28",
     "hash": "6dadcf6372d624b3"
   },
+  "/da/skabeloner/faktura-toemrer": {
+    "updated": "2026-11-30",
+    "hash": "1f7c861c5d7b86df"
+  },
   "/da/skabeloner/faktura-uden-moms": {
     "updated": "2026-11-28",
     "hash": "9278be55e86aeb17"
+  },
+  "/da/skabeloner/faktura-vinduespudser": {
+    "updated": "2026-11-30",
+    "hash": "1fbb90135f3e154b"
+  },
+  "/da/skabeloner/faktura-vvs": {
+    "updated": "2026-11-30",
+    "hash": "84fc72d42801faea"
+  },
+  "/da/skabeloner/faktura-webudvikler": {
+    "updated": "2026-11-30",
+    "hash": "0d4afa6b34fcda3b"
   },
   "/da/skabeloner/faktura-ydelser": {
     "updated": "2026-11-28",
@@ -167,21 +427,65 @@
     "updated": "2026-11-28",
     "hash": "09fb865f6951660c"
   },
+  "/da/skabeloner/salgsfaktura": {
+    "updated": "2026-11-29",
+    "hash": "cb015dcde3510cbf"
+  },
   "/da/skabeloner/udlaeg-faktura": {
     "updated": "2026-11-28",
     "hash": "9546f9cae448067e"
   },
   "/da/vaerktoejer": {
-    "updated": "2026-11-18",
-    "hash": "4f4c7717c0b80335"
+    "updated": "2026-11-29",
+    "hash": "7712a09f11992547"
+  },
+  "/da/vaerktoejer/beregn-daekningsgrad": {
+    "updated": "2026-11-29",
+    "hash": "ee92835deb22c958"
+  },
+  "/da/vaerktoejer/beregn-forfaldsdato": {
+    "updated": "2026-11-29",
+    "hash": "e763dbcd59256c58"
+  },
+  "/da/vaerktoejer/beregn-forholdsmaessigt-belob": {
+    "updated": "2026-11-29",
+    "hash": "0cd35ae882c89eb5"
+  },
+  "/da/vaerktoejer/beregn-forudbetaling": {
+    "updated": "2026-11-29",
+    "hash": "3b07fa020bd39355"
+  },
+  "/da/vaerktoejer/beregn-kontantrabat": {
+    "updated": "2026-11-29",
+    "hash": "3766d3b7d5f87118"
+  },
+  "/da/vaerktoejer/beregn-paaslag": {
+    "updated": "2026-11-29",
+    "hash": "ee868dc4256e3699"
+  },
+  "/da/vaerktoejer/beregn-rabat": {
+    "updated": "2026-11-29",
+    "hash": "5f57b458af52242b"
   },
   "/da/vaerktoejer/beregn-timepris": {
     "updated": "2026-11-18",
     "hash": "c5abb09c156c7fec"
   },
+  "/da/vaerktoejer/fakturanummer-generator": {
+    "updated": "2026-11-29",
+    "hash": "9200a2aba1ddbd17"
+  },
   "/da/vaerktoejer/momsberegner": {
     "updated": "2026-11-18",
     "hash": "25a8290762d7f4d1"
+  },
+  "/da/vaerktoejer/paypal-gebyrer": {
+    "updated": "2026-11-29",
+    "hash": "9804aae5deef4a3d"
+  },
+  "/da/vaerktoejer/stripe-gebyrer": {
+    "updated": "2026-11-29",
+    "hash": "397eb52736a4c67c"
   },
   "/da/vaerktoejer/timeberegner": {
     "updated": "2026-11-18",
@@ -195,25 +499,225 @@
     "updated": "2026-11-18",
     "hash": "3ba604c3cf109040"
   },
+  "/de/arbeitsauftrag-erstellen": {
+    "updated": "2026-11-29",
+    "hash": "82b4b2f325ece50e"
+  },
+  "/de/branchen": {
+    "updated": "2026-11-29",
+    "hash": "d8829e30c2256d85"
+  },
+  "/de/branchen/rechnungsprogramm-berater-coaches": {
+    "updated": "2026-11-28",
+    "hash": "27492f1f6d5edc88"
+  },
+  "/de/branchen/rechnungsprogramm-bodenleger": {
+    "updated": "2026-11-29",
+    "hash": "7f906913c901687a"
+  },
+  "/de/branchen/rechnungsprogramm-dachdecker": {
+    "updated": "2026-11-29",
+    "hash": "f0386a999170b20b"
+  },
+  "/de/branchen/rechnungsprogramm-dj": {
+    "updated": "2026-11-28",
+    "hash": "be91d060cac23d56"
+  },
+  "/de/branchen/rechnungsprogramm-elektriker": {
+    "updated": "2026-11-28",
+    "hash": "c27d7277c75641f7"
+  },
+  "/de/branchen/rechnungsprogramm-fliesenleger": {
+    "updated": "2026-11-28",
+    "hash": "d8faa2af1ec81868"
+  },
+  "/de/branchen/rechnungsprogramm-fotografen": {
+    "updated": "2026-11-28",
+    "hash": "1727af0b1891748a"
+  },
+  "/de/branchen/rechnungsprogramm-garten-landschaftsbau": {
+    "updated": "2026-11-28",
+    "hash": "e5fb8e45655140a4"
+  },
+  "/de/branchen/rechnungsprogramm-grafikdesigner": {
+    "updated": "2026-11-29",
+    "hash": "85999a31060ded2b"
+  },
+  "/de/branchen/rechnungsprogramm-maler": {
+    "updated": "2026-11-28",
+    "hash": "302e9e247a5e4b9a"
+  },
+  "/de/branchen/rechnungsprogramm-massage": {
+    "updated": "2026-11-29",
+    "hash": "0af7fad07df27dce"
+  },
+  "/de/branchen/rechnungsprogramm-maurer": {
+    "updated": "2026-11-29",
+    "hash": "a105a280d4de1fad"
+  },
+  "/de/branchen/rechnungsprogramm-personal-trainer": {
+    "updated": "2026-11-28",
+    "hash": "9cfab1515f46ba6a"
+  },
+  "/de/branchen/rechnungsprogramm-reinigungsfirma": {
+    "updated": "2026-11-28",
+    "hash": "3759fb0a5ab5da0f"
+  },
+  "/de/branchen/rechnungsprogramm-shk": {
+    "updated": "2026-11-28",
+    "hash": "1e88dadd4e6deb03"
+  },
+  "/de/branchen/rechnungsprogramm-texter": {
+    "updated": "2026-11-29",
+    "hash": "f2f3b492b1137620"
+  },
+  "/de/branchen/rechnungsprogramm-tischler": {
+    "updated": "2026-11-29",
+    "hash": "41bf1ed394881d46"
+  },
+  "/de/branchen/rechnungsprogramm-uebersetzer": {
+    "updated": "2026-11-29",
+    "hash": "b634944044d79f59"
+  },
+  "/de/branchen/rechnungsprogramm-webdesigner": {
+    "updated": "2026-11-29",
+    "hash": "02925318218c9e32"
+  },
+  "/de/gutschrift-erstellen": {
+    "updated": "2026-11-29",
+    "hash": "986e31ba9f51ab80"
+  },
+  "/de/handwerkerrechnung": {
+    "updated": "2026-11-29",
+    "hash": "312ddc3d79f5dad6"
+  },
   "/de/hilfe": {
     "updated": "2026-11-18",
     "hash": "27fe3582f77669b6"
   },
+  "/de/kleinbetragsrechnung": {
+    "updated": "2026-11-29",
+    "hash": "e881084e635b62e0"
+  },
   "/de/kontakt": {
-    "updated": "2026-11-28",
-    "hash": "c79061714e36e2d4"
+    "updated": "2026-11-30",
+    "hash": "3b7311d52586b98b"
+  },
+  "/de/kostenvoranschlag-erstellen": {
+    "updated": "2026-11-29",
+    "hash": "a0d113f49a5cbbea"
+  },
+  "/de/lieferschein-erstellen": {
+    "updated": "2026-11-29",
+    "hash": "e862b5fd312c485d"
+  },
+  "/de/partnerprogramm": {
+    "updated": "2026-11-30",
+    "hash": "5599f46b3a5a5df0"
+  },
+  "/de/proforma-rechnung-erstellen": {
+    "updated": "2026-11-29",
+    "hash": "811bd370dae824eb"
+  },
+  "/de/quittung-erstellen": {
+    "updated": "2026-11-29",
+    "hash": "0bf2f7eacb052b7c"
+  },
+  "/de/ratgeber": {
+    "updated": "2026-11-29",
+    "hash": "c3d25a4fa75309cf"
+  },
+  "/de/ratgeber/angebot-oder-rechnung": {
+    "updated": "2026-11-29",
+    "hash": "81f82b43e50783d6"
+  },
+  "/de/ratgeber/offene-rechnungen": {
+    "updated": "2026-11-29",
+    "hash": "1856687f8190a38c"
+  },
+  "/de/ratgeber/rechnung-als-freelancer": {
+    "updated": "2026-11-29",
+    "hash": "e89f583d9aa5004e"
+  },
+  "/de/ratgeber/rechnung-mit-dem-iphone": {
+    "updated": "2026-11-29",
+    "hash": "644accf9f553b5e3"
+  },
+  "/de/ratgeber/rechnung-oder-quittung": {
+    "updated": "2026-11-29",
+    "hash": "2eb4ec137a92eea5"
+  },
+  "/de/ratgeber/rechnung-schreiben": {
+    "updated": "2026-11-29",
+    "hash": "b584f3065bada0c7"
+  },
+  "/de/ratgeber/rechnung-versenden": {
+    "updated": "2026-11-29",
+    "hash": "55c1322df08f444a"
+  },
+  "/de/ratgeber/was-ist-eine-rechnung": {
+    "updated": "2026-11-29",
+    "hash": "ebb770505dcdc910"
+  },
+  "/de/ratgeber/zahlungsziel-30-tage": {
+    "updated": "2026-11-29",
+    "hash": "0954ef18d78c1472"
   },
   "/de/rechnung-erstellen": {
-    "updated": "2026-11-18",
-    "hash": "65aa0c2275539247"
+    "updated": "2026-11-28",
+    "hash": "016f49f2c942b33e"
+  },
+  "/de/rechnung-pflichtangaben": {
+    "updated": "2026-11-29",
+    "hash": "7562e4148c728c32"
+  },
+  "/de/reverse-charge-rechnung": {
+    "updated": "2026-11-29",
+    "hash": "bc0c673e0b1263c5"
   },
   "/de/tools": {
-    "updated": "2026-11-18",
-    "hash": "4e7f06d66bb80a1d"
+    "updated": "2026-11-29",
+    "hash": "d1903802567e585e"
+  },
+  "/de/tools/anteilig-berechnen": {
+    "updated": "2026-11-29",
+    "hash": "b3fe5c3d09bb7411"
+  },
+  "/de/tools/anzahlung-berechnen": {
+    "updated": "2026-11-29",
+    "hash": "90749ccdf1c8a9c9"
+  },
+  "/de/tools/aufschlag-rechner": {
+    "updated": "2026-11-29",
+    "hash": "e498f653a7e6468d"
+  },
+  "/de/tools/margenrechner": {
+    "updated": "2026-11-29",
+    "hash": "2967b11a40e25161"
   },
   "/de/tools/mehrwertsteuer-rechner": {
     "updated": "2026-11-18",
     "hash": "70ca3534c8a20288"
+  },
+  "/de/tools/paypal-gebuehrenrechner": {
+    "updated": "2026-11-29",
+    "hash": "3a4c5cb91412cac0"
+  },
+  "/de/tools/rabattrechner": {
+    "updated": "2026-11-29",
+    "hash": "ad6d885fe9dda676"
+  },
+  "/de/tools/rechnungsnummer-generator": {
+    "updated": "2026-11-29",
+    "hash": "b9de3305888583b5"
+  },
+  "/de/tools/skonto-rechner": {
+    "updated": "2026-11-29",
+    "hash": "d60f057663f0efac"
+  },
+  "/de/tools/stripe-gebuehrenrechner": {
+    "updated": "2026-11-29",
+    "hash": "32a931b413cff461"
   },
   "/de/tools/stundenrechner": {
     "updated": "2026-11-18",
@@ -223,13 +727,17 @@
     "updated": "2026-11-18",
     "hash": "cdff072cd8c2e012"
   },
+  "/de/tools/zahlungsziel-rechner": {
+    "updated": "2026-11-29",
+    "hash": "cb56b74c3e4b50b4"
+  },
   "/de/ueber-uns": {
     "updated": "2026-11-28",
     "hash": "ab3155b5dc4abae0"
   },
   "/de/vorlagen": {
-    "updated": "2026-11-28",
-    "hash": "d655eb9750eac712"
+    "updated": "2026-11-30",
+    "hash": "0ac2e2faf5a2d95b"
   },
   "/de/vorlagen/anzahlungsrechnung": {
     "updated": "2026-11-28",
@@ -251,17 +759,25 @@
     "updated": "2026-11-28",
     "hash": "3a128e140997fef5"
   },
+  "/de/vorlagen/rechnung-coaching": {
+    "updated": "2026-11-30",
+    "hash": "0faf68b34e5bf6b7"
+  },
   "/de/vorlagen/rechnung-dienstleistung": {
     "updated": "2026-11-28",
     "hash": "a15a8b2508bfa37b"
   },
+  "/de/vorlagen/rechnung-dj": {
+    "updated": "2026-11-30",
+    "hash": "2a4d664ad63a94b0"
+  },
   "/de/vorlagen/rechnung-fliesenleger": {
     "updated": "2026-11-28",
-    "hash": "730df923bf952d76"
+    "hash": "550f2768d7af8b94"
   },
   "/de/vorlagen/rechnung-fotograf": {
     "updated": "2026-11-28",
-    "hash": "bf3593904a56fddf"
+    "hash": "45c5d51898b19ce8"
   },
   "/de/vorlagen/rechnung-freiberufler": {
     "updated": "2026-11-28",
@@ -269,15 +785,23 @@
   },
   "/de/vorlagen/rechnung-gebaeudereinigung": {
     "updated": "2026-11-28",
-    "hash": "0ebc49abf72f0df9"
+    "hash": "7866e5ca14adc371"
   },
   "/de/vorlagen/rechnung-grafikdesigner": {
-    "updated": "2026-11-28",
-    "hash": "a284e47c8c26853b"
+    "updated": "2026-11-29",
+    "hash": "dd36f079739f025c"
+  },
+  "/de/vorlagen/rechnung-hausmeisterservice": {
+    "updated": "2026-11-30",
+    "hash": "4b81550b5d4d31b7"
   },
   "/de/vorlagen/rechnung-heizung-sanitaer": {
     "updated": "2026-11-28",
-    "hash": "bf676e90caf8e720"
+    "hash": "6eda0a3084a98ee8"
+  },
+  "/de/vorlagen/rechnung-kfz-werkstatt": {
+    "updated": "2026-11-30",
+    "hash": "425fa86165a2a9bc"
   },
   "/de/vorlagen/rechnung-lohn-und-material": {
     "updated": "2026-11-28",
@@ -285,23 +809,31 @@
   },
   "/de/vorlagen/rechnung-maler": {
     "updated": "2026-11-28",
-    "hash": "30fd5742f57d7aa4"
+    "hash": "3f840185aa2dd3f5"
+  },
+  "/de/vorlagen/rechnung-maurer": {
+    "updated": "2026-11-30",
+    "hash": "485375d440ce3a09"
   },
   "/de/vorlagen/rechnung-musikunterricht": {
     "updated": "2026-11-28",
     "hash": "7554a377840b075a"
   },
+  "/de/vorlagen/rechnung-trockenbau": {
+    "updated": "2026-11-30",
+    "hash": "98405aa59a27f0fc"
+  },
   "/de/vorlagen/rechnung-uebersetzer": {
-    "updated": "2026-11-28",
-    "hash": "6d3f4583eda085dc"
+    "updated": "2026-11-29",
+    "hash": "5e4b146c82c2d473"
   },
   "/de/vorlagen/rechnung-unternehmensberatung": {
     "updated": "2026-11-28",
-    "hash": "178ea4dc667b5312"
+    "hash": "7ad393db37e0b9bc"
   },
   "/de/vorlagen/rechnung-webdesigner": {
-    "updated": "2026-11-28",
-    "hash": "6b9b476bcb8bcf37"
+    "updated": "2026-11-29",
+    "hash": "0542f0f625139511"
   },
   "/de/vorlagen/schlussrechnung": {
     "updated": "2026-11-28",
@@ -332,16 +864,92 @@
     "hash": "7ea910c65fff0b1f"
   },
   "/es/contacto": {
-    "updated": "2026-11-28",
-    "hash": "236b1ae2bcc946e8"
+    "updated": "2026-11-30",
+    "hash": "5b4fcf5bc3b81de8"
   },
   "/es/crear-factura": {
-    "updated": "2026-11-18",
-    "hash": "a68cb217fa70d478"
+    "updated": "2026-11-28",
+    "hash": "36ae51c9e401f469"
+  },
+  "/es/factura-inversion-sujeto-pasivo": {
+    "updated": "2026-11-29",
+    "hash": "f6ab81ce53d5b0fb"
+  },
+  "/es/factura-proforma": {
+    "updated": "2026-11-29",
+    "hash": "5d0e7423b928c161"
+  },
+  "/es/factura-simplificada": {
+    "updated": "2026-11-29",
+    "hash": "6b51b09d5b070917"
+  },
+  "/es/guias": {
+    "updated": "2026-11-29",
+    "hash": "07936caa47839d0b"
+  },
+  "/es/guias/como-hacer-una-factura": {
+    "updated": "2026-11-29",
+    "hash": "a0357dbe2dcdcb5d"
+  },
+  "/es/guias/control-de-facturas": {
+    "updated": "2026-11-29",
+    "hash": "f9ca1c739028ea46"
+  },
+  "/es/guias/enviar-una-factura": {
+    "updated": "2026-11-29",
+    "hash": "a103c6f587ea93e1"
+  },
+  "/es/guias/factura-o-recibo": {
+    "updated": "2026-11-29",
+    "hash": "1a86a61375d42067"
+  },
+  "/es/guias/hacer-facturas-desde-el-iphone": {
+    "updated": "2026-11-29",
+    "hash": "e4dd52223293e096"
+  },
+  "/es/guias/pago-a-30-dias": {
+    "updated": "2026-11-29",
+    "hash": "31764d4ae588c52c"
+  },
+  "/es/guias/presupuesto-o-factura": {
+    "updated": "2026-11-29",
+    "hash": "28cc704b37d6063c"
+  },
+  "/es/guias/que-es-una-factura": {
+    "updated": "2026-11-29",
+    "hash": "6e21f74c142db77b"
+  },
+  "/es/hacer-albaran": {
+    "updated": "2026-11-29",
+    "hash": "11335c8a640779fa"
+  },
+  "/es/hacer-presupuesto": {
+    "updated": "2026-11-29",
+    "hash": "ab7b13e50dd9fc5e"
+  },
+  "/es/hacer-recibo": {
+    "updated": "2026-11-29",
+    "hash": "da4594242ae41999"
   },
   "/es/herramientas": {
-    "updated": "2026-11-18",
-    "hash": "75a2498636dc32a4"
+    "updated": "2026-11-29",
+    "hash": "177beb3f61b16f1a"
+  },
+  "/es/herramientas/calculadora-comisiones-paypal": {
+    "updated": "2026-11-29",
+    "hash": "73c5afd7e6b316d6"
+  },
+  "/es/herramientas/calculadora-comisiones-square": {
+    "updated": "2026-11-29",
+    "hash": "13f37b3d5c0c5856"
+  },
+  "/es/herramientas/calculadora-comisiones-stripe": {
+    "updated": "2026-11-29",
+    "hash": "a84925e52e0903ad"
+  },
+  "/es/herramientas/calculadora-descuento": {
+    "updated": "2026-11-29",
+    "hash": "af98440eac5bcbf5"
   },
   "/es/herramientas/calculadora-horas": {
     "updated": "2026-11-18",
@@ -351,13 +959,57 @@
     "updated": "2026-11-18",
     "hash": "72dd1c105cb11276"
   },
+  "/es/herramientas/calcular-anticipo": {
+    "updated": "2026-11-29",
+    "hash": "a5a3d48e62c8b4f9"
+  },
+  "/es/herramientas/calcular-margen-beneficio": {
+    "updated": "2026-11-29",
+    "hash": "3ecee48d91058a0b"
+  },
+  "/es/herramientas/calcular-margen-sobre-coste": {
+    "updated": "2026-11-29",
+    "hash": "132550f29e0cc612"
+  },
   "/es/herramientas/calcular-precio-hora": {
     "updated": "2026-11-18",
     "hash": "b9a4abf781ba8c84"
   },
+  "/es/herramientas/calcular-prorrateo": {
+    "updated": "2026-11-29",
+    "hash": "2d4566d584875be2"
+  },
+  "/es/herramientas/calcular-vencimiento-factura": {
+    "updated": "2026-11-29",
+    "hash": "2ae222da4f1ff836"
+  },
+  "/es/herramientas/descuento-pronto-pago": {
+    "updated": "2026-11-29",
+    "hash": "84fc119025e57fde"
+  },
+  "/es/herramientas/generador-numero-factura": {
+    "updated": "2026-11-29",
+    "hash": "602003cdc877d533"
+  },
   "/es/plantillas": {
-    "updated": "2026-11-28",
-    "hash": "34f9004fceb0422b"
+    "updated": "2026-11-30",
+    "hash": "6895b2b922bf4635"
+  },
+  "/es/plantillas/factura-albanil": {
+    "updated": "2026-11-30",
+    "hash": "0255d3e538b1cdfc"
+  },
+  "/es/plantillas/factura-carpintero": {
+    "updated": "2026-11-30",
+    "hash": "6b9a75a25d198db8"
+  },
+  "/es/plantillas/factura-cerrajero": {
+    "updated": "2026-11-30",
+    "hash": "98af302a0993068a"
+  },
+  "/es/plantillas/factura-clases-particulares": {
+    "updated": "2026-11-30",
+    "hash": "bc96234c57e8cacd"
   },
   "/es/plantillas/factura-comercial-exportacion": {
     "updated": "2026-11-28",
@@ -375,13 +1027,69 @@
     "updated": "2026-11-28",
     "hash": "0f225fbbf7e765b4"
   },
+  "/es/plantillas/factura-electricista": {
+    "updated": "2026-11-30",
+    "hash": "b65f0fc20ce45a02"
+  },
+  "/es/plantillas/factura-fontanero": {
+    "updated": "2026-11-30",
+    "hash": "f4515bdb7465ee0c"
+  },
+  "/es/plantillas/factura-fotografo": {
+    "updated": "2026-11-30",
+    "hash": "68d8dfa028a6127a"
+  },
+  "/es/plantillas/factura-inmobiliaria": {
+    "updated": "2026-11-30",
+    "hash": "43d31a288e360057"
+  },
+  "/es/plantillas/factura-instalador-climatizacion": {
+    "updated": "2026-11-30",
+    "hash": "16d215d18c38ab50"
+  },
+  "/es/plantillas/factura-interiorista": {
+    "updated": "2026-11-30",
+    "hash": "27b9cf592f145c12"
+  },
+  "/es/plantillas/factura-jardinero": {
+    "updated": "2026-11-30",
+    "hash": "eb0c5a85b4c996ba"
+  },
+  "/es/plantillas/factura-limpieza": {
+    "updated": "2026-11-30",
+    "hash": "a39fc89cce572e46"
+  },
   "/es/plantillas/factura-mano-de-obra-y-materiales": {
     "updated": "2026-11-28",
     "hash": "a24535751384ce27"
   },
+  "/es/plantillas/factura-maquilladora": {
+    "updated": "2026-11-30",
+    "hash": "e6815e9d9fcc2fe3"
+  },
+  "/es/plantillas/factura-masajista": {
+    "updated": "2026-11-30",
+    "hash": "25b525dac4775dfd"
+  },
+  "/es/plantillas/factura-mudanza": {
+    "updated": "2026-11-30",
+    "hash": "038f412ac74fb39d"
+  },
+  "/es/plantillas/factura-pintor": {
+    "updated": "2026-11-30",
+    "hash": "bb2eda7fc165ac8a"
+  },
   "/es/plantillas/factura-recurrente": {
     "updated": "2026-11-28",
     "hash": "0eab0f60c3894544"
+  },
+  "/es/plantillas/factura-reformas": {
+    "updated": "2026-11-30",
+    "hash": "88a2ef2390466f47"
+  },
+  "/es/plantillas/factura-reparacion-electrodomesticos": {
+    "updated": "2026-11-30",
+    "hash": "aec605a11957de88"
   },
   "/es/plantillas/factura-sin-iva": {
     "updated": "2026-11-28",
@@ -390,6 +1098,66 @@
   "/es/plantillas/factura-subcontratista": {
     "updated": "2026-11-28",
     "hash": "9ad622a9166bd533"
+  },
+  "/es/plantillas/factura-taller-mecanico": {
+    "updated": "2026-11-28",
+    "hash": "40bbf49257e81922"
+  },
+  "/es/programa-de-afiliados": {
+    "updated": "2026-11-30",
+    "hash": "6f5f081352cb0c14"
+  },
+  "/es/requisitos-factura": {
+    "updated": "2026-11-29",
+    "hash": "1f041851c5b8da62"
+  },
+  "/es/sectores": {
+    "updated": "2026-11-30",
+    "hash": "d70cfec7b8887419"
+  },
+  "/es/sectores/programa-facturacion-carpinteros": {
+    "updated": "2026-11-30",
+    "hash": "dc6788439d648370"
+  },
+  "/es/sectores/programa-facturacion-cerrajeros": {
+    "updated": "2026-11-30",
+    "hash": "e4b0ea57ed0fbba0"
+  },
+  "/es/sectores/programa-facturacion-clases-particulares": {
+    "updated": "2026-11-30",
+    "hash": "af1671b8b40370fd"
+  },
+  "/es/sectores/programa-facturacion-electricistas": {
+    "updated": "2026-11-30",
+    "hash": "58df9f0a69f75bbb"
+  },
+  "/es/sectores/programa-facturacion-empresas-limpieza": {
+    "updated": "2026-11-30",
+    "hash": "5e38b681a7c44cad"
+  },
+  "/es/sectores/programa-facturacion-fontaneros": {
+    "updated": "2026-11-30",
+    "hash": "260d0644c1218cf3"
+  },
+  "/es/sectores/programa-facturacion-fotografos": {
+    "updated": "2026-11-30",
+    "hash": "cb4a84b61b494466"
+  },
+  "/es/sectores/programa-facturacion-interioristas": {
+    "updated": "2026-11-30",
+    "hash": "838b4adaf3159721"
+  },
+  "/es/sectores/programa-facturacion-jardineros": {
+    "updated": "2026-11-30",
+    "hash": "08a3eca16c13dec9"
+  },
+  "/es/sectores/programa-facturacion-pintores": {
+    "updated": "2026-11-30",
+    "hash": "9073fb6a67dbd3ba"
+  },
+  "/es/sectores/programa-facturacion-reformas": {
+    "updated": "2026-11-30",
+    "hash": "7344845ee4355748"
   },
   "/es/sobre-nosotros": {
     "updated": "2026-11-28",
@@ -403,6 +1171,10 @@
     "updated": "2026-11-28",
     "hash": "124cf2b0ba0a9bc1"
   },
+  "/fr/affiliation": {
+    "updated": "2026-11-30",
+    "hash": "3f073078cd5d8328"
+  },
   "/fr/aide": {
     "updated": "2026-11-18",
     "hash": "671d62c4f55616d3"
@@ -411,29 +1183,241 @@
     "updated": "2026-11-18",
     "hash": "935c1d918d9fda54"
   },
+  "/fr/bon-d-intervention": {
+    "updated": "2026-11-29",
+    "hash": "d2cd23e9a129bb75"
+  },
+  "/fr/bon-de-commande": {
+    "updated": "2026-11-29",
+    "hash": "586dfd8e01560e61"
+  },
+  "/fr/bon-de-livraison": {
+    "updated": "2026-11-29",
+    "hash": "5f23f1975858c412"
+  },
   "/fr/contact": {
-    "updated": "2026-11-28",
-    "hash": "b57f7bf3b8b9d7c6"
+    "updated": "2026-11-30",
+    "hash": "8e832a7cf666a1c3"
+  },
+  "/fr/creer-un-recu": {
+    "updated": "2026-11-29",
+    "hash": "a304a551c10e4565"
   },
   "/fr/creer-une-facture": {
-    "updated": "2026-11-18",
-    "hash": "ee8ed53b98a2a055"
+    "updated": "2026-11-28",
+    "hash": "a6308c14323abe93"
+  },
+  "/fr/facture-autoliquidation": {
+    "updated": "2026-11-29",
+    "hash": "338fb7fb54a8f503"
+  },
+  "/fr/facture-d-avoir": {
+    "updated": "2026-11-29",
+    "hash": "5aca064eb3ed4d16"
+  },
+  "/fr/facture-proforma": {
+    "updated": "2026-11-29",
+    "hash": "54b69afbb2b18e56"
+  },
+  "/fr/faire-un-devis": {
+    "updated": "2026-11-29",
+    "hash": "727ed551fa07511f"
+  },
+  "/fr/guides": {
+    "updated": "2026-11-29",
+    "hash": "e420342ff64de9b4"
+  },
+  "/fr/guides/comment-faire-une-facture": {
+    "updated": "2026-11-29",
+    "hash": "1ae2dde786eb787a"
+  },
+  "/fr/guides/devis-ou-facture": {
+    "updated": "2026-11-29",
+    "hash": "c4808bfa63245f79"
+  },
+  "/fr/guides/envoyer-une-facture": {
+    "updated": "2026-11-29",
+    "hash": "68e8ee72ec7517c2"
+  },
+  "/fr/guides/facture-ou-recu": {
+    "updated": "2026-11-29",
+    "hash": "34a56f549b4d97d6"
+  },
+  "/fr/guides/facturer-en-freelance": {
+    "updated": "2026-11-29",
+    "hash": "16aebd6db186df49"
+  },
+  "/fr/guides/faire-une-facture-sur-iphone": {
+    "updated": "2026-11-29",
+    "hash": "55c50691914c14dc"
+  },
+  "/fr/guides/paiement-a-30-jours": {
+    "updated": "2026-11-29",
+    "hash": "7d8bb97a412bd23f"
+  },
+  "/fr/guides/qu-est-ce-qu-une-facture": {
+    "updated": "2026-11-29",
+    "hash": "6745f3c371396c2e"
+  },
+  "/fr/guides/suivi-des-factures": {
+    "updated": "2026-11-29",
+    "hash": "123c02a0dc07d481"
+  },
+  "/fr/mentions-obligatoires-facture": {
+    "updated": "2026-11-29",
+    "hash": "dc509979b0742057"
+  },
+  "/fr/metiers": {
+    "updated": "2026-11-29",
+    "hash": "cd69e4c1c0c04cdb"
+  },
+  "/fr/metiers/logiciel-facturation-architecte-interieur": {
+    "updated": "2026-11-29",
+    "hash": "2f04423d00182a66"
+  },
+  "/fr/metiers/logiciel-facturation-carreleur": {
+    "updated": "2026-11-29",
+    "hash": "9777ccd744a57f78"
+  },
+  "/fr/metiers/logiciel-facturation-couvreur": {
+    "updated": "2026-11-29",
+    "hash": "0420dcdfc4566969"
+  },
+  "/fr/metiers/logiciel-facturation-electricien": {
+    "updated": "2026-11-29",
+    "hash": "b82eacfd1e7cb2b4"
+  },
+  "/fr/metiers/logiciel-facturation-macon": {
+    "updated": "2026-11-29",
+    "hash": "b870de9b1f93fb0d"
+  },
+  "/fr/metiers/logiciel-facturation-menuisier": {
+    "updated": "2026-11-29",
+    "hash": "63de462457e9ae63"
+  },
+  "/fr/metiers/logiciel-facturation-paysagiste": {
+    "updated": "2026-11-29",
+    "hash": "acd1f9ebdb4781a5"
+  },
+  "/fr/metiers/logiciel-facturation-peintre": {
+    "updated": "2026-11-29",
+    "hash": "4a025a819b8ea218"
+  },
+  "/fr/metiers/logiciel-facturation-photographe": {
+    "updated": "2026-11-29",
+    "hash": "e88af5f427d8939c"
+  },
+  "/fr/metiers/logiciel-facturation-plombier": {
+    "updated": "2026-11-29",
+    "hash": "cf2548bc778bdc1b"
+  },
+  "/fr/metiers/logiciel-facturation-traducteur": {
+    "updated": "2026-11-29",
+    "hash": "1ec565bc849e84ca"
+  },
+  "/fr/metiers/logiciel-facturation-wedding-planner": {
+    "updated": "2026-11-29",
+    "hash": "f87932ddb7e5340c"
   },
   "/fr/modeles": {
-    "updated": "2026-11-28",
-    "hash": "f42137f8a2ca463c"
+    "updated": "2026-11-30",
+    "hash": "e5577acbc99aa993"
   },
   "/fr/modeles/facture-acompte": {
     "updated": "2026-11-28",
     "hash": "7c800128f226a7b2"
   },
+  "/fr/modeles/facture-architecte": {
+    "updated": "2026-11-30",
+    "hash": "06b4a151943f8cc9"
+  },
+  "/fr/modeles/facture-architecte-interieur": {
+    "updated": "2026-11-30",
+    "hash": "52f9371883650f2c"
+  },
+  "/fr/modeles/facture-carreleur": {
+    "updated": "2026-11-29",
+    "hash": "b66ae69e15373d47"
+  },
+  "/fr/modeles/facture-chauffagiste": {
+    "updated": "2026-11-30",
+    "hash": "6bc004eebd1d901a"
+  },
+  "/fr/modeles/facture-coach-sportif": {
+    "updated": "2026-11-30",
+    "hash": "ec64210170f2b07e"
+  },
+  "/fr/modeles/facture-coaching": {
+    "updated": "2026-11-30",
+    "hash": "c8e14e325e88b7b0"
+  },
   "/fr/modeles/facture-commerciale": {
     "updated": "2026-11-28",
     "hash": "cabbe8392b169064"
   },
+  "/fr/modeles/facture-consultant": {
+    "updated": "2026-11-28",
+    "hash": "ec783d28a5bd7080"
+  },
+  "/fr/modeles/facture-cours-particuliers": {
+    "updated": "2026-11-28",
+    "hash": "2828a11e940cd4b5"
+  },
+  "/fr/modeles/facture-couvreur": {
+    "updated": "2026-11-30",
+    "hash": "28fb2eaec0bb4876"
+  },
+  "/fr/modeles/facture-electricien": {
+    "updated": "2026-11-29",
+    "hash": "3dd8b8060123fc83"
+  },
   "/fr/modeles/facture-freelance": {
     "updated": "2026-11-28",
     "hash": "da297db6efed5d65"
+  },
+  "/fr/modeles/facture-garage": {
+    "updated": "2026-11-30",
+    "hash": "7aa1578191f42040"
+  },
+  "/fr/modeles/facture-graphiste": {
+    "updated": "2026-11-28",
+    "hash": "e788d4567f8cf163"
+  },
+  "/fr/modeles/facture-macon": {
+    "updated": "2026-11-29",
+    "hash": "2bcc2272767a0ef8"
+  },
+  "/fr/modeles/facture-menuisier": {
+    "updated": "2026-11-29",
+    "hash": "200013cc51fd4027"
+  },
+  "/fr/modeles/facture-multiservices": {
+    "updated": "2026-11-30",
+    "hash": "38d1c4a651058688"
+  },
+  "/fr/modeles/facture-nettoyage": {
+    "updated": "2026-11-28",
+    "hash": "cf28469c822ec167"
+  },
+  "/fr/modeles/facture-paysagiste": {
+    "updated": "2026-11-30",
+    "hash": "460127b4658063a8"
+  },
+  "/fr/modeles/facture-peintre": {
+    "updated": "2026-11-29",
+    "hash": "446dd749c8811d47"
+  },
+  "/fr/modeles/facture-photographe": {
+    "updated": "2026-11-30",
+    "hash": "b4c4c7bc8212202c"
+  },
+  "/fr/modeles/facture-plaquiste": {
+    "updated": "2026-11-30",
+    "hash": "691ccb7de914091f"
+  },
+  "/fr/modeles/facture-plombier": {
+    "updated": "2026-11-29",
+    "hash": "0bd483cd7d303fc3"
   },
   "/fr/modeles/facture-prestation-de-services": {
     "updated": "2026-11-28",
@@ -447,6 +1431,10 @@
     "updated": "2026-11-28",
     "hash": "382495f97cfb846b"
   },
+  "/fr/modeles/facture-serrurier": {
+    "updated": "2026-11-30",
+    "hash": "48cf8850ada87746"
+  },
   "/fr/modeles/facture-situation": {
     "updated": "2026-11-28",
     "hash": "f48ec812cee7c839"
@@ -458,6 +1446,10 @@
   "/fr/modeles/facture-sous-traitant": {
     "updated": "2026-11-28",
     "hash": "e590d956da7ffbda"
+  },
+  "/fr/modeles/facture-traducteur": {
+    "updated": "2026-11-30",
+    "hash": "242b31a38b6bdfe9"
   },
   "/fr/modeles/facture-travaux": {
     "updated": "2026-11-28",
@@ -472,12 +1464,52 @@
     "hash": "66cb4d9171d21a4f"
   },
   "/fr/outils": {
-    "updated": "2026-11-18",
-    "hash": "4be7e798d39dc2b8"
+    "updated": "2026-11-29",
+    "hash": "0a4c9665bcf9c88f"
+  },
+  "/fr/outils/calcul-acompte": {
+    "updated": "2026-11-29",
+    "hash": "855a22d8b0922421"
+  },
+  "/fr/outils/calcul-date-echeance": {
+    "updated": "2026-11-29",
+    "hash": "29bb2e93da6a9c8a"
+  },
+  "/fr/outils/calcul-escompte": {
+    "updated": "2026-11-29",
+    "hash": "9d733bfb0fb432ae"
+  },
+  "/fr/outils/calcul-frais-paypal": {
+    "updated": "2026-11-29",
+    "hash": "741c3e9846e6b9d7"
+  },
+  "/fr/outils/calcul-frais-square": {
+    "updated": "2026-11-29",
+    "hash": "d7f91a9bac92a944"
+  },
+  "/fr/outils/calcul-frais-stripe": {
+    "updated": "2026-11-29",
+    "hash": "8b93104928d876f5"
   },
   "/fr/outils/calcul-heures": {
     "updated": "2026-11-18",
     "hash": "809322465b38240d"
+  },
+  "/fr/outils/calcul-prorata-temporis": {
+    "updated": "2026-11-29",
+    "hash": "80e648ba2344bd75"
+  },
+  "/fr/outils/calcul-remise": {
+    "updated": "2026-11-29",
+    "hash": "b4dfec325b9136d5"
+  },
+  "/fr/outils/calcul-taux-de-marge": {
+    "updated": "2026-11-29",
+    "hash": "540c378997beb2d7"
+  },
+  "/fr/outils/calcul-taux-de-marque": {
+    "updated": "2026-11-29",
+    "hash": "4bb24e87cec1dd26"
   },
   "/fr/outils/calcul-taux-horaire": {
     "updated": "2026-11-18",
@@ -487,189 +1519,373 @@
     "updated": "2026-11-18",
     "hash": "72960c99c88ca5f3"
   },
+  "/fr/outils/generateur-numero-facture": {
+    "updated": "2026-11-29",
+    "hash": "014674f1c3d647b2"
+  },
+  "/free-credit-note-generator": {
+    "updated": "2026-11-28",
+    "hash": "49c842ac1eb195e5"
+  },
+  "/free-delivery-note-generator": {
+    "updated": "2026-11-28",
+    "hash": "e2a560afda44cf47"
+  },
+  "/free-estimate-generator": {
+    "updated": "2026-11-28",
+    "hash": "2eff9c39184ba38c"
+  },
   "/free-invoice-generator": {
-    "updated": "2026-11-18",
-    "hash": "17a9d2ab88616362"
+    "updated": "2026-11-28",
+    "hash": "0ccd5323991bf13d"
+  },
+  "/free-proforma-invoice-generator": {
+    "updated": "2026-11-28",
+    "hash": "f5e43b2041f39fdc"
+  },
+  "/free-purchase-order-generator": {
+    "updated": "2026-11-28",
+    "hash": "56148c59a5804264"
+  },
+  "/free-receipt-generator": {
+    "updated": "2026-11-28",
+    "hash": "c1737b2e566dcbb7"
+  },
+  "/free-statement-of-account-generator": {
+    "updated": "2026-11-28",
+    "hash": "0e5dfe318923ea90"
+  },
+  "/free-work-order-generator": {
+    "updated": "2026-11-28",
+    "hash": "69de33388c05872f"
+  },
+  "/guides": {
+    "updated": "2026-11-28",
+    "hash": "31b3028301181e1e"
+  },
+  "/guides/how-to-invoice-as-a-freelancer": {
+    "updated": "2026-11-28",
+    "hash": "b6b45cc694019f2d"
+  },
+  "/guides/how-to-make-an-invoice-on-iphone": {
+    "updated": "2026-11-28",
+    "hash": "ab8f1e6cdadb8437"
+  },
+  "/guides/how-to-send-an-invoice": {
+    "updated": "2026-11-28",
+    "hash": "3b65eef8d291c98a"
+  },
+  "/guides/how-to-track-invoices": {
+    "updated": "2026-11-28",
+    "hash": "b0760e611c37ec9b"
+  },
+  "/guides/how-to-write-an-invoice": {
+    "updated": "2026-11-28",
+    "hash": "38de981b3a298212"
+  },
+  "/guides/invoice-vs-receipt": {
+    "updated": "2026-11-28",
+    "hash": "a5f407fc5adfb431"
+  },
+  "/guides/net-30": {
+    "updated": "2026-11-28",
+    "hash": "0bec76ae5d57fba0"
+  },
+  "/guides/quote-vs-invoice": {
+    "updated": "2026-11-28",
+    "hash": "8971b2757d5f295a"
+  },
+  "/guides/unpaid-invoice": {
+    "updated": "2026-11-28",
+    "hash": "c478272607e9dd7a"
+  },
+  "/guides/what-is-an-invoice": {
+    "updated": "2026-11-28",
+    "hash": "77a732ce01929318"
   },
   "/help": {
     "updated": "2026-11-18",
     "hash": "0aa3cd501103937d"
   },
   "/industries": {
-    "updated": "2026-11-26",
-    "hash": "b258fd38a452a2a8"
+    "updated": "2026-11-28",
+    "hash": "073049875acc6c91"
   },
   "/industries/appliance-repair": {
-    "updated": "2026-11-26",
-    "hash": "5675667679a2d817"
+    "updated": "2026-11-28",
+    "hash": "ca654a6146660408"
   },
   "/industries/auto-detailing-mechanics": {
-    "updated": "2026-11-18",
-    "hash": "d39b9d365695810e"
+    "updated": "2026-11-28",
+    "hash": "910386cee1f8e928"
   },
   "/industries/bookkeepers": {
-    "updated": "2026-11-26",
-    "hash": "8396edc73d85873e"
+    "updated": "2026-11-28",
+    "hash": "1fa56601f4278701"
   },
   "/industries/carpenters": {
-    "updated": "2026-11-26",
-    "hash": "aa189f9d9208b032"
+    "updated": "2026-11-28",
+    "hash": "d0284f1e0d23feeb"
   },
   "/industries/carpet-cleaners": {
-    "updated": "2026-11-26",
-    "hash": "9b053f49866ab927"
+    "updated": "2026-11-28",
+    "hash": "ed1ba2b8d35b537c"
   },
   "/industries/caterers": {
-    "updated": "2026-11-18",
-    "hash": "32fa262000b53f20"
+    "updated": "2026-11-28",
+    "hash": "433a97a348ed020f"
   },
   "/industries/cleaning-services": {
-    "updated": "2026-11-18",
-    "hash": "6a84762d0fba7061"
+    "updated": "2026-11-28",
+    "hash": "17d1146fe114c7f6"
   },
   "/industries/consultants-coaches": {
-    "updated": "2026-11-18",
-    "hash": "0c375bb448f8846e"
+    "updated": "2026-11-28",
+    "hash": "75c848fde8db5423"
   },
   "/industries/copywriters": {
-    "updated": "2026-11-26",
-    "hash": "d77425625183cd86"
+    "updated": "2026-11-28",
+    "hash": "8d0760764074095c"
   },
   "/industries/djs": {
-    "updated": "2026-11-26",
-    "hash": "c8ca273308409342"
+    "updated": "2026-11-28",
+    "hash": "3f46a6ff0a6a949f"
   },
   "/industries/electricians": {
-    "updated": "2026-11-18",
-    "hash": "2e4aec67b812e4a8"
+    "updated": "2026-11-28",
+    "hash": "a9aac04f79d49e40"
   },
   "/industries/event-planners": {
-    "updated": "2026-11-26",
-    "hash": "9ae227919da3982c"
+    "updated": "2026-11-28",
+    "hash": "7e6b856caf96b1c2"
   },
   "/industries/flooring-installers": {
-    "updated": "2026-11-26",
-    "hash": "02540be200a4c9b9"
+    "updated": "2026-11-28",
+    "hash": "00b662bd696a4277"
   },
   "/industries/florists": {
-    "updated": "2026-11-26",
-    "hash": "b759007194655201"
+    "updated": "2026-11-28",
+    "hash": "044151b302023a5e"
   },
   "/industries/freelance-designers": {
-    "updated": "2026-11-18",
-    "hash": "e64f0bc20c90fc62"
+    "updated": "2026-11-28",
+    "hash": "310aab41b2ac657c"
+  },
+  "/industries/freelancers": {
+    "updated": "2026-11-28",
+    "hash": "a8288b55ccbe6fb5"
   },
   "/industries/general-contractors": {
-    "updated": "2026-11-18",
-    "hash": "f8b2a76c3cb5c683"
+    "updated": "2026-11-28",
+    "hash": "63d0d75fdc859723"
   },
   "/industries/hair-makeup-artists": {
-    "updated": "2026-11-18",
-    "hash": "fe8548f54c8632e6"
+    "updated": "2026-11-28",
+    "hash": "899e537e189eb94d"
+  },
+  "/industries/home-service-businesses": {
+    "updated": "2026-11-28",
+    "hash": "e3c0cc4923b8d391"
   },
   "/industries/interior-designers": {
-    "updated": "2026-11-26",
-    "hash": "42c94334dd1cb574"
+    "updated": "2026-11-28",
+    "hash": "eb6f8f7a86f81378"
   },
   "/industries/junk-removal": {
-    "updated": "2026-11-26",
-    "hash": "08768bea48800a38"
+    "updated": "2026-11-28",
+    "hash": "395f90c052652a53"
   },
   "/industries/landscaping-lawn-care": {
-    "updated": "2026-11-18",
-    "hash": "d22a481d35e13b44"
+    "updated": "2026-11-28",
+    "hash": "b066f49649340acf"
   },
   "/industries/locksmiths": {
-    "updated": "2026-11-26",
-    "hash": "cd390f65d3c6be72"
+    "updated": "2026-11-28",
+    "hash": "2c1d2878b11e321d"
   },
   "/industries/masons": {
-    "updated": "2026-11-26",
-    "hash": "46e7f5c43e610b83"
+    "updated": "2026-11-28",
+    "hash": "3497a916a221f846"
   },
   "/industries/massage-therapists": {
-    "updated": "2026-11-26",
-    "hash": "75e91f2affd5877d"
+    "updated": "2026-11-28",
+    "hash": "94902745cc2eb5d6"
   },
   "/industries/movers": {
-    "updated": "2026-11-18",
-    "hash": "354b6fe17f41b388"
+    "updated": "2026-11-28",
+    "hash": "d291bf2e5305b9c5"
   },
   "/industries/music-teachers": {
-    "updated": "2026-11-26",
-    "hash": "151993a1adb93ca5"
+    "updated": "2026-11-28",
+    "hash": "54a36848f06f2f7a"
   },
   "/industries/painters": {
-    "updated": "2026-11-18",
-    "hash": "cfc2d35abdb77848"
+    "updated": "2026-11-28",
+    "hash": "a94de8178cec35d1"
   },
   "/industries/personal-trainers": {
-    "updated": "2026-11-18",
-    "hash": "e07f590a69b0bfa5"
+    "updated": "2026-11-28",
+    "hash": "7edceb887a123a78"
   },
   "/industries/pest-control": {
-    "updated": "2026-11-18",
-    "hash": "e881131fe7e4a4d5"
+    "updated": "2026-11-28",
+    "hash": "90a0c617f8ee3daf"
   },
   "/industries/pet-care": {
-    "updated": "2026-11-18",
-    "hash": "c79192907ebcd76a"
+    "updated": "2026-11-28",
+    "hash": "3b647830944eeb21"
   },
   "/industries/photographers-videographers": {
-    "updated": "2026-11-18",
-    "hash": "7555cc81dc7c2345"
+    "updated": "2026-11-28",
+    "hash": "bb71a4773a608a60"
   },
   "/industries/plumbers-hvac": {
-    "updated": "2026-11-18",
-    "hash": "6afacebcb569df70"
+    "updated": "2026-11-28",
+    "hash": "bd19cf63b6e94ff1"
   },
   "/industries/pool-service": {
-    "updated": "2026-11-26",
-    "hash": "aed14d2cd137c060"
+    "updated": "2026-11-28",
+    "hash": "aaa9d73ec40a9500"
   },
   "/industries/pressure-washing": {
-    "updated": "2026-11-26",
-    "hash": "3f35de4af71647ef"
+    "updated": "2026-11-28",
+    "hash": "682adc63e713cd55"
   },
   "/industries/roofers": {
-    "updated": "2026-11-18",
-    "hash": "c4518d53c2717b66"
+    "updated": "2026-11-28",
+    "hash": "d2797f8986bdb99c"
+  },
+  "/industries/self-employed": {
+    "updated": "2026-11-28",
+    "hash": "741e9c94154576fc"
   },
   "/industries/snow-removal": {
-    "updated": "2026-11-26",
-    "hash": "097b58e0fa6143aa"
+    "updated": "2026-11-28",
+    "hash": "bdbf2b7966d4e8c5"
   },
   "/industries/social-media-managers": {
-    "updated": "2026-11-26",
-    "hash": "c9456f4a73a98042"
+    "updated": "2026-11-28",
+    "hash": "c53530d6954e4719"
   },
   "/industries/tile-installers": {
-    "updated": "2026-11-26",
-    "hash": "3fa11b2d3cfe00c5"
+    "updated": "2026-11-28",
+    "hash": "6ce75fd7e0bc70ca"
+  },
+  "/industries/tradespeople": {
+    "updated": "2026-11-28",
+    "hash": "24296ba39b50a4b1"
   },
   "/industries/translators": {
-    "updated": "2026-11-26",
-    "hash": "e3fde08e35b2614f"
+    "updated": "2026-11-28",
+    "hash": "150e873e5757e6d9"
   },
   "/industries/tree-service": {
-    "updated": "2026-11-26",
-    "hash": "6bc35daf2ea20fb5"
+    "updated": "2026-11-28",
+    "hash": "5e0b492f62cc1758"
   },
   "/industries/tutors": {
-    "updated": "2026-11-18",
-    "hash": "5af0835c56a2a259"
+    "updated": "2026-11-28",
+    "hash": "938c9009211bb39e"
   },
   "/industries/virtual-assistants": {
-    "updated": "2026-11-18",
-    "hash": "46179d37f4dda023"
+    "updated": "2026-11-28",
+    "hash": "ce9eed2d30e69080"
   },
   "/industries/web-developers": {
-    "updated": "2026-11-18",
-    "hash": "807f991ce58588c7"
+    "updated": "2026-11-28",
+    "hash": "8ef4b109b426fd3d"
   },
   "/industries/window-cleaners": {
-    "updated": "2026-11-26",
-    "hash": "f423a698710fcda7"
+    "updated": "2026-11-28",
+    "hash": "cf15d0a4ba723f05"
+  },
+  "/invoice-generator-australia": {
+    "updated": "2026-11-29",
+    "hash": "869e7650a15d05da"
+  },
+  "/invoice-generator-austria": {
+    "updated": "2026-11-29",
+    "hash": "482b284f3dcb6f9d"
+  },
+  "/invoice-generator-canada": {
+    "updated": "2026-11-29",
+    "hash": "0c3525ac7a7184d6"
+  },
+  "/invoice-generator-cyprus": {
+    "updated": "2026-11-29",
+    "hash": "0a873ecd3b50e0a0"
+  },
+  "/invoice-generator-denmark": {
+    "updated": "2026-11-29",
+    "hash": "444e58f9e080cff9"
+  },
+  "/invoice-generator-finland": {
+    "updated": "2026-11-29",
+    "hash": "ebeccbbbe0103734"
+  },
+  "/invoice-generator-france": {
+    "updated": "2026-11-29",
+    "hash": "e071bf3230b0fa75"
+  },
+  "/invoice-generator-germany": {
+    "updated": "2026-11-29",
+    "hash": "f34ffed3f469efe6"
+  },
+  "/invoice-generator-hong-kong": {
+    "updated": "2026-11-29",
+    "hash": "67cc2ffd02875512"
+  },
+  "/invoice-generator-ireland": {
+    "updated": "2026-11-29",
+    "hash": "23df4ad2adf93b5a"
+  },
+  "/invoice-generator-malta": {
+    "updated": "2026-11-29",
+    "hash": "bc848ec8fdc66915"
+  },
+  "/invoice-generator-netherlands": {
+    "updated": "2026-11-29",
+    "hash": "a4f7675730c029a7"
+  },
+  "/invoice-generator-new-zealand": {
+    "updated": "2026-11-29",
+    "hash": "c1b57f60ef51929b"
+  },
+  "/invoice-generator-nigeria": {
+    "updated": "2026-11-29",
+    "hash": "6159062224cf5da4"
+  },
+  "/invoice-generator-norway": {
+    "updated": "2026-11-29",
+    "hash": "ee8ecbcc34a52c90"
+  },
+  "/invoice-generator-singapore": {
+    "updated": "2026-11-29",
+    "hash": "cee22aad52d35e76"
+  },
+  "/invoice-generator-south-africa": {
+    "updated": "2026-11-29",
+    "hash": "6c32ee7cb007214a"
+  },
+  "/invoice-generator-spain": {
+    "updated": "2026-11-29",
+    "hash": "9fd7e5d01a933678"
+  },
+  "/invoice-generator-sweden": {
+    "updated": "2026-11-29",
+    "hash": "e17e5f41d80f5b2d"
+  },
+  "/invoice-generator-switzerland": {
+    "updated": "2026-11-29",
+    "hash": "13f0324ef008c16b"
+  },
+  "/invoice-generator-uae": {
+    "updated": "2026-11-29",
+    "hash": "d6b417ebc9adf855"
+  },
+  "/invoice-generator-uk": {
+    "updated": "2026-11-29",
+    "hash": "44882fa722b4418d"
   },
   "/it": {
     "updated": "2026-11-18",
@@ -692,24 +1908,80 @@
     "hash": "da07d0d45a6816f8"
   },
   "/it/crea-fattura": {
-    "updated": "2026-11-18",
-    "hash": "25cd6787fbe30ac8"
+    "updated": "2026-11-28",
+    "hash": "524f3faf53bf2a3d"
+  },
+  "/it/documento-di-trasporto": {
+    "updated": "2026-11-29",
+    "hash": "2e941f8bf9eb98a2"
+  },
+  "/it/fattura-proforma": {
+    "updated": "2026-11-29",
+    "hash": "62763196dafbf22f"
+  },
+  "/it/ordine-di-acquisto": {
+    "updated": "2026-11-29",
+    "hash": "652b9649625c1c5e"
+  },
+  "/it/preventivo": {
+    "updated": "2026-11-29",
+    "hash": "a9ef246f894c0029"
   },
   "/it/strumenti": {
-    "updated": "2026-11-18",
-    "hash": "15a0b3fbe014f484"
+    "updated": "2026-11-29",
+    "hash": "dcd82cd5ada06500"
+  },
+  "/it/strumenti/calcolo-acconto": {
+    "updated": "2026-11-29",
+    "hash": "e42ceb4d1e37a985"
+  },
+  "/it/strumenti/calcolo-commissioni-paypal": {
+    "updated": "2026-11-29",
+    "hash": "cb5b4da37284248e"
+  },
+  "/it/strumenti/calcolo-commissioni-stripe": {
+    "updated": "2026-11-29",
+    "hash": "163359662a5a8b9c"
   },
   "/it/strumenti/calcolo-iva": {
     "updated": "2026-11-18",
     "hash": "56a8e2c169eaa7e1"
   },
+  "/it/strumenti/calcolo-margine": {
+    "updated": "2026-11-29",
+    "hash": "9f1eb72bc72c00a9"
+  },
   "/it/strumenti/calcolo-ore": {
     "updated": "2026-11-18",
     "hash": "234db48256751bb5"
   },
+  "/it/strumenti/calcolo-pro-rata": {
+    "updated": "2026-11-29",
+    "hash": "5099683bfb058c57"
+  },
+  "/it/strumenti/calcolo-ricarico": {
+    "updated": "2026-11-29",
+    "hash": "d78430b11538e62c"
+  },
+  "/it/strumenti/calcolo-scadenza-fattura": {
+    "updated": "2026-11-29",
+    "hash": "7ee0966f5287ee61"
+  },
+  "/it/strumenti/calcolo-sconto": {
+    "updated": "2026-11-29",
+    "hash": "0a8c15af1f1452f6"
+  },
   "/it/strumenti/calcolo-tariffa-oraria": {
     "updated": "2026-11-18",
     "hash": "63cbb78a75f00f1d"
+  },
+  "/it/strumenti/generatore-numero-fattura": {
+    "updated": "2026-11-29",
+    "hash": "d6aedaed1964a708"
+  },
+  "/it/strumenti/sconto-pagamento-anticipato": {
+    "updated": "2026-11-29",
+    "hash": "ab552e274433d8d2"
   },
   "/nb": {
     "updated": "2026-11-18",
@@ -719,6 +1991,58 @@
     "updated": "2026-11-18",
     "hash": "b9fcaef021b4ef5e"
   },
+  "/nb/bransjer": {
+    "updated": "2026-11-30",
+    "hash": "77eb40a79f5fd34d"
+  },
+  "/nb/bransjer/faktura-app-enkeltpersonforetak": {
+    "updated": "2026-11-30",
+    "hash": "93c08c5ca63b5bee"
+  },
+  "/nb/bransjer/fakturaprogram-handverker": {
+    "updated": "2026-11-30",
+    "hash": "753752ac628af1f7"
+  },
+  "/nb/faktura-uten-mva-til-utlandet": {
+    "updated": "2026-11-29",
+    "hash": "3aa6c654a346d411"
+  },
+  "/nb/guider": {
+    "updated": "2026-11-29",
+    "hash": "2dafa94eb9942980"
+  },
+  "/nb/guider/betalingsfrist-faktura": {
+    "updated": "2026-11-29",
+    "hash": "468ef9f835976db6"
+  },
+  "/nb/guider/faktura-eller-kvittering": {
+    "updated": "2026-11-29",
+    "hash": "17b8cfbfb0000b65"
+  },
+  "/nb/guider/hold-oversikt-over-fakturaer": {
+    "updated": "2026-11-29",
+    "hash": "00128b4134b373fa"
+  },
+  "/nb/guider/hva-er-en-faktura": {
+    "updated": "2026-11-29",
+    "hash": "cc11e39ce50f717d"
+  },
+  "/nb/guider/hvordan-lage-en-faktura": {
+    "updated": "2026-11-29",
+    "hash": "12a119ec8917841a"
+  },
+  "/nb/guider/lage-faktura-pa-iphone": {
+    "updated": "2026-11-29",
+    "hash": "e2480b36a600565e"
+  },
+  "/nb/guider/sende-faktura": {
+    "updated": "2026-11-29",
+    "hash": "ca232385512fefe3"
+  },
+  "/nb/guider/tilbud-eller-faktura": {
+    "updated": "2026-11-29",
+    "hash": "fb74595f9070977c"
+  },
   "/nb/hjelp": {
     "updated": "2026-11-18",
     "hash": "0325b736e26bab43"
@@ -727,21 +2051,77 @@
     "updated": "2026-11-28",
     "hash": "2ef04dfe0c867214"
   },
+  "/nb/krav-til-faktura": {
+    "updated": "2026-11-29",
+    "hash": "593f3591fb9992ac"
+  },
   "/nb/lag-faktura": {
     "updated": "2026-11-28",
-    "hash": "db0cb3a5d88ace1e"
+    "hash": "34f041cc13c75e2b"
+  },
+  "/nb/lage-kreditnota": {
+    "updated": "2026-11-29",
+    "hash": "f92707841d53545b"
+  },
+  "/nb/lage-tilbud": {
+    "updated": "2026-11-29",
+    "hash": "4dfd9e215dece831"
   },
   "/nb/maler": {
-    "updated": "2026-11-28",
-    "hash": "d732cd588611777b"
+    "updated": "2026-11-30",
+    "hash": "213cff4d3a7a46fc"
   },
   "/nb/maler/faktura-arbeid-og-materialer": {
     "updated": "2026-11-28",
     "hash": "9b6feef200d8a787"
   },
+  "/nb/maler/faktura-bilverksted": {
+    "updated": "2026-11-28",
+    "hash": "d7795be5bfb45a09"
+  },
+  "/nb/maler/faktura-elektriker": {
+    "updated": "2026-11-30",
+    "hash": "4fe026bc1262296e"
+  },
+  "/nb/maler/faktura-fotograf": {
+    "updated": "2026-11-30",
+    "hash": "8853490314136415"
+  },
+  "/nb/maler/faktura-malerfirma": {
+    "updated": "2026-11-30",
+    "hash": "81e3b11f91c504fc"
+  },
+  "/nb/maler/faktura-musikklaerer": {
+    "updated": "2026-11-28",
+    "hash": "06547ebc787499f1"
+  },
+  "/nb/maler/faktura-personlig-trener": {
+    "updated": "2026-11-28",
+    "hash": "b17515905bc7af5f"
+  },
+  "/nb/maler/faktura-privatundervisning": {
+    "updated": "2026-11-28",
+    "hash": "e84fc6fba4e9fa5d"
+  },
+  "/nb/maler/faktura-rorlegger": {
+    "updated": "2026-11-30",
+    "hash": "383638560f15d3ff"
+  },
+  "/nb/maler/faktura-snekker": {
+    "updated": "2026-11-30",
+    "hash": "fdaff466e83b8b20"
+  },
   "/nb/maler/faktura-uten-mva": {
     "updated": "2026-11-28",
-    "hash": "fd8a66da28e98af4"
+    "hash": "0010faaefd5e00ff"
+  },
+  "/nb/maler/faktura-vaskehjelp": {
+    "updated": "2026-11-28",
+    "hash": "9c2fe87b7a403455"
+  },
+  "/nb/maler/faktura-videograf": {
+    "updated": "2026-11-30",
+    "hash": "7ea915d9f048f231"
   },
   "/nb/maler/handelsfaktura": {
     "updated": "2026-11-28",
@@ -751,17 +2131,61 @@
     "updated": "2026-11-28",
     "hash": "fcf87eb960e93b8e"
   },
+  "/nb/proformafaktura": {
+    "updated": "2026-11-29",
+    "hash": "528c379d1ec39e47"
+  },
   "/nb/verktoy": {
-    "updated": "2026-11-18",
-    "hash": "1ad50514f9b713a9"
+    "updated": "2026-11-29",
+    "hash": "0fc9c6655890d7c3"
+  },
+  "/nb/verktoy/beregn-dekningsgrad": {
+    "updated": "2026-11-29",
+    "hash": "ad8ee3c253593ae9"
+  },
+  "/nb/verktoy/beregn-forfallsdato": {
+    "updated": "2026-11-29",
+    "hash": "bfc501ea95763321"
+  },
+  "/nb/verktoy/beregn-forholdsmessig-belop": {
+    "updated": "2026-11-29",
+    "hash": "6ee1a85463b0e5e4"
+  },
+  "/nb/verktoy/beregn-forskudd": {
+    "updated": "2026-11-29",
+    "hash": "44c1a67f0f5777d4"
+  },
+  "/nb/verktoy/beregn-kontantrabatt": {
+    "updated": "2026-11-29",
+    "hash": "605b2f4b19881da9"
+  },
+  "/nb/verktoy/beregn-paslag": {
+    "updated": "2026-11-29",
+    "hash": "6fbc475198c563e0"
+  },
+  "/nb/verktoy/beregn-rabatt": {
+    "updated": "2026-11-29",
+    "hash": "39ca214db79b4cae"
   },
   "/nb/verktoy/beregn-timepris": {
     "updated": "2026-11-18",
     "hash": "1ff7f9ccb6e6817a"
   },
+  "/nb/verktoy/fakturanummer-generator": {
+    "updated": "2026-11-29",
+    "hash": "7a1eba81b2385989"
+  },
   "/nb/verktoy/mva-kalkulator": {
     "updated": "2026-11-18",
     "hash": "908800c6ce327f51"
+  },
+  "/nb/verktoy/paypal-gebyrer": {
+    "updated": "2026-11-29",
+    "hash": "345e291dbb881713"
+  },
+  "/nb/verktoy/stripe-gebyrer": {
+    "updated": "2026-11-29",
+    "hash": "684fa690d50b17a7"
   },
   "/nb/verktoy/timekalkulator": {
     "updated": "2026-11-18",
@@ -771,29 +2195,121 @@
     "updated": "2026-11-18",
     "hash": "335b78eb6cc2c05d"
   },
+  "/nl/affiliate-programma": {
+    "updated": "2026-11-30",
+    "hash": "c6d0777c49303953"
+  },
   "/nl/android": {
     "updated": "2026-11-18",
     "hash": "683bb571708ad2d7"
   },
+  "/nl/branches": {
+    "updated": "2026-11-30",
+    "hash": "d6f4dca7acfbbefc"
+  },
+  "/nl/branches/factuur-app-vakman": {
+    "updated": "2026-11-30",
+    "hash": "799a1610178697bf"
+  },
+  "/nl/branches/factuur-app-zzp": {
+    "updated": "2026-11-30",
+    "hash": "c085d4d3699b7042"
+  },
+  "/nl/branches/factuurprogramma-aannemer": {
+    "updated": "2026-11-30",
+    "hash": "a091c0df6b9ffefd"
+  },
+  "/nl/branches/factuurprogramma-grafisch-ontwerper": {
+    "updated": "2026-11-30",
+    "hash": "536fd3a2f9f95c37"
+  },
+  "/nl/btw-verlegd-factuur": {
+    "updated": "2026-11-29",
+    "hash": "91286864fc2c62e1"
+  },
   "/nl/contact": {
-    "updated": "2026-11-28",
-    "hash": "d624c8ef9e757fee"
+    "updated": "2026-11-30",
+    "hash": "28c9a4f4ad84f313"
+  },
+  "/nl/creditnota-maken": {
+    "updated": "2026-11-29",
+    "hash": "757e36fcc9256a06"
+  },
+  "/nl/factuureisen": {
+    "updated": "2026-11-29",
+    "hash": "ef3b8fcbc42ad81f"
+  },
+  "/nl/gidsen": {
+    "updated": "2026-11-29",
+    "hash": "2eb53c9636607cc9"
+  },
+  "/nl/gidsen/betalingstermijn-30-dagen": {
+    "updated": "2026-11-29",
+    "hash": "4a9ab3b757d347f3"
+  },
+  "/nl/gidsen/facturen-bijhouden": {
+    "updated": "2026-11-29",
+    "hash": "d63798c012060902"
+  },
+  "/nl/gidsen/factureren-als-zzper": {
+    "updated": "2026-11-29",
+    "hash": "b856f933bcad171d"
+  },
+  "/nl/gidsen/factuur-maken-op-iphone": {
+    "updated": "2026-11-29",
+    "hash": "60350626f223cf28"
+  },
+  "/nl/gidsen/factuur-of-kwitantie": {
+    "updated": "2026-11-29",
+    "hash": "22cc17ba75c259a7"
+  },
+  "/nl/gidsen/factuur-versturen": {
+    "updated": "2026-11-29",
+    "hash": "8aafb398d261d033"
+  },
+  "/nl/gidsen/hoe-maak-je-een-factuur": {
+    "updated": "2026-11-29",
+    "hash": "d1aa805844d8bfe2"
+  },
+  "/nl/gidsen/offerte-of-factuur": {
+    "updated": "2026-11-29",
+    "hash": "fe33d265b6dcc61d"
+  },
+  "/nl/gidsen/wat-is-een-factuur": {
+    "updated": "2026-11-29",
+    "hash": "b0cf6a769532fd7a"
   },
   "/nl/gratis-factuur-maken": {
-    "updated": "2026-11-18",
-    "hash": "7e533d1f631f6013"
+    "updated": "2026-11-28",
+    "hash": "3b4bdc4ed370ea38"
   },
   "/nl/help": {
     "updated": "2026-11-18",
     "hash": "049de06283df06bc"
   },
+  "/nl/kwitantie-maken": {
+    "updated": "2026-11-29",
+    "hash": "34b3ec8e30c7354e"
+  },
+  "/nl/offerte-maken": {
+    "updated": "2026-11-29",
+    "hash": "fe3ed84dcaab45a2"
+  },
   "/nl/over-ons": {
     "updated": "2026-11-28",
     "hash": "9d39bad276903559"
   },
+  "/nl/pakbon-maken": {
+    "updated": "2026-11-29",
+    "hash": "ca83b8cd73687d1c"
+  },
+  "/nl/proforma-factuur-maken": {
+    "updated": "2026-11-29",
+    "hash": "e7368bae4716b0bf"
+  },
   "/nl/templates": {
-    "updated": "2026-11-28",
-    "hash": "a3a66726e6f7c85a"
+    "updated": "2026-11-30",
+    "hash": "9d418b5c24d6c212"
   },
   "/nl/templates/aanbetalingsfactuur": {
     "updated": "2026-11-28",
@@ -807,9 +2323,85 @@
     "updated": "2026-11-28",
     "hash": "10443d95c2a8b23c"
   },
+  "/nl/templates/factuur-aannemer": {
+    "updated": "2026-11-30",
+    "hash": "69010c6050281507"
+  },
+  "/nl/templates/factuur-bijles": {
+    "updated": "2026-11-28",
+    "hash": "f272289395683f8e"
+  },
+  "/nl/templates/factuur-consultant": {
+    "updated": "2026-11-30",
+    "hash": "7afc0af75899b0b4"
+  },
+  "/nl/templates/factuur-dj": {
+    "updated": "2026-11-30",
+    "hash": "ecee1f216a934156"
+  },
+  "/nl/templates/factuur-elektricien": {
+    "updated": "2026-11-30",
+    "hash": "3623e48ccea6500c"
+  },
+  "/nl/templates/factuur-fotograaf": {
+    "updated": "2026-11-28",
+    "hash": "8fb25e0e820fd6fe"
+  },
+  "/nl/templates/factuur-garage": {
+    "updated": "2026-11-30",
+    "hash": "713ec7291f89be9e"
+  },
+  "/nl/templates/factuur-glazenwasser": {
+    "updated": "2026-11-30",
+    "hash": "3e227ad3fbf457a0"
+  },
+  "/nl/templates/factuur-grafisch-ontwerper": {
+    "updated": "2026-11-30",
+    "hash": "e923c4804ec46483"
+  },
+  "/nl/templates/factuur-hovenier": {
+    "updated": "2026-11-28",
+    "hash": "e2af7149441a0b2b"
+  },
+  "/nl/templates/factuur-installateur": {
+    "updated": "2026-11-30",
+    "hash": "bf97cbd687e4b095"
+  },
+  "/nl/templates/factuur-loodgieter": {
+    "updated": "2026-11-30",
+    "hash": "37b9d4bc6c7cbcd3"
+  },
+  "/nl/templates/factuur-masseur": {
+    "updated": "2026-11-30",
+    "hash": "36f44fb108620acf"
+  },
+  "/nl/templates/factuur-muziekles": {
+    "updated": "2026-11-28",
+    "hash": "4479edacfaf13ab2"
+  },
   "/nl/templates/factuur-onderaannemer": {
     "updated": "2026-11-28",
     "hash": "35e17023801169f8"
+  },
+  "/nl/templates/factuur-personal-trainer": {
+    "updated": "2026-11-28",
+    "hash": "1f16f30c568b9f4a"
+  },
+  "/nl/templates/factuur-schilder": {
+    "updated": "2026-11-28",
+    "hash": "d92d46786f608187"
+  },
+  "/nl/templates/factuur-schoonmaakbedrijf": {
+    "updated": "2026-11-28",
+    "hash": "63e297dc1a243927"
+  },
+  "/nl/templates/factuur-stukadoor": {
+    "updated": "2026-11-30",
+    "hash": "477b6273b77d4058"
+  },
+  "/nl/templates/factuur-webdesigner": {
+    "updated": "2026-11-30",
+    "hash": "a740ad3ad39cb045"
   },
   "/nl/templates/factuur-zonder-btw": {
     "updated": "2026-11-28",
@@ -836,12 +2428,48 @@
     "hash": "9f5d4261637ca517"
   },
   "/nl/tools": {
-    "updated": "2026-11-18",
-    "hash": "e2c0d83ddca58911"
+    "updated": "2026-11-29",
+    "hash": "7270c8e5da28a9bf"
+  },
+  "/nl/tools/aanbetaling-berekenen": {
+    "updated": "2026-11-29",
+    "hash": "02fc0e4786aeff56"
+  },
+  "/nl/tools/betalingskorting-berekenen": {
+    "updated": "2026-11-29",
+    "hash": "0dd7e16a28df4313"
   },
   "/nl/tools/btw-berekenen": {
     "updated": "2026-11-18",
     "hash": "f273b914656023e1"
+  },
+  "/nl/tools/factuurnummer-generator": {
+    "updated": "2026-11-29",
+    "hash": "5633c75c6f47bb53"
+  },
+  "/nl/tools/korting-berekenen": {
+    "updated": "2026-11-29",
+    "hash": "1e4d45c0d44b2e85"
+  },
+  "/nl/tools/marge-berekenen": {
+    "updated": "2026-11-29",
+    "hash": "401e8f01124b9616"
+  },
+  "/nl/tools/naar-rato-berekenen": {
+    "updated": "2026-11-29",
+    "hash": "9eeae211ff6e259f"
+  },
+  "/nl/tools/opslag-berekenen": {
+    "updated": "2026-11-29",
+    "hash": "c1a01e8802de58be"
+  },
+  "/nl/tools/paypal-kosten-berekenen": {
+    "updated": "2026-11-29",
+    "hash": "5b7b19f21dedf1e5"
+  },
+  "/nl/tools/stripe-kosten-berekenen": {
+    "updated": "2026-11-29",
+    "hash": "bdcc435cdbbdb437"
   },
   "/nl/tools/uren-berekenen": {
     "updated": "2026-11-18",
@@ -851,6 +2479,10 @@
     "updated": "2026-11-18",
     "hash": "42e68047ee2ec206"
   },
+  "/nl/tools/vervaldatum-berekenen": {
+    "updated": "2026-11-29",
+    "hash": "9d0505ac6dfea469"
+  },
   "/pl": {
     "updated": "2026-11-18",
     "hash": "e0cdbf3c84761bb0"
@@ -859,37 +2491,101 @@
     "updated": "2026-11-18",
     "hash": "f7cece32efa129c5"
   },
+  "/pl/dowod-dostawy": {
+    "updated": "2026-11-29",
+    "hash": "dd1d70442aef154f"
+  },
+  "/pl/faktura-proforma": {
+    "updated": "2026-11-29",
+    "hash": "6ea1673be031ee59"
+  },
   "/pl/kontakt": {
-    "updated": "2026-11-28",
-    "hash": "15ab31a66b14a4fe"
+    "updated": "2026-11-30",
+    "hash": "241c5a10a4d4af4c"
+  },
+  "/pl/kosztorys": {
+    "updated": "2026-11-29",
+    "hash": "8fd32658e9bb5134"
   },
   "/pl/narzedzia": {
-    "updated": "2026-11-18",
-    "hash": "a1c7e57f2a3a0023"
+    "updated": "2026-11-29",
+    "hash": "20af19a8a7ce991c"
+  },
+  "/pl/narzedzia/generator-numerow-faktur": {
+    "updated": "2026-11-29",
+    "hash": "d5128bab02f9b00d"
   },
   "/pl/narzedzia/kalkulator-godzin": {
     "updated": "2026-11-18",
     "hash": "e469bf3711561f7a"
   },
+  "/pl/narzedzia/kalkulator-marzy": {
+    "updated": "2026-11-29",
+    "hash": "c6167db0d52b6c1b"
+  },
+  "/pl/narzedzia/kalkulator-narzutu": {
+    "updated": "2026-11-29",
+    "hash": "840d8f45fd969f9d"
+  },
+  "/pl/narzedzia/kalkulator-proporcjonalny": {
+    "updated": "2026-11-29",
+    "hash": "0c28ac95b41d8836"
+  },
+  "/pl/narzedzia/kalkulator-prowizji-paypal": {
+    "updated": "2026-11-29",
+    "hash": "ea87604a6a5b9bf9"
+  },
+  "/pl/narzedzia/kalkulator-prowizji-stripe": {
+    "updated": "2026-11-29",
+    "hash": "493e4a30cbcff2ac"
+  },
+  "/pl/narzedzia/kalkulator-rabatu": {
+    "updated": "2026-11-29",
+    "hash": "2e5678d7d30a5d45"
+  },
+  "/pl/narzedzia/kalkulator-skonta": {
+    "updated": "2026-11-29",
+    "hash": "352a642dbb0427f7"
+  },
   "/pl/narzedzia/kalkulator-stawki-godzinowej": {
     "updated": "2026-11-18",
     "hash": "4eee2f6b4cf19bda"
+  },
+  "/pl/narzedzia/kalkulator-terminu-platnosci": {
+    "updated": "2026-11-29",
+    "hash": "4bb89e5976c9ff76"
   },
   "/pl/narzedzia/kalkulator-vat": {
     "updated": "2026-11-18",
     "hash": "2ec580c952d3a8e0"
   },
+  "/pl/narzedzia/kalkulator-zaliczki": {
+    "updated": "2026-11-29",
+    "hash": "67c242f842d01aa4"
+  },
   "/pl/o-nas": {
     "updated": "2026-11-28",
     "hash": "170513c388cb5b58"
+  },
+  "/pl/pokwitowanie": {
+    "updated": "2026-11-29",
+    "hash": "0bb44935c9919552"
   },
   "/pl/pomoc": {
     "updated": "2026-11-18",
     "hash": "db110ea7744f5255"
   },
+  "/pl/program-partnerski": {
+    "updated": "2026-11-30",
+    "hash": "c5e590ea891365b6"
+  },
   "/pl/wystaw-fakture": {
-    "updated": "2026-11-18",
-    "hash": "e1d4715307acb7ad"
+    "updated": "2026-11-28",
+    "hash": "1b2d0925478d2bd6"
+  },
+  "/pl/zamowienie": {
+    "updated": "2026-11-29",
+    "hash": "9107640bdf9f5fc8"
   },
   "/privacy": {
     "updated": "2026-11-30",
@@ -908,52 +2604,164 @@
     "hash": "49115f9353d37dcc"
   },
   "/pt/contacto": {
-    "updated": "2026-11-28",
-    "hash": "5bf5d1a139785453"
+    "updated": "2026-11-30",
+    "hash": "76e4fcdd12d7deaa"
   },
   "/pt/criar-fatura": {
-    "updated": "2026-11-18",
-    "hash": "7f3c7ce5d1278462"
+    "updated": "2026-11-28",
+    "hash": "820a0c86b7b71570"
   },
   "/pt/ferramentas": {
-    "updated": "2026-11-18",
-    "hash": "e4d7cba8db590640"
+    "updated": "2026-11-29",
+    "hash": "bca5daec8b081f9b"
   },
   "/pt/ferramentas/calculadora-horas": {
     "updated": "2026-11-18",
     "hash": "31bdae772911aa54"
   },
+  "/pt/ferramentas/calcular-adiantamento": {
+    "updated": "2026-11-29",
+    "hash": "e169ed9663dcc107"
+  },
+  "/pt/ferramentas/calcular-comissoes-paypal": {
+    "updated": "2026-11-29",
+    "hash": "21b84999f6a8b8f7"
+  },
+  "/pt/ferramentas/calcular-comissoes-stripe": {
+    "updated": "2026-11-29",
+    "hash": "0f6da6bf87d13b62"
+  },
+  "/pt/ferramentas/calcular-data-vencimento": {
+    "updated": "2026-11-29",
+    "hash": "55875a85a9bfa4b9"
+  },
+  "/pt/ferramentas/calcular-desconto": {
+    "updated": "2026-11-29",
+    "hash": "bd3e9ad109af4f55"
+  },
   "/pt/ferramentas/calcular-iva": {
     "updated": "2026-11-18",
     "hash": "be25797b1edda64b"
+  },
+  "/pt/ferramentas/calcular-margem-lucro": {
+    "updated": "2026-11-29",
+    "hash": "7e7f36e801e563c7"
+  },
+  "/pt/ferramentas/calcular-markup": {
+    "updated": "2026-11-29",
+    "hash": "e69bd679cf3bb316"
   },
   "/pt/ferramentas/calcular-preco-hora": {
     "updated": "2026-11-18",
     "hash": "c6bec4bfbb2dc9d9"
   },
+  "/pt/ferramentas/calculo-proporcional": {
+    "updated": "2026-11-29",
+    "hash": "43d1d264e3ad61d4"
+  },
+  "/pt/ferramentas/desconto-pronto-pagamento": {
+    "updated": "2026-11-29",
+    "hash": "900cba02de4d8bdc"
+  },
+  "/pt/programa-de-afiliados": {
+    "updated": "2026-11-30",
+    "hash": "70a8d456f376eb56"
+  },
   "/pt/sobre-nos": {
     "updated": "2026-11-28",
     "hash": "9eae2f0a95671120"
+  },
+  "/reverse-charge-invoice": {
+    "updated": "2026-11-29",
+    "hash": "5587ce38d0276c13"
   },
   "/sv": {
     "updated": "2026-11-18",
     "hash": "3362f8bea88943e7"
   },
+  "/sv/affiliateprogram": {
+    "updated": "2026-11-30",
+    "hash": "facb5b27269453a5"
+  },
   "/sv/android": {
     "updated": "2026-11-18",
     "hash": "98268165342e7876"
+  },
+  "/sv/arbetsorder": {
+    "updated": "2026-11-29",
+    "hash": "f243118023ef2cd2"
+  },
+  "/sv/branscher": {
+    "updated": "2026-11-30",
+    "hash": "f06f02b2bd5e9005"
+  },
+  "/sv/branscher/faktureringsprogram-enskild-firma": {
+    "updated": "2026-11-30",
+    "hash": "58ba46f17b536695"
+  },
+  "/sv/branscher/faktureringsprogram-frilansare": {
+    "updated": "2026-11-30",
+    "hash": "f5211d48e97d98bc"
+  },
+  "/sv/branscher/faktureringsprogram-konsult": {
+    "updated": "2026-11-30",
+    "hash": "22396a6dea115982"
+  },
+  "/sv/guider": {
+    "updated": "2026-11-29",
+    "hash": "b525432626a79119"
+  },
+  "/sv/guider/30-dagar-netto": {
+    "updated": "2026-11-29",
+    "hash": "a5ce94f0bd26d2e0"
+  },
+  "/sv/guider/faktura-eller-kvitto": {
+    "updated": "2026-11-29",
+    "hash": "855226713b7f10ff"
+  },
+  "/sv/guider/fakturera-som-frilansare": {
+    "updated": "2026-11-29",
+    "hash": "0a68669c530903ce"
+  },
+  "/sv/guider/hall-koll-pa-fakturor": {
+    "updated": "2026-11-29",
+    "hash": "268c491f4f5f685c"
+  },
+  "/sv/guider/hur-skriver-man-en-faktura": {
+    "updated": "2026-11-29",
+    "hash": "0cd8d489b9b541d3"
+  },
+  "/sv/guider/offert-eller-faktura": {
+    "updated": "2026-11-29",
+    "hash": "5a78da06c3b2b0a1"
+  },
+  "/sv/guider/skapa-faktura-i-iphone": {
+    "updated": "2026-11-29",
+    "hash": "27d3a19e9d1bfbb3"
+  },
+  "/sv/guider/skicka-faktura": {
+    "updated": "2026-11-29",
+    "hash": "e28813e43aa8ba03"
+  },
+  "/sv/guider/vad-ar-en-faktura": {
+    "updated": "2026-11-29",
+    "hash": "e153927e0a44c864"
   },
   "/sv/hjalp": {
     "updated": "2026-11-18",
     "hash": "f985b2a7dcf0a190"
   },
   "/sv/kontakt": {
-    "updated": "2026-11-28",
-    "hash": "066e8520b9e5061d"
+    "updated": "2026-11-30",
+    "hash": "5d111c34e3cc88bf"
+  },
+  "/sv/kreditfaktura": {
+    "updated": "2026-11-29",
+    "hash": "79e1dea98ea3a9e7"
   },
   "/sv/mallar": {
-    "updated": "2026-11-28",
-    "hash": "5937f56dc10e4196"
+    "updated": "2026-11-29",
+    "hash": "4ea9b9f10025f866"
   },
   "/sv/mallar/aterkommande-faktura": {
     "updated": "2026-11-28",
@@ -970,6 +2778,10 @@
   "/sv/mallar/faktura-frilans": {
     "updated": "2026-11-28",
     "hash": "07bc7d6aba76bc42"
+  },
+  "/sv/mallar/faktura-tjanster": {
+    "updated": "2026-11-29",
+    "hash": "b523debd94a66a4a"
   },
   "/sv/mallar/faktura-utan-moms": {
     "updated": "2026-11-28",
@@ -999,21 +2811,77 @@
     "updated": "2026-11-28",
     "hash": "5e0f3dc61c74a730"
   },
+  "/sv/omvand-betalningsskyldighet-faktura": {
+    "updated": "2026-11-29",
+    "hash": "f882fce9dd52d623"
+  },
   "/sv/skapa-faktura": {
-    "updated": "2026-11-18",
-    "hash": "8f347aa5e0af6bdd"
+    "updated": "2026-11-28",
+    "hash": "f61e7c4368849d92"
+  },
+  "/sv/skapa-kvitto": {
+    "updated": "2026-11-29",
+    "hash": "e7b19552d0096132"
+  },
+  "/sv/skriva-offert": {
+    "updated": "2026-11-29",
+    "hash": "55f3db8b24b612a5"
+  },
+  "/sv/vad-ska-sta-pa-en-faktura": {
+    "updated": "2026-11-29",
+    "hash": "ae0d7ee13efb2f62"
   },
   "/sv/verktyg": {
-    "updated": "2026-11-18",
-    "hash": "889d21c4a42c4ffd"
+    "updated": "2026-11-29",
+    "hash": "14ce9f316827bf61"
+  },
+  "/sv/verktyg/fakturanummer-generator": {
+    "updated": "2026-11-29",
+    "hash": "5e7af6455aadcb0d"
   },
   "/sv/verktyg/momsraknare": {
     "updated": "2026-11-18",
     "hash": "bca5c0b61e0c2664"
   },
+  "/sv/verktyg/paypal-avgifter": {
+    "updated": "2026-11-29",
+    "hash": "385ced45957f8da3"
+  },
+  "/sv/verktyg/rakna-ut-forfallodatum": {
+    "updated": "2026-11-29",
+    "hash": "14b456922030d3fc"
+  },
+  "/sv/verktyg/rakna-ut-forskott": {
+    "updated": "2026-11-29",
+    "hash": "ee82fa685eaf5231"
+  },
+  "/sv/verktyg/rakna-ut-kassarabatt": {
+    "updated": "2026-11-29",
+    "hash": "37102b8e20f4334d"
+  },
+  "/sv/verktyg/rakna-ut-marginal": {
+    "updated": "2026-11-29",
+    "hash": "423c26c7ccda0bd0"
+  },
+  "/sv/verktyg/rakna-ut-paslag": {
+    "updated": "2026-11-29",
+    "hash": "7c36101301eda3e9"
+  },
+  "/sv/verktyg/rakna-ut-pro-rata": {
+    "updated": "2026-11-29",
+    "hash": "776785235150f1a2"
+  },
+  "/sv/verktyg/rakna-ut-rabatt": {
+    "updated": "2026-11-29",
+    "hash": "e9a9b18c4820a65a"
+  },
   "/sv/verktyg/rakna-ut-timpris": {
     "updated": "2026-11-18",
     "hash": "c3a27939c101f433"
+  },
+  "/sv/verktyg/stripe-avgifter": {
+    "updated": "2026-11-29",
+    "hash": "42da569d91e77183"
   },
   "/sv/verktyg/timraknare": {
     "updated": "2026-11-18",
@@ -1021,15 +2889,31 @@
   },
   "/templates": {
     "updated": "2026-11-28",
-    "hash": "b63d227e3c468b65"
+    "hash": "68771fe4cbd7937c"
   },
   "/templates/appliance-repair": {
     "updated": "2026-11-27",
     "hash": "10d6a3936c431cef"
   },
+  "/templates/architect": {
+    "updated": "2026-11-28",
+    "hash": "cba9656e5187bc3a"
+  },
+  "/templates/auto-body": {
+    "updated": "2026-11-28",
+    "hash": "563a7715f1c13970"
+  },
   "/templates/auto-detailing": {
-    "updated": "2026-11-27",
-    "hash": "ccb6cd7a9e1b98e7"
+    "updated": "2026-11-28",
+    "hash": "f48c19e2faa10704"
+  },
+  "/templates/auto-repair": {
+    "updated": "2026-11-28",
+    "hash": "870ae3a2c86a9592"
+  },
+  "/templates/bartending": {
+    "updated": "2026-11-28",
+    "hash": "19c5b5d1c9f82db7"
   },
   "/templates/bookkeeping": {
     "updated": "2026-11-27",
@@ -1055,6 +2939,10 @@
     "updated": "2026-11-27",
     "hash": "3ecefe570d781837"
   },
+  "/templates/concrete": {
+    "updated": "2026-11-28",
+    "hash": "f061b46c83156bf8"
+  },
   "/templates/construction": {
     "updated": "2026-11-27",
     "hash": "75cf9e842dd26656"
@@ -1075,6 +2963,10 @@
     "updated": "2026-11-27",
     "hash": "8c68ad93c007f2dc"
   },
+  "/templates/dog-grooming": {
+    "updated": "2026-11-28",
+    "hash": "044126fa6a8c660f"
+  },
   "/templates/drywall": {
     "updated": "2026-11-27",
     "hash": "6cc16fe82fb373b3"
@@ -1083,9 +2975,17 @@
     "updated": "2026-11-27",
     "hash": "3cf182303848ed35"
   },
+  "/templates/equipment-rental": {
+    "updated": "2026-11-28",
+    "hash": "22fce06db4d6992a"
+  },
   "/templates/event-planning": {
     "updated": "2026-11-27",
     "hash": "3a5fbcbf4a4e57f6"
+  },
+  "/templates/event-venue": {
+    "updated": "2026-11-28",
+    "hash": "50b58da385796e6c"
   },
   "/templates/expense-reimbursement-invoice": {
     "updated": "2026-11-27",
@@ -1119,6 +3019,10 @@
     "updated": "2026-11-27",
     "hash": "cf6d6ef13ac27271"
   },
+  "/templates/hair-salon": {
+    "updated": "2026-11-28",
+    "hash": "ad3ad88d11802a26"
+  },
   "/templates/handyman": {
     "updated": "2026-11-27",
     "hash": "ac1b780f25f3d86a"
@@ -1150,6 +3054,10 @@
   "/templates/landscaping": {
     "updated": "2026-11-27",
     "hash": "eadc1776671490e0"
+  },
+  "/templates/life-coaching": {
+    "updated": "2026-11-28",
+    "hash": "ffd7cd92c9a6d8e1"
   },
   "/templates/locksmith": {
     "updated": "2026-11-27",
@@ -1207,9 +3115,17 @@
     "updated": "2026-11-27",
     "hash": "1229a17d5b78a118"
   },
+  "/templates/phone-repair": {
+    "updated": "2026-11-28",
+    "hash": "2147b72e72f811f0"
+  },
   "/templates/photography": {
     "updated": "2026-11-27",
     "hash": "ae95a82e3ac83d2f"
+  },
+  "/templates/plastering": {
+    "updated": "2026-11-28",
+    "hash": "bec542a059a0d79e"
   },
   "/templates/plumbing": {
     "updated": "2026-11-27",
@@ -1222,6 +3138,14 @@
   "/templates/pressure-washing": {
     "updated": "2026-11-27",
     "hash": "0c5ec487c156c3ba"
+  },
+  "/templates/private-investigator": {
+    "updated": "2026-11-28",
+    "hash": "d4f7f52043be2d37"
+  },
+  "/templates/real-estate": {
+    "updated": "2026-11-28",
+    "hash": "27d8897c6f79c35c"
   },
   "/templates/remodeling": {
     "updated": "2026-11-27",
@@ -1271,6 +3195,10 @@
     "updated": "2026-11-27",
     "hash": "f2a3a649d55b23b4"
   },
+  "/templates/upholstery": {
+    "updated": "2026-11-28",
+    "hash": "c7691bf798cd152e"
+  },
   "/templates/videography": {
     "updated": "2026-11-27",
     "hash": "baf997310386729e"
@@ -1292,8 +3220,24 @@
     "hash": "ed86a2e29ef70380"
   },
   "/tools": {
-    "updated": "2026-11-18",
-    "hash": "0fbad343c62b4037"
+    "updated": "2026-11-29",
+    "hash": "f61d22d4314a2ef8"
+  },
+  "/tools/deposit-calculator": {
+    "updated": "2026-11-29",
+    "hash": "6a381d4e31b1a47a"
+  },
+  "/tools/discount-calculator": {
+    "updated": "2026-11-29",
+    "hash": "218263d48d61b476"
+  },
+  "/tools/due-date-calculator": {
+    "updated": "2026-11-29",
+    "hash": "4e4f190ce7126646"
+  },
+  "/tools/early-payment-discount-calculator": {
+    "updated": "2026-11-29",
+    "hash": "e79bfc6ab7b9620c"
   },
   "/tools/hourly-rate-calculator": {
     "updated": "2026-11-18",
@@ -1302,6 +3246,42 @@
   "/tools/hours-calculator": {
     "updated": "2026-11-18",
     "hash": "a3bbc124cda1df71"
+  },
+  "/tools/invoice-number-generator": {
+    "updated": "2026-11-29",
+    "hash": "45a428f0f7746816"
+  },
+  "/tools/markup-calculator": {
+    "updated": "2026-11-29",
+    "hash": "a39317d6beebc814"
+  },
+  "/tools/paypal-fee-calculator": {
+    "updated": "2026-11-29",
+    "hash": "c09ad5df239c96e9"
+  },
+  "/tools/profit-margin-calculator": {
+    "updated": "2026-11-29",
+    "hash": "3fe782af78256848"
+  },
+  "/tools/prorated-invoice-calculator": {
+    "updated": "2026-11-29",
+    "hash": "d025d090156c2b6c"
+  },
+  "/tools/retainage-calculator": {
+    "updated": "2026-11-29",
+    "hash": "2b9bc6692383c9cc"
+  },
+  "/tools/sales-tax-calculator": {
+    "updated": "2026-11-29",
+    "hash": "d09744461373be41"
+  },
+  "/tools/square-fee-calculator": {
+    "updated": "2026-11-29",
+    "hash": "b41d8230db9cca38"
+  },
+  "/tools/stripe-fee-calculator": {
+    "updated": "2026-11-29",
+    "hash": "2cd8903ba318a136"
   },
   "/tools/vat-calculator": {
     "updated": "2026-11-18",

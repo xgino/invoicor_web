@@ -7,7 +7,7 @@
     "meta_description": "Gratis mal for faktura uten mva når du ikke er mva-registrert (under 50 000 kr). Se eksempelet med riktig merknad og lag pdf-en din med en gang.",
     "h1": "Faktura uten mva: gratis mal",
     "subtitle": "For enkeltpersonforetak og små firmaer som ikke er mva-registrert: hva fakturaen skal inneholde, hva du skriver på den, og hva som endres når du passerer 50 000 kr.",
-    "intro_paragraph": "En faktura uten mva er en vanlig faktura fra en selger som ikke er registrert i Merverdiavgiftsregisteret. Grensen er 50 000 kr i avgiftspliktig omsetning eksklusive mva i løpet av en tolvmånedersperiode (Skatteverket). Under den skal du ikke beregne mva, og du skriver ikke «MVA» etter organisasjonsnummeret. Fakturaen trenger likevel nummer, dato, begge parters opplysninger og en tydelig beskrivelse. Fra 1. januar 2027 må bokføringspliktige som hovedregel sende EHF-faktura til næringskunder som er registrert i ELMA, og en pdf oppfyller ikke det kravet. Men selgere med omsetning på 50 000 kr eller mindre i et kalenderår må bare sende e-faktura hvis fakturasystemet deres kan det. Invoicor lager pdf, ikke EHF, så for deg holder pdf-en fortsatt, både til private og til bedrifter. Offentlige kunder krever EHF uansett.",
+    "intro_paragraph": "En faktura uten mva er en vanlig faktura fra en selger som ikke er registrert i Merverdiavgiftsregisteret. Grensen er 50 000 kr i avgiftspliktig omsetning eksklusive mva i løpet av en tolvmånedersperiode (Skatteetaten). Under den skal du ikke beregne mva, og du skriver ikke «MVA» etter organisasjonsnummeret. Fakturaen trenger likevel nummer, dato, begge parters opplysninger og en tydelig beskrivelse. Fra 1. januar 2027 må bokføringspliktige som hovedregel sende EHF-faktura til næringskunder som er registrert i ELMA, og en pdf oppfyller ikke det kravet. Men selgere med omsetning på 50 000 kr eller mindre i et kalenderår må bare sende e-faktura hvis fakturasystemet deres kan det. Invoicor lager pdf, ikke EHF, så for deg holder pdf-en fortsatt, både til private og til bedrifter. Offentlige kunder krever EHF uansett.",
     "include_title": "Dette skal stå på en faktura uten mva",
     "what_to_include_intro": "Å la være å beregne mva er enkelt. Å lage en faktura som kunden og regnskapsføreren deres godtar uten spørsmål, krever disse seks punktene.",
     "req_1_title": "De vanlige opplysningene etter bokføringsforskriften",
@@ -391,5 +391,1451 @@
       }
     ],
     "invoice_types": []
+  },
+  {
+    "slug": "faktura-rorlegger",
+    "translation_of": "plumbing",
+    "niche": "Faktura rørlegger",
+    "title": "Faktura rørlegger: gratis mal og eksempel | Invoicor",
+    "meta_description": "Gratis fakturamal for rørleggere: oppmøte, timer, deler med påslag og 25 % mva på én spesifisert faktura til privatkunden. Lag pdf-en på sekunder.",
+    "h1": "Faktura rørlegger: gratis mal med eksempel",
+    "subtitle": "For rørleggere som fakturerer huseiere og leietakere: oppmøte, arbeid og deler satt opp slik håndverkertjenesteloven forventer.",
+    "intro_paragraph": "En rørleggerjobb hos en privatkunde ender ofte med en faktura kunden leser nøye, fordi vannet nettopp sto på gulvet og summen kom som en overraskelse. Fakturaen er både betalingskravet og beskrivelsen av hva du gjorde bak skapdøra. Er den spesifisert, med oppmøte, timer og hver del for seg, er det lite å diskutere. Denne siden gjelder fakturaer til forbrukere, og der er en pdf fortsatt gyldig etter 1. januar 2027. Bedriftskunder som er registrert i ELMA, skal fra den datoen ha EHF, og Invoicor lager pdf, ikke EHF.",
+    "include_title": "Dette skal stå på en rørleggerfaktura",
+    "what_to_include_intro": "Kunden skal kunne se hva som er reise, hva som er arbeid og hva som er deler. Disse seks punktene dekker det meste.",
+    "req_1_title": "Oppmøte og kjøring på første linje",
+    "req_1_text": "Tar du betalt for å kjøre ut og stille på stedet, gi det en egen linje med et navn kunden forstår, for eksempel «Oppmøte og kjøring, Oslo». Si prisen når kunden ringer, så linjen ikke kommer som en nyhet.",
+    "req_2_title": "Timer, timepris og hva som ble gjort",
+    "req_2_text": "Skriv antall timer, timeprisen og arbeidet med konkrete ord: «skiftet stoppekran 15 mm under kjøkkenbenk, trykkprøvd». En linje som bare sier «rørleggerarbeid» forteller kunden ingenting og gjør det vanskelig å svare hvis det lekker igjen.",
+    "req_3_title": "Hver del med antall og pris",
+    "req_3_text": "Batteri, stoppekran, slanger og koblinger får hver sin linje. Har du et påslag på delene, legg det inn i enhetsprisen. Kunden har krav på å se arbeid og materialer hver for seg.",
+    "req_4_title": "Kveld og helg tydelig merket",
+    "req_4_text": "En akuttjobb en lørdag koster mer. Skriv det på linjen («Arbeid, helgetillegg 50 %») eller bruk en egen timepris med forklaring, slik du sa det på telefonen. Da tror ikke kunden at helgeprisen er din vanlige pris.",
+    "req_5_title": "Adresse, dato og org.nr",
+    "req_5_text": "Fakturaen skal vise når og hvor jobben ble gjort, og Invoicor har ikke eget felt for leveringsdato. Skriv adresse og dato i linjebeskrivelsen eller i «Merknader». Org.nr går i feltet «Organisasjonsnummer», og er du mva-registrert, skriver du for eksempel «987 654 321 MVA» i feltet «MVA-nummer».",
+    "req_6_title": "Garanti og eventuell reklamasjon",
+    "req_6_text": "Skriv kort hva du står inne for, og at deler kunden har kjøpt selv ikke er med. Forbrukeren har i tillegg rettigheter etter loven uansett hva fakturaen sier, så ikke lov mindre enn det.",
+    "what_to_include_outro": "Med disse seks punktene blir fakturaen en kort rapport fra jobben som kunden kan finne fram igjen når boligen skal selges.",
+    "paper_label": "Rørleggerfaktura · eksempel",
+    "sample_breakdown_title": "Eksempel på faktura fra rørlegger",
+    "sample_breakdown_intro": "En rørlegger i Oslo skifter en lekk stoppekran og et nytt kjøkkenbatteri hos en familie på Nordstrand. Delene har 15 % påslag inne i prisen. Mva er 25 % på hele beløpet; tilpass prisene til ditt område.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Oppmøte og kjøring, Oslo",
+        "qty": "1",
+        "rate": "690,00 kr",
+        "amount": "690,00 kr"
+      },
+      {
+        "description": "Arbeid: skifte stoppekran og kjøkkenbatteri, trykkprøving",
+        "qty": "2,5 timer",
+        "rate": "1 090,00 kr",
+        "amount": "2 725,00 kr"
+      },
+      {
+        "description": "Kjøkkenbatteri med avstengning for oppvaskmaskin",
+        "qty": "1",
+        "rate": "2 480,00 kr",
+        "amount": "2 480,00 kr"
+      },
+      {
+        "description": "Stoppekran 15 mm med klemringskoblinger",
+        "qty": "1",
+        "rate": "640,00 kr",
+        "amount": "640,00 kr"
+      },
+      {
+        "description": "Tilkoblingsslange, 30 cm",
+        "qty": "2",
+        "rate": "189,00 kr",
+        "amount": "378,00 kr"
+      },
+      {
+        "description": "Pakninger, teflon og forbruksmateriell",
+        "qty": "1",
+        "rate": "95,00 kr",
+        "amount": "95,00 kr"
+      }
+    ],
+    "sample_breakdown_subtotal": "7 008,00 kr",
+    "sample_breakdown_tax_label": "MVA 25 %",
+    "sample_breakdown_tax": "1 752,00 kr",
+    "sample_breakdown_balance": "8 760,00 kr",
+    "sample_breakdown_notes": "Utført 24. november 2026, Kittelsbuktveien 8, 1169 Oslo. Delepriser inkluderer 15 % påslag. Ett års garanti på arbeidet; gjelder ikke deler kunden har skaffet selv. Betaling innen 10 dager til konto 1234 56 78901, merk betalingen med fakturanummeret.",
+    "industry_notes_title": "Greit å vite om rørleggerfakturaer",
+    "industry_notes": [
+      {
+        "title": "Ingen fakturagebyr til forbrukere",
+        "text": "Håndverkertjenesteloven § 36 sier at du ikke kan kreve eget vederlag for bestilling, ordre eller fakturering fra en forbruker. Ta derfor ikke med en linje for fakturagebyr eller bestillingsgebyr. Oppmøte og kjøring er reell tid og kostnad og er noe annet, men avtal prisen på forhånd."
+      },
+      {
+        "title": "Uten avtalt pris gjelder gjengs pris",
+        "text": "Har dere ikke avtalt pris, skal kunden etter § 32 betale det som er vanlig for slikt arbeid, eller det som er rimelig. Har du gitt et prisoverslag, kan det ikke overskrides vesentlig, og uansett ikke med mer enn 15 %. Sjekk avtalen og Forbrukertilsynets veiledning når jobben vokser."
+      },
+      {
+        "title": "Ingen skattefradrag å vise til",
+        "text": "Svenske og danske kunder kjenner til fradrag for håndverkere. Norge har ingen slik ordning for husholdningstjenester, så det er ikke noe fradrag å føre opp på fakturaen. Arbeid for huseiere har vanlig mva på 25 %, både timer og deler."
+      }
+    ],
+    "mistakes_title": "Tre feil rørleggere gjør på fakturaen",
+    "mistakes": [
+      {
+        "title": "En sekkepost for deler",
+        "text": "«Deler og rør: 3 600 kr» ser dyrt ut og gir kunden rett til å be om en spesifisering. Én linje per del tar et minutt ekstra og sparer en telefon."
+      },
+      {
+        "title": "Glemme helgetillegget",
+        "text": "Du sa på telefonen at lørdag koster mer, men fakturaen fikk vanlig timepris. Neste gang kunden ringer en lørdag, forventer de den samme prisen."
+      },
+      {
+        "title": "Tilleggsarbeid uten avtale",
+        "text": "Finner du et råttent rør bak det du kom for å fikse, si fra og få et ja før du gjør mer. Loven har egne regler for tilleggsarbeid (§ 9), og kunden reagerer når det først dukker opp på fakturaen."
+      }
+    ],
+    "tip_title": "Et tips for rørleggerfakturaen",
+    "pro_tip": "Ta et bilde av den gamle stoppekranen og det nye oppsettet før du lukker skapet, og send det sammen med pdf-en. Kunden ser hva timene gikk til, og neste rørlegger vet hva som sitter der.",
+    "format_pdf_desc": "En pdf viser timene, delene og mva-linjen akkurat slik du fakturerte dem. Kunden kan legge den i boligmappen, og du arkiverer den med jobben.",
+    "faq_title": "Spørsmål om faktura fra rørlegger",
+    "faqs": [
+      {
+        "question": "Kan jeg ta betalt for oppmøte?",
+        "answer": "Ja, det er vanlig at rørleggere tar betalt for oppmøte og kjøring, fordi det er tid og bil som går med. Gi det en egen linje og si prisen når kunden bestiller. Det du ikke kan kreve av en forbruker, er eget gebyr for bestilling, ordre eller selve faktureringen."
+      },
+      {
+        "question": "Skal deler og arbeid ha samme mva?",
+        "answer": "Ja. Er du mva-registrert, er satsen 25 % på både arbeid og deler hos en privatkunde. Én sats på fakturaen holder."
+      },
+      {
+        "question": "Hva gjør jeg hvis kunden mener prisen er for høy?",
+        "answer": "Vis til spesifiseringen og prisoverslaget hvis du ga et. Etter håndverkertjenesteloven binder den fakturerte prisen forbrukeren hvis de ikke protesterer innen rimelig tid. Ta det likevel opp med kunden før det låser seg."
+      },
+      {
+        "question": "Hvilken betalingsfrist er vanlig?",
+        "answer": "Mange rørleggere bruker 10 eller 14 dager til privatkunder. Skriv fristen på fakturaen. Betales det for sent, løper forsinkelsesrente fra forfall, i dag 12,25 % i året (fra 1. juli 2026)."
+      },
+      {
+        "question": "Kan jeg bruke malen gratis?",
+        "answer": "Ja. Åpne eksempelet i den gratis generatoren, bytt ut linjene og last ned pdf-en. Fakturerer du hver uke, lagrer Invoicor-appen kundene og de faste delene dine, og de første 3 fakturaene er gratis."
+      }
+    ],
+    "cta_title": "Lag din rørleggerfaktura",
+    "links_title": "Fakturatyper for rørleggere",
+    "related": [
+      {
+        "name": "Faktura elektriker",
+        "slug": "faktura-elektriker"
+      },
+      {
+        "name": "Faktura snekker",
+        "slug": "faktura-snekker"
+      }
+    ],
+    "invoice_types": ["faktura-arbeid-og-materialer", "faktura-uten-mva"],
+    "industry": "fakturaprogram-handverker"
+  },
+  {
+    "slug": "faktura-elektriker",
+    "translation_of": "electrician",
+    "niche": "Faktura elektriker",
+    "title": "Faktura elektriker: gratis mal og eksempel | Invoicor",
+    "meta_description": "Gratis fakturamal for elektrikere: kurser, kabel, ladeboks og timer spesifisert med 25 % mva til privatkunden. Lag og send pdf-en på sekunder med Invoicor.",
+    "h1": "Faktura elektriker: gratis mal med eksempel",
+    "subtitle": "For elektroinstallatører som fakturerer privatkunder: kjøring, arbeid, utstyr og kabel satt opp så kunden ser hva som ble montert.",
+    "intro_paragraph": "Elektrisk arbeid forsvinner bak veggen og i sikringsskapet når du er ferdig. Fakturaen blir derfor ofte det eneste kunden har som viser hva som ble lagt inn, på hvilken kurs og hvorfor det kostet det det kostet. En elektrikerfaktura med navngitt utstyr og meter kabel blir betalt raskere og er nyttig mange år senere, ved et boligsalg eller et forsikringsoppgjør. Siden er skrevet for fakturaer til privatkunder, der pdf er godt nok også etter 1. januar 2027. Til bedrifter i ELMA kreves EHF fra den dagen, og det kan ikke Invoicor lage.",
+    "include_title": "Dette skal stå på en elektrikerfaktura",
+    "what_to_include_intro": "Kunden sammenligner fakturaen med det dere snakket om. Sett den opp så hver del av prisen er lett å kjenne igjen.",
+    "req_1_title": "Kjøring eller oppmøte",
+    "req_1_text": "Tar du betalt for å komme ut, skriv det som «Kjøring» eller «Oppmøte» på første linje. Et navngitt beløp blir godtatt lettere enn tid som er gjemt i timeprisen.",
+    "req_2_title": "Arbeid med timer eller fast pris per oppgave",
+    "req_2_text": "Før timer og timepris, eller en fast pris per oppgave som «Ny kurs til ladeboks». Velg én måte per jobb. Var en lærling med, kan timene stå på egen linje med egen pris.",
+    "req_3_title": "Utstyr og kabel med navn",
+    "req_3_text": "Skriv jordfeilautomatens størrelse, kabeltype og antall meter, antall stikkontakter. «PFXP 3G6, 18 meter» svarer på spørsmålet før det blir stilt og hjelper neste elektriker som åpner skapet.",
+    "req_4_title": "Hvilken kurs og hvilket rom",
+    "req_4_text": "Skriv hvor arbeidet ble gjort: «Garasje, ny kurs 12». Oppdater kursfortegnelsen i skapet og gjenta det på fakturaen, så kunden vet hvilken sikring som gjelder.",
+    "req_5_title": "Dato, adresse og org.nr",
+    "req_5_text": "Leveringsdato og sted skal fram av fakturaen. Invoicor har ikke eget datofelt for leveransen, så bruk linjeteksten eller «Merknader». Org.nr skriver du i «Organisasjonsnummer», og som mva-registrert setter du «MVA» etter nummeret i feltet «MVA-nummer».",
+    "req_6_title": "Dokumentasjon og garanti",
+    "req_6_text": "Vis i merknadene til dokumentasjonen du leverer etter jobben, og skriv hva du står inne for. Det gjør fakturaen til en del av boligens papirer.",
+    "what_to_include_outro": "Da leser kunden fakturaen som en kort rapport: hva som var galt, hva du monterte, hva det kostet.",
+    "paper_label": "Elektrikerfaktura · eksempel",
+    "sample_breakdown_title": "Eksempel på faktura fra elektriker",
+    "sample_breakdown_intro": "En elektriker i Trondheim monterer en ladeboks for elbil i garasjen til en enebolig, med ny kurs fra sikringsskapet. Utstyret har påslag inne i prisen, og mva er 25 % på alt.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Kjøring, Trondheim sentrum til Byåsen",
+        "qty": "1",
+        "rate": "450,00 kr",
+        "amount": "450,00 kr"
+      },
+      {
+        "description": "Arbeid: ny kurs fra sikringsskap og montering av ladeboks",
+        "qty": "4 timer",
+        "rate": "980,00 kr",
+        "amount": "3 920,00 kr"
+      },
+      {
+        "description": "Ladeboks 11 kW med kabel, type 2",
+        "qty": "1",
+        "rate": "7 990,00 kr",
+        "amount": "7 990,00 kr"
+      },
+      {
+        "description": "Jordfeilautomat 20 A, 2-polet",
+        "qty": "1",
+        "rate": "1 290,00 kr",
+        "amount": "1 290,00 kr"
+      },
+      {
+        "description": "Kabel PFXP 3G6 (meter)",
+        "qty": "18",
+        "rate": "62,00 kr",
+        "amount": "1 116,00 kr"
+      },
+      {
+        "description": "Festemateriell og koblingsutstyr",
+        "qty": "1",
+        "rate": "245,00 kr",
+        "amount": "245,00 kr"
+      }
+    ],
+    "sample_breakdown_subtotal": "15 011,00 kr",
+    "sample_breakdown_tax_label": "MVA 25 %",
+    "sample_breakdown_tax": "3 752,75 kr",
+    "sample_breakdown_balance": "18 763,75 kr",
+    "sample_breakdown_notes": "Utført 19. november 2026, Byåsveien 41, 7021 Trondheim. Ny kurs 12 (garasje), kursfortegnelse oppdatert. Dokumentasjon for anlegget sendt på e-post samme dag. Registrert i Elvirksomhetsregisteret. Betaling innen 14 dager.",
+    "industry_notes_title": "Greit å vite om elektrikerfakturaer",
+    "industry_notes": [
+      {
+        "title": "Elvirksomhetsregisteret",
+        "text": "En virksomhet som utfører elektriske installasjoner, skal være registrert i Elvirksomhetsregisteret (forskrift om elektroforetak og kvalifikasjonskrav, § 3), og registreringen gjøres via Altinn. Ingen regel krever at det står på fakturaen, men mange skriver det i merknadene, og kunder spør."
+      },
+      {
+        "title": "Regningsarbeid, overslag eller fastpris",
+        "text": "Håndverkertjenesteloven gjelder elektrikerarbeid for forbrukere. Uten avtalt pris betaler kunden en vanlig eller rimelig pris. Med prisoverslag kan du ikke gå vesentlig over, og ikke mer enn 15 %. Med fastpris er summen gitt."
+      },
+      {
+        "title": "Spesifisering og ingen gebyrer",
+        "text": "Forbrukeren kan kreve en regning der arbeid og materialer står hver for seg, og ved regningsarbeid skal det gå fram hvordan prisen er regnet ut, med påslag oppgitt for seg (§ 36). Du kan ikke ta eget gebyr for bestilling eller fakturering."
+      }
+    ],
+    "mistakes_title": "Tre feil elektrikere gjør på fakturaen",
+    "mistakes": [
+      {
+        "title": "«Elektrisk arbeid» som eneste linje",
+        "text": "Den samme summen fordelt på kjøring, timer, ladeboks og kabel ser rimelig ut. Én linje med hele beløpet ser ut som en gjetning."
+      },
+      {
+        "title": "Glemme kabelmeterne",
+        "text": "Kabel kuttes i farten og glemmes når fakturaen skrives om kvelden. Skriv ned meterne før du drar, så de kommer med."
+      },
+      {
+        "title": "Fakturere en uke senere",
+        "text": "Det beste tidspunktet er rett etter at kunden har sett laderen virke. Jo lenger du venter, jo mindre virker jobben og jo større virker summen."
+      }
+    ],
+    "tip_title": "Et tips for elektrikerfakturaen",
+    "pro_tip": "Ta et bilde av det åpne sikringsskapet med den nye automaten og kursfortegnelsen, og send det sammen med pdf-en. Det svarer på «hva gjorde du egentlig?» og hjelper den som åpner skapet neste gang.",
+    "format_pdf_desc": "En pdf holder kurs, utstyr og beløp fast slik de ble fakturert. Kunden kan lagre den sammen med dokumentasjonen for anlegget.",
+    "faq_title": "Spørsmål om faktura fra elektriker",
+    "faqs": [
+      {
+        "question": "Må registreringen i Elvirksomhetsregisteret stå på fakturaen?",
+        "answer": "Nei, ingen regel krever det. Men virksomheten må være registrert, og mange skriver det i merknadene fordi kunder vil vite at de har brukt et registrert elektroforetak."
+      },
+      {
+        "question": "Hvor mye mva skal elektrikeren ta?",
+        "answer": "25 % på både arbeid og utstyr når du er mva-registrert og jobber for en huseier. Det samme gjelder ladebokser og annet utstyr du leverer og monterer."
+      },
+      {
+        "question": "Kan jeg ha påslag på utstyret?",
+        "answer": "Ja, et påslag for innkjøp, henting og garanti er vanlig. Fakturerer du på regning, skal påslag oppgis for seg hvis kunden krever spesifisering, så skriv det gjerne én gang i merknadene."
+      },
+      {
+        "question": "Kan jeg kreve betaling før jobben?",
+        "answer": "Som hovedregel skal det ikke utstedes salgsdokument med mva før leveringen. Trenger du forskudd til en dyr ladeboks, merk det tydelig som «forskudd» uten mva og spør regnskapsføreren."
+      },
+      {
+        "question": "Kan Invoicor sende EHF til bedriftskunder?",
+        "answer": "Nei. Invoicor lager pdf-fakturaer, ikke EHF. Til privatkunder er det helt greit; til bedrifter som er registrert i ELMA trenger du et annet system fra 1. januar 2027."
+      }
+    ],
+    "cta_title": "Lag din elektrikerfaktura",
+    "links_title": "Fakturatyper for elektrikere",
+    "related": [
+      {
+        "name": "Faktura rørlegger",
+        "slug": "faktura-rorlegger"
+      },
+      {
+        "name": "Faktura snekker",
+        "slug": "faktura-snekker"
+      }
+    ],
+    "invoice_types": ["faktura-arbeid-og-materialer", "faktura-uten-mva"],
+    "industry": "fakturaprogram-handverker"
+  },
+  {
+    "slug": "faktura-snekker",
+    "translation_of": "carpentry",
+    "niche": "Faktura snekker",
+    "title": "Faktura snekker: gratis mal og eksempel | Invoicor",
+    "meta_description": "Gratis fakturamal for snekkere og tømrere: gipsing, lister og oppussing med timer, materialer og prisoverslaget på én faktura. Lag pdf-en på sekunder.",
+    "h1": "Faktura snekker: gratis mal med eksempel",
+    "subtitle": "For snekkere og tømrere som pusser opp for privatkunder: timer, plater, lekter og lister ført slik at sluttsummen kan sammenlignes med overslaget.",
+    "intro_paragraph": "Snekkerjobber for private er sjelden små. Et soverom som skal kles med gips, få nye lister og en ny dør, blir fort to uker med timer og en hengerlast med materialer. Kunden ser resultatet, men ikke at det gikk med seksten gipsplater og seksti meter lekter. En faktura som skiller arbeid fra materialer og viser prisoverslaget, gjør summen forståelig. Her handler det om fakturaer til forbrukere, og for dem er pdf fortsatt i orden etter 1. januar 2027. Jobber du for bedrifter i ELMA, kreves EHF fra den datoen, og Invoicor lager bare pdf.",
+    "include_title": "Dette skal stå på en snekkerfaktura",
+    "what_to_include_intro": "På oppussing er det ofte endringer underveis. Fakturaen må vise både det dere avtalte og det som kom til.",
+    "req_1_title": "Hva jobben var og hvor",
+    "req_1_text": "Skriv rommet og oppgaven: «Soverom 2. etasje: rive panel, kle vegger med gips». Adresse og datoer går i merknadene, siden Invoicor ikke har eget felt for leveringsdato.",
+    "req_2_title": "Timer per del av jobben",
+    "req_2_text": "Del timene opp når jobben har flere deler: gipsing på én linje, lister og gerikter på en annen. Kunden ser da hva som tok tid, og du ser selv hvor overslaget sprakk.",
+    "req_3_title": "Plater og trelast i riktig enhet",
+    "req_3_text": "Gipsplater per stykk, lekter og lister per meter, skruer per pakke. Skriv dimensjonen: «Gipsplate 12,5 mm, 120 x 240». Det er det kunden kan sammenligne med byggevarehuset.",
+    "req_4_title": "Prisoverslaget i merknadene",
+    "req_4_text": "Har kunden fått et prisoverslag, skriv beløpet og datoen i merknadene og hvor mye sluttsummen avviker. Da slipper kunden å lete etter e-posten.",
+    "req_5_title": "Tilleggsarbeid som egne linjer",
+    "req_5_text": "Ba kunden om en ekstra hylle eller at du skulle bytte en dør i tillegg, før det på egne linjer merket «tillegg» med datoen dere avtalte det. Det skiller det fra jobben overslaget gjaldt.",
+    "req_6_title": "Org.nr og mva",
+    "req_6_text": "Feltet «Organisasjonsnummer» får org.nr. Er du mva-registrert, skriv det samme nummeret med «MVA» bak i feltet «MVA-nummer». Mva er 25 % på hele jobben, og et AS skriver «Foretaksregisteret» i merknadene.",
+    "what_to_include_outro": "Slik ser kunden hva som var avtalt, hva som kom til og hva hver del kostet.",
+    "paper_label": "Snekkerfaktura · eksempel",
+    "sample_breakdown_title": "Eksempel på faktura fra snekker",
+    "sample_breakdown_intro": "En snekker i Stavanger pusser opp et soverom: gammelt panel ut, lekter og gips på veggene, nye taklister. Kunden fikk et prisoverslag på 18 500 kr eks. mva. Materialene har påslag i prisen, og mva er 25 %.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Arbeid: rive panel, lekte ut og kle vegger med gips",
+        "qty": "14 timer",
+        "rate": "780,00 kr",
+        "amount": "10 920,00 kr"
+      },
+      {
+        "description": "Arbeid: montere taklister og gerikter",
+        "qty": "3 timer",
+        "rate": "780,00 kr",
+        "amount": "2 340,00 kr"
+      },
+      {
+        "description": "Gipsplate 12,5 mm, 120 x 240",
+        "qty": "16",
+        "rate": "189,00 kr",
+        "amount": "3 024,00 kr"
+      },
+      {
+        "description": "Lekter 36 x 48 (meter)",
+        "qty": "60",
+        "rate": "21,50 kr",
+        "amount": "1 290,00 kr"
+      },
+      {
+        "description": "Taklist furu, ferdigmalt (meter)",
+        "qty": "22",
+        "rate": "69,00 kr",
+        "amount": "1 518,00 kr"
+      },
+      {
+        "description": "Gipsskruer, lim og forbruksmateriell",
+        "qty": "1",
+        "rate": "340,00 kr",
+        "amount": "340,00 kr"
+      },
+      {
+        "description": "Kjøring med henger",
+        "qty": "3",
+        "rate": "220,00 kr",
+        "amount": "660,00 kr"
+      }
+    ],
+    "sample_breakdown_subtotal": "20 092,00 kr",
+    "sample_breakdown_tax_label": "MVA 25 %",
+    "sample_breakdown_tax": "5 023,00 kr",
+    "sample_breakdown_balance": "25 115,00 kr",
+    "sample_breakdown_notes": "Utført 9. til 13. november 2026, Madlaveien 77, 4021 Stavanger. Prisoverslag 20. oktober: 18 500,00 kr eks. mva; sluttsummen er 8,6 % over, varslet kunden 11. november. Materialpriser inkluderer påslag. Betaling innen 14 dager.",
+    "industry_notes_title": "Greit å vite om snekkerfakturaer",
+    "industry_notes": [
+      {
+        "title": "Prisoverslaget og 15 %",
+        "text": "Håndverkertjenesteloven § 32 sier at et prisoverslag ikke kan overskrides vesentlig, og uansett ikke med mer enn 15 %. Ser du at du nærmer deg grensen, si fra før du fortsetter. Loven gir deg også en plikt til å fraråde arbeid som ikke er i kundens interesse (§ 7). Detaljene står i loven og i Forbrukertilsynets veiledning."
+      },
+      {
+        "title": "Tilleggsarbeid underveis",
+        "text": "Kunder ombestemmer seg midt i oppussingen. § 9 har egne regler for tilleggsarbeid og endringer. Få et skriftlig ja, gjerne en melding, og vis til det på fakturaen. Da er tillegget avtalt og ikke en overskridelse."
+      },
+      {
+        "title": "Ingen fradrag, full mva",
+        "text": "Norge har ikke noe skattefradrag for oppussing eller håndverkertjenester i hjemmet, slik Sverige og Danmark har. Det er heller ingen omvendt avgiftsplikt i bygg, så vanlig mva på 25 % gjelder hele fakturaen til privatkunden."
+      }
+    ],
+    "mistakes_title": "Tre feil snekkere gjør på fakturaen",
+    "mistakes": [
+      {
+        "title": "Én sum for hele oppussingen",
+        "text": "«Oppussing soverom: 25 115 kr» gir kunden rett til å kreve spesifisering og deg en ekstra kveld med papirer. Lag linjene mens jobben pågår."
+      },
+      {
+        "title": "Tillegg blandet inn i hovedjobben",
+        "text": "Når ekstra arbeid havner på samme linje som det avtalte, ser det ut som du har gått over overslaget. Hold tilleggene for seg."
+      },
+      {
+        "title": "Manglende enheter",
+        "text": "«Lister: 1 518 kr» sier lite. «22 meter taklist à 69 kr» kan kunden selv kontrollere, og da blir det sjelden spørsmål."
+      }
+    ],
+    "tip_title": "Et tips for snekkerfakturaen",
+    "pro_tip": "Lagre gipsplater, lekter og listene du bruker mest som varer i appen. På neste jobb legger du bare inn antall, og prisene er de samme hver gang.",
+    "format_pdf_desc": "En pdf låser timene, materialene og prisoverslaget slik du skrev dem. Den er enkel å sende fra byggeplassen og grei å arkivere.",
+    "faq_title": "Spørsmål om faktura fra snekker",
+    "faqs": [
+      {
+        "question": "Hvor mye kan jeg gå over prisoverslaget?",
+        "answer": "Til en forbruker ikke vesentlig, og uansett ikke mer enn 15 % (håndverkertjenesteloven § 32). Tilleggsarbeid kunden har bestilt, er noe annet. Sjekk avtalen og Forbrukertilsynets veiledning."
+      },
+      {
+        "question": "Skal jeg fakturere per time eller fast pris?",
+        "answer": "Begge deler er vanlig. Fastpris passer når jobben er klart beskrevet; timepris med overslag passer gamle hus der du ikke vet hva som skjuler seg bak panelet. Fakturer på samme måte som dere avtalte."
+      },
+      {
+        "question": "Gjelder dette også tømrere?",
+        "answer": "Ja. Malen passer for snekkere og tømrere som gjør innvendig arbeid, gipsing, lister, dører og vinduer for private. Håndverkertjenesteloven gjelder ikke oppføring av ny bolig."
+      },
+      {
+        "question": "Kan jeg fakturere underveis på en lang jobb?",
+        "answer": "Ja, mange sender en delfaktura per uke eller per avsluttet del. Gi hver faktura sitt eget nummer og skriv i merknadene hvilken periode den gjelder."
+      },
+      {
+        "question": "Kan jeg bruke malen gratis?",
+        "answer": "Ja. Åpne eksempelet i generatoren, endre linjene og last ned pdf-en uten å registrere deg. I Invoicor-appen lagrer du kunder og materialer, og 3 fakturaer er gratis."
+      }
+    ],
+    "cta_title": "Lag din snekkerfaktura",
+    "links_title": "Fakturatyper for snekkere",
+    "related": [
+      {
+        "name": "Faktura malerfirma",
+        "slug": "faktura-malerfirma"
+      },
+      {
+        "name": "Faktura rørlegger",
+        "slug": "faktura-rorlegger"
+      }
+    ],
+    "invoice_types": ["faktura-arbeid-og-materialer", "faktura-uten-mva"],
+    "industry": "fakturaprogram-handverker"
+  },
+  {
+    "slug": "faktura-malerfirma",
+    "translation_of": "painting",
+    "niche": "Faktura malerfirma",
+    "title": "Faktura malerfirma: gratis mal og eksempel | Invoicor",
+    "meta_description": "Gratis fakturamal for malerfirma: forarbeid, vegger per m², tak, lister og maling med 25 % mva til privatkunden. Lag og send pdf-en på sekunder.",
+    "h1": "Faktura malerfirma: gratis mal med eksempel",
+    "subtitle": "For malere som maler for privatkunder: forarbeid, kvadratmeter og strøk ført slik at kunden ser hva prisen består av.",
+    "intro_paragraph": "Det meste av en god malerjobb er forarbeid kunden aldri ser: sparkling, sliping, maskering og vasking. Står det bare «Maling av stue» på fakturaen, virker prisen høy for noe som ser ut som en helgejobb. En faktura fra malerfirma som viser forarbeidet, kvadratmeter per flate, antall strøk og malingen for seg, forklarer prisen. Denne siden gjelder fakturaer til privatkunder, der en pdf er gyldig også etter 1. januar 2027. Maler du for bedrifter registrert i ELMA, må de fra da av få EHF, og det lager ikke Invoicor.",
+    "include_title": "Dette skal stå på en faktura fra maler",
+    "what_to_include_intro": "Kunden skal kunne gå rundt i rommet med fakturaen og kjenne igjen hver linje.",
+    "req_1_title": "Forarbeidet på egen linje",
+    "req_1_text": "Sparkling, sliping, maskering og tildekking er ofte en tredjedel av tiden. Før det som timer eller fast pris på en egen linje, så kunden ser at det ikke er inkludert i malingen av veggene.",
+    "req_2_title": "Flater i m² eller meter",
+    "req_2_text": "Vegger og tak per kvadratmeter, lister og karmer per meter, dører per stykk. Skriv rommet: «Stue, vegger, 64 m²». Kunden kan måle selv, og det gjør prisen etterprøvbar.",
+    "req_3_title": "Antall strøk",
+    "req_3_text": "Skriv strøkene på linjen: «2 strøk». Mørk farge til lys kan trenge et ekstra strøk. Står det på fakturaen, er det lett å forklare hvorfor jobben tok lenger tid.",
+    "req_4_title": "Maling og materialer",
+    "req_4_text": "Maling, sparkel, tape og dekkpapir kan stå som materiallinjer, med påslaget inne i prisen. Skriv produktet og glansgraden i merknadene, så kunden vet hva som skal brukes til flekkmaling.",
+    "req_5_title": "Fargekoder for senere",
+    "req_5_text": "Fargekode og produkt for hver flate er en tjeneste kunden setter pris på om tre år. Merknadsfeltet er stedet for det, sammen med adressen og datoene, siden det ikke er eget felt for leveringsdato.",
+    "req_6_title": "Org.nr og «MVA»",
+    "req_6_text": "Skriv org.nr i «Organisasjonsnummer». Som mva-registrert maler setter du nummeret med «MVA» etter i feltet «MVA-nummer», for eksempel «912 345 678 MVA». Mva er 25 % på både arbeid og maling.",
+    "what_to_include_outro": "Med flater, strøk og forarbeid for seg blir det tydelig hva kunden betaler for.",
+    "paper_label": "Malerfaktura · eksempel",
+    "sample_breakdown_title": "Eksempel på faktura fra malerfirma",
+    "sample_breakdown_intro": "Et malerfirma i Drammen maler stue og tak i en leilighet: forarbeid på timer, vegger og tak per m², lister per meter og malingen for seg. Mva er 25 %; tilpass prisene til ditt marked.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Forarbeid: sparkle, slipe, maskere og dekke til",
+        "qty": "6 timer",
+        "rate": "720,00 kr",
+        "amount": "4 320,00 kr"
+      },
+      {
+        "description": "Stue, vegger, 2 strøk (m²)",
+        "qty": "64",
+        "rate": "135,00 kr",
+        "amount": "8 640,00 kr"
+      },
+      {
+        "description": "Stue, tak, 2 strøk (m²)",
+        "qty": "28",
+        "rate": "115,00 kr",
+        "amount": "3 220,00 kr"
+      },
+      {
+        "description": "Lister og vinduskarmer, 2 strøk (meter)",
+        "qty": "38",
+        "rate": "45,00 kr",
+        "amount": "1 710,00 kr"
+      },
+      {
+        "description": "Maling, grunning og sparkel",
+        "qty": "1",
+        "rate": "2 860,00 kr",
+        "amount": "2 860,00 kr"
+      }
+    ],
+    "sample_breakdown_subtotal": "20 750,00 kr",
+    "sample_breakdown_tax_label": "MVA 25 %",
+    "sample_breakdown_tax": "5 187,50 kr",
+    "sample_breakdown_balance": "25 937,50 kr",
+    "sample_breakdown_notes": "Utført 16. til 19. november 2026, Øvre Storgate 14, 3018 Drammen. Vegger: helmatt, fargekode S 0502-Y. Tak: takmaling, hvit. Lister: halvblank. Materialpris inkluderer påslag. Betaling innen 14 dager.",
+    "industry_notes_title": "Greit å vite om malerfakturaer",
+    "industry_notes": [
+      {
+        "title": "Per m² eller timepris",
+        "text": "Pris per kvadratmeter er lett å forstå og å sammenligne, og den belønner deg når du jobber raskt. Timepris passer bedre når underlaget er dårlig og ingen vet hvor mye sparkling som trengs. Mange kombinerer: forarbeid på timer, flatene per m². Avtal det før du starter og fakturer på samme måte."
+      },
+      {
+        "title": "Forbrukerens rettigheter",
+        "text": "Maling hos en privatperson faller inn under håndverkertjenesteloven. Uten avtalt pris betaler kunden en vanlig eller rimelig pris, et prisoverslag kan ikke overskrides med mer enn 15 %, og kunden kan be om en spesifisert regning (§ 32 og § 36). Du kan ikke kreve fakturagebyr."
+      },
+      {
+        "title": "Ingen fradrag for maling i Norge",
+        "text": "Kunder som har bodd i Sverige, spør av og til om fradrag. Norge har ingen skattefradrag for håndverkertjenester i hjemmet, så fakturaen har vanlig mva og ingen fradragslinje."
+      }
+    ],
+    "mistakes_title": "Tre feil malere gjør på fakturaen",
+    "mistakes": [
+      {
+        "title": "Gjemme forarbeidet",
+        "text": "Når sparkling og maskering er bakt inn i kvadratmeterprisen, ser veggene dyre ut. Gi forarbeidet en egen linje, så forstår kunden hvor timene gikk."
+      },
+      {
+        "title": "Ingen fargekoder",
+        "text": "Om to år skal kunden flekkmale etter en flytting og har glemt fargen. Står koden på fakturaen, ringer de deg og ikke en konkurrent."
+      },
+      {
+        "title": "Vente med å fakturere",
+        "text": "Send fakturaen når rommet er ferdig og tapen er av, mens kunden fortsatt er fornøyd med resultatet."
+      }
+    ],
+    "tip_title": "Et tips for malerfakturaen",
+    "pro_tip": "Mål flatene før du gir pris, og bruk de samme kvadratmeterne på fakturaen. Lagre m²-prisene dine som varer i appen, så skriver du bare inn arealet på neste jobb.",
+    "format_pdf_desc": "En pdf holder flater, strøk og fargekoder samlet på ett ark som kunden kan lagre med boligpapirene.",
+    "faq_title": "Spørsmål om faktura fra malerfirma",
+    "faqs": [
+      {
+        "question": "Hvordan regner malere ut prisen?",
+        "answer": "Vanligst er en pris per m² for vegger og tak, per meter for lister og per stykk for dører, pluss forarbeid på timer og maling som materiale. Noen bruker bare timepris. Fakturaen bør følge det dere avtalte."
+      },
+      {
+        "question": "Skal produktet stå på fakturaen?",
+        "answer": "Det er ikke påkrevd, men nyttig. Produkt, glansgrad og fargekode i merknadene sparer kunden for gjetting når de skal flekkmale."
+      },
+      {
+        "question": "Hva med ekstra sparkling jeg ikke regnet med?",
+        "answer": "Si fra til kunden når du ser det, og få et ja før du gjør det. Før det som en egen linje på fakturaen med datoen dere avtalte det. Ga du et prisoverslag, gjelder 15 %-grensen."
+      },
+      {
+        "question": "Kan jeg ta forskudd for malingen?",
+        "answer": "Som hovedregel skal det ikke lages salgsdokument med mva før leveringen. Trenger du forskudd, merk det tydelig som «forskudd» uten mva og spør regnskapsføreren hvordan det føres."
+      },
+      {
+        "question": "Kan jeg fylle ut malen på nett?",
+        "answer": "Ja. Åpne eksempelet i den gratis generatoren, endre flater og priser og last ned pdf-en, uten registrering."
+      }
+    ],
+    "cta_title": "Lag din malerfaktura",
+    "links_title": "Fakturatyper for malere",
+    "related": [
+      {
+        "name": "Faktura snekker",
+        "slug": "faktura-snekker"
+      },
+      {
+        "name": "Faktura elektriker",
+        "slug": "faktura-elektriker"
+      }
+    ],
+    "invoice_types": ["faktura-arbeid-og-materialer", "faktura-uten-mva"],
+    "industry": "fakturaprogram-handverker"
+  },
+  {
+    "slug": "faktura-bilverksted",
+    "translation_of": "auto-detailing",
+    "niche": "Faktura bilverksted",
+    "title": "Faktura bilverksted: gratis mal og eksempel | Invoicor",
+    "meta_description": "Gratis fakturamal for bilverksted: reg.nr., km-stand, deler og arbeid på egne linjer med 25 % mva til privatkunden. Lag pdf-en på sekunder med Invoicor.",
+    "h1": "Faktura bilverksted: gratis mal med eksempel",
+    "subtitle": "For verksteder som reparerer og servicer privatbiler: bilen, delene og arbeidstimene ført slik at kunden ser hva som ble gjort.",
+    "intro_paragraph": "Når kunden henter bilen, har de sjelden sett hva som skjedde på løftebukken. Fakturaen er det eneste som forteller at bremseskivene ble byttet, at oljen ble skiftet og hvor mange timer det tok. En verkstedfaktura med reg.nr., km-stand og deler og arbeid på hver sin linje gjør regningen lett å godta og blir en del av bilens servicehistorikk. Siden er for fakturaer til privatpersoner, og for dem holder pdf også etter 1. januar 2027. Bedriftskunder i ELMA skal ha EHF fra den dagen, og Invoicor lager pdf, ikke EHF.",
+    "include_title": "Dette skal stå på en verkstedfaktura",
+    "what_to_include_intro": "Bileieren vil vite hvilken bil, hvilke deler og hvor mye tid. Disse punktene dekker det.",
+    "req_1_title": "Reg.nr., bilmodell og km-stand",
+    "req_1_text": "Skriv registreringsnummer, merke, modell og kilometerstand i merknadene eller på første linje. Det binder fakturaen til bilen og gjør den nyttig ved salg.",
+    "req_2_title": "Arbeid per oppgave",
+    "req_2_text": "Del arbeidet opp etter oppgave, med timer og timepris: bremser for seg, service for seg. Bruker du faste tider fra en tidsnorm, skriv timene slik de er fakturert.",
+    "req_3_title": "Deler med antall og pris",
+    "req_3_text": "Bremseskiver, klosser, filter og olje får egne linjer. Olje i liter, skiver per stykk. Skriv om delen er original eller tilsvarende kvalitet hvis kunden har valgt.",
+    "req_4_title": "Avfall og miljøhåndtering",
+    "req_4_text": "Tar du betalt for å levere spillolje og gamle deler, gi det en egen linje med et forståelig navn. Det er en reell kostnad, ikke et fakturagebyr, men avtal det på forhånd.",
+    "req_5_title": "Dato og hva kunden godkjente",
+    "req_5_text": "Skriv datoen bilen sto inne og hva kunden godkjente på telefonen hvis du fant mer underveis. Datoen går i merknadene, siden Invoicor ikke har eget felt for leveringsdato.",
+    "req_6_title": "Org.nr og mva",
+    "req_6_text": "Org.nr i «Organisasjonsnummer», og som mva-registrert verksted samme nummer med «MVA» bak i «MVA-nummer». Mva er 25 % på deler og arbeid.",
+    "what_to_include_outro": "Med dette blir fakturaen et servicebevis kunden tar vare på, ikke bare en regning.",
+    "paper_label": "Verkstedfaktura · eksempel",
+    "sample_breakdown_title": "Eksempel på faktura fra bilverksted",
+    "sample_breakdown_intro": "Et verksted i Kristiansand skifter bremser foran og tar service på en privatbil. Delene har påslag i prisen. Mva er 25 % på hele beløpet.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Arbeid: skifte bremseskiver og klosser foran",
+        "qty": "1,8 timer",
+        "rate": "1 250,00 kr",
+        "amount": "2 250,00 kr"
+      },
+      {
+        "description": "Arbeid: service etter produsentens serviceplan",
+        "qty": "1,2 timer",
+        "rate": "1 250,00 kr",
+        "amount": "1 500,00 kr"
+      },
+      {
+        "description": "Bremseskive foran",
+        "qty": "2",
+        "rate": "1 190,00 kr",
+        "amount": "2 380,00 kr"
+      },
+      {
+        "description": "Bremseklosser foran, sett",
+        "qty": "1",
+        "rate": "890,00 kr",
+        "amount": "890,00 kr"
+      },
+      {
+        "description": "Motorolje 5W-30 (liter)",
+        "qty": "4,5",
+        "rate": "189,00 kr",
+        "amount": "850,50 kr"
+      },
+      {
+        "description": "Oljefilter",
+        "qty": "1",
+        "rate": "245,00 kr",
+        "amount": "245,00 kr"
+      },
+      {
+        "description": "Levering av spillolje og gamle deler",
+        "qty": "1",
+        "rate": "95,00 kr",
+        "amount": "95,00 kr"
+      }
+    ],
+    "sample_breakdown_subtotal": "8 210,50 kr",
+    "sample_breakdown_tax_label": "MVA 25 %",
+    "sample_breakdown_tax": "2 052,63 kr",
+    "sample_breakdown_balance": "10 263,13 kr",
+    "sample_breakdown_notes": "Bil: EB 12345, Volkswagen Golf 2018, km-stand 98 400. Inne 25. november 2026. Bremser godkjent av kunden på telefon kl. 10.15. Neste service ved 113 400 km. Betaling ved henting eller innen 10 dager.",
+    "industry_notes_title": "Greit å vite om verkstedfakturaer",
+    "industry_notes": [
+      {
+        "title": "Bilreparasjon er håndverkertjeneste",
+        "text": "Det finnes ingen egen forskrift for verkstedfakturaer. Reparasjon av en privatbil er arbeid på en ting, så håndverkertjenesteloven gjelder: kunden kan kreve spesifisert regning med arbeid og deler for seg, et prisoverslag kan ikke overskrides med mer enn 15 %, og du kan ikke ta gebyr for bestilling eller fakturering."
+      },
+      {
+        "title": "Bilpleie og dekk krever godkjenning",
+        "text": "Siden 1. juli 2022 må virksomheter som driver med bilpleie, hjulskift eller hjullagring være godkjent av Arbeidstilsynet, og kunder skal bare kjøpe slike tjenester fra godkjente virksomheter. Godkjenningsbeviset skal henge der kundene ser det. Det trenger ikke stå på fakturaen."
+      },
+      {
+        "title": "Funn underveis",
+        "text": "Ser du at bremsene er slitt når bilen kom inn for service, ring kunden og få et ja før du bytter. Skriv i merknadene når og hvordan kunden godkjente. Arbeid kunden ikke har bestilt, er et vanlig grunnlag for klage."
+      }
+    ],
+    "mistakes_title": "Tre feil verksteder gjør på fakturaen",
+    "mistakes": [
+      {
+        "title": "Mangler reg.nr. og km-stand",
+        "text": "Uten registreringsnummer er det vanskelig å knytte fakturaen til bilen, og kunden kan ikke bruke den som servicehistorikk ved salg."
+      },
+      {
+        "title": "Deler og arbeid på én linje",
+        "text": "«Bremsejobb: 5 520 kr» sier ingenting om hva delene kostet. Skill dem, så kunden kan sammenligne med andre verksteder uten å bli mistenksom."
+      },
+      {
+        "title": "Ekstraarbeid uten godkjenning",
+        "text": "En ekstra reparasjon kunden ikke har sagt ja til, blir ofte et krav om å slippe å betale. Ring først, og skriv godkjenningen på fakturaen."
+      }
+    ],
+    "tip_title": "Et tips for verkstedfakturaen",
+    "pro_tip": "Lagre timeprisen og delene du bytter oftest, som oljefilter og vanlige bremsesett, som varer i appen. Da tar fakturaen et par minutter mens kunden venter i resepsjonen.",
+    "format_pdf_desc": "En pdf med reg.nr. og km-stand kan kunden lagre i bilens servicehistorikk og vise fram når bilen skal selges.",
+    "faq_title": "Spørsmål om faktura fra bilverksted",
+    "faqs": [
+      {
+        "question": "Hvilke regler gjelder for fakturaer fra bilverksted?",
+        "answer": "Fakturaen må ha det bokføringsforskriften krever, som nummer, dato, org.nr og mva. Overfor privatkunder gjelder i tillegg håndverkertjenesteloven, siden en bilreparasjon er arbeid på en ting."
+      },
+      {
+        "question": "Må jeg spesifisere deler og arbeid?",
+        "answer": "Kunden kan kreve det. Har det ikke vært avtalt fast pris, skal fakturaen vise hvordan prisen er regnet ut, med eventuelle påslag for seg. Det enkleste er å gjøre det fra starten."
+      },
+      {
+        "question": "Kan jeg ta betalt for å lagre dekk?",
+        "answer": "Ja, men hjullagring og hjulskift krever godkjenning fra Arbeidstilsynet siden 1. juli 2022. Er du godkjent, kan dekkhotellet stå som egen linje på fakturaen med 25 % mva."
+      },
+      {
+        "question": "Hva hvis prisen blir høyere enn jeg sa?",
+        "answer": "Ga du et prisoverslag, kan det ikke overskrides vesentlig og ikke med mer enn 15 %. Ring kunden før du går over, og skriv det dere avtalte i merknadene."
+      },
+      {
+        "question": "Kan jeg lage fakturaen gratis?",
+        "answer": "Ja, i den gratis generatoren på nett. Åpne eksempelet, bytt ut bilen og linjene, og last ned pdf-en. I appen lagrer du kunder og deler, og de første 3 fakturaene er gratis."
+      }
+    ],
+    "cta_title": "Lag din verkstedfaktura",
+    "links_title": "Fakturatyper for bilverksteder",
+    "related": [
+      {
+        "name": "Faktura elektriker",
+        "slug": "faktura-elektriker"
+      }
+    ],
+    "invoice_types": ["faktura-arbeid-og-materialer", "faktura-uten-mva"]
+  },
+  {
+    "slug": "faktura-vaskehjelp",
+    "translation_of": "cleaning-services",
+    "niche": "Faktura vaskehjelp",
+    "title": "Faktura vaskehjelp: gratis mal og eksempel | Invoicor",
+    "meta_description": "Faktura for vaskehjelp og renhold hos private: faste vasker, tillegg og 25 % mva, med org.nr kunden sjekker i renholdsregisteret. Lag pdf-en på sekunder.",
+    "h1": "Faktura vaskehjelp: gratis mal og eksempel",
+    "subtitle": "For renholdsfirmaer som vasker hjemme hos private: faste besøk, tillegg på egne linjer og godkjenningen kunden har plikt til å sjekke.",
+    "intro_paragraph": "Vaskehjelp i Norge er et regulert fag. Bare godkjente renholdsvirksomheter, eller virksomheter som har søkt og venter på svar, kan selge renhold, og forbudet mot å kjøpe fra andre gjelder også privatpersoner som bestiller vask hjemme. Fakturaen er derfor ofte det første kunden bruker til å sjekke deg: navnet og organisasjonsnummeret må stemme med renholdsregisteret. Mva er 25 %, og det finnes ingen skattefradrag for husholdningstjenester i Norge, slik svenske og danske kunder har. Denne siden handler om fakturaer til privatkunder, der en pdf fortsatt holder. Fakturerer du bedrifter som er registrert i ELMA, krever de EHF fra 1. januar 2027, og det lager ikke Invoicor.",
+    "include_title": "Dette skal stå på en faktura for vaskehjelp",
+    "what_to_include_intro": "En privatkunde som får vask annenhver uke, leser fakturaen raskt. Den skal vise hvilke besøk den gjelder, hva som ble gjort utover det vanlige og hvem som har utført jobben.",
+    "req_1_title": "Firmanavn og org.nr slik de står i registeret",
+    "req_1_text": "Ingen regel krever at godkjenningen står på fakturaen, men org.nr gjør det enkelt for kunden å slå deg opp i renholdsregisteret. Skriv org.nr i feltet «Organisasjonsnummer» og «123 456 789 MVA» i feltet «MVA-nummer». Bruk samme navn som i registeret, ikke et kallenavn fra Finn-annonsen.",
+    "req_2_title": "Hvert besøk med dato og adresse",
+    "req_2_text": "Invoicor har ikke eget felt for leveringsdato, og bokføringsforskriften krever at fakturaen viser når og hvor tjenesten ble levert. Skriv datoene i linjeteksten, for eksempel «Fast vask 4. og 18. november», og adressen i merknadene hvis den ikke er kundens fakturaadresse.",
+    "req_3_title": "Timer eller fastpris per vask",
+    "req_3_text": "Mange vaskefirmaer tar en fast pris per besøk for en vanlig leilighet og timepris for større hus. Velg én måte per kunde og hold på den. Ved timepris fører du antall timer som antall, så kunden kan regne etter.",
+    "req_4_title": "Tillegg på egne linjer",
+    "req_4_text": "Innvendig vindusvask, rengjøring av stekeovn, kjøleskap eller balkong er ikke en del av fast vask. Gi hvert tillegg sin egen linje med pris. Da lærer kunden at ekstra oppgaver koster ekstra, og du slipper å gjøre storrengjøring til vanlig pris.",
+    "req_5_title": "Avbestilling og stengt dør",
+    "req_5_text": "Har du en regel for sen avbestilling, skriv den i merknadene på hver faktura og i avtalen. Står du foran en låst dør, kan du fakturere en avtalt sats som egen linje, men bare hvis kunden har fått vite om regelen på forhånd.",
+    "req_6_title": "Forfall og kontonummer",
+    "req_6_text": "Til private er 10 eller 14 dagers forfall vanlig. Skriv kontonummeret og be kunden bruke fakturanummeret som melding, så finner du betalingen igjen i banken.",
+    "what_to_include_outro": "Med datoer, tillegg og et org.nr som kan sjekkes, er det lite å diskutere når fakturaen kommer.",
+    "paper_label": "Faktura vaskehjelp · eksempel",
+    "sample_breakdown_title": "Eksempel på faktura for vaskehjelp",
+    "sample_breakdown_intro": "Et lite renholdsfirma i Trondheim vasker et rekkehus annenhver uke. I november var det to faste besøk på tre timer, og kunden ba om innvendig vindusvask og rengjøring av stekeovnen før jul. Timeprisen er 480 kr eks. mva, og mva er 25 %.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Fast vask annenhver uke, 4. og 18. november (2 besøk à 3 timer)",
+        "qty": "6 timer",
+        "rate": "480,00 kr",
+        "amount": "2 880,00 kr"
+      },
+      {
+        "description": "Tillegg: innvendig vindusvask, alle rom, 18. november",
+        "qty": "1",
+        "rate": "650,00 kr",
+        "amount": "650,00 kr"
+      },
+      {
+        "description": "Tillegg: rengjøring av stekeovn og stekeplater",
+        "qty": "1",
+        "rate": "450,00 kr",
+        "amount": "450,00 kr"
+      }
+    ],
+    "sample_breakdown_subtotal": "3 980,00 kr",
+    "sample_breakdown_tax_label": "MVA 25 %",
+    "sample_breakdown_tax": "995,00 kr",
+    "sample_breakdown_balance": "4 975,00 kr",
+    "sample_breakdown_notes": "Utført i Byåsveien 40 B, 7020 Trondheim. Godkjent renholdsvirksomhet, se renholdsregisteret under vårt org.nr. Avbestilling senere enn 24 timer før besøket faktureres med halv pris. Betaling innen 14 dager til kontonummer 1234 56 78901; bruk fakturanummeret som melding.",
+    "industry_notes_title": "Greit å vite om renhold i Norge",
+    "industry_notes": [
+      {
+        "title": "Godkjenning og kjøpsforbudet",
+        "text": "Etter reglene Arbeidstilsynet forvalter, kan renhold bare kjøpes fra godkjente virksomheter eller fra dem som har søkt og venter på svar. Det gjelder også privatpersoner som kjøper vask til hjemmet. Mange kunder vet ikke dette, så en kort setning i merknadene om at du er godkjent, er en enkel måte å vise at kjøpet er lovlig."
+      },
+      {
+        "title": "HMS-kort på jobben",
+        "text": "De som vasker, skal bære et synlig HMS-kort. Kortet hører til selve oppdraget, ikke til fakturaen, men en kunde som har sett kortet og finner samme firma på fakturaen, stoler mer på begge deler."
+      },
+      {
+        "title": "Ingen fradrag for kunden",
+        "text": "Norge har ikke noe som ligner det svenske RUT-fradraget eller det danske servicefradraget. Kunden betaler hele beløpet med 25 % mva og får ingenting tilbake på skatten. Lov derfor aldri et fradrag i en annonse eller på en faktura."
+      }
+    ],
+    "mistakes_title": "Tre feil vaskefirmaer gjør på fakturaen",
+    "mistakes": [
+      {
+        "title": "Månedssum uten datoer",
+        "text": "«Vask november: 2 880 kr» sier ikke hvilke besøk kunden betaler for. Står datoene på linjen, er det enkelt å se at ingen vask er tatt med to ganger, eller at en avlyst vask er trukket fra."
+      },
+      {
+        "title": "Storrengjøring til fast pris",
+        "text": "Første vask hos en ny kunde tar ofte dobbelt så lang tid. Fakturer den som en egen grundig oppstartsvask, og gå over til den faste prisen fra neste besøk."
+      },
+      {
+        "title": "Betaling til privat Vipps",
+        "text": "Penger til din egen Vipps blandes med privatøkonomien og er vanskelige å finne igjen i regnskapet. Be om betaling til firmaets konto, og skriv kontonummeret på hver faktura."
+      }
+    ],
+    "tip_title": "Et tips for vaskehjelp",
+    "pro_tip": "Lagre faste vasker og tilleggene dine som varer i appen, med navn som «Fast vask, 3 timer» og «Innvendig vindusvask». Da tar månedens faktura til en fast kunde under et minutt.",
+    "format_pdf_desc": "En pdf viser besøkene, tilleggene og org.nr akkurat slik du sendte dem. Kunden kan legge den i en mappe med de andre månedene og sjekke deg i registeret når hun vil.",
+    "faq_title": "Spørsmål om faktura for vaskehjelp",
+    "faqs": [
+      {
+        "question": "Må godkjenningen stå på fakturaen?",
+        "answer": "Det finnes ingen regel som krever det. Det som teller, er at firmaet er godkjent (eller har søkt), og org.nr på fakturaen lar kunden sjekke det i renholdsregisteret. Mange skriver likevel en kort setning om godkjenningen i merknadene."
+      },
+      {
+        "question": "Kan jeg kjøpe vaskehjelp av en som ikke er godkjent?",
+        "answer": "Nei. Forbudet mot å kjøpe renhold fra virksomheter som ikke er godkjent, gjelder også privatpersoner. Er du kunde og usikker, slå opp firmaet i renholdsregisteret før du bestiller."
+      },
+      {
+        "question": "Får kunden skattefradrag for vaskehjelp?",
+        "answer": "Nei. Norge har ingen fradragsordning for husholdningstjenester. Kunden betaler hele prisen inkludert 25 % mva."
+      },
+      {
+        "question": "Kan Invoicor sende faktura automatisk til faste kunder?",
+        "answer": "Nei, det finnes ingen gjentakende fakturaer. Åpne forrige måneds faktura og trykk «Duplicate Invoice»: kopien får neste nummer og beholder kunde, linjer og merknader, så du endrer bare datoene og sender."
+      },
+      {
+        "question": "Skal jeg fakturere per besøk eller per måned?",
+        "answer": "Til private er én faktura per måned med alle besøkene vanligst og gir færre betalinger å følge opp. Kunder som har vask sjeldnere, får ofte faktura rett etter hvert besøk."
+      }
+    ],
+    "cta_title": "Lag din faktura for vaskehjelp",
+    "links_title": "Fakturatyper for vaskehjelp",
+    "related": [
+      {
+        "name": "Faktura malerfirma",
+        "slug": "faktura-malerfirma"
+      }
+    ],
+    "invoice_types": ["faktura-uten-mva", "faktura-arbeid-og-materialer"]
+  },
+  {
+    "slug": "faktura-personlig-trener",
+    "translation_of": "personal-training",
+    "niche": "Faktura personlig trener",
+    "title": "Faktura personlig trener: gratis mal og eksempel | Invoicor",
+    "meta_description": "Faktura for personlig trener: timepakker uten mva som undervisning, varer med 25 % på egen faktura. Med eksempel og regler. Lag pdf-en på sekunder.",
+    "h1": "Faktura personlig trener: gratis mal og eksempel",
+    "subtitle": "For personlige trenere som selger timer og pakker til private: hva som er unntatt fra mva, hva som ikke er det, og hvordan pakken står på fakturaen.",
+    "intro_paragraph": "En personlig trener i Norge selger som regel pakker: ti timer, et oppstartsløp på åtte uker eller et klippekort kunden betaler på forhånd. Selve instruksjonen regnes som undervisning og er unntatt fra merverdiavgift etter merverdiavgiftsloven § 3-5; Klagenemnda for merverdiavgift har nevnt personlige trenere uttrykkelig (KMVA 6813). Varer du selger, utstyr du leier ut og sannsynligvis også kostholdsplaner har derimot 25 % mva. Fakturaen må holde de to delene fra hverandre. Siden er skrevet for fakturaer til privatkunder, der en pdf fortsatt holder. Fakturerer du en bedrift som er registrert i ELMA, krever den EHF fra 1. januar 2027, og det lager ikke Invoicor.",
+    "include_title": "Dette skal stå på en faktura for personlig trener",
+    "what_to_include_intro": "Kunden betaler ofte flere tusen kroner før første økt. Fakturaen er kvitteringen hun ser på når hun lurer på hvor mange timer som er igjen.",
+    "req_1_title": "Pakken med antall timer og lengde",
+    "req_1_text": "Skriv pakken som antall timer og pris per time, for eksempel «10 timer à 60 min». Da kan kunden regne pakken selv, og du har noe konkret å vise til når en time er brukt.",
+    "req_2_title": "Når pakken gjelder fra og til",
+    "req_2_text": "Invoicor har ikke eget felt for leveringsperiode, så skriv startdato og siste dato pakken kan brukes, i merknadene. Uten en frist kan en kunde komme tilbake med ubrukte timer et år senere.",
+    "req_3_title": "Unntatt fra mva, sagt rett ut",
+    "req_3_text": "Instruksjon er unntatt, og pdf-en skriver likevel alltid mva-linjen, da som 0 % med 0,00 kr. Forklar det med en merknad. Vanlig praksis er «Unntatt fra merverdiavgift, jf. mval. § 3-5», men loven krever ingen bestemt ordlyd.",
+    "req_4_title": "Varer og utleie på egen faktura",
+    "req_4_text": "Treningsstrikk, kosttilskudd og leie av utstyr har 25 % mva. Invoicor har én mva-sats per faktura, så er du mva-registrert for slike salg, lager du en egen faktura for dem. Er du usikker på om du skal registreres, spør regnskapsføreren.",
+    "req_5_title": "Avbestillingsregelen",
+    "req_5_text": "Skriv regelen din kort i merknadene, for eksempel «avbestilling senere enn 24 timer før teller som brukt time». En regel som bare står på nettsiden, blir sjelden lest.",
+    "req_6_title": "Org.nr og hvor du trener",
+    "req_6_text": "Skriv org.nr i feltet «Organisasjonsnummer». Selger du bare instruksjon, er du ikke mva-registrert for den, og feltet «MVA-nummer» står tomt. Står det hvilket senter eller hvilken park øktene foregår i, er det lettere for kunden å kjenne igjen fakturaen.",
+    "what_to_include_outro": "Da ser kunden hva pakken inneholder, hvor lenge den varer og hvorfor det ikke er mva på den.",
+    "paper_label": "Faktura personlig trener · eksempel",
+    "sample_breakdown_title": "Eksempel på faktura for personlig trener",
+    "sample_breakdown_intro": "En personlig trener i Stavanger selger en ny kunde en pakke på ti timer og en oppstartstime med tester og målsetting. Alt er instruksjon og unntatt fra mva, så mva-linjen viser 0 %. Treningsstrikken kunden kjøpte, er fakturert for seg med 25 % mva.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Personlig trening, pakke på 10 timer à 60 min",
+        "qty": "10",
+        "rate": "750,00 kr",
+        "amount": "7 500,00 kr"
+      },
+      {
+        "description": "Oppstartstime med tester, målsetting og treningsopplegg, 90 min",
+        "qty": "1",
+        "rate": "900,00 kr",
+        "amount": "900,00 kr"
+      }
+    ],
+    "sample_breakdown_subtotal": "8 400,00 kr",
+    "sample_breakdown_tax_label": "MVA 0 % (unntatt)",
+    "sample_breakdown_tax": "0,00 kr",
+    "sample_breakdown_balance": "8 400,00 kr",
+    "sample_breakdown_notes": "Unntatt fra merverdiavgift, jf. mval. § 3-5. Pakken gjelder fra 6. januar til 31. mars 2027, økter på senteret i Madlaveien. Avbestilling senere enn 24 timer før teller som brukt time. Treningsstrikk er fakturert separat. Betaling innen 10 dager til kontonummer 1234 56 78901; bruk fakturanummeret som melding.",
+    "industry_notes_title": "Greit å vite om mva for personlige trenere",
+    "industry_notes": [
+      {
+        "title": "Instruksjon er undervisning",
+        "text": "Unntaket i § 3-5 gjelder undervisning uansett om den gir kompetanse eller bare er fritid. Når treneren veileder kunden gjennom øvelsene, er det instruksjon. Er du usikker på en bestemt tjeneste, for eksempel ren tilgang til et treningsrom, spør regnskapsføreren."
+      },
+      {
+        "title": "Det som har mva",
+        "text": "Varer, utleie av utstyr og trolig også kostholdsplaner og ernæringsråd som selges for seg, faller utenfor unntaket og har 25 % mva. Selger du mye av dette, kan du passere grensen på 50 000 kr og bli registreringspliktig for de salgene. Få en regnskapsfører til å se på fordelingen."
+      },
+      {
+        "title": "Leie hos senteret",
+        "text": "Mange trenere leier seg inn på et treningssenter og betaler en fast leie per måned. Det er din kostnad og skal ikke inn på kundens faktura. Kunden betaler for timene, ikke for leien din."
+      }
+    ],
+    "mistakes_title": "Tre feil personlige trenere gjør på fakturaen",
+    "mistakes": [
+      {
+        "title": "25 % mva på timepakken",
+        "text": "Legger du på mva på unntatt instruksjon, blir timene 25 % dyrere for kunden. Mva som er oppgitt på en faktura, må i tillegg betales inn selv om den ikke skulle vært der (mval. § 11-4)."
+      },
+      {
+        "title": "Varer og timer på samme faktura",
+        "text": "Én faktura har én mva-sats. Står strikken på timefakturaen med 0 %, blir varen fakturert uten den mva-en den skulle hatt. Gi varene sin egen faktura."
+      },
+      {
+        "title": "Ingen sluttdato på pakken",
+        "text": "Uten en dato på fakturaen blir gamle timer hengende i årevis. Sett en rimelig frist i merknadene fra første pakke."
+      }
+    ],
+    "tip_title": "Et tips for personlige trenere",
+    "pro_tip": "Lagre pakkene dine som varer i appen, for eksempel «5 timer», «10 timer» og «Oppstartstime». Da tar en ny faktura noen sekunder, og alle kundene får samme pris.",
+    "format_pdf_desc": "En pdf med pakke, antall timer og gyldighet er kundens kvittering og ditt bevis hvis noen husker antallet brukte timer annerledes enn deg.",
+    "faq_title": "Spørsmål om faktura for personlig trener",
+    "faqs": [
+      {
+        "question": "Skal en personlig trener ta mva?",
+        "answer": "Ikke på selve instruksjonen: den er unntatt som undervisning etter mval. § 3-5. Varer, utleie og trolig kostholdsplaner har 25 % mva. Er du usikker på en tjeneste, spør regnskapsføreren."
+      },
+      {
+        "question": "Hvorfor står det MVA 0 % på fakturaen?",
+        "answer": "Pdf-en fra Invoicor skriver alltid mva-linjen, også når den er 0. En merknad som «Unntatt fra merverdiavgift, jf. mval. § 3-5» forklarer kunden hvorfor det er 0,00 kr."
+      },
+      {
+        "question": "Hvordan fakturerer jeg et klippekort?",
+        "answer": "Som én faktura med antall timer ganger timepris, betalt på forhånd, og med gyldighetsperioden i merknadene. Hold selv oversikt over brukte klipp: Invoicor teller ikke timer."
+      },
+      {
+        "question": "Kan jeg selge kosttilskudd sammen med timene?",
+        "answer": "Ja, men på en egen faktura, fordi varene har 25 % mva og Invoicor har én sats per faktura. Duplikér en tidligere varefaktura og endre linjene."
+      },
+      {
+        "question": "Hvordan fakturerer jeg nettcoaching hver måned?",
+        "answer": "Lag fakturaen for første måned og duplikér den hver måned: kopien får neste nummer og beholder kunde og linjer. Om nettcoaching er instruksjon eller rådgivning med mva, avhenger av innholdet, så spør regnskapsføreren."
+      }
+    ],
+    "cta_title": "Lag din faktura som personlig trener",
+    "links_title": "Fakturatyper for personlige trenere",
+    "related": [
+      {
+        "name": "Faktura musikklærer",
+        "slug": "faktura-musikklaerer"
+      },
+      {
+        "name": "Faktura privatundervisning",
+        "slug": "faktura-privatundervisning"
+      }
+    ],
+    "invoice_types": ["faktura-uten-mva"]
+  },
+  {
+    "slug": "faktura-privatundervisning",
+    "translation_of": "tutoring",
+    "niche": "Faktura privatundervisning",
+    "title": "Faktura privatundervisning: gratis mal | Invoicor",
+    "meta_description": "Faktura for privatundervisning og leksehjelp til foreldre: timer med datoer, uten mva som undervisning. Med eksempel og regler. Lag pdf-en på sekunder.",
+    "h1": "Faktura privatundervisning: gratis mal og eksempel",
+    "subtitle": "For privatlærere og små leksehjelpfirmaer som fakturerer foreldre: timene med datoer, eksamensforberedelse og hvorfor det ikke er mva.",
+    "intro_paragraph": "Privatundervisning betales nesten alltid av foreldrene, mens det er eleven du møter. Fakturaen må derfor vise begge: foreldrene som kunde, eleven og faget i linjeteksten. Undervisning er unntatt fra merverdiavgift etter merverdiavgiftsloven § 3-5, og det gjelder også privatundervisning og leksehjelp, enten eleven skal opp til eksamen eller bare trenger hjelp med leksene. Fakturaen har derfor ingen mva. Den er skrevet for fakturaer til privatpersoner, der en pdf fortsatt er gyldig. Fakturerer du en bedrift som er registrert i ELMA, krever den EHF fra 1. januar 2027, og det lager ikke Invoicor.",
+    "include_title": "Dette skal stå på en faktura for privatundervisning",
+    "what_to_include_intro": "Foreldre vil se hvilke timer de betaler for og om det stemmer med kalenderen hjemme. Resten er det loven krever av en faktura.",
+    "req_1_title": "Foreldrene som kunde",
+    "req_1_text": "Bokføringsforskriften krever kjøperens navn og adresse. Kjøperen er den som betaler, altså mor eller far, ikke eleven. Lagre forelderen som kunde i appen og skriv elevens navn på linjene.",
+    "req_2_title": "Elev, fag og timenes datoer",
+    "req_2_text": "«Matematikk 1T, Sofie, 60 min (3., 10., 17. og 24. november)» sier alt på én linje. Invoicor har ikke eget felt for leveringsdato, så datoene hører hjemme i linjeteksten.",
+    "req_3_title": "Eksamensforberedelse for seg",
+    "req_3_text": "Lengre økter før en heldagsprøve eller en muntlig eksamen har ofte en annen pris. Gi dem egne linjer, så forstår foreldrene hvorfor desember kostet mer enn oktober.",
+    "req_4_title": "Merknad om mva",
+    "req_4_text": "Pdf-en skriver alltid mva-linjen, også som 0 % med 0,00 kr. En merknad som «Unntatt fra merverdiavgift, jf. mval. § 3-5» er vanlig praksis og forklarer foreldrene hvorfor. Feltet «MVA-nummer» står tomt når du bare selger undervisning.",
+    "req_5_title": "Regelen for avlyste timer",
+    "req_5_text": "Bestem hva som skjer når eleven ikke møter eller melder fra sent, og skriv det i merknadene. En vanlig ordning er at timer avlyst senere enn 24 timer før faktureres, mens sykdom meldt i god tid ikke gjør det.",
+    "req_6_title": "Org.nr, forfall og kontonummer",
+    "req_6_text": "Skriv org.nr i feltet «Organisasjonsnummer», sett forfall og kontonummer, og be foreldrene bruke fakturanummeret som melding. Da ser du raskt hvilken familie som har betalt.",
+    "what_to_include_outro": "Med elev, datoer og en tydelig merknad om mva har foreldrene det de trenger for å betale uten spørsmål.",
+    "paper_label": "Faktura privatundervisning · eksempel",
+    "sample_breakdown_title": "Eksempel på faktura for privatundervisning",
+    "sample_breakdown_intro": "En privatlærer i Oslo underviser Sofie i matematikk 1T hver mandag og hjelper henne med to lange økter før heldagsprøven. Fakturaen går til faren for november. Alt er undervisning, så mva-linjen viser 0 %.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Matematikk 1T, Sofie, 60 min (3., 10., 17. og 24. november)",
+        "qty": "4",
+        "rate": "550,00 kr",
+        "amount": "2 200,00 kr"
+      },
+      {
+        "description": "Forberedelse til heldagsprøve, Sofie, 90 min (26. og 28. november)",
+        "qty": "2",
+        "rate": "800,00 kr",
+        "amount": "1 600,00 kr"
+      },
+      {
+        "description": "Leksehjelp på nett, Sofie, 30 min (12. november)",
+        "qty": "1",
+        "rate": "300,00 kr",
+        "amount": "300,00 kr"
+      }
+    ],
+    "sample_breakdown_subtotal": "4 100,00 kr",
+    "sample_breakdown_tax_label": "MVA 0 % (unntatt)",
+    "sample_breakdown_tax": "0,00 kr",
+    "sample_breakdown_balance": "4 100,00 kr",
+    "sample_breakdown_notes": "Unntatt fra merverdiavgift, jf. mval. § 3-5. Undervisning for Sofie Berg, november 2026, hjemme hos eleven og på nett. Timer avlyst senere enn 24 timer før faktureres. Betaling innen 14 dager til kontonummer 1234 56 78901; bruk fakturanummeret som melding.",
+    "industry_notes_title": "Greit å vite om privatundervisning",
+    "industry_notes": [
+      {
+        "title": "Undervisning, også når det er leksehjelp",
+        "text": "Unntaket gjelder undervisning uansett om den er kompetansegivende eller ikke. Privatundervisning og leksehjelp faller inn under regelen. Rådgivning og coaching er derimot avgiftspliktig, så selger du for eksempel studieveiledning eller karrierecoaching til voksne, spør regnskapsføreren om den delen."
+      },
+      {
+        "title": "Bøker og hefter",
+        "text": "Selger du arbeidshefter eller bøker til eleven, er det varesalg og ikke undervisning. Hvordan det skal behandles, avhenger av varen, så spør regnskapsføreren før du legger slike linjer på en faktura uten mva."
+      },
+      {
+        "title": "Etterskudd eller forskudd",
+        "text": "De fleste privatlærere fakturerer måneden etterpå med timene som faktisk ble holdt. Noen tar betalt for en pakke på forhånd. Begge deler fungerer; det viktigste er at du fakturerer på samme dag hver måned, så foreldrene vet når fakturaen kommer."
+      }
+    ],
+    "mistakes_title": "Tre feil privatlærere gjør på fakturaen",
+    "mistakes": [
+      {
+        "title": "Eleven som kunde",
+        "text": "En faktura til en 16-åring med fars bankkonto som betaler blir fort rotete. Sett forelderen som betaler som kunde, og eleven på linjene."
+      },
+      {
+        "title": "Mva på undervisningen",
+        "text": "Undervisning er unntatt. Står det 25 % mva på fakturaen, blir timene dyrere, og mva som er oppgitt på en faktura må betales inn selv om den ikke skulle vært der (mval. § 11-4)."
+      },
+      {
+        "title": "Ettergi hver avlyste time",
+        "text": "Blir alle sene avlysninger strøket, lærer familien at timen din kan flyttes uten kostnad. Følg regelen du har skrevet, og vær raus når det er sykdom."
+      }
+    ],
+    "tip_title": "Et tips for privatlærere",
+    "pro_tip": "Lag én kunde per familie og lagre timetypene som varer, for eksempel «Matematikk 60 min» og «Eksamensforberedelse 90 min». Har du søsken fra samme familie, får de hver sine linjer på samme faktura.",
+    "format_pdf_desc": "En pdf med elev, fag og datoer er lett å videresende til den andre forelderen, og den ser lik ut uansett hvem som åpner den.",
+    "faq_title": "Spørsmål om faktura for privatundervisning",
+    "faqs": [
+      {
+        "question": "Er det mva på privatundervisning?",
+        "answer": "Nei. Undervisning er unntatt fra merverdiavgift etter mval. § 3-5, og det gjelder også privatundervisning og leksehjelp. Coaching og rådgivning har derimot mva."
+      },
+      {
+        "question": "Hvem skal stå som kunde på fakturaen?",
+        "answer": "Den som betaler, som regel en av foreldrene. Elevens navn skriver du i linjeteksten eller i merknadene."
+      },
+      {
+        "question": "Kan jeg ta betalt for timer eleven ikke møter til?",
+        "answer": "Ja, hvis regelen er avtalt på forhånd. Skriv den i merknadene på hver faktura, så den aldri kommer som en overraskelse."
+      },
+      {
+        "question": "Hvorfor står det MVA 0 % når jeg ikke har mva?",
+        "answer": "Pdf-en skriver alltid mva-linjen, også med 0,00 kr. Merknaden om at undervisningen er unntatt forklarer det."
+      },
+      {
+        "question": "Hvordan fakturerer jeg samme familie hver måned?",
+        "answer": "Åpne forrige faktura og trykk «Duplicate Invoice». Kopien får neste nummer og beholder kunde og linjer, så du endrer bare datoene og antallet timer."
+      }
+    ],
+    "cta_title": "Lag din faktura for privatundervisning",
+    "links_title": "Fakturatyper for privatlærere",
+    "related": [
+      {
+        "name": "Faktura musikklærer",
+        "slug": "faktura-musikklaerer"
+      },
+      {
+        "name": "Faktura personlig trener",
+        "slug": "faktura-personlig-trener"
+      }
+    ],
+    "invoice_types": ["faktura-uten-mva"]
+  },
+  {
+    "slug": "faktura-musikklaerer",
+    "translation_of": "music-lessons",
+    "niche": "Faktura musikklærer",
+    "title": "Faktura musikklærer: gratis mal og eksempel | Invoicor",
+    "meta_description": "Faktura for musikklærer: piano, gitar og sang per semester, uten mva fordi musikkundervisning er unntatt. Med eksempel for søsken. Lag pdf-en på sekunder.",
+    "h1": "Faktura musikklærer: gratis mal og eksempel",
+    "subtitle": "For private pianolærere, gitarlærere og sangpedagoger: semesteret på én faktura, søsken på hver sin linje og regelen for timer som faller bort.",
+    "intro_paragraph": "Private musikklærere i Norge fakturerer ofte slik kulturskolen gjør: én faktura per semester, med et fast antall uker om høsten og om våren. Musikkundervisning er undervisning, og den er unntatt fra merverdiavgift etter merverdiavgiftsloven § 3-5; sang og instrumentundervisning er nevnt uttrykkelig. Det spiller ingen rolle om eleven spiller for moro skyld eller skal søke musikklinje. Fakturaen har altså ingen mva. Siden er skrevet for fakturaer til familier og andre privatpersoner, der en pdf fortsatt holder. Fakturerer du en bedrift som er registrert i ELMA, for eksempel et kor med eget org.nr, kan den kreve EHF fra 1. januar 2027, og det lager ikke Invoicor.",
+    "include_title": "Dette skal stå på en faktura for musikklærer",
+    "what_to_include_intro": "En semesterfaktura dekker mange uker på én gang. Foreldrene skal kunne se hvor mange timer de betaler for, hvor lange de er og hva som skjer hvis en uke faller bort.",
+    "req_1_title": "Elev, instrument og timelengde",
+    "req_1_text": "«Piano, Emma, 30 min» og «Gitar, Jonas, 45 min» er to ulike priser. Skriv elev, instrument og lengde på hver linje, med antall uker som antall.",
+    "req_2_title": "Semesteret og ukene det gjelder",
+    "req_2_text": "Invoicor har ikke eget felt for leveringsperiode, så skriv semesteret og første og siste uke i linjeteksten eller merknadene. Nevn uker uten undervisning, som høstferie og jul, så foreldrene kan telle selv.",
+    "req_3_title": "Søsken på hver sin linje",
+    "req_3_text": "Spiller to barn fra samme familie, får hver sin linje med eget navn. Gir du søskenrabatt, skriv den som rabatt på fakturaen, ikke som en lavere pris uten forklaring.",
+    "req_4_title": "Merknad om mva",
+    "req_4_text": "Pdf-en skriver alltid mva-linjen, da med 0 % og 0,00 kr. Vanlig praksis er en merknad som «Unntatt fra merverdiavgift, jf. mval. § 3-5». Er du ikke mva-registrert, står feltet «MVA-nummer» tomt, og org.nr går i feltet «Organisasjonsnummer».",
+    "req_5_title": "Timer som faller bort",
+    "req_5_text": "Skriv regelen i merknadene: hvor mange timer semesteret har, om en avlyst time fra din side tas igjen, og om elevens fravær gir rett til en ny time. Uklarhet her er den vanligste grunnen til diskusjon med foreldre.",
+    "req_6_title": "Forfall og hvordan betale",
+    "req_6_text": "Semesterfakturaer har gjerne forfall i starten av semesteret. Skriv kontonummer og forfallsdato, og be foreldrene bruke fakturanummeret som melding.",
+    "what_to_include_outro": "Med elev, uker og regelen for bortfall på fakturaen vet familien nøyaktig hva semesteret koster.",
+    "paper_label": "Faktura musikklærer · eksempel",
+    "sample_breakdown_title": "Eksempel på faktura for musikklærer",
+    "sample_breakdown_intro": "En privat musikklærer i Bergen underviser to søsken hjemme i stua si: Emma i piano, 30 minutter, og Jonas i gitar, 45 minutter. Høstsemesteret har 15 uker, og Jonas tar en ekstra time før opptaksprøven til kulturskolens talentprogram. Alt er undervisning, så mva-linjen viser 0 %.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Piano, Emma, 30 min, høstsemesteret 2026 (uke 34 til 50, ikke uke 40 og 47)",
+        "qty": "15",
+        "rate": "320,00 kr",
+        "amount": "4 800,00 kr"
+      },
+      {
+        "description": "Gitar, Jonas, 45 min, høstsemesteret 2026 (uke 34 til 50, ikke uke 40 og 47)",
+        "qty": "15",
+        "rate": "450,00 kr",
+        "amount": "6 750,00 kr"
+      },
+      {
+        "description": "Ekstratime før opptaksprøve, Jonas, 60 min",
+        "qty": "1",
+        "rate": "600,00 kr",
+        "amount": "600,00 kr"
+      }
+    ],
+    "sample_breakdown_subtotal": "12 150,00 kr",
+    "sample_breakdown_tax_label": "MVA 0 % (unntatt)",
+    "sample_breakdown_tax": "0,00 kr",
+    "sample_breakdown_balance": "12 150,00 kr",
+    "sample_breakdown_notes": "Unntatt fra merverdiavgift, jf. mval. § 3-5. 15 timer per elev; timer læreren avlyser, tas igjen. Elevens fravær gir ikke ny time. Betaling innen 1. september til kontonummer 1234 56 78901; bruk fakturanummeret som melding.",
+    "industry_notes_title": "Greit å vite om musikkundervisning",
+    "industry_notes": [
+      {
+        "title": "Per time, per måned eller per semester",
+        "text": "Per semester er vanligst og gir færrest fakturaer. Per måned passer familier som vil spre utgiften, og per time passer voksne elever som kommer når det passer dem. Velg én måte per elev, så blir fakturaene like fra gang til gang."
+      },
+      {
+        "title": "Noter og bøker",
+        "text": "Kjøper du noter eller en lærebok til eleven og tar betalt for den, er det et varesalg og ikke undervisning. Hvordan det skal behandles, avhenger av varen og om du er mva-registrert, så spør regnskapsføreren."
+      },
+      {
+        "title": "Når kunden har org.nr",
+        "text": "Underviser du for et kor, et korps eller en skole, er kunden en virksomhet. Er den registrert i ELMA, må du fra 1. januar 2027 sende EHF dit. Invoicor lager pdf, så slike oppdrag trenger et annet fakturasystem."
+      }
+    ],
+    "mistakes_title": "Tre feil musikklærere gjør på fakturaen",
+    "mistakes": [
+      {
+        "title": "En semestersum uten uker",
+        "text": "«Pianotimer høst: 4 800 kr» sier ikke hvor mange timer det er. Skriv antall uker som antall og nevn ferieukene, så kan foreldrene regne det ut."
+      },
+      {
+        "title": "Regelen bare i velkomstmeldingen",
+        "text": "Det foreldrene leste i august, er glemt i november. Gjenta regelen for bortfalte timer i merknadene på hver faktura."
+      },
+      {
+        "title": "Søsken på én linje",
+        "text": "«Piano og gitar, to barn» gjør det vanskelig å se hva hvert barn koster, og enda vanskeligere når ett av dem slutter. Gi hvert barn sin linje."
+      }
+    ],
+    "tip_title": "Et tips for musikklærere",
+    "pro_tip": "Når et nytt semester starter, dupliserer du forrige semesterfaktura til samme familie. Kopien får neste nummer og beholder kunde, linjer og merknader, så du endrer bare ukene og eventuelt prisen.",
+    "format_pdf_desc": "En pdf med elever, uker og regelen for bortfall er lett å videresende til den andre forelderen og ser lik ut på alle telefoner.",
+    "faq_title": "Spørsmål om faktura for musikklærer",
+    "faqs": [
+      {
+        "question": "Er det mva på musikkundervisning?",
+        "answer": "Nei. Undervisning er unntatt etter mval. § 3-5, og musikk, sang og instrument er nevnt uttrykkelig. Det gjelder også når eleven spiller bare for fritidens skyld."
+      },
+      {
+        "question": "Hvordan fakturerer jeg et semester?",
+        "answer": "Som én faktura med antall uker ganger pris per time for hver elev, med semesterets uker i linjeteksten og forfall i starten av semesteret."
+      },
+      {
+        "question": "Må jeg betale tilbake hvis eleven er syk?",
+        "answer": "Det avhenger av hva dere har avtalt. Skriv regelen på fakturaen og i avtalen. Mange lærere tar igjen timer de selv avlyser, men ikke timer eleven går glipp av."
+      },
+      {
+        "question": "Kan jeg ha både semester- og enkelttimer i appen?",
+        "answer": "Ja. Lagre for eksempel «Piano 30 min» som vare og bruk antallet til å vise om fakturaen gjelder én time eller et helt semester."
+      },
+      {
+        "question": "Hvorfor står det MVA 0 % på fakturaen?",
+        "answer": "Pdf-en skriver alltid mva-linjen, også når den er 0. Merknaden om at undervisningen er unntatt forklarer hvorfor det står 0,00 kr."
+      }
+    ],
+    "cta_title": "Lag din faktura som musikklærer",
+    "links_title": "Fakturatyper for musikklærere",
+    "related": [
+      {
+        "name": "Faktura privatundervisning",
+        "slug": "faktura-privatundervisning"
+      },
+      {
+        "name": "Faktura personlig trener",
+        "slug": "faktura-personlig-trener"
+      }
+    ],
+    "invoice_types": ["faktura-uten-mva"]
+  },
+  {
+    "slug": "faktura-fotograf",
+    "translation_of": "photography",
+    "niche": "Faktura fotograf",
+    "title": "Faktura fotograf: gratis mal og eksempel | Invoicor",
+    "meta_description": "Faktura for fotograf: bryllup og portrett for private med 25 % mva, forskudd trukket fra og bildene som leveres. Med eksempel. Lag pdf-en på sekunder.",
+    "h1": "Faktura fotograf: gratis mal og eksempel",
+    "subtitle": "For bryllups- og portrettfotografer som fakturerer private: fotografering, etterarbeid og levering på hver sin linje, og forskuddet trukket fra.",
+    "intro_paragraph": "En fotograf fakturerer mer enn timene bak kameraet. Et bryllup i Norge betyr ofte en hel dag med fotografering, flere dager med redigering, et nettgalleri og kjøring til et lokale langt fra byen. Mva er 25 %: vanlige bryllups- og portrettbilder regnes ikke som kunstverk, så de har vanlig sats. De fleste ber også om forskudd for å holde av datoen. Denne siden handler om fakturaer til privatkunder, der en pdf fortsatt er gyldig. Fotograferer du for bedrifter som er registrert i ELMA, krever de EHF fra 1. januar 2027, og det lager ikke Invoicor.",
+    "include_title": "Dette skal stå på en faktura for fotograf",
+    "what_to_include_intro": "Et brudepar har ofte betalt et forskudd mange måneder før sluttfakturaen kommer. Fakturaen skal vise hva hele oppdraget kostet, hva som er betalt og hva som gjenstår.",
+    "req_1_title": "Fotograferingen med dato og timer",
+    "req_1_text": "Skriv hva du fotograferte og hvor lenge: «Bryllupsfotografering, vielse til første dans, 8 timer». Invoicor har ikke eget felt for leveringsdato, så skriv bryllupsdatoen og stedet i merknadene.",
+    "req_2_title": "Etterarbeid og antall bilder",
+    "req_2_text": "Redigering tar ofte like lang tid som selve dagen. Gi den en egen linje og skriv omtrent hvor mange ferdige bilder kunden får, så kunden ser hva hun betaler for.",
+    "req_3_title": "Galleri og leveranser",
+    "req_3_text": "Nettgalleri, album eller trykk er egne leveranser med egne priser. Står de på hver sin linje, kan kunden velge bort noe neste gang uten å forhandle om hele pakken.",
+    "req_4_title": "Kjøring og reise",
+    "req_4_text": "Ligger lokalet en time unna, fører du kjøringen som antall kilometer og pris per kilometer, eller som en fast reisesum. Bompenger og ferge kan få sin egen linje.",
+    "req_5_title": "Forskuddet trukket fra",
+    "req_5_text": "Vis det betalte forskuddet som en egen minuslinje i den gratis generatoren. I appen kan ikke linjeprisene være negative: fakturer det som gjenstår, og skriv nummeret på forskuddsfakturaen og beløpet i merknadene.",
+    "req_6_title": "Bruken av bildene",
+    "req_6_text": "Opphavsretten blir som hovedregel hos fotografen. Skriv kort i merknadene hva kunden kan bruke bildene til, for eksempel privat bruk og sosiale medier, og at kommersiell bruk krever avtale. Detaljene står i avtalen, ikke på fakturaen.",
+    "what_to_include_outro": "Med dagen, etterarbeidet og forskuddet på hver sin linje er sluttfakturaen lett å forstå for et brudepar som har mye annet å betale.",
+    "paper_label": "Faktura fotograf · eksempel",
+    "sample_breakdown_title": "Eksempel på faktura for fotograf",
+    "sample_breakdown_intro": "En fotograf i Oslo fotograferer et bryllup i Drøbak: åtte timer på dagen, redigering av rundt 400 bilder, et nettgalleri i ett år og kjøring tur-retur. Brudeparet betalte 5 000 kr i forskudd da datoen ble booket. Mva er 25 % på hele oppdraget.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Bryllupsfotografering, vielse til første dans, 8 timer",
+        "qty": "8 timer",
+        "rate": "2 200,00 kr",
+        "amount": "17 600,00 kr"
+      },
+      {
+        "description": "Etterarbeid og redigering, ca. 400 ferdige bilder",
+        "qty": "1",
+        "rate": "4 800,00 kr",
+        "amount": "4 800,00 kr"
+      },
+      {
+        "description": "Nettgalleri med nedlasting i full oppløsning, 12 måneder",
+        "qty": "1",
+        "rate": "600,00 kr",
+        "amount": "600,00 kr"
+      },
+      {
+        "description": "Kjøring Oslo sentrum til Drøbak, tur-retur (km)",
+        "qty": "80",
+        "rate": "5,00 kr",
+        "amount": "400,00 kr"
+      }
+    ],
+    "sample_breakdown_subtotal": "23 400,00 kr",
+    "sample_breakdown_tax_label": "MVA 25 %",
+    "sample_breakdown_tax": "5 850,00 kr",
+    "sample_breakdown_deposit_label": "Betalt forskudd (faktura 2026-031)",
+    "sample_breakdown_deposit": "-5 000,00 kr",
+    "sample_breakdown_balance": "24 250,00 kr",
+    "sample_breakdown_notes": "Bryllup 12. september 2026, Drøbak. Forskudd på 5 000,00 kr betalt 3. mars 2026 (faktura 2026-031). Bildene er til privat bruk og deling i sosiale medier; kommersiell bruk etter avtale. Betaling innen 14 dager til kontonummer 1234 56 78901; bruk fakturanummeret som melding.",
+    "industry_notes_title": "Greit å vite for fotografer",
+    "industry_notes": [
+      {
+        "title": "25 % mva på bryllup og portrett",
+        "text": "Kunstverk kan ha egne regler, men vanlige bryllups-, familie- og portrettbilder regnes ikke som kunstverk og har 25 % mva. Skriv org.nr i feltet «Organisasjonsnummer» og «123 456 789 MVA» i feltet «MVA-nummer». Selger du kunstfoto, spør regnskapsføreren."
+      },
+      {
+        "title": "Forskudd uten mva",
+        "text": "Som hovedregel skal det ikke utstedes salgsdokument med mva før leveringen (mval. § 15-10). Ber du om forskudd for å holde av datoen, merk det tydelig som «forskudd» uten mva, og spør regnskapsføreren hvordan det skal føres."
+      },
+      {
+        "title": "Avlysning og ny dato",
+        "text": "Skriv i avtalen hva som skjer med forskuddet hvis bryllupet avlyses eller flyttes, og henvis til avtalen på forskuddsfakturaen. Da slipper du å forhandle om det når datoen nærmer seg."
+      }
+    ],
+    "mistakes_title": "Tre feil fotografer gjør på fakturaen",
+    "mistakes": [
+      {
+        "title": "Glemme forskuddet på sluttfakturaen",
+        "text": "Står ikke forskuddet på sluttfakturaen, ser det ut som du krever hele beløpet på nytt. Trekk det fra eller nevn det i merknadene, med dato og fakturanummer."
+      },
+      {
+        "title": "Levere alle bildene før betaling",
+        "text": "Når hele galleriet er lastet ned, er det lite som får fakturaen betalt. Del et utvalg først, og gi tilgang til hele galleriet når sluttfakturaen er betalt, hvis avtalen sier det."
+      },
+      {
+        "title": "Glemme å fakturere ny fotografering",
+        "text": "Ber kunden om nye portretter fordi noen var syke, er det et nytt oppdrag. Lag en egen faktura for det i stedet for å gjøre det gratis."
+      }
+    ],
+    "tip_title": "Et tips for fotografer",
+    "pro_tip": "Lagre pakkene dine som varer i appen, for eksempel «Bryllup 8 timer», «Etterarbeid» og «Nettgalleri 12 måneder». Da blir forskudds- og sluttfakturaen raske å lage, med samme priser hver gang.",
+    "format_pdf_desc": "En pdf med fotografering, etterarbeid og forskudd viser hele oppdraget på én side. Brudeparet kan arkivere den sammen med de andre bryllupsutgiftene.",
+    "faq_title": "Spørsmål om faktura for fotograf",
+    "faqs": [
+      {
+        "question": "Skal en fotograf ta mva?",
+        "answer": "Ja, 25 % hvis du er mva-registrert. Vanlige bryllups- og portrettbilder regnes ikke som kunstverk. Har du ikke passert 50 000 kr eks. mva i omsetning i løpet av tolv måneder, er du ikke registrert og skal ikke beregne mva."
+      },
+      {
+        "question": "Kan jeg ta forskudd for å holde av en bryllupsdato?",
+        "answer": "Ja, mange fotografer gjør det. Merk det tydelig som «forskudd» uten mva, og trekk det fra på sluttfakturaen. Spør regnskapsføreren hvordan forskuddet skal føres."
+      },
+      {
+        "question": "Hvordan trekker jeg fra forskuddet i appen?",
+        "answer": "Appen godtar ikke negative linjepriser. Fakturer beløpet som gjenstår, og skriv forskuddsfakturaens nummer og beløp i merknadene. I den gratis generatoren kan du bruke en minuslinje."
+      },
+      {
+        "question": "Hvordan fakturerer jeg kjøring?",
+        "answer": "Som antall kilometer ganger en pris per kilometer, eller som en fast reisesum avtalt på forhånd. Bompenger og ferge kan stå på egne linjer."
+      },
+      {
+        "question": "Når skal sluttfakturaen sendes?",
+        "answer": "Mange sender den når utvalget er levert, og gir tilgang til hele galleriet når den er betalt. Det viktigste er at tidspunktet står i avtalen."
+      }
+    ],
+    "cta_title": "Lag din faktura som fotograf",
+    "links_title": "Fakturatyper for fotografer",
+    "related": [
+      {
+        "name": "Faktura musikklærer",
+        "slug": "faktura-musikklaerer"
+      },
+      {
+        "name": "Faktura videograf",
+        "slug": "faktura-videograf"
+      }
+    ],
+    "invoice_types": ["faktura-uten-mva", "handelsfaktura"]
+  },
+  {
+    "slug": "faktura-videograf",
+    "translation_of": "videography",
+    "niche": "Faktura videograf",
+    "title": "Faktura videograf: gratis mal og eksempel | Invoicor",
+    "meta_description": "Faktura for videograf: bryllupsfilm for private med filming, klipp, drone og musikklisens på egne linjer, 25 % mva og forskuddet trukket fra.",
+    "h1": "Faktura videograf: gratis mal med eksempel",
+    "subtitle": "For videografer som filmer bryllup, konfirmasjoner og jubileer for private: filmdagen, klippen og det som kommer i tillegg, satt opp så paret forstår summen.",
+    "intro_paragraph": "En bryllupsfilm er to jobber. Den ene er dagen med kamera, mikrofoner og kanskje en drone; den andre er ukene etterpå med klipp, lyd og fargekorrigering, som paret aldri ser. Fakturaen er stedet der den andre jobben blir synlig. Står filming, etterarbeid, drone og musikk på hver sin linje, er det lett å se hvorfor filmen koster det den gjør. Mva er 25 %. Siden gjelder fakturaer til privatpersoner, der pdf fortsatt holder. Lager du bedriftsfilm for kunder som er registrert i ELMA, krever de EHF fra 1. januar 2027, og det lager ikke Invoicor.",
+    "include_title": "Dette skal stå på en faktura fra videograf",
+    "what_to_include_intro": "Paret har betalt et forskudd og venter på filmen. Fakturaen skal vise hva de får, hva som var tillegg og hva som gjenstår.",
+    "req_1_title": "Filmdagen med timer",
+    "req_1_text": "Skriv fra når til når du filmet: «Bryllupsfilm, forberedelser til middag, 10 timer». Invoicor har ikke eget felt for leveringsdato, så dato og sted går i linjen eller i merknadene.",
+    "req_2_title": "Etterarbeidet og hva som leveres",
+    "req_2_text": "Klipp, lyd og farger på én linje, med det ferdige resultatet beskrevet: en highlightfilm på fire til fem minutter og en lang versjon av vielsen og talene.",
+    "req_3_title": "Drone og annet utstyr",
+    "req_3_text": "Dronefilming, ekstra kamera eller en assistent er tillegg til pakken. Gi dem egne linjer, så paret ser hva de valgte.",
+    "req_4_title": "Musikken",
+    "req_4_text": "Lisensiert musikk koster noe. Skriv hvor mange spor og at de er lisensiert for filmen, så paret vet at de kan dele den.",
+    "req_5_title": "Råmateriale, hvis det er avtalt",
+    "req_5_text": "Det uredigerte opptaket er ikke med som standard hos de fleste. Har paret kjøpt det, får det en egen linje med hvordan det leveres.",
+    "req_6_title": "Forskuddet",
+    "req_6_text": "Vis forskuddet som en minuslinje i den gratis generatoren. I appen kan linjeprisene ikke være negative: fakturer det som gjenstår, og skriv forskuddsfakturaens nummer og beløp i merknadene.",
+    "what_to_include_outro": "Da blir sluttfakturaen en oversikt over hele filmen, ikke bare et beløp paret må betale.",
+    "paper_label": "Faktura videograf · eksempel",
+    "sample_breakdown_title": "Eksempel på faktura fra videograf",
+    "sample_breakdown_intro": "En videograf i Bergen filmer et bryllup på Voss: ti timer på dagen, highlightfilm og lang versjon, drone utendørs, to lisensierte musikkspor og kjøring. Paret betalte 6 000 kr i forskudd da datoen ble booket. Mva er 25 %.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Bryllupsfilm, forberedelser til middag",
+        "qty": "10 timer",
+        "rate": "2 400,00 kr",
+        "amount": "24 000,00 kr"
+      },
+      {
+        "description": "Klipp, lyd og fargekorrigering: highlightfilm 4–5 min og lang versjon av vielse og taler",
+        "qty": "1",
+        "rate": "9 500,00 kr",
+        "amount": "9 500,00 kr"
+      },
+      {
+        "description": "Dronefilming utendørs, vielse og portretter",
+        "qty": "1",
+        "rate": "2 000,00 kr",
+        "amount": "2 000,00 kr"
+      },
+      {
+        "description": "Lisensiert musikk til highlightfilmen",
+        "qty": "2 spor",
+        "rate": "450,00 kr",
+        "amount": "900,00 kr"
+      },
+      {
+        "description": "Kjøring Bergen–Voss tur-retur (km)",
+        "qty": "210",
+        "rate": "5,00 kr",
+        "amount": "1 050,00 kr"
+      }
+    ],
+    "sample_breakdown_subtotal": "37 450,00 kr",
+    "sample_breakdown_tax_label": "MVA 25 %",
+    "sample_breakdown_tax": "9 362,50 kr",
+    "sample_breakdown_deposit_label": "Betalt forskudd (faktura 2026-012)",
+    "sample_breakdown_deposit": "-6 000,00 kr",
+    "sample_breakdown_balance": "40 812,50 kr",
+    "sample_breakdown_notes": "Bryllup 19. september 2026, Voss. Forskudd på 6 000,00 kr betalt 2. februar 2026 (faktura 2026-012). Filmene leveres som nedlastingslenke i 4K, tilgjengelig i 6 måneder. Filmene er til privat bruk og deling i sosiale medier; musikken er lisensiert for dette. Betaling innen 14 dager til kontonummer 1234 56 78901; bruk fakturanummeret som melding.",
+    "industry_notes_title": "Greit å vite for videografer",
+    "industry_notes": [
+      {
+        "title": "25 % mva på bryllupsfilm",
+        "text": "En bestilt film av et bryllup eller en konfirmasjon har vanlig sats, 25 %, både filming, klipp og kjøring. Skriv org.nr i feltet «Organisasjonsnummer» og for eksempel «123 456 789 MVA» i feltet «MVA-nummer». Har du ikke passert 50 000 kr i omsetning på tolv måneder, er du ikke registrert og skal ikke beregne mva."
+      },
+      {
+        "title": "Forskudd uten mva",
+        "text": "Som hovedregel skal det ikke utstedes salgsdokument med mva før leveringen (mval. § 15-10). Tar du forskudd for å holde av datoen, merk det tydelig som «forskudd» uten mva, trekk det fra på sluttfakturaen og spør regnskapsføreren hvordan det føres."
+      },
+      {
+        "title": "Drone og musikk hører til jobben",
+        "text": "Flyr du drone, sjekk reglene og registreringen hos Luftfartstilsynet før dagen, og om stedet har restriksjoner. Musikk fra vanlige plater kan ikke uten videre legges på en film som deles; derfor bruker de fleste videografer lisensmusikk. Fakturaen viser bare at det er gjort."
+      }
+    ],
+    "mistakes_title": "Tre feil videografer gjør på fakturaen",
+    "mistakes": [
+      {
+        "title": "Etterarbeidet gjemt i dagprisen",
+        "text": "«Bryllupsfilm: 37 450 kr» får paret til å tro at de betalte for ti timer. Skilles klippen ut, ser de at mesteparten av jobben skjedde etterpå."
+      },
+      {
+        "title": "Tillegg som ingen bestilte",
+        "text": "Fløy du drone fordi lyset var fint, men paret ikke hadde bestilt det, hører det ikke på fakturaen. Avtal tilleggene før dagen."
+      },
+      {
+        "title": "Leveringen uten frist",
+        "text": "Står det ikke hvor lenge nedlastingslenken virker, får du en melding to år senere om at filmen er borte. Skriv perioden i merknadene."
+      }
+    ],
+    "tip_title": "Et tips for videografer",
+    "pro_tip": "Send en kort smakebit, et minutt fra highlightfilmen, sammen med sluttfakturaen, og lenken til hele filmen når den er betalt, hvis avtalen sier det. Paret gleder seg til resten, og betalingen kommer raskere.",
+    "format_pdf_desc": "En pdf viser filmdagen, etterarbeidet og forskuddet på én side. Paret kan arkivere den med de andre bryllupsutgiftene, og du har et dokument som ikke endrer seg.",
+    "faq_title": "Spørsmål om faktura fra videograf",
+    "faqs": [
+      {
+        "question": "Skal en videograf ta mva?",
+        "answer": "Ja, 25 % hvis du er mva-registrert. Grensen er 50 000 kr eks. mva i omsetning i løpet av tolv måneder. Under grensen skriver du ikke mva på fakturaen."
+      },
+      {
+        "question": "Hvordan trekker jeg fra forskuddet i appen?",
+        "answer": "Appen godtar ikke negative linjepriser. Fakturer det som gjenstår, og skriv forskuddsfakturaens nummer og beløp i merknadene. I den gratis generatoren kan du bruke en minuslinje."
+      },
+      {
+        "question": "Skal musikken stå på fakturaen?",
+        "answer": "Det er lurt. En linje for lisensiert musikk viser paret at filmen kan deles, og at du har betalt for rettighetene."
+      },
+      {
+        "question": "Kan jeg bruke malen for bedriftsfilm?",
+        "answer": "Malen passer, men fra 1. januar 2027 krever bedrifter som er registrert i ELMA, faktura som EHF, og Invoicor lager pdf. Til private, til kunder i utlandet og til bedrifter utenfor ELMA holder pdf fortsatt."
+      },
+      {
+        "question": "Kan jeg bruke malen gratis?",
+        "answer": "Ja. Åpne eksempelet i den gratis generatoren, bytt ut linjene og last ned pdf-en. I Invoicor-appen lagrer du kunder og pakker, og de første 3 fakturaene er gratis."
+      }
+    ],
+    "cta_title": "Lag din faktura som videograf",
+    "links_title": "Fakturatyper for videografer",
+    "related": [
+      {
+        "name": "Faktura fotograf",
+        "slug": "faktura-fotograf"
+      }
+    ],
+    "invoice_types": ["faktura-uten-mva", "handelsfaktura"]
   }
 ]

@@ -1,0 +1,1164 @@
+[
+  {
+    "slug": "hoe-maak-je-een-factuur",
+    "translation_of": "how-to-write-an-invoice",
+    "title": "Hoe maak je een factuur? Stappen en voorbeeld | Invoicor",
+    "meta_description": "Zo maak je een factuur die voldoet aan de eisen van de Belastingdienst: alle gegevens op volgorde, een voorbeeld en de fouten die betaling vertragen.",
+    "h1": "Hoe maak je een factuur?",
+    "subtitle": "Wat er op elke factuur moet, in de volgorde die je klant verwacht, met een voorbeeld om na te maken.",
+    "answer": "Bovenaan je naam, adres, btw-id en KvK-nummer, en de naam en het adres van je klant. Dan de factuurdatum, een uniek opeenvolgend factuurnummer en de leverdatum. Daaronder wat je hebt geleverd, met aantal en prijs, het bedrag exclusief btw, het btw-tarief en het btw-bedrag. Sluit af met het totaal, de betalingstermijn en je IBAN.",
+    "sections": [
+      {
+        "id": "eisen",
+        "heading": "Wat er op elke factuur moet",
+        "paragraphs": [
+          "Een factuur is een betaalverzoek, maar ook een bewijsstuk: je zakelijke klant trekt er de btw mee af en de Belastingdienst kan hem controleren. Daarom stelt de Belastingdienst eisen aan wat erop staat. Ontbreekt er iets, dan kan je klant de btw niet aftrekken en stuurt hij de factuur terug."
+        ],
+        "points": [
+          {
+            "title": "Naam en adres van jou en je klant",
+            "text": "Het adres waar de onderneming echt gevestigd is; een postbus alleen is niet genoeg."
+          },
+          {
+            "title": "Je btw-id en KvK-nummer",
+            "text": "Het btw-id begint met NL, bijvoorbeeld NL123456789B01. Niet je omzetbelastingnummer: daar zit bij een eenmanszaak je BSN in."
+          },
+          {
+            "title": "Factuurdatum en factuurnummer",
+            "text": "Een uniek, opeenvolgend nummer, in één of meer reeksen."
+          },
+          {
+            "title": "Wat je hebt geleverd, en wanneer",
+            "text": "Bij goederen de hoeveelheid, bij diensten de omvang, en de leverdatum."
+          },
+          {
+            "title": "Bedrag, btw-tarief en btw-bedrag",
+            "text": "Het bedrag exclusief btw, per tarief apart: 21 %, 9 % of 0 %."
+          },
+          {
+            "title": "Betalingstermijn en IBAN",
+            "text": "Geen eis van de Belastingdienst, maar zonder vervaldatum en rekeningnummer betaalt niemand op tijd."
+          }
+        ]
+      },
+      {
+        "id": "stappen",
+        "heading": "Stap voor stap",
+        "paragraphs": [
+          "Begin met de kop: je logo als je dat hebt, je eigen gegevens en daaronder of ernaast die van je klant. Factuurnummer, factuurdatum en leverdatum zet je goed zichtbaar rechtsboven.",
+          "Dan de regels. Beschrijf het werk zoals je klant het herkent: 'Keukenmengkraan vervangen, inclusief cartouche' in plaats van 'Loodgieterswerk'. Zet ook bij een vaste prijs aantal en stukprijs (1 × € 450,00).",
+          "Daarna de totalen: bedrag exclusief btw, eventuele korting, btw tegen het juiste tarief en het totaal. Reken het na: een verkeerd totaal is de snelste weg naar een late betaling.",
+          "Tot slot de vervaldatum, je IBAN en een bedankje. Sla de factuur op als pdf en stuur hem op de dag dat het werk af is, en in elk geval uiterlijk op de 15e van de maand na de levering."
+        ],
+        "points": []
+      },
+      {
+        "id": "bijzonder",
+        "heading": "KOR, kleine bedragen en particulieren",
+        "paragraphs": [
+          "Met de kleineondernemersregeling (KOR) reken je geen btw zolang je omzet in een kalenderjaar onder € 20.000 blijft, en vermeld je dat op de factuur, bijvoorbeeld: 'Vrijgesteld van btw op grond van de kleineondernemersregeling (KOR).' Tot € 100 inclusief btw mag een vereenvoudigde factuur met minder gegevens. Aan particulieren hoef je meestal geen factuur te sturen, maar het is wel netjes en duidelijk.",
+          "Een pdf per e-mail is prima als je klant akkoord is met digitaal factureren. Er is nu geen Nederlandse plicht om e-facturen aan bedrijven te sturen, behalve aan de Rijksoverheid; het kabinet wil e-facturatie tussen bedrijven verplicht maken vanaf 1 juli 2030, maar dat wetsvoorstel moet nog door de Tweede Kamer."
+        ],
+        "points": []
+      },
+      {
+        "id": "manieren",
+        "heading": "Drie manieren om een factuur te maken",
+        "paragraphs": [
+          "Je kunt een factuur maken in Word of Excel, met een gratis online generator of met een factuur-app. Word is prima voor één factuur, maar bij de tiende gaat het mis met nummers en overgetypte bedragen."
+        ],
+        "points": [],
+        "table": [
+          ["Manier", "Geschikt voor", "Let op"],
+          ["Word of Excel", "Een enkele factuur", "Nummers en bedragen met de hand"],
+          ["Gratis generator", "Af en toe een factuur", "Elke pdf zelf bewaren"],
+          [
+            "Factuur-app",
+            "Regelmatig factureren",
+            "Een abonnement als het gratis plan niet meer volstaat"
+          ]
+        ]
+      }
+    ],
+    "example": {
+      "title": "Een voorbeeld",
+      "intro": "Een kleine loodgietersklus, dezelfde middag gefactureerd.",
+      "body": "FACTUUR 2026-042\nFactuurdatum: 30-11-2026 · Leverdatum: 30-11-2026\nTe betalen vóór: 14-12-2026\n\nVan: De Vries Installatie, Lindelaan 14, 3521 AB Utrecht · KvK 12345678 · btw-id NL123456789B01\nAan: Fatima El Amrani, Esdoornstraat 22, 3532 CD Utrecht\n\nKeukenmengkraan vervangen, incl. cartouche   1 × € 185,00 = € 185,00\nVoorrijden en eerste uur                    1 × € 75,00  = € 75,00\nExtra arbeid                              0,5 × € 60,00  = € 30,00\n\nTotaal excl. btw € 290,00 · btw 21 % € 60,90 · Totaal € 350,90\n\nGraag vóór 14-12-2026 overmaken naar NL91 ABNA 0417 1643 00 o.v.v. 2026-042. Bedankt voor je opdracht!"
+    },
+    "mistakes": [
+      {
+        "title": "Geen vervaldatum",
+        "text": "Zonder datum belandt de factuur onderop de stapel. Zet er een datum op, niet alleen '30 dagen'."
+      },
+      {
+        "title": "Je omzetbelastingnummer in plaats van je btw-id",
+        "text": "Je omzetbelastingnummer is voor de Belastingdienst en bevat bij een eenmanszaak je BSN. Op de factuur hoort het btw-id."
+      },
+      {
+        "title": "Een verstuurde factuur aanpassen",
+        "text": "Een fout herstel je met een creditfactuur en daarna een nieuwe factuur met een nieuw nummer."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Mag ik een factuur met de hand schrijven?",
+        "answer": "Ja, als alle verplichte gegevens erop staan. Een pdf is wel makkelijker te versturen en te bewaren."
+      },
+      {
+        "question": "Moet mijn KvK-nummer op de factuur?",
+        "answer": "Ja, als je in het Handelsregister staat. Je vestigingsnummer hoeft er niet op."
+      },
+      {
+        "question": "Hoe nummer ik mijn facturen?",
+        "answer": "Uniek en opeenvolgend, bijvoorbeeld 2026-001, 2026-002. Meerdere reeksen mogen, als elk nummer maar één keer voorkomt."
+      },
+      {
+        "question": "Wanneer moet ik de factuur sturen?",
+        "answer": "Uiterlijk op de 15e van de maand na de levering. Lever je op 10 januari, dan uiterlijk 15 februari."
+      }
+    ],
+    "templates": ["verkoopfactuur", "zzp-factuur", "aanbetalingsfactuur", "factuur-loodgieter"],
+    "tools": ["/nl/tools/btw-berekenen", "/nl/tools/factuurnummer-generator"],
+    "related": [
+      {
+        "slug": "wat-is-een-factuur",
+        "name": "Wat is een factuur?"
+      },
+      {
+        "slug": "factuur-versturen",
+        "name": "Een factuur versturen"
+      }
+    ],
+    "links": [
+      {
+        "title": "Gratis een factuur maken",
+        "href": "/nl/gratis-factuur-maken"
+      },
+      {
+        "title": "Factuureisen in Nederland",
+        "href": "/nl/factuureisen"
+      },
+      {
+        "title": "Een creditnota maken",
+        "href": "/nl/creditnota-maken"
+      }
+    ]
+  },
+  {
+    "slug": "wat-is-een-factuur",
+    "translation_of": "what-is-an-invoice",
+    "title": "Wat is een factuur? Betekenis en soorten | Invoicor",
+    "meta_description": "Wat een factuur is, wie hem wanneer moet sturen, het verschil met een offerte, kwitantie en pakbon, en welke soorten facturen er zijn. Kort en duidelijk.",
+    "h1": "Wat is een factuur?",
+    "subtitle": "Waar een factuur voor dient, wanneer je er een moet sturen en wat het verschil is met een offerte, kwitantie en pakbon.",
+    "answer": "Een factuur is het document waarmee je om betaling vraagt voor een levering of dienst: wie levert, aan wie, wat, wanneer en voor welk bedrag. Voor een zakelijke klant is het ook het bewijs waarmee hij btw aftrekt. Daarom bepaalt de Belastingdienst wat erop moet staan en wanneer je hem stuurt.",
+    "sections": [
+      {
+        "id": "functie",
+        "heading": "Waar een factuur voor dient",
+        "paragraphs": [
+          "Een factuur doet drie dingen tegelijk. Hij vraagt je klant om te betalen, met bedrag en termijn. Hij is je bewijsstuk voor de administratie, dat je 7 jaar bewaart. En voor een zakelijke klant is hij het document waarmee die de btw als voorbelasting aftrekt.",
+          "Een factuur bewijst niet dat er betaald is: hij legt vast wat je klant je schuldig is. De betaling blijkt uit je bankafschrift, een kwitantie of de vermelding 'betaald' op de factuur."
+        ],
+        "points": []
+      },
+      {
+        "id": "wie-wanneer",
+        "heading": "Wie een factuur stuurt, en wanneer",
+        "paragraphs": [
+          "Lever je aan een andere ondernemer of een rechtspersoon, dan ben je verplicht een factuur te sturen, uiterlijk op de 15e van de maand na de levering. Aan particulieren hoef je meestal geen factuur te sturen, maar veel ondernemers doen het toch: het is duidelijk voor allebei."
+        ],
+        "points": []
+      },
+      {
+        "id": "verschil",
+        "heading": "Factuur, offerte, kwitantie en pakbon",
+        "paragraphs": ["Deze documenten lijken op elkaar, maar komen op verschillende momenten."],
+        "points": [],
+        "table": [
+          ["Document", "Wanneer", "Waarvoor"],
+          ["Offerte", "Vóór de opdracht", "Een prijs aanbieden; aanvaard is het een afspraak"],
+          ["Pakbon", "Bij de levering", "Vastleggen wat er geleverd is"],
+          ["Factuur", "Na de levering", "Om betaling vragen, btw-aftrek mogelijk maken"],
+          ["Kwitantie", "Na de betaling", "Bewijzen dat er betaald is"]
+        ]
+      },
+      {
+        "id": "soorten",
+        "heading": "Soorten facturen",
+        "paragraphs": ["Naast de gewone factuur zijn er varianten voor bepaalde situaties:"],
+        "points": [
+          {
+            "title": "Aanbetalingsfactuur",
+            "text": "Voor een betaling vóór het werk; de btw is verschuldigd bij ontvangst."
+          },
+          {
+            "title": "Termijnfactuur en eindfactuur",
+            "text": "Voor een opdracht in delen; de eindfactuur trekt de eerdere termijnen af."
+          },
+          {
+            "title": "Creditfactuur",
+            "text": "Om een factuur te corrigeren of ongedaan te maken."
+          },
+          {
+            "title": "Vereenvoudigde factuur",
+            "text": "Tot € 100 inclusief btw, met minder gegevens."
+          },
+          {
+            "title": "Proforma factuur",
+            "text": "Een voorlopig document vóór de levering; geen echte factuur."
+          }
+        ]
+      }
+    ],
+    "example": {
+      "title": "Een factuur in één zin",
+      "intro": "Wat de belangrijkste gegevens samen zeggen.",
+      "body": "'De Vries Installatie (btw-id NL123456789B01) heeft op 30-11-2026 bij Fatima El Amrani een keukenmengkraan vervangen en vraagt met factuur 2026-042 van 30-11-2026 € 350,90, waarvan € 60,90 btw, te betalen vóór 14-12-2026.'"
+    },
+    "mistakes": [
+      {
+        "title": "Een offerte als factuur sturen",
+        "text": "Een offerte is een aanbod, geen betaalverzoek. Stuur na het werk een echte factuur met een eigen nummer."
+      },
+      {
+        "title": "Proforma en factuur verwarren",
+        "text": "Een proforma telt niet voor de btw. De echte factuur volgt met een nummer uit je factuurreeks."
+      },
+      {
+        "title": "Gegevens weglaten",
+        "text": "Een zakelijke klant heeft alle gegevens nodig om btw af te trekken; een onvolledige factuur vertraagt de betaling."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Ben ik verplicht een factuur te sturen?",
+        "answer": "Aan ondernemers en rechtspersonen wel. Aan particulieren meestal niet."
+      },
+      {
+        "question": "Is een factuur hetzelfde als een rekening?",
+        "answer": "In het dagelijks taalgebruik wel. Voor de Belastingdienst telt elk document dat als factuur dient en aan de eisen voldoet."
+      },
+      {
+        "question": "Is een pdf een e-factuur?",
+        "answer": "Nee. Een e-factuur is een gestructureerd bestand, zoals via Peppol, dat software automatisch kan verwerken."
+      },
+      {
+        "question": "Hoe lang bewaar ik facturen?",
+        "answer": "7 jaar; voor gegevens over onroerende zaken 10 jaar."
+      }
+    ],
+    "templates": ["aanbetalingsfactuur", "termijnfactuur", "eindfactuur", "verkoopfactuur"],
+    "tools": ["/nl/tools/btw-berekenen"],
+    "related": [
+      {
+        "slug": "hoe-maak-je-een-factuur",
+        "name": "Hoe maak je een factuur?"
+      },
+      {
+        "slug": "factuur-of-kwitantie",
+        "name": "Factuur of kwitantie: het verschil"
+      },
+      {
+        "slug": "offerte-of-factuur",
+        "name": "Offerte of factuur: het verschil"
+      }
+    ],
+    "links": [
+      {
+        "title": "Gratis een factuur maken",
+        "href": "/nl/gratis-factuur-maken"
+      },
+      {
+        "title": "Factuureisen in Nederland",
+        "href": "/nl/factuureisen"
+      },
+      {
+        "title": "Proforma factuur maken",
+        "href": "/nl/proforma-factuur-maken"
+      },
+      {
+        "title": "Pakbon maken",
+        "href": "/nl/pakbon-maken"
+      }
+    ]
+  },
+  {
+    "slug": "factuur-of-kwitantie",
+    "translation_of": "invoice-vs-receipt",
+    "title": "Factuur of kwitantie: wat is het verschil? | Invoicor",
+    "meta_description": "Factuur of kwitantie? De factuur vraagt om betaling, de kwitantie bewijst dat er betaald is. Wanneer je welke gebruikt en wat er op een kwitantie hoort.",
+    "h1": "Factuur of kwitantie: het verschil",
+    "subtitle": "Wanneer je een factuur stuurt, wanneer een kwitantie, wanneer een betaalde factuur genoeg is en wat er op een kwitantie hoort.",
+    "answer": "De factuur komt vóór de betaling en vraagt om geld. De kwitantie komt erna en bewijst dat het geld ontvangen is. Betaalt je klant direct, contant of met de pin, dan kan één document allebei: een factuur met 'Betaald op …' en de manier van betalen.",
+    "sections": [
+      {
+        "id": "vergelijking",
+        "heading": "Factuur en kwitantie naast elkaar",
+        "paragraphs": [
+          "Beide noemen jou, je klant, het werk en het bedrag. Het verschil zit in het moment en het doel."
+        ],
+        "points": [],
+        "table": [
+          ["", "Factuur", "Kwitantie"],
+          ["Moment", "Vóór de betaling", "Na de betaling"],
+          ["Doel", "Om betaling vragen", "Betaling bewijzen"],
+          ["Vervaldatum", "Ja", "Nee"],
+          [
+            "Voor btw-aftrek",
+            "Ja, als hij aan de eisen voldoet",
+            "Alleen als hij ook alle factuurgegevens bevat"
+          ]
+        ]
+      },
+      {
+        "id": "volgorde",
+        "heading": "Waar ze in de verkoop staan",
+        "paragraphs": [
+          "Werk je op factuur, dan stuur je na het werk de factuur met een betalingstermijn. Je klant maakt het bedrag over, en je bankafschrift bewijst de betaling; een aparte kwitantie is dan zelden nodig.",
+          "Betaalt je klant meteen, dan vallen ze samen. Je geeft dan een factuur met 'Betaald' erop, of een kwitantie. Bij contante betaling is de kwitantie vaak het enige bewijs."
+        ],
+        "points": []
+      },
+      {
+        "id": "betaalde-factuur",
+        "heading": "Wanneer een betaalde factuur genoeg is",
+        "paragraphs": [
+          "Een factuur met 'Contant betaald op 30-11-2026' is factuur en betaalbewijs tegelijk. Voor een zakelijke klant is dat meestal het beste: hij heeft de gegevens voor de btw-aftrek en ziet dat er niets meer openstaat.",
+          "Een kwitantie van een ondernemer die alle factuurgegevens bevat, telt voor de Belastingdienst als factuur, hoe hij ook heet. Een kale kwitantie is voor je zakelijke klant geen bewijs voor de btw."
+        ],
+        "points": []
+      },
+      {
+        "id": "inhoud",
+        "heading": "Wat er op een kwitantie hoort",
+        "paragraphs": [
+          "Wie betaalt, mag volgens het Burgerlijk Wetboek een kwitantie vragen. Een goede kwitantie vermeldt:"
+        ],
+        "points": [
+          {
+            "title": "Wie betaalde en wie ontving",
+            "text": "Met naam en, van de ontvanger, adres."
+          },
+          {
+            "title": "Het bedrag",
+            "text": "In cijfers en het liefst ook in letters."
+          },
+          {
+            "title": "Waarvoor",
+            "text": "Het factuurnummer of het werk."
+          },
+          {
+            "title": "Datum, betaalwijze en handtekening",
+            "text": "De handtekening vooral bij een papieren kwitantie die je in de hand geeft."
+          }
+        ]
+      }
+    ],
+    "example": {
+      "title": "Een kwitantie bij een factuur",
+      "intro": "De klant betaalt de factuur contant.",
+      "body": "KWITANTIE REC-0012\n\nOntvangen van Fatima El Amrani, Esdoornstraat 22, 3532 CD Utrecht, het bedrag van € 350,90 (driehonderdvijftig euro en negentig cent), contant, voor factuur 2026-042 van 30-11-2026.\n\nUtrecht, 02-12-2026\nDe Vries Installatie, Lindelaan 14, 3521 AB Utrecht\n\n(handtekening)"
+    },
+    "mistakes": [
+      {
+        "title": "Een kwitantie zonder omschrijving",
+        "text": "'€ 200 ontvangen' zonder factuurnummer of werk bewijst weinig. Zet erop waarvoor betaald is."
+      },
+      {
+        "title": "Een kwitantie in plaats van een factuur aan een bedrijf",
+        "text": "Een zakelijke klant heeft een factuur nodig om btw af te trekken; een kwitantie zonder factuurgegevens volstaat niet."
+      },
+      {
+        "title": "Dezelfde nummers voor kwitanties en facturen",
+        "text": "Geef kwitanties een eigen voorvoegsel, zoals REC-0001, zodat ze niet botsen met je factuurnummers."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is een kwitantie een factuur?",
+        "answer": "Niet vanzelf. Alleen als hij alle factuurgegevens bevat, telt hij voor de btw als factuur."
+      },
+      {
+        "question": "Ben ik verplicht een kwitantie te geven?",
+        "answer": "Als je klant betaalt en erom vraagt, ja. Bij een overboeking is het bankafschrift meestal genoeg."
+      },
+      {
+        "question": "Kan een factuur als kwitantie dienen?",
+        "answer": "Ja, met de vermelding dat en wanneer er betaald is, en hoe."
+      },
+      {
+        "question": "Mag een particulier een kwitantie maken?",
+        "answer": "Ja. Een kwitantie bewijst alleen een betaling; daarvoor hoef je geen ondernemer te zijn."
+      }
+    ],
+    "templates": ["verkoopfactuur", "factuur-zonder-btw", "factuur-schoonmaakbedrijf"],
+    "tools": ["/nl/tools/btw-berekenen"],
+    "related": [
+      {
+        "slug": "wat-is-een-factuur",
+        "name": "Wat is een factuur?"
+      },
+      {
+        "slug": "offerte-of-factuur",
+        "name": "Offerte of factuur: het verschil"
+      }
+    ],
+    "links": [
+      {
+        "title": "Gratis een kwitantie maken",
+        "href": "/nl/kwitantie-maken"
+      },
+      {
+        "title": "Gratis een factuur maken",
+        "href": "/nl/gratis-factuur-maken"
+      }
+    ]
+  },
+  {
+    "slug": "offerte-of-factuur",
+    "translation_of": "quote-vs-invoice",
+    "title": "Offerte of factuur: wat is het verschil? | Invoicor",
+    "meta_description": "Offerte en factuur naast elkaar: wanneer welke, wat een aanvaarde offerte vastlegt, wat er in een goede offerte hoort en hoe de offerte een factuur wordt.",
+    "h1": "Offerte of factuur: het verschil",
+    "subtitle": "Offerte en factuur naast elkaar: wat bindt, wat er in een offerte hoort en hoe een aanvaarde offerte een factuur wordt.",
+    "answer": "Een offerte komt vóór de opdracht: het is een aanbod met prijs en voorwaarden. Aanvaardt je klant hem binnen de geldigheid, dan is er een overeenkomst tegen die prijs. De factuur komt na het werk en vraagt om betaling, met een nummer uit je factuurreeks en alle verplichte gegevens.",
+    "sections": [
+      {
+        "id": "vergelijking",
+        "heading": "Offerte en factuur naast elkaar",
+        "paragraphs": ["Ze gaan over hetzelfde werk, op een ander moment."],
+        "points": [],
+        "table": [
+          ["", "Offerte", "Factuur"],
+          ["Wanneer", "Vóór de opdracht", "Na de levering"],
+          ["Prijs", "Aangeboden; aanvaard is hij vast", "Definitief"],
+          ["Doel", "De opdracht krijgen", "Betaald worden"],
+          ["Nummering", "Vrij", "Uniek en opeenvolgend"],
+          ["Wettelijke eisen", "Geen vaste lijst", "Eisen van de Belastingdienst"]
+        ]
+      },
+      {
+        "id": "bindend",
+        "heading": "Wat bindt",
+        "paragraphs": [
+          "Een offerte is juridisch een aanbod. Aanvaardt je klant hem binnen de geldigheidsduur, dan is er een overeenkomst tegen die prijs. Bedoel je alleen een indicatie, zet er dan duidelijk 'vrijblijvend' of 'richtprijs' op.",
+          "Komt er meerwerk bij, laat dat dan eerst schriftelijk goedkeuren, bijvoorbeeld per e-mail. Op de factuur zet je het als aparte regels."
+        ],
+        "points": []
+      },
+      {
+        "id": "goede-offerte",
+        "heading": "Wat er in een goede offerte hoort",
+        "paragraphs": ["Een duidelijke offerte voorkomt discussie bij de factuur:"],
+        "points": [
+          {
+            "title": "Het werk in detail",
+            "text": "Wat er wel en niet bij zit, met aantallen en prijzen."
+          },
+          {
+            "title": "Prijzen exclusief en inclusief btw",
+            "text": "Met het tarief, zodat een particulier de eindprijs ziet."
+          },
+          {
+            "title": "Geldigheid",
+            "text": "Tot wanneer je klant kan aanvaarden."
+          },
+          {
+            "title": "Betalingsvoorwaarden",
+            "text": "Bijvoorbeeld een aanbetaling bij opdracht, de betalingstermijn en eventueel je algemene voorwaarden."
+          }
+        ]
+      },
+      {
+        "id": "van-offerte-naar-factuur",
+        "heading": "Van offerte naar factuur",
+        "paragraphs": [
+          "Is de offerte aanvaard en het werk klaar, dan maak je de factuur: neem de regels uit de offerte over, voeg goedgekeurd meerwerk toe en verwijs naar de offerte ('volgens offerte O-2026-017 van 03-11-2026').",
+          "De factuur krijgt een nummer uit je factuurreeks, de leverdatum, de btw en de vervaldatum. Bij een grote klus kun je vooraf een aanbetalingsfactuur sturen, daarna termijnfacturen en aan het eind een eindfactuur die de eerdere betalingen aftrekt."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "Van offerte naar factuur",
+      "intro": "Een schilder factureert een aanvaarde klus bij een bedrijf.",
+      "body": "Offerte O-2026-017 van 03-11-2026: vergaderruimte kantoor schilderen, 42 m², € 1.050,00 excl. btw, geldig tot 30-11-2026, aanvaard op 05-11-2026.\n\nFactuur 2026-061 van 24-11-2026, werk uitgevoerd 17 t/m 21-11-2026, volgens offerte O-2026-017:\nVergaderruimte schilderen, 42 m²               € 1.050,00\nMeerwerk: twee deurkozijnen gelakt (akkoord 18-11)  € 120,00\nTotaal excl. btw € 1.170,00 · btw 21 % € 245,70 · Totaal € 1.415,70\nTe betalen vóór 08-12-2026."
+    },
+    "mistakes": [
+      {
+        "title": "Een offerte zonder geldigheid",
+        "text": "Zonder datum is onduidelijk hoe lang de prijs geldt. Zet er 'geldig tot …' op."
+      },
+      {
+        "title": "Het offertenummer als factuurnummer",
+        "text": "Offertes en facturen hebben eigen nummers. De factuur volgt je doorlopende factuurreeks."
+      },
+      {
+        "title": "Meerwerk pas op de factuur melden",
+        "text": "Laat meerwerk vooraf goedkeuren; een verrassing op de factuur leidt tot discussie en late betaling."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is een offerte bindend?",
+        "answer": "Een offerte is een aanbod. Aanvaardt je klant binnen de geldigheid, dan is er een overeenkomst. Een vrijblijvende offerte kun je nog intrekken."
+      },
+      {
+        "question": "Wat is het verschil tussen een offerte en een proforma factuur?",
+        "answer": "Een offerte biedt een prijs aan; een proforma laat zien wat de factuur wordt als de klant al wil kopen. Geen van beide telt voor de btw."
+      },
+      {
+        "question": "Moet ik op de factuur naar de offerte verwijzen?",
+        "answer": "Het hoeft niet, maar het helpt je klant de factuur te controleren."
+      },
+      {
+        "question": "Mag de factuur afwijken van de offerte?",
+        "answer": "Alleen voor meerwerk dat je klant heeft goedgekeurd, als aparte regels."
+      }
+    ],
+    "templates": ["aanbetalingsfactuur", "termijnfactuur", "eindfactuur", "factuur-schilder"],
+    "tools": ["/nl/tools/aanbetaling-berekenen"],
+    "related": [
+      {
+        "slug": "wat-is-een-factuur",
+        "name": "Wat is een factuur?"
+      },
+      {
+        "slug": "hoe-maak-je-een-factuur",
+        "name": "Hoe maak je een factuur?"
+      }
+    ],
+    "links": [
+      {
+        "title": "Gratis een offerte maken",
+        "href": "/nl/offerte-maken"
+      },
+      {
+        "title": "Gratis een factuur maken",
+        "href": "/nl/gratis-factuur-maken"
+      },
+      {
+        "title": "Proforma factuur maken",
+        "href": "/nl/proforma-factuur-maken"
+      }
+    ]
+  },
+  {
+    "slug": "betalingstermijn-30-dagen",
+    "translation_of": "net-30",
+    "title": "Betalingstermijn 30 dagen: wat zegt de wet? | Invoicor",
+    "meta_description": "Wat een betalingstermijn van 30 dagen betekent, wanneer hij ingaat, het maximum van 60 dagen, grote klanten, wettelijke rente en incassokosten.",
+    "h1": "Betalingstermijn van 30 dagen",
+    "subtitle": "Wat 'betalen binnen 30 dagen' betekent, wanneer de termijn ingaat, wat de wet zegt en wat er gebeurt als je klant te laat betaalt.",
+    "answer": "Een betalingstermijn van 30 dagen betekent dat je klant 30 dagen heeft om de factuur te betalen. Tussen bedrijven is dat ook de wettelijke termijn als je niets anders hebt afgesproken: 30 dagen na ontvangst van de factuur. Zet de vervaldatum zelf op de factuur, dan is er geen discussie.",
+    "sections": [
+      {
+        "id": "termijnen",
+        "heading": "Gangbare betalingstermijnen",
+        "paragraphs": ["Hoe lang je klant krijgt, spreek je af, binnen de grenzen van de wet."],
+        "points": [],
+        "table": [
+          ["Termijn", "Wanneer gebruikelijk"],
+          ["Direct of bij levering", "Particulieren, kleine bedragen, pinbetaling"],
+          ["14 dagen", "Veel gebruikt bij particulieren en zzp'ers"],
+          ["30 dagen", "De wettelijke standaard tussen bedrijven"],
+          ["2 % korting bij betaling binnen 8 dagen", "Een reden om sneller te betalen"],
+          ["60 dagen", "Het maximum dat bedrijven onderling normaal mogen afspreken"]
+        ]
+      },
+      {
+        "id": "ingang",
+        "heading": "Wanneer de 30 dagen ingaan",
+        "paragraphs": [
+          "Zonder afspraak loopt de wettelijke termijn tussen bedrijven vanaf de ontvangst van de factuur. Zet daarom de vervaldatum op de factuur: 'Te betalen vóór 30-12-2026' in plaats van '30 dagen'. De vervaldatum-calculator rekent het voor je uit.",
+          "Wil je een kortere of langere termijn dan 30 dagen, spreek die dan vooraf af, bijvoorbeeld in je offerte of algemene voorwaarden. Een termijn die alleen op de factuur staat, is niet vanzelf een afspraak."
+        ],
+        "points": []
+      },
+      {
+        "id": "kiezen",
+        "heading": "De juiste termijn kiezen",
+        "paragraphs": [
+          "Een korte termijn helpt je kas, een lange termijn past bij grote klanten. Voor particulieren staat er geen termijn in de wet, maar hij moet redelijk zijn; 14 dagen is gebruikelijk. Tussen bedrijven is 30 dagen de norm en mag je normaal tot 60 dagen afspreken.",
+          "Is je klant een groot bedrijf en ben jij mkb'er of zzp'er, dan moet hij je binnen 30 dagen betalen, ook als zijn voorwaarden iets anders zeggen. Wil je sneller geld, bied dan betalingskorting aan of vraag een aanbetaling bij grote opdrachten."
+        ],
+        "points": []
+      },
+      {
+        "id": "te-laat",
+        "heading": "Als je klant te laat betaalt",
+        "paragraphs": [
+          "Betaalt een zakelijke klant niet op tijd, dan heb je vanaf de vervaldatum recht op de wettelijke handelsrente, zonder dat je eerst hoeft te herinneren, en op minimaal € 40 incassokosten. Bij een particulier is het strenger: incassokosten mag je pas rekenen na een betalingsherinnering met een termijn van 14 dagen."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "Zo staat het op de factuur",
+      "intro": "Een factuur van 30-11-2026 aan een bedrijf.",
+      "body": "Factuurdatum: 30-11-2026\nTe betalen vóór: 30-12-2026 (30 dagen)\nBij betaling vóór 08-12-2026: 2 % betalingskorting (€ 1.166,20 in plaats van € 1.190,00).\nBetalingstermijn volgens onze offerte O-2026-031 van 12-11-2026."
+    },
+    "mistakes": [
+      {
+        "title": "Alleen '30 dagen' zonder datum",
+        "text": "Dan is onduidelijk vanaf wanneer je telt. Zet de vervaldatum op de factuur."
+      },
+      {
+        "title": "Een andere termijn alleen op de factuur",
+        "text": "Een afwijkende termijn spreek je vooraf af, in je offerte of algemene voorwaarden."
+      },
+      {
+        "title": "90 dagen accepteren van een groot bedrijf",
+        "text": "Een groot bedrijf moet een mkb'er of zzp'er binnen 30 dagen betalen."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Wat is de wettelijke betalingstermijn?",
+        "answer": "Tussen bedrijven 30 dagen na ontvangst van de factuur, als er niets anders is afgesproken. Voor particulieren staat er geen termijn in de wet."
+      },
+      {
+        "question": "Hoe lang mag een betalingstermijn maximaal zijn?",
+        "answer": "Tussen bedrijven normaal 60 dagen. Een groot bedrijf moet een mkb'er of zzp'er binnen 30 dagen betalen."
+      },
+      {
+        "question": "Gaan de 30 dagen in vanaf de factuurdatum?",
+        "answer": "De wet telt vanaf ontvangst van de factuur. Een vervaldatum op de factuur maakt het duidelijk."
+      },
+      {
+        "question": "Mag ik rente rekenen als mijn klant te laat is?",
+        "answer": "Bij een zakelijke klant de wettelijke handelsrente vanaf de vervaldatum, plus minimaal € 40 incassokosten."
+      }
+    ],
+    "templates": ["periodieke-factuur", "zzp-factuur", "verkoopfactuur"],
+    "tools": ["/nl/tools/vervaldatum-berekenen", "/nl/tools/betalingskorting-berekenen"],
+    "related": [
+      {
+        "slug": "hoe-maak-je-een-factuur",
+        "name": "Hoe maak je een factuur?"
+      },
+      {
+        "slug": "facturen-bijhouden",
+        "name": "Je facturen bijhouden"
+      }
+    ],
+    "links": [
+      {
+        "title": "Gratis een factuur maken",
+        "href": "/nl/gratis-factuur-maken"
+      },
+      {
+        "title": "Factuureisen in Nederland",
+        "href": "/nl/factuureisen"
+      }
+    ]
+  },
+  {
+    "slug": "factuur-versturen",
+    "translation_of": "how-to-send-an-invoice",
+    "title": "Factuur versturen per mail: zo doe je het | Invoicor",
+    "meta_description": "Een factuur versturen: als pdf per mail, per post of als e-factuur. Een voorbeeldmail, het juiste moment en wat er rond e-facturatie speelt.",
+    "h1": "Een factuur versturen",
+    "subtitle": "Per mail, per post of als e-factuur: welke manier past, wat er in de mail hoort en wat er verandert rond e-facturatie.",
+    "answer": "De meeste facturen gaan als pdf per mail, met een duidelijk onderwerp en een korte tekst. Een pdf per e-mail is prima als je klant akkoord is met digitaal factureren. Er is nu geen Nederlandse plicht om e-facturen aan bedrijven te sturen, behalve aan de Rijksoverheid; het kabinet wil e-facturatie tussen bedrijven verplicht maken vanaf 1 juli 2030, maar dat wetsvoorstel moet nog door de Tweede Kamer.",
+    "sections": [
+      {
+        "id": "manieren",
+        "heading": "De manieren op een rij",
+        "paragraphs": ["Welke manier past, hangt af van je klant."],
+        "points": [],
+        "table": [
+          ["Manier", "Voor wie", "Let op"],
+          ["Pdf per mail", "Bijna alle klanten", "Je klant moet akkoord zijn met digitaal"],
+          ["Per post", "Klanten zonder mail", "Altijd toegestaan"],
+          [
+            "E-factuur (Peppol)",
+            "De Rijksoverheid, bedrijven die erom vragen",
+            "Verplicht voor de Rijksoverheid"
+          ],
+          ["Klantportaal", "Grote bedrijven", "Volgens de instructies van de klant"]
+        ]
+      },
+      {
+        "id": "mail",
+        "heading": "Wat er in de mail hoort",
+        "paragraphs": ["De mail is kort en bevat alles om de factuur zonder vragen te verwerken:"],
+        "points": [
+          {
+            "title": "Een onderwerp met het nummer",
+            "text": "'Factuur 2026-042 – De Vries Installatie'."
+          },
+          {
+            "title": "Bedrag en vervaldatum",
+            "text": "Ook in de tekst, zodat ze zonder bijlage te zien zijn."
+          },
+          {
+            "title": "De factuur als pdf",
+            "text": "Met een duidelijke bestandsnaam, zoals Factuur-2026-042.pdf."
+          },
+          {
+            "title": "Het juiste adres",
+            "text": "Bij bedrijven vaak een algemeen adres van de administratie, niet je contactpersoon."
+          }
+        ]
+      },
+      {
+        "id": "moment",
+        "heading": "Wanneer je de factuur stuurt",
+        "paragraphs": [
+          "Het liefst op de dag dat het werk af is: je klant weet nog precies wat je deed en de betalingstermijn begint eerder. De Belastingdienst wil de factuur uiterlijk op de 15e van de maand na de levering. Bij doorlopend werk helpt een vast moment, bijvoorbeeld elke maand aan het eind."
+        ],
+        "points": []
+      },
+      {
+        "id": "e-factuur",
+        "heading": "Pdf of e-factuur",
+        "paragraphs": [
+          "Je kiest zelf of je op papier of digitaal factureert, als je klant akkoord is met digitaal. Alleen de Rijksoverheid eist nu al een e-factuur en accepteert geen pdf. Het kabinet wil e-facturatie tussen bedrijven verplicht maken vanaf 1 juli 2030, met rapportage vanaf 1 juli 2031; dat wetsvoorstel moet nog door de Tweede Kamer, en KOR-ondernemers worden vrijgesteld.",
+          "Invoicor maakt pdf-facturen en verstuurt geen e-facturen via Peppol. Voor de Rijksoverheid heb je dus andere software nodig; voor andere klanten is de pdf prima."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "Een mail bij de factuur",
+      "intro": "Aan een nieuwe klant.",
+      "body": "Onderwerp: Factuur 2026-042 – De Vries Installatie\n\nBeste mevrouw El Amrani,\n\nIn de bijlage vind je factuur 2026-042 van € 350,90 voor het vervangen van de keukenmengkraan op 30-11-2026. Wil je het bedrag vóór 14-12-2026 overmaken naar het rekeningnummer op de factuur?\n\nHeb je vragen, bel me gerust op 030 123 45 67.\n\nMet vriendelijke groet,\nThomas de Vries"
+    },
+    "mistakes": [
+      {
+        "title": "De factuur naar de verkeerde persoon",
+        "text": "Je contactpersoon betaalt vaak niet zelf. Vraag naar het factuuradres van de administratie."
+      },
+      {
+        "title": "Een Word-bestand",
+        "text": "Een Word-bestand ziet er bij je klant anders uit en is te wijzigen. Stuur altijd een pdf."
+      },
+      {
+        "title": "Pas na weken factureren",
+        "text": "Hoe later je factureert, hoe later je betaald wordt. En de 15e van de volgende maand is de grens."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Mag ik een factuur per mail sturen?",
+        "answer": "Ja, als pdf, als je klant akkoord is met digitaal factureren."
+      },
+      {
+        "question": "Is een pdf een e-factuur?",
+        "answer": "Nee. Een e-factuur is een gestructureerd bestand dat software automatisch verwerkt, zoals via Peppol."
+      },
+      {
+        "question": "Wordt e-facturatie verplicht?",
+        "answer": "Het kabinet wil het tussen bedrijven verplicht maken vanaf 1 juli 2030; het wetsvoorstel moet nog door de Tweede Kamer."
+      },
+      {
+        "question": "Mag ik een factuur via WhatsApp sturen?",
+        "answer": "Als je klant ermee akkoord is en de pdf compleet is, mag dat. Bewaar zelf een kopie."
+      }
+    ],
+    "templates": ["zzp-factuur", "aanbetalingsfactuur", "eindfactuur"],
+    "tools": ["/nl/tools/vervaldatum-berekenen"],
+    "related": [
+      {
+        "slug": "hoe-maak-je-een-factuur",
+        "name": "Hoe maak je een factuur?"
+      },
+      {
+        "slug": "facturen-bijhouden",
+        "name": "Je facturen bijhouden"
+      }
+    ],
+    "links": [
+      {
+        "title": "Gratis een factuur maken",
+        "href": "/nl/gratis-factuur-maken"
+      },
+      {
+        "title": "Factuureisen in Nederland",
+        "href": "/nl/factuureisen"
+      }
+    ]
+  },
+  {
+    "slug": "factureren-als-zzper",
+    "translation_of": "how-to-invoice-as-a-freelancer",
+    "title": "Factureren als zzp'er: zo doe je het goed | Invoicor",
+    "meta_description": "Factureren als zzp'er: KvK en btw-id, KOR of btw, uurtarief of vaste prijs, klanten in de EU en op tijd betaald worden. Met een voorbeeldfactuur.",
+    "h1": "Factureren als zzp'er",
+    "subtitle": "Wat je regelt vóór je eerste factuur, wat erop moet en hoe je op tijd betaald wordt.",
+    "answer": "Als zzp'er factureer je zoals elk bedrijf: met je KvK-nummer en btw-id, een uniek nummer, het werk, de leverdatum en de btw, of de KOR-vermelding als je de kleineondernemersregeling gebruikt. Spreek tarief, manier van factureren en betalingstermijn vooraf af en zet de vervaldatum op elke factuur.",
+    "sections": [
+      {
+        "id": "vooraf",
+        "heading": "Voordat je begint",
+        "paragraphs": [
+          "Met je inschrijving bij de KvK krijg je je KvK-nummer en van de Belastingdienst je btw-id en je omzetbelastingnummer. Op je facturen hoort het btw-id, nooit het omzetbelastingnummer.",
+          "Bepaal ook of je de KOR gebruikt. Met de kleineondernemersregeling (KOR) reken je geen btw zolang je omzet in een kalenderjaar onder € 20.000 blijft, en vermeld je dat op de factuur, bijvoorbeeld: 'Vrijgesteld van btw op grond van de kleineondernemersregeling (KOR).' Eerlijk over Invoicor: de pdf toont altijd een btw-regel, ook bij 0 %, terwijl de KvK bij de KOR adviseert geen btw-percentage te vermelden; vraag je boekhouder of dat voor jou een bezwaar is."
+        ],
+        "points": []
+      },
+      {
+        "id": "van-de-klant",
+        "heading": "Wat je van je klant nodig hebt",
+        "paragraphs": ["Vraag het bij de start van de opdracht, niet pas bij de factuur:"],
+        "points": [
+          {
+            "title": "De juiste naam en het adres",
+            "text": "Zoals ze in de administratie van je klant staan."
+          },
+          {
+            "title": "Een inkoopordernummer of referentie",
+            "text": "Veel bedrijven betalen alleen als dat nummer op de factuur staat."
+          },
+          {
+            "title": "Het mailadres voor facturen",
+            "text": "Vaak een algemeen adres van de administratie."
+          },
+          {
+            "title": "Het btw-nummer van een klant in de EU",
+            "text": "Voor een factuur met btw verlegd."
+          }
+        ]
+      },
+      {
+        "id": "tarief",
+        "heading": "Uurtarief, dagtarief of vaste prijs",
+        "paragraphs": ["Hoe je factureert, bepaalt hoe de factuur eruitziet."],
+        "points": [],
+        "table": [
+          ["Manier", "Op de factuur", "Past bij"],
+          ["Vaste prijs", "Eén regel met de afgesproken opdracht", "Afgebakende opdrachten"],
+          ["Uurtarief", "Uren × tarief, eventueel met urenoverzicht", "Open opdrachten, advies"],
+          ["Dagtarief", "Dagen × tarief", "Opdrachten bij de klant op locatie"],
+          ["Vast maandbedrag", "Een vast bedrag per maand", "Doorlopend werk"]
+        ]
+      },
+      {
+        "id": "btw",
+        "heading": "Btw op je factuur",
+        "paragraphs": [
+          "Zonder KOR reken je meestal 21 % btw, voor sommige diensten 9 %. Lever je een dienst aan een ondernemer in een ander EU-land, dan geldt meestal de verleggingsregeling: geen Nederlandse btw, beide btw-nummers op de factuur en de vermelding 'btw verlegd'."
+        ],
+        "points": []
+      },
+      {
+        "id": "betaald",
+        "heading": "Op tijd betaald worden",
+        "paragraphs": [
+          "Factureer op de dag dat de opdracht klaar is, zet een vervaldatum op de factuur en stuur kort na de vervaldatum een vriendelijke herinnering. Bij lange opdrachten helpt het om halverwege of per maand te factureren. Is je klant een groot bedrijf, dan moet hij je als zzp'er binnen 30 dagen betalen."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "Een zzp-factuur",
+      "intro": "Een tekstschrijver, niet in de KOR, factureert een vaste prijs plus extra uren.",
+      "body": "Factuur 2026-031 · Factuurdatum 30-11-2026 · Periode 03-11 t/m 27-11-2026\nJouw referentie: PO-4500-1187\nSanne Bakker Tekst · KvK 87654321 · btw-id NL987654321B01\n\nTeksten productlancering, vaste prijs volgens offerte   € 1.800,00\nExtra correctieronde, 3 uur × € 85,00                   € 255,00\n\nTotaal excl. btw € 2.055,00 · btw 21 % € 431,55 · Totaal € 2.486,55\nTe betalen vóór 30-12-2026 op NL91 ABNA 0417 1643 00 o.v.v. 2026-031."
+    },
+    "mistakes": [
+      {
+        "title": "Je omzetbelastingnummer op de factuur",
+        "text": "Dat nummer bevat bij een eenmanszaak je BSN. Gebruik je btw-id, dat met NL begint."
+      },
+      {
+        "title": "Meerwerk in de vaste prijs stoppen",
+        "text": "Zet extra uren als aparte regel op de factuur, na akkoord van je klant."
+      },
+      {
+        "title": "Pas aan het eind van het kwartaal factureren",
+        "text": "Hoe langer je wacht met factureren, hoe langer je op je geld wacht."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Welk nummer zet ik als zzp'er op mijn factuur?",
+        "answer": "Je btw-id (met NL ervoor) en je KvK-nummer. Niet je omzetbelastingnummer."
+      },
+      {
+        "question": "Moet ik btw rekenen als zzp'er?",
+        "answer": "Ja, tenzij je de KOR gebruikt: dan reken je geen btw zolang je omzet onder € 20.000 per jaar blijft."
+      },
+      {
+        "question": "Hoe factureer ik een klant in een ander EU-land?",
+        "answer": "Meestal zonder Nederlandse btw, met beide btw-nummers en 'btw verlegd'."
+      },
+      {
+        "question": "Uurtarief of vaste prijs?",
+        "answer": "Een vaste prijs voor afgebakende opdrachten, een uurtarief voor open werk. Beide kunnen op één factuur."
+      }
+    ],
+    "templates": [
+      "zzp-factuur",
+      "factuur-grafisch-ontwerper",
+      "factuur-zonder-btw",
+      "aanbetalingsfactuur"
+    ],
+    "tools": ["/nl/tools/uurtarief-berekenen", "/nl/tools/uren-berekenen"],
+    "related": [
+      {
+        "slug": "hoe-maak-je-een-factuur",
+        "name": "Hoe maak je een factuur?"
+      },
+      {
+        "slug": "betalingstermijn-30-dagen",
+        "name": "Betalingstermijn van 30 dagen"
+      }
+    ],
+    "links": [
+      {
+        "title": "Gratis een factuur maken",
+        "href": "/nl/gratis-factuur-maken"
+      },
+      {
+        "title": "Factuur met btw verlegd",
+        "href": "/nl/btw-verlegd-factuur"
+      }
+    ]
+  },
+  {
+    "slug": "factuur-maken-op-iphone",
+    "translation_of": "how-to-make-an-invoice-on-iphone",
+    "title": "Een factuur maken op je iPhone: 3 manieren | Invoicor",
+    "meta_description": "Een factuur maken op je iPhone: met een Numbers-sjabloon, een gratis generator in Safari of een factuur-app. Wat bij jou past en wat je vooraf regelt.",
+    "h1": "Een factuur maken op je iPhone",
+    "subtitle": "Drie manieren om op je iPhone een factuur te maken, wat elke manier kan en wat je vooraf instelt.",
+    "answer": "Op je iPhone maak je een factuur met een sjabloon in Numbers, met een gratis generator in de browser of met een factuur-app. Voor een losse factuur is de generator genoeg; factureer je vaker, dan bespaart een app tijd, omdat die je klanten, producten en factuurnummers onthoudt.",
+    "sections": [
+      {
+        "id": "numbers",
+        "heading": "Manier 1: een sjabloon in Numbers",
+        "paragraphs": [
+          "Numbers van Apple heeft factuursjablonen. Je vult je gegevens in, past de regels aan en exporteert een pdf. Dat kost niets, maar totalen, btw en nummers houd je zelf bij, en op een klein scherm is dat priegelwerk."
+        ],
+        "points": []
+      },
+      {
+        "id": "generator",
+        "heading": "Manier 2: een gratis generator in Safari",
+        "paragraphs": [
+          "Een online generator zoals die van Invoicor werkt in de browser: je vult een formulier in, de factuur rekent totalen en btw zelf uit en je krijgt een pdf. Zonder account, ideaal voor af en toe. Bewaar elke pdf zelf, want de generator is geen archief."
+        ],
+        "points": []
+      },
+      {
+        "id": "app",
+        "heading": "Manier 3: een factuur-app",
+        "paragraphs": [
+          "Een app onthoudt je klanten, producten en nummerreeks, zodat de volgende factuur in een minuut klaar is. Invoicor laat ook zien welke facturen betaald, open of te laat zijn, en verstuurt de pdf per mail of bericht. Tot een bepaald aantal facturen is de app gratis."
+        ],
+        "points": []
+      },
+      {
+        "id": "vergelijking",
+        "heading": "Welke manier past",
+        "paragraphs": ["Dat hangt vooral af van hoe vaak je factureert."],
+        "points": [],
+        "table": [
+          ["Manier", "Geschikt voor", "Grens"],
+          ["Numbers", "Wie al met Numbers werkt", "Totalen en nummers met de hand"],
+          ["Generator in Safari", "Af en toe een factuur", "Geen archief of klantenlijst"],
+          ["Factuur-app", "Regelmatig factureren", "Betaald boven een bepaald aantal"]
+        ]
+      },
+      {
+        "id": "instellen",
+        "heading": "Wat je vooraf instelt",
+        "paragraphs": [
+          "Welke manier je ook kiest: leg één keer je bedrijfsgegevens vast, met naam, adres, KvK-nummer, btw-id en IBAN, je logo en je nummerreeks, bijvoorbeeld 2026-001. Controleer het btw-tarief, of zet de KOR-zin in de notities als je de kleineondernemersregeling gebruikt. Voor de Rijksoverheid heb je een e-factuur nodig, die Invoicor niet maakt."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "Een factuur onderweg",
+      "intro": "Een schoonmaakbedrijf factureert direct na de klus.",
+      "body": "1. Klant kiezen uit de lijst: VvE Zonnehof.\n2. Opgeslagen diensten aantikken: 'Trappenhuis schoonmaken, maandelijks' 1 × € 180,00, 'Ramen entree' 1 × € 26,00.\n3. De app rekent: € 206,00 excl. btw, € 43,26 btw, € 249,26 totaal, nummer 2026-118, te betalen binnen 14 dagen.\n4. Pdf mailen naar het factuuradres: status 'open'."
+    },
+    "mistakes": [
+      {
+        "title": "Nummers met de hand bijhouden",
+        "text": "Onderweg vergeet je snel welk nummer het laatst was. Een app houdt de reeks voor je bij."
+      },
+      {
+        "title": "Geen kopie bewaren",
+        "text": "Facturen uit een generator bewaar je zelf, 7 jaar lang."
+      },
+      {
+        "title": "Je gegevens elke keer intypen",
+        "text": "Een tikfout in je IBAN of btw-id kost tijd. Leg ze één keer vast."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Kan ik gratis een factuur maken op mijn iPhone?",
+        "answer": "Ja, met Numbers of een gratis generator in de browser. Veel apps hebben ook een gratis plan."
+      },
+      {
+        "question": "Is een factuur van mijn iPhone geldig?",
+        "answer": "Ja, als alle verplichte gegevens erop staan. Het apparaat maakt niet uit."
+      },
+      {
+        "question": "Kan ik de factuur direct vanaf mijn iPhone versturen?",
+        "answer": "Ja, als pdf per mail of bericht, als je klant akkoord is met digitaal factureren."
+      },
+      {
+        "question": "Heb ik een account nodig voor Invoicor?",
+        "answer": "Niet voor de generator in de browser. De app bewaart je gegevens in een account, zodat je niets kwijtraakt."
+      }
+    ],
+    "templates": ["zzp-factuur", "factuur-loodgieter", "factuur-schoonmaakbedrijf"],
+    "tools": ["/nl/tools/btw-berekenen"],
+    "related": [
+      {
+        "slug": "hoe-maak-je-een-factuur",
+        "name": "Hoe maak je een factuur?"
+      },
+      {
+        "slug": "factuur-versturen",
+        "name": "Een factuur versturen"
+      }
+    ],
+    "links": [
+      {
+        "title": "Gratis een factuur maken",
+        "href": "/nl/gratis-factuur-maken"
+      }
+    ]
+  },
+  {
+    "slug": "facturen-bijhouden",
+    "translation_of": "how-to-track-invoices",
+    "title": "Facturen bijhouden: overzicht in 10 minuten | Invoicor",
+    "meta_description": "Je facturen bijhouden: de statussen die tellen, drie manieren voor overzicht, een routine van tien minuten per week en hoe lang je facturen bewaart.",
+    "h1": "Je facturen bijhouden",
+    "subtitle": "Weten welke facturen betaald, open of te laat zijn: de statussen die tellen, de hulpmiddelen en een vaste routine.",
+    "answer": "Geef elke factuur een status: concept, verstuurd, betaald of te laat. Vergelijk één keer per week je openstaande facturen met je bankrekening en stuur meteen een herinnering bij wat te laat is. Met opeenvolgende nummers en 7 jaar bewaren zit het ook bij de Belastingdienst goed.",
+    "sections": [
+      {
+        "id": "statussen",
+        "heading": "De statussen die tellen",
+        "paragraphs": ["Meer dan vier heb je zelden nodig:"],
+        "points": [
+          {
+            "title": "Concept",
+            "text": "Nog niet verstuurd."
+          },
+          {
+            "title": "Verstuurd",
+            "text": "Bij de klant, de betalingstermijn loopt."
+          },
+          {
+            "title": "Betaald",
+            "text": "Het geld staat op je rekening, met datum."
+          },
+          {
+            "title": "Te laat",
+            "text": "Vervaldatum voorbij, geen betaling: tijd voor een herinnering."
+          }
+        ]
+      },
+      {
+        "id": "manieren",
+        "heading": "Drie manieren voor overzicht",
+        "paragraphs": ["Wat past, hangt af van hoeveel facturen je stuurt."],
+        "points": [],
+        "table": [
+          ["Manier", "Geschikt voor", "Grens"],
+          [
+            "Spreadsheet in Excel of Numbers",
+            "Een paar facturen per maand",
+            "Statussen met de hand, geen seintje"
+          ],
+          ["Factuur-app", "Regelmatig factureren", "Betaald boven een bepaald aantal"],
+          ["Boekhoudprogramma", "Met bankkoppeling en btw-aangifte", "Meer werk om in te richten"]
+        ]
+      },
+      {
+        "id": "routine",
+        "heading": "Een routine van tien minuten per week",
+        "paragraphs": [
+          "Kies een vast moment, bijvoorbeeld vrijdagochtend. Vergelijk de betalingen op je rekening met je openstaande facturen en zet wat betaald is op betaald. Stuur voor elke factuur die te laat is een vriendelijke herinnering met nummer, bedrag en vervaldatum.",
+          "Noteer deelbetalingen met bedrag en datum, zodat duidelijk is wat er nog openstaat. En factureer elke klus zodra hij klaar is, zodat niets blijft liggen."
+        ],
+        "points": []
+      },
+      {
+        "id": "nummers-bewaren",
+        "heading": "Nummers en bewaren",
+        "paragraphs": [
+          "Je factuurnummers zijn uniek en opeenvolgend. Een verkeerde factuur verwijder je niet: je maakt een creditfactuur en daarna een nieuwe factuur. Bewaar elke factuur 7 jaar, en gegevens over onroerende zaken 10 jaar. Digitaal bewaren mag, zolang de facturen leesbaar en controleerbaar blijven."
+        ],
+        "points": []
+      },
+      {
+        "id": "wanbetalers",
+        "heading": "Late betalers herkennen",
+        "paragraphs": [
+          "Je overzicht laat na een tijdje zien wie altijd laat betaalt. Spreek met die klanten een kortere termijn af, vraag een aanbetaling of bied betalingskorting voor snelle betaling. Betaalt een zakelijke klant niet, dan heb je vanaf de vervaldatum recht op wettelijke handelsrente en minimaal € 40 incassokosten."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "Een eenvoudig overzicht",
+      "intro": "De open facturen van een klein bedrijf op 30-11-2026.",
+      "body": "Nr.       Klant                    Bedrag      Vervalt      Status\n2026-112  VvE Zonnehof               € 249,26    13-11-2026   te laat (17 dagen)\n2026-115  El Amrani, Fatima          € 350,90    07-12-2026   verstuurd\n2026-117  Café Noord B.V.          € 1.190,00    30-12-2026   verstuurd\n2026-110  Makelaardij Prins          € 595,00    20-11-2026   betaald op 18-11-2026"
+    },
+    "mistakes": [
+      {
+        "title": "Alleen in je mailbox kijken",
+        "text": "Een verstuurde mail zegt niets over betaling. Vergelijk met je bankafschrift."
+      },
+      {
+        "title": "Te lang wachten met een herinnering",
+        "text": "Hoe langer een factuur openstaat, hoe kleiner de kans dat hij betaald wordt. Herinner kort na de vervaldatum."
+      },
+      {
+        "title": "Een factuur verwijderen",
+        "text": "Een fout herstel je met een creditfactuur; verwijderen maakt een gat in je nummering."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hoe houd ik mijn facturen bij?",
+        "answer": "Met een status per factuur en een wekelijkse vergelijking met je bankrekening, in een spreadsheet of een app."
+      },
+      {
+        "question": "Hoe lang moet ik facturen bewaren?",
+        "answer": "7 jaar, en gegevens over onroerende zaken 10 jaar."
+      },
+      {
+        "question": "Wanneer is een factuur te laat?",
+        "answer": "Zodra de vervaldatum voorbij is zonder betaling."
+      },
+      {
+        "question": "Mag ik een verkeerde factuur verwijderen?",
+        "answer": "Nee. Je maakt een creditfactuur en daarna een nieuwe factuur, zodat je nummering compleet blijft."
+      }
+    ],
+    "templates": ["periodieke-factuur", "zzp-factuur", "eindfactuur"],
+    "tools": ["/nl/tools/vervaldatum-berekenen", "/nl/tools/factuurnummer-generator"],
+    "related": [
+      {
+        "slug": "betalingstermijn-30-dagen",
+        "name": "Betalingstermijn van 30 dagen"
+      },
+      {
+        "slug": "factuur-versturen",
+        "name": "Een factuur versturen"
+      }
+    ],
+    "links": [
+      {
+        "title": "Gratis een factuur maken",
+        "href": "/nl/gratis-factuur-maken"
+      },
+      {
+        "title": "Een creditnota maken",
+        "href": "/nl/creditnota-maken"
+      }
+    ]
+  }
+]

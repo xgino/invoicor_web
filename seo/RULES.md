@@ -131,6 +131,15 @@ The plan's page count is a direction, not a quota.
   Never a number without its evidence: a score above 3 needs a source in `score_why`. At the
   demand gate the score is updated (or the row parked); after each Search Console round, re-score
   the rows the data covers.
+- **Demand isn't enough: score the fit and the odds too.**
+  - **Fit:** would the searcher send an invoice? A page whose visitors are homeowners pricing a job,
+    employees (overtime, salary) or shoppers scores **at most 2**, however big the search, and is
+    parked when it can't lead to the generator or the app.
+  - **Odds:** a results page full of big brands (sevdesk, lexware, FreshBooks, Omni Calculator)
+    proves demand, but a young domain won't outrank them soon. Say so in `score_why`; among pages of
+    the same score, build the one with weaker competition first.
+  - **Niche:** a trade or profession without a search of its own (farriers, loggers, kennels) is
+    parked at planning time, not left for the gate: link the nearest broader page.
 - A group that can't start before a task is done gets `needs: ["S3"]` in `pages-items.mjs`;
   Best next leaves it out until the task is ticked.
 - **Stopping short is fine.** When a category runs out of good pages, the ROADMAP entry says
@@ -250,7 +259,7 @@ section here first (the site test checks the heading: `{letter} · {title}`).
   general); synonyms as their own pages (down payment = advance payment = deposit; interim =
   progress; time and materials = labor and materials; sole trader = self-employed = freelance);
   promise deposit tracking, recurring invoices or customs forms; "what is" explainers (this page is
-  the document).
+  the document; general invoicing questions are GU guides).
 - **Links:** the trades that list it in their `invoice_types` (shown by themselves as "{Type}
   invoices by trade"), the B pages of this type (both ways), the free generator, one tool once it
   exists. A new D page gets at least 2 trades, or a footer link if no trade fits (the commercial
@@ -326,7 +335,9 @@ section here first (the site test checks the heading: `{letter} · {title}`).
 ### CT · Country pages (English)
 
 - **URL:** `/invoice-generator-{country}`, cross-border pages at `/{topic}` · **Key:** "{country}
-  VAT / GST / tax invoice (requirements)" · **Written in:** a new page type (task S3)
+  VAT / GST / tax invoice (requirements)" · **Written in:** `content/countries.json` (`countrySchema`, `lib/content-countries.ts`) plus
+  one small route file per page, since the site root is shared with the language routes (task S3;
+  `tests/unit/countries.test.ts` checks the pairs and shows the file)
 - **Intent:** what must be on an invoice in that country, then make one.
 - **Sections:** H1 + subtitle → the free generator preset for the country (currency, VAT/GST rate,
   the fields the rules require) → what must be on the invoice (a checklist, each rule with its
@@ -345,7 +356,8 @@ section here first (the site test checks the heading: `{letter} · {title}`).
 ### LO · Local pages (in the country's own language)
 
 - **URL:** `/{lang}/{local slug}` · **Key:** the country's own search words ("pflichtangaben
-  rechnung", "factuureisen") · **Written in:** page code under the language routes (task S3)
+  rechnung", "factuureisen") · **Written in:** `content/{locale}/local.json` (`countrySchema`, with its
+  headings in the language as `labels`), served by the language route (task S3)
 - **Types:** local country rules (as CT, in the language), local topics with no English parent
   (`local topic`: the German Kleinbetragsrechnung, the Swedish ROT/RUT deduction, reminder fees,
   payment references), and comparisons with that country's own rivals (`compare (local)`, as C).
@@ -377,6 +389,34 @@ section here first (the site test checks the heading: `{letter} · {title}`).
 - **Links:** the invoice generator.
 - **Languages:** yes, like the invoice generator.
 
+### GU · Guides
+
+- **URL:** `/guides/{topic}` · **Key:** the question as people search it ("how to write an invoice",
+  "invoice vs receipt", "net 30") · **Written in:** `content/guides.json` (fields: `guideSchema` in
+  `lib/content.ts`). With the first guide, also add the route file
+  `app/(en)/guides/[[...slug]]/page.tsx` (static export refuses a route with no page;
+  `tests/unit/guides.test.ts` says what goes in it)
+- **Intent:** learn. The visitor has a question about invoicing, not yet a document or a tool in
+  mind: the top of the funnel, and the pages other sites link to.
+- **Title:** the question or the answer in a few words + `\| Invoicor`.
+- **Sections:** H1 (the question) + the short answer in 2–3 sentences → the steps or the comparison
+  (a table where two things are compared) → a worked example (a real invoice or email, math checked)
+  → mistakes or edge cases → FAQ (4–6) → the related templates, invoice types and tools → one CTA (the
+  free generator, or the App Store where the guide is about doing it on a phone).
+- **JSON-LD:** `Article` (author and dates), `FAQPage`, `BreadcrumbList`. **Min words:** 900 (target
+  1,200+).
+- **Can:** a question with a search of its own that no template, invoice type or tool answers: how
+  to write, send or number an invoice in general, the difference between two documents, payment
+  terms, what to do when a client doesn't pay; sourced and dated where a rule or law comes in.
+- **Can't:** a document a D page owns (a guide links "deposit invoice", it doesn't explain it
+  again); the math a tool owns (late fees, VAT, hourly rate: link the tool); a country's rules (CT and
+  LO pages); how to use the app's screens (that's /help); news or opinion that ages (no dates in the
+  key); a guide per trade (that's the trade's template).
+- **Links:** 2–4 templates or invoice types, 1–2 tools, the free generator; every guide from the
+  /guides hub (P20), and the templates it names link back to it.
+- **Languages:** yes where the question is the same in that country (written for its rules); en-only
+  where the local pages own it (reminders and late fees are LO33–LO40).
+
 ### P · Core pages, hubs, trust and legal
 
 - **URL:** fixed pages · **Key:** one each · **Written in:** page code
@@ -385,7 +425,7 @@ section here first (the site test checks the heading: `{letter} · {title}`).
   features by pillar → pricing (from `pricing.json`) → real reviews only → FAQ (5–8) → final CTA.
   JSON-LD `Organization`, `WebSite`, `MobileApplication` (a rating only when real and ≥ 10),
   `FAQPage`.
-- **Hubs** (`/templates`, `/industries`, `/compare`, later `/countries`): H1 + 2–3 sentence
+- **Hubs** (`/templates`, `/industries`, `/compare`, later `/countries` and `/guides`): H1 + 2–3 sentence
   intro → a card for every child page (by itself, from the data) → a unique explainer (200–400
   words) → FAQ (3–5) → CTA. JSON-LD `BreadcrumbList`, `CollectionPage` with an `ItemList`. At scale,
   groups are sections of the one hub, never thin sub-hub URLs (task S2).
@@ -396,8 +436,11 @@ section here first (the site test checks the heading: `{letter} · {title}`).
   "what it doesn't do".
 - **Legal** (terms, privacy, Impressum): indexable but not targeted; a "last updated" date; no CTA
   clutter.
+- **File formats** (`/templates/invoice-template-{word | excel | google-docs | pdf}`, P16–P19,
+  task S5): the real file to download first, then what's in it, how to fill it in, and when the free
+  generator or the app is faster. Among the biggest searches of the niche.
 - **Can't:** more of them (single pages, so no group of 10 here); Word, Excel or Google Docs template
-  pages until we really offer the files.
+  pages until we really offer the files (task S5).
 - **Links:** nav and footer.
 - **Languages:** per page: home, generator, tools, help and Android in 11 languages; the templates
   and industries hubs after task S1; legal later (HL7).

@@ -20,371 +20,121 @@
 
 ## T1–T20 in Polish
 
-[ ] Trade templates 1–20 (built) · 0/20 live in pl
+[ ] Trade templates 1–20 (built) · 0/0 live in pl
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
-### T1-pl · /templates/photography → Polish
+- ~~**T1-pl** /templates/photography~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [photography invoice template](https://invoicor.com/templates/photography) (live: use it as the source)
-- **Search words:** "wzór faktury [photography, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T2-pl** /templates/plumbing~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T2-pl · /templates/plumbing → Polish
+- ~~**T3-pl** /templates/hvac~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [plumbing invoice template](https://invoicor.com/templates/plumbing) (live: use it as the source)
-- **Search words:** "wzór faktury [plumbing, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T4-pl** /templates/freelance-design~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T3-pl · /templates/hvac → Polish
+- ~~**T5-pl** /templates/handyman~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [hvac invoice template](https://invoicor.com/templates/hvac) (live: use it as the source)
-- **Search words:** "wzór faktury [hvac, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T6-pl** /templates/videography~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T4-pl · /templates/freelance-design → Polish
+- ~~**T7-pl** /templates/landscaping~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [graphic design invoice template](https://invoicor.com/templates/freelance-design) (live: use it as the source)
-- **Search words:** "wzór faktury [graphic design, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T8-pl** /templates/consulting~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T5-pl · /templates/handyman → Polish
+- ~~**T9-pl** /templates/cleaning-services~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [handyman invoice template](https://invoicor.com/templates/handyman) (live: use it as the source)
-- **Search words:** "wzór faktury [handyman, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T10-pl** /templates/auto-detailing~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T6-pl · /templates/videography → Polish
+- ~~**T11-pl** /templates/electrician~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [videography invoice template](https://invoicor.com/templates/videography) (live: use it as the source)
-- **Search words:** "wzór faktury [videography, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T12-pl** /templates/construction~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T7-pl · /templates/landscaping → Polish
+- ~~**T13-pl** /templates/roofing~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [landscaping invoice template](https://invoicor.com/templates/landscaping) (live: use it as the source)
-- **Search words:** "wzór faktury [landscaping, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T14-pl** /templates/painting~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T8-pl · /templates/consulting → Polish
+- ~~**T15-pl** /templates/web-development~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [consulting invoice template](https://invoicor.com/templates/consulting) (live: use it as the source)
-- **Search words:** "wzór faktury [consulting, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T16-pl** /templates/personal-training~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T9-pl · /templates/cleaning-services → Polish
+- ~~**T17-pl** /templates/tutoring~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [cleaning invoice template](https://invoicor.com/templates/cleaning-services) (live: use it as the source)
-- **Search words:** "wzór faktury [cleaning, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T18-pl** /templates/catering~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T10-pl · /templates/auto-detailing → Polish
+- ~~**T19-pl** /templates/moving~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [auto detailing invoice template](https://invoicor.com/templates/auto-detailing) (live: use it as the source)
-- **Search words:** "wzór faktury [auto detailing, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T11-pl · /templates/electrician → Polish
-
-- [ ] **Live in pl**
-- **English page:** [electrician invoice template](https://invoicor.com/templates/electrician) (live: use it as the source)
-- **Search words:** "wzór faktury [electrician, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T12-pl · /templates/construction → Polish
-
-- [ ] **Live in pl**
-- **English page:** [construction invoice template](https://invoicor.com/templates/construction) (live: use it as the source)
-- **Search words:** "wzór faktury [construction, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T13-pl · /templates/roofing → Polish
-
-- [ ] **Live in pl**
-- **English page:** [roofing invoice template](https://invoicor.com/templates/roofing) (live: use it as the source)
-- **Search words:** "wzór faktury [roofing, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T14-pl · /templates/painting → Polish
-
-- [ ] **Live in pl**
-- **English page:** [painting invoice template](https://invoicor.com/templates/painting) (live: use it as the source)
-- **Search words:** "wzór faktury [painting, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T15-pl · /templates/web-development → Polish
-
-- [ ] **Live in pl**
-- **English page:** [web development invoice template](https://invoicor.com/templates/web-development) (live: use it as the source)
-- **Search words:** "wzór faktury [web development, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T16-pl · /templates/personal-training → Polish
-
-- [ ] **Live in pl**
-- **English page:** [personal trainer invoice template](https://invoicor.com/templates/personal-training) (live: use it as the source)
-- **Search words:** "wzór faktury [personal trainer, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T17-pl · /templates/tutoring → Polish
-
-- [ ] **Live in pl**
-- **English page:** [tutoring invoice template](https://invoicor.com/templates/tutoring) (live: use it as the source)
-- **Search words:** "wzór faktury [tutoring, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T18-pl · /templates/catering → Polish
-
-- [ ] **Live in pl**
-- **English page:** [catering invoice template](https://invoicor.com/templates/catering) (live: use it as the source)
-- **Search words:** "wzór faktury [catering, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T19-pl · /templates/moving → Polish
-
-- [ ] **Live in pl**
-- **English page:** [moving company invoice template](https://invoicor.com/templates/moving) (live: use it as the source)
-- **Search words:** "wzór faktury [moving company, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T20-pl · /templates/pest-control → Polish
-
-- [ ] **Live in pl**
-- **English page:** [pest control invoice template](https://invoicor.com/templates/pest-control) (live: use it as the source)
-- **Search words:** "wzór faktury [pest control, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T20-pl** /templates/pest-control~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
 ## T21–T35 in Polish
 
-[ ] Trade templates 21–35 (built) · 0/15 live in pl
+[ ] Trade templates 21–35 (built) · 0/0 live in pl
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
-### T21-pl · /templates/virtual-assistant → Polish
+- ~~**T21-pl** /templates/virtual-assistant~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [virtual assistant invoice template](https://invoicor.com/templates/virtual-assistant) (live: use it as the source)
-- **Search words:** "wzór faktury [virtual assistant, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T22-pl** /templates/pet-sitting~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T22-pl · /templates/pet-sitting → Polish
+- ~~**T23-pl** /templates/makeup-artist~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [pet sitting invoice template](https://invoicor.com/templates/pet-sitting) (live: use it as the source)
-- **Search words:** "wzór faktury [pet sitting, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T24-pl** /templates/carpentry~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T23-pl · /templates/makeup-artist → Polish
+- ~~**T25-pl** /templates/flooring~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [makeup artist invoice template](https://invoicor.com/templates/makeup-artist) (live: use it as the source)
-- **Search words:** "wzór faktury [makeup artist, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T26-pl** /templates/tile-installation~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T24-pl · /templates/carpentry → Polish
+- ~~**T27-pl** /templates/drywall~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [carpentry invoice template](https://invoicor.com/templates/carpentry) (live: use it as the source)
-- **Search words:** "wzór faktury [carpentry, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T28-pl** /templates/masonry~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T25-pl · /templates/flooring → Polish
+- ~~**T29-pl** /templates/fence-installation~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [flooring invoice template](https://invoicor.com/templates/flooring) (live: use it as the source)
-- **Search words:** "wzór faktury [flooring, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T30-pl** /templates/pool-service~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T26-pl · /templates/tile-installation → Polish
+- ~~**T31-pl** /templates/window-cleaning~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [tile installation invoice template](https://invoicor.com/templates/tile-installation) (live: use it as the source)
-- **Search words:** "wzór faktury [tile installation, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T32-pl** /templates/pressure-washing~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T27-pl · /templates/drywall → Polish
+- ~~**T33-pl** /templates/tree-service~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [drywall invoice template](https://invoicor.com/templates/drywall) (live: use it as the source)
-- **Search words:** "wzór faktury [drywall, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T34-pl** /templates/snow-removal~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T28-pl · /templates/masonry → Polish
-
-- [ ] **Live in pl**
-- **English page:** [masonry invoice template](https://invoicor.com/templates/masonry) (live: use it as the source)
-- **Search words:** "wzór faktury [masonry, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T29-pl · /templates/fence-installation → Polish
-
-- [ ] **Live in pl**
-- **English page:** [fence installation invoice template](https://invoicor.com/templates/fence-installation) (live: use it as the source)
-- **Search words:** "wzór faktury [fence installation, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T30-pl · /templates/pool-service → Polish
-
-- [ ] **Live in pl**
-- **English page:** [pool service invoice template](https://invoicor.com/templates/pool-service) (live: use it as the source)
-- **Search words:** "wzór faktury [pool service, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T31-pl · /templates/window-cleaning → Polish
-
-- [ ] **Live in pl**
-- **English page:** [window cleaning invoice template](https://invoicor.com/templates/window-cleaning) (live: use it as the source)
-- **Search words:** "wzór faktury [window cleaning, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T32-pl · /templates/pressure-washing → Polish
-
-- [ ] **Live in pl**
-- **English page:** [pressure washing invoice template](https://invoicor.com/templates/pressure-washing) (live: use it as the source)
-- **Search words:** "wzór faktury [pressure washing, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T33-pl · /templates/tree-service → Polish
-
-- [ ] **Live in pl**
-- **English page:** [tree service invoice template](https://invoicor.com/templates/tree-service) (live: use it as the source)
-- **Search words:** "wzór faktury [tree service, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T34-pl · /templates/snow-removal → Polish
-
-- [ ] **Live in pl**
-- **English page:** [snow removal invoice template](https://invoicor.com/templates/snow-removal) (live: use it as the source)
-- **Search words:** "wzór faktury [snow removal, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T35-pl · /templates/locksmith → Polish
-
-- [ ] **Live in pl**
-- **English page:** [locksmith invoice template](https://invoicor.com/templates/locksmith) (live: use it as the source)
-- **Search words:** "wzór faktury [locksmith, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T35-pl** /templates/locksmith~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
 ## T36–T50 in Polish
 
-[ ] Trade templates 36–50 (built) · 0/15 live in pl
+[ ] Trade templates 36–50 (built) · 0/0 live in pl
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
-### T36-pl · /templates/appliance-repair → Polish
+- ~~**T36-pl** /templates/appliance-repair~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [appliance repair invoice template](https://invoicor.com/templates/appliance-repair) (live: use it as the source)
-- **Search words:** "wzór faktury [appliance repair, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T37-pl** /templates/junk-removal~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T37-pl · /templates/junk-removal → Polish
+- ~~**T38-pl** /templates/carpet-cleaning~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [junk removal invoice template](https://invoicor.com/templates/junk-removal) (live: use it as the source)
-- **Search words:** "wzór faktury [junk removal, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T39-pl** /templates/interior-design~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T38-pl · /templates/carpet-cleaning → Polish
+- ~~**T40-pl** /templates/remodeling~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [carpet cleaning invoice template](https://invoicor.com/templates/carpet-cleaning) (live: use it as the source)
-- **Search words:** "wzór faktury [carpet cleaning, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T41-pl** /templates/garage-door-repair~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T39-pl · /templates/interior-design → Polish
+- ~~**T42-pl** /templates/dj~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [interior design invoice template](https://invoicor.com/templates/interior-design) (live: use it as the source)
-- **Search words:** "wzór faktury [interior design, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T43-pl** /templates/event-planning~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T40-pl · /templates/remodeling → Polish
+- ~~**T44-pl** /templates/florist~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [remodeling invoice template](https://invoicor.com/templates/remodeling) (live: use it as the source)
-- **Search words:** "wzór faktury [remodeling, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T45-pl** /templates/massage-therapy~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T41-pl · /templates/garage-door-repair → Polish
+- ~~**T46-pl** /templates/translation~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [garage door repair invoice template](https://invoicor.com/templates/garage-door-repair) (live: use it as the source)
-- **Search words:** "wzór faktury [garage door repair, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T47-pl** /templates/copywriting~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T42-pl · /templates/dj → Polish
+- ~~**T48-pl** /templates/social-media-management~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [dj invoice template](https://invoicor.com/templates/dj) (live: use it as the source)
-- **Search words:** "wzór faktury [dj, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T49-pl** /templates/music-lessons~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T43-pl · /templates/event-planning → Polish
-
-- [ ] **Live in pl**
-- **English page:** [event planner invoice template](https://invoicor.com/templates/event-planning) (live: use it as the source)
-- **Search words:** "wzór faktury [event planner, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T44-pl · /templates/florist → Polish
-
-- [ ] **Live in pl**
-- **English page:** [florist invoice template](https://invoicor.com/templates/florist) (live: use it as the source)
-- **Search words:** "wzór faktury [florist, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T45-pl · /templates/massage-therapy → Polish
-
-- [ ] **Live in pl**
-- **English page:** [massage therapy invoice template](https://invoicor.com/templates/massage-therapy) (live: use it as the source)
-- **Search words:** "wzór faktury [massage therapy, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T46-pl · /templates/translation → Polish
-
-- [ ] **Live in pl**
-- **English page:** [translation invoice template](https://invoicor.com/templates/translation) (live: use it as the source)
-- **Search words:** "wzór faktury [translation, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T47-pl · /templates/copywriting → Polish
-
-- [ ] **Live in pl**
-- **English page:** [copywriter invoice template](https://invoicor.com/templates/copywriting) (live: use it as the source)
-- **Search words:** "wzór faktury [copywriter, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T48-pl · /templates/social-media-management → Polish
-
-- [ ] **Live in pl**
-- **English page:** [social media manager invoice template](https://invoicor.com/templates/social-media-management) (live: use it as the source)
-- **Search words:** "wzór faktury [social media manager, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T49-pl · /templates/music-lessons → Polish
-
-- [ ] **Live in pl**
-- **English page:** [music teacher invoice template](https://invoicor.com/templates/music-lessons) (live: use it as the source)
-- **Search words:** "wzór faktury [music teacher, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### T50-pl · /templates/bookkeeping → Polish
-
-- [ ] **Live in pl**
-- **English page:** [bookkeeping invoice template](https://invoicor.com/templates/bookkeeping) (live: use it as the source)
-- **Search words:** "wzór faktury [bookkeeping, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T50-pl** /templates/bookkeeping~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
 ## T51–T60 in Polish
 
@@ -1061,137 +811,39 @@
 
 ## T141–T156 in Polish
 
-[ ] Trades with demand of their own: auto repair, auto body, architect … · 0/16 live in pl
+[ ] Trades with demand of their own: auto repair, auto body, architect … · 0/0 live in pl
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
-### T141-pl · /templates/auto-repair → Polish
+- ~~**T141-pl** /templates/auto-repair~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [auto repair invoice template](../templates.md#t141--templatesauto-repair) (planned: write the English page first)
-- **Search words:** "wzór faktury [auto repair, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Shop or mobile mechanic: parts with part numbers (new, used, OEM or aftermarket), labor by book hours vs actual hours, diagnostic fee, shop supplies fee, the vehicle (year, make, model, VIN, odometer in and out), parts and labor warranty, old parts returned; some states require itemized repair invoices (hedge; e.g. California BAR: cite and date). When it goes live, move the mechanic content off /templates/auto-detailing.
-- **Don't:** Detailing (/templates/auto-detailing); body and paint (/templates/auto-body).
+- ~~**T142-pl** /templates/auto-body~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T142-pl · /templates/auto-body → Polish
+- ~~**T143-pl** /templates/dog-grooming~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [auto body invoice template](../templates.md#t142--templatesauto-body) (planned: write the English page first)
-- **Search words:** "wzór faktury [auto body, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Collision and paint: the insurance claim number and adjuster, the estimate vs supplements, the deductible the customer pays vs the insurer's share, paint and materials per hour, frame time, sublet work (glass, alignment), refinish hours. Sample: an insured repair with a $500 deductible.
-- **Don't:** Mechanical repair (/templates/auto-repair); detailing (/templates/auto-detailing).
+- ~~**T144-pl** /templates/hair-salon~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T143-pl · /templates/dog-grooming → Polish
+- ~~**T145-pl** /templates/architect~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [dog grooming invoice template](../templates.md#t143--templatesdog-grooming) (planned: write the English page first)
-- **Search words:** "wzór faktury [dog grooming, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per dog by size and coat (bath, full groom, hand strip), add-ons (nails, teeth, de-shedding, flea bath), matting and behaviour surcharges, the mobile van fee, no-show policy, a multi-dog discount. Sample: two dogs.
-- **Don't:** Pet sitting and walking (/templates/pet-sitting); training (/templates/dog-training).
+- ~~**T146-pl** /templates/real-estate~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T144-pl · /templates/hair-salon → Polish
+- ~~**T147-pl** /templates/equipment-rental~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [hair salon invoice template](../templates.md#t144--templateshair-salon) (planned: write the English page first)
-- **Search words:** "wzór faktury [hair salon, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): When a salon or stylist invoices instead of ringing up at the till: bridal and event hair on location, B2B work (shoots, theatre), weekly booth or chair rent the owner invoices to renters, product sales taxed apart. Say plainly that everyday salon sales are till receipts. Sample: 4 weeks of booth rent + a wedding party.
-- **Don't:** Makeup (/templates/makeup-artist); barbering (/templates/barber).
+- ~~**T148-pl** /templates/private-investigator~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T145-pl · /templates/architect → Polish
+- ~~**T149-pl** /templates/phone-repair~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [architect invoice template](../templates.md#t145--templatesarchitect) (planned: write the English page first)
-- **Search words:** "wzór faktury [architect, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Fees by phase (schematic design, design development, construction documents, bidding, construction administration) as a % of a fixed fee or of construction cost, or hourly; reimbursables at cost or with a multiplier; additional services by agreement. Sample: phase 2 at 40% of a $30,000 fee. Fee rules vary by country (Germany's HOAI: the local version; hedge).
-- **Don't:** Interior design (/templates/interior-design); construction billing (/templates/construction-progress-invoice).
+- ~~**T151-pl** /templates/upholstery~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T146-pl · /templates/real-estate → Polish
+- ~~**T152-pl** /templates/life-coaching~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [real estate invoice template](../templates.md#t146--templatesreal-estate) (planned: write the English page first)
-- **Search words:** "wzór faktury [real estate, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Agents and brokers invoicing a brokerage, a seller or a developer: the property, sale price, commission rate and split (agent and brokerage, co-op), referral fees, closing date; or flat-fee services. Who pays and how much is negotiated and varies by state and country (US: buyer-agent pay since the 2024 NAR settlement: cite and date). Sample: a 2.5% side on a $400,000 sale, a 70/30 split.
-- **Don't:** Property management (/templates/property-management); rent (/templates/rent); the math (the commission calculator).
+- ~~**T153-pl** /templates/bartending~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T147-pl · /templates/equipment-rental → Polish
+- ~~**T154-pl** /templates/plastering~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [equipment rental invoice template](../templates.md#t147--templatesequipment-rental) (planned: write the English page first)
-- **Search words:** "wzór faktury [equipment rental, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Construction and tool rental: day, week and 4-week rates (and when the cheaper rate applies), delivery and pickup, fuel and cleaning charges, damage waiver, hour meter in and out, the deposit, late returns. Sample: a mini excavator for 9 days (a week + 2 days).
-- **Don't:** Party and event rentals (/templates/party-rentals); photo booths (/templates/photo-booth-rental).
+- ~~**T155-pl** /templates/concrete~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### T148-pl · /templates/private-investigator → Polish
-
-- [ ] **Live in pl**
-- **English page:** [private investigator invoice template](../templates.md#t148--templatesprivate-investigator) (planned: write the English page first)
-- **Search words:** "wzór faktury [private investigator, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A retainer, then hourly: surveillance hours, report writing, mileage, database search fees, court time; the licence number many US states require on documents (hedge per state); describe the work without exposing the subject. Sample: 12 h surveillance, 2 h report, 140 miles, database fees.
-- **Don't:** Security guards (/templates/security-guard).
-
-### T149-pl · /templates/phone-repair → Polish
-
-- [ ] **Live in pl**
-- **English page:** [phone repair invoice template](../templates.md#t149--templatesphone-repair) (planned: write the English page first)
-- **Search words:** "wzór faktury [phone repair, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per repair: the device (model, IMEI or serial), the fault, parts (OEM or aftermarket screen, battery), labor or a flat price, a diagnostic fee if not repaired, the part's warranty, data-loss and water-damage disclaimers. Sample: a screen + battery.
-- **Don't:** IT support for businesses (/templates/it-services); appliance repair (/templates/appliance-repair).
-
-### T150-pl · /templates/furniture-assembly → Polish
-
-- [ ] **Live in pl**
-- **English page:** [furniture assembly invoice template](../templates.md#t150--templatesfurniture-assembly) (planned: write the English page first)
-- **Search words:** "wzór faktury [furniture assembly, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per item (bed, wardrobe, desk: the box's piece count as a guide) or hourly with a minimum, wall anchoring, packaging removal, travel; client-supplied items and missing parts in the terms. Sample: 4 items for a move-in.
-- **Don't:** Handyman work in general (/templates/handyman); custom furniture making (/templates/custom-furniture).
-
-### T151-pl · /templates/upholstery → Polish
-
-- [ ] **Live in pl**
-- **English page:** [upholstery invoice template](../templates.md#t151--templatesupholstery) (planned: write the English page first)
-- **Search words:** "wzór faktury [upholstery, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Labor per piece by type (dining seat, armchair, sofa), fabric by the yard or metre (supplied, or the customer's own with a COM fee), foam and webbing, pickup and delivery, a deposit for the fabric. Sample: a sofa + 6 dining seats.
-- **Don't:** Furniture making (/templates/custom-furniture).
-
-### T152-pl · /templates/life-coaching → Polish
-
-- [ ] **Live in pl**
-- **English page:** [life coach invoice template](../templates.md#t152--templateslife-coaching) (planned: write the English page first)
-- **Search words:** "wzór faktury [life coach, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Packages (6 or 12 sessions), single sessions, programmes paid in instalments, cancellation and no-show rules, VAT on coaching (hedge). Not therapy: no health claims. Sample: a 6-session package in 2 instalments.
-- **Don't:** Business consulting (/templates/consulting); therapy (/templates/therapy); sports coaching (/templates/sports-coaching).
-
-### T153-pl · /templates/bartending → Polish
-
-- [ ] **Live in pl**
-- **English page:** [bartending invoice template](../templates.md#t153--templatesbartending) (planned: write the English page first)
-- **Search words:** "wzór faktury [bartending, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Event bartending: hours × bartenders with a minimum, setup and breakdown, a bar package per guest when the bartender supplies the drinks (licensing rules vary: hedge), mixers and ice, glassware rental, travel, a gratuity line. Sample: a 120-guest wedding, 2 bartenders, 5 hours.
-- **Don't:** Catering food service (/templates/catering).
-
-### T154-pl · /templates/plastering → Polish
-
-- [ ] **Live in pl**
-- **English page:** [plastering invoice template](../templates.md#t154--templatesplastering) (planned: write the English page first)
-- **Search words:** "wzór faktury [plastering, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Skim coat vs full replaster by area, patching per item, ceilings and coving, drying time between coats, materials (bags, beads), access and scaffolding; UK and EU plastering, US stucco and veneer plaster. Sample: replaster a room and skim the ceiling.
-- **Don't:** Drywall hanging and taping (/templates/drywall).
-
-### T155-pl · /templates/concrete → Polish
-
-- [ ] **Live in pl**
-- **English page:** [concrete invoice template](../templates.md#t155--templatesconcrete) (planned: write the English page first)
-- **Search words:** "wzór faktury [concrete, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Flatwork: slab or driveway by square foot and thickness, cubic yards poured, rebar or mesh, forms, finish (broom, stamped, exposed aggregate), removing the old slab, pump-truck and short-load fees, curing time. Sample: a 600 sq ft driveway.
-- **Don't:** Brick, block and stone (/templates/masonry); the volume math (/tools/concrete-cost-calculator).
-
-### T156-pl · /templates/event-venue → Polish
-
-- [ ] **Live in pl**
-- **English page:** [event venue invoice template](../templates.md#t156--templatesevent-venue) (planned: write the English page first)
-- **Search words:** "wzór faktury [event venue, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Venue hire: date and hours (setup and breakdown time), the fee by day or hour, a food and beverage minimum, service charge vs gratuity, security and cleaning fees, the damage deposit, the payment schedule (deposit at booking, balance before the event). Sample: a Saturday wedding.
-- **Don't:** Event planning (/templates/event-planning); party rentals (/templates/party-rentals).
+- ~~**T156-pl** /templates/event-venue~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to trades): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
 ## T157–T174 in Polish
 
@@ -2421,322 +2073,107 @@
 
 ## I1–I20 in Polish
 
-[ ] Industry pages 1–20 (built) · 0/20 live in pl
+[ ] Industry pages 1–20 (built) · 0/0 live in pl
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
-### I1-pl · /industries/plumbers-hvac → Polish
+- ~~**I1-pl** /industries/plumbers-hvac~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoice app for plumbers](https://invoicor.com/industries/plumbers-hvac) (live: use it as the source)
-- **Search words:** "program do faktur dla [plumbers, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I2-pl** /industries/freelance-designers~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I2-pl · /industries/freelance-designers → Polish
+- ~~**I3-pl** /industries/landscaping-lawn-care~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoicing app for freelance designers](https://invoicor.com/industries/freelance-designers) (live: use it as the source)
-- **Search words:** "program do faktur dla [invoicing app for freelance designers, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I4-pl** /industries/electricians~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I3-pl · /industries/landscaping-lawn-care → Polish
+- ~~**I5-pl** /industries/general-contractors~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [landscaping invoicing software](https://invoicor.com/industries/landscaping-lawn-care) (live: use it as the source)
-- **Search words:** "program do faktur dla [landscaping invoicing software, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I6-pl** /industries/photographers-videographers~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I4-pl · /industries/electricians → Polish
+- ~~**I7-pl** /industries/consultants-coaches~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoice app for electricians](https://invoicor.com/industries/electricians) (live: use it as the source)
-- **Search words:** "program do faktur dla [electricians, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I8-pl** /industries/cleaning-services~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I5-pl · /industries/general-contractors → Polish
+- ~~**I9-pl** /industries/personal-trainers~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoice app for contractors](https://invoicor.com/industries/general-contractors) (live: use it as the source)
-- **Search words:** "program do faktur dla [contractors, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I10-pl** /industries/auto-detailing-mechanics~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I6-pl · /industries/photographers-videographers → Polish
+- ~~**I11-pl** /industries/roofers~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoicing software for photographers](https://invoicor.com/industries/photographers-videographers) (live: use it as the source)
-- **Search words:** "program do faktur dla [invoicing software for photographers, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I12-pl** /industries/painters~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I7-pl · /industries/consultants-coaches → Polish
+- ~~**I13-pl** /industries/web-developers~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoicing software for consultants](https://invoicor.com/industries/consultants-coaches) (live: use it as the source)
-- **Search words:** "program do faktur dla [invoicing software for consultants, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I14-pl** /industries/tutors~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I8-pl · /industries/cleaning-services → Polish
+- ~~**I15-pl** /industries/caterers~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoice app for cleaning business](https://invoicor.com/industries/cleaning-services) (live: use it as the source)
-- **Search words:** "program do faktur dla [cleaning business, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I16-pl** /industries/movers~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I9-pl · /industries/personal-trainers → Polish
+- ~~**I17-pl** /industries/pest-control~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoicing for personal trainers](https://invoicor.com/industries/personal-trainers) (live: use it as the source)
-- **Search words:** "program do faktur dla [invoicing for personal trainers, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I18-pl** /industries/virtual-assistants~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I10-pl · /industries/auto-detailing-mechanics → Polish
+- ~~**I19-pl** /industries/pet-care~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoice app for mechanics](https://invoicor.com/industries/auto-detailing-mechanics) (live: use it as the source)
-- **Search words:** "program do faktur dla [mechanics, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I11-pl · /industries/roofers → Polish
-
-- [ ] **Live in pl**
-- **English page:** [roofing invoice app](https://invoicor.com/industries/roofers) (live: use it as the source)
-- **Search words:** "program do faktur dla [roofing invoice app, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I12-pl · /industries/painters → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for painters](https://invoicor.com/industries/painters) (live: use it as the source)
-- **Search words:** "program do faktur dla [painters, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I13-pl · /industries/web-developers → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for freelance developers](https://invoicor.com/industries/web-developers) (live: use it as the source)
-- **Search words:** "program do faktur dla [freelance developers, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I14-pl · /industries/tutors → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for tutors](https://invoicor.com/industries/tutors) (live: use it as the source)
-- **Search words:** "program do faktur dla [tutors, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I15-pl · /industries/caterers → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for caterers](https://invoicor.com/industries/caterers) (live: use it as the source)
-- **Search words:** "program do faktur dla [caterers, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I16-pl · /industries/movers → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for movers](https://invoicor.com/industries/movers) (live: use it as the source)
-- **Search words:** "program do faktur dla [movers, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I17-pl · /industries/pest-control → Polish
-
-- [ ] **Live in pl**
-- **English page:** [pest control invoicing software](https://invoicor.com/industries/pest-control) (live: use it as the source)
-- **Search words:** "program do faktur dla [pest control invoicing software, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I18-pl · /industries/virtual-assistants → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for virtual assistants](https://invoicor.com/industries/virtual-assistants) (live: use it as the source)
-- **Search words:** "program do faktur dla [virtual assistants, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I19-pl · /industries/pet-care → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for dog walkers](https://invoicor.com/industries/pet-care) (live: use it as the source)
-- **Search words:** "program do faktur dla [dog walkers, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I20-pl · /industries/hair-makeup-artists → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for makeup artists](https://invoicor.com/industries/hair-makeup-artists) (live: use it as the source)
-- **Search words:** "program do faktur dla [makeup artists, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I20-pl** /industries/hair-makeup-artists~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
 ## I21–I32 in Polish
 
-[ ] Industry pages 21–32 (built) · 0/12 live in pl
+[ ] Industry pages 21–32 (built) · 0/0 live in pl
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
-### I21-pl · /industries/carpenters → Polish
+- ~~**I21-pl** /industries/carpenters~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoice app for carpenters](https://invoicor.com/industries/carpenters) (live: use it as the source)
-- **Search words:** "program do faktur dla [carpenters, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I22-pl** /industries/flooring-installers~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I22-pl · /industries/flooring-installers → Polish
+- ~~**I23-pl** /industries/tile-installers~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoice app for flooring installers](https://invoicor.com/industries/flooring-installers) (live: use it as the source)
-- **Search words:** "program do faktur dla [flooring installers, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I24-pl** /industries/masons~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I23-pl · /industries/tile-installers → Polish
+- ~~**I25-pl** /industries/pool-service~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoice app for tile installers](https://invoicor.com/industries/tile-installers) (live: use it as the source)
-- **Search words:** "program do faktur dla [tile installers, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I26-pl** /industries/window-cleaners~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I24-pl · /industries/masons → Polish
+- ~~**I27-pl** /industries/pressure-washing~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoice app for masons](https://invoicor.com/industries/masons) (live: use it as the source)
-- **Search words:** "program do faktur dla [masons, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I28-pl** /industries/tree-service~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I25-pl · /industries/pool-service → Polish
+- ~~**I29-pl** /industries/snow-removal~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoice app for pool service companies](https://invoicor.com/industries/pool-service) (live: use it as the source)
-- **Search words:** "program do faktur dla [pool service companies, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I30-pl** /industries/locksmiths~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I26-pl · /industries/window-cleaners → Polish
+- ~~**I31-pl** /industries/appliance-repair~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoice app for window cleaners](https://invoicor.com/industries/window-cleaners) (live: use it as the source)
-- **Search words:** "program do faktur dla [window cleaners, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I27-pl · /industries/pressure-washing → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for pressure washing businesses](https://invoicor.com/industries/pressure-washing) (live: use it as the source)
-- **Search words:** "program do faktur dla [pressure washing businesses, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I28-pl · /industries/tree-service → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for tree service companies](https://invoicor.com/industries/tree-service) (live: use it as the source)
-- **Search words:** "program do faktur dla [tree service companies, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I29-pl · /industries/snow-removal → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for snow removal businesses](https://invoicor.com/industries/snow-removal) (live: use it as the source)
-- **Search words:** "program do faktur dla [snow removal businesses, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I30-pl · /industries/locksmiths → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for locksmiths](https://invoicor.com/industries/locksmiths) (live: use it as the source)
-- **Search words:** "program do faktur dla [locksmiths, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I31-pl · /industries/appliance-repair → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for appliance repair technicians](https://invoicor.com/industries/appliance-repair) (live: use it as the source)
-- **Search words:** "program do faktur dla [appliance repair technicians, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I32-pl · /industries/junk-removal → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for junk removal businesses](https://invoicor.com/industries/junk-removal) (live: use it as the source)
-- **Search words:** "program do faktur dla [junk removal businesses, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I32-pl** /industries/junk-removal~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
 ## I33–I43 in Polish
 
-[ ] Industry pages 33–43 (built) · 0/11 live in pl
+[ ] Industry pages 33–43 (built) · 0/0 live in pl
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
-### I33-pl · /industries/carpet-cleaners → Polish
+- ~~**I33-pl** /industries/carpet-cleaners~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoice app for carpet cleaners](https://invoicor.com/industries/carpet-cleaners) (live: use it as the source)
-- **Search words:** "program do faktur dla [carpet cleaners, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I34-pl** /industries/interior-designers~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I34-pl · /industries/interior-designers → Polish
+- ~~**I35-pl** /industries/djs~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoice app for interior designers](https://invoicor.com/industries/interior-designers) (live: use it as the source)
-- **Search words:** "program do faktur dla [interior designers, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I36-pl** /industries/event-planners~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I35-pl · /industries/djs → Polish
+- ~~**I37-pl** /industries/florists~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoice app for djs](https://invoicor.com/industries/djs) (live: use it as the source)
-- **Search words:** "program do faktur dla [djs, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I38-pl** /industries/massage-therapists~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I36-pl · /industries/event-planners → Polish
+- ~~**I39-pl** /industries/translators~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoice app for event planners](https://invoicor.com/industries/event-planners) (live: use it as the source)
-- **Search words:** "program do faktur dla [event planners, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I40-pl** /industries/copywriters~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I37-pl · /industries/florists → Polish
+- ~~**I41-pl** /industries/social-media-managers~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoice app for florists](https://invoicor.com/industries/florists) (live: use it as the source)
-- **Search words:** "program do faktur dla [florists, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I42-pl** /industries/music-teachers~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I38-pl · /industries/massage-therapists → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for massage therapists](https://invoicor.com/industries/massage-therapists) (live: use it as the source)
-- **Search words:** "program do faktur dla [massage therapists, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I39-pl · /industries/translators → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for translators](https://invoicor.com/industries/translators) (live: use it as the source)
-- **Search words:** "program do faktur dla [translators, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I40-pl · /industries/copywriters → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for copywriters](https://invoicor.com/industries/copywriters) (live: use it as the source)
-- **Search words:** "program do faktur dla [copywriters, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I41-pl · /industries/social-media-managers → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for social media managers](https://invoicor.com/industries/social-media-managers) (live: use it as the source)
-- **Search words:** "program do faktur dla [social media managers, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I42-pl · /industries/music-teachers → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for music teachers](https://invoicor.com/industries/music-teachers) (live: use it as the source)
-- **Search words:** "program do faktur dla [music teachers, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I43-pl · /industries/bookkeepers → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for bookkeepers](https://invoicor.com/industries/bookkeepers) (live: use it as the source)
-- **Search words:** "program do faktur dla [bookkeepers, in Polish]"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I43-pl** /industries/bookkeepers~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
 ## I44–I53 in Polish
 
@@ -2809,7 +2246,7 @@
 
 ## I54–I73 in Polish
 
-[ ] Industry pages for T61–T80's trades · 0/20 live in pl
+[ ] Industry pages for T61–T80's trades · 0/17 live in pl
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -2911,26 +2348,12 @@
 - **Search words:** "program do faktur dla [solar installers, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: system size in kW, panels and inverter, racking, permits and interconnection, progress payments; incentives change (hedge, check the current rules). Show it as their real week of invoicing from the iPhone.
 
-### I68-pl · /industries/home-stagers → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for home stagers](../industries.md#i68--industrieshome-stagers) (planned: write the English page first)
-- **Search words:** "program do faktur dla [home stagers, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: consultation fee, furniture and decor rental per month, install and de-stage, extending the rental when a house doesn't sell. Show it as their real week of invoicing from the iPhone.
-
 ### I69-pl · /industries/security-system-installers → Polish
 
 - [ ] **Live in pl**
 - **English page:** [invoice app for security system installers](../industries.md#i69--industriessecurity-system-installers) (planned: write the English page first)
 - **Search words:** "program do faktur dla [security system installers, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: equipment (cameras, panels, sensors), install labor, monitoring per month (in the app: duplicate monthly), licensing in some states (hedge). Show it as their real week of invoicing from the iPhone.
-
-### I70-pl · /industries/av-installers → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for av installers](../industries.md#i70--industriesav-installers) (planned: write the English page first)
-- **Search words:** "program do faktur dla [av installers, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: TV mounting, in-wall wiring, speakers, calibration, equipment supplied or resold. Show it as their real week of invoicing from the iPhone.
 
 ### I71-pl · /industries/mold-remediation-companies → Polish
 
@@ -2946,16 +2369,9 @@
 - **Search words:** "program do faktur dla [restoration companies, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: extraction, drying equipment per day (air movers, dehumidifiers), moisture logs, insurance-claim pricing (many insurers use Xactimate; mention, don't explain). Show it as their real week of invoicing from the iPhone.
 
-### I73-pl · /industries/duct-cleaners → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for duct cleaners](../industries.md#i73--industriesduct-cleaners) (planned: write the English page first)
-- **Search words:** "program do faktur dla [duct cleaners, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: per system or per vent, dryer vent add-on, sanitizing, before/after photos sent with the invoice (not attached in the app). Show it as their real week of invoicing from the iPhone.
-
 ## I74–I93 in Polish
 
-[ ] Industry pages for T81–T100's trades · 0/20 live in pl
+[ ] Industry pages for T81–T100's trades · 0/10 live in pl
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -2980,54 +2396,12 @@
 - **Search words:** "program do faktur dla [screen printers, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: price per piece by quantity break, screen setup per color, garments supplied or bought, rush fees. Show it as their real week of invoicing from the iPhone.
 
-### I77-pl · /industries/embroidery-businesses → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for embroidery businesses](../industries.md#i77--industriesembroidery-businesses) (planned: write the English page first)
-- **Search words:** "program do faktur dla [embroidery businesses, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: stitch count, the digitizing fee, per piece by quantity, customer-supplied garments. Show it as their real week of invoicing from the iPhone.
-
 ### I78-pl · /industries/tailors → Polish
 
 - [ ] **Live in pl**
 - **English page:** [invoice app for tailors](../industries.md#i78--industriestailors) (planned: write the English page first)
 - **Search words:** "program do faktur dla [tailors, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: per garment and alteration (hem, take in, zipper), rush, wedding dress fittings in stages. Show it as their real week of invoicing from the iPhone.
-
-### I79-pl · /industries/jewelers → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for jewelers](../industries.md#i79--industriesjewelers) (planned: write the English page first)
-- **Search words:** "program do faktur dla [jewelers, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: sizing, stone setting, soldering, cleaning, the item's description and insured value on the invoice (hedge appraisals). Show it as their real week of invoicing from the iPhone.
-
-### I80-pl · /industries/bike-mechanics → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for bike mechanics](../industries.md#i80--industriesbike-mechanics) (planned: write the English page first)
-- **Search words:** "program do faktur dla [bike mechanics, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: tune-up levels, parts and labor, e-bike work, pickup and delivery. Show it as their real week of invoicing from the iPhone.
-
-### I81-pl · /industries/small-engine-mechanics → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for small engine mechanics](../industries.md#i81--industriessmall-engine-mechanics) (planned: write the English page first)
-- **Search words:** "program do faktur dla [small engine mechanics, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: diagnostic fee, parts, labor, seasonal tune-ups, pickup fees. Show it as their real week of invoicing from the iPhone.
-
-### I82-pl · /industries/marine-mechanics → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for marine mechanics](../industries.md#i82--industriesmarine-mechanics) (planned: write the English page first)
-- **Search words:** "program do faktur dla [marine mechanics, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: haul-out and launch, engine hours, bottom paint, winterization, storage per month. Show it as their real week of invoicing from the iPhone.
-
-### I83-pl · /industries/rv-technicians → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for rv technicians](../industries.md#i83--industriesrv-technicians) (planned: write the English page first)
-- **Search words:** "program do faktur dla [rv technicians, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: mobile trip charge, roof sealing, appliances, parts with lead times. Show it as their real week of invoicing from the iPhone.
 
 ### I84-pl · /industries/towing-companies → Polish
 
@@ -3050,33 +2424,12 @@
 - **Search words:** "program do faktur dla [owner operators, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: rate confirmation and load number, detention, lumper fees, fuel surcharge, the bill of lading number; factoring companies (mention). Show it as their real week of invoicing from the iPhone.
 
-### I87-pl · /industries/limo-services → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for limo services](../industries.md#i87--industrieslimo-services) (planned: write the English page first)
-- **Search words:** "program do faktur dla [limo services, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: hourly with a minimum, gratuity, tolls and parking, waiting time, airport transfers. Show it as their real week of invoicing from the iPhone.
-
-### I88-pl · /industries/photo-booth-rentals → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for photo booth rentals](../industries.md#i88--industriesphoto-booth-rentals) (planned: write the English page first)
-- **Search words:** "program do faktur dla [photo booth rentals, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: hours, prints, props and backdrops, setup and travel, the date-hold deposit. Show it as their real week of invoicing from the iPhone.
-
 ### I89-pl · /industries/party-rental-companies → Polish
 
 - [ ] **Live in pl**
 - **English page:** [invoice app for party rental companies](../industries.md#i89--industriesparty-rental-companies) (planned: write the English page first)
 - **Search words:** "program do faktur dla [party rental companies, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: items per day (tents, tables, chairs), delivery and setup, a damage deposit, late returns. Show it as their real week of invoicing from the iPhone.
-
-### I90-pl · /industries/officiants → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for wedding officiants](../industries.md#i90--industriesofficiants) (planned: write the English page first)
-- **Search words:** "program do faktur dla [wedding officiants, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: ceremony fee, rehearsal, travel, custom ceremony writing, filing the license (rules vary). Show it as their real week of invoicing from the iPhone.
 
 ### I91-pl · /industries/illustrators → Polish
 
@@ -3092,16 +2445,9 @@
 - **Search words:** "program do faktur dla [video editors, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: per hour or per finished minute, revision rounds, footage storage, rush delivery. Show it as their real week of invoicing from the iPhone.
 
-### I93-pl · /industries/podcast-producers → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for podcast producers](../industries.md#i93--industriespodcast-producers) (planned: write the English page first)
-- **Search words:** "program do faktur dla [podcast producers, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: per episode, editing and mixing, show notes, hosting passed through. Show it as their real week of invoicing from the iPhone.
-
 ## I94–I113 in Polish
 
-[ ] Industry pages for T101–T120's trades · 0/19 live in pl
+[ ] Industry pages for T101–T120's trades · 0/15 live in pl
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -3119,26 +2465,12 @@
 - **Search words:** "program do faktur dla [marketing agencies, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: retainer plus campaigns, ad spend passed through, creative production. Show it as their real week of invoicing from the iPhone.
 
-### I96-pl · /industries/ux-designers → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for ux designers](../industries.md#i96--industriesux-designers) (planned: write the English page first)
-- **Search words:** "program do faktur dla [ux designers, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: research, wireframes, prototypes and testing by phase or sprint. Show it as their real week of invoicing from the iPhone.
-
 ### I97-pl · /industries/app-developers → Polish
 
 - [ ] **Live in pl**
 - **English page:** [invoice app for app developers](../industries.md#i97--industriesapp-developers) (planned: write the English page first)
 - **Search words:** "program do faktur dla [app developers, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: milestones, app store fees passed through, maintenance after launch. Show it as their real week of invoicing from the iPhone.
-
-### I98-pl · /industries/data-analysts → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for data analysts](../industries.md#i98--industriesdata-analysts) (planned: write the English page first)
-- **Search words:** "program do faktur dla [data analysts, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: hourly or per project, dashboards and reports as deliverables, data access terms. Show it as their real week of invoicing from the iPhone.
 
 ### I100-pl · /industries/lawyers → Polish
 
@@ -3196,13 +2528,6 @@
 - **Search words:** "program do faktur dla [dance teachers, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: monthly tuition, private lessons, costume and recital fees. Show it as their real week of invoicing from the iPhone.
 
-### I108-pl · /industries/swim-instructors → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for swim instructors](../industries.md#i108--industriesswim-instructors) (planned: write the English page first)
-- **Search words:** "program do faktur dla [swim instructors, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: per lesson and packages, pool rental, group vs private. Show it as their real week of invoicing from the iPhone.
-
 ### I109-pl · /industries/sports-coaches → Polish
 
 - [ ] **Live in pl**
@@ -3224,13 +2549,6 @@
 - **Search words:** "program do faktur dla [caregivers, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: non-medical home care by the hour, overnights, mileage, errands; no medical claims. Show it as their real week of invoicing from the iPhone.
 
-### I112-pl · /industries/doulas → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for doulas](../industries.md#i112--industriesdoulas) (planned: write the English page first)
-- **Search words:** "program do faktur dla [doulas, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: the birth package, the deposit, on-call period, postpartum hours. Show it as their real week of invoicing from the iPhone.
-
 ### I113-pl · /industries/barbers → Polish
 
 - [ ] **Live in pl**
@@ -3240,7 +2558,7 @@
 
 ## I114–I133 in Polish
 
-[ ] Industry pages for T121–T140's trades · 0/20 live in pl
+[ ] Industry pages for T121–T140's trades · 0/10 live in pl
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -3258,13 +2576,6 @@
 - **Search words:** "program do faktur dla [estheticians, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: facials and treatments, packages, products sold. Show it as their real week of invoicing from the iPhone.
 
-### I116-pl · /industries/lash-technicians → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for lash technicians](../industries.md#i116--industrieslash-technicians) (planned: write the English page first)
-- **Search words:** "program do faktur dla [lash technicians, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: full sets and fills, removal, deposits for bookings. Show it as their real week of invoicing from the iPhone.
-
 ### I117-pl · /industries/artists → Polish
 
 - [ ] **Live in pl**
@@ -3279,33 +2590,12 @@
 - **Search words:** "program do faktur dla [music producers, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: per track, mixing and mastering, beat leases vs exclusive rights, studio time. Show it as their real week of invoicing from the iPhone.
 
-### I119-pl · /industries/recording-studios → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for recording studios](../industries.md#i119--industriesrecording-studios) (planned: write the English page first)
-- **Search words:** "program do faktur dla [recording studios, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: hourly or day rates, engineer, mixing, file delivery. Show it as their real week of invoicing from the iPhone.
-
-### I120-pl · /industries/sound-engineers → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for sound engineers](../industries.md#i120--industriessound-engineers) (planned: write the English page first)
-- **Search words:** "program do faktur dla [sound engineers, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: day rates for events, equipment, load-in and overtime. Show it as their real week of invoicing from the iPhone.
-
 ### I121-pl · /industries/content-creators → Polish
 
 - [ ] **Live in pl**
 - **English page:** [invoice app for content creators](../industries.md#i121--industriescontent-creators) (planned: write the English page first)
 - **Search words:** "program do faktur dla [content creators, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: deliverables per post or video, usage rights and term, exclusivity, whitelisting. Show it as their real week of invoicing from the iPhone.
-
-### I122-pl · /industries/proofreaders → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for proofreaders](../industries.md#i122--industriesproofreaders) (planned: write the English page first)
-- **Search words:** "program do faktur dla [proofreaders, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: per word or per page, levels of editing, turnaround. Show it as their real week of invoicing from the iPhone.
 
 ### I123-pl · /industries/driving-instructors → Polish
 
@@ -3328,20 +2618,6 @@
 - **Search words:** "program do faktur dla [print shops, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: quantities and paper, design and proofs, finishing, delivery. Show it as their real week of invoicing from the iPhone.
 
-### I126-pl · /industries/3d-printing-services → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for 3d printing services](../industries.md#i126--industries3d-printing-services) (planned: write the English page first)
-- **Search words:** "program do faktur dla [3d printing services, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: per part by material and hours, design or modeling, setup. Show it as their real week of invoicing from the iPhone.
-
-### I127-pl · /industries/engravers → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for engravers](../industries.md#i127--industriesengravers) (planned: write the English page first)
-- **Search words:** "program do faktur dla [engravers, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: per item, setup and artwork, materials supplied or not. Show it as their real week of invoicing from the iPhone.
-
 ### I128-pl · /industries/furniture-makers → Polish
 
 - [ ] **Live in pl**
@@ -3349,40 +2625,12 @@
 - **Search words:** "program do faktur dla [furniture makers, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: the design, the deposit, materials, finishing, delivery. Show it as their real week of invoicing from the iPhone.
 
-### I129-pl · /industries/glaziers → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for glaziers](../industries.md#i129--industriesglaziers) (planned: write the English page first)
-- **Search words:** "program do faktur dla [glaziers, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: glass by size and type, labor, board-ups and emergencies. Show it as their real week of invoicing from the iPhone.
-
-### I130-pl · /industries/wildlife-removal-companies → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for wildlife removal companies](../industries.md#i130--industrieswildlife-removal-companies) (planned: write the English page first)
-- **Search words:** "program do faktur dla [wildlife removal companies, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: inspection, trapping per visit, exclusion work, cleanup; local wildlife rules (hedge). Show it as their real week of invoicing from the iPhone.
-
-### I131-pl · /industries/aquarium-services → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for aquarium services](../industries.md#i131--industriesaquarium-services) (planned: write the English page first)
-- **Search words:** "program do faktur dla [aquarium services, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: monthly service visits, livestock and equipment, setups. Show it as their real week of invoicing from the iPhone.
-
 ### I132-pl · /industries/surveyors → Polish
 
 - [ ] **Live in pl**
 - **English page:** [invoice app for surveyors](../industries.md#i132--industriessurveyors) (planned: write the English page first)
 - **Search words:** "program do faktur dla [surveyors, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: boundary, topographic and ALTA surveys, field crew hours, recording fees. Show it as their real week of invoicing from the iPhone.
-
-### I133-pl · /industries/professional-organizers → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for professional organizers](../industries.md#i133--industriesprofessional-organizers) (planned: write the English page first)
-- **Search words:** "program do faktur dla [professional organizers, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: hourly or per project, products bought, donation runs. Show it as their real week of invoicing from the iPhone.
 
 ## I134–I137 in Polish
 
@@ -3478,69 +2726,19 @@
 
 ## I144–I152 in Polish
 
-[ ] Who invoices: self-employed, freelancers, sellers · 0/7 live in pl
+[ ] Who invoices: self-employed, freelancers, sellers · 0/0 live in pl
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
-### I144-pl · /industries/self-employed → Polish
+- ~~**I144-pl** /industries/self-employed~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-- [ ] **Live in pl**
-- **English page:** [invoice app for self employed](../industries.md#i144--industriesself-employed) (planned: write the English page first)
-- **Search words:** "program do faktur dla [self employed, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The self-employed and UK/AU sole traders in any trade: a professional invoice from the phone, the no-VAT note below the threshold, numbering that survives a tax inspection, invoices in the client's currency. Honest: no bookkeeping or tax returns (link accounting compares).
-- **Don't:** The template's content (/templates/freelance-invoice, /templates/no-vat-invoice): link it, don't repeat it; features outside BRAND.md §10.
+- ~~**I145-pl** /industries/freelancers~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
-### I145-pl · /industries/freelancers → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for freelancers](../industries.md#i145--industriesfreelancers) (planned: write the English page first)
-- **Search words:** "program do faktur dla [freelancers, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Freelancers across fields: foreign clients (currencies, languages, reverse charge), project, hourly and day-rate invoices, chasing payment by re-sending the PDF. Parent of the field pages (designers, developers, writers): link them.
-- **Don't:** The template's content (/templates/freelance-invoice, /templates/hourly-invoice, /templates/day-rate-invoice): link it, don't repeat it; features outside BRAND.md §10.
-
-### I147-pl · /industries/tradespeople → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for tradespeople](../industries.md#i147--industriestradespeople) (planned: write the English page first)
-- **Search words:** "program do faktur dla [tradespeople, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): UK, Irish, Australian and NZ tradespeople (the word they search): labour and materials, CIS or GST notes (hedge, link the country pages), invoicing on site before leaving. Link the trade pages (plumbers, electricians, carpenters).
-- **Don't:** The template's content (/templates/labor-and-materials-invoice): link it, don't repeat it; features outside BRAND.md §10.
-
-### I149-pl · /industries/gig-workers → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for gig workers](../industries.md#i149--industriesgig-workers) (planned: write the English page first)
-- **Search words:** "program do faktur dla [gig workers, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Side jobs and gig work (deliveries, odd jobs, tutoring, events): when an invoice is needed at all, a simple free one, and when side income must be registered (hedge per country).
-- **Don't:** The template's content (/templates/personal-invoice, /templates/freelance-invoice): link it, don't repeat it; features outside BRAND.md §10.
-
-### I150-pl · /industries/crafters → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for crafters](../industries.md#i150--industriescrafters) (planned: write the English page first)
-- **Search words:** "program do faktur dla [crafters, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Makers and crafters selling wholesale to shops, at markets and on commission: per-item lines, deposits on custom work, shipping, VAT on goods. Honest: no inventory or shop integration.
-- **Don't:** The template's content (/templates/crafts, /templates/pottery, /templates/sales-invoice): link it, don't repeat it; features outside BRAND.md §10.
-
-### I151-pl · /industries/online-sellers → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for online sellers](../industries.md#i151--industriesonline-sellers) (planned: write the English page first)
-- **Search words:** "program do faktur dla [online sellers, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): When a marketplace order needs a proper invoice (a business buyer asks for one, VAT invoice for EU buyers, a B2B order outside the platform). Honest: no store integration; each invoice is made by hand.
-- **Don't:** The template's content (/templates/sales-invoice, /templates/commercial-invoice): link it, don't repeat it; features outside BRAND.md §10.
-
-### I152-pl · /industries/wholesalers → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for wholesalers](../industries.md#i152--industrieswholesalers) (planned: write the English page first)
-- **Search words:** "program do faktur dla [wholesalers, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Small wholesalers and distributors: price lists by customer, case quantities, delivery dates, net terms, B2B VAT. Honest: no inventory, price lists or EDI.
-- **Don't:** The template's content (/templates/sales-invoice): link it, don't repeat it; features outside BRAND.md §10.
+- ~~**I147-pl** /industries/tradespeople~~ skipped in pl: parked 2026-11-29 (same decision as the pl invoice types, applied to industry pages): B2B invoices in Poland must be structured e-invoices issued through the KSeF (mandatory since 2026, for the smallest businesses later); Invoicor makes PDFs and doesn't connect to the KSeF. Re-check the KSeF dates and revisit if Invoicor ever connects to it.
 
 ## I153–I162 in Polish
 
-[ ] Specialist contractors · 0/8 live in pl
+[ ] Specialist contractors · 0/4 live in pl
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -3568,14 +2766,6 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): UK and EU heating engineers: boiler services, landlord safety certificates, parts and call-out fees, the registration number on every invoice (hedge). Honest: the app doesn't make gas safety certificates.
 - **Don't:** The template's content (/templates/gas-engineer): link it, don't repeat it; features outside BRAND.md §10.
 
-### I156-pl · /industries/plasterers → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for plasterers](../industries.md#i156--industriesplasterers) (planned: write the English page first)
-- **Search words:** "program do faktur dla [plasterers, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per room or per square metre, skim vs replaster, materials, day rates, invoicing at the end of a job (UK and EU first).
-- **Don't:** The template's content (/templates/plastering): link it, don't repeat it; features outside BRAND.md §10.
-
 ### I157-pl · /industries/concrete-contractors → Polish
 
 - [ ] **Live in pl**
@@ -3584,33 +2774,9 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Flatwork by square foot, yards poured, pump and short-load fees passed on, deposits before the pour, progress billing on larger jobs.
 - **Don't:** The template's content (/templates/concrete, /templates/concrete-cutting): link it, don't repeat it; features outside BRAND.md §10.
 
-### I158-pl · /industries/low-voltage-contractors → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for low voltage contractors](../industries.md#i158--industrieslow-voltage-contractors) (planned: write the English page first)
-- **Search words:** "program do faktur dla [low voltage contractors, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per drop, certification reports, office jobs after hours, POs from GCs and IT firms.
-- **Don't:** The template's content (/templates/low-voltage-cabling): link it, don't repeat it; features outside BRAND.md §10.
-
-### I159-pl · /industries/fire-protection-companies → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for fire protection companies](../industries.md#i159--industriesfire-protection-companies) (planned: write the English page first)
-- **Search words:** "program do faktur dla [fire protection companies, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Inspection routes on a schedule, deficiency work invoiced separately, the report and licence number. Honest: no inspection reports or scheduling in the app.
-- **Don't:** The template's content (/templates/fire-protection, /templates/hood-cleaning): link it, don't repeat it; features outside BRAND.md §10.
-
-### I160-pl · /industries/scaffolding-companies → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for scaffolding companies](../industries.md#i160--industriesscaffolding-companies) (planned: write the English page first)
-- **Search words:** "program do faktur dla [scaffolding companies, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Erect and dismantle as a fixed price, weekly hire after the included period (duplicate the invoice each week), alterations, invoicing main contractors.
-- **Don't:** The template's content (/templates/scaffolding): link it, don't repeat it; features outside BRAND.md §10.
-
 ## I163–I169 in Polish
 
-[ ] Cleaning, waste and property services · 0/3 live in pl
+[ ] Cleaning, waste and property services · 0/2 live in pl
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -3630,17 +2796,9 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per haul, tonnage overages, extra days, prohibited items, invoicing after the dump ticket comes back. Honest: no dispatch or container tracking.
 - **Don't:** The template's content (/templates/dumpster-rental): link it, don't repeat it; features outside BRAND.md §10.
 
-### I169-pl · /industries/appraisers → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for appraisers](../industries.md#i169--industriesappraisers) (planned: write the English page first)
-- **Search words:** "program do faktur dla [appraisers, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Private appraisals invoiced on delivery, AMC and lender orders, rush fees, the licence number.
-- **Don't:** The template's content (/templates/appraisal): link it, don't repeat it; features outside BRAND.md §10.
-
 ## I170–I179 in Polish
 
-[ ] Auto shops and transport · 0/8 live in pl
+[ ] Auto shops and transport · 0/3 live in pl
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -3652,14 +2810,6 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Insurance jobs with deductibles and supplements, customer-pay work, sublets, invoicing at pickup. Honest: no estimating software (CCC, Mitchell).
 - **Don't:** The template's content (/templates/auto-body, /templates/paintless-dent-repair): link it, don't repeat it; features outside BRAND.md §10.
 
-### I171-pl · /industries/auto-glass-shops → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for auto glass shops](../industries.md#i171--industriesauto-glass-shops) (planned: write the English page first)
-- **Search words:** "program do faktur dla [auto glass shops, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Mobile installs, insurance claims and deductibles, calibration lines, invoicing at the car.
-- **Don't:** The template's content (/templates/auto-glass): link it, don't repeat it; features outside BRAND.md §10.
-
 ### I172-pl · /industries/tire-shops → Polish
 
 - [ ] **Live in pl**
@@ -3667,30 +2817,6 @@
 - **Search words:** "program do faktur dla [tire shops, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Tyres, mounting, disposal fees, seasonal changeovers and storage (EU), fleet accounts monthly.
 - **Don't:** The template's content (/templates/tire-service): link it, don't repeat it; features outside BRAND.md §10.
-
-### I173-pl · /industries/window-tint-shops → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for window tint shops](../industries.md#i173--industrieswindow-tint-shops) (planned: write the English page first)
-- **Search words:** "program do faktur dla [window tint shops, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Vehicle and residential film, warranties by film, dealer accounts billed weekly.
-- **Don't:** The template's content (/templates/window-tinting): link it, don't repeat it; features outside BRAND.md §10.
-
-### I174-pl · /industries/pdr-technicians → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for pdr technicians](../industries.md#i174--industriespdr-technicians) (planned: write the English page first)
-- **Search words:** "program do faktur dla [pdr technicians, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hail work for dealers and body shops, per-panel pricing from a dent matrix, travelling hail teams invoicing from the road.
-- **Don't:** The template's content (/templates/paintless-dent-repair): link it, don't repeat it; features outside BRAND.md §10.
-
-### I175-pl · /industries/heavy-equipment-mechanics → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for heavy equipment mechanics](../industries.md#i175--industriesheavy-equipment-mechanics) (planned: write the English page first)
-- **Search words:** "program do faktur dla [heavy equipment mechanics, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Field calls with travel time, machine hours and serials, parts, invoicing on site so the customer signs off the job.
-- **Don't:** The template's content (/templates/heavy-equipment-repair): link it, don't repeat it; features outside BRAND.md §10.
 
 ### I177-pl · /industries/freight-brokers → Polish
 
@@ -3700,17 +2826,9 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Invoicing shippers per load with accessorials, after the POD. Honest: no TMS, load board or carrier payments.
 - **Don't:** The template's content (/templates/freight-broker): link it, don't repeat it; features outside BRAND.md §10.
 
-### I179-pl · /industries/flight-instructors → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for flight instructors](../industries.md#i179--industriesflight-instructors) (planned: write the English page first)
-- **Search words:** "program do faktur dla [flight instructors, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Independent instructors: flight and ground hours, aircraft time if renting your own plane, invoices after each lesson or weekly.
-- **Don't:** The template's content (/templates/flight-instruction): link it, don't repeat it; features outside BRAND.md §10.
-
 ## I180–I190 in Polish
 
-[ ] Professional services · 0/8 live in pl
+[ ] Professional services · 0/6 live in pl
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -3746,14 +2864,6 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Weekly invoices from approved timesheets per client. Honest: no timesheets or payroll; small agencies with a few clients.
 - **Don't:** The template's content (/templates/staffing-agency): link it, don't repeat it; features outside BRAND.md §10.
 
-### I184-pl · /industries/mediators → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for mediators](../industries.md#i184--industriesmediators) (planned: write the English page first)
-- **Search words:** "program do faktur dla [mediators, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Sessions split between parties (one invoice each), prep time, agreements.
-- **Don't:** The template's content (/templates/mediation): link it, don't repeat it; features outside BRAND.md §10.
-
 ### I188-pl · /industries/msps → Polish
 
 - [ ] **Live in pl**
@@ -3770,35 +2880,11 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Small consulting engineers: inspection fees, project phases, stamped drawings, reimbursables.
 - **Don't:** The template's content (/templates/engineering): link it, don't repeat it; features outside BRAND.md §10.
 
-### I190-pl · /industries/environmental-consultants → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for environmental consultants](../industries.md#i190--industriesenvironmental-consultants) (planned: write the English page first)
-- **Search words:** "program do faktur dla [environmental consultants, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Phase I/II reports as fixed fees, lab costs passed through, project numbers for lenders.
-- **Don't:** The template's content (/templates/environmental-consulting): link it, don't repeat it; features outside BRAND.md §10.
-
 ## I191–I200 in Polish
 
-[ ] Events, food and travel · 0/10 live in pl
+[ ] Events, food and travel · 0/5 live in pl
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
-
-### I191-pl · /industries/balloon-artists → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for balloon artists](../industries.md#i191--industriesballoon-artists) (planned: write the English page first)
-- **Search words:** "program do faktur dla [balloon artists, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposits on booking, garlands per foot, delivery and teardown, invoicing on site.
-- **Don't:** The template's content (/templates/balloon-decor): link it, don't repeat it; features outside BRAND.md §10.
-
-### I192-pl · /industries/entertainers → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for entertainers](../industries.md#i192--industriesentertainers) (planned: write the English page first)
-- **Search words:** "program do faktur dla [entertainers, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Shows per booking, deposits, travel, corporate POs; invoices sent from the venue.
-- **Don't:** The template's content (/templates/entertainer, /templates/face-painting): link it, don't repeat it; features outside BRAND.md §10.
 
 ### I193-pl · /industries/travel-agents → Polish
 
@@ -3816,14 +2902,6 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Private tours and agency bookings, group tiers, entrance fees passed on. Honest: no booking system.
 - **Don't:** The template's content (/templates/tour-guide): link it, don't repeat it; features outside BRAND.md §10.
 
-### I195-pl · /industries/meal-prep-businesses → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for meal prep businesses](../industries.md#i195--industriesmeal-prep-businesses) (planned: write the English page first)
-- **Search words:** "program do faktur dla [meal prep businesses, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Weekly plans by duplicating the invoice, corporate orders, delivery fees.
-- **Don't:** The template's content (/templates/meal-prep): link it, don't repeat it; features outside BRAND.md §10.
-
 ### I196-pl · /industries/food-trucks → Polish
 
 - [ ] **Live in pl**
@@ -3832,14 +2910,6 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Private events with minimums and deposits; the POS handles walk-up sales.
 - **Don't:** The template's content (/templates/food-truck): link it, don't repeat it; features outside BRAND.md §10.
 
-### I197-pl · /industries/event-decorators → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for event decorators](../industries.md#i197--industriesevent-decorators) (planned: write the English page first)
-- **Search words:** "program do faktur dla [event decorators, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Design fees, rental items from stock, damage and loss, deposits and balances.
-- **Don't:** The template's content (/templates/event-decor): link it, don't repeat it; features outside BRAND.md §10.
-
 ### I198-pl · /industries/wedding-vendors → Polish
 
 - [ ] **Live in pl**
@@ -3847,14 +2917,6 @@
 - **Search words:** "program do faktur dla [wedding vendors, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The umbrella page for wedding businesses (planners, florists, DJs, photographers, decorators): deposit at booking, balance before the date, a final invoice that subtracts the deposit. Link each trade's page.
 - **Don't:** The template's content (/templates/deposit-invoice, /templates/final-invoice): link it, don't repeat it; features outside BRAND.md §10.
-
-### I199-pl · /industries/bartenders → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for bartenders](../industries.md#i199--industriesbartenders) (planned: write the English page first)
-- **Search words:** "program do faktur dla [bartenders, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Event packages per guest or per hour, licensing (hedge), gratuity lines.
-- **Don't:** The template's content (/templates/bartending): link it, don't repeat it; features outside BRAND.md §10.
 
 ### I200-pl · /industries/event-venues → Polish
 
@@ -3866,7 +2928,7 @@
 
 ## I201–I209 in Polish
 
-[ ] Creative and media · 0/9 live in pl
+[ ] Creative and media · 0/2 live in pl
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -3878,54 +2940,6 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Small production companies: shoot days, crew and kit, post-production milestones, POs and job numbers.
 - **Don't:** The template's content (/templates/film-production): link it, don't repeat it; features outside BRAND.md §10.
 
-### I202-pl · /industries/animators → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for animators](../industries.md#i202--industriesanimators) (planned: write the English page first)
-- **Search words:** "program do faktur dla [animators, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per project or per second, revision rounds, usage rights, international studio clients.
-- **Don't:** The template's content (/templates/animation): link it, don't repeat it; features outside BRAND.md §10.
-
-### I203-pl · /industries/3d-artists → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for 3d artists](../industries.md#i203--industries3d-artists) (planned: write the English page first)
-- **Search words:** "program do faktur dla [3d artists, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per render or per animation second, architects and agencies as clients, rush fees.
-- **Don't:** The template's content (/templates/3d-rendering): link it, don't repeat it; features outside BRAND.md §10.
-
-### I204-pl · /industries/fashion-designers → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for fashion designers](../industries.md#i204--industriesfashion-designers) (planned: write the English page first)
-- **Search words:** "program do faktur dla [fashion designers, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Design fees, samples, production runs with fabric deposits, wholesale orders.
-- **Don't:** The template's content (/templates/fashion-design): link it, don't repeat it; features outside BRAND.md §10.
-
-### I205-pl · /industries/fashion-stylists → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for fashion stylists](../industries.md#i205--industriesfashion-stylists) (planned: write the English page first)
-- **Search words:** "program do faktur dla [fashion stylists, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Shoot days, prep days, wardrobe budgets passed on with receipts.
-- **Don't:** The template's content (/templates/stylist, /templates/personal-shopper): link it, don't repeat it; features outside BRAND.md §10.
-
-### I206-pl · /industries/actors → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for actors](../industries.md#i206--industriesactors) (planned: write the English page first)
-- **Search words:** "program do faktur dla [actors, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Day rates, buyouts, the agent's commission, expenses; invoices in the production's currency.
-- **Don't:** The template's content (/templates/actor): link it, don't repeat it; features outside BRAND.md §10.
-
-### I207-pl · /industries/models → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for models](../industries.md#i207--industriesmodels) (planned: write the English page first)
-- **Search words:** "program do faktur dla [models, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Bookings with usage, overtime and travel, direct clients vs agency bookings.
-- **Don't:** The template's content (/templates/model): link it, don't repeat it; features outside BRAND.md §10.
-
 ### I208-pl · /industries/creative-agencies → Polish
 
 - [ ] **Live in pl**
@@ -3934,17 +2948,9 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Small branding and design studios: project milestones, retainers, third-party costs. Distinct from marketing agencies (/industries/marketing-agencies: link).
 - **Don't:** The template's content (/templates/milestone-invoice, /templates/retainer-invoice): link it, don't repeat it; features outside BRAND.md §10.
 
-### I209-pl · /industries/game-developers → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for game developers](../industries.md#i209--industriesgame-developers) (planned: write the English page first)
-- **Search words:** "program do faktur dla [game developers, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Contract work for studios, milestones with publishers, asset sales.
-- **Don't:** The template's content (/templates/game-development): link it, don't repeat it; features outside BRAND.md §10.
-
 ## I210–I220 in Polish
 
-[ ] Health, wellness and beauty · 0/11 live in pl
+[ ] Health, wellness and beauty · 0/2 live in pl
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -3964,81 +2970,9 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Cash-pay practices, packages, superbills for insurance (link /templates/therapy).
 - **Don't:** The template's content (/templates/chiropractic): link it, don't repeat it; features outside BRAND.md §10.
 
-### I212-pl · /industries/acupuncturists → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for acupuncturists](../industries.md#i212--industriesacupuncturists) (planned: write the English page first)
-- **Search words:** "program do faktur dla [acupuncturists, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Sessions and herbs, superbills for clients who claim (link).
-- **Don't:** The template's content (/templates/acupuncture): link it, don't repeat it; features outside BRAND.md §10.
-
-### I213-pl · /industries/speech-therapists → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for speech therapists](../industries.md#i213--industriesspeech-therapists) (planned: write the English page first)
-- **Search words:** "program do faktur dla [speech therapists, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Private clients and school contracts, evaluations, teletherapy sessions.
-- **Don't:** The template's content (/templates/speech-therapy): link it, don't repeat it; features outside BRAND.md §10.
-
-### I214-pl · /industries/occupational-therapists → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for occupational therapists](../industries.md#i214--industriesoccupational-therapists) (planned: write the English page first)
-- **Search words:** "program do faktur dla [occupational therapists, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Assessments, reports for funders, home visits with mileage.
-- **Don't:** The template's content (/templates/occupational-therapy): link it, don't repeat it; features outside BRAND.md §10.
-
-### I215-pl · /industries/locums → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for locums](../industries.md#i215--industrieslocums) (planned: write the English page first)
-- **Search words:** "program do faktur dla [locums, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Sessions across practices, monthly invoices per practice, registration numbers; pension and tax notes hedged.
-- **Don't:** The template's content (/templates/locum): link it, don't repeat it; features outside BRAND.md §10.
-
-### I216-pl · /industries/nurses → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for nurses](../industries.md#i216--industriesnurses) (planned: write the English page first)
-- **Search words:** "program do faktur dla [nurses, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Shifts per facility or private client, mileage, licence numbers.
-- **Don't:** The template's content (/templates/nursing): link it, don't repeat it; features outside BRAND.md §10.
-
-### I217-pl · /industries/midwives → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for midwives](../industries.md#i217--industriesmidwives) (planned: write the English page first)
-- **Search words:** "program do faktur dla [midwives, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Care packages in stages, birth supplies, payment plans; insurance billing differs by country (hedge).
-- **Don't:** The template's content (/templates/midwife, /templates/lactation-consultant): link it, don't repeat it; features outside BRAND.md §10.
-
-### I218-pl · /industries/holistic-practitioners → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for holistic practitioners](../industries.md#i218--industriesholistic-practitioners) (planned: write the English page first)
-- **Search words:** "program do faktur dla [holistic practitioners, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Reiki, hypnotherapy, sound healing and similar: sessions, packages, classes; no health claims.
-- **Don't:** The template's content (/templates/reiki, /templates/hypnotherapy, /templates/sleep-consultant): link it, don't repeat it; features outside BRAND.md §10.
-
-### I219-pl · /industries/spray-tan-artists → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for spray tan artists](../industries.md#i219--industriesspray-tan-artists) (planned: write the English page first)
-- **Search words:** "program do faktur dla [spray tan artists, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Mobile sessions, bridal parties, packages.
-- **Don't:** The template's content (/templates/spray-tanning): link it, don't repeat it; features outside BRAND.md §10.
-
-### I220-pl · /industries/pmu-artists → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for pmu artists](../industries.md#i220--industriespmu-artists) (planned: write the English page first)
-- **Search words:** "program do faktur dla [pmu artists, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposits to book, touch-ups, consent handled separately.
-- **Don't:** The template's content (/templates/microblading): link it, don't repeat it; features outside BRAND.md §10.
-
 ## I221–I230 in Polish
 
-[ ] Education and childcare · 0/9 live in pl
+[ ] Education and childcare · 0/3 live in pl
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -4058,14 +2992,6 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): UK and EU home-based childminders: hours per child, funded hours vs paid hours (hedge), meals and outings.
 - **Don't:** The template's content (/templates/daycare, /templates/after-school-program): link it, don't repeat it; features outside BRAND.md §10.
 
-### I224-pl · /industries/summer-camps → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for summer camps](../industries.md#i224--industriessummer-camps) (planned: write the English page first)
-- **Search words:** "program do faktur dla [summer camps, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Weekly registrations, deposits, extended care. Honest: no registration forms.
-- **Don't:** The template's content (/templates/summer-camp): link it, don't repeat it; features outside BRAND.md §10.
-
 ### I225-pl · /industries/language-teachers → Polish
 
 - [ ] **Live in pl**
@@ -4074,49 +3000,9 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Lesson packages, company classes, online students abroad (currencies).
 - **Don't:** The template's content (/templates/language-lessons): link it, don't repeat it; features outside BRAND.md §10.
 
-### I226-pl · /industries/corporate-trainers → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for corporate trainers](../industries.md#i226--industriescorporate-trainers) (planned: write the English page first)
-- **Search words:** "program do faktur dla [corporate trainers, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Day rates, per-participant fees, materials, POs.
-- **Don't:** The template's content (/templates/corporate-training): link it, don't repeat it; features outside BRAND.md §10.
-
-### I227-pl · /industries/speakers → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for speakers](../industries.md#i227--industriesspeakers) (planned: write the English page first)
-- **Search words:** "program do faktur dla [speakers, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposits and balances, travel, bureau commissions.
-- **Don't:** The template's content (/templates/public-speaking): link it, don't repeat it; features outside BRAND.md §10.
-
-### I228-pl · /industries/riding-instructors → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for riding instructors](../industries.md#i228--industriesriding-instructors) (planned: write the English page first)
-- **Search words:** "program do faktur dla [riding instructors, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Lesson packages, horse use, show coaching.
-- **Don't:** The template's content (/templates/horse-riding-lessons): link it, don't repeat it; features outside BRAND.md §10.
-
-### I229-pl · /industries/martial-arts-schools → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for martial arts schools](../industries.md#i229--industriesmartial-arts-schools) (planned: write the English page first)
-- **Search words:** "program do faktur dla [martial arts schools, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Monthly memberships (duplicate), belt tests, gear. Honest: no automatic membership billing.
-- **Don't:** The template's content (/templates/martial-arts): link it, don't repeat it; features outside BRAND.md §10.
-
-### I230-pl · /industries/cpr-instructors → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for cpr instructors](../industries.md#i230--industriescpr-instructors) (planned: write the English page first)
-- **Search words:** "program do faktur dla [cpr instructors, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Workplace classes per participant, certification card fees.
-- **Don't:** The template's content (/templates/cpr-training): link it, don't repeat it; features outside BRAND.md §10.
-
 ## I231–I239 in Polish
 
-[ ] Animals, farms and outdoors · 0/9 live in pl
+[ ] Animals, farms and outdoors · 0/1 live in pl
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -4128,83 +3014,11 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Takes 'dog grooming invoice' from /industries/pet-care (dog walkers and sitters stay there): per dog by size and coat, add-ons, mobile vans invoicing in the driveway.
 - **Don't:** The template's content (/templates/dog-grooming): link it, don't repeat it; features outside BRAND.md §10.
 
-### I232-pl · /industries/kennels → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for kennels](../industries.md#i232--industrieskennels) (planned: write the English page first)
-- **Search words:** "program do faktur dla [kennels, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Nightly stays, holiday surcharges, daycare days, invoicing at checkout. Honest: no booking calendar.
-- **Don't:** The template's content (/templates/pet-boarding): link it, don't repeat it; features outside BRAND.md §10.
-
-### I233-pl · /industries/farriers → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for farriers](../industries.md#i233--industriesfarriers) (planned: write the English page first)
-- **Search words:** "program do faktur dla [farriers, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Barn visits with several horses (one invoice per owner), shoeing cycles every 6–8 weeks by duplicating the invoice.
-- **Don't:** The template's content (/templates/farrier): link it, don't repeat it; features outside BRAND.md §10.
-
-### I234-pl · /industries/stables → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for stables](../industries.md#i234--industriesstables) (planned: write the English page first)
-- **Search words:** "program do faktur dla [stables, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Monthly board per horse (duplicate), extras, farrier and vet costs passed on.
-- **Don't:** The template's content (/templates/horse-boarding): link it, don't repeat it; features outside BRAND.md §10.
-
-### I235-pl · /industries/horse-trainers → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for horse trainers](../industries.md#i235--industrieshorse-trainers) (planned: write the English page first)
-- **Search words:** "program do faktur dla [horse trainers, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Training board per month, rides per week, shows and hauling.
-- **Don't:** The template's content (/templates/horse-boarding, /templates/horse-riding-lessons): link it, don't repeat it; features outside BRAND.md §10.
-
-### I236-pl · /industries/outfitters → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for outfitters](../industries.md#i236--industriesoutfitters) (planned: write the English page first)
-- **Search words:** "program do faktur dla [outfitters, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposits a season ahead, trophy fees, lodging; invoicing from camp.
-- **Don't:** The template's content (/templates/hunting-guide): link it, don't repeat it; features outside BRAND.md §10.
-
-### I237-pl · /industries/fishing-charters → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for fishing charters](../industries.md#i237--industriesfishing-charters) (planned: write the English page first)
-- **Search words:** "program do faktur dla [fishing charters, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Trip deposits, balances on the dock, fuel surcharges.
-- **Don't:** The template's content (/templates/fishing-charter): link it, don't repeat it; features outside BRAND.md §10.
-
-### I238-pl · /industries/custom-harvesters → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for custom harvesters](../industries.md#i238--industriescustom-harvesters) (planned: write the English page first)
-- **Search words:** "program do faktur dla [custom harvesters, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per acre or hectare, hauling, fuel; invoicing farmers field by field (Lohnunternehmer, loonwerker in the local versions).
-- **Don't:** The template's content (/templates/custom-harvesting): link it, don't repeat it; features outside BRAND.md §10.
-
-### I239-pl · /industries/loggers → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice app for loggers](../industries.md#i239--industriesloggers) (planned: write the English page first)
-- **Search words:** "program do faktur dla [loggers, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Timber sales settlements, per-tonne hauling, firewood sales.
-- **Don't:** The template's content (/templates/logging, /templates/firewood, /templates/land-clearing): link it, don't repeat it; features outside BRAND.md §10.
-
 ## B1–B20 in Polish
 
-[ ] Billing types I · 0/20 live in pl
+[ ] Billing types I · 0/17 live in pl
 
 - **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B1-pl · /templates/photography-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [photography deposit invoice](../billing.md#b1--templatesphotography-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "photography deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The deposit (retainer) invoice a photographer sends when a client books a date: what it secures (the date, prep time), usual sizes (25–50%), non-refundable wording and the cancellation and reschedule policy, due before the date is held. Sample: a wedding booking deposit. Show how the balance invoice later lists the deposit as a negative line. FAQs: deposit vs retainer, refundable or not, rescheduling, how it appears on the final invoice.
-- **Don't:** General photography invoice fields, usage rights and licensing (owned by /templates/photography): one sentence and a link.
 
 ### B2-pl · /templates/catering-deposit-invoice → Polish
 
@@ -4237,14 +3051,6 @@
 - **Search words:** the Polish term for "painting deposit invoice"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The deposit a painter takes for paint and the booked days: color selection before ordering, change orders after the deposit, interior vs exterior weather terms. Sample: an exterior repaint deposit.
 - **Don't:** Per-room and per-square-foot pricing, prep lines (owned by /templates/painting).
-
-### B6-pl · /templates/dj-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [dj deposit invoice](../billing.md#b6--templatesdj-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "dj deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The date-hold deposit for a DJ booking: deposit size, what it covers, non-refundable terms, balance due before the event, overtime rate agreed in advance. Sample: a wedding DJ deposit.
-- **Don't:** Full DJ invoice lines (hours, equipment, travel; owned by /templates/dj).
 
 ### B7-pl · /templates/construction-progress-invoice → Polish
 
@@ -4301,14 +3107,6 @@
 - **Search words:** the Polish term for "bookkeeping hourly invoice"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hourly bookkeeping: catch-up and clean-up work billed by the hour vs the usual monthly fixed fee, what to list per entry, year-end extras. Sample: a catch-up project of 3 months of books.
 - **Don't:** The monthly fixed-fee bookkeeping invoice (owned by /templates/bookkeeping).
-
-### B14-pl · /templates/plumbing-labor-and-materials-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [plumbing labor and materials invoice](../billing.md#b14--templatesplumbing-labor-and-materials-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "plumbing labor and materials invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Separating labor and parts: labor as hours × rate or a flat fee, each part on its own line, markup on parts (be transparent), parts vs workmanship warranty; sales tax on parts vs labor differs by state, and the app applies one tax rate per invoice (say how to handle it). Sample: a water heater replacement.
-- **Don't:** General plumbing invoice fields (owned by /templates/plumbing).
 
 ### B15-pl · /templates/electrical-labor-and-materials-invoice → Polish
 
@@ -4524,1180 +3322,6 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Weekly visits per month, chemicals, repairs extra; duplicate monthly.
 - **Don't:** General fields of the trade (owned by /templates/pool-service): one sentence and a link.
 
-## B41–B60 in Polish
-
-[ ] Billing types III · 0/19 live in pl
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B41-pl · /templates/monthly-lawn-care-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [monthly lawn care invoice](../billing.md#b41--templatesmonthly-lawn-care-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "monthly lawn care invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Visits per month, seasonal extras; duplicate monthly.
-- **Don't:** General fields of the trade (owned by /templates/landscaping): one sentence and a link.
-
-### B42-pl · /templates/commercial-cleaning-monthly-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [monthly cleaning invoice](../billing.md#b42--templatescommercial-cleaning-monthly-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "monthly cleaning invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The monthly contract price, extra services, supplies.
-- **Don't:** General fields of the trade (owned by /templates/cleaning-services): one sentence and a link.
-
-### B43-pl · /templates/seasonal-snow-removal-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [seasonal snow removal invoice](../billing.md#b43--templatesseasonal-snow-removal-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "seasonal snow removal invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Seasonal contract vs per push, installments.
-- **Don't:** General fields of the trade (owned by /templates/snow-removal): one sentence and a link.
-
-### B44-pl · /templates/quarterly-pest-control-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [quarterly pest control invoice](../billing.md#b44--templatesquarterly-pest-control-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "quarterly pest control invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The plan price per quarter, callbacks included.
-- **Don't:** General fields of the trade (owned by /templates/pest-control): one sentence and a link.
-
-### B45-pl · /templates/personal-training-package-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [personal training package invoice](../billing.md#b45--templatespersonal-training-package-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "personal training package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Prepaid packs, sessions used, expiry.
-- **Don't:** General fields of the trade (owned by /templates/personal-training): one sentence and a link.
-
-### B46-pl · /templates/dog-training-package-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [dog training package invoice](../billing.md#b46--templatesdog-training-package-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "dog training package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Packages and board-and-train.
-- **Don't:** General fields of the trade (owned by /templates/dog-training): one sentence and a link.
-
-### B47-pl · /templates/monthly-music-lesson-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [monthly music lesson invoice](../billing.md#b47--templatesmonthly-music-lesson-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "monthly music lesson invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Lessons per month, missed lessons, recital fees.
-- **Don't:** General fields of the trade (owned by /templates/music-lessons): one sentence and a link.
-
-### B48-pl · /templates/photography-final-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [photography final invoice](../billing.md#b48--templatesphotography-final-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "photography final invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The balance after the deposit, extras, gallery delivery on payment.
-- **Don't:** General fields of the trade (owned by /templates/photography): one sentence and a link.
-
-### B49-pl · /templates/videography-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [videography deposit invoice](../billing.md#b49--templatesvideography-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "videography deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The date-hold deposit, balance before delivery.
-- **Don't:** General fields of the trade (owned by /templates/videography): one sentence and a link.
-
-### B50-pl · /templates/catering-final-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [catering final invoice](../billing.md#b50--templatescatering-final-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "catering final invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The final headcount, extras, the deposit subtracted.
-- **Don't:** General fields of the trade (owned by /templates/catering): one sentence and a link.
-
-### B51-pl · /templates/emergency-plumbing-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [emergency plumbing invoice](../billing.md#b51--templatesemergency-plumbing-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "emergency plumbing invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): After-hours rates, call-out fee, temporary fixes.
-- **Don't:** General fields of the trade (owned by /templates/plumbing): one sentence and a link.
-
-### B52-pl · /templates/hvac-maintenance-plan-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [hvac maintenance plan invoice](../billing.md#b52--templateshvac-maintenance-plan-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "hvac maintenance plan invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The yearly plan, visits included, discounts on repairs.
-- **Don't:** General fields of the trade (owned by /templates/hvac): one sentence and a link.
-
-### B53-pl · /templates/electrician-service-call-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [electrician service call invoice](../billing.md#b53--templateselectrician-service-call-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "electrician service call invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The trip and diagnostic fee, credited if hired.
-- **Don't:** General fields of the trade (owned by /templates/electrician): one sentence and a link.
-
-### B54-pl · /templates/appliance-repair-service-call-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [appliance repair service call invoice](../billing.md#b54--templatesappliance-repair-service-call-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "appliance repair service call invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The diagnostic fee, parts ordered, second visit.
-- **Don't:** General fields of the trade (owned by /templates/appliance-repair): one sentence and a link.
-
-### B55-pl · /templates/emergency-locksmith-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [emergency locksmith invoice](../billing.md#b55--templatesemergency-locksmith-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "emergency locksmith invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): After-hours call-out, lockout vs rekey.
-- **Don't:** General fields of the trade (owned by /templates/locksmith): one sentence and a link.
-
-### B56-pl · /templates/moving-hourly-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [moving hourly invoice](../billing.md#b56--templatesmoving-hourly-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "moving hourly invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Crew size × hours, travel time, minimums.
-- **Don't:** General fields of the trade (owned by /templates/moving): one sentence and a link.
-
-### B58-pl · /templates/graphic-design-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [graphic design deposit invoice](../billing.md#b58--templatesgraphic-design-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "graphic design deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Same fields as the templates, with a sample invoice of this billing type; link the trade's template both ways. 50% upfront, rounds of revisions, files on final payment.
-- **Don't:** General fields of the trade (owned by /templates/freelance-design): one sentence and a link.
-
-### B59-pl · /templates/virtual-assistant-retainer-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [virtual assistant retainer invoice](../billing.md#b59--templatesvirtual-assistant-retainer-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "virtual assistant retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Monthly hours block, rollover, overage.
-- **Don't:** General fields of the trade (owned by /templates/virtual-assistant): one sentence and a link.
-
-### B60-pl · /templates/handyman-labor-and-materials-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [handyman labor and materials invoice](../billing.md#b60--templateshandyman-labor-and-materials-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "handyman labor and materials invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Materials at cost or markup, labor, trip charge.
-- **Don't:** General fields of the trade (owned by /templates/handyman): one sentence and a link.
-
-## B61–B71 in Polish
-
-[ ] Deposits: events and weddings · 0/11 live in pl
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B61-pl · /templates/photo-booth-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [photo booth deposit invoice](../billing.md#b61--templatesphoto-booth-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "photo booth deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A booking fee to hold the date (often non-refundable), the package and hours, the balance due before the event; the final invoice subtracts it.
-- **Don't:** General fields of the trade (owned by /templates/photo-booth-rental): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B62-pl · /templates/party-rental-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [party rental deposit invoice](../billing.md#b62--templatesparty-rental-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "party rental deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Two kinds on one page: the booking deposit (part of the price) and the refundable damage deposit (returned after inspection) — keep them on separate lines.
-- **Don't:** General fields of the trade (owned by /templates/party-rentals): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B63-pl · /templates/wedding-officiant-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [wedding officiant deposit invoice](../billing.md#b63--templateswedding-officiant-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "wedding officiant deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The retainer that holds the date, rehearsal and travel later, the balance before the ceremony.
-- **Don't:** General fields of the trade (owned by /templates/wedding-officiant): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B64-pl · /templates/venue-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [venue deposit invoice](../billing.md#b64--templatesvenue-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "venue deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Booking deposit plus the separate security deposit, the payment schedule to the event date, cancellation tiers by notice.
-- **Don't:** General fields of the trade (owned by /templates/event-venue): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B65-pl · /templates/balloon-decor-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [balloon decor deposit invoice](../billing.md#b65--templatesballoon-decor-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "balloon decor deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Same fields as the templates, with a sample invoice of this billing type; link the trade's template both ways and the general /templates/deposit-invoice up. 50% to book (balloons are bought for the order), the balance on delivery, rush orders paid in full.
-- **Don't:** General fields of the trade (owned by /templates/balloon-decor): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B66-pl · /templates/bartending-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [bartending deposit invoice](../billing.md#b66--templatesbartending-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "bartending deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit to book staff and stock, the final headcount date, the balance before the event.
-- **Don't:** General fields of the trade (owned by /templates/bartending): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B67-pl · /templates/limo-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [limo deposit invoice](../billing.md#b67--templateslimo-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "limo deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit on the booking, the minimum hours, overtime and gratuity settled on the final invoice.
-- **Don't:** General fields of the trade (owned by /templates/limousine-service): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B68-pl · /templates/entertainer-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [entertainer deposit invoice](../billing.md#b68--templatesentertainer-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "entertainer deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The deposit in the performance agreement, cancellation by notice period, the balance on the day.
-- **Don't:** General fields of the trade (owned by /templates/entertainer): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B69-pl · /templates/food-truck-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [food truck deposit invoice](../billing.md#b69--templatesfood-truck-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "food truck deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit against the guaranteed minimum, the final guest count, the balance after the event if sales fall short.
-- **Don't:** General fields of the trade (owned by /templates/food-truck): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B70-pl · /templates/event-decor-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [event decor deposit invoice](../billing.md#b70--templatesevent-decor-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "event decor deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A design fee plus a deposit for rentals and florals bought in, the balance two weeks before, the damage deposit on its own line.
-- **Don't:** General fields of the trade (owned by /templates/event-decor): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B71-pl · /templates/wedding-invitation-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [wedding invitation deposit invoice](../billing.md#b71--templateswedding-invitation-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "wedding invitation deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The design deposit, approval of proofs, the balance before printing (custom print can't be returned).
-- **Don't:** General fields of the trade (owned by /templates/wedding-invitations): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-## B72–B84 in Polish
-
-[ ] Deposits: custom and made-to-order work · 0/13 live in pl
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B72-pl · /templates/custom-furniture-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [custom furniture deposit invoice](../billing.md#b72--templatescustom-furniture-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "custom furniture deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Same fields as the templates, with a sample invoice of this billing type; link the trade's template both ways and the general /templates/deposit-invoice up. 50% to start (materials), the balance on delivery, changes after approval as a new line.
-- **Don't:** General fields of the trade (owned by /templates/custom-furniture): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B73-pl · /templates/cabinet-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [cabinet deposit invoice](../billing.md#b73--templatescabinet-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "cabinet deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit when the cabinets are ordered (lead time), the install invoice later, what happens if the client cancels after ordering.
-- **Don't:** General fields of the trade (owned by /templates/cabinet-installation): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B74-pl · /templates/countertop-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [countertop deposit invoice](../billing.md#b74--templatescountertop-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "countertop deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The deposit at templating (the slab is cut to size), the balance at install, sinks and cut-outs on the final invoice.
-- **Don't:** General fields of the trade (owned by /templates/countertop-installation): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B75-pl · /templates/upholstery-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [upholstery deposit invoice](../billing.md#b75--templatesupholstery-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "upholstery deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit for fabric ordered for the piece, the balance on pickup, customer's own material (COM) without a fabric deposit.
-- **Don't:** General fields of the trade (owned by /templates/upholstery): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B76-pl · /templates/custom-jewelry-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [custom jewelry deposit invoice](../billing.md#b76--templatescustom-jewelry-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "custom jewelry deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The deposit covers metal and stones at the day's price, the balance on collection; a resize later as its own invoice.
-- **Don't:** General fields of the trade (owned by /templates/jewelry-making): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B77-pl · /templates/fashion-design-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [fashion design deposit invoice](../billing.md#b77--templatesfashion-design-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "fashion design deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Fabric and pattern deposit, fittings, the balance at the final fitting.
-- **Don't:** General fields of the trade (owned by /templates/fashion-design): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B78-pl · /templates/art-commission-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [art commission deposit invoice](../billing.md#b78--templatesart-commission-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "art commission deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A non-refundable deposit to start the sketch, the balance before delivery of the final file or piece, usage rights stated.
-- **Don't:** General fields of the trade (owned by /templates/art-commission): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B79-pl · /templates/mural-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [mural deposit invoice](../billing.md#b79--templatesmural-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "mural deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The design fee and a deposit for paint and lifts, stage payments on large walls.
-- **Don't:** General fields of the trade (owned by /templates/muralist): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B80-pl · /templates/taxidermy-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [taxidermy deposit invoice](../billing.md#b80--templatestaxidermy-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "taxidermy deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposit at drop-off (often half), the balance at pickup, the unclaimed-mount policy.
-- **Don't:** General fields of the trade (owned by /templates/taxidermy): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B81-pl · /templates/sign-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [sign deposit invoice](../billing.md#b81--templatessign-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "sign deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Same fields as the templates, with a sample invoice of this billing type; link the trade's template both ways and the general /templates/deposit-invoice up. 50% on approval of the proof, the balance on install; permits and install on the final invoice.
-- **Don't:** General fields of the trade (owned by /templates/sign-making): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B82-pl · /templates/window-treatment-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [blinds deposit invoice](../billing.md#b82--templateswindow-treatment-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "blinds deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit when custom blinds or shutters are ordered (made to measure), the balance at install.
-- **Don't:** General fields of the trade (owned by /templates/window-treatments): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B83-pl · /templates/screen-printing-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [screen printing deposit invoice](../billing.md#b83--templatesscreen-printing-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "screen printing deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Same fields as the templates, with a sample invoice of this billing type; link the trade's template both ways and the general /templates/deposit-invoice up. 50% on order (blanks bought), screens and setup in the deposit, the balance on pickup.
-- **Don't:** General fields of the trade (owned by /templates/screen-printing): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B84-pl · /templates/embroidery-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [embroidery deposit invoice](../billing.md#b84--templatesembroidery-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "embroidery deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Digitising fee and a deposit on bulk orders, the balance on delivery.
-- **Don't:** General fields of the trade (owned by /templates/embroidery): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-## B85–B97 in Polish
-
-[ ] Deposits: contractors and home projects · 0/13 live in pl
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B85-pl · /templates/fence-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [fence deposit invoice](../billing.md#b85--templatesfence-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "fence deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit for materials before the dig, the balance on completion; state limits on contractor deposits (hedge: some states cap them).
-- **Don't:** General fields of the trade (owned by /templates/fence-installation): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B86-pl · /templates/deck-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [deck deposit invoice](../billing.md#b86--templatesdeck-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "deck deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposit for lumber or composite, permit fees on their own line, the balance after inspection; deposit caps by state (hedge).
-- **Don't:** General fields of the trade (owned by /templates/deck-building): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B87-pl · /templates/solar-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [solar deposit invoice](../billing.md#b87--templatessolar-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "solar deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The deposit at signing, equipment ordered, the next payments at install and at interconnection (progress: link /templates/solar-installation-progress-invoice).
-- **Don't:** General fields of the trade (owned by /templates/solar-installation): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B88-pl · /templates/siding-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [siding deposit invoice](../billing.md#b88--templatessiding-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "siding deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit for siding ordered by colour, the balance at completion, rot repairs found on site as a new line.
-- **Don't:** General fields of the trade (owned by /templates/siding): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B89-pl · /templates/window-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [window installation deposit invoice](../billing.md#b89--templateswindow-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "window installation deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Custom windows are made to measure: the deposit at ordering, the balance after install.
-- **Don't:** General fields of the trade (owned by /templates/window-installation): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B90-pl · /templates/remodeling-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [remodeling deposit invoice](../billing.md#b90--templatesremodeling-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "remodeling deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The deposit at signing (and its legal cap, hedge), then progress invoices (link the remodeling progress page).
-- **Don't:** General fields of the trade (owned by /templates/remodeling): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B91-pl · /templates/flooring-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [flooring deposit invoice](../billing.md#b91--templatesflooring-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "flooring deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit for material ordered by the box, the balance after install, leftover boxes returned or left.
-- **Don't:** General fields of the trade (owned by /templates/flooring): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B92-pl · /templates/tile-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [tile deposit invoice](../billing.md#b92--templatestile-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "tile deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit for tile and setting materials, the balance at grout and seal.
-- **Don't:** General fields of the trade (owned by /templates/tile-installation): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B93-pl · /templates/foundation-repair-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [foundation repair deposit invoice](../billing.md#b93--templatesfoundation-repair-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "foundation repair deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposit at signing, engineer's report and permits, the balance after the final inspection.
-- **Don't:** General fields of the trade (owned by /templates/foundation-repair): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B94-pl · /templates/well-drilling-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [well drilling deposit invoice](../billing.md#b94--templateswell-drilling-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "well drilling deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A mobilisation deposit, drilling billed per foot after, what's owed for a dry hole.
-- **Don't:** General fields of the trade (owned by /templates/well-drilling): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B95-pl · /templates/masonry-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [masonry deposit invoice](../billing.md#b95--templatesmasonry-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "masonry deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposit for stone or brick ordered, the balance at completion, weather delays.
-- **Don't:** General fields of the trade (owned by /templates/masonry): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B96-pl · /templates/concrete-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [concrete deposit invoice](../billing.md#b96--templatesconcrete-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "concrete deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposit before the pour (the plant is booked), the balance after finishing, extra yards on the final invoice.
-- **Don't:** General fields of the trade (owned by /templates/concrete): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B97-pl · /templates/paving-deposit-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [paving deposit invoice](../billing.md#b97--templatespaving-deposit-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "paving deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposit to book the crew and plant, the balance on completion, tonnage over the estimate.
-- **Don't:** General fields of the trade (owned by /templates/asphalt-paving): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-## B98–B106 in Polish
-
-[ ] Progress invoices: construction trades · 0/9 live in pl
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B98-pl · /templates/excavation-progress-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [excavation progress invoice](../billing.md#b98--templatesexcavation-progress-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "excavation progress invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Monthly progress by quantities (cubic yards moved, trench feet) against the schedule of values, retainage.
-- **Don't:** General fields of the trade (owned by /templates/excavation): one sentence and a link; the general progress invoice (owned by /templates/construction-progress-invoice); any claim that the app tracks deposits, payments or time.
-
-### B99-pl · /templates/solar-installation-progress-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [solar progress invoice](../billing.md#b99--templatessolar-installation-progress-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "solar progress invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Payments at equipment delivery, install complete and interconnection approval; link the deposit page.
-- **Don't:** General fields of the trade (owned by /templates/solar-installation): one sentence and a link; the general progress invoice (owned by /templates/construction-progress-invoice); any claim that the app tracks deposits, payments or time.
-
-### B100-pl · /templates/drywall-progress-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [drywall progress invoice](../billing.md#b100--templatesdrywall-progress-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "drywall progress invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Billing a GC by stage (hang, tape, finish) or % complete, retainage held, change orders by number.
-- **Don't:** General fields of the trade (owned by /templates/drywall): one sentence and a link; the general progress invoice (owned by /templates/construction-progress-invoice); any claim that the app tracks deposits, payments or time.
-
-### B101-pl · /templates/insulation-progress-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [insulation progress invoice](../billing.md#b101--templatesinsulation-progress-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "insulation progress invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Commercial jobs billed by area completed per floor, retainage.
-- **Don't:** General fields of the trade (owned by /templates/insulation): one sentence and a link; the general progress invoice (owned by /templates/construction-progress-invoice); any claim that the app tracks deposits, payments or time.
-
-### B102-pl · /templates/carpentry-progress-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [carpentry progress invoice](../billing.md#b102--templatescarpentry-progress-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "carpentry progress invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Framing and finish carpentry billed by stage to a GC or owner, retainage, extras by change order.
-- **Don't:** General fields of the trade (owned by /templates/carpentry): one sentence and a link; the general progress invoice (owned by /templates/construction-progress-invoice); any claim that the app tracks deposits, payments or time.
-
-### B103-pl · /templates/window-installation-progress-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [window installation progress invoice](../billing.md#b103--templateswindow-installation-progress-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "window installation progress invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Larger jobs: windows installed per floor or elevation against the contract, retainage.
-- **Don't:** General fields of the trade (owned by /templates/window-installation): one sentence and a link; the general progress invoice (owned by /templates/construction-progress-invoice); any claim that the app tracks deposits, payments or time.
-
-### B104-pl · /templates/architect-progress-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [architect progress invoice](../billing.md#b104--templatesarchitect-progress-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "architect progress invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Fees by phase completed (schematic, design development, documents, construction administration) as % of the fee, reimbursables.
-- **Don't:** General fields of the trade (owned by /templates/architect): one sentence and a link; the general progress invoice (owned by /templates/construction-progress-invoice); any claim that the app tracks deposits, payments or time.
-
-### B105-pl · /templates/demolition-progress-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [demolition progress invoice](../billing.md#b105--templatesdemolition-progress-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "demolition progress invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Progress by area demolished and loads hauled, abatement subcontracted, retainage.
-- **Don't:** General fields of the trade (owned by /templates/demolition): one sentence and a link; the general progress invoice (owned by /templates/construction-progress-invoice); any claim that the app tracks deposits, payments or time.
-
-### B106-pl · /templates/fabrication-progress-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [steel fabrication progress invoice](../billing.md#b106--templatesfabrication-progress-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "steel fabrication progress invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Fabrication jobs billed at drawings approved, material purchased, fabrication and erection complete.
-- **Don't:** General fields of the trade (owned by /templates/welding): one sentence and a link; the general progress invoice (owned by /templates/construction-progress-invoice); any claim that the app tracks deposits, payments or time.
-
-## B107–B119 in Polish
-
-[ ] Monthly and seasonal service invoices · 0/13 live in pl
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B107-pl · /templates/monthly-window-cleaning-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [monthly window cleaning invoice](../billing.md#b107--templatesmonthly-window-cleaning-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "monthly window cleaning invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Storefront routes: visits that month, inside or outside, skipped visits credited.
-- **Don't:** General fields of the trade (owned by /templates/window-cleaning): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B108-pl · /templates/monthly-dog-walking-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [monthly dog walking invoice](../billing.md#b108--templatesmonthly-dog-walking-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "monthly dog walking invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Walks per week × weeks, holidays at a higher rate, cancellations inside 24 hours charged.
-- **Don't:** General fields of the trade (owned by /templates/pet-sitting): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B109-pl · /templates/monthly-aquarium-maintenance-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [monthly aquarium maintenance invoice](../billing.md#b109--templatesmonthly-aquarium-maintenance-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "monthly aquarium maintenance invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Visits per month, livestock and supplies as extra lines, emergency visits.
-- **Don't:** General fields of the trade (owned by /templates/aquarium-maintenance): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B110-pl · /templates/monthly-bookkeeping-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [monthly bookkeeping invoice](../billing.md#b110--templatesmonthly-bookkeeping-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "monthly bookkeeping invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A fixed monthly fee by transaction volume, catch-up work and payroll as extras.
-- **Don't:** General fields of the trade (owned by /templates/bookkeeping): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B111-pl · /templates/monthly-seo-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [monthly seo invoice](../billing.md#b111--templatesmonthly-seo-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "monthly seo invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A monthly SEO fee, the deliverables that month, tools passed on, minimum terms.
-- **Don't:** General fields of the trade (owned by /templates/seo-services): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B112-pl · /templates/monthly-security-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [monthly security guard invoice](../billing.md#b112--templatesmonthly-security-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "monthly security guard invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hours per post per month at the contract rate, overtime and holiday rates, extra cover.
-- **Don't:** General fields of the trade (owned by /templates/security-guard): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B113-pl · /templates/property-management-fee-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [property management fee invoice](../billing.md#b113--templatesproperty-management-fee-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "property management fee invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The monthly fee (% of rent collected), leasing fees, maintenance coordination; the owner statement vs the invoice.
-- **Don't:** General fields of the trade (owned by /templates/property-management): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B114-pl · /templates/monthly-dance-class-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [monthly dance class invoice](../billing.md#b114--templatesmonthly-dance-class-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "monthly dance class invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Monthly tuition by classes per week, costume and recital fees, sibling discounts.
-- **Don't:** General fields of the trade (owned by /templates/dance-lessons): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B115-pl · /templates/weekly-home-care-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [weekly home care invoice](../billing.md#b115--templatesweekly-home-care-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "weekly home care invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hours per day × days that week, overnight and weekend rates, mileage for errands.
-- **Don't:** General fields of the trade (owned by /templates/caregiving): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B116-pl · /templates/monthly-courier-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [monthly courier invoice](../billing.md#b116--templatesmonthly-courier-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "monthly courier invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Business accounts: every delivery that month by date and job number, waiting time, fuel surcharge.
-- **Don't:** General fields of the trade (owned by /templates/courier): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B117-pl · /templates/pool-opening-closing-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [pool opening and closing invoice](../billing.md#b117--templatespool-opening-closing-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "pool opening and closing invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Seasonal openings and closings with chemicals, cover handling and winterising; the monthly service invoice is separate.
-- **Don't:** General fields of the trade (owned by /templates/pool-service): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B118-pl · /templates/sprinkler-winterization-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [sprinkler winterization invoice](../billing.md#b118--templatessprinkler-winterization-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "sprinkler winterization invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Autumn blowouts and spring start-ups per zone, repairs found during start-up.
-- **Don't:** General fields of the trade (owned by /templates/irrigation): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B119-pl · /templates/seasonal-gutter-cleaning-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [seasonal gutter cleaning invoice](../billing.md#b119--templatesseasonal-gutter-cleaning-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "seasonal gutter cleaning invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Spring and autumn visits on one contract, billed per visit or as a season.
-- **Don't:** General fields of the trade (owned by /templates/gutter-cleaning): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-## B120–B129 in Polish
-
-[ ] Retainers for professionals · 0/10 live in pl
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B120-pl · /templates/legal-retainer-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [legal retainer invoice](../billing.md#b120--templateslegal-retainer-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "legal retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The advance into the client trust account, hours drawn against it, the remaining balance, replenishment; trust-account rules hedged (no legal advice).
-- **Don't:** General fields of the trade (owned by /templates/attorney): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-### B121-pl · /templates/marketing-retainer-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [marketing agency retainer invoice](../billing.md#b121--templatesmarketing-retainer-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "marketing agency retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A monthly retainer for a scope of work, out-of-scope work billed apart, ad spend not included.
-- **Don't:** General fields of the trade (owned by /templates/marketing-agency): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-### B122-pl · /templates/copywriting-retainer-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [copywriting retainer invoice](../billing.md#b122--templatescopywriting-retainer-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "copywriting retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A monthly number of pieces or words, unused work by the agreement, rush pieces as extras.
-- **Don't:** General fields of the trade (owned by /templates/copywriting): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-### B123-pl · /templates/graphic-design-retainer-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [graphic design retainer invoice](../billing.md#b123--templatesgraphic-design-retainer-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "graphic design retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A monthly block of design hours, the request log as lines, overage at the hourly rate.
-- **Don't:** General fields of the trade (owned by /templates/freelance-design): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-### B124-pl · /templates/ux-retainer-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [ux design retainer invoice](../billing.md#b124--templatesux-retainer-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "ux design retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A monthly product-design retainer by days per month, sprints delivered.
-- **Don't:** General fields of the trade (owned by /templates/ux-design): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-### B125-pl · /templates/private-investigator-retainer-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [private investigator retainer invoice](../billing.md#b125--templatesprivate-investigator-retainer-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "private investigator retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The retainer paid upfront, hours and expenses drawn against it, the refund of what's unused.
-- **Don't:** General fields of the trade (owned by /templates/private-investigator): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-### B126-pl · /templates/financial-advisor-retainer-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [financial advisor retainer invoice](../billing.md#b126--templatesfinancial-advisor-retainer-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "financial advisor retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A flat annual or quarterly retainer for ongoing planning (duplicate each quarter), what's included.
-- **Don't:** General fields of the trade (owned by /templates/financial-advisor): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-### B127-pl · /templates/accounting-retainer-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [accounting retainer invoice](../billing.md#b127--templatesaccounting-retainer-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "accounting retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A fixed monthly fee for a package (bookkeeping review, payroll, quarterly returns), out-of-scope work billed apart.
-- **Don't:** General fields of the trade (owned by /templates/accounting): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-### B128-pl · /templates/expert-witness-retainer-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [expert witness retainer invoice](../billing.md#b128--templatesexpert-witness-retainer-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "expert witness retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The initial retainer, hours drawn against it, deposition and trial days at their own rates.
-- **Don't:** General fields of the trade (owned by /templates/expert-witness): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-### B129-pl · /templates/video-editing-retainer-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [video editing retainer invoice](../billing.md#b129--templatesvideo-editing-retainer-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "video editing retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A monthly number of videos for a creator or brand, extra revisions, rush edits.
-- **Don't:** General fields of the trade (owned by /templates/video-editing): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-## B130–B136 in Polish
-
-[ ] Hourly billing for professionals and care · 0/7 live in pl
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B130-pl · /templates/legal-hourly-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [legal hourly invoice](../billing.md#b130--templateslegal-hourly-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "legal hourly invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Time entries in tenths of an hour per task, rates per lawyer or paralegal, costs advanced; link the retainer page.
-- **Don't:** General fields of the trade (owned by /templates/attorney): one sentence and a link; the general hourly invoice (owned by /templates/hourly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B131-pl · /templates/it-hourly-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [it services hourly invoice](../billing.md#b131--templatesit-hourly-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "it services hourly invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Ad hoc support by the hour with a minimum, remote vs on-site rates, after-hours.
-- **Don't:** General fields of the trade (owned by /templates/it-services): one sentence and a link; the general hourly invoice (owned by /templates/hourly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B132-pl · /templates/translation-hourly-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [translation hourly invoice](../billing.md#b132--templatestranslation-hourly-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "translation hourly invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Work that isn't per word (editing, review, DTP, project management) by the hour; link the per-word page.
-- **Don't:** General fields of the trade (owned by /templates/translation): one sentence and a link; the general hourly invoice (owned by /templates/hourly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B133-pl · /templates/video-editing-hourly-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [video editing hourly invoice](../billing.md#b133--templatesvideo-editing-hourly-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "video editing hourly invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Edit hours by day, revision rounds included, render and export time.
-- **Don't:** General fields of the trade (owned by /templates/video-editing): one sentence and a link; the general hourly invoice (owned by /templates/hourly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B134-pl · /templates/home-care-hourly-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [home care hourly invoice](../billing.md#b134--templateshome-care-hourly-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "home care hourly invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hours per visit with a minimum, rates by time of day, mileage; link the weekly page.
-- **Don't:** General fields of the trade (owned by /templates/caregiving): one sentence and a link; the general hourly invoice (owned by /templates/hourly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B135-pl · /templates/data-analysis-hourly-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [data analysis hourly invoice](../billing.md#b135--templatesdata-analysis-hourly-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "data analysis hourly invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hours per task (cleaning, modelling, dashboards), meetings, tools passed on.
-- **Don't:** General fields of the trade (owned by /templates/data-analysis): one sentence and a link; the general hourly invoice (owned by /templates/hourly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B136-pl · /templates/ux-design-hourly-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [ux design hourly invoice](../billing.md#b136--templatesux-design-hourly-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "ux design hourly invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hours per phase (research, wireframes, testing), workshops at a day rate.
-- **Don't:** General fields of the trade (owned by /templates/ux-design): one sentence and a link; the general hourly invoice (owned by /templates/hourly-invoice); any claim that the app tracks deposits, payments or time.
-
-## B137–B146 in Polish
-
-[ ] Packages: lessons, wellness and coaching · 0/10 live in pl
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B137-pl · /templates/swim-lesson-package-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [swim lesson package invoice](../billing.md#b137--templatesswim-lesson-package-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "swim lesson package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A block of lessons paid upfront, make-ups for missed lessons, pool fees.
-- **Don't:** General fields of the trade (owned by /templates/swim-lessons): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B138-pl · /templates/yoga-class-pack-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [yoga class pack invoice](../billing.md#b138--templatesyoga-class-pack-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "yoga class pack invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Class packs and private series, expiry dates, studio vs private.
-- **Don't:** General fields of the trade (owned by /templates/yoga): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B139-pl · /templates/massage-package-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [massage package invoice](../billing.md#b139--templatesmassage-package-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "massage package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Prepaid series (5 or 10 sessions) at a discount, expiry, sessions used so far.
-- **Don't:** General fields of the trade (owned by /templates/massage-therapy): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B140-pl · /templates/driving-lesson-package-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [driving lesson package invoice](../billing.md#b140--templatesdriving-lesson-package-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "driving lesson package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Blocks of lessons, the test-day fee, missed-lesson charges.
-- **Don't:** General fields of the trade (owned by /templates/driving-instructor): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B141-pl · /templates/riding-lesson-package-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [riding lesson package invoice](../billing.md#b141--templatesriding-lesson-package-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "riding lesson package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Lesson blocks, school horse vs own horse, expiry.
-- **Don't:** General fields of the trade (owned by /templates/horse-riding-lessons): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B142-pl · /templates/nutrition-package-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [nutrition package invoice](../billing.md#b142--templatesnutrition-package-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "nutrition package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A programme (assessment + follow-ups + meal plans) in one or more payments.
-- **Don't:** General fields of the trade (owned by /templates/nutrition): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B143-pl · /templates/facial-package-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [facial package invoice](../billing.md#b143--templatesfacial-package-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "facial package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Treatment series (peels, microneedling) paid upfront, products separate.
-- **Don't:** General fields of the trade (owned by /templates/esthetician): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B144-pl · /templates/coaching-package-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [sports coaching package invoice](../billing.md#b144--templatescoaching-package-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "sports coaching package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Private sessions in blocks, team clinics per player.
-- **Don't:** General fields of the trade (owned by /templates/sports-coaching): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B145-pl · /templates/language-lesson-package-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [language lesson package invoice](../billing.md#b145--templateslanguage-lesson-package-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "language lesson package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Lesson blocks, company courses per participant, materials.
-- **Don't:** General fields of the trade (owned by /templates/language-lessons): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B146-pl · /templates/physiotherapy-package-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [physiotherapy package invoice](../billing.md#b146--templatesphysiotherapy-package-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "physiotherapy package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A treatment plan of sessions paid upfront, health-insurance claims per session (hedge).
-- **Don't:** General fields of the trade (owned by /templates/physiotherapy): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-## B147–B157 in Polish
-
-[ ] Service calls, emergencies and insurance jobs · 0/11 live in pl
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B147-pl · /templates/garage-door-service-call-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [garage door service call invoice](../billing.md#b147--templatesgarage-door-service-call-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "garage door service call invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The service call fee, credited if repaired, parts, after-hours rates.
-- **Don't:** General fields of the trade (owned by /templates/garage-door-repair): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B148-pl · /templates/emergency-towing-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [emergency towing invoice](../billing.md#b148--templatesemergency-towing-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "emergency towing invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hook-up fee, mileage, after-hours and winching, motor club or insurance billing.
-- **Don't:** General fields of the trade (owned by /templates/towing): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B149-pl · /templates/emergency-tree-removal-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [emergency tree removal invoice](../billing.md#b149--templatesemergency-tree-removal-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "emergency tree removal invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Storm call-outs at emergency rates, crane and crew hours, insurance claims (hedge).
-- **Don't:** General fields of the trade (owned by /templates/tree-service): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B150-pl · /templates/emergency-drain-cleaning-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [emergency drain cleaning invoice](../billing.md#b150--templatesemergency-drain-cleaning-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "emergency drain cleaning invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): After-hours call-outs, the trip fee, camera inspection offered after.
-- **Don't:** General fields of the trade (owned by /templates/drain-cleaning): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B151-pl · /templates/emergency-board-up-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [emergency board up invoice](../billing.md#b151--templatesemergency-board-up-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "emergency board up invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Board-up after a break-in or storm, the return visit to glaze, insurance billing.
-- **Don't:** General fields of the trade (owned by /templates/glazier): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B152-pl · /templates/refrigeration-service-call-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [refrigeration service call invoice](../billing.md#b152--templatesrefrigeration-service-call-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "refrigeration service call invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Emergency rates, refrigerant by weight, stock-loss risk noted, the maintenance contract offered.
-- **Don't:** General fields of the trade (owned by /templates/commercial-refrigeration): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B153-pl · /templates/restaurant-equipment-service-call-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [restaurant equipment service call invoice](../billing.md#b153--templatesrestaurant-equipment-service-call-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "restaurant equipment service call invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Trip charge, diagnosis, parts on order and the return visit.
-- **Don't:** General fields of the trade (owned by /templates/restaurant-equipment-repair): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B154-pl · /templates/field-service-call-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [field service call invoice](../billing.md#b154--templatesfield-service-call-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "field service call invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Travel time both ways, the service truck rate, labor on site, parts.
-- **Don't:** General fields of the trade (owned by /templates/heavy-equipment-repair): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B155-pl · /templates/call-out-charge-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [call out charge invoice](../billing.md#b155--templatescall-out-charge-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "call out charge invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The call-out charge (UK), the first hour, parts, out-of-hours rates.
-- **Don't:** General fields of the trade (owned by /templates/gas-engineer): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B156-pl · /templates/water-damage-insurance-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [water damage insurance invoice](../billing.md#b156--templateswater-damage-insurance-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "water damage insurance invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Emergency extraction, drying equipment per day, the claim number, the deductible and the insurer's share on one invoice.
-- **Don't:** General fields of the trade (owned by /templates/water-damage-restoration): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B157-pl · /templates/mold-remediation-insurance-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [mold remediation insurance invoice](../billing.md#b157--templatesmold-remediation-insurance-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "mold remediation insurance invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Containment and removal, testing, the claim number and what the policy covers (hedge).
-- **Don't:** General fields of the trade (owned by /templates/mold-remediation): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-## B158–B166 in Polish
-
-[ ] Milestones: creative, tech and engineering projects · 0/9 live in pl
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B158-pl · /templates/game-development-milestone-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [game development milestone invoice](../billing.md#b158--templatesgame-development-milestone-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "game development milestone invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Publisher milestones (prototype, alpha, beta, gold), acceptance criteria, advances against royalties (hedge).
-- **Don't:** General fields of the trade (owned by /templates/game-development): one sentence and a link; the general milestone invoice (owned by /templates/milestone-invoice); any claim that the app tracks deposits, payments or time.
-
-### B159-pl · /templates/animation-milestone-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [animation milestone invoice](../billing.md#b159--templatesanimation-milestone-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "animation milestone invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Script and storyboard, animatic, final animation, delivery; revisions per stage.
-- **Don't:** General fields of the trade (owned by /templates/animation): one sentence and a link; the general milestone invoice (owned by /templates/milestone-invoice); any claim that the app tracks deposits, payments or time.
-
-### B160-pl · /templates/film-production-milestone-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [film production milestone invoice](../billing.md#b160--templatesfilm-production-milestone-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "film production milestone invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Pre-production, shoot, rough cut, final delivery; the production's PO.
-- **Don't:** General fields of the trade (owned by /templates/film-production): one sentence and a link; the general milestone invoice (owned by /templates/milestone-invoice); any claim that the app tracks deposits, payments or time.
-
-### B161-pl · /templates/engineering-milestone-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [engineering milestone invoice](../billing.md#b161--templatesengineering-milestone-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "engineering milestone invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Phases (study, design, permitting, construction support) as % of the fee.
-- **Don't:** General fields of the trade (owned by /templates/engineering): one sentence and a link; the general milestone invoice (owned by /templates/milestone-invoice); any claim that the app tracks deposits, payments or time.
-
-### B162-pl · /templates/illustration-milestone-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [illustration milestone invoice](../billing.md#b162--templatesillustration-milestone-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "illustration milestone invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Book projects: sketches, final art, delivery, the advance and kill fee.
-- **Don't:** General fields of the trade (owned by /templates/illustration): one sentence and a link; the general milestone invoice (owned by /templates/milestone-invoice); any claim that the app tracks deposits, payments or time.
-
-### B163-pl · /templates/music-production-milestone-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [music production milestone invoice](../billing.md#b163--templatesmusic-production-milestone-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "music production milestone invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Pre-production, tracking, mixing, mastering per song or album, points or royalties (hedge).
-- **Don't:** General fields of the trade (owned by /templates/music-production): one sentence and a link; the general milestone invoice (owned by /templates/milestone-invoice); any claim that the app tracks deposits, payments or time.
-
-### B164-pl · /templates/marketing-project-milestone-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [marketing project milestone invoice](../billing.md#b164--templatesmarketing-project-milestone-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "marketing project milestone invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Campaign projects: strategy, creative, launch, report; link the retainer page.
-- **Don't:** General fields of the trade (owned by /templates/marketing-agency): one sentence and a link; the general milestone invoice (owned by /templates/milestone-invoice); any claim that the app tracks deposits, payments or time.
-
-### B165-pl · /templates/technical-writing-milestone-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [technical writing milestone invoice](../billing.md#b165--templatestechnical-writing-milestone-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "technical writing milestone invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Outline, first draft, review, final; documentation sets per release.
-- **Don't:** General fields of the trade (owned by /templates/technical-writing): one sentence and a link; the general milestone invoice (owned by /templates/milestone-invoice); any claim that the app tracks deposits, payments or time.
-
-### B166-pl · /templates/environmental-consulting-phase-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [environmental consulting phase invoice](../billing.md#b166--templatesenvironmental-consulting-phase-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "environmental consulting phase invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Phase II sampling and lab results, reporting, remediation oversight by phase.
-- **Don't:** General fields of the trade (owned by /templates/environmental-consulting): one sentence and a link; the general milestone invoice (owned by /templates/milestone-invoice); any claim that the app tracks deposits, payments or time.
-
-## B167–B173 in Polish
-
-[ ] Final invoices: events and custom work · 0/7 live in pl
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B167-pl · /templates/dj-final-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [dj final invoice](../billing.md#b167--templatesdj-final-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "dj final invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The balance after the deposit, overtime played on the night, the final invoice before or after the event.
-- **Don't:** General fields of the trade (owned by /templates/dj): one sentence and a link; the general final invoice (owned by /templates/final-invoice); any claim that the app tracks deposits, payments or time.
-
-### B168-pl · /templates/event-planner-final-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [event planner final invoice](../billing.md#b168--templatesevent-planner-final-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "event planner final invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The planning fee balance, vendor payments passed on, the deposit subtracted.
-- **Don't:** General fields of the trade (owned by /templates/event-planning): one sentence and a link; the general final invoice (owned by /templates/final-invoice); any claim that the app tracks deposits, payments or time.
-
-### B169-pl · /templates/florist-final-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [florist final invoice](../billing.md#b169--templatesflorist-final-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "florist final invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Final counts two weeks out, the deposit subtracted, rentals and delivery.
-- **Don't:** General fields of the trade (owned by /templates/florist): one sentence and a link; the general final invoice (owned by /templates/final-invoice); any claim that the app tracks deposits, payments or time.
-
-### B170-pl · /templates/band-final-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [band final invoice](../billing.md#b170--templatesband-final-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "band final invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The balance due on the day, overtime sets, travel.
-- **Don't:** General fields of the trade (owned by /templates/musician): one sentence and a link; the general final invoice (owned by /templates/final-invoice); any claim that the app tracks deposits, payments or time.
-
-### B171-pl · /templates/venue-final-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [venue final invoice](../billing.md#b171--templatesvenue-final-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "venue final invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The final bill after the event: F&B over the minimum, overtime, damage from the security deposit.
-- **Don't:** General fields of the trade (owned by /templates/event-venue): one sentence and a link; the general final invoice (owned by /templates/final-invoice); any claim that the app tracks deposits, payments or time.
-
-### B172-pl · /templates/party-rental-final-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [party rental final invoice](../billing.md#b172--templatesparty-rental-final-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "party rental final invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): After pickup: missing or damaged items, late returns, the deposit settled.
-- **Don't:** General fields of the trade (owned by /templates/party-rentals): one sentence and a link; the general final invoice (owned by /templates/final-invoice); any claim that the app tracks deposits, payments or time.
-
-### B173-pl · /templates/custom-furniture-final-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [custom furniture final invoice](../billing.md#b173--templatescustom-furniture-final-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "custom furniture final invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The balance on delivery, approved changes, delivery and install.
-- **Don't:** General fields of the trade (owned by /templates/custom-furniture): one sentence and a link; the general final invoice (owned by /templates/final-invoice); any claim that the app tracks deposits, payments or time.
-
-## B174–B178 in Polish
-
-[ ] Per-unit billing: per word, mile and minute · 0/5 live in pl
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B174-pl · /templates/proofreading-per-word-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [proofreading per word invoice](../billing.md#b174--templatesproofreading-per-word-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "proofreading per word invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per word or per 1,000 words by level (proofread, copy-edit), turnaround tiers.
-- **Don't:** General fields of the trade (owned by /templates/proofreading): one sentence and a link; the general service invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B175-pl · /templates/voice-over-per-word-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [voice over per word invoice](../billing.md#b175--templatesvoice-over-per-word-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "voice over per word invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per word or per finished minute, usage and buyouts, pickups.
-- **Don't:** General fields of the trade (owned by /templates/voice-over): one sentence and a link; the general service invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B176-pl · /templates/courier-per-mile-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [courier per mile invoice](../billing.md#b176--templatescourier-per-mile-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "courier per mile invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per mile with a base fee, waiting time, weight surcharges; link the monthly account page.
-- **Don't:** General fields of the trade (owned by /templates/courier): one sentence and a link; the general service invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B177-pl · /templates/towing-per-mile-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [towing per mile invoice](../billing.md#b177--templatestowing-per-mile-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "towing per mile invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hook-up fee + per mile loaded, storage per day; link the emergency page.
-- **Don't:** General fields of the trade (owned by /templates/towing): one sentence and a link; the general service invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B178-pl · /templates/trucking-rate-per-mile-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [trucking rate per mile invoice](../billing.md#b178--templatestrucking-rate-per-mile-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "trucking rate per mile invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Loaded miles × rate, deadhead, fuel surcharge, detention; the rate confirmation number.
-- **Don't:** General fields of the trade (owned by /templates/trucking): one sentence and a link; the general service invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
 ## D1–D20 in Polish
 
 [ ] Invoice types: the general documents · 0/0 live in pl
@@ -5838,7 +3462,7 @@
 
 ## TL5–TL15 in Polish
 
-[ ] Free tools I · 0/9 live in pl
+[ ] Free tools I · 6/9 live in pl
 
 - **For every tool page:** The local rates and presets (number format, currency, VAT), local units (metric), the local slug in the route table.
 
@@ -5858,45 +3482,45 @@
 
 ### TL7-pl · /tools/due-date-calculator → Polish
 
-- [ ] **Live in pl**
-- **English page:** [invoice due date calculator](../tools.md#tl7--toolsdue-date-calculator) (planned: write the English page first)
+- [x] **Live in pl**: /pl/narzedzia/kalkulator-terminu-platnosci
+- **English page:** [invoice due date calculator](https://invoicor.com/tools/due-date-calculator) (live: use it as the source)
 - **Search words:** "kalkulator [invoice due date, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. Invoice date + terms (due on receipt, Net 7/15/30/60, end of month, end of month + 30) = the due date, with the weekday; explain each term in one line.
 - **Don't:** What payment terms mean in depth (not this page's topic).
 
 ### TL8-pl · /tools/invoice-number-generator → Polish
 
-- [ ] **Live in pl**
-- **English page:** [invoice number generator](../tools.md#tl8--toolsinvoice-number-generator) (planned: write the English page first)
+- [x] **Live in pl**: /pl/narzedzia/generator-numerow-faktur
+- **English page:** [invoice number generator](https://invoicor.com/tools/invoice-number-generator) (live: use it as the source)
 - **Search words:** "kalkulator [invoice number, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. Build an invoice number format (prefix, year, client code, sequence) and show the next 5 numbers; the rules in one paragraph (unique, sequential; in the EU no gaps). Copy to the generator.
 - **Don't:** How to number invoices in general (/tools/invoice-number-generator: link it).
 
 ### TL9-pl · /tools/discount-calculator → Polish
 
-- [ ] **Live in pl**
-- **English page:** [discount calculator](../tools.md#tl9--toolsdiscount-calculator) (planned: write the English page first)
+- [x] **Live in pl**: /pl/narzedzia/kalkulator-rabatu
+- **English page:** [discount calculator](https://invoicor.com/tools/discount-calculator) (live: use it as the source)
 - **Search words:** "kalkulator [discount, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. A discount as a percentage or an amount, before or after tax, with the new total; explain early-payment discounts (e.g. 2/10 net 30).
 
 ### TL10-pl · /tools/markup-calculator → Polish
 
-- [ ] **Live in pl**
-- **English page:** [markup calculator](../tools.md#tl10--toolsmarkup-calculator) (planned: write the English page first)
+- [x] **Live in pl**: /pl/narzedzia/kalkulator-narzutu
+- **English page:** [markup calculator](https://invoicor.com/tools/markup-calculator) (live: use it as the source)
 - **Search words:** "kalkulator [markup, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. Cost + markup % = price, and the margin that gives; the difference between markup and margin in plain words (link the margin calculator). Useful for parts and materials on trade invoices.
 
 ### TL11-pl · /tools/profit-margin-calculator → Polish
 
-- [ ] **Live in pl**
-- **English page:** [profit margin calculator](../tools.md#tl11--toolsprofit-margin-calculator) (planned: write the English page first)
+- [x] **Live in pl**: /pl/narzedzia/kalkulator-marzy
+- **English page:** [profit margin calculator](https://invoicor.com/tools/profit-margin-calculator) (live: use it as the source)
 - **Search words:** "kalkulator [profit margin, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. Price and cost = margin % and profit; or cost and target margin = price. Link the markup calculator both ways.
 
 ### TL12-pl · /tools/deposit-calculator → Polish
 
-- [ ] **Live in pl**
-- **English page:** [deposit calculator](../tools.md#tl12--toolsdeposit-calculator) (planned: write the English page first)
+- [x] **Live in pl**: /pl/narzedzia/kalkulator-zaliczki
+- **English page:** [deposit calculator](https://invoicor.com/tools/deposit-calculator) (live: use it as the source)
 - **Search words:** "kalkulator [deposit, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The deposit (% or amount) of a job total, the balance due, and both as invoice lines: the deposit invoice and the final invoice with the deposit subtracted, each one click into the generator. Link the deposit templates.
 
@@ -5909,16 +3533,9 @@
 
 ## TL16–TL25 in Polish
 
-[ ] Free tools II · 0/8 live in pl
+[ ] Free tools II · 0/5 live in pl
 
 - **For every tool page:** The local rates and presets (number format, currency, VAT), local units (metric), the local slug in the route table.
-
-### TL17-pl · /tools/hourly-to-salary-calculator → Polish
-
-- [ ] **Live in pl**
-- **English page:** [hourly to salary calculator](../tools.md#tl17--toolshourly-to-salary-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [hourly to salary, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hourly rate × hours × weeks = yearly, and back; link the hourly rate calculator (that one is for freelancers setting a rate).
 
 ### TL18-pl · /tools/day-rate-calculator → Polish
 
@@ -5926,20 +3543,6 @@
 - **English page:** [day rate calculator](../tools.md#tl18--toolsday-rate-calculator) (planned: write the English page first)
 - **Search words:** "kalkulator [day rate, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A day rate from an hourly rate or a yearly target; half days; link the hourly rate calculator.
-
-### TL19-pl · /tools/overtime-calculator → Polish
-
-- [ ] **Live in pl**
-- **English page:** [overtime calculator](../tools.md#tl19--toolsovertime-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [overtime, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Regular and overtime hours and the multiplier (1.5×, 2×) = the amount; the rules for employees differ by country (hedge); for invoicing contractors' overtime.
-
-### TL20-pl · /tools/price-per-square-foot-calculator → Polish
-
-- [ ] **Live in pl**
-- **English page:** [price per square foot calculator](../tools.md#tl20--toolsprice-per-square-foot-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [price per square foot, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Area (with a rooms helper) × price, or total ÷ area; square meters in metric languages; for trades (flooring, painting).
 
 ### TL21-pl · /tools/break-even-calculator → Polish
 
@@ -5971,7 +3574,7 @@
 
 ## TL26–TL45 in Polish
 
-[ ] Pricing calculators for trades · 0/20 live in pl
+[ ] Pricing calculators for trades · 0/14 live in pl
 
 - **For every tool page:** The local rates and presets (number format, currency, VAT), local units (metric), the local slug in the route table.
 
@@ -6063,38 +3666,6 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Sheets from wall and ceiling area + waste, mud, tape and screws per sheet (stated assumptions), hang and finish labor per sheet or square foot, a price step per finish level.
 - **Don't:** The drywall template's content (link it: /templates/drywall); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
 
-### TL37-pl · /tools/flooring-installation-cost-calculator → Polish
-
-- [ ] **Live in pl**
-- **English page:** [flooring installation cost calculator](../tools.md#tl37--toolsflooring-installation-cost-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [flooring installation cost, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Area + waste by layout (straight, diagonal, herringbone), material per square foot (pro- or client-supplied), underlayment, removing the old floor, labor per square foot, transitions and stairs.
-- **Don't:** The flooring template's content (link it: /templates/flooring); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
-
-### TL38-pl · /tools/tile-installation-cost-calculator → Polish
-
-- [ ] **Live in pl**
-- **English page:** [tile installation cost calculator](../tools.md#tl38--toolstile-installation-cost-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [tile installation cost, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Area + waste by tile size and pattern, tiles per box, thinset and grout bags (assumptions), labor per square foot by surface (floor, wall, shower), prep (backer board, waterproofing).
-- **Don't:** The tile-installation template's content (link it: /templates/tile-installation); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
-
-### TL39-pl · /tools/fence-installation-cost-calculator → Polish
-
-- [ ] **Live in pl**
-- **English page:** [fence installation cost calculator](../tools.md#tl39--toolsfence-installation-cost-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [fence installation cost, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Length → posts at a spacing, panels or pickets, concrete bags per post, gates; material per foot at the pro's prices, labor per foot, removing the old fence, a permit line.
-- **Don't:** The fence-installation template's content (link it: /templates/fence-installation); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
-
-### TL40-pl · /tools/deck-building-cost-calculator → Polish
-
-- [ ] **Live in pl**
-- **English page:** [deck cost calculator](../tools.md#tl40--toolsdeck-building-cost-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [deck cost, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Deck area, joists at spacing, decking boards, footings, railing per linear foot, stairs per step; material at the pro's prices (pressure-treated or composite), labor per square foot, permit.
-- **Don't:** The deck-building template's content (link it: /templates/deck-building); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
-
 ### TL41-pl · /tools/roofing-estimate-calculator → Polish
 
 - [ ] **Live in pl**
@@ -6103,14 +3674,6 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Footprint × pitch factor → squares, waste by roof complexity, bundles per square, underlayment, tear-off layers, flashing and ridge, labor per square.
 - **Don't:** The roofing template's content (link it: /templates/roofing); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
 
-### TL42-pl · /tools/concrete-cost-calculator → Polish
-
-- [ ] **Live in pl**
-- **English page:** [concrete cost calculator](../tools.md#tl42--toolsconcrete-cost-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [concrete cost, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Slab volume (length × width × thickness → cubic yards or m³, + waste), ready-mix per yard or bags, rebar or mesh, forms, finish, labor per square foot, a short-load fee under the supplier's minimum.
-- **Don't:** The concrete template's content (link it: /templates/concrete); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
-
 ### TL43-pl · /tools/pool-cleaning-pricing-calculator → Polish
 
 - [ ] **Live in pl**
@@ -6118,14 +3681,6 @@
 - **Search words:** "kalkulator [pool cleaning pricing, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. A monthly route price: visits a month × time per visit × rate, chemicals included or billed, pool size and screen enclosure, travel; a green-to-clean as its own price.
 - **Don't:** The pool-service template's content (link it: /templates/pool-service); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
-
-### TL44-pl · /tools/catering-cost-calculator → Polish
-
-- [ ] **Live in pl**
-- **English page:** [catering cost calculator](../tools.md#tl44--toolscatering-cost-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [catering cost, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Per guest: food cost per head ÷ the target food-cost share (e.g. 30%) → menu price, staff hours × rate, rentals, travel, service charge and gratuity as their own lines, the deposit share.
-- **Don't:** The catering template's content (link it: /templates/catering); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
 
 ### TL45-pl · /tools/cake-pricing-calculator → Polish
 
@@ -6167,33 +3722,27 @@
 
 ## TL63–TL75 in Polish
 
-[ ] Payment fees, terms and payment details · 0/13 live in pl
+[ ] Payment fees, terms and payment details · 4/7 live in pl
 
 - **For every tool page:** The local rates and presets (number format, currency, VAT), local units (metric), the local slug in the route table.
 
 ### TL63-pl · /tools/paypal-fee-calculator → Polish
 
-- [ ] **Live in pl**
-- **English page:** [paypal fee calculator](../tools.md#tl63--toolspaypal-fee-calculator) (planned: write the English page first)
+- [x] **Live in pl**: /pl/narzedzia/kalkulator-prowizji-paypal
+- **English page:** [paypal fee calculator](https://invoicor.com/tools/paypal-fee-calculator) (live: use it as the source)
 - **Search words:** "kalkulator [paypal fee, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. PayPal's fees by country and payment type (invoices, goods and services, international, currency conversion), and the reverse: how much to invoice to receive X. Fees from PayPal's own fee page with the date.
 - **Don't:** Rates without a source and date; claims the tool can't back up.
 
 ### TL64-pl · /tools/stripe-fee-calculator → Polish
 
-- [ ] **Live in pl**
-- **English page:** [stripe fee calculator](../tools.md#tl64--toolsstripe-fee-calculator) (planned: write the English page first)
+- [x] **Live in pl**: /pl/narzedzia/kalkulator-prowizji-stripe
+- **English page:** [stripe fee calculator](https://invoicor.com/tools/stripe-fee-calculator) (live: use it as the source)
 - **Search words:** "kalkulator [stripe fee, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Stripe's card fees by country, international and currency surcharges, invoicing fees, the gross-up. From Stripe's pricing page, dated.
 - **Don't:** What /compare/stripe-invoices already explains (link it); rates without a source and date.
 
-### TL65-pl · /tools/square-fee-calculator → Polish
-
-- [ ] **Live in pl**
-- **English page:** [square fee calculator](../tools.md#tl65--toolssquare-fee-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [square fee, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Square's fees for invoices, card-present and online, by country, the gross-up. From Square's pricing page, dated.
-- **Don't:** What /compare/square-invoices already explains (link it); rates without a source and date.
+- ~~**TL65-pl** /tools/square-fee-calculator~~ skipped in pl: parked 2026-11-29 (pl): Square doesn't offer its service in Poland (its markets: US, UK, CA, AU, IE, FR, ES, JP)
 
 ### TL66-pl · /tools/credit-card-surcharge-calculator → Polish
 
@@ -6205,43 +3754,19 @@
 
 ### TL67-pl · /tools/early-payment-discount-calculator → Polish
 
-- [ ] **Live in pl**
-- **English page:** [early payment discount calculator](../tools.md#tl67--toolsearly-payment-discount-calculator) (planned: write the English page first)
+- [x] **Live in pl**: /pl/narzedzia/kalkulator-skonta
+- **English page:** [early payment discount calculator](https://invoicor.com/tools/early-payment-discount-calculator) (live: use it as the source)
 - **Search words:** "kalkulator [early payment discount, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Terms like 2/10 net 30: the discounted amount, the last discount date, and the effective annual cost of not taking it.
 - **Don't:** What /tools/due-date-calculator already explains (link it); rates without a source and date.
 
-### TL68-pl · /tools/invoice-factoring-calculator → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice factoring calculator](../tools.md#tl68--toolsinvoice-factoring-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [invoice factoring, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Advance rate, factoring fee per 30 days, reserve released on payment → what you receive and the effective cost. Not advice; terms vary.
-- **Don't:** What /templates/trucking already explains (link it); rates without a source and date.
-
 ### TL69-pl · /tools/prorated-invoice-calculator → Polish
 
-- [ ] **Live in pl**
-- **English page:** [prorated invoice calculator](../tools.md#tl69--toolsprorated-invoice-calculator) (planned: write the English page first)
+- [x] **Live in pl**: /pl/narzedzia/kalkulator-proporcjonalny
+- **English page:** [prorated invoice calculator](https://invoicor.com/tools/prorated-invoice-calculator) (live: use it as the source)
 - **Search words:** "kalkulator [prorated invoice, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. A monthly or yearly price for part of a period: by days in the month or a 30-day month, start and end dates, the amount to invoice.
 - **Don't:** What /templates/monthly-invoice already explains (link it); rates without a source and date.
-
-### TL70-pl · /tools/business-days-calculator → Polish
-
-- [ ] **Live in pl**
-- **English page:** [business days calculator](../tools.md#tl70--toolsbusiness-days-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [business days, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Business days between two dates or N business days from a date, without weekends and the public holidays of the chosen country (holiday lists sourced, per year).
-- **Don't:** What /tools/due-date-calculator already explains (link it); rates without a source and date.
-
-### TL71-pl · /tools/dso-calculator → Polish
-
-- [ ] **Live in pl**
-- **English page:** [days sales outstanding calculator](../tools.md#tl71--toolsdso-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [days sales outstanding, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Receivables ÷ credit sales × days, what it means for a small business, a target by payment terms.
-- **Don't:** What /tools/late-payment-interest-calculator already explains (link it); rates without a source and date.
 
 ### TL72-pl · /tools/sepa-qr-code-generator → Polish
 
@@ -6259,25 +3784,9 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. The Swiss QR-bill payment part: creditor, QR-IBAN or IBAN, reference, amount → the payment slip as PDF/PNG. Spec: SIX Swiss Payment Standards, dated.
 - **Don't:** What /invoice-generator-switzerland already explains (link it); rates without a source and date.
 
-### TL74-pl · /tools/amount-in-words-converter → Polish
-
-- [ ] **Live in pl**
-- **English page:** [amount in words converter](../tools.md#tl74--toolsamount-in-words-converter) (planned: write the English page first)
-- **Search words:** "kalkulator [amount in words converter, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. An amount → words with the currency ('one thousand two hundred euros and 50 cents'), in the page's language, for invoices and cheques where the words are expected.
-- **Don't:** Rates without a source and date; claims the tool can't back up.
-
-### TL75-pl · /tools/invoice-currency-converter → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoice currency converter](../tools.md#tl75--toolsinvoice-currency-converter) (planned: write the English page first)
-- **Search words:** "kalkulator [invoice currency converter, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Needs a decision first: the rate source (ECB daily reference rates are free). An amount at the day's reference rate with the date and source, for the 'converted at' note on an invoice.
-- **Don't:** What /templates/international-invoice already explains (link it); rates without a source and date.
-
 ## TL76–TL90 in Polish
 
-[ ] Job costing and materials for contractors · 0/13 live in pl
+[ ] Job costing and materials for contractors · 0/4 live in pl
 
 - **For every tool page:** The local rates and presets (number format, currency, VAT), local units (metric), the local slug in the route table.
 
@@ -6312,78 +3821,6 @@
 - **Search words:** "kalkulator [equipment cost per hour, in Polish]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Purchase price, life, resale, fuel, maintenance, insurance ÷ hours a year → the hourly rate to charge for a machine.
 - **Don't:** What /templates/equipment-rental already explains (link it); rates without a source and date.
-
-### TL82-pl · /tools/insulation-cost-calculator → Polish
-
-- [ ] **Live in pl**
-- **English page:** [insulation cost calculator](../tools.md#tl82--toolsinsulation-cost-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [insulation cost, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Area × the depth for the target R-value (or U-value) by material (batts, blown), bags or rolls needed, labour per square foot.
-- **Don't:** What /templates/insulation already explains (link it); rates without a source and date.
-
-### TL83-pl · /tools/siding-cost-calculator → Polish
-
-- [ ] **Live in pl**
-- **English page:** [siding cost calculator](../tools.md#tl83--toolssiding-cost-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [siding cost, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Wall area minus openings → squares + waste, trim and J-channel by linear foot, removal of old siding, labour per square.
-- **Don't:** What /templates/siding already explains (link it); rates without a source and date.
-
-### TL84-pl · /tools/paver-cost-calculator → Polish
-
-- [ ] **Live in pl**
-- **English page:** [paver cost calculator](../tools.md#tl84--toolspaver-cost-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [paver cost, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Area → pavers by size + waste, base gravel and sand by depth, edging, labour per square foot.
-- **Don't:** What /templates/masonry already explains (link it); rates without a source and date.
-
-### TL85-pl · /tools/retaining-wall-cost-calculator → Polish
-
-- [ ] **Live in pl**
-- **English page:** [retaining wall cost calculator](../tools.md#tl85--toolsretaining-wall-cost-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [retaining wall cost, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Length × height → blocks, caps, base and drainage gravel, labour per face foot; walls over a set height need an engineer (hedge).
-- **Don't:** What /templates/masonry already explains (link it); rates without a source and date.
-
-### TL86-pl · /tools/landscape-material-calculator → Polish
-
-- [ ] **Live in pl**
-- **English page:** [landscape material calculator](../tools.md#tl86--toolslandscape-material-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [landscape material, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Area × depth → cubic yards or m³ of mulch, gravel or topsoil, bags vs bulk, delivery, the price to put on the invoice.
-- **Don't:** What /templates/landscaping already explains (link it); rates without a source and date.
-
-### TL87-pl · /tools/sod-cost-calculator → Polish
-
-- [ ] **Live in pl**
-- **English page:** [sod cost calculator](../tools.md#tl87--toolssod-cost-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [sod cost, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Area → pallets or rolls of sod, soil prep, labour per square foot, watering in.
-- **Don't:** What /templates/landscaping already explains (link it); rates without a source and date.
-
-### TL88-pl · /tools/gutter-installation-cost-calculator → Polish
-
-- [ ] **Live in pl**
-- **English page:** [gutter installation cost calculator](../tools.md#tl88--toolsgutter-installation-cost-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [gutter installation cost, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Linear feet by material, downspouts by count and height, guards, removal of old gutters.
-- **Don't:** What /templates/gutter-installation already explains (link it); rates without a source and date.
-
-### TL89-pl · /tools/epoxy-floor-cost-calculator → Polish
-
-- [ ] **Live in pl**
-- **English page:** [epoxy floor cost calculator](../tools.md#tl89--toolsepoxy-floor-cost-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [epoxy floor cost, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Area → kits or gallons by system and coats, grinding and crack repair, flakes, labour per square foot.
-- **Don't:** What /templates/epoxy-flooring already explains (link it); rates without a source and date.
-
-### TL90-pl · /tools/wallpaper-calculator → Polish
-
-- [ ] **Live in pl**
-- **English page:** [wallpaper calculator](../tools.md#tl90--toolswallpaper-calculator) (planned: write the English page first)
-- **Search words:** "kalkulator [wallpaper, in Polish]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Wall area, roll size and pattern repeat → rolls needed + waste, removal and hanging labour per roll.
-- **Don't:** What /templates/wallpaper-installation already explains (link it); rates without a source and date.
 
 ## TL91–TL106 in Polish
 
@@ -6580,109 +4017,100 @@
 
 ## G2–G5 in Polish
 
-[ ] Document generators (receipt, estimate, proforma, credit note) · 0/4 live in pl
+[x] Document generators (receipt, estimate, proforma, credit note) · 3/3 live in pl
 
 - **For every generator page:** The local document name and its rules there; the local generator presets.
 
 ### G2-pl · /free-receipt-generator → Polish
 
-- [ ] **Live in pl**
-- **English page:** [free receipt generator](../generators.md#g2--free-receipt-generator) (planned: write the English page first)
+- [x] **Live in pl**: /pl/pokwitowanie
+- **English page:** [free receipt generator](https://invoicor.com/free-receipt-generator) (live: use it as the source)
 - **Search words:** the Polish term for "free receipt generator"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The page says plainly that the app itself makes invoices, not receipts.
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The generator's receipt mode exists (task S6, lib/generator/documents.ts): the page's tool opens /free-invoice-generator?doc=receipt (or embeds the generator in that mode). The page says plainly that the app itself makes invoices, not receipts.
 
 ### G3-pl · /free-estimate-generator → Polish
 
-- [ ] **Live in pl**
-- **English page:** [free estimate generator](../generators.md#g3--free-estimate-generator) (planned: write the English page first)
+- [x] **Live in pl**: /pl/kosztorys
+- **English page:** [free estimate generator](https://invoicor.com/free-estimate-generator) (live: use it as the source)
 - **Search words:** the Polish term for "free estimate generator"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The page says plainly that the app has no estimates or quotes.
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The generator's estimate mode exists (task S6, lib/generator/documents.ts): the page's tool opens /free-invoice-generator?doc=estimate (or embeds the generator in that mode). The page says plainly that the app has no estimates or quotes.
 
 ### G4-pl · /free-proforma-invoice-generator → Polish
 
-- [ ] **Live in pl**
-- **English page:** [proforma invoice generator](../generators.md#g4--free-proforma-invoice-generator) (planned: write the English page first)
+- [x] **Live in pl**: /pl/faktura-proforma
+- **English page:** [proforma invoice generator](https://invoicor.com/free-proforma-invoice-generator) (live: use it as the source)
 - **Search words:** the Polish term for "proforma invoice generator"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Explain when a proforma is used (prepayment, customs, quotes for imports). The app itself makes invoices only.
 - **Don't:** What a proforma invoice is in depth: link /free-proforma-invoice-generator.
 
-### G5-pl · /free-credit-note-generator → Polish
-
-- [ ] **Live in pl**
-- **English page:** [credit note generator](../generators.md#g5--free-credit-note-generator) (planned: write the English page first)
-- **Search words:** the Polish term for "credit note generator"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The app has no credit notes: say so; in the app you cancel and duplicate.
-- **Don't:** What a credit note is in depth: link /free-credit-note-generator.
+- ~~**G5-pl** /free-credit-note-generator~~ skipped in pl: parked 2026-11-29 (pl): in Poland a seller corrects an invoice with a faktura korygująca, which for businesses goes through the KSeF
 
 ## G6–G10 in Polish
 
-[ ] Document generators II (purchase order, delivery note, statement, debit note, work order) · 0/5 live in pl
+[x] Document generators II (purchase order, delivery note, statement, debit note, work order) · 2/2 live in pl
 
 - **For every generator page:** The local document name and its rules there; the local generator presets.
 
 ### G6-pl · /free-purchase-order-generator → Polish
 
-- [ ] **Live in pl**
-- **English page:** [purchase order generator](../generators.md#g6--free-purchase-order-generator) (planned: write the English page first)
+- [x] **Live in pl**: /pl/zamowienie
+- **English page:** [purchase order generator](https://invoicor.com/free-purchase-order-generator) (live: use it as the source)
 - **Search words:** the Polish term for "purchase order generator"; known local terms: Bestellung (de), bon de commande (fr), inkooporder (nl): check the local word
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Same blueprint as the invoice generator page. The page says plainly that the app itself makes invoices only. A PO a small business sends to a supplier: PO number, supplier and ship-to address, items with quantities and agreed prices, delivery date, terms; no tax invoice wording. Show how the supplier's invoice then quotes the PO number (link /templates/purchase-order-invoice).
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The generator's purchase order mode exists (task S8, lib/generator/documents.ts: the supplier box replaces Bill to, a delivery date replaces the due date, no pay-online button); the page opens /free-invoice-generator in it like G2–G5 (GeneratorPage doc prop, lib/i18n/pages/generator/documents-en.ts). Same blueprint as the invoice generator page. The page says plainly that the app itself makes invoices only. A PO a small business sends to a supplier: PO number, supplier and ship-to address, items with quantities and agreed prices, delivery date, terms; no tax invoice wording. Show how the supplier's invoice then quotes the PO number (link /templates/purchase-order-invoice).
 - **Don't:** Invoicing against a PO (/templates/purchase-order-invoice: link it both ways).
 
 ### G7-pl · /free-delivery-note-generator → Polish
 
-- [ ] **Live in pl**
-- **English page:** [delivery note generator](../generators.md#g7--free-delivery-note-generator) (planned: write the English page first)
+- [x] **Live in pl**: /pl/dowod-dostawy
+- **English page:** [delivery note generator](https://invoicor.com/free-delivery-note-generator) (live: use it as the source)
 - **Search words:** the Polish term for "delivery note generator"; known local terms: Lieferschein (de), bon de livraison (fr), pakbon (nl), albarán (es): big local searches
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Same blueprint as the invoice generator page. The page says plainly that the app itself makes invoices only. A delivery note or packing slip: what was delivered, quantities, the order or PO number, no prices (or an option to show them), a line for the receiver's signature and date (printed, not e-signed: the generator has no e-signatures). How it differs from the invoice that follows.
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The generator's delivery note mode exists (task S8, lib/generator/documents.ts: prices and totals are hidden, Deliver to replaces Bill to, a delivery date replaces the due date); the page opens /free-invoice-generator in it like G2–G5 (GeneratorPage doc prop, lib/i18n/pages/generator/documents-en.ts). Same blueprint as the invoice generator page. The page says plainly that the app itself makes invoices only. A delivery note or packing slip: what was delivered, quantities, the order or PO number, no prices (or an option to show them), a line for the receiver's signature and date (printed, not e-signed: the generator has no e-signatures). How it differs from the invoice that follows.
 - **Don't:** Customs documents (/templates/commercial-invoice: link it).
 
-### G8-pl · /free-statement-of-account-generator → Polish
+- ~~**G8-pl** /free-statement-of-account-generator~~ skipped in pl: parked 2026-11-29 (pl): not searched: statement demand was weak in de, fr, es and nl (software help and reminder letters)
 
-- [ ] **Live in pl**
-- **English page:** [statement of account generator](../generators.md#g8--free-statement-of-account-generator) (planned: write the English page first)
-- **Search words:** the Polish term for "statement of account generator"; known local terms: Kontoauszug means a bank statement in German: use Offene-Posten-Liste / Saldenbestätigung (check)
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Same blueprint as the invoice generator page. The page says plainly that the app itself makes invoices only. A statement for one client over a period: opening balance, each invoice and payment by date and number, the balance due, an ageing line (current, 30, 60, 90+ days). The user types the invoices in (no link to the app's data: say so). When to send one (month end, before chasing).
-- **Don't:** Re-sending one overdue invoice (/templates/past-due-invoice: link it); DSO math (/tools/dso-calculator).
+- ~~**G10-pl** /free-work-order-generator~~ skipped in pl: parked 2026-11-29 (pl): wrong intent: results are umowa zlecenia (a civil-law work contract), not a work order
 
-### G9-pl · /free-debit-note-generator → Polish
+## GU1–GU10 in Polish
 
-- [ ] **Live in pl**
-- **English page:** [debit note generator](../generators.md#g9--free-debit-note-generator) (planned: write the English page first)
-- **Search words:** the Polish term for "debit note generator"; known local terms: note de débit (fr, Belgium), debetnota (nl), nota de débito (es)
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Same blueprint as the invoice generator page. The page says plainly that the app itself makes invoices only. A debit note: raising the amount of an earlier invoice (an extra charge, a price correction upward) or, in some countries, the buyer's note to the seller for a return (India GST: both uses, check; say which one the page means). It refers to the original invoice number. Pair it with the credit note.
-- **Don't:** Credit notes (/free-credit-note-generator: link it both ways); revised invoices (/templates/revised-invoice).
+[ ] Guides I: writing, sending and getting paid for an invoice · 0/0 live in pl
 
-### G10-pl · /free-work-order-generator → Polish
+- **For every guide page:** The question as people in that country ask it (their search words), answered under that country's rules and habits (payment terms, reminders, the documents they use), with the local sources and dates; local templates and tools linked.
 
-- [ ] **Live in pl**
-- **English page:** [work order generator](../generators.md#g10--free-work-order-generator) (planned: write the English page first)
-- **Search words:** the Polish term for "work order generator"; known local terms: Arbeitsauftrag / Auftragszettel (de), bon d'intervention (fr), werkbon (nl): check
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Same blueprint as the invoice generator page. The page says plainly that the app itself makes invoices only. A work order for a job: client and site, the work to do, parts and hours used, the technician, a line for the client's signature on paper; then turn it into an invoice in one click (prefill the invoice generator with the lines). For trades: plumbing, HVAC, repairs.
-- **Don't:** The estimate before the job (/free-estimate-generator); labor and materials invoices (/templates/labor-and-materials-invoice: link it).
+- ~~**GU1-pl** /guides/how-to-write-an-invoice~~ skipped in pl: parked 2026-11-29 (pl): the same decision as R25 and R53: Polish B2B invoices go through the KSeF; each guide sends readers to make an invoice with Invoicor (PDF, no KSeF), so it couldn't be honest there. Revisit if Invoicor connects to the KSeF.
+
+- ~~**GU2-pl** /guides/what-is-an-invoice~~ skipped in pl: parked 2026-11-29 (pl): the same decision as R25 and R53: Polish B2B invoices go through the KSeF; each guide sends readers to make an invoice with Invoicor (PDF, no KSeF), so it couldn't be honest there. Revisit if Invoicor connects to the KSeF.
+
+- ~~**GU3-pl** /guides/invoice-vs-receipt~~ skipped in pl: parked 2026-11-29 (pl): the same decision as R25 and R53: Polish B2B invoices go through the KSeF; each guide sends readers to make an invoice with Invoicor (PDF, no KSeF), so it couldn't be honest there. Revisit if Invoicor connects to the KSeF.
+
+- ~~**GU4-pl** /guides/quote-vs-invoice~~ skipped in pl: parked 2026-11-29 (pl): the same decision as R25 and R53: Polish B2B invoices go through the KSeF; each guide sends readers to make an invoice with Invoicor (PDF, no KSeF), so it couldn't be honest there. Revisit if Invoicor connects to the KSeF.
+
+- ~~**GU5-pl** /guides/net-30~~ skipped in pl: parked 2026-11-29 (pl): the same decision as R25 and R53: Polish B2B invoices go through the KSeF; each guide sends readers to make an invoice with Invoicor (PDF, no KSeF), so it couldn't be honest there. Revisit if Invoicor connects to the KSeF.
+
+- ~~**GU6-pl** /guides/how-to-send-an-invoice~~ skipped in pl: parked 2026-11-29 (pl): the same decision as R25 and R53: Polish B2B invoices go through the KSeF; each guide sends readers to make an invoice with Invoicor (PDF, no KSeF), so it couldn't be honest there. Revisit if Invoicor connects to the KSeF.
+
+- ~~**GU8-pl** /guides/how-to-invoice-as-a-freelancer~~ skipped in pl: parked 2026-11-29 (pl): the same decision as R25 and R53: Polish B2B invoices go through the KSeF; each guide sends readers to make an invoice with Invoicor (PDF, no KSeF), so it couldn't be honest there. Revisit if Invoicor connects to the KSeF.
+
+- ~~**GU9-pl** /guides/how-to-make-an-invoice-on-iphone~~ skipped in pl: parked 2026-11-29 (pl): the same decision as R25 and R53: Polish B2B invoices go through the KSeF; each guide sends readers to make an invoice with Invoicor (PDF, no KSeF), so it couldn't be honest there. Revisit if Invoicor connects to the KSeF.
+
+- ~~**GU10-pl** /guides/how-to-track-invoices~~ skipped in pl: parked 2026-11-29 (pl): the same decision as R25 and R53: Polish B2B invoices go through the KSeF; each guide sends readers to make an invoice with Invoicor (PDF, no KSeF), so it couldn't be honest there. Revisit if Invoicor connects to the KSeF.
 
 ## CT1–CT7 in Polish
 
-[ ] Country pages I (English-speaking countries + EU reverse charge) · 0/1 live in pl
+[ ] Country pages I (English-speaking countries + EU reverse charge) · 0/0 live in pl
 
 - **For every country page:** That country's own terms for the rule (the local terms list), with the local official source.
 
-### CT7-pl · /reverse-charge-invoice → Polish
-
-- [ ] **Live in pl**
-- **English page:** [eu reverse charge invoice](../country.md#ct7--reverse-charge-invoice) (planned: write the English page first)
-- **Search words:** the Polish term for "eu reverse charge invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A generator preset with 0% and the note filled in. Sources: the EU's Your Europe pages, dated.
-- **Don't:** Country VAT rates (owned by /tools/vat-calculator); the Irish rules (/invoice-generator-ireland).
+- ~~**CT7-pl** /reverse-charge-invoice~~ skipped in pl: parked 2026-11-29 (pl): Polish VAT invoices, including those to EU buyers, are issued in KSeF, so a PDF reverse-charge invoice page would mislead (same reason as the Polish invoice pages)
 
 ## P1–P9 in Polish
 
-[ ] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 3/8 live in pl
+[x] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 4/4 live in pl
 
 - **For every home page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every hub page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every support page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every program page:** The same facts (BRAND.md §10), written naturally in that language.
-- **For every legal page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every android page:** The same facts (BRAND.md §10), written naturally in that language.
 
 ### P1-pl · / → Polish
@@ -6692,19 +4120,9 @@
 - **Search words:** the Polish term for "invoice app iphone"
 - **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### P2-pl · /templates → Polish
+- ~~**P2-pl** /templates~~ skipped in pl: parked 2026-11-30 (pl): no pl templates pages (every D and T row in pl was parked in batches 4–7), so a hub would list nothing; it appears by itself with the first page
 
-- [ ] **Live in pl**
-- **English page:** [invoice templates](https://invoicor.com/templates) (live: use it as the source)
-- **Search words:** the Polish term for "invoice templates"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### P3-pl · /industries → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoicing software by industry](https://invoicor.com/industries) (live: use it as the source)
-- **Search words:** the Polish term for "invoicing software by industry"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**P3-pl** /industries~~ skipped in pl: parked 2026-11-30 (pl): no pl industries pages (every I row in pl was parked in batches 4–7), so a hub would list nothing; it appears by itself with the first page
 
 ### P5-pl · /help → Polish
 
@@ -6715,23 +4133,9 @@
 
 ### P6-pl · /affiliate → Polish
 
-- [ ] **Live in pl**
+- [x] **Live in pl**: /pl/program-partnerski
 - **English page:** [invoicor affiliate program](https://invoicor.com/affiliate) (live: use it as the source)
 - **Search words:** the Polish term for "invoicor affiliate program"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### P7-pl · /terms → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoicor terms of service](https://invoicor.com/terms) (live: use it as the source)
-- **Search words:** the Polish term for "invoicor terms of service"
-- **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### P8-pl · /privacy → Polish
-
-- [ ] **Live in pl**
-- **English page:** [invoicor privacy policy](https://invoicor.com/privacy) (live: use it as the source)
-- **Search words:** the Polish term for "invoicor privacy policy"
 - **Write:** the live page rewritten for Poland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### P9-pl · /android → Polish
@@ -6783,3 +4187,11 @@
 - **Search words:** the Polish term for "invoicor data security"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Where the data lives (servers in Germany: BRAND.md), that Invoicor never handles payments (you paste your own payment link), how to export or delete your data and account (check the app and the privacy policy), who can see it. Only what's true today; no certificates or audits unless we have them.
 - **Don't:** The privacy policy text (/privacy: link it, don't repeat it).
+
+## P20–P20 in Polish
+
+[ ] The guides hub · 0/0 live in pl
+
+- **For every hub page:** The same facts (BRAND.md §10), written naturally in that language.
+
+- ~~**P20-pl** /guides~~ skipped in pl: parked 2026-11-30 (pl): no pl guides pages (every GU row in pl was parked in batches 4–7), so a hub would list nothing; it appears by itself with the first page

@@ -1,5 +1,18 @@
 import { absoluteUrl } from "@/lib/config";
-import { getComparisons, getIndustries, getTemplates } from "@/lib/content";
+import { getComparisons, getGuides, getIndustries, getTemplates } from "@/lib/content";
+import {
+  countryVersions,
+  getCountries,
+  getLocalPages,
+  localVersions,
+} from "@/lib/content-countries";
+import {
+  getLocalGuides,
+  guideHubPath,
+  guideHubVersions,
+  guidePath,
+  guideVersions,
+} from "@/lib/content-guides";
 import { pageUpdated } from "@/lib/page-dates";
 import {
   contentPath,
@@ -10,6 +23,7 @@ import {
 } from "@/lib/content-i18n";
 import { DEFAULT_LOCALE, PREFIXED_LOCALES, type Locale } from "@/lib/i18n/config";
 import { ROUTES, type PageKey } from "@/lib/i18n/routes";
+import { extraToolVersions, getLocalTools, toolPath } from "@/lib/tools/extra";
 import { TOOLS } from "@/lib/tools/registry";
 
 /**
@@ -18,7 +32,15 @@ import { TOOLS } from "@/lib/tools/registry";
  * adding more (seo/RULES.md §2). lastmod is each page's own date (lib/page-dates.ts: when its text
  * last changed), not the build date, so search engines only recrawl what actually changed.
  */
-export const SITEMAP_TYPES = ["pages", "templates", "industries", "compare", "tools"] as const;
+export const SITEMAP_TYPES = [
+  "pages",
+  "templates",
+  "industries",
+  "compare",
+  "tools",
+  "guides",
+  "countries",
+] as const;
 export type SitemapType = (typeof SITEMAP_TYPES)[number];
 
 export interface SitemapEntry {
@@ -80,6 +102,14 @@ export function sitemapEntries(): Record<SitemapType, SitemapEntry[]> {
     pages: [
       entry("/"),
       entry("/free-invoice-generator"),
+      entry("/free-receipt-generator"),
+      entry("/free-estimate-generator"),
+      entry("/free-proforma-invoice-generator"),
+      entry("/free-credit-note-generator"),
+      entry("/free-purchase-order-generator"),
+      entry("/free-delivery-note-generator"),
+      entry("/free-statement-of-account-generator"),
+      entry("/free-work-order-generator"),
       entry("/help"),
       entry("/android"),
       entry("/affiliate"),
@@ -94,8 +124,44 @@ export function sitemapEntries(): Record<SitemapType, SitemapEntry[]> {
     compare: [entry("/compare"), ...getComparisons().map((c) => entry(`/compare/${c.slug}`))],
     tools: [
       entry("/tools"),
-      ...TOOLS.filter((t) => t.href.startsWith("/tools/")).map((t) => entry(t.href)),
+      ...TOOLS.filter((t) => t.href.startsWith("/tools/")).map((t) =>
+        entry(t.href, t.group ? extraToolVersions(t.key) : undefined),
+      ),
+      // The TL tools written in other languages (content/{locale}/tools.json).
+      ...PREFIXED_LOCALES.flatMap((l) =>
+        getLocalTools(l).map((t) => entry(toolPath(l, t), extraToolVersions(t.key))),
+      ),
       ...translated((k) => TOOL_KEYS.includes(k)),
+    ],
+    // Task S7: empty (and left out of the index) until the first guide exists.
+    // Guides in other languages (content/{locale}/guides.json) join with their hubs.
+    guides: getGuides().length
+      ? [
+          entry("/guides", guideHubVersions()),
+          ...getGuides().map((g) => entry(`/guides/${g.slug}`, guideVersions(g.slug))),
+          ...PREFIXED_LOCALES.flatMap((l) => {
+            const hub = guideHubPath(l);
+            if (!hub) return [];
+            return [
+              entry(hub, guideHubVersions()),
+              ...getLocalGuides(l).map((g) =>
+                entry(guidePath(l, g.slug), guideVersions(g.translation_of)),
+              ),
+            ];
+          }),
+        ]
+      : [],
+    // Task S3: the English country pages (with their hub) and the local pages in every language.
+    countries: [
+      ...(getCountries().length
+        ? [
+            entry("/countries"),
+            ...getCountries().map((c) => entry(`/${c.slug}`, countryVersions(c.slug))),
+          ]
+        : []),
+      ...PREFIXED_LOCALES.flatMap((l) =>
+        getLocalPages(l).map((p) => entry(`/${l}/${p.slug}`, localVersions(l, p.slug))),
+      ),
     ],
   };
 }

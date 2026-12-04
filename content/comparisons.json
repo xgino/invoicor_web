@@ -1594,5 +1594,1341 @@
       }
     ],
     "canonical": "https://invoicor.com/compare/zervant"
+  },
+  {
+    "slug": "invoice-simple",
+    "competitor": "Invoice Simple",
+    "title": "Invoice Simple Alternative With Lower Prices | Invoicor",
+    "meta_description": "Invoice Simple runs $6.99 to $21.99 a month on the App Store. Invoicor: 10 invoices for $4.99 a month, 50 for $7.99, no fees on your payments.",
+    "badge_text": "Mobile Invoice Apps",
+    "h1": "An Invoice Simple alternative with more invoices per dollar.",
+    "subtitle": "Invoice Simple's entry plan allows 3 invoices a month for $6.99 on the App Store, and invoicing without a monthly cap costs $21.99. Invoicor gives you 10 invoices a month for $4.99 or 50 for $7.99, and takes nothing from your payments.",
+    "mistake_1_title": "Three invoices on the entry plan.",
+    "mistake_1_text": "Invoice Simple's help centre lists Essentials at up to 3 invoices a month and Plus at up to 10, counting estimates and invoices together. On the US App Store those plans are $6.99 and $14.99 a month. Send more than a handful of invoices and you're quickly on the higher tiers.",
+    "mistake_2_title": "A fee on every card payment.",
+    "mistake_2_text": "Invoice Simple's help centre lists a US card fee of 3.49% + $0.49 for payments taken through its Stripe integration. On a $500 job that's $17.94. Invoicor isn't a payment processor: you add your own payment link and pay only your provider's fee.",
+    "mistake_3_title": "A free tier that's really a trial.",
+    "mistake_3_text": "Invoice Simple's free tier is 2 documents and 1 send. Invoicor's free plan is 3 invoices with no watermark and no time limit, enough to try it on real jobs before you pay anything.",
+    "feature_compare_1_name": "Monthly Plan Under $5",
+    "feature_compare_1_us": true,
+    "feature_compare_1_them": false,
+    "feature_compare_2_name": "10+ Invoices on the Entry Plan",
+    "feature_compare_2_us": true,
+    "feature_compare_2_them": false,
+    "feature_compare_3_name": "No Per-Payment Fee From the App",
+    "feature_compare_3_us": true,
+    "feature_compare_3_them": false,
+    "feature_compare_4_name": "Estimates",
+    "feature_compare_4_us": false,
+    "feature_compare_4_them": true,
+    "feature_compare_5_name": "Automatic Payment Reminders",
+    "feature_compare_5_us": false,
+    "feature_compare_5_them": true,
+    "policy_h2": "Pay for invoices, not for tiers",
+    "policy_text": "Invoice-count tiers look cheap until a busy month pushes you up a level. Invoicor's Starter plan covers 10 invoices a month and Pro covers 50, monthly or yearly, and you can cancel any time through Apple.",
+    "solution_h2": "A focused invoice app for your iPhone",
+    "solution_text": "Invoicor makes clean invoices with saved clients and items, 31 templates (21 free), your logo, 11 invoice languages and 38 currencies. Each invoice shows its status, from draft to paid, and your client pays you directly through your own payment link.",
+    "stat_1_value": "$4.99",
+    "stat_1_desc": "Invoicor Starter per month for 10 invoices. Invoice Simple Plus is $14.99 a month for 10 documents (App Store, November 2026).",
+    "stat_2_value": "50",
+    "stat_2_desc": "Invoices a month on Invoicor Pro for $7.99, with up to 3 business profiles.",
+    "pricing_them": "$6.99–$21.99/mo",
+    "pricing_them_subtext": "Invoice Simple's US App Store lists Essentials at $6.99, Plus at $14.99 and Premium at $21.99 a month. Its help centre lists 3 invoices a month on Essentials, 10 on Plus and unlimited on Premium, with 2 months free on yearly billing. Sources: App Store listing and help.invoicesimple.com, November 2026.",
+    "target_audience_title": "Who is each app built for?",
+    "target_audience_us": "iPhone users who send up to 50 invoices a month and want low monthly prices and no fees taken from their payments.",
+    "target_audience_them": "Businesses that need estimates, automatic reminders, card payments inside the app or recurring billing with autopay (US only), and that also work on Android or the web.",
+    "step_1_title": "Try it free",
+    "step_1_text": "Make 3 invoices on real jobs, free and without a watermark.",
+    "step_2_title": "Add your clients and items",
+    "step_2_text": "Enter your regular clients and services once; every next invoice takes a few taps.",
+    "step_3_title": "Choose Starter or Pro",
+    "step_3_text": "10 or 50 invoices a month, monthly or yearly, cancel any time through Apple.",
+    "faqs": [
+      {
+        "question": "How much does Invoice Simple cost?",
+        "answer": "On the US App Store (November 2026), Essentials is $6.99, Plus $14.99 and Premium $21.99 a month. Its help centre says Essentials allows 3 invoices a month, Plus 10 and Premium unlimited, and yearly billing gives 2 months free."
+      },
+      {
+        "question": "Is Invoicor cheaper than Invoice Simple?",
+        "answer": "For most small senders, yes: Invoicor Starter is $4.99 a month for 10 invoices and Pro is $7.99 for 50. If you send more than 50 invoices every month, Invoice Simple Premium has no monthly cap and Invoicor Pro stops at 50."
+      },
+      {
+        "question": "Does Invoicor make estimates like Invoice Simple?",
+        "answer": "Not yet: Invoicor makes invoices only. If you send many estimates, Invoice Simple may suit you better."
+      },
+      {
+        "question": "Does Invoicor charge a fee when my client pays?",
+        "answer": "No. You add your own payment link (PayPal, Stripe or similar) and bank details; your client pays you directly and Invoicor takes nothing. Your payment provider's own fee still applies."
+      },
+      {
+        "question": "Is Invoicor on Android?",
+        "answer": "Not yet. Invoicor is an iPhone app; Android users can use the free online generator today."
+      }
+    ],
+    "related_comparisons": [
+      {
+        "name": "Invoice Fly",
+        "slug": "invoice-fly"
+      },
+      {
+        "name": "Invoice2go",
+        "slug": "invoice2go"
+      },
+      {
+        "name": "Invoice Home",
+        "slug": "invoice-home"
+      }
+    ],
+    "canonical": "https://invoicor.com/compare/invoice-simple"
+  },
+  {
+    "slug": "invoice-home",
+    "competitor": "Invoice Home",
+    "title": "Invoice Home Alternative With a Yearly Plan | Invoicor",
+    "meta_description": "Invoice Home's free plan stops at $100 invoiced a month and its paid plan is monthly only. Invoicor: 3 free invoices, plans from $4.99, yearly option.",
+    "badge_text": "Mobile Invoice Apps",
+    "h1": "An Invoice Home alternative with a real free plan and yearly pricing.",
+    "subtitle": "Invoice Home lets you invoice up to $100 a month for free, then sells one monthly plan ($9.00 a month on the US App Store). Invoicor's free plan counts invoices, not dollars, and its paid plans start at $4.99 a month or $49.99 a year.",
+    "mistake_1_title": "A free plan capped at $100.",
+    "mistake_1_text": "Invoice Home's homepage says you can create up to $100 in invoices per 30 days for free. Most single jobs cost more than that, so the free plan ends with your first real invoice.",
+    "mistake_2_title": "Monthly billing only.",
+    "mistake_2_text": "Invoice Home's paid plan is a monthly subscription ($9.00 a month on the US App Store); we found no yearly plan. Invoicor offers both, and the yearly plans cost less than twelve months.",
+    "mistake_3_title": "Prices that change by channel.",
+    "mistake_3_text": "The App Store lists $9.00 a month, while Invoice Home's web sign-up page showed us 5 € a month. Check what you'll pay where you sign up. Invoicor's prices are the same on the App Store and on our site.",
+    "feature_compare_1_name": "Free Plan by Invoice Count",
+    "feature_compare_1_us": true,
+    "feature_compare_1_them": false,
+    "feature_compare_2_name": "Yearly Plan Option",
+    "feature_compare_2_us": true,
+    "feature_compare_2_them": false,
+    "feature_compare_3_name": "Estimates and Quotes",
+    "feature_compare_3_us": false,
+    "feature_compare_3_them": true,
+    "feature_compare_4_name": "100+ Templates",
+    "feature_compare_4_us": false,
+    "feature_compare_4_them": true,
+    "feature_compare_5_name": "Android and Web Apps",
+    "feature_compare_5_us": false,
+    "feature_compare_5_them": true,
+    "policy_h2": "Free means free to try on real jobs",
+    "policy_text": "A dollar cap on a free plan sounds generous until your first invoice is $250. Invoicor's free plan is 3 complete invoices, no watermark, no time limit, so you can try it on the jobs you actually do.",
+    "solution_h2": "Clean invoices, simple pricing",
+    "solution_text": "Invoicor makes invoices on your iPhone with saved clients and items, 31 templates, your logo, 11 invoice languages and 38 currencies. Starter covers 10 invoices a month for $4.99, Pro covers 50 for $7.99, monthly or yearly.",
+    "stat_1_value": "$49.99",
+    "stat_1_desc": "Invoicor Starter per year. Invoice Home's paid plan is $9.00 a month on the US App Store, with no yearly plan found.",
+    "stat_2_value": "3",
+    "stat_2_desc": "Free invoices on Invoicor, whatever their amount, with no watermark.",
+    "pricing_them": "$9.00/month",
+    "pricing_them_subtext": "Invoice Home's free plan covers up to $100 in invoices per 30 days; its paid plan (no invoice cap) is $9.00 a month on the US App Store (5 € a month on the web page we were served). No yearly plan found. Sources: invoicehome.com and its App Store listing, November 2026.",
+    "target_audience_title": "Who is each app built for?",
+    "target_audience_us": "iPhone users who want a free plan they can use on real jobs, a yearly price option and a focused invoice app.",
+    "target_audience_them": "Businesses that need estimates, quotes and receipts, 100+ templates, several business profiles on one plan, and Android or desktop access.",
+    "step_1_title": "Make your first invoices free",
+    "step_1_text": "3 invoices of any amount, no watermark and no card.",
+    "step_2_title": "Save clients and items",
+    "step_2_text": "Your regular clients and services once, reused on every invoice.",
+    "step_3_title": "Go monthly or yearly",
+    "step_3_text": "Starter or Pro, cancel any time through Apple.",
+    "faqs": [
+      {
+        "question": "How much does Invoice Home cost?",
+        "answer": "Invoice Home is free for up to $100 in invoices per 30 days. Its paid plan is $9.00 a month on the US App Store (November 2026); we found no yearly plan."
+      },
+      {
+        "question": "Is there a free Invoice Home alternative?",
+        "answer": "Yes. Invoicor's free plan includes 3 invoices of any amount with no watermark, and the free online generator makes one-off invoices in your browser."
+      },
+      {
+        "question": "Does Invoicor have as many templates as Invoice Home?",
+        "answer": "No. Invoicor has 31 templates (21 free); Invoice Home advertises over 100. If you want lots of designs, that's a point for Invoice Home."
+      },
+      {
+        "question": "Can I run several businesses on Invoicor?",
+        "answer": "Yes, on Pro: up to 3 business profiles, each with its own details and logo."
+      },
+      {
+        "question": "How do my clients pay?",
+        "answer": "You add your own payment link and bank details to the invoice. Your client pays you directly; Invoicor takes nothing."
+      }
+    ],
+    "related_comparisons": [
+      {
+        "name": "Invoice Simple",
+        "slug": "invoice-simple"
+      },
+      {
+        "name": "Invoice Fly",
+        "slug": "invoice-fly"
+      }
+    ],
+    "canonical": "https://invoicor.com/compare/invoice-home"
+  },
+  {
+    "slug": "moon-invoice",
+    "competitor": "Moon Invoice",
+    "title": "Moon Invoice Alternative: Clear, Simple Pricing | Invoicor",
+    "meta_description": "Moon Invoice has no free plan and different plans on the web and the App Store. Invoicor: 3 free invoices, then $4.99 or $7.99 a month. Compare them.",
+    "badge_text": "Mobile Invoice Apps",
+    "h1": "A Moon Invoice alternative with a free plan and two clear prices.",
+    "subtitle": "Moon Invoice is a large invoicing suite with a 7-day trial, no free plan and plan names that differ between its website and the App Store. Invoicor does one job, invoices on your iPhone, with a free plan and two paid plans.",
+    "mistake_1_title": "No free plan.",
+    "mistake_1_text": "Moon Invoice offers a 7-day trial without a card, then a paid plan. We found no free plan on its site or in its App Store listing. Invoicor's free plan is 3 invoices with no time limit.",
+    "mistake_2_title": "Hard-to-compare plans.",
+    "mistake_2_text": "Moon Invoice's website sells Starter, Standard, Premium and Enterprise, while its App Store listing sells Silver, Gold, Standard and Premium plans, some with the same name at different prices. Working out what you'll pay takes a while.",
+    "mistake_3_title": "More software than invoicing needs.",
+    "mistake_3_text": "Time tracking, multiple users, POS and accounting tiers are useful for some businesses, but if you send invoices from your phone they're screens you'll never open.",
+    "feature_compare_1_name": "Free Plan",
+    "feature_compare_1_us": true,
+    "feature_compare_1_them": false,
+    "feature_compare_2_name": "Two Simple Paid Plans",
+    "feature_compare_2_us": true,
+    "feature_compare_2_them": false,
+    "feature_compare_3_name": "Estimates",
+    "feature_compare_3_us": false,
+    "feature_compare_3_them": true,
+    "feature_compare_4_name": "Time Tracking",
+    "feature_compare_4_us": false,
+    "feature_compare_4_them": true,
+    "feature_compare_5_name": "Recurring Invoices",
+    "feature_compare_5_us": false,
+    "feature_compare_5_them": true,
+    "policy_h2": "Pricing you can read in ten seconds",
+    "policy_text": "Invoicor has three plans: Free (3 invoices), Starter ($4.99 a month, 10 invoices) and Pro ($7.99 a month, 50 invoices, 3 business profiles). Yearly prices are $49.99 and $79.99. That's the whole list.",
+    "solution_h2": "Invoicing, done well, on your iPhone",
+    "solution_text": "Saved clients and items, 31 templates, your logo, 11 invoice languages, 38 currencies and each invoice's status at a glance. Add your own payment link and your client pays you directly.",
+    "stat_1_value": "3",
+    "stat_1_desc": "Free invoices on Invoicor, no trial clock. Moon Invoice has a 7-day trial and no free plan.",
+    "stat_2_value": "$7.99",
+    "stat_2_desc": "Invoicor Pro per month: 50 invoices and up to 3 business profiles.",
+    "pricing_them": "From $6.67/mo",
+    "pricing_them_subtext": "Moon Invoice's own blog (October 2026) lists web plans billed yearly at $6.67, $8.33, $12.50 and $16.67 a month; its US App Store in-app prices run from $9.99 to $14.99 a month and $79.99 to $99.99 a year. 7-day trial, no free plan found. Sources: mooninvoice.com and its App Store listing, November 2026.",
+    "target_audience_title": "Who is each app built for?",
+    "target_audience_us": "iPhone users who just need to invoice: a free plan to start, two clear prices and no extra modules.",
+    "target_audience_them": "Businesses that want estimates, recurring invoices, automatic reminders, time tracking, staff accounts and apps on Mac, Windows and Android.",
+    "step_1_title": "Start on the free plan",
+    "step_1_text": "3 invoices on real jobs, no trial clock.",
+    "step_2_title": "Set up your business once",
+    "step_2_text": "Logo, details, clients and items, saved for every invoice.",
+    "step_3_title": "Upgrade only when you need to",
+    "step_3_text": "Starter or Pro, monthly or yearly, cancel through Apple.",
+    "faqs": [
+      {
+        "question": "How much does Moon Invoice cost?",
+        "answer": "Moon Invoice's blog (October 2026) lists web plans from $6.67 a month billed yearly. Its US App Store listing shows in-app plans from $9.99 to $14.99 a month. There's a 7-day trial and no free plan."
+      },
+      {
+        "question": "Does Invoicor track time like Moon Invoice?",
+        "answer": "No. Invoicor has no timer; keep your time tracker and enter the hours on the invoice."
+      },
+      {
+        "question": "Does Invoicor send automatic reminders?",
+        "answer": "No. Each invoice shows whether it's sent, paid or overdue, and you re-send the PDF yourself. If you rely on automatic reminders, Moon Invoice does them."
+      },
+      {
+        "question": "Is Invoicor on Mac or Android?",
+        "answer": "Invoicor is an iPhone app. For a computer or an Android phone, the free online invoice generator works in any browser."
+      },
+      {
+        "question": "How do my clients pay?",
+        "answer": "With your own payment link (PayPal, Stripe or similar) and bank details on the invoice. Invoicor takes nothing from the payment."
+      }
+    ],
+    "related_comparisons": [
+      {
+        "name": "Invoice Simple",
+        "slug": "invoice-simple"
+      },
+      {
+        "name": "Zoho Invoice",
+        "slug": "zoho-invoice"
+      }
+    ],
+    "canonical": "https://invoicor.com/compare/moon-invoice"
+  },
+  {
+    "slug": "invoicely",
+    "competitor": "Invoicely",
+    "title": "Invoicely Alternative: A Native iPhone App | Invoicor",
+    "meta_description": "Invoicely's iPhone app hasn't been updated since 2021. Invoicor is built for iPhone, with 3 free invoices and plans from $4.99. Compare them side by side.",
+    "badge_text": "Web vs Mobile Invoicing",
+    "h1": "An Invoicely alternative made for your iPhone.",
+    "subtitle": "Invoicely is a web invoicing tool with a free plan of 5 invoices a month; its iPhone app was last updated in July 2021. Invoicor is an iPhone app first, with a free plan and paid plans from $4.99 a month.",
+    "mistake_1_title": "An iPhone app left behind.",
+    "mistake_1_text": "Invoicely's App Store listing shows version 1.1.1 from July 2021. If you invoice from your phone, you're using an app that hasn't been updated in years. Invoicor is built and updated for the iPhone.",
+    "mistake_2_title": "A branded free plan.",
+    "mistake_2_text": "Invoicely's free plan allows 5 invoices a month, 3 saved clients and branded PDFs, with PayPal-only payments. Invoicor's free invoices carry no watermark, and clients are unlimited on every plan.",
+    "mistake_3_title": "Estimates and recurring bills cost extra.",
+    "mistake_3_text": "On Invoicely, estimates and recurring invoices start with the Basic plan at $9.99 a month ($7.99 billed yearly). Invoicor doesn't make estimates or recurring invoices at all, so if you need them, that's a point for Invoicely.",
+    "feature_compare_1_name": "Native iPhone App, Updated",
+    "feature_compare_1_us": true,
+    "feature_compare_1_them": false,
+    "feature_compare_2_name": "Unlimited Clients on the Free Plan",
+    "feature_compare_2_us": true,
+    "feature_compare_2_them": false,
+    "feature_compare_3_name": "Estimates",
+    "feature_compare_3_us": false,
+    "feature_compare_3_them": true,
+    "feature_compare_4_name": "Time and Mileage Tracking",
+    "feature_compare_4_us": false,
+    "feature_compare_4_them": true,
+    "feature_compare_5_name": "Team Members",
+    "feature_compare_5_us": false,
+    "feature_compare_5_them": true,
+    "policy_h2": "Your phone is where the job ends",
+    "policy_text": "Most small businesses finish the job away from a desk. An invoice app built for the iPhone lets you send the invoice before you leave, instead of waiting until you're back at a laptop.",
+    "solution_h2": "Invoices in a couple of minutes, on your iPhone",
+    "solution_text": "Saved clients and items, 31 templates, your logo, 11 invoice languages and 38 currencies, with each invoice's status in one list. Add your own payment link and your client pays you directly.",
+    "stat_1_value": "2021",
+    "stat_1_desc": "The year Invoicely's iPhone app was last updated, according to its App Store listing (November 2026).",
+    "stat_2_value": "$4.99",
+    "stat_2_desc": "Invoicor Starter per month for 10 invoices; Invoicely Basic is $9.99 a month or $7.99 billed yearly.",
+    "pricing_them": "$0–$29.99/mo",
+    "pricing_them_subtext": "Invoicely: Free (5 invoices a month, 3 clients, branded PDFs), Basic $9.99, Professional $19.99 and Enterprise $29.99 a month, or $7.99, $15.99 and $23.99 a month billed yearly. Source: invoicely.com/pricing, November 2026.",
+    "target_audience_title": "Who is each app built for?",
+    "target_audience_us": "People who invoice from their iPhone and want an up-to-date app, unlimited clients and no branding on free invoices.",
+    "target_audience_them": "Businesses that invoice from a browser and need estimates, recurring invoices, time and mileage tracking, team members or several gateways.",
+    "step_1_title": "Download and try it free",
+    "step_1_text": "3 invoices without a watermark, unlimited clients.",
+    "step_2_title": "Add your logo and items",
+    "step_2_text": "Once, and every invoice looks the same.",
+    "step_3_title": "Pick a plan later",
+    "step_3_text": "Starter or Pro when you need more invoices.",
+    "faqs": [
+      {
+        "question": "How much does Invoicely cost?",
+        "answer": "Invoicely's pricing page (November 2026) lists a free plan, then Basic at $9.99, Professional at $19.99 and Enterprise at $29.99 a month, or $7.99, $15.99 and $23.99 a month billed yearly."
+      },
+      {
+        "question": "Is Invoicely's iPhone app still updated?",
+        "answer": "Its App Store listing shows version 1.1.1, released in July 2021. Invoicely works mainly as a web app."
+      },
+      {
+        "question": "Does Invoicor have a web version?",
+        "answer": "Invoicor is an iPhone app. The free online invoice generator works in any browser for one-off invoices."
+      },
+      {
+        "question": "Can I run several businesses on Invoicor?",
+        "answer": "Yes, on Pro: up to 3 business profiles. Invoicely allows several business units on every plan, including Free."
+      },
+      {
+        "question": "How do my clients pay?",
+        "answer": "Add your own payment link (PayPal, Stripe or similar) and bank details. Your client pays you directly; Invoicor takes nothing."
+      }
+    ],
+    "related_comparisons": [
+      {
+        "name": "Invoice Ninja",
+        "slug": "invoice-ninja"
+      },
+      {
+        "name": "Zoho Invoice",
+        "slug": "zoho-invoice"
+      }
+    ],
+    "canonical": "https://invoicor.com/compare/invoicely"
+  },
+  {
+    "slug": "paypal-invoicing",
+    "competitor": "PayPal Invoicing",
+    "title": "PayPal Invoicing Alternative With a Flat Price | Invoicor",
+    "meta_description": "PayPal Invoicing charges 2.99% + $0.49 on card payments in the US. Invoicor is a flat monthly price and takes nothing from your payments. Compare.",
+    "badge_text": "Payment Fees vs Flat Pricing",
+    "h1": "A PayPal Invoicing alternative with a flat price, not a fee per invoice.",
+    "subtitle": "PayPal Invoicing has no monthly fee but takes a cut of every paid invoice: 2.99% + $0.49 for cards in the US. Invoicor costs a flat $4.99 or $7.99 a month and takes nothing from your payments. You can even keep PayPal as one way to pay.",
+    "mistake_1_title": "A fee on every paid invoice.",
+    "mistake_1_text": "PayPal's US fee page (updated November 4, 2026) lists 2.99% + $0.49 for card payments and 3.49% + $0.49 for PayPal and Venmo. On a $500 invoice paid by card that's $15.44; ten of those a month is $154.40.",
+    "mistake_2_title": "Tied to one payment company.",
+    "mistake_2_text": "PayPal Invoicing needs a PayPal account and collects through PayPal. Invoicor isn't a payment processor: put your bank details, a PayPal.me link, a Stripe link or all three on the invoice.",
+    "mistake_3_title": "A general app, not an invoice app.",
+    "mistake_3_text": "On iPhone, invoicing lives inside the PayPal Business app alongside everything else PayPal does. Invoicor is built only for making and sending invoices.",
+    "feature_compare_1_name": "No Fee Taken From Payments",
+    "feature_compare_1_us": true,
+    "feature_compare_1_them": false,
+    "feature_compare_2_name": "Any Payment Method on the Invoice",
+    "feature_compare_2_us": true,
+    "feature_compare_2_them": false,
+    "feature_compare_3_name": "No Monthly Fee",
+    "feature_compare_3_us": false,
+    "feature_compare_3_them": true,
+    "feature_compare_4_name": "Estimates",
+    "feature_compare_4_us": false,
+    "feature_compare_4_them": true,
+    "feature_compare_5_name": "Automatic Reminders",
+    "feature_compare_5_us": false,
+    "feature_compare_5_them": true,
+    "policy_h2": "Your invoice, your choice of payment",
+    "policy_text": "Payment-led invoicing is free to start and expensive to grow: the more you bill, the more you pay. A flat invoicing price keeps the cost the same in a big month, and your clients can still pay by PayPal if they like.",
+    "solution_h2": "Flat pricing, payments stay yours",
+    "solution_text": "Invoicor makes clean invoices on your iPhone with saved clients and items, 31 templates, your logo, 11 invoice languages and 38 currencies. Add any payment link you use; Invoicor never touches the money.",
+    "stat_1_value": "$15.44",
+    "stat_1_desc": "PayPal's US fee on a $500 invoice paid by card (2.99% + $0.49, PayPal fee page, November 2026).",
+    "stat_2_value": "$7.99",
+    "stat_2_desc": "Invoicor Pro per month for up to 50 invoices, whatever they're worth.",
+    "pricing_them": "2.99% + $0.49",
+    "pricing_them_subtext": "PayPal Invoicing has no setup or monthly fee. Per paid invoice in the US: cards and wallets 2.99% + $0.49, PayPal and Venmo 3.49% + $0.49, Pay Later 4.99% + $0.49, bank (ACH) 1% up to $10; +1.50% for international invoices. Source: PayPal US business fees page (updated November 4, 2026).",
+    "target_audience_title": "Who is each app built for?",
+    "target_audience_us": "People who invoice regularly and would rather pay a flat monthly price than a percentage of every invoice, and who want to offer several ways to pay.",
+    "target_audience_them": "People who invoice now and then, whose clients mostly pay by PayPal, Venmo or card, and who want estimates, recurring invoices and reminders with no subscription.",
+    "step_1_title": "Try Invoicor free",
+    "step_1_text": "3 invoices, no watermark, no fee on payments.",
+    "step_2_title": "Add your payment details",
+    "step_2_text": "Bank details plus your own PayPal, Stripe or other link.",
+    "step_3_title": "Choose a flat plan",
+    "step_3_text": "Starter or Pro, monthly or yearly, cancel through Apple.",
+    "faqs": [
+      {
+        "question": "How much does PayPal Invoicing cost?",
+        "answer": "No monthly fee. In the US, PayPal takes 2.99% + $0.49 on card payments and 3.49% + $0.49 on PayPal and Venmo payments, plus 1.50% on international invoices (PayPal fee page, November 2026)."
+      },
+      {
+        "question": "Can my clients still pay me with PayPal?",
+        "answer": "Yes. Add your PayPal.me or PayPal payment link to the Invoicor invoice. PayPal's own fees still apply to that payment, but Invoicor adds none."
+      },
+      {
+        "question": "When is PayPal Invoicing the better choice?",
+        "answer": "If you send only a few invoices a year and your clients pay through PayPal anyway, paying per invoice can cost less than any subscription."
+      },
+      {
+        "question": "Does Invoicor make estimates?",
+        "answer": "Not yet: Invoicor makes invoices only. PayPal Invoicing includes estimates that convert to invoices."
+      },
+      {
+        "question": "Is Invoicor on Android?",
+        "answer": "Not yet. It's an iPhone app; the free online generator works in any browser."
+      }
+    ],
+    "related_comparisons": [
+      {
+        "name": "Square Invoices",
+        "slug": "square-invoices"
+      },
+      {
+        "name": "Stripe Invoicing",
+        "slug": "stripe-invoices"
+      },
+      {
+        "name": "SumUp Invoices",
+        "slug": "sumup-invoices"
+      }
+    ],
+    "canonical": "https://invoicor.com/compare/paypal-invoicing"
+  },
+  {
+    "slug": "tradify",
+    "competitor": "Tradify",
+    "title": "Tradify Alternative for Simple Trade Invoicing | Invoicor",
+    "meta_description": "Tradify costs $47 a user per month for job management. If you just need invoices, Invoicor starts free, then $4.99 a month. Compare them honestly.",
+    "badge_text": "Trades Job Management",
+    "h1": "A Tradify alternative for tradespeople who just need invoices.",
+    "subtitle": "Tradify is job management for trade teams of up to 20: quotes, scheduling, timesheets and invoicing, from $47 per user a month in the US (£34 in the UK). If you work alone and only need to invoice, Invoicor does that from $4.99 a month.",
+    "mistake_1_title": "Per-user pricing from day one.",
+    "mistake_1_text": "Tradify's US pricing page lists Lite at $47, Pro at $51 and Plus at $61 per user a month; the UK page lists £34, £37 and £44. A one-person business pays the full per-user price for a team tool.",
+    "mistake_2_title": "Built around jobs and teams.",
+    "mistake_2_text": "Scheduling, job cards, timesheets and staff apps are great for a crew. A sole trader who only invoices ends up paying for screens they rarely use.",
+    "mistake_3_title": "Reminders on higher plans.",
+    "mistake_3_text": "Tradify's automatic payment chasing and timesheets come with Pro and Plus. Invoicor has no automatic reminders at all, so if chasing payments for you matters, that's a point for Tradify.",
+    "feature_compare_1_name": "Free Plan",
+    "feature_compare_1_us": true,
+    "feature_compare_1_them": false,
+    "feature_compare_2_name": "Flat Price, Not Per User",
+    "feature_compare_2_us": true,
+    "feature_compare_2_them": false,
+    "feature_compare_3_name": "Quotes",
+    "feature_compare_3_us": false,
+    "feature_compare_3_them": true,
+    "feature_compare_4_name": "Job Scheduling",
+    "feature_compare_4_us": false,
+    "feature_compare_4_them": true,
+    "feature_compare_5_name": "Android App",
+    "feature_compare_5_us": false,
+    "feature_compare_5_them": true,
+    "policy_h2": "Pay for what you use",
+    "policy_text": "Job management software earns its price when you're dispatching a crew. When it's just you, a focused invoice app sends the same professional invoice for a fraction of the cost.",
+    "solution_h2": "Invoice on site, before you drive off",
+    "solution_text": "Save your labour rates and materials, pick the customer, and share the PDF by email, text or WhatsApp from the job. Add your own payment link; the customer pays you directly and Invoicor takes nothing.",
+    "stat_1_value": "$47",
+    "stat_1_desc": "Tradify Lite per user per month in the US (tradifyhq.com/pricing, November 2026).",
+    "stat_2_value": "$4.99",
+    "stat_2_desc": "Invoicor Starter per month for 10 invoices; Pro is $7.99 for 50.",
+    "pricing_them": "$47/user/mo",
+    "pricing_them_subtext": "Tradify US: Lite $47, Pro $51, Plus $61 per user a month; UK: £34, £37, £44 per user a month. 14-day trial, no card needed, no free plan. Sources: tradifyhq.com/pricing and /uk/pricing, November 2026.",
+    "target_audience_title": "Who is each app built for?",
+    "target_audience_us": "Sole traders and small trade businesses that quote by phone or on paper and need fast, professional invoices from an iPhone.",
+    "target_audience_them": "Trade teams of 2 to 20 that need quotes with online acceptance, scheduling, job tracking, timesheets, automatic chasing and staff on iOS and Android.",
+    "step_1_title": "Try Invoicor free",
+    "step_1_text": "3 invoices on real jobs, no card.",
+    "step_2_title": "Save labour and materials",
+    "step_2_text": "Your rates and common parts as items, ready on every job.",
+    "step_3_title": "Invoice from site",
+    "step_3_text": "Share the PDF before you leave; upgrade when you need more invoices.",
+    "faqs": [
+      {
+        "question": "How much does Tradify cost?",
+        "answer": "In the US, Tradify lists Lite at $47, Pro at $51 and Plus at $61 per user a month; in the UK, £34, £37 and £44 (November 2026). There's a 14-day trial and no free plan."
+      },
+      {
+        "question": "Does Invoicor do quotes and scheduling like Tradify?",
+        "answer": "No. Invoicor makes invoices only: no quotes, scheduling or job management. If your team needs those, Tradify is built for it."
+      },
+      {
+        "question": "Can I invoice labour and materials separately?",
+        "answer": "Yes. Put labour and materials on their own lines, which also helps with schemes like the UK's CIS."
+      },
+      {
+        "question": "Can customers pay by card?",
+        "answer": "Invoicor isn't a card processor. Add your own payment link (Stripe, PayPal, SumUp or similar) and the customer pays you directly."
+      },
+      {
+        "question": "Is Invoicor on Android?",
+        "answer": "Not yet. It's an iPhone app; the free online generator works on any phone's browser."
+      }
+    ],
+    "related_comparisons": [
+      {
+        "name": "ServiceM8",
+        "slug": "servicem8"
+      },
+      {
+        "name": "Jobber",
+        "slug": "jobber"
+      },
+      {
+        "name": "FieldPulse",
+        "slug": "fieldpulse"
+      }
+    ],
+    "canonical": "https://invoicor.com/compare/tradify"
+  },
+  {
+    "slug": "fieldpulse",
+    "competitor": "FieldPulse",
+    "title": "FieldPulse Alternative With Public Pricing | Invoicor",
+    "meta_description": "FieldPulse prices are on request and there's no free trial. Invoicor shows its prices: free for 3 invoices, then $4.99 or $7.99 a month. Compare.",
+    "badge_text": "Field Service Software",
+    "h1": "A FieldPulse alternative with prices you can see before you sign up.",
+    "subtitle": "FieldPulse is seat-based field service software for trade companies, priced by quote after a demo, with no free trial. Invoicor is an invoice app for your iPhone with a free plan and published prices.",
+    "mistake_1_title": "No price until you talk to sales.",
+    "mistake_1_text": "FieldPulse's pricing page says it's seat-based and priced around your team; you get a number through a custom quote. Invoicor's prices are on our site: Free, $4.99 or $7.99 a month.",
+    "mistake_2_title": "No free trial.",
+    "mistake_2_text": "FieldPulse's pricing FAQ answers 'Does FieldPulse offer a free trial?' with 'No', and offers a demo instead. Invoicor's free plan lets you make 3 real invoices without talking to anyone.",
+    "mistake_3_title": "An account before you can start.",
+    "mistake_3_text": "FieldPulse's iPhone app needs a FieldPulse account set up first. Invoicor's app works from the first download.",
+    "feature_compare_1_name": "Published Prices",
+    "feature_compare_1_us": true,
+    "feature_compare_1_them": false,
+    "feature_compare_2_name": "Start Free, No Demo",
+    "feature_compare_2_us": true,
+    "feature_compare_2_them": false,
+    "feature_compare_3_name": "Estimates",
+    "feature_compare_3_us": false,
+    "feature_compare_3_them": true,
+    "feature_compare_4_name": "Scheduling and Dispatch",
+    "feature_compare_4_us": false,
+    "feature_compare_4_them": true,
+    "feature_compare_5_name": "Recurring Maintenance Billing",
+    "feature_compare_5_us": false,
+    "feature_compare_5_them": true,
+    "policy_h2": "Simple tools for simple needs",
+    "policy_text": "Dispatch boards, fleet tracking and maintenance agreements earn their cost in a company with technicians. If you're one person sending invoices, all you need is a fast way to send a good one.",
+    "solution_h2": "Invoices from your phone, priced in the open",
+    "solution_text": "Invoicor makes clean invoices with saved customers and items, 31 templates, your logo and 38 currencies, and shows each invoice's status. Add your own payment link; customers pay you directly.",
+    "stat_1_value": "$0",
+    "stat_1_desc": "To start on Invoicor: 3 free invoices. FieldPulse has no free trial (fieldpulse.com/pricing, November 2026).",
+    "stat_2_value": "$7.99",
+    "stat_2_desc": "Invoicor Pro per month for 50 invoices, published on our pricing page.",
+    "pricing_them": "On request",
+    "pricing_them_subtext": "FieldPulse is seat-based with prices by custom quote; add-ons such as payments and fleet tracking are also unpriced. No free trial, a demo instead. Source: fieldpulse.com/pricing, November 2026.",
+    "target_audience_title": "Who is each app built for?",
+    "target_audience_us": "Owner-operators and small crews who want to send invoices from an iPhone without a sales call or a long setup.",
+    "target_audience_them": "Growing field service companies with technicians, dispatch, maintenance agreements, GPS timesheets and team scheduling on iOS, Android and the web.",
+    "step_1_title": "Download Invoicor",
+    "step_1_text": "No demo, no account setup by sales.",
+    "step_2_title": "Make 3 invoices free",
+    "step_2_text": "On real jobs, with your logo and no watermark.",
+    "step_3_title": "Choose a plan",
+    "step_3_text": "Starter or Pro, monthly or yearly.",
+    "faqs": [
+      {
+        "question": "How much does FieldPulse cost?",
+        "answer": "FieldPulse doesn't publish prices. Its pricing page (November 2026) says it's seat-based and quoted per team, with no free trial."
+      },
+      {
+        "question": "Does Invoicor schedule and dispatch jobs?",
+        "answer": "No. Invoicor makes invoices only. For dispatch, technicians and maintenance agreements, FieldPulse is the kind of tool you need."
+      },
+      {
+        "question": "Can Invoicor bill a maintenance customer every month?",
+        "answer": "Duplicate last month's invoice, change the date and send it; it takes seconds. Invoicor doesn't send invoices automatically."
+      },
+      {
+        "question": "How do customers pay?",
+        "answer": "With your own payment link and bank details on the invoice. Invoicor takes nothing from the payment."
+      },
+      {
+        "question": "Is Invoicor on Android?",
+        "answer": "Not yet. It's an iPhone app; the free online generator works in any browser."
+      }
+    ],
+    "related_comparisons": [
+      {
+        "name": "Jobber",
+        "slug": "jobber"
+      },
+      {
+        "name": "Housecall Pro",
+        "slug": "housecall-pro"
+      },
+      {
+        "name": "Tradify",
+        "slug": "tradify"
+      }
+    ],
+    "canonical": "https://invoicor.com/compare/fieldpulse"
+  },
+  {
+    "slug": "hiveage",
+    "competitor": "Hiveage",
+    "title": "Hiveage Alternative: Unlimited Clients From Free | Invoicor",
+    "meta_description": "Hiveage's free plan stops at 5 clients and paid plans start at $16 a month. Invoicor: unlimited clients on every plan, from $4.99 a month. Compare.",
+    "badge_text": "Invoicing for Freelancers",
+    "h1": "A Hiveage alternative with unlimited clients on every plan.",
+    "subtitle": "Hiveage limits clients by plan, from 5 on Free to 50 on Basic ($16 a month billed yearly). Invoicor has unlimited clients on every plan, including Free, and paid plans from $4.99 a month.",
+    "mistake_1_title": "Client caps on every tier.",
+    "mistake_1_text": "Hiveage's pricing page lists 5 clients on Free, 50 on Basic, 250 on Pro and 1,000 on Plus. Invoicor limits invoices per month, never how many clients you keep.",
+    "mistake_2_title": "Reminders on Pro.",
+    "mistake_2_text": "Hiveage's automatic reminders come with Pro ($25 a month billed yearly, $29 monthly). Invoicor has no automatic reminders, so if you need them, Hiveage includes them from Pro.",
+    "mistake_3_title": "Prices that differ in the app.",
+    "mistake_3_text": "Hiveage's website lists Basic at $19 monthly with a 14-day trial; its US App Store listing shows $18.99 a month, $179.99 a year and a 30-day trial. Worth checking where you sign up.",
+    "feature_compare_1_name": "Unlimited Clients on Free",
+    "feature_compare_1_us": true,
+    "feature_compare_1_them": false,
+    "feature_compare_2_name": "Paid Plan Under $5",
+    "feature_compare_2_us": true,
+    "feature_compare_2_them": false,
+    "feature_compare_3_name": "Estimates",
+    "feature_compare_3_us": false,
+    "feature_compare_3_them": true,
+    "feature_compare_4_name": "Time and Expense Tracking",
+    "feature_compare_4_us": false,
+    "feature_compare_4_them": true,
+    "feature_compare_5_name": "Team Members",
+    "feature_compare_5_us": false,
+    "feature_compare_5_them": true,
+    "policy_h2": "Keep every client you've ever had",
+    "policy_text": "A client cap means archiving old customers to make room for new ones. On Invoicor every plan keeps unlimited clients, so a returning customer is always one tap away.",
+    "solution_h2": "Fast invoices from your iPhone",
+    "solution_text": "Saved clients and items, 31 templates, your logo, 11 invoice languages and 38 currencies. Add your own payment link and your client pays you directly; Invoicor takes nothing.",
+    "stat_1_value": "5",
+    "stat_1_desc": "Clients on Hiveage's free plan (hiveage.com/pricing, November 2026). Invoicor's free plan has no client limit.",
+    "stat_2_value": "$4.99",
+    "stat_2_desc": "Invoicor Starter per month; Hiveage Basic is $16 a month billed yearly or $19 monthly.",
+    "pricing_them": "$16–$42/mo",
+    "pricing_them_subtext": "Hiveage: Free (5 clients), Basic $16, Pro $25, Plus $42 a month billed yearly ($19, $29, $49 monthly), with 50, 250 and 1,000 clients. 14-day Pro trial, no card. Source: hiveage.com/pricing, November 2026.",
+    "target_audience_title": "Who is each app built for?",
+    "target_audience_us": "Freelancers and small businesses on iPhone with many clients who want low prices and no client caps.",
+    "target_audience_them": "Freelancers and agencies that need estimates, recurring billing, automatic reminders, time and expense tracking and a small team, on the web, iOS and Android.",
+    "step_1_title": "Try it free",
+    "step_1_text": "3 invoices and unlimited clients from day one.",
+    "step_2_title": "Save your services",
+    "step_2_text": "Rates and packages as items for every invoice.",
+    "step_3_title": "Upgrade when you invoice more",
+    "step_3_text": "Starter for 10 invoices a month, Pro for 50.",
+    "faqs": [
+      {
+        "question": "How much does Hiveage cost?",
+        "answer": "Hiveage's pricing page (November 2026) lists Free, Basic at $16, Pro at $25 and Plus at $42 a month billed yearly, or $19, $29 and $49 monthly."
+      },
+      {
+        "question": "Does Invoicor limit clients?",
+        "answer": "No. Every Invoicor plan, including Free, has unlimited clients. Plans differ by invoices per month (3 to try, 10 or 50)."
+      },
+      {
+        "question": "Does Invoicor track time like Hiveage?",
+        "answer": "No. Invoicor has no timer; enter the hours from your time tracker on the invoice."
+      },
+      {
+        "question": "Does Invoicor make estimates?",
+        "answer": "Not yet: Invoicor makes invoices only. Hiveage includes unlimited estimates."
+      },
+      {
+        "question": "How do my clients pay?",
+        "answer": "With your own payment link and bank details. Invoicor takes nothing from the payment."
+      }
+    ],
+    "related_comparisons": [
+      {
+        "name": "Invoicely",
+        "slug": "invoicely"
+      },
+      {
+        "name": "Harvest",
+        "slug": "harvest"
+      }
+    ],
+    "canonical": "https://invoicor.com/compare/hiveage"
+  },
+  {
+    "slug": "sumup-invoices",
+    "competitor": "SumUp Invoices",
+    "title": "SumUp Invoices Alternative: A Dedicated App | Invoicor",
+    "meta_description": "SumUp Invoices is free but takes 2.90% + $0.15 on card payments in the US. Invoicor is a dedicated invoice app with flat prices and no payment fees.",
+    "badge_text": "Payments-Led Invoicing",
+    "h1": "A SumUp Invoices alternative built only for invoicing.",
+    "subtitle": "SumUp's invoicing is free to use and lives inside its payments app; SumUp earns a fee when customers pay by card (2.90% + $0.15 in the US, 2.5% in the UK). Invoicor is a dedicated invoice app with flat prices that takes nothing from your payments.",
+    "mistake_1_title": "Free, with a fee on each card payment.",
+    "mistake_1_text": "SumUp's US invoice pricing lists 2.90% + $0.15 per online card payment; the UK page lists 2.5%. On a $500 invoice paid by card in the US that's $14.65. Invoicor charges a flat plan price and adds nothing to payments.",
+    "mistake_2_title": "Invoicing inside a payments app.",
+    "mistake_2_text": "On iPhone, SumUp's invoices are one feature of the SumUp Business app, alongside card readers and point of sale. Invoicor is built only for making and sending invoices.",
+    "mistake_3_title": "Payouts tied to SumUp on the UK free plan.",
+    "mistake_3_text": "SumUp's UK pricing shows bank transfers to any bank account on its Plus plan (£7 a month billed yearly, excluding VAT); on Free they go to a SumUp Business Account. Invoicor puts your own bank details on the invoice.",
+    "feature_compare_1_name": "No Fee Taken From Payments",
+    "feature_compare_1_us": true,
+    "feature_compare_1_them": false,
+    "feature_compare_2_name": "Dedicated Invoice App",
+    "feature_compare_2_us": true,
+    "feature_compare_2_them": false,
+    "feature_compare_3_name": "Card Payments Built In",
+    "feature_compare_3_us": false,
+    "feature_compare_3_them": true,
+    "feature_compare_4_name": "Quotes",
+    "feature_compare_4_us": false,
+    "feature_compare_4_them": true,
+    "feature_compare_5_name": "Free Plan Without Invoice Limit",
+    "feature_compare_5_us": false,
+    "feature_compare_5_them": true,
+    "policy_h2": "Flat price or a cut of every payment",
+    "policy_text": "Free invoicing paid for by card fees costs nothing in a quiet month and the most in your best one. A flat plan costs the same however much you bill, and you choose how clients pay.",
+    "solution_h2": "Your invoice, your bank details",
+    "solution_text": "Invoicor makes clean invoices with saved clients and items, 31 templates, your logo, 11 invoice languages and 38 currencies. Add your bank details and any payment link, including SumUp's, if you like.",
+    "stat_1_value": "$14.65",
+    "stat_1_desc": "SumUp's US fee on a $500 invoice paid online by card (2.90% + $0.15, sumup.com, November 2026).",
+    "stat_2_value": "$4.99",
+    "stat_2_desc": "Invoicor Starter per month for 10 invoices, with no fee on the payments.",
+    "pricing_them": "Free + 2.90% + $0.15",
+    "pricing_them_subtext": "SumUp US: unlimited invoices and quotes free; 2.90% + $0.15 per online card payment. SumUp UK: Free with 2.5% per online card payment, Plus £7 a month billed yearly (excl. VAT). Sources: sumup.com/en-us/invoices/pricing and /en-gb/invoices/pricing, November 2026.",
+    "target_audience_title": "Who is each app built for?",
+    "target_audience_us": "People who invoice regularly, want a focused iPhone invoice app and prefer a flat price to a percentage of each payment.",
+    "target_audience_them": "Businesses already using SumUp's card readers or point of sale that want free invoices and quotes with card, Apple Pay and Google Pay payments built in.",
+    "step_1_title": "Try Invoicor free",
+    "step_1_text": "3 invoices without a watermark.",
+    "step_2_title": "Add your payment details",
+    "step_2_text": "Bank details and any payment link you already use.",
+    "step_3_title": "Choose a flat plan",
+    "step_3_text": "Starter or Pro, monthly or yearly.",
+    "faqs": [
+      {
+        "question": "How much does SumUp Invoices cost?",
+        "answer": "In the US, invoices and quotes are free and SumUp charges 2.90% + $0.15 per online card payment. In the UK, Free charges 2.5% per online card payment and Plus costs £7 a month billed yearly, excluding VAT (sumup.com, November 2026)."
+      },
+      {
+        "question": "When is SumUp the better choice?",
+        "answer": "If you already take card payments with SumUp and want free invoices and quotes with built-in card and wallet payments, SumUp fits in well."
+      },
+      {
+        "question": "Can my customers still pay by card with Invoicor?",
+        "answer": "Yes, through your own payment link (Stripe, PayPal, SumUp or similar). Your provider's fee applies; Invoicor adds none."
+      },
+      {
+        "question": "Does Invoicor make quotes?",
+        "answer": "Not yet: Invoicor makes invoices only."
+      },
+      {
+        "question": "Is Invoicor on Android?",
+        "answer": "Not yet. It's an iPhone app; the free online generator works in any browser."
+      }
+    ],
+    "related_comparisons": [
+      {
+        "name": "Square Invoices",
+        "slug": "square-invoices"
+      },
+      {
+        "name": "PayPal Invoicing",
+        "slug": "paypal-invoicing"
+      }
+    ],
+    "canonical": "https://invoicor.com/compare/sumup-invoices"
+  },
+  {
+    "slug": "dubsado",
+    "competitor": "Dubsado",
+    "title": "Dubsado Alternative: Invoicing Without the CRM | Invoicor",
+    "meta_description": "Dubsado is a client CRM from $335 a year. If you only need invoices, Invoicor starts free and costs $4.99 a month or $49.99 a year. Compare them.",
+    "badge_text": "Invoicing vs CRM",
+    "h1": "A Dubsado alternative for when you only need to send invoices.",
+    "subtitle": "Dubsado books clients with forms, proposals, contracts, schedulers and workflows, from $335 a year. Invoicor does the invoice part only, on your iPhone, with a free plan and paid plans from $49.99 a year.",
+    "mistake_1_title": "Yearly billing only.",
+    "mistake_1_text": "Dubsado's pricing page shows Starter at $335 a year and Premier at $525 a year, with annual billing only. Invoicor has monthly and yearly plans, and a free plan to start.",
+    "mistake_2_title": "A CRM to set up first.",
+    "mistake_2_text": "Lead forms, workflows, portals and schedulers take time to build. If your clients already book by message or phone, that setup is time spent before your first invoice.",
+    "mistake_3_title": "Extra brands cost extra.",
+    "mistake_3_text": "Dubsado charges $10 a month per additional brand. Invoicor Pro includes up to 3 business profiles in its $7.99 monthly price.",
+    "feature_compare_1_name": "Free Plan",
+    "feature_compare_1_us": true,
+    "feature_compare_1_them": false,
+    "feature_compare_2_name": "Monthly Plan Option",
+    "feature_compare_2_us": true,
+    "feature_compare_2_them": false,
+    "feature_compare_3_name": "Contracts and Proposals",
+    "feature_compare_3_us": false,
+    "feature_compare_3_them": true,
+    "feature_compare_4_name": "Client Portal and Scheduling",
+    "feature_compare_4_us": false,
+    "feature_compare_4_them": true,
+    "feature_compare_5_name": "Automatic Payment Plans and Reminders",
+    "feature_compare_5_us": false,
+    "feature_compare_5_them": true,
+    "policy_h2": "Use the tool your work needs",
+    "policy_text": "A full client system pays off when every booking goes through proposals and contracts. If yours don't, a focused invoice app gets the bill out faster and costs far less.",
+    "solution_h2": "The invoice, done in minutes",
+    "solution_text": "Invoicor makes clean invoices on your iPhone with saved clients and items, 31 templates, your logo and 38 currencies. Bill deposits and balances as separate invoices, add your own payment link, and your client pays you directly.",
+    "stat_1_value": "$335",
+    "stat_1_desc": "Dubsado Starter per year, billed yearly (dubsado.com/pricing, November 2026).",
+    "stat_2_value": "$49.99",
+    "stat_2_desc": "Invoicor Starter per year, or $4.99 a month; free for your first 3 invoices.",
+    "pricing_them": "$335/year",
+    "pricing_them_subtext": "Dubsado: Starter $335 a year, Premier $525 a year, billed yearly; 3 extra users included, more from $25 a month; extra brands $10 a month each. 21-day trial, no card. Source: dubsado.com/pricing, November 2026.",
+    "target_audience_title": "Who is each app built for?",
+    "target_audience_us": "Creatives and service pros whose clients book informally and who just need professional invoices from an iPhone.",
+    "target_audience_them": "Service businesses that run every client through proposals, contracts, schedulers, payment plans and a branded portal, on web, iOS and Android.",
+    "step_1_title": "Try Invoicor free",
+    "step_1_text": "3 invoices, no card, no setup.",
+    "step_2_title": "Add your packages",
+    "step_2_text": "Your services and deposit amounts as saved items.",
+    "step_3_title": "Invoice deposit and balance",
+    "step_3_text": "Two invoices, the second naming the first in its notes.",
+    "faqs": [
+      {
+        "question": "How much does Dubsado cost?",
+        "answer": "Dubsado's pricing page (November 2026) lists Starter at $335 a year and Premier at $525 a year, billed annually, with a 21-day trial."
+      },
+      {
+        "question": "Does Invoicor do contracts, proposals or scheduling?",
+        "answer": "No. Invoicor makes invoices only. If your process depends on contracts and booking forms, Dubsado covers that."
+      },
+      {
+        "question": "How do I handle deposits in Invoicor?",
+        "answer": "Send the deposit as its own invoice, then the final invoice for the balance with the deposit invoice named in the notes."
+      },
+      {
+        "question": "Does Invoicor send payment plan reminders?",
+        "answer": "No. Each invoice shows its status (sent, paid, overdue), and you re-send it yourself. Dubsado automates payment plans and reminders."
+      },
+      {
+        "question": "How do my clients pay?",
+        "answer": "Add your own payment link and bank details. Your client pays you directly; Invoicor takes nothing."
+      }
+    ],
+    "related_comparisons": [
+      {
+        "name": "HoneyBook",
+        "slug": "honeybook"
+      },
+      {
+        "name": "Bonsai",
+        "slug": "bonsai"
+      },
+      {
+        "name": "17hats",
+        "slug": "17hats"
+      }
+    ],
+    "canonical": "https://invoicor.com/compare/dubsado"
+  },
+  {
+    "slug": "17hats",
+    "competitor": "17hats",
+    "title": "17hats Alternative: Simple Invoicing on iPhone | Invoicor",
+    "meta_description": "17hats lists $60 a month for its all-in-one plan plus add-ons. Invoicor makes invoices on your iPhone from $4.99 a month, free to start. Compare.",
+    "badge_text": "Invoicing vs All-in-One",
+    "h1": "A 17hats alternative that's just a fast iPhone invoice app.",
+    "subtitle": "17hats bundles a CRM, quotes, contracts, scheduling and workflows, with a list price of $60 a month and paid add-ons. Invoicor makes invoices on your iPhone, free to start and $4.99 or $7.99 a month after that.",
+    "mistake_1_title": "A big monthly price plus add-ons.",
+    "mistake_1_text": "17hats' pricing page lists $60 a month ($600 a year) for its all-inclusive plan, with add-ons such as recurring billing ($10 a month) and time tracking ($5 a month). Sale prices change the picture, so check the page when you buy.",
+    "mistake_2_title": "A limited free plan with higher card fees.",
+    "mistake_2_text": "17hats' free CRM allows four invoices per quarter, and its payments page lists 5% + $0.30 per card payment on the free tier. Invoicor's free plan is 3 invoices, and it never takes a cut of payments.",
+    "mistake_3_title": "The iPhone app is a companion.",
+    "mistake_3_text": "17hats' App Store listing focuses on contacts, projects, calendars and workflows and is rated 3.1 from 35 ratings. Invoicor's iPhone app is the product.",
+    "feature_compare_1_name": "Plan Under $10 a Month",
+    "feature_compare_1_us": true,
+    "feature_compare_1_them": false,
+    "feature_compare_2_name": "No Fee Taken From Payments",
+    "feature_compare_2_us": true,
+    "feature_compare_2_them": false,
+    "feature_compare_3_name": "Quotes and Contracts",
+    "feature_compare_3_us": false,
+    "feature_compare_3_them": true,
+    "feature_compare_4_name": "Scheduling and Workflows",
+    "feature_compare_4_us": false,
+    "feature_compare_4_them": true,
+    "feature_compare_5_name": "Android App",
+    "feature_compare_5_us": false,
+    "feature_compare_5_them": true,
+    "policy_h2": "Simple pricing for a simple job",
+    "policy_text": "All-in-one suites price for everything they do. If invoicing is the only part you need, you pay for the rest every month.",
+    "solution_h2": "Invoices from your phone, nothing extra",
+    "solution_text": "Saved clients and items, 31 templates, your logo, 11 invoice languages and 38 currencies, and each invoice's status in one list. Add your own payment link and your client pays you directly.",
+    "stat_1_value": "$60",
+    "stat_1_desc": "17hats' list price per month for its all-inclusive plan (17hats.com/pricing, November 2026).",
+    "stat_2_value": "$7.99",
+    "stat_2_desc": "Invoicor Pro per month: 50 invoices and 3 business profiles.",
+    "pricing_them": "$60/month",
+    "pricing_them_subtext": "17hats lists one all-inclusive plan at $60 a month, $600 a year or $800 for two years, plus add-ons; a sale banner showed $300 a year. Free CRM: four invoices per quarter. 7-day trial. Source: 17hats.com/pricing, November 2026.",
+    "target_audience_title": "Who is each app built for?",
+    "target_audience_us": "Solo service pros who want to invoice from their iPhone at a low, flat price.",
+    "target_audience_them": "Small service businesses that want a CRM with quotes, contracts, scheduling, workflows and a client portal, on web, iOS and Android.",
+    "step_1_title": "Try Invoicor free",
+    "step_1_text": "3 invoices without a watermark.",
+    "step_2_title": "Save clients and services",
+    "step_2_text": "Once, then every invoice is a few taps.",
+    "step_3_title": "Pick Starter or Pro",
+    "step_3_text": "Monthly or yearly, cancel through Apple.",
+    "faqs": [
+      {
+        "question": "How much does 17hats cost?",
+        "answer": "17hats' pricing page (November 2026) lists $60 a month, $600 a year or $800 for two years for its all-inclusive plan, plus add-ons, with sale prices sometimes shown. A free CRM allows four invoices per quarter."
+      },
+      {
+        "question": "Does Invoicor do quotes and contracts?",
+        "answer": "No. Invoicor makes invoices only; 17hats includes quotes, contracts and questionnaires."
+      },
+      {
+        "question": "Is there a fee when my client pays?",
+        "answer": "Not from Invoicor. You add your own payment link and pay only your provider's fee."
+      },
+      {
+        "question": "Can I bill a retainer every month?",
+        "answer": "Yes: duplicate last month's invoice, change the date and send it. Invoicor doesn't send invoices automatically."
+      },
+      {
+        "question": "Is Invoicor on Android?",
+        "answer": "Not yet. It's an iPhone app; the free online generator works in any browser."
+      }
+    ],
+    "related_comparisons": [
+      {
+        "name": "Dubsado",
+        "slug": "dubsado"
+      },
+      {
+        "name": "HoneyBook",
+        "slug": "honeybook"
+      }
+    ],
+    "canonical": "https://invoicor.com/compare/17hats"
+  },
+  {
+    "slug": "plutio",
+    "competitor": "Plutio",
+    "title": "Plutio Alternative: Unlimited Clients for Less | Invoicor",
+    "meta_description": "Plutio's $19 plan allows 9 active clients; unlimited costs $49 a month. Invoicor has unlimited clients on every plan, from $4.99 a month. Compare.",
+    "badge_text": "Invoicing vs Business Suite",
+    "h1": "A Plutio alternative with unlimited clients and a free plan.",
+    "subtitle": "Plutio is a business suite for freelancers and agencies (projects, proposals, contracts, AI and automations) from $19 a month for 9 active clients. Invoicor is an iPhone invoice app with unlimited clients on every plan, from free.",
+    "mistake_1_title": "A client cap on the entry plan.",
+    "mistake_1_text": "Plutio's pricing page lists Core at $19 a month with 9 active clients; unlimited clients start with Pro at $49 a month. Invoicor never limits clients, on any plan.",
+    "mistake_2_title": "No free plan.",
+    "mistake_2_text": "Plutio offers a 7-day trial without payment details, then a paid plan. Invoicor's free plan lets you send 3 invoices with no time limit.",
+    "mistake_3_title": "Reminders count against a quota.",
+    "mistake_3_text": "Plutio lists overdue reminders as workflow actions, which count toward each plan's monthly action allowance. Invoicor doesn't send reminders at all, so if you want automated chasing, Plutio does it.",
+    "feature_compare_1_name": "Free Plan",
+    "feature_compare_1_us": true,
+    "feature_compare_1_them": false,
+    "feature_compare_2_name": "Unlimited Clients on Every Plan",
+    "feature_compare_2_us": true,
+    "feature_compare_2_them": false,
+    "feature_compare_3_name": "Proposals and Contracts",
+    "feature_compare_3_us": false,
+    "feature_compare_3_them": true,
+    "feature_compare_4_name": "Time Tracking",
+    "feature_compare_4_us": false,
+    "feature_compare_4_them": true,
+    "feature_compare_5_name": "Recurring Invoices and Reminders",
+    "feature_compare_5_us": false,
+    "feature_compare_5_them": true,
+    "policy_h2": "Your client list shouldn't have a ceiling",
+    "policy_text": "Caps on active clients push you to archive people you'll invoice again. Invoicor keeps every client, and its plans differ only by invoices per month.",
+    "solution_h2": "One job, done well",
+    "solution_text": "Invoicor makes invoices on your iPhone with saved clients and items, 31 templates, your logo, 11 invoice languages and 38 currencies. Add your payment link; clients pay you directly.",
+    "stat_1_value": "9",
+    "stat_1_desc": "Active clients on Plutio's $19-a-month Core plan (plutio.com/pricing, November 2026).",
+    "stat_2_value": "$4.99",
+    "stat_2_desc": "Invoicor Starter per month, unlimited clients.",
+    "pricing_them": "$19–$199/mo",
+    "pricing_them_subtext": "Plutio: Core $19 a month (9 active clients), Pro $49 (unlimited clients, 30 contributors), Max $199; yearly $190, $490 and $1,990. 7-day trial, no payment details. Source: plutio.com/pricing, November 2026.",
+    "target_audience_title": "Who is each app built for?",
+    "target_audience_us": "Freelancers who want to invoice from their iPhone without a client cap or a project suite to manage.",
+    "target_audience_them": "Freelancers and agencies that run projects, proposals, contracts, time tracking and automations in one workspace, on desktop, web and Android too.",
+    "step_1_title": "Start free",
+    "step_1_text": "3 invoices, unlimited clients.",
+    "step_2_title": "Save your rates",
+    "step_2_text": "Hourly rates and packages as items.",
+    "step_3_title": "Upgrade when needed",
+    "step_3_text": "Starter for 10 invoices a month, Pro for 50.",
+    "faqs": [
+      {
+        "question": "How much does Plutio cost?",
+        "answer": "Plutio's pricing page (November 2026) lists Core at $19, Pro at $49 and Max at $199 a month, or $190, $490 and $1,990 a year. Core allows 9 active clients."
+      },
+      {
+        "question": "Does Invoicor manage projects like Plutio?",
+        "answer": "No. Invoicor makes invoices only: no tasks, proposals, contracts or time tracking."
+      },
+      {
+        "question": "Does Invoicor limit clients?",
+        "answer": "No. Every plan has unlimited clients; plans differ by invoices per month."
+      },
+      {
+        "question": "Can I run more than one business?",
+        "answer": "Yes, on Invoicor Pro: up to 3 business profiles, each with its own logo and details."
+      },
+      {
+        "question": "How do my clients pay?",
+        "answer": "With your own payment link and bank details on the invoice. Invoicor takes nothing."
+      }
+    ],
+    "related_comparisons": [
+      {
+        "name": "Bonsai",
+        "slug": "bonsai"
+      },
+      {
+        "name": "Dubsado",
+        "slug": "dubsado"
+      }
+    ],
+    "canonical": "https://invoicor.com/compare/plutio"
+  },
+  {
+    "slug": "kashoo",
+    "competitor": "Kashoo",
+    "title": "Kashoo Alternative for Invoicing Only | Invoicor",
+    "meta_description": "Kashoo is bookkeeping software at $30 a month. If you only need invoices, Invoicor starts free and costs $4.99 a month. Compare them honestly.",
+    "badge_text": "Invoicing vs Accounting",
+    "h1": "A Kashoo alternative when you need invoices, not bookkeeping.",
+    "subtitle": "Kashoo is online bookkeeping for small businesses at $30 a month, with invoicing included. Invoicor is an invoice app for your iPhone, free to start and $4.99 or $7.99 a month after that.",
+    "mistake_1_title": "Bookkeeping prices for invoicing.",
+    "mistake_1_text": "Kashoo's pricing page lists one plan at $30 a month. That's fair for double-entry accounting, but a lot if all you do is send invoices.",
+    "mistake_2_title": "An iPhone app that hasn't kept up.",
+    "mistake_2_text": "Kashoo's App Store listing shows its last update in April 2023, and its site promotes a newer product, TrulySmall Accounting. Invoicor's iPhone app is the product and is kept up to date.",
+    "mistake_3_title": "A subscription per business.",
+    "mistake_3_text": "Kashoo says each additional business needs its own subscription. Invoicor Pro includes up to 3 business profiles for $7.99 a month.",
+    "feature_compare_1_name": "Free Plan",
+    "feature_compare_1_us": true,
+    "feature_compare_1_them": false,
+    "feature_compare_2_name": "Several Businesses on One Plan",
+    "feature_compare_2_us": true,
+    "feature_compare_2_them": false,
+    "feature_compare_3_name": "Double-Entry Bookkeeping",
+    "feature_compare_3_us": false,
+    "feature_compare_3_them": true,
+    "feature_compare_4_name": "Bank Feeds and Reconciliation",
+    "feature_compare_4_us": false,
+    "feature_compare_4_them": true,
+    "feature_compare_5_name": "Android App",
+    "feature_compare_5_us": false,
+    "feature_compare_5_them": true,
+    "policy_h2": "Keep invoicing and accounting separate if you like",
+    "policy_text": "Many small businesses send invoices from their phone and let an accountant handle the books. If that's you, a focused invoice app and your accountant's tools may cost less than an accounting suite.",
+    "solution_h2": "Invoices from your iPhone",
+    "solution_text": "Invoicor makes clean invoices with saved clients and items, 31 templates, your logo and 38 currencies, and keeps each invoice's status. It doesn't do bookkeeping: give the PDFs to your accountant.",
+    "stat_1_value": "$30",
+    "stat_1_desc": "Kashoo's single plan per month (kashoo.com/pricing, November 2026).",
+    "stat_2_value": "3",
+    "stat_2_desc": "Business profiles on Invoicor Pro for $7.99 a month; Kashoo needs a subscription per business.",
+    "pricing_them": "$30/month",
+    "pricing_them_subtext": "Kashoo: one plan at $30 a month with no cap on invoices or users; each additional business needs its own subscription. 14-day trial, no card. Source: kashoo.com/pricing, November 2026.",
+    "target_audience_title": "Who is each app built for?",
+    "target_audience_us": "Small businesses that invoice from an iPhone and leave the bookkeeping to an accountant or separate software.",
+    "target_audience_them": "Owners who want real double-entry bookkeeping with bank feeds, sales tax, reports and accountant access, with invoicing included.",
+    "step_1_title": "Try Invoicor free",
+    "step_1_text": "3 invoices, no card.",
+    "step_2_title": "Set up your profile",
+    "step_2_text": "Logo, details, clients and items.",
+    "step_3_title": "Share PDFs with your accountant",
+    "step_3_text": "Every invoice is a clean PDF for your records.",
+    "faqs": [
+      {
+        "question": "How much does Kashoo cost?",
+        "answer": "Kashoo's pricing page (November 2026) lists one plan at $30 a month, with a 14-day trial; each additional business needs its own subscription."
+      },
+      {
+        "question": "Does Invoicor do bookkeeping?",
+        "answer": "No. Invoicor makes and keeps invoices with their status. For bookkeeping, bank feeds and tax reports, use accounting software or an accountant."
+      },
+      {
+        "question": "Is Kashoo still updated?",
+        "answer": "Kashoo's iPhone app was last updated in April 2023 according to the App Store, and its site promotes TrulySmall Accounting, a newer product."
+      },
+      {
+        "question": "Can I run several businesses on Invoicor?",
+        "answer": "Yes, up to 3 business profiles on Pro."
+      },
+      {
+        "question": "How do my clients pay?",
+        "answer": "Add your own payment link and bank details; clients pay you directly and Invoicor takes nothing."
+      }
+    ],
+    "related_comparisons": [
+      {
+        "name": "QuickBooks",
+        "slug": "quickbooks"
+      },
+      {
+        "name": "Wave",
+        "slug": "wave"
+      },
+      {
+        "name": "Xero",
+        "slug": "xero"
+      }
+    ],
+    "canonical": "https://invoicor.com/compare/kashoo"
+  },
+  {
+    "slug": "invoicera",
+    "competitor": "Invoicera",
+    "title": "Invoicera Alternative for Solo Invoicing | Invoicor",
+    "meta_description": "Invoicera now targets finance teams from $600 a year. For one person invoicing from an iPhone, Invoicor starts free, then $4.99 a month. Compare.",
+    "badge_text": "Solo vs Finance Teams",
+    "h1": "An Invoicera alternative for one person with an iPhone.",
+    "subtitle": "Invoicera is now billing software for finance teams, from $600 a year with approval chains and collections workflows. Invoicor is an invoice app for one person on an iPhone, free to start and $4.99 or $7.99 a month after that.",
+    "mistake_1_title": "Priced for finance teams.",
+    "mistake_1_text": "Invoicera's pricing page lists Operate at $50 a month billed yearly ($600 a year) for 1 entity and 5 users. If you're a team of one, you pay for seats you don't use.",
+    "mistake_2_title": "No free plan.",
+    "mistake_2_text": "Invoicera offers a 7-day trial without a card, then a yearly plan. Invoicor's free plan is 3 invoices with no time limit.",
+    "mistake_3_title": "A thin iPhone app.",
+    "mistake_3_text": "Invoicera's App Store listing shows 2 ratings and a last update in December 2025, with in-app prices that differ from its website plans. Invoicor is built for the iPhone first.",
+    "feature_compare_1_name": "Free Plan",
+    "feature_compare_1_us": true,
+    "feature_compare_1_them": false,
+    "feature_compare_2_name": "Monthly Plan Under $10",
+    "feature_compare_2_us": true,
+    "feature_compare_2_them": false,
+    "feature_compare_3_name": "Approval Workflows",
+    "feature_compare_3_us": false,
+    "feature_compare_3_them": true,
+    "feature_compare_4_name": "Recurring Invoices and Reminders",
+    "feature_compare_4_us": false,
+    "feature_compare_4_them": true,
+    "feature_compare_5_name": "Multiple Users",
+    "feature_compare_5_us": false,
+    "feature_compare_5_them": true,
+    "policy_h2": "Right-sized for one person",
+    "policy_text": "Collections workflows and approval chains solve problems a finance team has. A sole trader's problem is getting a good invoice out quickly, which a focused app does for a fraction of the price.",
+    "solution_h2": "Fast invoices on your iPhone",
+    "solution_text": "Saved clients and items, 31 templates, your logo, 11 invoice languages and 38 currencies. Up to 3 business profiles on Pro. Add your payment link; clients pay you directly.",
+    "stat_1_value": "$600",
+    "stat_1_desc": "Invoicera Operate per year (invoicera.com/pricing, November 2026).",
+    "stat_2_value": "$49.99",
+    "stat_2_desc": "Invoicor Starter per year, or $4.99 a month.",
+    "pricing_them": "$600/year",
+    "pricing_them_subtext": "Invoicera: Operate $50, Grow $125, Scale $250 a month billed yearly ($600, $1,500, $3,000 a year); monthly billing about 20% higher. 7-day trial, no card. Source: invoicera.com/pricing, November 2026.",
+    "target_audience_title": "Who is each app built for?",
+    "target_audience_us": "Sole traders and small businesses invoicing from an iPhone.",
+    "target_audience_them": "Finance and billing teams that need several entities, users, approvals, collections workflows, time and retainer billing, on web, iOS and Android.",
+    "step_1_title": "Try Invoicor free",
+    "step_1_text": "3 invoices, no card.",
+    "step_2_title": "Add your details once",
+    "step_2_text": "Logo, clients and items.",
+    "step_3_title": "Go monthly or yearly",
+    "step_3_text": "Starter or Pro.",
+    "faqs": [
+      {
+        "question": "How much does Invoicera cost?",
+        "answer": "Invoicera's pricing page (November 2026) lists Operate at $50, Grow at $125 and Scale at $250 a month, billed yearly, with monthly billing about 20% higher."
+      },
+      {
+        "question": "Does Invoicor have approval workflows?",
+        "answer": "No. Invoicor is for one person (or up to 3 business profiles on Pro) sending invoices; it has no team approvals or user roles."
+      },
+      {
+        "question": "Does Invoicor send recurring invoices?",
+        "answer": "No. Duplicate last month's invoice and send it; Invoicor doesn't send invoices automatically."
+      },
+      {
+        "question": "Is Invoicor on Android?",
+        "answer": "Not yet. It's an iPhone app; the free online generator works in any browser."
+      },
+      {
+        "question": "How do my clients pay?",
+        "answer": "With your own payment link and bank details. Invoicor takes nothing from the payment."
+      }
+    ],
+    "related_comparisons": [
+      {
+        "name": "Zoho Invoice",
+        "slug": "zoho-invoice"
+      },
+      {
+        "name": "Moon Invoice",
+        "slug": "moon-invoice"
+      }
+    ],
+    "canonical": "https://invoicor.com/compare/invoicera"
+  },
+  {
+    "slug": "akaunting",
+    "competitor": "Akaunting",
+    "title": "Akaunting Alternative With a Real iPhone App | Invoicor",
+    "meta_description": "Akaunting is open-source accounting in the browser. Invoicor is a native iPhone invoice app: 3 free invoices, then $4.99 a month. Compare them.",
+    "badge_text": "Open-Source vs Mobile App",
+    "h1": "An Akaunting alternative with a native iPhone app.",
+    "subtitle": "Akaunting is open-source accounting you can host yourself for free or use in its cloud from $12 a month. Invoicor is an invoice app built for the iPhone, with nothing to host or maintain.",
+    "mistake_1_title": "Free, if you run the server.",
+    "mistake_1_text": "Akaunting's free Standard edition is a download you host yourself, so updates, backups and security are your job. Invoicor runs on our servers in Germany; you just open the app.",
+    "mistake_2_title": "Basics sold as apps.",
+    "mistake_2_text": "Akaunting says no app is included in any self-hosted plan: estimates and Stripe payments are paid add-ons (on sale, the Estimates app was $42 a year). Invoicor's price includes everything it does.",
+    "mistake_3_title": "No current iPhone app.",
+    "mistake_3_text": "We couldn't find a current Akaunting app in the US App Store, and its Android app was last updated in 2021; it's mainly a browser app. Invoicor is built for the iPhone.",
+    "feature_compare_1_name": "Native iPhone App",
+    "feature_compare_1_us": true,
+    "feature_compare_1_them": false,
+    "feature_compare_2_name": "Nothing to Host or Update",
+    "feature_compare_2_us": true,
+    "feature_compare_2_them": false,
+    "feature_compare_3_name": "Free Self-Hosted Option",
+    "feature_compare_3_us": false,
+    "feature_compare_3_them": true,
+    "feature_compare_4_name": "Full Bookkeeping",
+    "feature_compare_4_us": false,
+    "feature_compare_4_them": true,
+    "feature_compare_5_name": "Several Companies and Users",
+    "feature_compare_5_us": false,
+    "feature_compare_5_them": true,
+    "policy_h2": "Your time is worth more than server upkeep",
+    "policy_text": "Self-hosting is great if you enjoy it or need your data on your own machine. If you just need to invoice, a hosted app with a small monthly price saves hours of maintenance.",
+    "solution_h2": "Open the app, send the invoice",
+    "solution_text": "Invoicor makes clean invoices with saved clients and items, 31 templates, your logo and 38 currencies, and keeps each invoice's status. Data is stored in Germany under the GDPR.",
+    "stat_1_value": "$12",
+    "stat_1_desc": "Akaunting Cloud Standard per month at its regular monthly price (akaunting.com/pricing, November 2026).",
+    "stat_2_value": "$4.99",
+    "stat_2_desc": "Invoicor Starter per month, nothing to install.",
+    "pricing_them": "Free self-hosted; cloud from $12/mo",
+    "pricing_them_subtext": "Akaunting: free self-hosted Standard (1 company, 1,000 invoices); cloud Standard $12 a month or $8 billed yearly at regular prices; apps such as Estimates and Stripe sold separately. Sources: akaunting.com/pricing and /plans-on-premise, November 2026.",
+    "target_audience_title": "Who is each app built for?",
+    "target_audience_us": "People who invoice from their iPhone and don't want to run or maintain software.",
+    "target_audience_them": "People who want open-source bookkeeping, self-hosting on their own server, several companies and full accounting in the browser.",
+    "step_1_title": "Download Invoicor",
+    "step_1_text": "Nothing to install on a server.",
+    "step_2_title": "Make 3 invoices free",
+    "step_2_text": "With your logo, no watermark.",
+    "step_3_title": "Choose a plan",
+    "step_3_text": "Starter or Pro, monthly or yearly.",
+    "faqs": [
+      {
+        "question": "How much does Akaunting cost?",
+        "answer": "Self-hosted Standard is free; cloud Standard is $12 a month or $8 a month billed yearly at regular prices, with paid apps for features like estimates (akaunting.com, November 2026)."
+      },
+      {
+        "question": "Does Invoicor do bookkeeping like Akaunting?",
+        "answer": "No. Invoicor makes and keeps invoices. For double-entry accounting, Akaunting or an accountant is the right tool."
+      },
+      {
+        "question": "Can I self-host Invoicor?",
+        "answer": "No. Invoicor is a hosted service with data stored on servers in Germany."
+      },
+      {
+        "question": "Does Invoicor work on a computer?",
+        "answer": "The app is for iPhone; the free online invoice generator works in any browser."
+      },
+      {
+        "question": "How do my clients pay?",
+        "answer": "Add your own payment link and bank details. Invoicor takes nothing from the payment."
+      }
+    ],
+    "related_comparisons": [
+      {
+        "name": "Invoice Ninja",
+        "slug": "invoice-ninja"
+      },
+      {
+        "name": "Wave",
+        "slug": "wave"
+      }
+    ],
+    "canonical": "https://invoicor.com/compare/akaunting"
+  },
+  {
+    "slug": "invoiceberry",
+    "competitor": "InvoiceBerry",
+    "title": "InvoiceBerry Alternative With an iPhone App | Invoicor",
+    "meta_description": "InvoiceBerry is web-only from $15 a month with 35 clients. Invoicor is an iPhone app with unlimited clients, free to start, then $4.99 a month.",
+    "badge_text": "Web vs Mobile Invoicing",
+    "h1": "An InvoiceBerry alternative you can use from your iPhone.",
+    "subtitle": "InvoiceBerry is browser invoicing from $15 a month, with 35 clients on its Solo plan and no iPhone app we could find. Invoicor is built for the iPhone, with unlimited clients and plans from $4.99 a month.",
+    "mistake_1_title": "No iPhone app.",
+    "mistake_1_text": "We found no InvoiceBerry app in the App Store or on Google Play; it runs in the browser. Invoicor lets you invoice from the job, on your phone.",
+    "mistake_2_title": "A client cap on the entry plan.",
+    "mistake_2_text": "InvoiceBerry's Solo plan is $15 a month with up to 35 clients. Invoicor has unlimited clients on every plan, including Free.",
+    "mistake_3_title": "No free plan.",
+    "mistake_3_text": "InvoiceBerry offers a 14-day trial, then a paid plan. Invoicor's free plan is 3 invoices with no time limit.",
+    "feature_compare_1_name": "iPhone App",
+    "feature_compare_1_us": true,
+    "feature_compare_1_them": false,
+    "feature_compare_2_name": "Unlimited Clients on Every Plan",
+    "feature_compare_2_us": true,
+    "feature_compare_2_them": false,
+    "feature_compare_3_name": "Quotes",
+    "feature_compare_3_us": false,
+    "feature_compare_3_them": true,
+    "feature_compare_4_name": "Recurring Invoices",
+    "feature_compare_4_us": false,
+    "feature_compare_4_them": true,
+    "feature_compare_5_name": "Automatic Reminders",
+    "feature_compare_5_us": false,
+    "feature_compare_5_them": true,
+    "policy_h2": "Invoice where the work happens",
+    "policy_text": "A browser tool waits until you're back at a desk. An iPhone app lets you send the invoice the moment the job is done, which is when clients are happiest to pay. If you mostly work at a laptop and want quotes, recurring invoices and automatic reminders handled for you, InvoiceBerry's browser tool covers more ground, and that's a fair reason to stay.",
+    "solution_h2": "Your invoices in your pocket",
+    "solution_text": "Saved clients and items, 31 templates, your logo, 11 invoice languages and 38 currencies. Add your own payment link; clients pay you directly and Invoicor takes nothing.",
+    "stat_1_value": "35",
+    "stat_1_desc": "Clients on InvoiceBerry's $15-a-month Solo plan (invoiceberry.com/pricing, November 2026).",
+    "stat_2_value": "$4.99",
+    "stat_2_desc": "Invoicor Starter per month, unlimited clients.",
+    "pricing_them": "$15–$45/mo",
+    "pricing_them_subtext": "InvoiceBerry: Solo $15 a month (35 clients, 2 users), Pro $30 (unlimited clients, 5 users), Ultra $45 (25 users). 14-day trial, no card, no free plan. Source: invoiceberry.com/pricing, November 2026.",
+    "target_audience_title": "Who is each app built for?",
+    "target_audience_us": "People who invoice from their iPhone and want unlimited clients at a low price.",
+    "target_audience_them": "Freelancers and small teams who work in a browser and want quotes, recurring invoices, automatic reminders and several users.",
+    "step_1_title": "Download Invoicor",
+    "step_1_text": "Try 3 invoices free.",
+    "step_2_title": "Add clients and items",
+    "step_2_text": "No client limit on any plan.",
+    "step_3_title": "Choose a plan later",
+    "step_3_text": "Starter or Pro, monthly or yearly.",
+    "faqs": [
+      {
+        "question": "How much does InvoiceBerry cost?",
+        "answer": "InvoiceBerry's pricing page (November 2026) lists Solo at $15, Pro at $30 and Ultra at $45 a month, with a 14-day trial and no free plan."
+      },
+      {
+        "question": "Does InvoiceBerry have an iPhone app?",
+        "answer": "We found none in the App Store; InvoiceBerry works in a browser, including a phone's browser."
+      },
+      {
+        "question": "Does Invoicor make quotes?",
+        "answer": "Not yet: Invoicor makes invoices only. InvoiceBerry turns quotes into invoices."
+      },
+      {
+        "question": "Does Invoicor send automatic reminders?",
+        "answer": "No. Invoicor shows which invoices are overdue, and you re-send them yourself."
+      },
+      {
+        "question": "How do my clients pay?",
+        "answer": "With your own payment link and bank details on the invoice. Invoicor takes nothing."
+      }
+    ],
+    "related_comparisons": [
+      {
+        "name": "Invoicely",
+        "slug": "invoicely"
+      },
+      {
+        "name": "Zervant",
+        "slug": "zervant"
+      }
+    ],
+    "canonical": "https://invoicor.com/compare/invoiceberry"
   }
 ]

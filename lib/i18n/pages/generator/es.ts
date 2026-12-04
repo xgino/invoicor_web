@@ -39,6 +39,7 @@ export const es: GeneratorDict = {
 
     detailsTitle: "Datos de la factura",
     detailsHint: "Número, fechas y cuándo quieres cobrar",
+    documentType: "Documento",
     invoiceNumber: "Número de factura",
     invoiceNumberHint: "Usa una numeración correlativa, como 2026-001, 2026-002",
     issueDate: "Fecha de expedición",
@@ -215,7 +216,7 @@ export const es: GeneratorDict = {
       { title: "Recibo", text: "Después del pago: el justificante de que has cobrado." },
     ],
     typesNote:
-      "Este generador crea facturas. Muchos negocios envían la misma factura marcada como «Pagada» a modo de recibo cuando llega el dinero.",
+      "En el paso 2, en «Documento», eliges factura, recibo, presupuesto, factura proforma o nota de crédito: el título, el número y las fechas se adaptan.",
 
     termsEyebrow: "Cobrar",
     termsTitle: "Condiciones de pago para cobrar a tiempo",

@@ -1,21 +1,32 @@
 import { createHash } from "node:crypto";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { getComparisons, getIndustries, getTemplates } from "@/lib/content";
+import { getComparisons, getGuides, getIndustries, getTemplates } from "@/lib/content";
+import { getCountries, getLocalPages } from "@/lib/content-countries";
 import {
   contentPath,
   getLocalIndustries,
   getLocalTemplates,
   hubVersions,
 } from "@/lib/content-i18n";
-import { LOCALES, type Locale } from "@/lib/i18n/config";
+import { LOCALES, PREFIXED_LOCALES, type Locale } from "@/lib/i18n/config";
+import { getLocalGuides, guideHubPath, guidePath } from "@/lib/content-guides";
+import { GUIDE_TEXT } from "@/lib/i18n/pages/content/guides";
 import { ANDROID } from "@/lib/i18n/pages/android";
 import { CONTENT_TEXT } from "@/lib/i18n/pages/content";
 import { GENERATOR } from "@/lib/i18n/pages/generator";
+import { DOC_PAGES } from "@/lib/i18n/pages/generator/documents-en";
 import { HELP } from "@/lib/i18n/pages/help";
 import { HOME } from "@/lib/i18n/pages/home";
 import { TOOLS_TEXT } from "@/lib/i18n/pages/tools";
+import { ROUTES } from "@/lib/i18n/routes";
+import { DOC_KEYS, docText } from "@/lib/i18n/pages/generator/documents";
+import type { DocPageKey } from "@/lib/i18n/pages/generator/documents-en";
+import { getExtraTools, getLocalTools, toolPath } from "@/lib/tools/extra";
+import { AFFILIATE_TEXT } from "@/lib/i18n/pages/affiliate";
 import { TRUST } from "@/lib/i18n/pages/trust";
+import { COMPANY } from "@/lib/config";
+import { IMPRESSUM } from "@/lib/i18n/pages/impressum";
 import { type PageKey, pageForPath } from "@/lib/i18n/routes";
 import type { PageDates } from "@/lib/page-dates";
 import { sitemapEntries, SITEMAP_TYPES } from "@/lib/sitemap";
@@ -34,6 +45,8 @@ const card = (e: {
 }) => [e.slug, e.niche ?? e.industry ?? e.h1, e.subtitle];
 
 function fromRoute(key: PageKey, l: Locale): unknown {
+  // The document generator pages in other languages (G2–G10): their own text.
+  if ((DOC_KEYS as string[]).includes(key)) return docText(l, key as DocPageKey);
   switch (key) {
     case "home":
       return HOME[l];
@@ -53,6 +66,11 @@ function fromRoute(key: PageKey, l: Locale): unknown {
       return [TRUST[l].about, TRUST[l].company, TRUST[l].country];
     case "contact":
       return [TRUST[l].contact, TRUST[l].company];
+    case "affiliate":
+      return AFFILIATE_TEXT[l];
+    case "impressum":
+      // The details are the page: a new address or KvK number moves its date too.
+      return [IMPRESSUM, COMPANY];
   }
 }
 
@@ -62,6 +80,36 @@ export function pageSources(root = process.cwd()): Record<string, unknown> {
   for (const i of getIndustries()) sources[`/industries/${i.slug}`] = i;
   for (const c of getComparisons()) sources[`/compare/${c.slug}`] = c;
   sources["/compare"] = getComparisons().map((c) => [c.slug, c.h1, c.subtitle]);
+  // Guides (task S7) and the document generator pages (G2–G5): their own text, not the route file.
+  for (const g of getGuides()) sources[`/guides/${g.slug}`] = g;
+  if (getGuides().length) sources["/guides"] = getGuides().map(card);
+  // Guides in other languages, with their hubs.
+  for (const l of PREFIXED_LOCALES) {
+    const hub = guideHubPath(l);
+    if (!hub) continue;
+    for (const g of getLocalGuides(l)) sources[guidePath(l, g.slug)] = g;
+    sources[hub] = [GUIDE_TEXT[l]!.hub, getLocalGuides(l).map(card)];
+  }
+  // Country pages (task S3): the English ones with their hub, and the local pages.
+  for (const c of getCountries()) sources[`/${c.slug}`] = c;
+  if (getCountries().length) sources["/countries"] = getCountries().map(card);
+  for (const l of LOCALES) for (const p of getLocalPages(l)) sources[`/${l}/${p.slug}`] = p;
+  // The TL tools (English): their own text; the hub changes with their cards.
+  for (const t of getExtraTools()) sources[`/tools/${t.slug}`] = t;
+  for (const l of LOCALES)
+    if (l !== "en" && getLocalTools(l).length) {
+      for (const t of getLocalTools(l)) sources[toolPath(l, t)] = t;
+      sources[ROUTES.tools[l]!] = [TOOLS_TEXT[l].hub, getLocalTools(l).map(card)];
+    }
+  if (getExtraTools().length) sources["/tools"] = [TOOLS_TEXT.en.hub, getExtraTools().map(card)];
+  sources["/free-receipt-generator"] = DOC_PAGES.receipt;
+  sources["/free-estimate-generator"] = DOC_PAGES.estimate;
+  sources["/free-proforma-invoice-generator"] = DOC_PAGES.proforma;
+  sources["/free-credit-note-generator"] = DOC_PAGES.credit_note;
+  sources["/free-purchase-order-generator"] = DOC_PAGES.purchase_order;
+  sources["/free-delivery-note-generator"] = DOC_PAGES.delivery_note;
+  sources["/free-statement-of-account-generator"] = DOC_PAGES.statement;
+  sources["/free-work-order-generator"] = DOC_PAGES.work_order;
   for (const l of LOCALES) {
     for (const e of getLocalTemplates(l)) sources[contentPath("templates", l, e.slug)] = e;
     for (const e of getLocalIndustries(l)) sources[contentPath("industries", l, e.slug)] = e;
@@ -89,7 +137,7 @@ export function pageSources(root = process.cwd()): Record<string, unknown> {
         sources[path] = fromRoute(key, locale);
         continue;
       }
-      // An English page with its text in its own file (affiliate, terms, privacy).
+      // An English page with its text in its own file (terms, privacy).
       const file = join(root, "app/(en)", path, "page.tsx");
       if (!existsSync(file))
         throw new Error(`no text source known for ${path}: add it to lib/page-sources.ts`);

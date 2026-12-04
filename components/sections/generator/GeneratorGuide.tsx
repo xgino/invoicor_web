@@ -10,11 +10,26 @@ import { FREE_INVOICES } from "@/lib/pricing";
  * The SEO content below the generator (ROADMAP 35b, HL1), in the page's language. Every claim
  * matches BRAND.md §10 and the public API's real limits (invoicor_api/docs/PUBLIC_GENERATOR.md).
  */
-export function GeneratorGuide({ t }: { t: GeneratorDict["page"] }) {
+export function GeneratorGuide({
+  t,
+  docLinks = [],
+  ruleLinks = [],
+  templatesHref = "/templates",
+}: {
+  t: GeneratorDict["page"];
+  /** The other document generators (receipt, estimate …; English pages only, task G2–G5). */
+  docLinks?: Array<{ href: string; label: string }>;
+  /** The invoice rules pages of the page's language (task S3), under "what it must show". */
+  ruleLinks?: Array<{ href: string; label: string }>;
+  /** The templates hub in the page's language (/de/vorlagen), English if it has none. */
+  templatesHref?: string;
+}) {
   const n = { n: FREE_INVOICES };
   const faqs = t.faqs.map((f) => ({ question: f.question, answer: fill(f.answer, n) }));
   return (
-    <div className="border-line border-t">
+    // data-similarity-start: the near-copy check compares the text from here (the form above is
+    // the same tool on every generator page; scripts/similarity.mjs).
+    <div className="border-line border-t" data-similarity-start>
       <Container narrow className="py-section space-y-16">
         <section aria-labelledby="how-title">
           <Eyebrow>{t.howEyebrow}</Eyebrow>
@@ -47,6 +62,20 @@ export function GeneratorGuide({ t }: { t: GeneratorDict["page"] }) {
             ))}
           </ul>
           {t.mustNote && <Text className="text-muted mt-5">{t.mustNote}</Text>}
+          {ruleLinks.length > 0 && (
+            <ul className="mt-5 flex flex-wrap gap-2">
+              {ruleLinks.map((u) => (
+                <li key={u.href}>
+                  <Link
+                    href={u.href}
+                    className="text-small text-brand-700 hover:bg-brand-50 focus-visible:focus-ring ring-brand-200 rounded-full px-3 py-1 font-bold ring-1"
+                  >
+                    {u.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          )}
         </section>
 
         <section aria-labelledby="types-title">
@@ -61,6 +90,20 @@ export function GeneratorGuide({ t }: { t: GeneratorDict["page"] }) {
             ))}
           </div>
           <Text className="text-muted mt-5">{t.typesNote}</Text>
+          {docLinks.length > 0 && (
+            <ul className="mt-5 flex flex-wrap gap-2">
+              {docLinks.map((u) => (
+                <li key={u.href}>
+                  <Link
+                    href={u.href}
+                    className="text-small text-brand-700 hover:bg-brand-50 focus-visible:focus-ring ring-brand-200 rounded-full px-3 py-1 font-bold ring-1"
+                  >
+                    {u.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          )}
         </section>
 
         <section aria-labelledby="terms-title">
@@ -123,8 +166,8 @@ export function GeneratorGuide({ t }: { t: GeneratorDict["page"] }) {
           <Text className="text-muted mt-4">
             {t.moreBefore}{" "}
             <Link
-              href="/templates"
-              hrefLang={t.moreEnglishNote ? "en" : undefined}
+              href={templatesHref}
+              hrefLang={templatesHref === "/templates" && t.moreEnglishNote ? "en" : undefined}
               className="text-brand-700 font-medium underline underline-offset-2"
             >
               {t.moreLink}
@@ -136,7 +179,7 @@ export function GeneratorGuide({ t }: { t: GeneratorDict["page"] }) {
               <li key={u.href}>
                 <Link
                   href={u.href}
-                  hrefLang={t.moreEnglishNote ? "en" : undefined}
+                  hrefLang={!u.href.match(/^\/[a-z]{2}\//) && t.moreEnglishNote ? "en" : undefined}
                   className="text-small text-brand-700 hover:bg-brand-50 focus-visible:focus-ring ring-brand-200 rounded-full px-3 py-1 font-bold ring-1"
                 >
                   {u.label}

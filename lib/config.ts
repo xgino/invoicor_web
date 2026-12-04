@@ -27,13 +27,38 @@ export const CONTACT_EMAIL = "info@invoicor.com";
 export const COMPANY = {
   /** Where the business is run from, as the terms and privacy policy say. */
   country: "the Netherlands",
+  /** The name in the KvK register: the trade name of an eenmanszaak ("Invoicor"), or "Invoicor B.V.". */
   legalName: "",
-  kvk: "",
-  vat: "",
+  /** The legal form, which decides how the Impressum names the person: "Inhaber" or "Vertretungsberechtigt". */
+  legalForm: "" as "" | "eenmanszaak" | "bv",
+  /** Full first and last name of the owner (eenmanszaak) or of the director who represents the B.V. */
+  person: "",
+  /**
+   * Street and number, and postcode, as in the KvK register: an address where letters and legal
+   * mail reach you (no PO box). Shown only on the German Impressum (/de/impressum).
+   */
+  street: "",
+  postcode: "",
   city: "",
+  kvk: "",
+  /** The btw-id (NL…B01), not the omzetbelastingnummer. */
+  vat: "",
+  /** Optional: a phone number, a second quick way to reach you next to email (Impressum). */
+  phone: "",
   /** 3–5 sentences by the owner: who makes Invoicor and why. Shown on /about when filled. */
   story: "",
 };
+
+/**
+ * The German Impressum (/de/impressum, ROADMAP H7) is only built once every detail § 5 DDG asks
+ * for is filled: a half-empty Impressum would be worse than none. VAT ID and phone are optional.
+ * When it goes live, add /de/impressum to tests/urls.txt and run `npm run dates`.
+ */
+export function impressumReady(c: typeof COMPANY = COMPANY): boolean {
+  return [c.legalName, c.legalForm, c.person, c.street, c.postcode, c.city, c.kvk].every(
+    (v) => v.trim() !== "",
+  );
+}
 
 export const APP_STORE_ID = "6761840276";
 export const APP_STORE_APP_NAME = "Invoicor: Invoice Generator";
@@ -71,7 +96,7 @@ export const STATSUP_SITE_ID = "a5a3e40b-d48f-4787-a0b9-a215ac4d2a4a";
 export const STATSUP_SCRIPT = "https://www.statsup.co/static/tracker/main.js";
 export const POSTHOG_KEY = "phc_Pc8MPW957gjYlwUzKVdGBfcWXc2k7Oy8aM7BHZsI0EV";
 /**
- * Meta Pixel (ROADMAP R94): measures visits from Meta ads and the App Store clicks they lead to, so
+ * Meta Pixel (ROADMAP M1): measures visits from Meta ads and the App Store clicks they lead to, so
  * Meta can learn who clicks. Loads only after "Accept", like GA4 and PostHog. Public: it's in the page.
  */
 export const META_PIXEL_ID = "2066424177401548";

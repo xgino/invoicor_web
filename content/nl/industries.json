@@ -1,1 +1,573 @@
-[]
+[
+  {
+    "slug": "factuur-app-zzp",
+    "translation_of": "self-employed",
+    "industry": "Zzp'ers",
+    "icon": "Briefcase",
+    "color": "blue",
+    "title": "Factuur app voor zzp'ers op je iPhone | Invoicor",
+    "meta_description": "Factuur app voor zzp'ers: facturen met btw-id, KvK en vervaldatum op je iPhone, KOR met de juiste zin, klanten en diensten bewaard, pdf met je logo.",
+    "badge_text": "Voor zzp'ers",
+    "h1": "De factuur app voor zzp'ers: je factuur verstuurd voordat je je laptop dichtklapt",
+    "subtitle": "Als zzp'er factureer je zelf, tussen het werk door. Met Invoicor maak je de factuur op je iPhone, met je btw-id, KvK-nummer en vervaldatum erop, en stuur je de pdf meteen naar je opdrachtgever. Invoicor is een factuur app, geen boekhoudpakket: geen btw-aangifte, geen bankkoppeling, geen offertes en geen e-facturen.",
+    "stats_label": "Zzp'ers in het kort",
+    "industry_stats": [
+      {
+        "label": "Btw",
+        "value": "21 %, 9 % of 0 %; KOR tot € 20.000 omzet"
+      },
+      {
+        "label": "Op de factuur",
+        "value": "Btw-id, KvK-nummer, vervaldatum"
+      },
+      {
+        "label": "Bewaren",
+        "value": "7 jaar"
+      }
+    ],
+    "industry_mistakes_title": "Fouten die zzp'ers op hun factuur maken",
+    "industry_mistake_1_title": "Het verkeerde btw-nummer.",
+    "industry_mistake_1_text": "Op je factuur hoort je btw-identificatienummer (btw-id), niet je omzetbelastingnummer. Dat laatste is voor de Belastingdienst en bevat bij een eenmanszaak soms nog je BSN. Je btw-id begint met NL en staat in je brieven van de Belastingdienst.",
+    "industry_mistake_2_title": "Geen vervaldatum.",
+    "industry_mistake_2_text": "Zonder vervaldatum geldt tussen bedrijven een termijn van 30 dagen, maar je klant weet dat vaak niet en jij moet hem eraan herinneren. Zet een concrete datum op de factuur, dan weet iedereen waar hij aan toe is.",
+    "industry_mistake_3_title": "Te laat factureren.",
+    "industry_mistake_3_text": "Factureer op de dag dat het werk af is, en aan een ondernemer uiterlijk op de 15e van de maand na de levering. Een factuur die drie weken in je map blijft staan, wordt drie weken later betaald.",
+    "features_title": "Zo factureren zzp'ers met Invoicor",
+    "feature_1_title": "Klanten en diensten bewaard",
+    "feature_1_text": "Bewaar je opdrachtgevers met adres, btw-id en e-mailadres, en je diensten met dagtarief, uurtarief of vaste prijs. Een factuur is dan een kwestie van kiezen en aantallen invullen; Invoicor rekent subtotaal, korting, btw en totaal.",
+    "feature_2_title": "Je logo op een van de 31 templates",
+    "feature_2_text": "Kies een template die bij je past en zet je logo erop. Je KvK-nummer, btw-id, IBAN en betalingstermijn staan op elke factuur. Voor een buitenlandse klant maak je de factuur in het Engels of in een van de andere talen, in 38 valuta.",
+    "feature_3_title": "Maandklanten met één tik",
+    "feature_3_text": "Werk je elke maand voor dezelfde opdrachtgever? Dupliceer de factuur van vorige maand: het duplicaat krijgt het volgende nummer en jij past de periode en de dagen aan. Betaalde facturen zet je op 'Paid', zo zie je wat nog openstaat.",
+    "expert_tip_title": "Tip van een zzp'er: de vervaldatum in de onderwerpregel",
+    "expert_tip_text": "Zet het factuurnummer en de vervaldatum in de onderwerpregel van je mail, bijvoorbeeld 'Factuur 2026-031, vervalt 30 december'. De administratie van je klant ziet in één oogopslag wat er moet gebeuren, en je factuur verdwijnt niet in een map.",
+    "real_scenario_title": "Een opdracht in Utrecht afgerond",
+    "real_scenario_text": "Je bent communicatieadviseur en hebt drie dagen gewerkt voor een woningcorporatie in Utrecht. Op vrijdagmiddag open je Invoicor en kies je de bewaarde opdrachtgever: 3 dagen advies à € 640,00 (€ 1.920,00) en reiskosten 84 km à € 0,23 (€ 19,32). Subtotaal € 1.939,32, btw 21 % € 407,26, totaal € 2.346,58. In de notities: de opdracht, de periode en de vervaldatum over 30 dagen. Je opdrachtgever heeft de pdf voordat je je laptop dichtklapt.",
+    "line_items_title": "Gebruikelijke regels op een zzp-factuur",
+    "common_line_items": [
+      {
+        "name": "Dagtarief",
+        "desc": "Aantal dagen en periode.",
+        "type": "Per dag"
+      },
+      {
+        "name": "Uurtarief",
+        "desc": "Uren en werkzaamheden.",
+        "type": "Per uur"
+      },
+      {
+        "name": "Vaste prijs",
+        "desc": "Het afgesproken resultaat.",
+        "type": "Vaste prijs"
+      },
+      {
+        "name": "Reiskosten",
+        "desc": "Kilometers of kaartjes.",
+        "type": "Per km"
+      },
+      {
+        "name": "Doorberekende kosten",
+        "desc": "Op je eigen naam ingekocht.",
+        "type": "Kosten"
+      },
+      {
+        "name": "Aanbetaling",
+        "desc": "Deel van de afgesproken prijs, eigen factuur.",
+        "type": "Vaste prijs"
+      },
+      {
+        "name": "Korting",
+        "desc": "Procent of vast bedrag.",
+        "type": "Korting"
+      }
+    ],
+    "industry_glossary_title": "Begrippen voor zzp'ers",
+    "industry_glossary": [
+      {
+        "term": "Btw-id",
+        "definition": "Je btw-identificatienummer, beginnend met NL; dit zet je op je facturen."
+      },
+      {
+        "term": "Omzetbelastingnummer",
+        "definition": "Je nummer voor de aangifte bij de Belastingdienst; niet op je factuur."
+      },
+      {
+        "term": "KOR",
+        "definition": "De kleineondernemersregeling: geen btw zolang je omzet onder € 20.000 per kalenderjaar blijft."
+      },
+      {
+        "term": "Wettelijke handelsrente",
+        "definition": "De rente die je een zakelijke klant vanaf de vervaldatum mag rekenen als hij te laat betaalt."
+      },
+      {
+        "term": "Btw verlegd",
+        "definition": "Bij een bedrijf in een ander EU-land rekent de klant de btw zelf af; jij zet 'btw verlegd' en zijn btw-id op de factuur."
+      }
+    ],
+    "tax_or_compliance_title": "Btw, KOR en e-facturen voor zzp'ers",
+    "tax_or_compliance_text": "De meeste diensten vallen onder 21 %, sommige onder 9 % of zijn vrijgesteld; check je eigen tarief bij de Belastingdienst of je boekhouder. Invoicor rekent met één btw-tarief per factuur. Met de kleineondernemersregeling (KOR, maximaal € 20.000 omzet per kalenderjaar) reken je geen btw: kies 0 % en zet 'Geen btw: kleineondernemersregeling (KOR)' in de notities, want de pdf drukt altijd een btw-regel af, ook met € 0,00. Voor een bedrijf in een ander EU-land zet je 'btw verlegd' en het btw-id van je klant op de factuur. Betaalt een zakelijke klant te laat, dan heb je vanaf de vervaldatum recht op de wettelijke handelsrente en minimaal € 40 incassokosten; bij een particulier mag dat pas na een herinnering met 14 dagen betaaltermijn. Een pdf is in Nederland voorlopig prima: e-facturen tussen bedrijven zijn nog niet verplicht. Het kabinet wil dat vanaf 1 juli 2030, met rapportage vanaf 1 juli 2031, maar het wetsvoorstel moet nog door de Tweede Kamer, en KOR-ondernemers worden vrijgesteld. Alleen de Rijksoverheid eist nu al een e-factuur. Invoicor maakt pdf-facturen en verstuurt geen e-facturen (zoals Peppol). Je verkoopfacturen bewaar je 7 jaar (artikel 52 AWR), gegevens over onroerende zaken 10 jaar.",
+    "faq_title": "Vragen van zzp'ers",
+    "faqs": [
+      {
+        "question": "Voor wie is Invoicor?",
+        "answer": "Voor zzp'ers die hun facturen snel en netjes willen maken, ook onderweg, en een boekhouder of boekhoudpakket hebben voor de rest. Invoicor doet geen btw-aangifte, koppelt niet met je bank en maakt geen offertes."
+      },
+      {
+        "question": "Kan ik met de KOR factureren?",
+        "answer": "Ja. Kies 0 % btw en zet 'Geen btw: kleineondernemersregeling (KOR)' in de notities. De pdf drukt dan 'BTW (0%)' met € 0,00 af; je notitie maakt duidelijk dat het om de KOR gaat."
+      },
+      {
+        "question": "Kan ik een offerte maken?",
+        "answer": "Nee. Invoicor maakt alleen facturen. Maak je offerte zoals je gewend bent en zet het offertenummer in de notities van de factuur, dan ziet je klant dat regels en prijzen kloppen."
+      },
+      {
+        "question": "Verstuurt Invoicor elke maand automatisch een factuur?",
+        "answer": "Nee, terugkerende facturen zitten er niet in. Je dupliceert de factuur van vorige maand en past de periode aan; het nummer loopt vanzelf door."
+      },
+      {
+        "question": "Is de app in het Nederlands?",
+        "answer": "De app zelf is in het Engels; je facturen maak je in het Nederlands of in een van de tien andere talen. Klanten, diensten en notities typ je gewoon in het Nederlands."
+      }
+    ],
+    "cta_title": "Je volgende zzp-factuur vanaf je iPhone.",
+    "related": [
+      {
+        "name": "Grafisch ontwerpers",
+        "slug": "factuurprogramma-grafisch-ontwerper"
+      },
+      {
+        "name": "Vakmensen",
+        "slug": "factuur-app-vakman"
+      }
+    ],
+    "templates": ["zzp-factuur", "factuur-zonder-btw"]
+  },
+  {
+    "slug": "factuurprogramma-grafisch-ontwerper",
+    "translation_of": "freelance-designers",
+    "industry": "Grafisch ontwerpers",
+    "icon": "Sparkles",
+    "color": "pink",
+    "title": "Factuurprogramma voor grafisch ontwerpers | Invoicor",
+    "meta_description": "Factuurprogramma voor grafisch ontwerpers: ontwerp, correctierondes, gebruiksrecht en drukwerk op eigen regels, btw verlegd voor EU-klanten. Pdf met logo.",
+    "badge_text": "Grafisch ontwerp",
+    "h1": "Het factuurprogramma voor grafisch ontwerpers: een factuur die eruitziet als je werk",
+    "subtitle": "Je ontwerpt de uitstraling van anderen; je eigen factuur hoort er niet uit te zien als een spreadsheet. Met Invoicor maak je als ontwerper facturen met je logo, met ontwerp, correctierondes, gebruiksrecht en drukwerk op eigen regels, op je iPhone. Invoicor maakt pdf-facturen; geen offertes, urenregistratie of e-facturen.",
+    "stats_label": "Ontwerpers in het kort",
+    "industry_stats": [
+      {
+        "label": "Btw",
+        "value": "21 %, ook met gebruiksrecht"
+      },
+      {
+        "label": "Factureren",
+        "value": "Vaste prijs per project, uurtarief voor extra's"
+      },
+      {
+        "label": "EU-klanten",
+        "value": "Btw verlegd en ICP-opgaaf"
+      }
+    ],
+    "industry_mistakes_title": "Fouten die ontwerpers op hun factuur maken",
+    "industry_mistake_1_title": "Eindeloze correctierondes.",
+    "industry_mistake_1_text": "Staat in je offerte niet hoeveel rondes erbij zitten, dan wordt een logo een project zonder einde. Noem op de factuur hoeveel rondes inbegrepen waren en factureer elke extra ronde op een eigen regel met uren en datum.",
+    "industry_mistake_2_title": "Het gebruiksrecht niet benoemd.",
+    "industry_mistake_2_text": "Wat mag je klant met het ontwerp: alleen online, ook in print, voor altijd? Een regel als 'Gebruiksrecht: onbeperkt, print en online' voorkomt dat je je logo op een beursstand terugziet waar niemand over sprak. Voor de btw maakt het niet uit: het blijft 21 %.",
+    "industry_mistake_3_title": "Drukwerk als bijzaak.",
+    "industry_mistake_3_text": "Regel je het drukwerk, dan koop je het op je eigen naam in en factureer je het door, met btw, op een eigen regel. Zit het in je ontwerpprijs, dan ziet je klant niet wat het drukwerk kostte en jij niet wat je eraan verdient.",
+    "features_title": "Zo factureren ontwerpers met Invoicor",
+    "feature_1_title": "Je pakketten bewaard",
+    "feature_1_text": "Bewaar je logopakket, huisstijl, social-media-templates en je uurtarief als diensten. Per klant kies je wat je nodig hebt en pas je de omschrijving aan; Invoicor rekent subtotaal, korting, btw en totaal.",
+    "feature_2_title": "Je logo op een van de 31 templates",
+    "feature_2_text": "Kies een template die bij je stijl past en zet je logo erop. Correctierondes, gebruiksrecht en leverdatum zet je in de notities. Voor een klant in Antwerpen of Berlijn maak je de factuur in het Engels of het Duits.",
+    "feature_3_title": "Aanbetaling en eindfactuur",
+    "feature_3_text": "Voor een huisstijl van een paar weken vraag je een aanbetaling. Dupliceer die factuur voor de eindfactuur: die krijgt het volgende nummer. In de app trek je de aanbetaling niet af met een negatieve regel; je factureert het restant en noemt de aanbetaling in de notities.",
+    "expert_tip_title": "Tip van een ontwerper: bestanden na betaling",
+    "expert_tip_text": "Stuur bij de factuur een preview met watermerk en de open bestanden zodra er betaald is, en zet dat in de notities: 'De open bestanden ontvang je na betaling.' Dat is vriendelijk, duidelijk, en de betaling komt sneller.",
+    "real_scenario_title": "Een huisstijl voor een bakkerij in Haarlem",
+    "real_scenario_text": "Een bakkerij in Haarlem heeft haar nieuwe logo en huisstijl goedgekeurd. Je opent Invoicor en kiest de bewaarde klant: logo-ontwerp met drie voorstellen € 950,00, huisstijl (visitekaartje en briefpapier) € 420,00, extra correctieronde 2 uur à € 70,00 (€ 140,00) en drukwerk visitekaartjes, 500 stuks, € 68,00. Subtotaal € 1.578,00, btw 21 % € 331,38, totaal € 1.909,38. In de notities: het gebruiksrecht, de leverdatum en dat de open bestanden na betaling volgen. De eigenaar heeft de pdf met jouw logo voor de volgende ovenlading.",
+    "line_items_title": "Gebruikelijke regels op een ontwerpfactuur",
+    "common_line_items": [
+      {
+        "name": "Logo-ontwerp",
+        "desc": "Aantal voorstellen en correctierondes.",
+        "type": "Vaste prijs"
+      },
+      {
+        "name": "Huisstijl",
+        "desc": "Visitekaartje, briefpapier, e-mailhandtekening.",
+        "type": "Vaste prijs"
+      },
+      {
+        "name": "Extra correctieronde",
+        "desc": "Met de datum van de opdracht.",
+        "type": "Per uur"
+      },
+      {
+        "name": "Gebruiksrecht",
+        "desc": "Media, duur, gebied.",
+        "type": "Vaste prijs"
+      },
+      {
+        "name": "Opmaak en drukklare bestanden",
+        "desc": "Volgens de eisen van de drukker.",
+        "type": "Per uur"
+      },
+      {
+        "name": "Social-media-templates",
+        "desc": "Aantal en formaten.",
+        "type": "Per stuk"
+      },
+      {
+        "name": "Drukwerk",
+        "desc": "Op eigen naam ingekocht en doorberekend.",
+        "type": "Kosten"
+      }
+    ],
+    "industry_glossary_title": "Begrippen uit het grafisch ontwerp",
+    "industry_glossary": [
+      {
+        "term": "Gebruiksrecht",
+        "definition": "Het recht van je klant om je ontwerp te gebruiken, beperkt of onbeperkt in media, gebied en duur."
+      },
+      {
+        "term": "Correctieronde",
+        "definition": "Eén ronde wijzigingen van de klant met verwerking; het aantal hoort in je offerte."
+      },
+      {
+        "term": "Drukklaar",
+        "definition": "Bestanden die voldoen aan de eisen van de drukker, met afloop en de juiste kleuren."
+      },
+      {
+        "term": "Huisstijl",
+        "definition": "Het geheel van logo, kleuren, lettertypen en toepassingen."
+      },
+      {
+        "term": "ICP-opgaaf",
+        "definition": "De opgaaf van diensten aan ondernemers in andere EU-landen, naast je btw-aangifte."
+      }
+    ],
+    "tax_or_compliance_title": "Btw, EU-klanten en e-facturen voor ontwerpers",
+    "tax_or_compliance_text": "Grafisch ontwerp valt onder 21 %, ook als je een gebruiksrecht meelevert. Met de kleineondernemersregeling (KOR, maximaal € 20.000 omzet per kalenderjaar) reken je geen btw: kies 0 % en zet 'Geen btw: kleineondernemersregeling (KOR)' in de notities, want de pdf drukt altijd een btw-regel af, ook met € 0,00. Ontwerp je voor een bedrijf in een ander EU-land, dan wordt de btw verlegd: geen Nederlandse btw, wel 'btw verlegd' en het btw-id van je klant, en de dienst komt op je opgaaf intracommunautaire prestaties (ICP); de pdf drukt dan 'BTW (0%)' af en je notitie legt uit waarom. Drukwerk dat je doorberekent krijgt meestal het tarief van je eigen dienst; check het bij je boekhouder. Een pdf is in Nederland voorlopig prima: e-facturen tussen bedrijven zijn nog niet verplicht. Het kabinet wil dat vanaf 1 juli 2030, met rapportage vanaf 1 juli 2031, maar het wetsvoorstel moet nog door de Tweede Kamer, en KOR-ondernemers worden vrijgesteld. Alleen de Rijksoverheid eist nu al een e-factuur. Invoicor maakt pdf-facturen en verstuurt geen e-facturen (zoals Peppol). Je verkoopfacturen bewaar je 7 jaar (artikel 52 AWR), gegevens over onroerende zaken 10 jaar.",
+    "faq_title": "Vragen van grafisch ontwerpers",
+    "faqs": [
+      {
+        "question": "Voor wie is Invoicor?",
+        "answer": "Voor zelfstandige ontwerpers die een overzichtelijk aantal projecten per maand factureren en dat snel en netjes willen doen. Urenregistratie, projectplanning en boekhouding zitten er niet in; daar heb je andere software of een boekhouder voor."
+      },
+      {
+        "question": "Hoeveel btw reken ik als ontwerper?",
+        "answer": "21 %, ook met een gebruiksrecht. Voor bedrijven in een ander EU-land verleg je de btw; met de KOR reken je geen btw."
+      },
+      {
+        "question": "Hoe factureer ik een klant in België?",
+        "answer": "Zonder Nederlandse btw: kies 0 %, zet 'btw verlegd' en het btw-id van je klant in de notities en neem de dienst op in je ICP-opgaaf. De factuur kan in het Nederlands blijven."
+      },
+      {
+        "question": "Kan ik een offerte maken?",
+        "answer": "Nee. Invoicor maakt alleen facturen. Maak je offerte zoals je gewend bent en zet het offertenummer in de notities van de factuur, dan ziet je klant dat regels en prijzen kloppen."
+      },
+      {
+        "question": "Kan ik een betaallink op de factuur zetten?",
+        "answer": "Ja. Plak je eigen PayPal-, Stripe- of andere betaallink; die staat op de pdf. Invoicor is geen betaaldienst en houdt niets in van het bedrag."
+      }
+    ],
+    "cta_title": "Je volgende ontwerpfactuur vanaf je iPhone.",
+    "related": [
+      {
+        "name": "Zzp'ers",
+        "slug": "factuur-app-zzp"
+      },
+      {
+        "name": "Aannemers",
+        "slug": "factuurprogramma-aannemer"
+      }
+    ]
+  },
+  {
+    "slug": "factuurprogramma-aannemer",
+    "translation_of": "general-contractors",
+    "industry": "Aannemers",
+    "icon": "Hammer",
+    "color": "orange",
+    "title": "Factuurprogramma voor aannemers en klussers | Invoicor",
+    "meta_description": "Factuurprogramma voor aannemers: termijnen, meerwerk en materiaal op eigen regels, 9 % en 21 % gesplitst, btw verlegd bij onderaanneming. Pdf op iPhone.",
+    "badge_text": "Aannemers en kleine bouwbedrijven",
+    "h1": "Het factuurprogramma voor aannemers: elke termijn op tijd, elk meerwerk op papier",
+    "subtitle": "Een verbouwing betaal je in termijnen, en elk meerwerk dat niet op een factuur komt, betaal je zelf. Met Invoicor maken aannemers en klussers hun termijn- en meerwerkfacturen op de bouw, op hun iPhone. Gemaakt voor kleine bedrijven die voor particulieren werken: Invoicor maakt pdf-facturen; geen offertes, calculaties, werkbonnen of e-facturen, en één btw-tarief per factuur.",
+    "stats_label": "Aannemers in het kort",
+    "industry_stats": [
+      {
+        "label": "Btw",
+        "value": "21 %; 9 % voor schilderen, stukadoren, behangen en arbeid isolatie"
+      },
+      {
+        "label": "Factureren",
+        "value": "Termijnen en meerwerk"
+      },
+      {
+        "label": "Onderaanneming",
+        "value": "Btw verlegd"
+      }
+    ],
+    "industry_mistakes_title": "Fouten die aannemers op hun factuur maken",
+    "industry_mistake_1_title": "Meerwerk alleen mondeling.",
+    "industry_mistake_1_text": "'Als je toch bezig bent, doe dan ook het plafond.' Zonder akkoord op papier wordt dat op de eindfactuur een discussie. Laat meerwerk per bericht bevestigen en factureer het op een eigen regel, met datum.",
+    "industry_mistake_2_title": "9 % en 21 % door elkaar.",
+    "industry_mistake_2_text": "Het stucwerk in een woning ouder dan twee jaar valt onder 9 %, de nieuwe badkamer onder 21 %. Op één factuur met één tarief klopt een van de twee niet. Splits het werk en maak twee facturen die naar elkaar verwijzen.",
+    "industry_mistake_3_title": "Btw rekenen aan de hoofdaannemer.",
+    "industry_mistake_3_text": "Werk je als onderaannemer voor een andere aannemer aan een gebouw, dan geldt de verleggingsregeling: geen btw, wel 'btw verlegd' en het btw-id van je opdrachtgever. Een factuur met btw komt terug, en je betaling ook.",
+    "features_title": "Zo factureren aannemers met Invoicor",
+    "feature_1_title": "Termijnen per duplicaat",
+    "feature_1_text": "Leg het betalingsschema vast in je offerte, bijvoorbeeld 30 % bij de start, 40 % na de ruwbouw en 30 % bij de oplevering. Maak de eerste termijnfactuur en dupliceer hem voor de volgende: het nummer loopt door en je noemt de eerdere termijnen in de notities.",
+    "feature_2_title": "Arbeid, materiaal en meerwerk bewaard",
+    "feature_2_text": "Bewaar je uurtarief, voorrijkosten, containerhuur en je vaste posten als diensten. Op de bouw kies je regels en aantallen, ook met decimalen; Invoicor rekent subtotaal, btw en totaal.",
+    "feature_3_title": "Twee facturen bij twee tarieven",
+    "feature_3_text": "Invoicor rekent met één tarief per factuur. Zet het werk tegen 9 % op een tweede factuur en verwijs in de notities naar elkaar. Bij onderaanneming kies je 0 % en zet je 'btw verlegd' in de notities; de pdf drukt dan 'BTW (0%)' af.",
+    "expert_tip_title": "Tip van een aannemer: meerwerk dezelfde dag vastleggen",
+    "expert_tip_text": "Stuur na elk gesprek over extra werk dezelfde dag een kort bericht met wat er is afgesproken en de prijs, en vraag om een 'akkoord'. Op de eindfactuur verwijs je naar de datum van dat akkoord, en niemand twijfelt meer aan het meerwerk.",
+    "real_scenario_title": "Oplevering van een badkamer in Amersfoort",
+    "real_scenario_text": "In een jarendertigwoning in Amersfoort lever je een nieuwe badkamer op. Je opent Invoicor voor de laatste termijn: termijn 3 van 3, oplevering volgens offerte 2026-044, 30 % van € 14.200,00 (€ 4.260,00), meerwerk verlaagd plafond 6 uur à € 52,00 (€ 312,00) en materiaal meerwerk € 85,00. Subtotaal € 4.657,00, btw 21 % € 977,97, totaal € 5.634,97. Het stucwerk in de woonkamer, 38 m² à € 18,00, staat tegen 9 % op een tweede factuur: € 684,00 plus € 61,56 btw, € 745,56 totaal. In de notities: de eerdere termijnen, de datum van het meerwerkakkoord en de verwijzing naar de andere factuur.",
+    "line_items_title": "Gebruikelijke regels op een aannemersfactuur",
+    "common_line_items": [
+      {
+        "name": "Termijn volgens offerte",
+        "desc": "Percentage en offertenummer.",
+        "type": "Vaste prijs"
+      },
+      {
+        "name": "Meerwerk",
+        "desc": "Datum van het akkoord.",
+        "type": "Per uur"
+      },
+      {
+        "name": "Materiaal",
+        "desc": "Wat je zelf hebt ingekocht.",
+        "type": "Materiaal"
+      },
+      {
+        "name": "Sloopwerk en afvoer",
+        "desc": "Container, stortkosten.",
+        "type": "Vaste prijs"
+      },
+      {
+        "name": "Stukadoorwerk",
+        "desc": "Woning ouder dan twee jaar: 9 %, eigen factuur.",
+        "type": "Per m²"
+      },
+      {
+        "name": "Voorrijkosten",
+        "desc": "Per bezoek of per dag.",
+        "type": "Vaste prijs"
+      },
+      {
+        "name": "Containerhuur",
+        "desc": "Aantal dagen.",
+        "type": "Per dag"
+      }
+    ],
+    "industry_glossary_title": "Begrippen uit de bouw",
+    "industry_glossary": [
+      {
+        "term": "Termijnfactuur",
+        "definition": "Een factuur voor een afgesproken deel van de aanneemsom, op een vast moment in het werk."
+      },
+      {
+        "term": "Meerwerk",
+        "definition": "Werk dat niet in de offerte stond en apart wordt betaald."
+      },
+      {
+        "term": "Verleggingsregeling",
+        "definition": "Bij onderaanneming aan een gebouw rekent de opdrachtgever de btw af, niet jij."
+      },
+      {
+        "term": "Oplevering",
+        "definition": "Het moment waarop de klant het werk overneemt, met eventuele opleverpunten."
+      },
+      {
+        "term": "Aanneemsom",
+        "definition": "De totale prijs voor het werk zoals in de offerte afgesproken."
+      }
+    ],
+    "tax_or_compliance_title": "Btw, verlegging en e-facturen voor aannemers",
+    "tax_or_compliance_text": "Bouw- en verbouwwerk valt onder 21 %. Volgens de Belastingdienst valt schilderen, stukadoren en behangen (inclusief materiaal) en het arbeidsdeel van isolatie onder 9 % in woningen die langer dan twee jaar als woning in gebruik zijn. Invoicor rekent met één tarief per factuur: twee tarieven betekent twee facturen. Als onderaannemer aan een gebouw geldt de verleggingsregeling: geen btw, wel 'btw verlegd', het btw-id van je opdrachtgever en het bedrag per tarief; bij particulieren nooit. Met de kleineondernemersregeling (KOR, maximaal € 20.000 omzet per kalenderjaar) reken je geen btw: kies 0 % en zet 'Geen btw: kleineondernemersregeling (KOR)' in de notities, want de pdf drukt altijd een btw-regel af, ook met € 0,00. Een pdf is in Nederland voorlopig prima: e-facturen tussen bedrijven zijn nog niet verplicht. Het kabinet wil dat vanaf 1 juli 2030, met rapportage vanaf 1 juli 2031, maar het wetsvoorstel moet nog door de Tweede Kamer, en KOR-ondernemers worden vrijgesteld. Alleen de Rijksoverheid eist nu al een e-factuur. Invoicor maakt pdf-facturen en verstuurt geen e-facturen (zoals Peppol). Je verkoopfacturen bewaar je 7 jaar (artikel 52 AWR), gegevens over onroerende zaken 10 jaar.",
+    "faq_title": "Vragen van aannemers",
+    "faqs": [
+      {
+        "question": "Voor wie is Invoicor?",
+        "answer": "Voor kleine aannemers en klussers die voor particulieren werken en hun termijn- en meerwerkfacturen op de bouw willen maken. Calculatie, planning, werkbonnen en boekhouding hebben grotere bouwpakketten; die vervangt Invoicor niet."
+      },
+      {
+        "question": "Wanneer reken ik 9 % btw?",
+        "answer": "Volgens de Belastingdienst voor schilderen, stukadoren en behangen (inclusief materiaal) en voor het arbeidsdeel van isolatie, in woningen die langer dan twee jaar als woning in gebruik zijn. De rest van een verbouwing is 21 %. Twijfel je, check het bij je boekhouder."
+      },
+      {
+        "question": "Hoe factureer ik als onderaannemer?",
+        "answer": "Zonder btw: kies 0 %, zet 'btw verlegd' en het btw-id van je opdrachtgever in de notities. De pdf drukt 'BTW (0%)' af; je notitie legt uit waarom."
+      },
+      {
+        "question": "Kan ik een offerte maken?",
+        "answer": "Nee. Invoicor maakt alleen facturen. Maak je offerte zoals je gewend bent en zet het offertenummer in de notities van de factuur, dan ziet je klant dat regels en prijzen kloppen."
+      },
+      {
+        "question": "Hoe trek ik eerdere termijnen af?",
+        "answer": "In de app kun je geen negatieve regels maken: factureer de termijn die nu vervalt en noem de eerdere termijnfacturen in de notities. In de gratis generator kun je eerdere termijnen wel met een negatieve regel aftrekken."
+      }
+    ],
+    "cta_title": "Je volgende termijnfactuur vanaf je iPhone.",
+    "related": [
+      {
+        "name": "Vakmensen",
+        "slug": "factuur-app-vakman"
+      },
+      {
+        "name": "Zzp'ers",
+        "slug": "factuur-app-zzp"
+      }
+    ],
+    "templates": ["termijnfactuur", "factuur-onderaannemer"]
+  },
+  {
+    "slug": "factuur-app-vakman",
+    "translation_of": "tradespeople",
+    "industry": "Vakmensen",
+    "icon": "Wrench",
+    "color": "orange",
+    "title": "Factuur app voor vakmensen: factuur ter plekke | Invoicor",
+    "meta_description": "Factuur app voor loodgieters, elektriciens en andere vakmensen: voorrijkosten, arbeid en materiaal op eigen regels, factuur ter plekke met betaallink.",
+    "badge_text": "Loodgieters, elektriciens, timmerlieden en installateurs",
+    "h1": "De factuur app voor vakmensen: factureren voordat je de gereedschapskist dichtdoet",
+    "subtitle": "Een storing is in een uur verholpen, maar de factuur blijft soms een week liggen. Met Invoicor maken loodgieters, elektriciens, timmerlieden en andere vakmensen de factuur bij de klant, op hun iPhone, met voorrijkosten, arbeid en materiaal op eigen regels. Invoicor maakt pdf-facturen; geen offertes, werkbonnen, planning of e-facturen.",
+    "stats_label": "Vakmensen in het kort",
+    "industry_stats": [
+      {
+        "label": "Btw",
+        "value": "21 % op loodgieters- en elektrawerk"
+      },
+      {
+        "label": "Factureren",
+        "value": "Voorrijkosten, uren, materiaal"
+      },
+      {
+        "label": "Betalen",
+        "value": "Je eigen betaallink op de factuur"
+      }
+    ],
+    "industry_mistakes_title": "Fouten die vakmensen op hun factuur maken",
+    "industry_mistake_1_title": "Voorrijkosten pas op de factuur noemen.",
+    "industry_mistake_1_text": "Voorrijkosten mag je rekenen, maar noem ze bij het maken van de afspraak. Staan ze voor het eerst op de factuur, dan gaat het gesprek daarover in plaats van over het werk dat je deed.",
+    "industry_mistake_2_title": "Het verlaagde tarief op loodgieterswerk.",
+    "industry_mistake_2_text": "Het 9 %-tarief voor woningen ouder dan twee jaar geldt voor schilderen, stukadoren, behangen en het arbeidsdeel van isolatie, niet voor loodgieters- of elektrawerk. Reparatie en installatie zijn 21 %, inclusief materiaal.",
+    "industry_mistake_3_title": "Eén bedrag zonder uitleg.",
+    "industry_mistake_3_text": "'Reparatie lekkage: € 208' nodigt uit tot vragen. Voorrijkosten, uren en elk onderdeel op een eigen regel laten zien wat de klant heeft gekregen, en de datum van het bezoek staat in de notities.",
+    "features_title": "Zo factureren vakmensen met Invoicor",
+    "feature_1_title": "Je onderdelen en tarieven bewaard",
+    "feature_1_text": "Bewaar je voorrijkosten, uurtarief, spoedtoeslag en je vaste onderdelen: sifon, kraan, groep, stopcontact. Bij de klant kies je de regels en vul je aantallen in; Invoicor rekent subtotaal, btw en totaal.",
+    "feature_2_title": "Betaallink op de factuur",
+    "feature_2_text": "Plak je eigen betaallink van je bank, PayPal of Stripe in de factuur; hij staat op de pdf. Je klant betaalt meteen, terwijl jij je spullen inpakt. Invoicor zit niet tussen jou en het geld en houdt niets in.",
+    "feature_3_title": "Vaste klanten per duplicaat",
+    "feature_3_text": "Het jaarlijkse onderhoud bij dezelfde klanten? Dupliceer de factuur van vorig jaar: hij krijgt het volgende nummer en je past de datum aan. Betaalde facturen zet je op 'Paid'.",
+    "expert_tip_title": "Tip van een vakman: maak een foto van het oude onderdeel",
+    "expert_tip_text": "Maak een foto van de kapotte koppeling of de verbrande groep voordat je hem weggooit, en stuur die mee met de factuur. De klant ziet waarom hij het onderdeel betaalt, en zijn verzekeraar ook als er waterschade was.",
+    "real_scenario_title": "Een lekkage in Zwolle",
+    "real_scenario_text": "Een bewoner in Zwolle belt over een lekkende afvoer onder het aanrecht. In anderhalf uur vervang je de sifon en de koppelingen. Voordat je weggaat open je Invoicor: voorrijkosten € 45,00, arbeid 1,5 uur à € 62,00 (€ 93,00) en sifon en koppelingen € 34,50. Subtotaal € 172,50, btw 21 % € 36,23, totaal € 208,73. In de notities: datum en adres van het bezoek. Hij betaalt via de betaallink op de pdf terwijl jij je gereedschapskist dichtdoet, en jij zet de factuur op 'Paid'.",
+    "line_items_title": "Gebruikelijke regels op een factuur van een vakman",
+    "common_line_items": [
+      {
+        "name": "Voorrijkosten",
+        "desc": "Vooraf genoemd.",
+        "type": "Vaste prijs"
+      },
+      {
+        "name": "Arbeid",
+        "desc": "Uren en uurtarief.",
+        "type": "Per uur"
+      },
+      {
+        "name": "Spoedtoeslag",
+        "desc": "Avond, weekend, feestdag.",
+        "type": "Vaste prijs"
+      },
+      {
+        "name": "Lekdetectie of storingszoeken",
+        "desc": "Duur en oorzaak.",
+        "type": "Vaste prijs"
+      },
+      {
+        "name": "Onderdelen",
+        "desc": "Merk en type.",
+        "type": "Per stuk"
+      },
+      {
+        "name": "Groep of stopcontact",
+        "desc": "Levering en montage.",
+        "type": "Per stuk"
+      },
+      {
+        "name": "Klein materiaal",
+        "desc": "Koppelingen, tape, pluggen.",
+        "type": "Materiaal"
+      }
+    ],
+    "industry_glossary_title": "Begrippen voor vakmensen",
+    "industry_glossary": [
+      {
+        "term": "Voorrijkosten",
+        "definition": "Een vast bedrag voor de rit naar de klant, los van de uren."
+      },
+      {
+        "term": "Spoedtoeslag",
+        "definition": "Een toeslag voor werk buiten kantoortijd, die je vooraf noemt."
+      },
+      {
+        "term": "CO-certificaat",
+        "definition": "Sinds 1 april 2023 verplicht voor wie werkt aan gastoestellen zoals cv-ketels en geisers."
+      },
+      {
+        "term": "Verleggingsregeling",
+        "definition": "Als onderaannemer aan een gebouw rekent je opdrachtgever de btw af."
+      },
+      {
+        "term": "Betaalherinnering",
+        "definition": "Bij een particulier mag je pas incassokosten rekenen na een herinnering met 14 dagen betaaltermijn."
+      }
+    ],
+    "tax_or_compliance_title": "Btw, verlegging en e-facturen voor vakmensen",
+    "tax_or_compliance_text": "Reparatie, installatie en onderhoud van leidingen, sanitair, cv en elektra vallen onder 21 %, inclusief materiaal; ook het reinigen van een cv-installatie. Het 9 %-tarief voor woningen ouder dan twee jaar geldt voor schilderen, stukadoren, behangen en het arbeidsdeel van isolatie. Invoicor rekent met één tarief per factuur. Werk je als onderaannemer voor een installatiebedrijf of aannemer aan een gebouw, dan geldt de verleggingsregeling: geen btw, wel 'btw verlegd' en het btw-id van je opdrachtgever. Met de kleineondernemersregeling (KOR, maximaal € 20.000 omzet per kalenderjaar) reken je geen btw: kies 0 % en zet 'Geen btw: kleineondernemersregeling (KOR)' in de notities, want de pdf drukt altijd een btw-regel af, ook met € 0,00. Een particulier die te laat betaalt, stuur je eerst een herinnering met 14 dagen betaaltermijn voordat je incassokosten rekent. Een pdf is in Nederland voorlopig prima: e-facturen tussen bedrijven zijn nog niet verplicht. Het kabinet wil dat vanaf 1 juli 2030, met rapportage vanaf 1 juli 2031, maar het wetsvoorstel moet nog door de Tweede Kamer, en KOR-ondernemers worden vrijgesteld. Alleen de Rijksoverheid eist nu al een e-factuur. Invoicor maakt pdf-facturen en verstuurt geen e-facturen (zoals Peppol). Je verkoopfacturen bewaar je 7 jaar (artikel 52 AWR), gegevens over onroerende zaken 10 jaar.",
+    "faq_title": "Vragen van vakmensen",
+    "faqs": [
+      {
+        "question": "Voor wie is Invoicor?",
+        "answer": "Voor zelfstandige vakmensen en kleine installatiebedrijven die bij particulieren werken en ter plekke willen factureren. Werkbonnen, planning, voorraad en boekhouding zitten er niet in."
+      },
+      {
+        "question": "Reken ik 9 % of 21 % op loodgieterswerk?",
+        "answer": "21 %. Reparatie, installatie en onderhoud van leidingen, sanitair en cv vallen niet onder het verlaagde tarief, ook niet in een oude woning."
+      },
+      {
+        "question": "Kan mijn klant meteen betalen?",
+        "answer": "Ja, als je je eigen betaallink op de factuur zet, bijvoorbeeld van je bank, PayPal of Stripe. Invoicor verwerkt zelf geen betalingen; na betaling zet je de factuur op 'Paid'."
+      },
+      {
+        "question": "Kan ik een offerte of werkbon maken?",
+        "answer": "Nee, Invoicor maakt alleen facturen. Noteer werkzaamheden en uren in de regels en notities van de factuur, en maak offertes met je eigen software."
+      },
+      {
+        "question": "Hoe factureer ik als onderaannemer?",
+        "answer": "Zonder btw: kies 0 % en zet 'btw verlegd' en het btw-id van je opdrachtgever in de notities. De pdf drukt 'BTW (0%)' af; je notitie legt uit waarom."
+      }
+    ],
+    "cta_title": "Je volgende factuur vanaf je iPhone, ter plekke.",
+    "related": [
+      {
+        "name": "Aannemers",
+        "slug": "factuurprogramma-aannemer"
+      },
+      {
+        "name": "Zzp'ers",
+        "slug": "factuur-app-zzp"
+      }
+    ],
+    "templates": ["factuur-onderaannemer"]
+  }
+]

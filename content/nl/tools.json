@@ -1,0 +1,619 @@
+[
+  {
+    "key": "due_date",
+    "slug": "vervaldatum-berekenen",
+    "name": "Vervaldatum berekenen",
+    "short": "Factuurdatum en betalingstermijn invullen: je ziet de vervaldatum met de dag van de week.",
+    "group": "Invoice basics",
+    "icon": "CalendarDays",
+    "title": "Vervaldatum factuur berekenen | Invoicor",
+    "meta_description": "Bereken de vervaldatum van een factuur: 14, 30 of 60 dagen, einde maand of zelf gekozen. Met de wettelijke betalingstermijnen tussen bedrijven. Gratis.",
+    "h1": "Vervaldatum van een factuur berekenen",
+    "subtitle": "Kies de factuurdatum en de betalingstermijn: je ziet meteen op welke dag de factuur betaald moet zijn, en of dat in het weekend valt.",
+    "sections": [
+      {
+        "title": "Zo rekent de tool",
+        "paragraphs": [
+          "De vervaldatum is de factuurdatum plus het aantal dagen van de betalingstermijn. Een factuur van 10 maart met 14 dagen vervalt op 24 maart, met 30 dagen op 9 april. \"Einde van de maand\" is de laatste dag van de factuurmaand, en \"einde maand + 30 dagen\" telt 30 dagen op bij die laatste dag.",
+          "De tool telt kalenderdagen, zoals gebruikelijk in betalingsvoorwaarden. Valt de uitkomst op een zaterdag of zondag, dan zie je dat meteen, zodat je een duidelijke datum op de factuur kunt zetten."
+        ]
+      },
+      {
+        "title": "Wettelijke betalingstermijnen",
+        "paragraphs": [
+          "Heb je met een zakelijke klant geen betalingstermijn afgesproken, dan is die 30 dagen. Tussen bedrijven is 60 dagen het maximum; een langere termijn mag alleen als die voor geen van beide partijen nadelig is. Grote bedrijven moeten het mkb en zzp'ers binnen 30 dagen betalen.",
+          "Voor consumenten bestaat geen wettelijke betalingstermijn: je bepaalt die zelf, zolang hij redelijk is. Zet hem in de offerte, de opdrachtbevestiging of je algemene voorwaarden, en op de factuur zelf."
+        ]
+      },
+      {
+        "title": "Als de klant te laat betaalt",
+        "paragraphs": [
+          "Betaalt een zakelijke klant niet op tijd, dan heb je recht op de wettelijke handelsrente over de periode na de vervaldatum, en op een vergoeding voor incassokosten van minimaal 40 euro. Bij een consument stuur je eerst een aanmaning met 14 dagen om alsnog te betalen voordat je incassokosten mag rekenen.",
+          "Zet daarom de datum zelf op de factuur, bijvoorbeeld \"Te betalen uiterlijk 9 april 2026\", en niet alleen \"binnen 30 dagen\". Een datum laat geen twijfel over het startpunt en maakt een herinnering veel eenvoudiger."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Wat is de wettelijke betalingstermijn tussen bedrijven?",
+        "answer": "Zonder afspraak is dat 30 dagen. Je mag een langere termijn afspreken, maar meer dan 60 dagen mag alleen als dat voor beide partijen geen nadelen heeft."
+      },
+      {
+        "question": "Vanaf wanneer telt de betalingstermijn?",
+        "answer": "Meestal vanaf de factuurdatum, tenzij je iets anders hebt afgesproken. Zet de vervaldatum op de factuur, dan is er geen discussie."
+      },
+      {
+        "question": "Welke betalingstermijn geldt voor consumenten?",
+        "answer": "Er is geen wettelijke termijn. Je kiest zelf een redelijke termijn en zet die in je voorwaarden en op de factuur; 14 dagen is gebruikelijk."
+      },
+      {
+        "question": "Wat mag ik rekenen als een klant te laat betaalt?",
+        "answer": "Bij een bedrijf de wettelijke handelsrente vanaf de dag na de vervaldatum en minimaal 40 euro incassokosten. Bij een consument pas na een aanmaning met 14 dagen betaaltermijn."
+      },
+      {
+        "question": "Moet een groot bedrijf mij sneller betalen?",
+        "answer": "Ja. Grote bedrijven moeten het mkb en zelfstandige ondernemers binnen 30 dagen betalen."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ondernemersplein: betalingstermijn, incassokosten en wettelijke rente",
+        "url": "https://ondernemersplein.overheid.nl/wetten-en-regels/betalingstermijn-incassokosten-en-wettelijke-rente/",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "invoice_number",
+    "slug": "factuurnummer-generator",
+    "name": "Factuurnummer generator",
+    "short": "Kies een opbouw (voorvoegsel, jaar, cijfers): je krijgt je volgende factuurnummers.",
+    "group": "Invoice basics",
+    "icon": "Hash",
+    "title": "Factuurnummer generator: opbouw en reeks | Invoicor",
+    "meta_description": "Maak een opbouw voor je factuurnummers: voorvoegsel, jaartal, klantcode en cijfers. Met de eisen van de Belastingdienst voor opeenvolgende nummers. Gratis.",
+    "h1": "Factuurnummer generator",
+    "subtitle": "Kies een voorvoegsel, het jaartal en het aantal cijfers: de tool laat je volgende vijf factuurnummers zien, klaar om te kopiëren.",
+    "sections": [
+      {
+        "title": "Wat de Belastingdienst eist",
+        "paragraphs": [
+          "Elke factuur krijgt een factuurnummer. Je gebruikt opeenvolgende nummers, in één of meer reeksen, en elk nummer mag maar één keer voorkomen. Een factuur die niet goed genummerd is moet je herstellen; anders kan je klant de btw niet aftrekken.",
+          "Het eerste nummer kies je zelf. Je mag beginnen bij 1, bij 100 of bij 2026-0001; daarna moet de reeks gewoon doorlopen. Maak je een fout, verwijder de factuur dan niet, maar stuur een creditnota met een eigen nummer."
+        ]
+      },
+      {
+        "title": "Gangbare opbouw",
+        "paragraphs": [
+          "Veel ondernemers combineren het jaartal met een teller: 2026-0001, 2026-0002, en in januari 2027-0001. Doordat het jaartal in het nummer staat, kan de teller elk jaar opnieuw beginnen zonder dat een nummer twee keer voorkomt. Zonder jaartal loopt de teller gewoon door.",
+          "Meerdere reeksen mogen, bijvoorbeeld een per vestiging of een aparte reeks voor creditnota's. Geef elke reeks een eigen voorvoegsel, zodat ze niet door elkaar lopen. Kies genoeg cijfers: met 001 zit je na duizend facturen al krap."
+        ]
+      },
+      {
+        "title": "Waarom het ertoe doet",
+        "paragraphs": [
+          "Een doorlopende nummering laat zien dat je administratie volledig is: geen gaten, geen dubbele nummers. Het voorkomt ook dat je klant zijn btw niet kan aftrekken. Kies daarom nu een opbouw die je jaren kunt volhouden, in plaats van halverwege het jaar te wisselen."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is een factuurnummer verplicht?",
+        "answer": "Ja. Elke factuur heeft een uniek nummer uit een opeenvolgende reeks. Elk nummer mag maar één keer voorkomen."
+      },
+      {
+        "question": "Mag ik elk jaar opnieuw bij 1 beginnen?",
+        "answer": "Ja, als het jaartal in het nummer staat, zoals 2026-0001 en 2027-0001. Dan komt geen nummer twee keer voor."
+      },
+      {
+        "question": "Mag ik meerdere nummerreeksen gebruiken?",
+        "answer": "Ja, de Belastingdienst staat één of meer reeksen toe. Binnen elke reeks moeten de nummers opeenvolgend zijn."
+      },
+      {
+        "question": "Wat doe ik als ik een fout heb gemaakt op een factuur?",
+        "answer": "Verwijder de factuur niet en gebruik het nummer niet opnieuw. Stuur een creditnota en daarna een nieuwe factuur met het volgende nummer."
+      },
+      {
+        "question": "Tellen offertes mee in de nummering?",
+        "answer": "Nee. Een offerte is geen factuur en mag een eigen nummering hebben."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Belastingdienst: factuureisen",
+        "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/btw/administratie_bijhouden/facturen_maken/factuureisen/factuureisen",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Ondernemersplein: facturen maken en versturen",
+        "url": "https://ondernemersplein.overheid.nl/wetten-en-regels/facturen-maken-en-versturen/",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "prorated",
+    "slug": "naar-rato-berekenen",
+    "name": "Naar rato berekenen",
+    "short": "Maand- of jaarprijs en periode invullen: je ziet het precieze bedrag naar rato.",
+    "group": "Invoice basics",
+    "icon": "CalendarRange",
+    "title": "Naar rato berekenen voor een factuur | Invoicor",
+    "meta_description": "Bereken een bedrag naar rato: maand- of jaarprijs, eerste en laatste dag, werkelijke dagen of maanden van 30 dagen. Met de factuurregel erbij. Gratis.",
+    "h1": "Naar rato berekenen",
+    "subtitle": "Vul de maand- of jaarprijs en de werkelijke periode in: de tool berekent het bedrag dat je factureert, maand voor maand.",
+    "sections": [
+      {
+        "title": "Zo werkt het",
+        "paragraphs": [
+          "Naar rato rekenen betekent dat je een prijs terugbrengt naar de dagen die echt gebruikt zijn. Je deelt de prijs van de periode door het aantal dagen en vermenigvuldigt met de dagen die je factureert. Een abonnement van 60 euro per maand dat op de 17e van een maand van 30 dagen begint, loopt 14 dagen: 60 × 14 ÷ 30 = 28 euro.",
+          "De eerste en de laatste dag tellen allebei mee. Van de 17e tot en met de 30e zijn 14 dagen, geen 13."
+        ]
+      },
+      {
+        "title": "Drie methodes",
+        "paragraphs": [
+          "Werkelijke dagen: elke maand wordt gedeeld door zijn eigen aantal dagen, 28, 30 of 31. Dat is het nauwkeurigst en voor je klant het makkelijkst na te rekenen. Maanden van 30 dagen: elke maand telt als 30 dagen, zodat het dagtarief het hele jaar gelijk is. Dagtarief: de jaarprijs gedeeld door 365, maal het aantal dagen.",
+          "Het verschil tussen de methodes is een paar cent tot een paar euro. Geen wet schrijft er een voor: kies er een, zet die in je contract of voorwaarden en houd je eraan."
+        ]
+      },
+      {
+        "title": "Op de factuur",
+        "paragraphs": [
+          "Zet de precieze periode erbij, bijvoorbeeld \"Abonnement 17 t/m 30 juni (naar rato)\", zodat je klant het bedrag zonder vragen begrijpt. De leverdatum of periode hoort ook bij de factuureisen. Het bedrag naar rato is exclusief btw; de btw reken je erover tegen het gewone tarief."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hoe bereken je een bedrag naar rato?",
+        "answer": "Prijs van de periode × gefactureerde dagen ÷ dagen in de periode. Voor 60 euro per maand en 14 dagen van een maand van 30 dagen: 60 × 14 ÷ 30 = 28 euro."
+      },
+      {
+        "question": "Tellen de eerste en de laatste dag mee?",
+        "answer": "Meestal wel, allebei. Van de 17e tot en met de 30e zijn 14 dagen."
+      },
+      {
+        "question": "Welke methode is het beste?",
+        "answer": "Werkelijke dagen zijn het nauwkeurigst. Maanden van 30 dagen zijn handig als je veel losse periodes factureert. Gebruik steeds dezelfde methode en vermeld die."
+      },
+      {
+        "question": "Verandert de btw als ik naar rato factureer?",
+        "answer": "Nee. Het bedrag exclusief btw wordt lager, en daarover reken je de btw tegen hetzelfde tarief als voor een volle maand."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Belastingdienst: factuureisen",
+        "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/btw/administratie_bijhouden/facturen_maken/factuureisen/factuureisen",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "discount",
+    "slug": "korting-berekenen",
+    "name": "Korting berekenen",
+    "short": "Prijs exclusief btw, korting in procent of euro en btw: je ziet het subtotaal, de btw en het totaal.",
+    "group": "Pricing and discounts",
+    "icon": "BadgePercent",
+    "title": "Korting berekenen op een factuur, met btw | Invoicor",
+    "meta_description": "Bereken een korting in procent of in euro en de btw over de prijs na korting: subtotaal, btw en totaal, klaar voor je factuur. Gratis rekenhulp.",
+    "h1": "Korting berekenen",
+    "subtitle": "Vul de prijs exclusief btw, de korting en het btw-tarief in: je ziet het subtotaal, de btw en het totaal, klaar voor een factuur.",
+    "sections": [
+      {
+        "title": "Zo werkt de berekening",
+        "paragraphs": [
+          "Je trekt de korting af van de prijs exclusief btw en rekent daarna de btw over de prijs na korting. Bij 1.000 euro met 10% korting en 21% btw: subtotaal 900 euro, btw 189 euro, totaal 1.089 euro. Over een korting die je klant niet betaalt, reken je ook geen btw.",
+          "Kortingen na elkaar tellen niet bij elkaar op. Eerst 10% en dan 5% is samen 14,5%, geen 15%: 1.000 × 0,90 × 0,95 = 855 euro. Reken ze dus een voor een uit."
+        ]
+      },
+      {
+        "title": "Korting op de factuur",
+        "paragraphs": [
+          "Laat de oorspronkelijke prijs, de korting en het subtotaal op aparte regels zien. Je klant ziet wat hij bespaart, en je boekhouder ziet dat de btw over het juiste bedrag is berekend. Op de factuur vermeld je per tarief het bedrag exclusief btw en, waar dat van toepassing is, de eenheidsprijs.",
+          "Geef je een korting achteraf, bijvoorbeeld een bonus over je jaaromzet met een klant, dan gaat het btw-bedrag ook omlaag. Dat verwerk je met een creditnota."
+        ]
+      },
+      {
+        "title": "Korting en marge",
+        "paragraphs": [
+          "Een korting gaat van je marge af, niet van je omzet. Met een marge van 30% op de verkoopprijs kost 10% korting een derde van je winst. Reken daarom met de margecalculator uit wat er echt overblijft voordat je een grote korting geeft."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Reken ik btw over de prijs voor of na korting?",
+        "answer": "Na korting. De btw reken je over het bedrag dat je klant echt betaalt, dus over de prijs na korting."
+      },
+      {
+        "question": "Hoe bereken ik een prijs na korting?",
+        "answer": "Prijs × (1 − korting ÷ 100). Voor 250 euro met 20% korting: 250 × 0,80 = 200 euro."
+      },
+      {
+        "question": "Hoe bereken ik het kortingspercentage?",
+        "answer": "(Oude prijs − nieuwe prijs) ÷ oude prijs × 100. Van 120 naar 84 euro is 30% korting."
+      },
+      {
+        "question": "Wat doe ik bij een korting achteraf?",
+        "answer": "Stuur een creditnota voor de korting en de btw die erbij hoort. Je verlaagt daarmee de btw die je eerder in rekening bracht."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Belastingdienst: factuureisen",
+        "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/btw/administratie_bijhouden/facturen_maken/factuureisen/factuureisen",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "markup",
+    "slug": "opslag-berekenen",
+    "name": "Opslag berekenen",
+    "short": "Inkoopprijs en opslag, of inkoop- en verkoopprijs: je ziet de verkoopprijs, de winst en de marge.",
+    "group": "Pricing and discounts",
+    "icon": "Tag",
+    "title": "Opslag berekenen op de inkoopprijs | Invoicor",
+    "meta_description": "Bereken je opslagpercentage op de inkoopprijs en de verkoopprijs die eruit volgt. Met het verschil tussen opslag en marge en hoe je ze omrekent. Gratis.",
+    "h1": "Opslag berekenen",
+    "subtitle": "Begin bij je inkoopprijs: tel er een opslag bij op voor de verkoopprijs, of vul de verkoopprijs in om te zien welke opslag je rekent.",
+    "sections": [
+      {
+        "title": "De formule",
+        "paragraphs": [
+          "De opslag reken je over de inkoopprijs: winst ÷ inkoopprijs × 100. Iets dat je voor 60 euro inkoopt en voor 100 euro verkoopt, levert 40 euro winst op: een opslag van 66,67%. Andersom: verkoopprijs = inkoopprijs × (1 + opslag ÷ 100).",
+          "Bij een inkoopprijs van 60 euro en 50% opslag wordt de verkoopprijs 90 euro. De winst is 30 euro, maar dat is maar 33,3% van de verkoopprijs. Daarom is het belangrijk om te weten welk getal je bedoelt."
+        ]
+      },
+      {
+        "title": "Opslag of marge",
+        "paragraphs": [
+          "Allebei gaan ze uit van dezelfde winst, maar ze delen door iets anders. De opslag deel je door de inkoopprijs, de marge door de verkoopprijs. Bij dezelfde verkoop is de opslag dus altijd hoger: 66,67% tegenover 40% in het voorbeeld van 60 en 100 euro.",
+          "Omrekenen gaat zo, met percentages als decimalen: marge = opslag ÷ (1 + opslag), en opslag = marge ÷ (1 − marge). Een opslag van 25% is een marge van 20%, en een opslag van 60% een marge van 37,5%."
+        ]
+      },
+      {
+        "title": "Je prijzen bepalen",
+        "paragraphs": [
+          "Een opslag is handig als je een prijs maakt op basis van wat je inkoopt: materialen, onderdelen, werk dat je uitbesteedt. Hij moet wel je vaste kosten, de uren die je niet factureert en je winst dekken, niet alleen het product. Factureer je materialen door, zet ze dan op een aparte regel: je klant ziet wat hij betaalt en jij houdt zicht op je opslag. Reken altijd met prijzen exclusief btw, want btw is geen omzet."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hoe bereken ik een opslagpercentage?",
+        "answer": "(Verkoopprijs − inkoopprijs) ÷ inkoopprijs × 100. Bij 60 euro inkoop en 100 euro verkoop: 40 ÷ 60 = 66,67%."
+      },
+      {
+        "question": "Wat is het verschil tussen opslag en marge?",
+        "answer": "De opslag reken je over de inkoopprijs, de marge over de verkoopprijs. Bij dezelfde verkoop is de opslag altijd hoger."
+      },
+      {
+        "question": "Hoe bereken ik de verkoopprijs met een opslag?",
+        "answer": "Inkoopprijs × (1 + opslag). Bij 80 euro inkoop en 25% opslag: 80 × 1,25 = 100 euro exclusief btw."
+      },
+      {
+        "question": "Is 50% opslag hetzelfde als 50% marge?",
+        "answer": "Nee. 50% opslag op 100 euro geeft een verkoopprijs van 150 euro en een marge van 33,3%."
+      },
+      {
+        "question": "Reken ik de opslag met of zonder btw?",
+        "answer": "Zonder btw. De btw draag je af aan de Belastingdienst; die hoort niet bij je omzet of je winst."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "key": "margin",
+    "slug": "marge-berekenen",
+    "name": "Marge berekenen",
+    "short": "Verkoop- en inkoopprijs, of inkoopprijs en gewenste marge: je ziet de winst en de prijs die je rekent.",
+    "group": "Pricing and discounts",
+    "icon": "PiggyBank",
+    "title": "Marge berekenen op de verkoopprijs | Invoicor",
+    "meta_description": "Bereken je marge op de verkoopprijs, of de verkoopprijs voor een gewenste marge. Met het verschil tussen marge en opslag. Gratis rekenhulp.",
+    "h1": "Marge berekenen",
+    "subtitle": "Vul de verkoopprijs en de inkoopprijs in om je marge te zien, of begin bij de inkoopprijs en een gewenste marge om de juiste prijs te vinden.",
+    "sections": [
+      {
+        "title": "De formule",
+        "paragraphs": [
+          "De marge reken je over de verkoopprijs: (verkoopprijs − inkoopprijs) ÷ verkoopprijs × 100. Iets dat je voor 100 euro verkoopt en 60 euro kost, levert 40 euro winst op: een marge van 40%. Dat is het deel van elke verkoop dat bij jou blijft nadat de inkoop is betaald.",
+          "Voor de verkoopprijs bij een gewenste marge: verkoopprijs = inkoopprijs ÷ (1 − marge ÷ 100). Bij 60 euro inkoop en 40% marge: 60 ÷ 0,60 = 100 euro. 40% bij de inkoopprijs optellen is niet genoeg: dan kom je op 84 euro, en is je marge maar 28,6%."
+        ]
+      },
+      {
+        "title": "Marge of opslag",
+        "paragraphs": [
+          "De marge gaat uit van de verkoopprijs, de opslag van de inkoopprijs. Bij dezelfde verkoop is de marge altijd lager: 40% tegenover 66,67% in het voorbeeld. Allebei kloppen ze, maar je kunt ze niet met elkaar vergelijken.",
+          "Een marge kan nooit 100% worden, want dan zou de inkoop niets kosten. Kom je hoger uit, dan heb je de inkoopprijs als basis gebruikt en is het een opslag. Zeg er daarom altijd bij welke van de twee je bedoelt als je het met een compagnon, de bank of je boekhouder over marges hebt."
+        ]
+      },
+      {
+        "title": "Waarom je de marge volgt",
+        "paragraphs": [
+          "De marge lees je direct af aan je omzet: bij 40% blijft er van elke 100 euro die je factureert 40 euro over voor je kosten en je winst. De marge laat ook zien wat een korting echt kost: 10% korting op een prijs met 40% marge kost een kwart van je winst. Reken dat uit voordat je gaat onderhandelen, niet erna."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hoe bereken ik mijn marge?",
+        "answer": "(Verkoopprijs − inkoopprijs) ÷ verkoopprijs × 100. Bij 100 euro verkoop en 60 euro inkoop: 40%."
+      },
+      {
+        "question": "Hoe bereken ik de verkoopprijs voor een bepaalde marge?",
+        "answer": "Inkoopprijs ÷ (1 − marge). Bij 60 euro inkoop en 40% marge: 60 ÷ 0,6 = 100 euro."
+      },
+      {
+        "question": "Waarom is mijn marge lager dan mijn opslag?",
+        "answer": "Omdat dezelfde winst door een groter getal wordt gedeeld: de verkoopprijs in plaats van de inkoopprijs. 40 euro is 40% van 100, maar 66,67% van 60."
+      },
+      {
+        "question": "Kan een marge boven de 100% uitkomen?",
+        "answer": "Nee. Dan zou de inkoopprijs negatief moeten zijn. Een getal boven de 100% is een opslag op de inkoopprijs."
+      },
+      {
+        "question": "Reken ik de marge met of zonder btw?",
+        "answer": "Zonder btw. De btw draag je af en hoort niet bij je winst."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "key": "deposit",
+    "slug": "aanbetaling-berekenen",
+    "name": "Aanbetaling berekenen",
+    "short": "Totaalbedrag en aanbetaling in procent of euro: je ziet de aanbetaling en het restant, klaar om te factureren.",
+    "group": "Pricing and discounts",
+    "icon": "HandCoins",
+    "title": "Aanbetaling berekenen en factureren | Invoicor",
+    "meta_description": "Bereken een aanbetaling in procent of euro en het restbedrag, en maak de factuur voor de aanbetaling en de eindfactuur. Met de regel voor consumenten.",
+    "h1": "Aanbetaling berekenen",
+    "subtitle": "Vul het totaalbedrag en de aanbetaling in: je ziet de aanbetaling en het restant, en je maakt de factuur voor de aanbetaling en later de eindfactuur.",
+    "sections": [
+      {
+        "title": "Zo werkt de berekening",
+        "paragraphs": [
+          "De aanbetaling is een deel van het totaal, het restant is wat overblijft. Bij een keuken van 8.000 euro en 30% aanbetaling is de aanbetaling 2.400 euro en het restant 5.600 euro. De eindfactuur noemt het totaal, trekt de aanbetaling af die je al hebt gefactureerd en vraagt alleen het verschil.",
+          "Hoeveel je vraagt, spreek je af in de offerte of de opdrachtbevestiging. Zet erbij of het percentage over het bedrag met of zonder btw wordt berekend, zodat er later geen verschil van mening over is."
+        ]
+      },
+      {
+        "title": "Consumenten: maximaal de helft vooruit",
+        "paragraphs": [
+          "Verkoop je een product aan een consument, dan kun je hem niet verplichten om meer dan de helft van de koopprijs vooruit te betalen. Een algemene voorwaarde die meer vraagt, houdt geen stand. Bij een keuken van 8.000 euro mag je dus hooguit 4.000 euro vooraf eisen.",
+          "Die regel staat bij koop van producten. Voor diensten en verbouwingen geldt geen wettelijk maximum, maar een redelijke aanbetaling, met de rest gekoppeld aan de voortgang of de oplevering, voorkomt discussie."
+        ]
+      },
+      {
+        "title": "De factuur voor de aanbetaling",
+        "paragraphs": [
+          "Krijg je een aanbetaling van een andere ondernemer, dan stuur je daarvoor een factuur, met de datum van de vooruitbetaling. De btw over een aanbetaling is verschuldigd zodra je het geld ontvangt, dus die factuur vermeldt de btw over het bedrag dat je ontvangt. De eindfactuur rekent alleen nog btw over het restant."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hoeveel aanbetaling mag ik vragen?",
+        "answer": "Tussen bedrijven spreek je dat vrij af. Bij de verkoop van een product aan een consument kun je hooguit de helft van de koopprijs vooruit eisen."
+      },
+      {
+        "question": "Geldt de helft-regel ook voor diensten?",
+        "answer": "Nee, die regel geldt bij de koop van producten. Voor diensten en aanneming van werk is er geen wettelijk maximum."
+      },
+      {
+        "question": "Moet ik een factuur sturen voor een aanbetaling?",
+        "answer": "Ja, als je klant een ondernemer is. Vermeld de datum van de vooruitbetaling en de btw over het ontvangen bedrag."
+      },
+      {
+        "question": "Hoe maak ik de eindfactuur?",
+        "answer": "Zet het totaal van de opdracht erop, trek de aanbetaling af met het nummer van de factuur waarop die stond, en reken btw over het restant."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Artikel 7:26 BW: betaling van de koopprijs",
+        "url": "https://wetten.overheid.nl/jci1.3:c:BWBR0005290&boek=7&titeldeel=1&afdeling=4&artikel=26",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Belastingdienst: factuureisen",
+        "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/btw/administratie_bijhouden/facturen_maken/factuureisen/factuureisen",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "early_discount",
+    "slug": "betalingskorting-berekenen",
+    "name": "Betalingskorting berekenen",
+    "short": "Factuurbedrag, korting en termijnen: je ziet de korting, het bedrag met korting en wat niet benutten kost.",
+    "group": "Getting paid",
+    "icon": "Timer",
+    "title": "Betalingskorting berekenen (2/10 netto 30) | Invoicor",
+    "meta_description": "Bereken een betalingskorting voor snel betalen: bedrag met korting, uiterste datum en wat het je klant per jaar kost om de korting te laten liggen. Gratis.",
+    "h1": "Betalingskorting berekenen",
+    "subtitle": "Vul het factuurbedrag, de korting en de twee termijnen in: je ziet het bedrag met korting, de uiterste datum en wat het je klant kost om later te betalen.",
+    "sections": [
+      {
+        "title": "Zo werkt de berekening",
+        "paragraphs": [
+          "Een betalingskorting is een korting voor wie snel betaalt. Bij 2% korting binnen 10 dagen, anders netto 30 dagen, kiest je klant tussen 980 euro binnen 10 dagen en 1.000 euro op dag 30. De tool zet beide datums klaar vanaf de factuurdatum.",
+          "De tool laat ook zien wat het kost om de korting te laten liggen. Wie 20 dagen later betaalt, betaalt 20 euro om 980 euro langer te houden: omgerekend zo'n 37% per jaar. Voor een klant met geld op de bank is dat een sterk argument, en voor jou een echte kostenpost: zet hem af tegen wat wachten je kost."
+        ]
+      },
+      {
+        "title": "Betalingskorting en btw",
+        "paragraphs": [
+          "Staat de korting voor snelle betaling op de factuur, dan verlaagt die direct de vergoeding waarover je btw rekent. Betaalt de klant te laat en dus het volle bedrag, dan ben je over het verschil alsnog btw verschuldigd. In sommige branches heet dit een kredietbeperking: een toeslag op de factuur die de klant mag aftrekken als hij op tijd betaalt.",
+          "Wil je het zo doen, zet dan de korting en de termijn duidelijk op de factuur. Twijfel je welke werkwijze bij jouw administratie past, overleg dan met je boekhouder."
+        ]
+      },
+      {
+        "title": "Op de factuur",
+        "paragraphs": [
+          "Schrijf de voorwaarde met datums, niet alleen met dagen: \"2% korting bij betaling uiterlijk 20 maart 2026, anders 1.000 euro uiterlijk 9 april 2026\". Betaalt je klant na de kortingsdatum, dan is het volle bedrag verschuldigd. Tussen bedrijven blijft de totale termijn binnen de 60 dagen, tenzij je iets anders afspreekt dat voor geen van beiden nadelig is."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hoe bereken ik een betalingskorting?",
+        "answer": "Factuurbedrag × kortingspercentage. Bij 1.000 euro en 2%: 20 euro korting, dus 980 euro bij snelle betaling."
+      },
+      {
+        "question": "Wat betekent 2/10 netto 30?",
+        "answer": "2% korting bij betaling binnen 10 dagen; anders betaalt de klant het volle bedrag binnen 30 dagen."
+      },
+      {
+        "question": "Over welk bedrag reken ik btw bij een betalingskorting?",
+        "answer": "Staat de korting op de factuur, dan verlaagt die de vergoeding. Betaalt de klant toch het volle bedrag, dan betaal je over het verschil alsnog btw."
+      },
+      {
+        "question": "Mag de klant de korting houden als hij te laat betaalt?",
+        "answer": "Nee. Na de kortingsdatum is het volle bedrag verschuldigd. Je mag het als gebaar accepteren, maar je hoeft niet."
+      },
+      {
+        "question": "Is 2% korting voor snel betalen veel?",
+        "answer": "Voor je klant is het een goede deal: 2% om 20 dagen eerder te betalen is omgerekend zo'n 37% rente per jaar. Voor jou is het de prijs van sneller geld."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Staatscourant 2018, 37763: btw-besluit vergoeding, § 5.6 kredietbeperkingstoeslag",
+        "url": "https://zoek.officielebekendmakingen.nl/stcrt-2018-37763.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Ondernemersplein: betalingstermijn, incassokosten en wettelijke rente",
+        "url": "https://ondernemersplein.overheid.nl/wetten-en-regels/betalingstermijn-incassokosten-en-wettelijke-rente/",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "paypal_fee",
+    "slug": "paypal-kosten-berekenen",
+    "name": "PayPal-kosten berekenen",
+    "short": "Bedrag dat je rekent of wilt ontvangen: je ziet de PayPal-kosten en wat je overhoudt, met het Nederlandse tarief.",
+    "group": "Getting paid",
+    "icon": "Wallet",
+    "title": "PayPal-kosten berekenen voor ondernemers | Invoicor",
+    "meta_description": "Bereken de PayPal-kosten voor een zakelijke rekening in Nederland: 3,40% + € 0,35, toeslagen buiten de EER, en wat je factureert om netto te ontvangen.",
+    "h1": "PayPal-kosten berekenen",
+    "subtitle": "Vul het bedrag in dat je rekent, of het bedrag dat je wilt ontvangen: de tool berekent de PayPal-kosten met het tarief voor een Nederlandse rekening.",
+    "sections": [
+      {
+        "title": "Het tarief in Nederland",
+        "paragraphs": [
+          "Voor een zakelijke betaling op een Nederlandse PayPal-rekening is het standaardtarief 3,40% plus 0,35 euro per transactie, als de betaler in Nederland of de EER zit. Zit de betaler in het Verenigd Koninkrijk, dan komt er 1,29% bij; in alle andere landen 1,99%. Een kaartbetaling van iemand zonder PayPal-rekening kost 1,80% plus 0,35 euro.",
+          "Op een factuur van 500 euro zijn de kosten 17,35 euro: je ontvangt 482,65 euro. De vaste kosten gelden voor betalingen in euro; in andere valuta zijn ze anders, en bij omrekening komt er een opslag van zo'n 3 à 4% bij."
+        ]
+      },
+      {
+        "title": "Een precies bedrag ontvangen",
+        "paragraphs": [
+          "Wil je precies 500 euro ontvangen, dan is 3,40% erbij optellen niet genoeg, want PayPal rekent ook een percentage over wat je erbij telt. De juiste som is (500 + 0,35) ÷ (1 − 0,034) = 517,96 euro. PayPal houdt 17,96 euro in en jij houdt 500,00 euro over. Dat rekent de tool uit met \"Het bedrag dat ik wil ontvangen\"."
+        ]
+      },
+      {
+        "title": "De kosten doorrekenen?",
+        "paragraphs": [
+          "Een consument die met een betaalkaart betaalt, mag je geen toeslag rekenen voor de manier van betalen. Zet dus geen regel \"PayPal-kosten\" op de factuur, maar verwerk de kosten in je prijzen, of bied een bankoverschrijving aan als eerste betaalmethode: die kost je niets. Zet je IBAN op de factuur en houd PayPal als extra optie."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Wat kost PayPal voor een ondernemer in Nederland?",
+        "answer": "3,40% + 0,35 euro per zakelijke betaling uit Nederland of de EER, met 1,29% extra uit het Verenigd Koninkrijk en 1,99% extra uit andere landen."
+      },
+      {
+        "question": "Hoe bereken ik de PayPal-kosten?",
+        "answer": "Bedrag × 3,40% + 0,35 euro. Voor 500 euro: 17,00 + 0,35 = 17,35 euro, en je ontvangt 482,65 euro."
+      },
+      {
+        "question": "Hoeveel factureer ik om netto 500 euro te ontvangen?",
+        "answer": "(500 + 0,35) ÷ 0,966 = 517,96 euro. Na 17,96 euro kosten houd je 500,00 euro over."
+      },
+      {
+        "question": "Mag ik de PayPal-kosten doorrekenen aan mijn klant?",
+        "answer": "Niet aan een consument die met een betaalkaart betaalt. Het veiligst is de kosten in je prijzen te verwerken of eerst een overschrijving aan te bieden."
+      }
+    ],
+    "sources": [
+      {
+        "title": "PayPal Nederland: tarieven voor bedrijven (pdf, 4 november 2026)",
+        "url": "https://www.paypalobjects.com/marketing/ua/pdf/NL/nl/nl-nl-merchant-fees-04-nov-2026.pdf",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "stripe_fee",
+    "slug": "stripe-kosten-berekenen",
+    "name": "Stripe-kosten berekenen",
+    "short": "Bedrag dat je rekent of wilt ontvangen: je ziet de Stripe-kosten en wat je overhoudt, met het EER-tarief.",
+    "group": "Getting paid",
+    "icon": "CreditCard",
+    "title": "Stripe-kosten berekenen in Nederland | Invoicor",
+    "meta_description": "Bereken de Stripe-kosten in Nederland: 1,5% + € 0,25 voor standaardkaarten uit de EER, premium- en internationale kaarten en Stripe Invoicing. Gratis.",
+    "h1": "Stripe-kosten berekenen",
+    "subtitle": "Vul het bedrag in dat je rekent, of het bedrag dat je wilt ontvangen: de tool berekent de Stripe-kosten met het standaardtarief voor Nederland en de EER.",
+    "sections": [
+      {
+        "title": "Het standaardtarief",
+        "paragraphs": [
+          "In Nederland rekent Stripe 1,5% plus 0,25 euro voor een betaling met een standaardkaart uit de EER, zonder maandbedrag of opstartkosten. Premiumkaarten, kaarten uit het Verenigd Koninkrijk en internationale kaarten zijn duurder, en valuta-omrekening kost 2% extra. De tool laat elk geval zien.",
+          "Op een factuur van 500 euro die met een standaardkaart uit de EER wordt betaald, zijn de kosten 7,75 euro: je ontvangt 492,25 euro. Betaal je een klant terug, dan krijg je de kosten van de oorspronkelijke betaling niet terug."
+        ]
+      },
+      {
+        "title": "Stripe Invoicing",
+        "paragraphs": [
+          "Verstuur je je facturen met Stripe Invoicing, dan komen er kosten bij bovenop de kaartkosten: 0,4% per betaalde factuur met Starter en 0,5% met Plus. Maak je de factuur ergens anders, bijvoorbeeld in Invoicor, en zet je er alleen een Stripe-betaallink op, dan betaal je alleen de kaartkosten."
+        ]
+      },
+      {
+        "title": "Een precies bedrag ontvangen",
+        "paragraphs": [
+          "Wil je precies 500 euro ontvangen bij een standaardkaart uit de EER: (500 + 0,25) ÷ (1 − 0,015) = 507,87 euro. Stripe houdt 7,87 euro in en jij houdt 500,00 euro over. Net als bij PayPal mag je een consument geen toeslag rekenen voor betalen met een betaalkaart: verwerk de kosten liever in je prijzen."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Wat kost Stripe in Nederland?",
+        "answer": "1,5% + 0,25 euro per betaling met een standaardkaart uit de EER. Premium-, Britse en internationale kaarten zijn duurder, en valuta-omrekening kost 2% extra."
+      },
+      {
+        "question": "Kost Stripe Invoicing extra?",
+        "answer": "Ja: 0,4% per betaalde factuur met Starter of 0,5% met Plus, bovenop de kaartkosten."
+      },
+      {
+        "question": "Hoeveel factureer ik om netto 500 euro te ontvangen?",
+        "answer": "(500 + 0,25) ÷ 0,985 = 507,87 euro bij een standaardkaart uit de EER."
+      },
+      {
+        "question": "Krijg ik de kosten terug als ik een klant terugbetaal?",
+        "answer": "Nee, Stripe houdt de kosten van de oorspronkelijke betaling."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Stripe: tarieven (Nederland)",
+        "url": "https://stripe.com/nl/pricing",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Stripe Invoicing: tarieven",
+        "url": "https://stripe.com/invoicing/pricing",
+        "checked": "2026-11-29"
+      }
+    ]
+  }
+]

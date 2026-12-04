@@ -3,6 +3,8 @@
  * (invoicor_api/API/invoices/public.py), so the draft is sent almost as-is.
  * Amounts are kept as the strings people type ("1.5", "1,5", "85") and parsed when needed.
  */
+import type { DocumentType } from "./documents";
+
 export interface Party {
   company_name: string;
   contact_name: string;
@@ -32,6 +34,8 @@ export interface DraftItem {
 }
 
 export interface Draft {
+  /** Invoice, receipt, estimate, proforma or credit note (lib/generator/documents.ts, task S6). */
+  document_type: DocumentType;
   template_slug: string;
   language: string;
   currency: string;
@@ -88,6 +92,7 @@ export function newDraft(today = new Date()): Draft {
   const due = new Date(today);
   due.setDate(due.getDate() + 14);
   return {
+    document_type: "invoice",
     template_slug: "classic",
     language: "en",
     currency: "USD",
@@ -139,6 +144,7 @@ export function toPayload(draft: Draft, extra: Record<string, string> = {}) {
       Object.entries(o).map(([k, v]) => [k, typeof v === "string" ? v.trim() : v]),
     ) as T;
   return {
+    document_type: draft.document_type ?? "invoice",
     template_slug: draft.template_slug,
     language: draft.language,
     currency: draft.currency,

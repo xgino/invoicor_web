@@ -1,0 +1,607 @@
+[
+  {
+    "key": "due_date",
+    "slug": "beregn-forfallsdato",
+    "name": "Beregn forfallsdato",
+    "short": "Skriv inn fakturadato og betalingsvilkår: du ser forfallsdatoen og hvilken ukedag det er.",
+    "group": "Invoice basics",
+    "icon": "CalendarDays",
+    "title": "Beregn forfallsdato for en faktura | Invoicor",
+    "meta_description": "Beregn forfallsdatoen for en faktura: 10, 14 eller 30 dager netto, slutten av måneden eller valgfritt antall dager. Med reglene mellom virksomheter.",
+    "h1": "Beregn forfallsdato for en faktura",
+    "subtitle": "Velg fakturadato og betalingsvilkår: du ser med en gang hvilken dag fakturaen forfaller, og om det er en helgedag.",
+    "sections": [
+      {
+        "title": "Slik regner verktøyet",
+        "paragraphs": [
+          "Forfallsdatoen er fakturadatoen pluss antall dager i betalingsvilkåret. En faktura datert 10. mars med 14 dager netto forfaller 24. mars, med 30 dager netto 9. april. «Slutten av måneden» er siste dag i fakturamåneden, og «slutten av måneden + 30 dager» legger 30 dager til den dagen.",
+          "Verktøyet teller kalenderdager, slik det er vanlig i betalingsvilkår. Havner resultatet på en lørdag eller søndag, ser du det med en gang og kan sette en tydelig dato på fakturaen før du sender den."
+        ]
+      },
+      {
+        "title": "Hva forsinkelsesrenteloven sier",
+        "paragraphs": [
+          "Mellom virksomheter skal betalingsfristen ikke være lenger enn 60 dager, med mindre noe annet er uttrykkelig avtalt. Er forfallsdagen ikke avtalt på forhånd, løper forsinkelsesrenten fra 30 dager etter at du har sendt kunden et skriftlig påkrav om å betale.",
+          "Forsinkelsesrenten fastsettes hvert halvår og tilsvarer Norges Banks styringsrente med et tillegg på minst åtte prosentpoeng. Mellom virksomheter kan du i tillegg kreve en kompensasjon for inndrivelseskostnader tilsvarende 40 euro, fastsatt i kroner, og den retten kan ikke avtales bort."
+        ]
+      },
+      {
+        "title": "Skriv datoen, ikke bare vilkåret",
+        "paragraphs": [
+          "Skriv selve datoen på fakturaen, for eksempel «Forfallsdato 9. april 2026», og ikke bare «30 dager netto». En dato gjør det klart når fristen løper fra, og den gjør en purring enklere hvis det trengs. Overfor privatkunder er det fristen du har avtalt og skrevet på fakturaen som gjelder; 14 dager er vanlig."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hvor lang betalingsfrist kan jeg gi en annen virksomhet?",
+        "answer": "Høyst 60 dager, med mindre noe annet er uttrykkelig avtalt. 14 eller 30 dager er det vanligste."
+      },
+      {
+        "question": "Når begynner forsinkelsesrenten å løpe?",
+        "answer": "Fra forfallsdagen hvis den er avtalt på forhånd. Ellers fra 30 dager etter at du har sendt et skriftlig påkrav."
+      },
+      {
+        "question": "Teller helgedager med?",
+        "answer": "Ja, betalingsvilkår regnes i kalenderdager. Havner forfallsdatoen i en helg, skriv tydelig på fakturaen hva som gjelder."
+      },
+      {
+        "question": "Hva kan jeg kreve hvis kunden betaler for sent?",
+        "answer": "Forsinkelsesrente, styringsrenten pluss minst åtte prosentpoeng, og mellom virksomheter en kompensasjon tilsvarende 40 euro."
+      },
+      {
+        "question": "Gjelder 60-dagersregelen for privatkunder?",
+        "answer": "Nei, den gjelder avtaler mellom virksomheter. Overfor privatkunder setter du fristen selv og skriver den på fakturaen."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Forsinkelsesrenteloven §§ 2, 2 a, 3 og 3 a (Lovdata)",
+        "url": "https://lovdata.no/dokument/NL/lov/1976-12-17-100",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "invoice_number",
+    "slug": "fakturanummer-generator",
+    "name": "Fakturanummer-generator",
+    "short": "Velg oppbygging (prefiks, år, sifre): du får dine neste fakturanumre.",
+    "group": "Invoice basics",
+    "icon": "Hash",
+    "title": "Fakturanummer-generator: kontrollerbar sekvens | Invoicor",
+    "meta_description": "Bygg opp fakturanumrene dine: prefiks, årstall, kundekode og antall sifre. Med bokføringsforskriftens krav om en kontrollerbar sekvens. Gratis.",
+    "h1": "Fakturanummer-generator",
+    "subtitle": "Velg prefiks, årstall og antall sifre: verktøyet viser de neste fem fakturanumrene dine, klare til å kopiere.",
+    "sections": [
+      {
+        "title": "Hva bokføringsforskriften krever",
+        "paragraphs": [
+          "Salgsdokumenter skal ha maskinelt tildelte nummer i en kontrollerbar sekvens, eller være merket på en annen måte slik at det er enkelt å etterprøve at alle utfakturerte salg er registrert. I praksis betyr det en fortløpende nummerserie uten hull og uten dubletter.",
+          "Har du gjort en feil på en faktura, sletter du den ikke. Du utsteder en kreditnota som viser til fakturaen den retter, og deretter eventuelt en ny faktura med neste nummer."
+        ]
+      },
+      {
+        "title": "Vanlige oppbygginger",
+        "paragraphs": [
+          "Mange kombinerer årstallet med en teller: 2026-0001, 2026-0002 og i januar 2027-0001. Fordi årstallet er med, kan telleren starte på nytt hvert år uten at et nummer brukes to ganger. Uten årstall fortsetter telleren bare oppover.",
+          "Flere serier kan være praktisk, for eksempel en egen serie for kreditnotaer. Gi hver serie et eget prefiks, slik at de ikke blandes, og sørg for at hver serie er kontrollerbar. Velg nok sifre: med 001 går du tom etter tusen fakturaer."
+        ]
+      },
+      {
+        "title": "E-faktura fra 2027",
+        "paragraphs": [
+          "Fra 1. januar 2027 skal fakturaer til bokføringspliktige kjøpere som er registrert i ELMA, sendes som e-faktura (EHF/Peppol). Kravet om en kontrollerbar nummerserie gjelder like fullt. Velg derfor en oppbygging nå som du kan beholde i mange år, så slipper du å bytte midt i et regnskapsår."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Må en faktura ha fakturanummer?",
+        "answer": "Ja. Salgsdokumenter skal ha nummer i en kontrollerbar sekvens, slik at det kan etterprøves at alle salg er registrert."
+      },
+      {
+        "question": "Kan jeg begynne på 1 igjen hvert år?",
+        "answer": "Ja, hvis årstallet er med i nummeret, for eksempel 2026-0001 og 2027-0001. Da brukes ingen nummer to ganger."
+      },
+      {
+        "question": "Kan jeg ha flere nummerserier?",
+        "answer": "Ja, så lenge hver serie er kontrollerbar og gir hver faktura et entydig nummer."
+      },
+      {
+        "question": "Hvordan retter jeg en feil faktura?",
+        "answer": "Ikke slett den. Utsted en kreditnota som viser til den opprinnelige fakturaen, og send deretter en ny faktura."
+      },
+      {
+        "question": "Inngår tilbud i nummerserien?",
+        "answer": "Nei. Et tilbud er ikke en faktura og kan ha sin egen nummerering."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Bokføringsforskriften kapittel 5, §§ 5-1-3 og 5-2-6 (Lovdata)",
+        "url": "https://lovdata.no/dokument/SF/forskrift/2004-12-01-1558/KAPITTEL_5",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "prorated",
+    "slug": "beregn-forholdsmessig-belop",
+    "name": "Beregn forholdsmessig beløp",
+    "short": "Måneds- eller årspris og periode: du ser det nøyaktige beløpet for dagene som brukes.",
+    "group": "Invoice basics",
+    "icon": "CalendarRange",
+    "title": "Beregn forholdsmessig beløp til en faktura | Invoicor",
+    "meta_description": "Beregn et forholdsmessig beløp: måneds- eller årspris, første og siste dag, faktiske dager eller måneder på 30 dager. Med fakturalinjen klar. Gratis.",
+    "h1": "Beregn forholdsmessig beløp",
+    "subtitle": "Skriv inn måneds- eller årsprisen og den faktiske perioden: verktøyet beregner beløpet du skal fakturere, måned for måned.",
+    "sections": [
+      {
+        "title": "Slik fungerer det",
+        "paragraphs": [
+          "Å beregne forholdsmessig betyr at du tilpasser en pris til dagene som faktisk brukes. Du deler periodens pris på antall dager og ganger med dagene du fakturerer. Et abonnement på 600 kr i måneden som starter den 17. i en måned med 30 dager, løper i 14 dager: 600 × 14 ÷ 30 = 280 kr.",
+          "Både første og siste dag teller med. Fra den 17. til og med den 30. er det 14 dager, ikke 13."
+        ]
+      },
+      {
+        "title": "Tre metoder",
+        "paragraphs": [
+          "Faktiske dager: hver måned deles på sitt eget antall dager, 28, 30 eller 31. Det er den mest presise metoden og den enkleste for kunden å regne etter. Måneder på 30 dager: hver måned teller som 30 dager, så dagsprisen er den samme hele året. Dagspris: årsprisen delt på 365, ganget med antall dager.",
+          "Forskjellen mellom metodene er noen øre til noen kroner. Ingen lov bestemmer hvilken du skal bruke: velg én, skriv den i avtalen eller vilkårene, og hold deg til den."
+        ]
+      },
+      {
+        "title": "På fakturaen",
+        "paragraphs": [
+          "Oppgi den nøyaktige perioden, for eksempel «Abonnement 17.–30. juni (forholdsmessig)», så kunden forstår beløpet uten å spørre. For abonnementer og leie kan du etter bokføringsforskriften fakturere på forskudd for opptil ett år. Det forholdsmessige beløpet er eks. mva.; mva. kommer i tillegg med vanlig sats."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hvordan beregner man et forholdsmessig beløp?",
+        "answer": "Periodens pris × fakturerte dager ÷ dager i perioden. For 600 kr i måneden og 14 dager av 30: 600 × 14 ÷ 30 = 280 kr."
+      },
+      {
+        "question": "Teller første og siste dag med?",
+        "answer": "Vanligvis begge. Fra den 17. til og med den 30. er det 14 dager."
+      },
+      {
+        "question": "Hvilken metode er best?",
+        "answer": "Faktiske dager er mest presist. Måneder på 30 dager er praktisk hvis du fakturerer mange delperioder. Bruk alltid samme metode, og skriv hvilken."
+      },
+      {
+        "question": "Kan jeg fakturere et abonnement på forskudd?",
+        "answer": "Ja. Abonnementer, leie og lignende kan faktureres før levering, begrenset til en periode på ett år."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Bokføringsforskriften kapittel 5, §§ 5-1-3 og 5-2-6 (Lovdata)",
+        "url": "https://lovdata.no/dokument/SF/forskrift/2004-12-01-1558/KAPITTEL_5",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "discount",
+    "slug": "beregn-rabatt",
+    "name": "Beregn rabatt",
+    "short": "Pris eks. mva., rabatt i prosent eller kroner og mva.: du ser beløpet, mva. og totalen.",
+    "group": "Pricing and discounts",
+    "icon": "BadgePercent",
+    "title": "Beregn rabatt på en faktura, med mva. | Invoicor",
+    "meta_description": "Beregn rabatt i prosent eller kroner og mva. av prisen etter rabatt: beløp, mva. og totalt, klart for fakturaen. Gratis rabattkalkulator.",
+    "h1": "Beregn rabatt",
+    "subtitle": "Skriv inn prisen eks. mva., rabatten og mva-satsen: du ser beløpet, mva. og totalen, klart til å sette på en faktura.",
+    "sections": [
+      {
+        "title": "Slik regner du",
+        "paragraphs": [
+          "Du trekker rabatten fra prisen eks. mva. og beregner deretter mva. av prisen etter rabatt. For 10 000 kr med 10 % rabatt og 25 % mva.: beløp 9 000 kr, mva. 2 250 kr, totalt 11 250 kr. Mva. beregnes av det kunden faktisk betaler, så en rabatt som gis ved salget, gir også lavere mva.",
+          "Rabatter etter hverandre legges ikke sammen. 10 % og så 5 % gir 14,5 % til sammen, ikke 15 %: 10 000 × 0,90 × 0,95 = 8 550 kr. Regn dem ut én om gangen."
+        ]
+      },
+      {
+        "title": "Betingede rabatter og rabatt i etterkant",
+        "paragraphs": [
+          "Forhåndsavtalte, betingede rabatter som gis i forbindelse med salget, for eksempel en mengderabatt som utløses av et visst volum, kommer til fradrag i beregningsgrunnlaget for mva. i den grad de faktisk blir effektive. Gis rabatten etter at fakturaen er sendt, dokumenterer du den med en kreditnota som viser til den opprinnelige fakturaen.",
+          "Vis ordinær pris, rabatt og beløp på hver sin linje på fakturaen. Kunden ser hva som spares, og regnskapsføreren din ser at mva. er beregnet av riktig beløp."
+        ]
+      },
+      {
+        "title": "Rabatt og dekningsgrad",
+        "paragraphs": [
+          "En rabatt tas fra dekningsgraden din, ikke fra omsetningen. Med 30 % dekningsgrad koster 10 % rabatt en tredjedel av dekningsbidraget. Regn ut hva som faktisk blir igjen med dekningsgradkalkulatoren før du gir en stor rabatt."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Beregnes mva. før eller etter rabatten?",
+        "answer": "Etter. Mva. beregnes av prisen etter rabatt, altså det kunden faktisk betaler."
+      },
+      {
+        "question": "Hvordan regner jeg ut en pris etter rabatt?",
+        "answer": "Pris × (1 − rabatt ÷ 100). For 2 500 kr med 20 % rabatt: 2 500 × 0,80 = 2 000 kr."
+      },
+      {
+        "question": "Hvordan regner jeg ut rabatten i prosent?",
+        "answer": "(Ordinær pris − ny pris) ÷ ordinær pris × 100. Fra 1 200 til 840 kr er 30 % rabatt."
+      },
+      {
+        "question": "Hva gjør jeg med en rabatt i etterkant?",
+        "answer": "Utsted en kreditnota som viser til den opprinnelige fakturaen, med rabatten og mva. som hører til."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Merverdiavgiftsloven kapittel 4, § 4-2 (Lovdata)",
+        "url": "https://lovdata.no/dokument/NL/lov/2009-06-19-58/KAPITTEL_4",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "markup",
+    "slug": "beregn-paslag",
+    "name": "Beregn påslag",
+    "short": "Innkjøpspris og påslag, eller innkjøps- og salgspris: du ser salgsprisen, fortjenesten og dekningsgraden.",
+    "group": "Pricing and discounts",
+    "icon": "Tag",
+    "title": "Beregn påslag på innkjøpsprisen | Invoicor",
+    "meta_description": "Beregn påslaget ditt i prosent av innkjøpsprisen og salgsprisen det gir. Med forskjellen på påslag, avanse og dekningsgrad. Gratis kalkulator.",
+    "h1": "Beregn påslag",
+    "subtitle": "Start med innkjøpsprisen: legg på et påslag for å få salgsprisen, eller skriv inn salgsprisen for å se hvilket påslag du tar.",
+    "sections": [
+      {
+        "title": "Formelen",
+        "paragraphs": [
+          "Påslaget beregnes av innkjøpsprisen: fortjeneste ÷ innkjøpspris × 100. Noe du kjøper inn for 600 kr og selger for 1 000 kr, gir 400 kr i fortjeneste, et påslag på 66,67 %. Omvendt: salgspris = innkjøpspris × (1 + påslag ÷ 100).",
+          "Med en innkjøpspris på 600 kr og 50 % påslag blir prisen 900 kr. Fortjenesten er 300 kr, men det er bare 33,3 % av salgsprisen. Derfor må du alltid vite hvilket tall det er snakk om."
+        ]
+      },
+      {
+        "title": "Påslag, avanse og dekningsgrad",
+        "paragraphs": [
+          "Ordet avanse brukes om begge deler i dagligtale, og det skaper misforståelser. Fortjenesten i kroner er salgspris minus innkjøpspris. Regnet i prosent av innkjøpsprisen er det et påslag; regnet i prosent av salgsprisen er det en dekningsgrad. For samme salg er påslaget alltid høyest: 66,67 % mot 40 % i eksempelet med 600 og 1 000 kr.",
+          "Slik regner du om, med prosentene som desimaltall: dekningsgrad = påslag ÷ (1 + påslag), og påslag = dekningsgrad ÷ (1 − dekningsgrad). Et påslag på 25 % tilsvarer en dekningsgrad på 20 %, og et påslag på 60 % tilsvarer 37,5 %."
+        ]
+      },
+      {
+        "title": "Sett prisene dine",
+        "paragraphs": [
+          "Et påslag er praktisk når du priser noe du kjøper inn: materialer, deler eller arbeid du setter bort. Det skal dekke de faste kostnadene dine, timene du ikke fakturerer og fortjenesten din, ikke bare selve varen. Viderefakturerer du materialer, sett dem på en egen linje: kunden ser hva som betales, og du har oversikt over påslaget. Regn alltid uten mva., for mva. er ikke omsetningen din."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hvordan beregner jeg påslag i prosent?",
+        "answer": "(Salgspris − innkjøpspris) ÷ innkjøpspris × 100. Ved 600 kr inn og 1 000 kr ut: 400 ÷ 600 = 66,67 %."
+      },
+      {
+        "question": "Hva er forskjellen på påslag og dekningsgrad?",
+        "answer": "Påslaget regnes av innkjøpsprisen, dekningsgraden av salgsprisen. For samme salg er påslaget alltid høyest."
+      },
+      {
+        "question": "Hvordan regner jeg ut salgsprisen med et påslag?",
+        "answer": "Innkjøpspris × (1 + påslag). Ved 800 kr og 25 % påslag: 800 × 1,25 = 1 000 kr eks. mva."
+      },
+      {
+        "question": "Er 50 % påslag det samme som 50 % avanse?",
+        "answer": "Ikke hvis avansen regnes av salgsprisen. 50 % påslag på 1 000 kr gir en pris på 1 500 kr og en dekningsgrad på 33,3 %."
+      },
+      {
+        "question": "Skal påslaget regnes med eller uten mva.?",
+        "answer": "Uten mva. Mva. betaler du videre til Skatteetaten; den hører ikke til omsetningen eller fortjenesten din."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "key": "margin",
+    "slug": "beregn-dekningsgrad",
+    "name": "Beregn dekningsgrad",
+    "short": "Salgs- og innkjøpspris, eller innkjøpspris og ønsket dekningsgrad: du ser fortjenesten og prisen du bør ta.",
+    "group": "Pricing and discounts",
+    "icon": "PiggyBank",
+    "title": "Beregn dekningsgrad og dekningsbidrag | Invoicor",
+    "meta_description": "Beregn dekningsgraden din på salgsprisen, eller hvilken pris som gir dekningsgraden du ønsker. Med forskjellen på dekningsgrad og påslag. Gratis.",
+    "h1": "Beregn dekningsgrad",
+    "subtitle": "Skriv inn salgspris og innkjøpspris for å se dekningsgraden, eller start med innkjøpsprisen og en ønsket dekningsgrad for å finne riktig pris.",
+    "sections": [
+      {
+        "title": "Formelen",
+        "paragraphs": [
+          "Dekningsgraden beregnes av salgsprisen: (salgspris − innkjøpspris) ÷ salgspris × 100. Noe du selger for 1 000 kr som koster 600 kr, gir 400 kr i dekningsbidrag, en dekningsgrad på 40 %. Det er den delen av hvert salg som blir igjen hos deg når varen er betalt.",
+          "For prisen som gir en ønsket dekningsgrad: salgspris = innkjøpspris ÷ (1 − dekningsgrad ÷ 100). Ved 600 kr og 40 % dekningsgrad: 600 ÷ 0,60 = 1 000 kr. Å legge 40 % på innkjøpsprisen holder ikke: da blir prisen 840 kr, og dekningsgraden bare 28,6 %."
+        ]
+      },
+      {
+        "title": "Dekningsgrad og påslag",
+        "paragraphs": [
+          "Dekningsgraden tar utgangspunkt i salgsprisen, påslaget i innkjøpsprisen. For samme salg er dekningsgraden alltid lavest: 40 % mot 66,67 % i eksempelet. Begge er riktige, men de kan ikke sammenlignes direkte.",
+          "Strengt tatt er dekningsbidraget salgsprisen minus alle variable kostnader. Er innkjøpsprisen den eneste variable kostnaden, blir dekningsgraden den samme som bruttofortjenesten i prosent. En dekningsgrad kan aldri bli 100 %, for da ville varen ikke koste noe. Får du et høyere tall, har du regnet av innkjøpsprisen, og da er det et påslag."
+        ]
+      },
+      {
+        "title": "Hvorfor du bør følge dekningsgraden",
+        "paragraphs": [
+          "Dekningsgraden kan leses rett av omsetningen: med 40 % blir det 400 kr igjen av hver 1 000 kr du fakturerer, til faste kostnader og overskudd. Den viser også hva en rabatt faktisk koster: 10 % rabatt på en pris med 40 % dekningsgrad tar en fjerdedel av dekningsbidraget. Regn på det før du forhandler, ikke etterpå."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hvordan beregner jeg dekningsgraden?",
+        "answer": "(Salgspris − innkjøpspris) ÷ salgspris × 100. Ved 1 000 kr ut og 600 kr inn: 40 %."
+      },
+      {
+        "question": "Hvordan regner jeg ut prisen for en bestemt dekningsgrad?",
+        "answer": "Innkjøpspris ÷ (1 − dekningsgrad). Ved 600 kr og 40 %: 600 ÷ 0,6 = 1 000 kr."
+      },
+      {
+        "question": "Hvorfor er dekningsgraden lavere enn påslaget?",
+        "answer": "Fordi samme fortjeneste deles på et større tall: salgsprisen i stedet for innkjøpsprisen. 400 kr er 40 % av 1 000, men 66,67 % av 600."
+      },
+      {
+        "question": "Hva er en god dekningsgrad?",
+        "answer": "Det avhenger av bransjen og de faste kostnadene dine. Dekningsbidraget skal dekke dem og gi overskudd, så regn baklengs fra kostnadene."
+      },
+      {
+        "question": "Skal dekningsgraden regnes med eller uten mva.?",
+        "answer": "Uten mva. Mva. hører ikke til fortjenesten din."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "key": "deposit",
+    "slug": "beregn-forskudd",
+    "name": "Beregn forskudd",
+    "short": "Totalbeløp og forskudd i prosent eller kroner: du ser forskuddet og resten, og hvordan du ber om det uten mva.",
+    "group": "Pricing and discounts",
+    "icon": "HandCoins",
+    "title": "Beregn forskudd og sluttfaktura | Invoicor",
+    "meta_description": "Beregn et forskudd i prosent eller kroner og det som gjenstår. Be om forskuddet uten mva. og fakturer hele jobben med mva. når den er levert. Gratis.",
+    "h1": "Beregn forskudd",
+    "subtitle": "Skriv inn totalbeløpet og forskuddet: du ser forskuddet og resten, og du kan be om forskuddet uten mva. og lage sluttfakturaen for hele jobben.",
+    "sections": [
+      {
+        "title": "Slik regner du",
+        "paragraphs": [
+          "Forskuddet er en del av totalbeløpet, og resten er det som gjenstår. For et nytt kjøkken til 80 000 kr eks. mva. og 30 % i forskudd blir forskuddet 24 000 kr og resten 56 000 kr. Hvor mye du ber om, avtaler du i tilbudet eller avtalen, og der skriver du også om prosenten regnes med eller uten mva.",
+          "Verktøyet regner ut beløpene og lar deg lage dokumentet for forskuddet og sluttfakturaen. Fordi reglene i Norge er annerledes enn i mange andre land, er de to dokumentene bygget opp på en egen måte."
+        ]
+      },
+      {
+        "title": "Ingen faktura med mva. før levering",
+        "paragraphs": [
+          "Etter bokføringsforskriften kan du ikke utstede et salgsdokument med merverdiavgift før varen eller tjenesten er levert. Unntaket er blant annet abonnementer, leie og persontransport, som kan faktureres på forskudd for opptil ett år. For et håndverksoppdrag ber du derfor om forskuddet uten mva., for eksempel med en proformafaktura eller en betalingsanmodning.",
+          "Knappen «Be om forskuddet» åpner en proformafaktura uten mva. med forskuddsbeløpet. Når jobben er levert, lager du sluttfakturaen for hele oppdraget med mva., og innbetalt forskudd trekkes fra det kunden skal betale."
+        ]
+      },
+      {
+        "title": "Sluttfakturaen",
+        "paragraphs": [
+          "Sluttfakturaen viser hele oppdraget og hele mva-beløpet, fordi det er nå leveransen skjer. I merknaden skriver du hvor mye som allerede er betalt i forskudd, og at det trekkes fra beløpet som skal betales. Knappen «Lag sluttfakturaen» legger inn hele beløpet og en merknad om forskuddet, så kunden ser regnestykket med en gang."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Kan jeg sende en faktura med mva. for et forskudd?",
+        "answer": "Ikke for vanlige oppdrag. Et salgsdokument med mva. kan først utstedes når varen eller tjenesten er levert. Abonnementer, leie og noen andre ytelser kan faktureres på forskudd for opptil ett år."
+      },
+      {
+        "question": "Hvordan ber jeg om forskudd da?",
+        "answer": "Med en proformafaktura eller en betalingsanmodning uten mva., som viser beløpet og betalingsopplysningene."
+      },
+      {
+        "question": "Hvordan lager jeg sluttfakturaen?",
+        "answer": "Fakturer hele oppdraget med mva., og skriv at innbetalt forskudd trekkes fra beløpet som skal betales."
+      },
+      {
+        "question": "Hvor mye forskudd kan jeg be om?",
+        "answer": "Det er ingen fast prosentsats i loven; dere avtaler det i tilbudet eller avtalen. Skriv om prosenten regnes med eller uten mva."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Bokføringsforskriften kapittel 5, §§ 5-1-3 og 5-2-6 (Lovdata)",
+        "url": "https://lovdata.no/dokument/SF/forskrift/2004-12-01-1558/KAPITTEL_5",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "early_discount",
+    "slug": "beregn-kontantrabatt",
+    "name": "Beregn kontantrabatt",
+    "short": "Fakturabeløp, rabatt og frister: du ser rabatten, beløpet med rabatt og hva det koster å la den ligge.",
+    "group": "Getting paid",
+    "icon": "Timer",
+    "title": "Beregn kontantrabatt ved rask betaling | Invoicor",
+    "meta_description": "Beregn kontantrabatt ved rask betaling: beløp med rabatt, siste dag og hva det koster kunden i året å la rabatten ligge. Med mva-regelen. Gratis.",
+    "h1": "Beregn kontantrabatt",
+    "subtitle": "Skriv inn fakturabeløpet, rabatten og de to fristene: du ser beløpet med rabatt, siste dag og hva det koster kunden å betale senere.",
+    "sections": [
+      {
+        "title": "Slik regner du",
+        "paragraphs": [
+          "Kontantrabatt er en rabatt til den som betaler raskt. Med 2 % kontantrabatt ved betaling innen 10 dager, ellers 30 dager netto, velger kunden mellom 9 800 kr innen 10 dager og 10 000 kr på dag 30. Verktøyet regner ut begge datoene fra fakturadatoen.",
+          "Det viser også hva det koster å la rabatten ligge. Den som betaler 20 dager senere, betaler 200 kr for å beholde 9 800 kr lenger: omregnet omtrent 37 % i året. Det er et sterkt argument overfor en kunde med penger på konto, og en reell kostnad for deg: sammenlign den med hva det koster deg å vente."
+        ]
+      },
+      {
+        "title": "Kontantrabatt og mva.",
+        "paragraphs": [
+          "En kontantrabatt er en forhåndsavtalt, betinget rabatt. Etter merverdiavgiftsloven kommer slike rabatter til fradrag i beregningsgrunnlaget i den grad de faktisk blir effektive. Bruker kunden rabatten, blir altså grunnlaget for mva. lavere; lar kunden den ligge, gjelder fullt beløp.",
+          "Skriv rabatten og fristen tydelig på fakturaen, og spør regnskapsføreren din hvordan du best dokumenterer det når kunden bruker rabatten, så både du og kunden får mva. riktig."
+        ]
+      },
+      {
+        "title": "Skriv det på fakturaen",
+        "paragraphs": [
+          "Skriv vilkåret med datoer, ikke bare dager: «2 % kontantrabatt ved betaling senest 20. mars 2026, ellers 10 000 kr senest 9. april 2026». Betaler kunden etter rabattdatoen, skal hele beløpet betales. Mellom virksomheter skal betalingsfristen ikke overstige 60 dager, med mindre noe annet er uttrykkelig avtalt."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hvordan beregner jeg kontantrabatt?",
+        "answer": "Fakturabeløp × rabattprosent. For 10 000 kr og 2 %: 200 kr i rabatt, altså 9 800 kr ved rask betaling."
+      },
+      {
+        "question": "Hva betyr 2/10 netto 30?",
+        "answer": "2 % rabatt ved betaling innen 10 dager; ellers skal hele beløpet betales innen 30 dager."
+      },
+      {
+        "question": "Påvirker kontantrabatten mva.?",
+        "answer": "Ja. Som en betinget rabatt kommer den til fradrag i beregningsgrunnlaget i den grad kunden faktisk bruker den."
+      },
+      {
+        "question": "Kan kunden trekke fra rabatten ved for sen betaling?",
+        "answer": "Nei. Etter rabattdatoen skal hele beløpet betales. Du kan godta det som en gest, men du må ikke."
+      },
+      {
+        "question": "Lønner 2 % kontantrabatt seg for kunden?",
+        "answer": "Ofte: 2 % for å betale 20 dager tidligere tilsvarer omtrent 37 % rente i året. For deg er det prisen for å få pengene tidligere."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Merverdiavgiftsloven kapittel 4, § 4-2 (Lovdata)",
+        "url": "https://lovdata.no/dokument/NL/lov/2009-06-19-58/KAPITTEL_4",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Forsinkelsesrenteloven §§ 2, 2 a, 3 og 3 a (Lovdata)",
+        "url": "https://lovdata.no/dokument/NL/lov/1976-12-17-100",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "paypal_fee",
+    "slug": "paypal-gebyrer",
+    "name": "PayPal-gebyrer",
+    "short": "Beløp du tar eller vil få: du ser PayPals gebyr og hva du får, med det norske gebyret.",
+    "group": "Getting paid",
+    "icon": "Wallet",
+    "title": "Beregn PayPal-gebyrer for bedrifter | Invoicor",
+    "meta_description": "Beregn PayPals gebyr for en norsk bedriftskonto: 3,40 % + 2,80 kr, tillegg utenfor EØS, og hva du må fakturere for å få beløpet du ønsker. Gratis.",
+    "h1": "Beregn PayPal-gebyrer",
+    "subtitle": "Skriv inn beløpet du tar, eller beløpet du vil få: verktøyet beregner PayPals gebyr for en norsk konto.",
+    "sections": [
+      {
+        "title": "Gebyret i Norge",
+        "paragraphs": [
+          "For en kommersiell betaling til en norsk PayPal-konto er standardgebyret 3,40 % pluss 2,80 kr per betaling, når betaleren er i Norge eller EØS. Er betaleren i Storbritannia, kommer 1,29 % i tillegg, i alle andre land 1,99 %. En kortbetaling fra en uten PayPal-konto koster 1,90 % pluss 2,80 kr.",
+          "På en faktura på 5 000 kr er gebyret 172,80 kr: du får 4 827,20 kr. Det faste gebyret gjelder betalinger i norske kroner; i andre valutaer er det et annet, og ved valutaveksling kommer et påslag i tillegg."
+        ]
+      },
+      {
+        "title": "Få et nøyaktig beløp",
+        "paragraphs": [
+          "Vil du ha nøyaktig 5 000 kr, holder det ikke å legge på 3,40 %, for PayPal tar også prosent av det du legger til. Riktig utregning er (5 000 + 2,80) ÷ (1 − 0,034) = 5 178,88 kr. PayPal beholder 178,88 kr, og du får 5 000,00 kr. Verktøyet regner det ut med «Beløpet jeg vil få»."
+        ]
+      },
+      {
+        "title": "Gebyret og prisene dine",
+        "paragraphs": [
+          "Det enkleste er å regne kostnaden inn i prisene dine i stedet for å legge en egen linje med «PayPal-gebyr» på fakturaen. Tilby gjerne bankoverføring eller Vipps som første betalingsmåte, skriv betalingsopplysningene på fakturaen, og ha PayPal som et ekstra valg for kunder i utlandet."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hva koster PayPal for en bedrift i Norge?",
+        "answer": "3,40 % + 2,80 kr per kommersiell betaling fra Norge eller EØS, med 1,29 % ekstra fra Storbritannia og 1,99 % ekstra fra andre land."
+      },
+      {
+        "question": "Hvordan regner jeg ut PayPals gebyr?",
+        "answer": "Beløp × 3,40 % + 2,80 kr. For 5 000 kr: 170 + 2,80 = 172,80 kr, og du får 4 827,20 kr."
+      },
+      {
+        "question": "Hvor mye må jeg fakturere for å få 5 000 kr netto?",
+        "answer": "(5 000 + 2,80) ÷ 0,966 = 5 178,88 kr. Etter 178,88 kr i gebyr har du 5 000,00 kr igjen."
+      },
+      {
+        "question": "Hva med kunder i utlandet?",
+        "answer": "Fra Storbritannia kommer 1,29 % i tillegg, fra land utenfor EØS 1,99 %. Betaler kunden i en annen valuta, kommer et vekslingspåslag i tillegg."
+      }
+    ],
+    "sources": [
+      {
+        "title": "PayPal Norge: gebyrer for forhandlere (pdf, 4. november 2026)",
+        "url": "https://www.paypalobjects.com/marketing/ua/pdf/NO/no/no-no-merchant-fees-04-nov-2026.pdf",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "key": "stripe_fee",
+    "slug": "stripe-gebyrer",
+    "name": "Stripe-gebyrer",
+    "short": "Beløp du tar eller vil få: du ser Stripes gebyr og hva du får, med norske priser.",
+    "group": "Getting paid",
+    "icon": "CreditCard",
+    "title": "Beregn Stripe-gebyrer i Norge | Invoicor",
+    "meta_description": "Beregn Stripes gebyr i Norge: 2,4 % + 2 kr for norske kort og kort fra EØS, 3,25 % + 2 kr for internasjonale kort, og Stripe Invoicing. Gratis.",
+    "h1": "Beregn Stripe-gebyrer",
+    "subtitle": "Skriv inn beløpet du tar, eller beløpet du vil få: verktøyet beregner Stripes gebyr med standardprisene for Norge.",
+    "sections": [
+      {
+        "title": "Standardprisen",
+        "paragraphs": [
+          "I Norge tar Stripe 2,4 % pluss 2,00 kr for en betaling med et norsk kort eller et kort fra EØS, uten etableringsgebyr eller månedsgebyr. Internasjonale kort koster 3,25 % pluss 2,00 kr, og valutaveksling koster 2 % ekstra. Verktøyet viser hvert tilfelle.",
+          "På en faktura på 5 000 kr som betales med et norsk kort, er gebyret 122 kr: du får 4 878 kr."
+        ]
+      },
+      {
+        "title": "Stripe Invoicing",
+        "paragraphs": [
+          "Sender du fakturaene dine med Stripe Invoicing, kommer et gebyr på 0,4 % per betalt faktura med Starter i tillegg til kortgebyret. Lager du fakturaen et annet sted, for eksempel i Invoicor, og legger til en betalingslenke fra Stripe, betaler du bare kortgebyret."
+        ]
+      },
+      {
+        "title": "Få et nøyaktig beløp",
+        "paragraphs": [
+          "Vil du ha nøyaktig 5 000 kr ved betaling med et norsk kort: (5 000 + 2,00) ÷ (1 − 0,024) = 5 125,00 kr. Stripe beholder 125 kr, og du får 5 000,00 kr. Det enkleste er å regne kostnaden inn i prisene dine i stedet for å legge den på fakturaen som en egen linje."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hva koster Stripe i Norge?",
+        "answer": "2,4 % + 2,00 kr per betaling med norske kort og kort fra EØS, og 3,25 % + 2,00 kr for internasjonale kort. Valutaveksling koster 2 % ekstra."
+      },
+      {
+        "question": "Koster Stripe Invoicing ekstra?",
+        "answer": "Ja, 0,4 % per betalt faktura med Starter, i tillegg til kortgebyret."
+      },
+      {
+        "question": "Hvor mye må jeg fakturere for å få 5 000 kr netto?",
+        "answer": "(5 000 + 2,00) ÷ 0,976 = 5 125,00 kr med et norsk kort."
+      },
+      {
+        "question": "Har Stripe et månedsgebyr?",
+        "answer": "Nei, standardprisen har verken etableringsgebyr eller månedsgebyr. Du betaler bare for betalingene som går gjennom."
+      },
+      {
+        "question": "Hva skjer hvis kunden betaler i euro?",
+        "answer": "Må betalingen veksles til norske kroner, kommer 2 % i tillegg til kortgebyret. Fakturerer du i kroner, slipper både du og kunden den kostnaden."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Stripe: priser (Norge)",
+        "url": "https://stripe.com/no/pricing",
+        "checked": "2026-11-29"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1040 @@
+[
+  {
+    "slug": "como-hacer-una-factura",
+    "translation_of": "how-to-write-an-invoice",
+    "title": "Cómo hacer una factura paso a paso, con ejemplo | Invoicor",
+    "meta_description": "Cómo hacer una factura en España: los datos obligatorios en orden, un ejemplo con IVA, la retención de IRPF y los errores que retrasan el cobro.",
+    "h1": "Cómo hacer una factura",
+    "subtitle": "Qué debe llevar cada factura, en el orden en que tu cliente lo espera, con un ejemplo para copiar.",
+    "answer": "Arriba van tu nombre o razón social, tu NIF y tu domicilio, y los de tu cliente; después, el número correlativo y la fecha. Luego describes lo que vendes con precio unitario sin IVA, y muestras la base imponible, el tipo y la cuota de IVA por separado y el total. Añade el vencimiento y tu IBAN para cobrar a tiempo, y la retención de IRPF si eres profesional y facturas a una empresa.",
+    "sections": [
+      {
+        "id": "datos",
+        "heading": "Qué debe llevar cada factura",
+        "paragraphs": [
+          "Una factura sirve para cobrar, pero también es un documento fiscal: tu cliente empresario la usa para deducirse el IVA y Hacienda puede revisarla. Por eso el artículo 6 del Reglamento de facturación (Real Decreto 1619/2012) fija sus datos obligatorios. Si falta alguno, toca emitir una factura rectificativa."
+        ],
+        "points": [
+          {
+            "title": "Número y serie",
+            "text": "Correlativos dentro de cada serie, sin saltos ni repetidos."
+          },
+          {
+            "title": "Fecha de expedición",
+            "text": "Y la fecha de la operación, si es distinta."
+          },
+          {
+            "title": "Nombre o razón social, NIF y domicilio",
+            "text": "Los tuyos y los de tu cliente; el domicilio de un particular no es obligatorio."
+          },
+          {
+            "title": "Descripción de la operación",
+            "text": "Con cantidad y precio unitario sin IVA, y los descuentos que no estén incluidos."
+          },
+          {
+            "title": "Base imponible, tipo y cuota de IVA",
+            "text": "Por separado: 21 %, 10 % o 4 % según la operación, o la mención de la exención."
+          },
+          {
+            "title": "Vencimiento y forma de pago",
+            "text": "No es obligatorio por el reglamento, pero sin fecha ni IBAN nadie paga a tiempo."
+          }
+        ]
+      },
+      {
+        "id": "paso-a-paso",
+        "heading": "Paso a paso",
+        "paragraphs": [
+          "Empieza por la cabecera: tu logo si lo tienes, tus datos y, al lado o debajo, los de tu cliente. El número y la fecha, bien visibles arriba a la derecha.",
+          "Después, las líneas. Describe cada trabajo como tu cliente lo reconocerá: «Sesión de fotos familiar en exterior, 2 horas» mejor que «Servicios fotográficos». Pon cantidad y precio unitario incluso en un precio cerrado (1 × 180,00 €).",
+          "Luego los totales: base imponible, descuento si lo hay, IVA al tipo correcto y total. Repasa las cuentas: un total mal sumado es la forma más rápida de cobrar tarde.",
+          "Por último, el vencimiento, tu IBAN y un agradecimiento. Guarda la factura en PDF y envíala el día que terminas: la factura se emite en el momento de la operación, y a un cliente empresario tienes como mucho hasta el día 16 del mes siguiente."
+        ],
+        "points": []
+      },
+      {
+        "id": "casos",
+        "heading": "Retención de IRPF, factura simplificada y Verifactu",
+        "paragraphs": [
+          "Si eres profesional (diseñador, consultor, abogado…) y facturas a una empresa o a otro autónomo, tu cliente te retiene un porcentaje a cuenta del IRPF, en general el 15 % (7 % al empezar). Invoicor todavía no tiene una línea de retención: puedes indicarla en las notas, pero el total del PDF no la descuenta.",
+          "Hasta 400 € con IVA incluido basta una factura simplificada, sin datos del cliente salvo que sea empresa y te los pida. Hoy una factura en PDF con todos los datos obligatorios es válida. Con las normas actuales, a partir del 6 de octubre de 2028 las empresas y autónomos de territorio común que facturan con un programa necesitarán un sistema adaptado a Verifactu y, entre empresas, factura electrónica estructurada (desde el 6 de octubre de 2027 si superas 8 millones de € de volumen de operaciones)."
+        ],
+        "points": []
+      },
+      {
+        "id": "formas",
+        "heading": "Tres formas de hacer una factura",
+        "paragraphs": [
+          "Puedes hacer una factura en Word o Excel, con un generador gratuito en línea o con una app de facturación. Una hoja de cálculo sirve para una factura suelta, pero la numeración a mano y copiar la factura anterior acaban en errores."
+        ],
+        "points": [],
+        "table": [
+          ["Forma", "Para quién", "Ojo con"],
+          ["Word o Excel", "Pocas facturas al año", "Números y cuentas a mano"],
+          ["Generador gratuito", "Facturas ocasionales", "Guardar cada PDF tú mismo"],
+          [
+            "App de facturación",
+            "Facturas habituales",
+            "Una suscripción si superas el plan gratuito"
+          ]
+        ]
+      }
+    ],
+    "example": {
+      "title": "Un ejemplo",
+      "intro": "Una fotógrafa factura una sesión a un particular, sin retención.",
+      "body": "FACTURA 2026-042\nFecha de expedición: 30/11/2026 · Fecha de la sesión: 28/11/2026\nVencimiento: 14/12/2026\n\nEmisora: Laura Martín Gómez, NIF 12345678Z, Calle Mayor 10, 28013 Madrid\nCliente: Javier López Sanz, NIF 87654321X\n\nSesión de fotos familiar en exterior, 2 horas   1 × 180,00 € = 180,00 €\nÁlbum impreso 20 × 30                           1 × 95,00 €  = 95,00 €\nFotos editadas adicionales                      5 × 12,00 €  = 60,00 €\n\nBase imponible 335,00 € · IVA 21 % 70,35 € · Total 405,35 €\n\nTransferencia antes del 14/12/2026 a ES91 2100 0418 4502 0005 1332. ¡Gracias por confiar en mí!"
+    },
+    "mistakes": [
+      {
+        "title": "Sin fecha de vencimiento",
+        "text": "Sin fecha, la factura se queda al fondo del montón. Escribe la fecha exacta, no solo «30 días»."
+      },
+      {
+        "title": "Cambiar una factura ya emitida",
+        "text": "Una factura emitida no se edita: se corrige con una factura rectificativa, en su propia serie."
+      },
+      {
+        "title": "Saltos en la numeración",
+        "text": "Cada número una sola vez y seguido. Copiar la factura anterior sin cambiar el número crea dos facturas con el mismo."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Puedo hacer una factura a mano?",
+        "answer": "Sí, una factura a mano es válida si lleva todos los datos obligatorios, y quien factura solo a mano queda fuera de Verifactu."
+      },
+      {
+        "question": "¿Tengo que poner el NIF del cliente?",
+        "answer": "En casi todas las facturas de un autónomo o empresa española a clientes en España, sí. En la práctica, ponlo siempre."
+      },
+      {
+        "question": "¿Cómo numero mis facturas?",
+        "answer": "Correlativas dentro de cada serie, por ejemplo 2026-001, 2026-002. Las rectificativas van en una serie propia."
+      },
+      {
+        "question": "¿La factura necesita firma?",
+        "answer": "No. El reglamento no exige firma en la factura."
+      }
+    ],
+    "templates": [
+      "factura-fotografo",
+      "factura-de-venta",
+      "factura-de-anticipo",
+      "factura-fontanero"
+    ],
+    "tools": ["/es/herramientas/calculadora-iva", "/es/herramientas/generador-numero-factura"],
+    "related": [
+      {
+        "slug": "que-es-una-factura",
+        "name": "¿Qué es una factura?"
+      },
+      {
+        "slug": "enviar-una-factura",
+        "name": "Enviar una factura"
+      }
+    ],
+    "links": [
+      {
+        "title": "Crear una factura gratis",
+        "href": "/es/crear-factura"
+      },
+      {
+        "title": "Requisitos de una factura en España",
+        "href": "/es/requisitos-factura"
+      },
+      {
+        "title": "Factura simplificada",
+        "href": "/es/factura-simplificada"
+      }
+    ]
+  },
+  {
+    "slug": "que-es-una-factura",
+    "translation_of": "what-is-an-invoice",
+    "title": "¿Qué es una factura? Definición y tipos | Invoicor",
+    "meta_description": "Qué es una factura, quién debe emitirla y cuándo, en qué se diferencia del presupuesto, el recibo y el albarán, y los tipos de factura que existen.",
+    "h1": "¿Qué es una factura?",
+    "subtitle": "Para qué sirve una factura, cuándo tienes que emitirla y en qué se diferencia del presupuesto, el recibo y el albarán.",
+    "answer": "Una factura es el documento con el que cobras una venta o un servicio: quién vende, a quién, qué, cuándo y por cuánto. Para un cliente empresario es además el justificante con el que se deduce el IVA. Por eso la ley fija qué datos debe llevar y obliga a emitirla en casi todas las operaciones.",
+    "sections": [
+      {
+        "id": "funcion",
+        "heading": "Para qué sirve una factura",
+        "paragraphs": [
+          "Una factura cumple tres funciones a la vez. Pide el pago y fija el importe y el plazo. Es tu justificante ante Hacienda, que anotas en el libro registro de facturas expedidas y conservas. Y, para un cliente empresario o profesional, es el documento que le permite deducirse el IVA.",
+          "Una factura no prueba que te hayan pagado: refleja lo que te deben. El pago lo prueban la transferencia recibida, un recibo o la indicación «pagado» en la propia factura."
+        ],
+        "points": []
+      },
+      {
+        "id": "quien-cuando",
+        "heading": "Quién emite factura, y cuándo",
+        "paragraphs": [
+          "El Real Decreto 1619/2012 obliga a empresarios y profesionales a expedir factura por las operaciones que realizan, con algunas excepciones. Se emite en el momento de la operación; si el cliente es empresario o profesional, tienes como mucho hasta el día 16 del mes siguiente.",
+          "Para importes pequeños, hasta 400 € con IVA incluido, basta a menudo una factura simplificada, el antiguo tique."
+        ],
+        "points": []
+      },
+      {
+        "id": "diferencias",
+        "heading": "Factura, presupuesto, recibo y albarán",
+        "paragraphs": ["Estos documentos se parecen, pero llegan en momentos distintos."],
+        "points": [],
+        "table": [
+          ["Documento", "Cuándo", "Para qué"],
+          ["Presupuesto", "Antes del encargo", "Proponer precio; aceptado, fija el precio"],
+          ["Albarán", "En la entrega", "Dejar constancia de lo entregado"],
+          ["Factura", "En la operación", "Cobrar y justificar el IVA"],
+          ["Recibo", "Después del pago", "Probar que se ha pagado"]
+        ]
+      },
+      {
+        "id": "tipos",
+        "heading": "Tipos de factura",
+        "paragraphs": [
+          "Además de la factura completa u ordinaria, hay variantes para situaciones concretas:"
+        ],
+        "points": [
+          {
+            "title": "Factura simplificada",
+            "text": "Hasta 400 € con IVA incluido (3.000 € en algunos sectores), con menos datos."
+          },
+          {
+            "title": "Factura de anticipo",
+            "text": "Por un pago antes del trabajo; el IVA se devenga al cobrar el anticipo."
+          },
+          {
+            "title": "Factura rectificativa",
+            "text": "Para corregir o anular una factura ya emitida, en su propia serie."
+          },
+          {
+            "title": "Factura proforma",
+            "text": "Un documento informativo antes de la venta; no es una factura."
+          },
+          {
+            "title": "Factura electrónica",
+            "text": "Un archivo estructurado que será obligatorio entre empresas según el calendario del Real Decreto 238/2026."
+          }
+        ]
+      }
+    ],
+    "example": {
+      "title": "Una factura en una frase",
+      "intro": "Lo que dicen juntos sus datos principales.",
+      "body": "«Laura Martín Gómez (NIF 12345678Z) hizo el 28/11/2026 una sesión de fotos a Javier López Sanz y le cobra, con la factura 2026-042 del 30/11/2026, 405,35 €, de los que 70,35 € son IVA, a pagar antes del 14/12/2026.»"
+    },
+    "mistakes": [
+      {
+        "title": "Enviar el presupuesto como factura",
+        "text": "El presupuesto propone un precio, no pide el pago. Después del trabajo, emite una factura con su propio número."
+      },
+      {
+        "title": "Confundir proforma y factura",
+        "text": "Una proforma no tiene valor fiscal. La factura definitiva debe llevar un número de tu serie de facturas."
+      },
+      {
+        "title": "Olvidar datos obligatorios",
+        "text": "Un cliente empresario necesita todos los datos para deducirse el IVA; una factura incompleta retrasa el cobro."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Es obligatorio hacer factura?",
+        "answer": "Para empresarios y profesionales, en casi todas las operaciones. En importes pequeños basta a menudo una factura simplificada."
+      },
+      {
+        "question": "¿Una factura es un documento legal?",
+        "answer": "Sí. Es un documento mercantil y fiscal que refleja la operación y sirve de prueba."
+      },
+      {
+        "question": "¿Un PDF es una factura electrónica?",
+        "answer": "Para el reglamento de facturación, una factura enviada en PDF ya es electrónica y necesita que el cliente acepte recibirla así. La factura electrónica obligatoria entre empresas será un archivo estructurado."
+      },
+      {
+        "question": "¿Cuánto tiempo hay que guardar las facturas?",
+        "answer": "Al menos cuatro años por la normativa fiscal, y seis por el Código de Comercio si llevas contabilidad mercantil."
+      }
+    ],
+    "templates": [
+      "factura-de-anticipo",
+      "factura-recurrente",
+      "factura-de-venta",
+      "factura-comercial-exportacion"
+    ],
+    "tools": ["/es/herramientas/calculadora-iva"],
+    "related": [
+      {
+        "slug": "como-hacer-una-factura",
+        "name": "Cómo hacer una factura"
+      },
+      {
+        "slug": "factura-o-recibo",
+        "name": "Factura o recibo: la diferencia"
+      },
+      {
+        "slug": "presupuesto-o-factura",
+        "name": "Presupuesto o factura: la diferencia"
+      }
+    ],
+    "links": [
+      {
+        "title": "Crear una factura gratis",
+        "href": "/es/crear-factura"
+      },
+      {
+        "title": "Requisitos de una factura en España",
+        "href": "/es/requisitos-factura"
+      },
+      {
+        "title": "Factura proforma",
+        "href": "/es/factura-proforma"
+      },
+      {
+        "title": "Hacer un albarán",
+        "href": "/es/hacer-albaran"
+      }
+    ]
+  },
+  {
+    "slug": "factura-o-recibo",
+    "translation_of": "invoice-vs-receipt",
+    "title": "Factura o recibo: ¿en qué se diferencian? | Invoicor",
+    "meta_description": "Factura o recibo: la factura pide el pago y tiene efectos fiscales, el recibo prueba que se ha pagado. Cuándo usar cada uno y qué debe llevar un recibo.",
+    "h1": "Factura o recibo: la diferencia",
+    "subtitle": "Cuándo envías una factura, cuándo un recibo, cuándo basta una factura pagada y qué debe llevar un recibo.",
+    "answer": "La factura llega antes del pago y lo pide; además tiene efectos fiscales, porque refleja el IVA. El recibo llega después y prueba que el dinero se ha entregado. Si el cliente paga en el momento, un solo documento puede hacer las dos cosas: la factura con la indicación «Pagado el …» y la forma de pago.",
+    "sections": [
+      {
+        "id": "comparacion",
+        "heading": "Factura y recibo, frente a frente",
+        "paragraphs": [
+          "Los dos nombran a quien cobra, a quien paga, el concepto y el importe. Cambian el momento y la función."
+        ],
+        "points": [],
+        "table": [
+          ["", "Factura", "Recibo"],
+          ["Momento", "En la operación, antes del cobro", "Después del pago"],
+          ["Función", "Pedir el pago", "Probar el pago"],
+          ["Vencimiento", "Sí", "No"],
+          ["Para deducir el IVA", "Sí, con todos los datos", "No"]
+        ]
+      },
+      {
+        "id": "orden",
+        "heading": "Dónde encaja cada uno",
+        "paragraphs": [
+          "Si trabajas con factura, la envías al terminar, con un vencimiento. El cliente paga por transferencia y el extracto bancario prueba el cobro; un recibo aparte casi nunca hace falta.",
+          "Si el cliente paga en el acto, en efectivo o con tarjeta, los dos llegan a la vez. Entonces entregas la factura marcada como pagada, o un recibo además de la factura."
+        ],
+        "points": []
+      },
+      {
+        "id": "factura-pagada",
+        "heading": "Cuándo basta una factura pagada",
+        "paragraphs": [
+          "Una factura con «Pagado el 30/11/2026 en efectivo» es a la vez factura y justificante de pago. Para un cliente empresario suele ser lo mejor: tiene los datos para deducirse el IVA y ve que no queda nada pendiente.",
+          "El recibo no sustituye a la factura: si realizas una actividad sujeta a IVA, debes expedir factura, aunque para importes pequeños baste una simplificada. Si tu cliente te practica retención de IRPF, lo que cuenta para la contabilidad es la factura con la retención; el recibo solo confirma el pago neto."
+        ],
+        "points": []
+      },
+      {
+        "id": "contenido",
+        "heading": "Qué debe llevar un recibo",
+        "paragraphs": ["No hay una lista legal de datos para un recibo, pero uno bueno indica:"],
+        "points": [
+          {
+            "title": "Quién paga y quién cobra",
+            "text": "Con nombre y, de quien cobra, NIF y domicilio."
+          },
+          {
+            "title": "El importe",
+            "text": "En cifras y también en letra, para que no se pueda alterar."
+          },
+          {
+            "title": "El concepto",
+            "text": "El número de factura o el trabajo."
+          },
+          {
+            "title": "Fecha, forma de pago y firma",
+            "text": "La firma importa sobre todo en un recibo en papel entregado en mano."
+          }
+        ]
+      }
+    ],
+    "example": {
+      "title": "Un recibo de una factura",
+      "intro": "El cliente paga la factura en efectivo al recoger el álbum.",
+      "body": "RECIBO\n\nHe recibido de Javier López Sanz la cantidad de 405,35 € (cuatrocientos cinco euros con treinta y cinco céntimos) en efectivo, en pago de la factura 2026-042 del 30/11/2026.\n\nMadrid, 02/12/2026\nLaura Martín Gómez, NIF 12345678Z, Calle Mayor 10, 28013 Madrid\n\n(Firma)"
+    },
+    "mistakes": [
+      {
+        "title": "Un recibo sin concepto",
+        "text": "«Recibí 200 €» sin factura ni trabajo no prueba casi nada. Indica qué se ha pagado."
+      },
+      {
+        "title": "Un recibo en lugar de la factura",
+        "text": "Si tu actividad está sujeta a IVA, debes expedir factura; el recibo no la sustituye."
+      },
+      {
+        "title": "Pagos en efectivo altos",
+        "text": "Entre empresarios y profesionales hay un límite legal para pagar en efectivo. Si cobras importes altos en metálico, consulta a tu asesor."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Un recibo es una factura?",
+        "answer": "No. El recibo prueba un pago; no tiene los datos fiscales de una factura."
+      },
+      {
+        "question": "¿Tengo que dar recibo?",
+        "answer": "Si el cliente paga y te lo pide, dale un justificante. Con transferencia, el extracto bancario suele bastar."
+      },
+      {
+        "question": "¿La factura puede servir de recibo?",
+        "answer": "Sí, si indica que está pagada, la fecha y la forma de pago."
+      },
+      {
+        "question": "¿El recibo lleva número?",
+        "answer": "No es obligatorio, pero un número ayuda a encontrarlo y a relacionarlo con la factura."
+      }
+    ],
+    "templates": ["factura-fotografo", "factura-de-venta", "factura-sin-iva"],
+    "tools": ["/es/herramientas/calculadora-iva"],
+    "related": [
+      {
+        "slug": "que-es-una-factura",
+        "name": "¿Qué es una factura?"
+      },
+      {
+        "slug": "presupuesto-o-factura",
+        "name": "Presupuesto o factura: la diferencia"
+      }
+    ],
+    "links": [
+      {
+        "title": "Hacer un recibo de pago gratis",
+        "href": "/es/hacer-recibo"
+      },
+      {
+        "title": "Crear una factura gratis",
+        "href": "/es/crear-factura"
+      },
+      {
+        "title": "Factura simplificada",
+        "href": "/es/factura-simplificada"
+      }
+    ]
+  },
+  {
+    "slug": "presupuesto-o-factura",
+    "translation_of": "quote-vs-invoice",
+    "title": "Presupuesto o factura: ¿en qué se diferencian? | Invoicor",
+    "meta_description": "Presupuesto y factura comparados: cuándo va cada uno, qué compromete un presupuesto aceptado, cuándo es un derecho del cliente y cómo pasa a ser factura.",
+    "h1": "Presupuesto o factura: la diferencia",
+    "subtitle": "Presupuesto y factura comparados: qué compromete, cuándo el presupuesto es un derecho del cliente y cómo un presupuesto aceptado se convierte en factura.",
+    "answer": "El presupuesto va antes del encargo: propone un precio y, una vez aceptado por el cliente, lo fija. La factura va después del trabajo o de la venta: pide el pago, con un número de tu serie de facturas, todos los datos obligatorios y el IVA. El presupuesto no tiene efectos fiscales; la factura sí.",
+    "sections": [
+      {
+        "id": "comparacion",
+        "heading": "Presupuesto y factura, frente a frente",
+        "paragraphs": ["Los dos tratan del mismo trabajo, en momentos distintos."],
+        "points": [],
+        "table": [
+          ["", "Presupuesto", "Factura"],
+          ["Cuándo", "Antes del encargo", "En la operación"],
+          ["Precio", "Propuesto; aceptado, fijo", "Definitivo"],
+          ["Función", "Conseguir el encargo", "Cobrar"],
+          ["Numeración", "Libre", "Correlativa por serie"],
+          ["Efectos fiscales", "No", "Sí: IVA y libros registro"]
+        ]
+      },
+      {
+        "id": "compromiso",
+        "heading": "Qué compromete",
+        "paragraphs": [
+          "Mientras el cliente no lo acepta, el presupuesto es una oferta, válida hasta la fecha que indiques. Una vez aceptado, con su firma o un correo de aceptación, fija el precio acordado. Si es solo una estimación, escríbelo en el propio presupuesto.",
+          "Para trabajos extra, pide la aceptación de un presupuesto complementario antes de hacerlos. Después aparecerán como líneas aparte en la factura."
+        ],
+        "points": []
+      },
+      {
+        "id": "derecho",
+        "heading": "Cuándo el presupuesto es un derecho del cliente",
+        "paragraphs": [
+          "No hay una obligación general de hacer presupuesto, pero en algunos sectores el cliente tiene derecho a uno por escrito. En los talleres de reparación de vehículos, el Real Decreto 1457/1986 da al usuario derecho a un presupuesto escrito, válido al menos doce días hábiles. Otros sectores y comunidades autónomas tienen normas propias para reparaciones y servicios a domicilio: revisa las de tu actividad."
+        ],
+        "points": []
+      },
+      {
+        "id": "del-presupuesto-a-la-factura",
+        "heading": "Del presupuesto a la factura",
+        "paragraphs": [
+          "Cuando el cliente acepta y terminas el trabajo, emites la factura: copia las líneas del presupuesto, añade los extras aceptados y haz referencia al presupuesto («según presupuesto P-2026-017 del 03/11/2026»).",
+          "La factura lleva un número de tu serie de facturas, la fecha de la operación, el IVA y el vencimiento. En un trabajo grande puedes cobrar un anticipo al aceptar, con su propia factura de anticipo, y descontarlo en la factura final."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "Del presupuesto a la factura",
+      "intro": "Un pintor factura una obra aceptada en la vivienda de un particular.",
+      "body": "Presupuesto P-2026-017 del 03/11/2026: pintar el salón, 42 m², 1.050,00 € sin IVA, válido hasta el 30/11/2026, aceptado el 05/11/2026.\n\nFactura 2026-061 del 24/11/2026, trabajos del 17 al 21/11/2026, según presupuesto P-2026-017:\nPintura del salón, 42 m²                         1.050,00 €\nLacado de dos marcos de puerta (aceptado el 18/11)   120,00 €\nBase imponible 1.170,00 € · IVA 10 % 117,00 € · Total 1.287,00 €\nVencimiento: 08/12/2026."
+    },
+    "mistakes": [
+      {
+        "title": "Un presupuesto sin validez",
+        "text": "Sin fecha, no se sabe cuánto tiempo vale el precio. Escribe «válido hasta el …»."
+      },
+      {
+        "title": "Usar el número del presupuesto en la factura",
+        "text": "Presupuestos y facturas llevan números distintos. La factura sigue tu serie correlativa."
+      },
+      {
+        "title": "Cobrar más que lo presupuestado sin aviso",
+        "text": "Un presupuesto aceptado fija el precio. Haz aceptar cualquier extra antes de hacerlo."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Un presupuesto aceptado es vinculante?",
+        "answer": "Sí: una vez aceptado, fija el precio acordado. Sin aceptar, es una oferta válida hasta la fecha indicada."
+      },
+      {
+        "question": "¿Es obligatorio hacer presupuesto?",
+        "answer": "No en general, pero en algunos sectores, como los talleres de vehículos, el cliente tiene derecho a uno por escrito."
+      },
+      {
+        "question": "¿Un presupuesto tiene IVA?",
+        "answer": "Puede mostrar el IVA para que el cliente vea el precio final, pero no tiene efectos fiscales: el IVA se repercute en la factura."
+      },
+      {
+        "question": "¿La factura puede ser distinta del presupuesto?",
+        "answer": "Solo por trabajos extra que el cliente haya aceptado, en líneas aparte."
+      }
+    ],
+    "templates": [
+      "factura-de-anticipo",
+      "factura-mano-de-obra-y-materiales",
+      "factura-reformas",
+      "factura-pintor"
+    ],
+    "tools": ["/es/herramientas/calcular-anticipo"],
+    "related": [
+      {
+        "slug": "que-es-una-factura",
+        "name": "¿Qué es una factura?"
+      },
+      {
+        "slug": "como-hacer-una-factura",
+        "name": "Cómo hacer una factura"
+      }
+    ],
+    "links": [
+      {
+        "title": "Hacer un presupuesto gratis",
+        "href": "/es/hacer-presupuesto"
+      },
+      {
+        "title": "Crear una factura gratis",
+        "href": "/es/crear-factura"
+      },
+      {
+        "title": "Factura proforma",
+        "href": "/es/factura-proforma"
+      }
+    ]
+  },
+  {
+    "slug": "pago-a-30-dias",
+    "translation_of": "net-30",
+    "title": "Pago a 30 días: qué significa y qué dice la ley | Invoicor",
+    "meta_description": "Qué significa pago a 30 días, desde cuándo cuenta, el máximo de 60 días entre empresas, el descuento por pronto pago y los intereses de demora.",
+    "h1": "Pago a 30 días: qué significa",
+    "subtitle": "Qué quiere decir «pago a 30 días», desde cuándo cuenta, cómo escribirlo en la factura y qué pasa si el cliente paga tarde.",
+    "answer": "«Pago a 30 días» significa que el cliente tiene 30 días para pagar la factura. Entre empresas, si no se pacta otra cosa, es también el plazo legal de la Ley 3/2004: 30 días desde la entrega de la mercancía o la prestación del servicio, ampliable por acuerdo hasta 60. Para evitar discusiones, escribe la fecha de vencimiento en la factura.",
+    "sections": [
+      {
+        "id": "plazos",
+        "heading": "Plazos de pago habituales",
+        "paragraphs": ["El plazo se pacta, dentro de los límites de la ley entre empresas."],
+        "points": [],
+        "table": [
+          ["Fórmula", "Qué significa"],
+          ["Al contado", "Se paga al recibir la factura o en el acto"],
+          ["15 días", "Habitual con particulares e importes pequeños"],
+          ["30 días", "El plazo legal por defecto entre empresas"],
+          ["2 % por pronto pago en 10 días, neto a 30", "Un incentivo para pagar antes"],
+          ["60 días", "El máximo que se puede pactar entre empresas"]
+        ]
+      },
+      {
+        "id": "desde-cuando",
+        "heading": "Desde cuándo cuentan los 30 días",
+        "paragraphs": [
+          "La Ley 3/2004 de lucha contra la morosidad cuenta el plazo desde la recepción de las mercancías o la prestación de los servicios, no desde la fecha de la factura, salvo que se pacte otra cosa. En la práctica comercial se suele contar desde la factura; lo más claro es escribir la fecha: «Vencimiento: 30/12/2026» en lugar de «30 días». La calculadora de vencimiento cuenta por ti."
+        ],
+        "points": []
+      },
+      {
+        "id": "elegir",
+        "heading": "Cómo elegir el plazo",
+        "paragraphs": [
+          "Un plazo corto mejora tu tesorería; uno largo puede ayudarte con clientes grandes. Con particulares no se aplica la Ley 3/2004 y lo habitual es cobrar al terminar o en pocos días. Entre empresas, 30 días es lo normal, y el pacto no puede pasar de 60 días: un plazo mayor no es válido.",
+          "Si quieres cobrar antes, ofrece un descuento por pronto pago o pide un anticipo al aceptar el encargo en los trabajos grandes. Si te practican retención de IRPF, recuerda que lo que cobras es el líquido a percibir: base más IVA menos retención."
+        ],
+        "points": []
+      },
+      {
+        "id": "retraso",
+        "heading": "Si el cliente paga tarde",
+        "paragraphs": [
+          "Entre empresas, desde el día siguiente al vencimiento se devengan intereses de demora sin necesidad de reclamarlos: si no se ha pactado otro, el tipo del Banco Central Europeo más ocho puntos. Además puedes reclamar 40 € por los costes de cobro de cada factura pagada tarde.",
+          "Con un vencimiento claro en la factura, el retraso empieza a contar ese mismo día."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "Cómo se escribe en la factura",
+      "intro": "Factura del 30/11/2026 de un taller a una empresa.",
+      "body": "Fecha de expedición: 30/11/2026\nVencimiento: 30/12/2026 (pago a 30 días)\nDescuento del 2 % por pago antes del 10/12/2026: 1.166,20 € en lugar de 1.190,00 €.\nEn caso de retraso: intereses de demora según la Ley 3/2004 y 40 € por costes de cobro."
+    },
+    "mistakes": [
+      {
+        "title": "«30 días» sin fecha",
+        "text": "No queda claro desde cuándo se cuenta. Escribe la fecha de vencimiento."
+      },
+      {
+        "title": "Aceptar 90 días",
+        "text": "Entre empresas, la ley no permite pactar más de 60 días."
+      },
+      {
+        "title": "Olvidar la retención al calcular lo que cobras",
+        "text": "Si te retienen IRPF, el importe que recibes es menor que el total con IVA."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Qué significa pago a 30 días?",
+        "answer": "Que el cliente tiene 30 días para pagar. Escribe la fecha de vencimiento en la factura."
+      },
+      {
+        "question": "¿Los 30 días cuentan desde la factura?",
+        "answer": "La ley los cuenta desde la entrega o el servicio, salvo pacto. Una fecha escrita en la factura resuelve la duda."
+      },
+      {
+        "question": "¿Cuál es el plazo máximo entre empresas?",
+        "answer": "60 días, y solo si se pacta. Sin pacto, 30 días."
+      },
+      {
+        "question": "¿Puedo cobrar intereses de demora?",
+        "answer": "Entre empresas, sí: desde el día siguiente al vencimiento, más 40 € por costes de cobro."
+      }
+    ],
+    "templates": ["factura-recurrente", "factura-taller-mecanico", "factura-de-venta"],
+    "tools": [
+      "/es/herramientas/calcular-vencimiento-factura",
+      "/es/herramientas/descuento-pronto-pago"
+    ],
+    "related": [
+      {
+        "slug": "como-hacer-una-factura",
+        "name": "Cómo hacer una factura"
+      },
+      {
+        "slug": "control-de-facturas",
+        "name": "Control de facturas emitidas"
+      }
+    ],
+    "links": [
+      {
+        "title": "Crear una factura gratis",
+        "href": "/es/crear-factura"
+      },
+      {
+        "title": "Requisitos de una factura en España",
+        "href": "/es/requisitos-factura"
+      }
+    ]
+  },
+  {
+    "slug": "enviar-una-factura",
+    "translation_of": "how-to-send-an-invoice",
+    "title": "Enviar una factura por email: cómo y cuándo | Invoicor",
+    "meta_description": "Cómo enviar una factura: en PDF por email con la aceptación del cliente, por correo postal o como factura electrónica. Un modelo de email y Verifactu.",
+    "h1": "Enviar una factura",
+    "subtitle": "Por email, por correo postal o como factura electrónica: qué vía elegir, qué poner en el email y qué cambia con Verifactu y la factura electrónica.",
+    "answer": "La mayoría de las facturas se envían en PDF por email, con un asunto claro y un texto breve. Para el reglamento, una factura en PDF ya es electrónica y necesita que el cliente acepte recibirla así. Hoy una factura en PDF con todos los datos obligatorios es válida. Con las normas actuales, a partir del 6 de octubre de 2028 las empresas y autónomos de territorio común que facturan con un programa necesitarán un sistema adaptado a Verifactu y, entre empresas, factura electrónica estructurada (desde el 6 de octubre de 2027 si superas 8 millones de € de volumen de operaciones).",
+    "sections": [
+      {
+        "id": "vias",
+        "heading": "Las vías posibles",
+        "paragraphs": ["La vía adecuada depende del cliente."],
+        "points": [],
+        "table": [
+          ["Vía", "Para quién", "A tener en cuenta"],
+          ["PDF por email", "Casi todos los clientes", "Con la aceptación del cliente"],
+          ["Correo postal", "Clientes sin email", "Siempre posible"],
+          [
+            "Factura electrónica (Facturae)",
+            "Administraciones públicas; empresas según el calendario",
+            "La exigen la mayoría de administraciones, vía FACe"
+          ],
+          ["Portal del cliente", "Grandes empresas", "Según sus instrucciones"]
+        ]
+      },
+      {
+        "id": "email",
+        "heading": "Qué poner en el email",
+        "paragraphs": ["El email es breve y permite pagar sin preguntarte nada:"],
+        "points": [
+          {
+            "title": "Un asunto con el número",
+            "text": "«Factura 2026-042 – Laura Martín Fotografía»."
+          },
+          {
+            "title": "El importe y el vencimiento",
+            "text": "En el texto, para verlos sin abrir el adjunto."
+          },
+          {
+            "title": "La factura en PDF",
+            "text": "Con un nombre claro, por ejemplo Factura-2026-042.pdf."
+          },
+          {
+            "title": "La dirección correcta",
+            "text": "En una empresa, a menudo la de administración y no la de tu contacto."
+          }
+        ]
+      },
+      {
+        "id": "cuando",
+        "heading": "Cuándo enviarla",
+        "paragraphs": [
+          "El día que terminas el trabajo: el cliente lo tiene fresco y el plazo de pago empieza antes. La factura se emite en el momento de la operación; si el cliente es empresario o profesional, tienes como mucho hasta el día 16 del mes siguiente. En servicios continuos ayuda una fecha fija, por ejemplo cada fin de mes."
+        ],
+        "points": []
+      },
+      {
+        "id": "verifactu",
+        "heading": "Cuándo el PDF dejará de bastar",
+        "paragraphs": [
+          "Con las normas actuales, a partir del 6 de octubre de 2028 las empresas y autónomos de territorio común que facturan con un programa necesitarán un sistema adaptado a Verifactu, que genera registros encadenados y un código QR en cada factura. Entre empresas, la factura electrónica estructurada será obligatoria desde esa misma fecha, o desde el 6 de octubre de 2027 si superas 8 millones de € de volumen de operaciones. Las fechas se han aplazado varias veces: compruébalas en la Agencia Tributaria.",
+          "Invoicor genera facturas en PDF; no es un sistema adaptado a Verifactu ni emite factura electrónica estructurada. Hasta esas fechas, un PDF de Invoicor con todos los datos obligatorios es una factura válida."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "Un email para enviar la factura",
+      "intro": "A un cliente particular, después de la sesión.",
+      "body": "Asunto: Factura 2026-042 – Laura Martín Fotografía\n\nHola, Javier:\n\nTe adjunto la factura 2026-042 por 405,35 € de la sesión de fotos del 28/11/2026. Puedes pagarla por transferencia antes del 14/12/2026 en la cuenta que aparece en la factura.\n\nCualquier duda, estoy en el 612 345 678.\n\nUn saludo,\nLaura Martín"
+    },
+    "mistakes": [
+      {
+        "title": "A la persona equivocada",
+        "text": "Tu contacto no siempre es quien paga. Pregunta por el email de administración."
+      },
+      {
+        "title": "Un archivo Word",
+        "text": "Un Word se ve distinto en cada equipo y se puede modificar. Envía siempre un PDF."
+      },
+      {
+        "title": "Olvidar las fechas de la reforma",
+        "text": "Desde octubre de 2028 (o 2027 para las empresas grandes) un PDF hecho con una herramienta no adaptada ya no bastará."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Puedo enviar una factura por email?",
+        "answer": "Sí, en PDF, si el cliente acepta recibirla así. Hoy es una factura válida si lleva todos los datos."
+      },
+      {
+        "question": "¿Un PDF es una factura electrónica?",
+        "answer": "Para el reglamento de facturación, sí; la factura electrónica obligatoria entre empresas será un archivo estructurado."
+      },
+      {
+        "question": "¿Qué es Verifactu?",
+        "answer": "El sistema que exige que los programas de facturación generen registros inalterables y un QR en cada factura, con las normas actuales desde el 6 de octubre de 2028."
+      },
+      {
+        "question": "¿Puedo enviarla por WhatsApp?",
+        "answer": "Nada lo impide si el cliente lo acepta y el PDF está completo. Guarda una copia en tus archivos."
+      }
+    ],
+    "templates": ["factura-fotografo", "factura-de-anticipo", "factura-recurrente"],
+    "tools": ["/es/herramientas/calcular-vencimiento-factura"],
+    "related": [
+      {
+        "slug": "como-hacer-una-factura",
+        "name": "Cómo hacer una factura"
+      },
+      {
+        "slug": "control-de-facturas",
+        "name": "Control de facturas emitidas"
+      }
+    ],
+    "links": [
+      {
+        "title": "Crear una factura gratis",
+        "href": "/es/crear-factura"
+      },
+      {
+        "title": "Requisitos de una factura en España",
+        "href": "/es/requisitos-factura"
+      }
+    ]
+  },
+  {
+    "slug": "hacer-facturas-desde-el-iphone",
+    "translation_of": "how-to-make-an-invoice-on-iphone",
+    "title": "Hacer facturas desde el iPhone: 3 formas | Invoicor",
+    "meta_description": "Hacer facturas desde el iPhone: con una plantilla de Numbers, un generador gratuito en Safari o una app de facturación. Qué conviene en cada caso.",
+    "h1": "Hacer facturas desde el iPhone",
+    "subtitle": "Tres formas de hacer una factura en el iPhone, qué permite cada una y qué preparar antes.",
+    "answer": "En el iPhone puedes hacer una factura con una plantilla de Numbers, con un generador gratuito en el navegador o con una app de facturación. Para una factura de vez en cuando basta el generador; si facturas a menudo, una app te ahorra tiempo porque guarda tus clientes, tus servicios y la numeración.",
+    "sections": [
+      {
+        "id": "numbers",
+        "heading": "Forma 1: una plantilla de Numbers",
+        "paragraphs": [
+          "Numbers, la app de Apple, trae plantillas de factura. Rellenas tus datos, cambias las líneas y exportas un PDF. Es gratis, pero los totales, el IVA y la numeración corren de tu cuenta, y en una pantalla pequeña resulta pesado."
+        ],
+        "points": []
+      },
+      {
+        "id": "generador",
+        "heading": "Forma 2: un generador gratuito en Safari",
+        "paragraphs": [
+          "Un generador en línea como el de Invoicor funciona en el navegador: rellenas un formulario, la factura calcula totales e IVA y descarga un PDF. Sin registro, ideal para una factura suelta. Guarda cada PDF, porque el generador no es un archivo."
+        ],
+        "points": []
+      },
+      {
+        "id": "app",
+        "heading": "Forma 3: una app de facturación",
+        "paragraphs": [
+          "Una app guarda tus clientes, tus servicios y la numeración, y la siguiente factura está lista en un minuto. Invoicor muestra además qué facturas están pagadas, pendientes o vencidas, y envía el PDF por email o mensaje. Es gratis hasta cierto número de facturas."
+        ],
+        "points": []
+      },
+      {
+        "id": "comparacion",
+        "heading": "Qué forma te conviene",
+        "paragraphs": ["Depende sobre todo de cuánto facturas."],
+        "points": [],
+        "table": [
+          ["Forma", "Para quién", "Límite"],
+          ["Numbers", "Quien ya usa Numbers", "Totales y números a mano"],
+          ["Generador en Safari", "Facturas ocasionales", "Sin historial ni lista de clientes"],
+          ["App de facturación", "Facturas habituales", "De pago a partir de cierto volumen"]
+        ]
+      },
+      {
+        "id": "preparar",
+        "heading": "Qué preparar antes",
+        "paragraphs": [
+          "Sea cual sea la forma, guarda una vez tus datos: nombre o razón social, NIF, domicilio, IBAN, tu logo y tu serie de numeración, por ejemplo 2026-001. Comprueba el tipo de IVA de lo que vendes. Si eres profesional (diseñador, consultor, abogado…) y facturas a una empresa o a otro autónomo, tu cliente te retiene un porcentaje a cuenta del IRPF, en general el 15 % (7 % al empezar). Invoicor todavía no tiene una línea de retención: puedes indicarla en las notas, pero el total del PDF no la descuenta. Y recuerda Verifactu: con las normas actuales, desde el 6 de octubre de 2028 facturar con un programa no adaptado, como Invoicor, ya no bastará."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "Una factura entre dos trabajos",
+      "intro": "Una empresa de limpieza factura nada más terminar el servicio.",
+      "body": "1. Elegir el cliente de la lista: Comunidad de Propietarios Calle Sol 4.\n2. Tocar los servicios guardados: «Limpieza de zonas comunes, mensual» 1 × 180,00 €, «Limpieza de cristales del portal» 1 × 26,00 €.\n3. La app calcula: 206,00 € de base, 43,26 € de IVA al 21 %, 249,26 € de total, número 2026-118, vencimiento a 15 días.\n4. Enviar el PDF al email de administración: estado «pendiente»."
+    },
+    "mistakes": [
+      {
+        "title": "Numerar a mano",
+        "text": "Fuera de la oficina es fácil olvidar el último número. Una app sigue la serie por ti."
+      },
+      {
+        "title": "No guardar copia",
+        "text": "Las facturas del generador las archivas tú; debes conservarlas al menos cuatro años."
+      },
+      {
+        "title": "Escribir tus datos cada vez",
+        "text": "Una errata en el IBAN o el NIF cuesta tiempo. Guárdalos una vez."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Puedo hacer facturas gratis en el iPhone?",
+        "answer": "Sí, con Numbers o con un generador gratuito en el navegador. Muchas apps tienen también un plan gratuito."
+      },
+      {
+        "question": "¿Es válida una factura hecha en el iPhone?",
+        "answer": "Sí, si lleva todos los datos obligatorios. El dispositivo da igual."
+      },
+      {
+        "question": "¿Invoicor aplica la retención de IRPF?",
+        "answer": "Todavía no: aplica un solo tipo de impuesto por factura. Puedes indicar la retención en las notas, pero el total del PDF no la descuenta."
+      },
+      {
+        "question": "¿Necesito una cuenta para Invoicor?",
+        "answer": "No para el generador en el navegador. La app guarda tus datos en una cuenta para que no se pierdan."
+      }
+    ],
+    "templates": ["factura-fotografo", "factura-limpieza", "factura-fontanero"],
+    "tools": ["/es/herramientas/calculadora-iva"],
+    "related": [
+      {
+        "slug": "como-hacer-una-factura",
+        "name": "Cómo hacer una factura"
+      },
+      {
+        "slug": "enviar-una-factura",
+        "name": "Enviar una factura"
+      }
+    ],
+    "links": [
+      {
+        "title": "Crear una factura gratis",
+        "href": "/es/crear-factura"
+      },
+      {
+        "title": "Requisitos de una factura en España",
+        "href": "/es/requisitos-factura"
+      }
+    ]
+  },
+  {
+    "slug": "control-de-facturas",
+    "translation_of": "how-to-track-invoices",
+    "title": "Control de facturas emitidas: método sencillo | Invoicor",
+    "meta_description": "Control de facturas emitidas: los estados que importan, tres formas de llevarlo, una rutina semanal de diez minutos, el libro registro y la conservación.",
+    "h1": "Control de facturas emitidas",
+    "subtitle": "Saber qué facturas están cobradas, pendientes o vencidas: los estados útiles, las herramientas y una rutina sencilla.",
+    "answer": "Dale un estado a cada factura: borrador, enviada, cobrada o vencida. Una vez por semana, cruza las pendientes con tu cuenta bancaria y reclama enseguida las vencidas. Con una numeración correlativa, el libro registro de facturas expedidas al día y las facturas guardadas al menos cuatro años, también cumples con Hacienda.",
+    "sections": [
+      {
+        "id": "estados",
+        "heading": "Los estados que importan",
+        "paragraphs": ["Casi siempre bastan cuatro:"],
+        "points": [
+          {
+            "title": "Borrador",
+            "text": "Aún no enviada al cliente."
+          },
+          {
+            "title": "Enviada",
+            "text": "En manos del cliente, el plazo corre."
+          },
+          {
+            "title": "Cobrada",
+            "text": "El dinero está en la cuenta, con la fecha."
+          },
+          {
+            "title": "Vencida",
+            "text": "Pasó el vencimiento sin cobro: toca reclamar."
+          }
+        ]
+      },
+      {
+        "id": "formas",
+        "heading": "Tres formas de llevar el control",
+        "paragraphs": ["La mejor depende de cuántas facturas emites."],
+        "points": [],
+        "table": [
+          ["Forma", "Para quién", "Límite"],
+          ["Hoja de Excel o Numbers", "Pocas facturas al mes", "Estados a mano, sin avisos"],
+          ["App de facturación", "Facturas habituales", "De pago a partir de cierto volumen"],
+          [
+            "Programa de contabilidad",
+            "Con conciliación bancaria y gestor",
+            "Más trabajo al configurarlo"
+          ]
+        ]
+      },
+      {
+        "id": "rutina",
+        "heading": "Una rutina de diez minutos a la semana",
+        "paragraphs": [
+          "Elige un momento fijo, por ejemplo el viernes por la mañana. Cruza los cobros del banco con tus facturas pendientes y marca las cobradas. Para cada factura vencida, envía un recordatorio amable con el número, el importe y la fecha de vencimiento.",
+          "Anota los pagos parciales con importe y fecha, para que el pendiente quede claro. Si te retienen IRPF, cuadra el cobro con el líquido a percibir, no con el total. Y factura cada trabajo en cuanto lo termines."
+        ],
+        "points": []
+      },
+      {
+        "id": "libro-conservacion",
+        "heading": "Libro registro, numeración y conservación",
+        "paragraphs": [
+          "Si llevas tu negocio como autónomo en estimación directa o tienes que llevar libros de IVA, anotas cada factura en el libro registro de facturas expedidas. La numeración es correlativa dentro de cada serie; una factura errónea no se borra, se corrige con una factura rectificativa en su propia serie.",
+          "Conserva las facturas al menos cuatro años, el plazo de prescripción fiscal, y seis si llevas contabilidad según el Código de Comercio."
+        ],
+        "points": []
+      },
+      {
+        "id": "morosos",
+        "heading": "Detectar a los que pagan tarde",
+        "paragraphs": [
+          "Con el tiempo, tu control te dirá quién paga siempre tarde. Con esos clientes, acorta el plazo, pide un anticipo o ofrece descuento por pronto pago. Entre empresas, desde el día siguiente al vencimiento se devengan intereses de demora y puedes reclamar 40 € por costes de cobro de cada factura."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "Un control sencillo",
+      "intro": "Las facturas en curso de un pequeño negocio a 30/11/2026.",
+      "body": "N.º      Cliente                       Total      Vence        Estado\n2026-112  Comunidad Calle Sol 4        249,26 €   13/11/2026   vencida (17 días)\n2026-115  López Sanz, Javier            405,35 €   07/12/2026   enviada\n2026-117  Café Norte S.L.             1.190,00 €   30/12/2026   enviada\n2026-110  Inmobiliaria Prado            595,00 €   20/11/2026   cobrada el 18/11/2026"
+    },
+    "mistakes": [
+      {
+        "title": "Mirar solo el correo",
+        "text": "Un email enviado no dice nada del cobro. Cruza con el extracto del banco."
+      },
+      {
+        "title": "Esperar para reclamar",
+        "text": "Cuanto más tiempo pasa, más difícil es cobrar. Reclama justo después del vencimiento."
+      },
+      {
+        "title": "Borrar una factura",
+        "text": "Una factura errónea se corrige con una rectificativa; borrarla deja un hueco en la numeración."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo llevo el control de mis facturas?",
+        "answer": "Con un estado por factura y un cruce semanal con el banco, en una hoja de cálculo o en una app."
+      },
+      {
+        "question": "¿Cuánto tiempo guardo las facturas?",
+        "answer": "Al menos cuatro años por la normativa fiscal, y seis por el Código de Comercio si llevas contabilidad mercantil."
+      },
+      {
+        "question": "¿Cuándo está vencida una factura?",
+        "answer": "En cuanto pasa la fecha de vencimiento sin cobro."
+      },
+      {
+        "question": "¿Puedo borrar una factura con un error?",
+        "answer": "No. Se corrige con una factura rectificativa, en su propia serie, para que la numeración siga completa."
+      }
+    ],
+    "templates": ["factura-recurrente", "factura-limpieza", "factura-de-venta"],
+    "tools": [
+      "/es/herramientas/calcular-vencimiento-factura",
+      "/es/herramientas/generador-numero-factura"
+    ],
+    "related": [
+      {
+        "slug": "pago-a-30-dias",
+        "name": "Pago a 30 días: qué significa"
+      },
+      {
+        "slug": "enviar-una-factura",
+        "name": "Enviar una factura"
+      }
+    ],
+    "links": [
+      {
+        "title": "Crear una factura gratis",
+        "href": "/es/crear-factura"
+      },
+      {
+        "title": "Requisitos de una factura en España",
+        "href": "/es/requisitos-factura"
+      }
+    ]
+  }
+]

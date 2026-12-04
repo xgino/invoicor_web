@@ -20,13 +20,25 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const RULES = {
   titleMax: 60,
   descriptionMax: 155,
-  minWords: { templates: 500, industries: 500, comparisons: 500 },
+  minWords: {
+    templates: 500,
+    industries: 500,
+    comparisons: 500,
+    guides: 900,
+    countries: 600,
+    tools: 400,
+  },
 };
 
 const COLLECTIONS = [
   { name: "templates", path: "/templates", relatedKey: "related" },
   { name: "industries", path: "/industries", relatedKey: "related" },
   { name: "comparisons", path: "/compare", relatedKey: "related_comparisons" },
+  { name: "guides", path: "/guides", relatedKey: "related" },
+  // English country pages live at the root (/invoice-generator-uk, task S3).
+  { name: "countries", path: "", relatedKey: "related" },
+  // The TL tools (/tools/{slug}): the page text around each calculator.
+  { name: "tools", path: "/tools", relatedKey: "related" },
 ];
 
 const errors = [];

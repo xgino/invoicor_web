@@ -133,7 +133,7 @@ export function ContactPage({ locale }: { locale: Locale }) {
               {t.relatedLinks.terms}
             </Link>
             ,{" "}
-            <Link href="/affiliate" className={LINK}>
+            <Link href={ROUTES.affiliate[locale] ?? "/affiliate"} className={LINK}>
               {t.relatedLinks.affiliate}
             </Link>
             ,{" "}

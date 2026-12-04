@@ -1,0 +1,1177 @@
+[
+  {
+    "slug": "rechnung-schreiben",
+    "translation_of": "how-to-write-an-invoice",
+    "title": "Rechnung schreiben: Schritt für Schritt mit Beispiel | Invoicor",
+    "meta_description": "So schreiben Sie eine Rechnung, die bezahlt wird: alle Pflichtangaben nach § 14 UStG in der richtigen Reihenfolge, ein Beispiel und typische Fehler.",
+    "h1": "Rechnung schreiben: Schritt für Schritt",
+    "subtitle": "Was auf jede Rechnung gehört, in der Reihenfolge, die Ihre Kunden erwarten, mit einem Beispiel zum Nachmachen.",
+    "answer": "Oben stehen Ihr Name und Ihre Anschrift und die Ihres Kunden, dann Rechnungsnummer, Rechnungsdatum und Leistungsdatum. Darunter listen Sie die Leistungen mit Menge und Preis, weisen Nettobetrag, Steuersatz und Umsatzsteuer aus und schließen mit dem Gesamtbetrag, dem Zahlungsziel und Ihrer Bankverbindung. Mit Ihrer Steuernummer oder USt-IdNr. ist die Rechnung nach § 14 UStG vollständig.",
+    "sections": [
+      {
+        "id": "pflichtangaben",
+        "heading": "Was auf jede Rechnung gehört",
+        "paragraphs": [
+          "Eine Rechnung ist eine Zahlungsaufforderung, aber auch ein Beleg, den Ihr Kunde aufbewahrt und mit dem er Vorsteuer abzieht. Deshalb schreibt § 14 Abs. 4 UStG vor, welche Angaben darauf stehen. Fehlt eine davon, kann Ihr Geschäftskunde die Vorsteuer nicht ziehen und schickt die Rechnung zurück."
+        ],
+        "points": [
+          {
+            "title": "Name und Anschrift beider Seiten",
+            "text": "Ihr vollständiger Name oder Firmenname und Ihre Anschrift, ebenso die Ihres Kunden."
+          },
+          {
+            "title": "Steuernummer oder USt-IdNr.",
+            "text": "Eine von beiden genügt; viele nehmen die USt-IdNr., damit die Steuernummer nicht auf jedem Beleg steht."
+          },
+          {
+            "title": "Rechnungsnummer und Rechnungsdatum",
+            "text": "Eine fortlaufende, einmalige Nummer und das Ausstellungsdatum."
+          },
+          {
+            "title": "Leistung und Leistungsdatum",
+            "text": "Menge und Art der Lieferung oder Umfang und Art der Leistung, dazu wann Sie geliefert oder geleistet haben."
+          },
+          {
+            "title": "Nettobetrag, Steuersatz und Steuerbetrag",
+            "text": "Nach Steuersätzen getrennt, dazu im Voraus vereinbarte Rabatte oder Skonti."
+          },
+          {
+            "title": "Zahlungsziel und Bankverbindung",
+            "text": "Kein Pflichtfeld nach dem UStG, aber ohne Fälligkeitsdatum und IBAN zahlt niemand pünktlich."
+          }
+        ]
+      },
+      {
+        "id": "schritt-fuer-schritt",
+        "heading": "Schritt für Schritt",
+        "paragraphs": [
+          "Beginnen Sie mit dem Kopf: Ihr Logo, falls Sie eines haben, Ihre Angaben und darunter oder daneben die Anschrift des Kunden. Rechnungsnummer, Rechnungsdatum und Leistungsdatum stehen gut sichtbar rechts oben.",
+          "Dann die Positionen. Beschreiben Sie die Leistung so, wie Ihr Kunde sie wiedererkennt: „Austausch Küchenarmatur inkl. Kartusche“ statt „Sanitärarbeiten“. Schreiben Sie auch bei einem Pauschalpreis Menge und Einzelpreis (1 × 450,00 €), damit die Rechnung nachvollziehbar bleibt.",
+          "Danach die Summen: Nettobetrag, gegebenenfalls Rabatt, Umsatzsteuer zum richtigen Satz, meist 19 % oder 7 %, und der Gesamtbetrag. Prüfen Sie die Rechnung einmal nach, denn eine falsche Summe ist der schnellste Weg zur verspäteten Zahlung.",
+          "Zum Schluss Zahlungsziel, Bankverbindung und ein kurzer Dank. Speichern Sie die Rechnung als PDF und schicken Sie sie am Tag, an dem die Arbeit fertig ist."
+        ],
+        "points": []
+      },
+      {
+        "id": "sonderfaelle",
+        "heading": "Sonderfälle: Kleinbetrag, Kleinunternehmer, EU-Kunden",
+        "paragraphs": [
+          "Bis 250 € brutto reicht eine Kleinbetragsrechnung mit weniger Angaben. Sind Sie Kleinunternehmer nach § 19 UStG, weisen Sie keine Umsatzsteuer aus und schreiben einen Hinweis auf die Steuerbefreiung auf die Rechnung. Leisten Sie an ein Unternehmen in einem anderen EU-Staat, gilt in der Regel das Reverse-Charge-Verfahren: beide USt-IdNr. und der Hinweis „Steuerschuldnerschaft des Leistungsempfängers“, keine deutsche Umsatzsteuer.",
+          "An Geschäftskunden im Inland muss die Rechnung schrittweise eine E-Rechnung werden. Ein PDF ist mit Zustimmung des Kunden noch bis Ende 2026 erlaubt, bei höchstens 800.000 € Vorjahresumsatz bis Ende 2027. Kleinbetragsrechnungen und Kleinunternehmer sind ausgenommen, und an Privatkunden bleibt das PDF ohnehin erlaubt."
+        ],
+        "points": []
+      },
+      {
+        "id": "wege",
+        "heading": "Drei Wege zur Rechnung",
+        "paragraphs": [
+          "Sie können eine Rechnung in Word oder Excel schreiben, in einem kostenlosen Online-Generator oder in einer Rechnungs-App. Word reicht für eine Rechnung, wird aber bei der zehnten mühsam, und beim Kopieren der letzten Rechnung schleichen sich Fehler ein. Ein Generator übernimmt Layout und Rechnung und liefert ein PDF. Eine App merkt sich zusätzlich Kunden, Artikel und Nummern."
+        ],
+        "points": [],
+        "table": [
+          ["Weg", "Geeignet für", "Darauf achten"],
+          ["Word oder Excel", "Einzelne Rechnungen", "Kopierfehler, Nummern von Hand"],
+          ["Kostenloser Generator", "Gelegentliche Rechnungen", "Jede PDF selbst ablegen"],
+          [
+            "Rechnungs-App",
+            "Regelmäßige Rechnungen",
+            "Ein Abo, wenn der Gratisplan nicht mehr reicht"
+          ]
+        ]
+      }
+    ],
+    "example": {
+      "title": "Ein Beispiel",
+      "intro": "Ein kleiner Sanitärauftrag, noch am selben Nachmittag abgerechnet.",
+      "body": "RECHNUNG 2026-042\nRechnungsdatum: 28.11.2026 · Leistungsdatum: 28.11.2026\nZahlbar bis: 14.12.2026\n\nVon: Becker Haustechnik, Lindenstraße 14, 50674 Köln · USt-IdNr. DE123456789\nAn: Dana Krüger, Ulmenweg 22, 50677 Köln\n\nAustausch Küchenarmatur inkl. Kartusche   1 × 185,00 € = 185,00 €\nAnfahrt und erste Arbeitsstunde           1 × 95,00 €  = 95,00 €\nWeitere Arbeitszeit                     0,5 × 80,00 €  = 40,00 €\n\nNettobetrag 320,00 € · USt 19 % 60,80 € · Gesamtbetrag 380,80 €\n\nBitte überweisen Sie bis 14.12.2026 auf IBAN DE12 3704 0044 0532 0130 00. Vielen Dank für Ihren Auftrag!"
+    },
+    "mistakes": [
+      {
+        "title": "Kein Zahlungsziel",
+        "text": "Ohne Datum rutscht die Rechnung im Stapel nach unten. Schreiben Sie das konkrete Datum auf, nicht nur „30 Tage“."
+      },
+      {
+        "title": "Fehlendes Leistungsdatum",
+        "text": "Auch wenn es dem Rechnungsdatum entspricht, gehört es auf die Rechnung; „Leistungsdatum entspricht Rechnungsdatum“ genügt."
+      },
+      {
+        "title": "Nummern doppelt oder mit Lücken",
+        "text": "Jede Nummer nur einmal und fortlaufend. Wer die alte Rechnung kopiert und die Nummer vergisst, hat zwei Rechnungen mit derselben Nummer."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Darf ich eine Rechnung von Hand schreiben?",
+        "answer": "Ja, eine handschriftliche Rechnung ist gültig, wenn alle Pflichtangaben darauf stehen. An Geschäftskunden im Inland wird die E-Rechnung aber schrittweise Pflicht."
+      },
+      {
+        "question": "Muss meine Steuernummer auf die Rechnung?",
+        "answer": "Ihre Steuernummer oder Ihre USt-IdNr., eine von beiden. Viele verwenden die USt-IdNr."
+      },
+      {
+        "question": "Wie nummeriere ich Rechnungen?",
+        "answer": "Fortlaufend und einmalig, zum Beispiel 2026-001, 2026-002. Mehrere Nummernkreise sind erlaubt, solange jede Nummer eindeutig ist."
+      },
+      {
+        "question": "Was ist das Leistungsdatum?",
+        "answer": "Der Tag oder Zeitraum, an dem Sie geliefert oder gearbeitet haben. Es muss auf die Rechnung, auch wenn es dem Rechnungsdatum entspricht."
+      }
+    ],
+    "templates": [
+      "rechnung-freiberufler",
+      "rechnung-dienstleistung",
+      "anzahlungsrechnung",
+      "rechnung-heizung-sanitaer"
+    ],
+    "tools": ["/de/tools/mehrwertsteuer-rechner", "/de/tools/rechnungsnummer-generator"],
+    "related": [
+      {
+        "slug": "was-ist-eine-rechnung",
+        "name": "Was ist eine Rechnung?"
+      },
+      {
+        "slug": "rechnung-versenden",
+        "name": "Rechnung versenden"
+      }
+    ],
+    "links": [
+      {
+        "title": "Rechnung kostenlos erstellen",
+        "href": "/de/rechnung-erstellen"
+      },
+      {
+        "title": "Pflichtangaben auf der Rechnung",
+        "href": "/de/rechnung-pflichtangaben"
+      }
+    ]
+  },
+  {
+    "slug": "was-ist-eine-rechnung",
+    "translation_of": "what-is-an-invoice",
+    "title": "Was ist eine Rechnung? Bedeutung und Arten | Invoicor",
+    "meta_description": "Was eine Rechnung ist, wer sie wann ausstellen muss, wie sie sich von Angebot, Quittung und Lieferschein unterscheidet und welche Rechnungsarten es gibt.",
+    "h1": "Was ist eine Rechnung?",
+    "subtitle": "Was eine Rechnung leistet, wann Sie eine ausstellen müssen und wie sie sich von Angebot, Quittung und Lieferschein unterscheidet.",
+    "answer": "Eine Rechnung ist das Dokument, mit dem Sie für eine Lieferung oder Leistung Geld verlangen: wer liefert, an wen, was, wann und zu welchem Preis. Für Ihren Geschäftskunden ist sie zugleich der Beleg, mit dem er Vorsteuer abzieht. Deshalb regelt das Umsatzsteuergesetz, was darauf stehen muss und wann Sie eine ausstellen.",
+    "sections": [
+      {
+        "id": "aufgabe",
+        "heading": "Was eine Rechnung leistet",
+        "paragraphs": [
+          "Eine Rechnung erfüllt drei Aufgaben auf einmal. Sie fordert Ihren Kunden zur Zahlung auf und nennt Betrag und Frist. Sie ist Ihr Beleg für die Buchhaltung und das Finanzamt. Und sie ist für einen Geschäftskunden der Nachweis, mit dem er die Umsatzsteuer als Vorsteuer abzieht.",
+          "Gerade wegen der dritten Aufgabe ist die Form wichtig: Fehlt eine Pflichtangabe, ist die Rechnung für den Vorsteuerabzug nicht ordnungsgemäß, und Ihr Kunde bittet um eine korrigierte Rechnung, bevor er zahlt."
+        ],
+        "points": []
+      },
+      {
+        "id": "wer-wann",
+        "heading": "Wer eine Rechnung ausstellt, und wann",
+        "paragraphs": [
+          "Jeder Unternehmer darf eine Rechnung ausstellen. Pflicht ist sie nach § 14 Abs. 2 UStG innerhalb von sechs Monaten, wenn Sie an ein anderes Unternehmen oder eine juristische Person leisten, und bei Bauleistungen und anderen Leistungen an einem Grundstück auch gegenüber Privatkunden.",
+          "An Privatkunden ist eine Rechnung sonst nicht vorgeschrieben, aber üblich: Ein Kunde, der bezahlt, darf nach § 368 BGB eine Quittung verlangen, und eine Rechnung macht beides klar."
+        ],
+        "points": []
+      },
+      {
+        "id": "abgrenzung",
+        "heading": "Rechnung, Angebot, Quittung und Lieferschein",
+        "paragraphs": ["Diese Belege sehen sich ähnlich, haben aber unterschiedliche Zwecke."],
+        "points": [],
+        "table": [
+          ["Beleg", "Wann", "Wozu"],
+          ["Angebot oder Kostenvoranschlag", "Vor dem Auftrag", "Preis und Leistung vorschlagen"],
+          ["Lieferschein", "Bei der Lieferung", "Bestätigen, was geliefert wurde"],
+          ["Rechnung", "Nach der Leistung", "Zahlung verlangen, Vorsteuerabzug ermöglichen"],
+          ["Quittung", "Nach der Zahlung", "Bestätigen, dass bezahlt wurde"]
+        ]
+      },
+      {
+        "id": "arten",
+        "heading": "Arten von Rechnungen",
+        "paragraphs": ["Neben der normalen Rechnung gibt es Varianten für bestimmte Situationen:"],
+        "points": [
+          {
+            "title": "Anzahlungsrechnung",
+            "text": "Für eine Zahlung vor der Leistung; die Umsatzsteuer entsteht bei Zahlungseingang."
+          },
+          {
+            "title": "Teil- und Schlussrechnung",
+            "text": "Bei größeren Aufträgen in Abschnitten; die Schlussrechnung zieht die Teilzahlungen ab."
+          },
+          {
+            "title": "Kleinbetragsrechnung",
+            "text": "Bis 250 € brutto mit weniger Pflichtangaben."
+          },
+          {
+            "title": "Gutschrift und Rechnungskorrektur",
+            "text": "Wenn der Kunde selbst abrechnet oder eine Rechnung berichtigt werden muss."
+          },
+          {
+            "title": "E-Rechnung",
+            "text": "Eine strukturierte Datei (XRechnung, ZUGFeRD), die zwischen Unternehmen im Inland schrittweise zur Pflicht wird."
+          }
+        ]
+      }
+    ],
+    "example": {
+      "title": "Eine Rechnung in einem Satz",
+      "intro": "Was die wichtigsten Angaben gemeinsam sagen.",
+      "body": "„Becker Haustechnik (USt-IdNr. DE123456789) hat am 28.11.2026 bei Dana Krüger eine Küchenarmatur getauscht und verlangt dafür mit Rechnung Nr. 2026-042 vom 28.11.2026 380,80 € inklusive 60,80 € Umsatzsteuer, zahlbar bis 14.12.2026.“"
+    },
+    "mistakes": [
+      {
+        "title": "Ein Angebot als Rechnung schicken",
+        "text": "Ein Angebot ist ein Vorschlag, keine Zahlungsaufforderung. Stellen Sie nach der Leistung eine eigene Rechnung mit Rechnungsnummer aus."
+      },
+      {
+        "title": "Pflichtangaben weglassen",
+        "text": "Ein Geschäftskunde braucht alle Angaben für den Vorsteuerabzug. Fehlt eine, verzögert sich die Zahlung."
+      },
+      {
+        "title": "Eine Quittung statt einer Rechnung",
+        "text": "Wer auf Rechnung arbeitet, schickt zuerst die Rechnung; die Quittung folgt erst nach der Zahlung, wenn der Kunde sie möchte."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Ist eine Rechnung Pflicht?",
+        "answer": "Gegenüber Unternehmen ja, innerhalb von sechs Monaten. Gegenüber Privatkunden nur bei Leistungen an einem Grundstück; sonst ist sie freiwillig, aber üblich."
+      },
+      {
+        "question": "Was ist der Unterschied zwischen Rechnung und Quittung?",
+        "answer": "Die Rechnung verlangt Geld, die Quittung bestätigt, dass gezahlt wurde."
+      },
+      {
+        "question": "Ist eine E-Rechnung eine PDF?",
+        "answer": "Nein. Eine E-Rechnung ist eine strukturierte Datei, etwa XRechnung oder ZUGFeRD; ein reines PDF gilt als „sonstige Rechnung“."
+      },
+      {
+        "question": "Wie lange muss ich Rechnungen aufbewahren?",
+        "answer": "Acht Jahre, gerechnet ab Ende des Jahres, in dem die Rechnung ausgestellt wurde."
+      }
+    ],
+    "templates": ["anzahlungsrechnung", "schlussrechnung", "stundenrechnung", "handelsrechnung"],
+    "tools": ["/de/tools/mehrwertsteuer-rechner"],
+    "related": [
+      {
+        "slug": "rechnung-schreiben",
+        "name": "Rechnung schreiben: Schritt für Schritt"
+      },
+      {
+        "slug": "rechnung-oder-quittung",
+        "name": "Rechnung oder Quittung: der Unterschied"
+      },
+      {
+        "slug": "angebot-oder-rechnung",
+        "name": "Angebot oder Rechnung: der Unterschied"
+      }
+    ],
+    "links": [
+      {
+        "title": "Rechnung kostenlos erstellen",
+        "href": "/de/rechnung-erstellen"
+      },
+      {
+        "title": "Pflichtangaben auf der Rechnung",
+        "href": "/de/rechnung-pflichtangaben"
+      },
+      {
+        "title": "Kleinbetragsrechnung bis 250 €",
+        "href": "/de/kleinbetragsrechnung"
+      }
+    ]
+  },
+  {
+    "slug": "rechnung-oder-quittung",
+    "translation_of": "invoice-vs-receipt",
+    "title": "Rechnung oder Quittung: Was ist der Unterschied? | Invoicor",
+    "meta_description": "Rechnung oder Quittung? Die Rechnung verlangt Geld, die Quittung bestätigt die Zahlung. Wann Sie welche brauchen und was auf eine Quittung gehört.",
+    "h1": "Rechnung oder Quittung: der Unterschied",
+    "subtitle": "Wann Sie eine Rechnung schicken, wann eine Quittung, wann eine bezahlte Rechnung reicht und was auf eine Quittung gehört.",
+    "answer": "Die Rechnung kommt vor der Zahlung und fordert Geld. Die Quittung kommt nach der Zahlung und bestätigt, dass das Geld eingegangen ist. Zahlt Ihr Kunde sofort bar oder mit Karte, kann ein Beleg beides sein: eine Rechnung mit dem Vermerk „Betrag dankend erhalten“.",
+    "sections": [
+      {
+        "id": "vergleich",
+        "heading": "Rechnung und Quittung im Vergleich",
+        "paragraphs": [
+          "Beide Belege nennen Sie, Ihren Kunden, die Leistung und den Betrag. Der Unterschied liegt im Zeitpunkt und im Zweck."
+        ],
+        "points": [],
+        "table": [
+          ["", "Rechnung", "Quittung"],
+          ["Zeitpunkt", "Vor der Zahlung", "Nach der Zahlung"],
+          ["Zweck", "Zahlung verlangen", "Zahlung bestätigen"],
+          ["Zahlungsziel", "Ja", "Nein"],
+          [
+            "Für den Vorsteuerabzug",
+            "Ja, mit allen Pflichtangaben",
+            "Nur wenn sie zugleich die Angaben einer Rechnung enthält"
+          ]
+        ]
+      },
+      {
+        "id": "ablauf",
+        "heading": "Wo beide im Ablauf stehen",
+        "paragraphs": [
+          "Arbeiten Sie auf Rechnung, schicken Sie nach der Leistung die Rechnung mit Zahlungsziel. Der Kunde überweist, und mit dem Kontoauszug ist die Zahlung belegt; eine eigene Quittung braucht es dann meist nicht.",
+          "Zahlt Ihr Kunde sofort, bar oder mit Karte, entsteht beides in einem Moment. Dann stellen Sie eine Rechnung aus und vermerken darauf, dass der Betrag bezahlt wurde, oder Sie geben eine Quittung."
+        ],
+        "points": []
+      },
+      {
+        "id": "bezahlte-rechnung",
+        "heading": "Wann eine bezahlte Rechnung reicht",
+        "paragraphs": [
+          "Eine Rechnung mit dem Vermerk „Betrag dankend erhalten am 28.11.2026, bar“ ist Rechnung und Zahlungsbeleg zugleich. Für einen Geschäftskunden ist das oft die beste Lösung, weil er die Pflichtangaben für den Vorsteuerabzug bekommt und zugleich sieht, dass nichts mehr offen ist.",
+          "Bis 250 € brutto reicht dafür eine Kleinbetragsrechnung mit weniger Angaben, wie man sie von Kassenbons kennt."
+        ],
+        "points": []
+      },
+      {
+        "id": "inhalt",
+        "heading": "Was auf eine Quittung gehört",
+        "paragraphs": [
+          "Ihr Kunde darf nach § 368 BGB eine Quittung verlangen, wenn er zahlt. Eine gute Quittung enthält:"
+        ],
+        "points": [
+          {
+            "title": "Wer bezahlt hat und wer das Geld erhalten hat",
+            "text": "Mit Namen und, beim Empfänger, Anschrift."
+          },
+          {
+            "title": "Den Betrag",
+            "text": "In Ziffern und gern zusätzlich in Worten, damit nichts verändert werden kann."
+          },
+          {
+            "title": "Wofür",
+            "text": "Die Rechnungsnummer oder die Leistung."
+          },
+          {
+            "title": "Datum, Ort und Unterschrift",
+            "text": "Bei Barzahlung die Unterschrift des Empfängers."
+          }
+        ]
+      }
+    ],
+    "example": {
+      "title": "Eine Quittung zu einer Rechnung",
+      "intro": "Ein Kunde zahlt die Rechnung bar beim Abholen.",
+      "body": "QUITTUNG\n\n380,80 € (dreihundertachtzig Euro achtzig) für Rechnung Nr. 2026-042 vom 28.11.2026 erhalten von Dana Krüger, Ulmenweg 22, 50677 Köln.\n\nKöln, 02.12.2026\nBecker Haustechnik, Lindenstraße 14, 50674 Köln\n\n(Unterschrift)"
+    },
+    "mistakes": [
+      {
+        "title": "Eine Quittung ohne Bezug",
+        "text": "„200 € erhalten“ ohne Rechnungsnummer oder Leistung hilft niemandem. Nennen Sie, wofür bezahlt wurde."
+      },
+      {
+        "title": "Eine Quittung statt Rechnung an eine Firma",
+        "text": "Ein Geschäftskunde braucht für den Vorsteuerabzug alle Rechnungsangaben. Eine einfache Quittung reicht ihm nicht."
+      },
+      {
+        "title": "Die Zahlung zweimal belegen",
+        "text": "Haben Sie die Rechnung schon als bezahlt markiert, ist eine zweite Quittung überflüssig."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Ist eine Quittung eine Rechnung?",
+        "answer": "Nicht automatisch. Eine Quittung bestätigt eine Zahlung; als Rechnung gilt sie nur, wenn sie alle Rechnungsangaben enthält."
+      },
+      {
+        "question": "Muss ich eine Quittung ausstellen?",
+        "answer": "Wenn Ihr Kunde zahlt und eine Quittung verlangt, ja (§ 368 BGB). Bei Überweisung reicht meist der Kontoauszug."
+      },
+      {
+        "question": "Kann ich die Rechnung als Quittung verwenden?",
+        "answer": "Ja, mit dem Vermerk, dass und wann der Betrag bezahlt wurde."
+      },
+      {
+        "question": "Brauche ich für Barzahlungen eine Quittung?",
+        "answer": "Sie ist der einzige Nachweis der Zahlung, deshalb sollte es bei Barzahlung immer eine geben."
+      }
+    ],
+    "templates": ["rechnung-dienstleistung", "anzahlungsrechnung", "kleinunternehmer-rechnung"],
+    "tools": ["/de/tools/mehrwertsteuer-rechner"],
+    "related": [
+      {
+        "slug": "was-ist-eine-rechnung",
+        "name": "Was ist eine Rechnung?"
+      },
+      {
+        "slug": "angebot-oder-rechnung",
+        "name": "Angebot oder Rechnung: der Unterschied"
+      }
+    ],
+    "links": [
+      {
+        "title": "Quittung kostenlos erstellen",
+        "href": "/de/quittung-erstellen"
+      },
+      {
+        "title": "Rechnung kostenlos erstellen",
+        "href": "/de/rechnung-erstellen"
+      },
+      {
+        "title": "Kleinbetragsrechnung bis 250 €",
+        "href": "/de/kleinbetragsrechnung"
+      }
+    ]
+  },
+  {
+    "slug": "angebot-oder-rechnung",
+    "translation_of": "quote-vs-invoice",
+    "title": "Angebot oder Rechnung: Was ist der Unterschied? | Invoicor",
+    "meta_description": "Angebot, Kostenvoranschlag und Rechnung im Vergleich: was wann verbindlich ist, wie aus dem Angebot die Rechnung wird und was in ein Angebot gehört.",
+    "h1": "Angebot oder Rechnung: der Unterschied",
+    "subtitle": "Angebot, Kostenvoranschlag und Rechnung im Vergleich, was davon bindet und wie aus dem angenommenen Angebot die Rechnung wird.",
+    "answer": "Ein Angebot kommt vor dem Auftrag und nennt Leistung und Preis, an die Sie sich binden. Ein Kostenvoranschlag ist eine Schätzung, die Sie nur begrenzt überschreiten dürfen. Die Rechnung kommt nach der Leistung und verlangt das Geld, mit eigener Rechnungsnummer und allen Pflichtangaben.",
+    "sections": [
+      {
+        "id": "vergleich",
+        "heading": "Angebot, Kostenvoranschlag und Rechnung im Vergleich",
+        "paragraphs": [
+          "Die drei Belege gehören zum selben Auftrag, aber zu verschiedenen Zeitpunkten."
+        ],
+        "points": [],
+        "table": [
+          ["", "Angebot", "Kostenvoranschlag", "Rechnung"],
+          ["Wann", "Vor dem Auftrag", "Vor dem Auftrag", "Nach der Leistung"],
+          ["Preis", "Verbindlich", "Geschätzt", "Endgültig"],
+          ["Zweck", "Auftrag gewinnen", "Kosten einschätzen", "Zahlung verlangen"],
+          ["Rechnungsnummer", "Nein", "Nein", "Ja"]
+        ]
+      },
+      {
+        "id": "verbindlich",
+        "heading": "Was davon bindet",
+        "paragraphs": [
+          "Ein Angebot bindet Sie nach § 145 BGB, solange die Annahmefrist läuft. Schreiben Sie deshalb immer dazu, wie lange es gilt, etwa „gültig bis 31.12.2026“.",
+          "Ein Kostenvoranschlag ist dagegen eine fachmännische Schätzung. Zeichnet sich ab, dass die Kosten ihn wesentlich überschreiten, müssen Sie Ihren Kunden unverzüglich informieren; er kann den Vertrag dann kündigen (§ 649 BGB). Als Faustregel gelten Überschreitungen von 15 bis 20 % als wesentlich."
+        ],
+        "points": []
+      },
+      {
+        "id": "vom-angebot-zur-rechnung",
+        "heading": "Wie aus dem Angebot die Rechnung wird",
+        "paragraphs": [
+          "Nimmt Ihr Kunde das Angebot an, erledigen Sie den Auftrag und stellen danach die Rechnung aus. Übernehmen Sie die Positionen aus dem Angebot, ergänzen Sie, was sich geändert hat, und verweisen Sie auf das Angebot: „gemäß Angebot Nr. A-2026-017 vom 03.11.2026“.",
+          "Die Rechnung bekommt eine eigene Nummer aus Ihrem Rechnungsnummernkreis, dazu Leistungsdatum, Umsatzsteuer und Zahlungsziel. Bei großen Aufträgen können Sie vorab eine Anzahlungsrechnung stellen und am Ende eine Schlussrechnung, die die Anzahlung abzieht."
+        ],
+        "points": []
+      },
+      {
+        "id": "inhalt",
+        "heading": "Was in ein Angebot gehört",
+        "paragraphs": ["Ein gutes Angebot erspart später Diskussionen über die Rechnung:"],
+        "points": [
+          {
+            "title": "Leistung im Detail",
+            "text": "Was enthalten ist und was nicht, mit Mengen und Einzelpreisen."
+          },
+          {
+            "title": "Preis netto und brutto",
+            "text": "Mit Steuersatz, damit Privatkunden den Endpreis sehen."
+          },
+          {
+            "title": "Gültigkeit",
+            "text": "Bis wann der Kunde annehmen kann."
+          },
+          {
+            "title": "Zahlungsbedingungen",
+            "text": "Zum Beispiel eine Anzahlung bei Auftrag und der Rest nach Fertigstellung."
+          }
+        ]
+      }
+    ],
+    "example": {
+      "title": "Vom Angebot zur Rechnung",
+      "intro": "Ein Malerbetrieb rechnet einen angenommenen Auftrag ab.",
+      "body": "Angebot A-2026-017 vom 03.11.2026: Wohnzimmer streichen, 42 m², 1.050,00 € netto, gültig bis 30.11.2026.\n\nRechnung 2026-061 vom 24.11.2026, Leistungszeitraum 17.–21.11.2026, gemäß Angebot A-2026-017:\nWohnzimmer streichen, 42 m²            1.050,00 €\nZusätzlich: Türrahmen lackiert, 2 Stück   120,00 €\nNettobetrag 1.170,00 € · USt 19 % 222,30 € · Gesamt 1.392,30 €\nZahlbar bis 08.12.2026."
+    },
+    "mistakes": [
+      {
+        "title": "Ein Angebot ohne Frist",
+        "text": "Ohne Gültigkeitsdatum bleibt unklar, wie lange der Preis gilt. Setzen Sie eine Annahmefrist."
+      },
+      {
+        "title": "Die Angebotsnummer als Rechnungsnummer",
+        "text": "Angebote und Rechnungen haben getrennte Nummern. Die Rechnung braucht eine fortlaufende Nummer aus Ihrem Rechnungskreis."
+      },
+      {
+        "title": "Mehrkosten erst auf der Rechnung",
+        "text": "Liegt der Kostenvoranschlag deutlich darunter, informieren Sie den Kunden, sobald es sich abzeichnet, nicht erst mit der Rechnung."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Ist ein Angebot verbindlich?",
+        "answer": "Ja, solange die Annahmefrist läuft. Schreiben Sie dazu, bis wann es gilt."
+      },
+      {
+        "question": "Was ist der Unterschied zwischen Angebot und Kostenvoranschlag?",
+        "answer": "Das Angebot nennt einen festen Preis, der Kostenvoranschlag eine Schätzung, die Sie nur begrenzt überschreiten dürfen."
+      },
+      {
+        "question": "Muss ich auf der Rechnung das Angebot erwähnen?",
+        "answer": "Es ist keine Pflicht, aber hilfreich: Der Kunde kann die Rechnung direkt mit dem Angebot abgleichen."
+      },
+      {
+        "question": "Darf die Rechnung vom Angebot abweichen?",
+        "answer": "Bei zusätzlichen Leistungen ja, wenn der Kunde sie beauftragt hat. Führen Sie sie als eigene Positionen auf."
+      }
+    ],
+    "templates": ["anzahlungsrechnung", "schlussrechnung", "teilrechnung", "rechnung-maler"],
+    "tools": ["/de/tools/stundensatz-rechner"],
+    "related": [
+      {
+        "slug": "was-ist-eine-rechnung",
+        "name": "Was ist eine Rechnung?"
+      },
+      {
+        "slug": "rechnung-schreiben",
+        "name": "Rechnung schreiben: Schritt für Schritt"
+      }
+    ],
+    "links": [
+      {
+        "title": "Kostenvoranschlag kostenlos erstellen",
+        "href": "/de/kostenvoranschlag-erstellen"
+      },
+      {
+        "title": "Rechnung kostenlos erstellen",
+        "href": "/de/rechnung-erstellen"
+      }
+    ]
+  },
+  {
+    "slug": "zahlungsziel-30-tage",
+    "translation_of": "net-30",
+    "title": "Zahlungsziel 30 Tage: Bedeutung und Regeln | Invoicor",
+    "meta_description": "Was „Zahlungsziel 30 Tage“ bedeutet, ab wann die Frist läuft, welche Zahlungsziele üblich sind und was BGB und Verzug dazu sagen. Mit Beispielen.",
+    "h1": "Zahlungsziel 30 Tage: was es bedeutet",
+    "subtitle": "Was „zahlbar innerhalb von 30 Tagen“ bedeutet, ab wann die Frist läuft, welche Zahlungsziele üblich sind und was das Gesetz vorgibt.",
+    "answer": "„Zahlungsziel 30 Tage“ heißt: Ihr Kunde hat 30 Tage Zeit, die Rechnung zu bezahlen, gerechnet in der Regel ab dem Rechnungsdatum. Steht kein Zahlungsziel auf der Rechnung, ist der Betrag sofort fällig. Zahlt ein Geschäftskunde nicht, kommt er spätestens 30 Tage nach Fälligkeit und Zugang der Rechnung in Verzug.",
+    "sections": [
+      {
+        "id": "ueblich",
+        "heading": "Übliche Zahlungsziele",
+        "paragraphs": [
+          "Welches Zahlungsziel Sie wählen, entscheiden Sie selbst oder vereinbaren Sie mit dem Kunden."
+        ],
+        "points": [],
+        "table": [
+          ["Formulierung", "Bedeutung"],
+          ["Sofort fällig", "Zahlung mit Erhalt der Rechnung"],
+          ["7 oder 14 Tage", "Üblich bei Privatkunden und kleinen Beträgen"],
+          ["30 Tage", "Der Klassiker zwischen Unternehmen"],
+          ["2 % Skonto bei Zahlung in 10 Tagen, 30 Tage netto", "Ein Anreiz, früher zu zahlen"],
+          ["60 Tage", "Bei großen Kunden; mehr als 60 Tage nur ausdrücklich vereinbart"]
+        ]
+      },
+      {
+        "id": "fristbeginn",
+        "heading": "Ab wann die 30 Tage laufen",
+        "paragraphs": [
+          "In der Regel ab dem Rechnungsdatum. Damit es keinen Streit gibt, schreiben Sie das Fälligkeitsdatum selbst auf die Rechnung: „Zahlbar bis 28.12.2026“ statt nur „30 Tage“. Der Zahlungsziel-Rechner nimmt Ihnen das Zählen ab.",
+          "Fällt das Ende auf einen Samstag, Sonntag oder Feiertag, verschiebt § 193 BGB das Ende der Frist auf den nächsten Werktag. Setzen Sie das Datum deshalb am besten gleich auf einen Werktag."
+        ],
+        "points": []
+      },
+      {
+        "id": "waehlen",
+        "heading": "Das passende Zahlungsziel wählen",
+        "paragraphs": [
+          "Kurze Zahlungsziele verbessern Ihre Liquidität, lange gefallen großen Kunden. Für Privatkunden sind 7 bis 14 Tage üblich, zwischen Unternehmen 14 bis 30 Tage. Wer schneller Geld braucht, kann Skonto anbieten oder bei größeren Aufträgen eine Anzahlung verlangen.",
+          "Verlangt ein Kunde 60 oder 90 Tage, lohnt ein Blick ins Gesetz: Zwischen Unternehmen sind mehr als 60 Tage nach § 271a BGB nur wirksam, wenn sie ausdrücklich vereinbart und für Sie nicht grob unbillig sind."
+        ],
+        "points": []
+      },
+      {
+        "id": "verzug",
+        "heading": "Wenn der Kunde nicht zahlt",
+        "paragraphs": [
+          "Ein Geschäftskunde kommt nach § 286 Abs. 3 BGB spätestens 30 Tage nach Fälligkeit und Zugang der Rechnung in Verzug, ein Verbraucher nur, wenn die Rechnung darauf hinweist. Ab Verzug können Sie Verzugszinsen verlangen: gegenüber Unternehmen neun Prozentpunkte über dem Basiszinssatz, gegenüber Verbrauchern fünf, dazu bei Unternehmen eine Pauschale von 40 € (§ 288 BGB).",
+          "Mit einem konkreten Fälligkeitsdatum auf der Rechnung kommt Ihr Kunde schon mit dessen Ablauf in Verzug, ohne dass Sie erst mahnen müssen."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "So steht es auf der Rechnung",
+      "intro": "Rechnung vom 28.11.2026 an ein Unternehmen.",
+      "body": "Rechnungsdatum: 28.11.2026\nZahlbar bis: 28.12.2026 (30 Tage) ohne Abzug.\nBei Zahlung bis 08.12.2026 gewähren wir 2 % Skonto (1.166,20 € statt 1.190,00 €)."
+    },
+    "mistakes": [
+      {
+        "title": "Nur „30 Tage“ ohne Datum",
+        "text": "Dann ist unklar, ab wann gezählt wird. Schreiben Sie das Fälligkeitsdatum."
+      },
+      {
+        "title": "Kein Hinweis für Privatkunden",
+        "text": "Ohne Hinweis auf die Verzugsfolgen kommt ein Verbraucher nicht automatisch nach 30 Tagen in Verzug."
+      },
+      {
+        "title": "90 Tage ungeprüft akzeptieren",
+        "text": "Mehr als 60 Tage zwischen Unternehmen müssen ausdrücklich vereinbart sein und dürfen Sie nicht grob benachteiligen."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Was bedeutet Zahlungsziel 30 Tage netto?",
+        "answer": "Der volle Betrag ist innerhalb von 30 Tagen zu zahlen, ohne Abzug von Skonto."
+      },
+      {
+        "question": "Ab wann läuft das Zahlungsziel?",
+        "answer": "In der Regel ab dem Rechnungsdatum. Schreiben Sie das Fälligkeitsdatum auf die Rechnung."
+      },
+      {
+        "question": "Was passiert, wenn kein Zahlungsziel auf der Rechnung steht?",
+        "answer": "Dann ist der Betrag sofort fällig (§ 271 BGB); in Verzug kommt ein Unternehmen spätestens 30 Tage nach Fälligkeit und Zugang."
+      },
+      {
+        "question": "Welches Zahlungsziel ist üblich?",
+        "answer": "14 oder 30 Tage zwischen Unternehmen, 7 bis 14 Tage bei Privatkunden."
+      }
+    ],
+    "templates": ["rechnung-freiberufler", "dauerrechnung", "stundenrechnung"],
+    "tools": ["/de/tools/zahlungsziel-rechner", "/de/tools/skonto-rechner"],
+    "related": [
+      {
+        "slug": "rechnung-schreiben",
+        "name": "Rechnung schreiben: Schritt für Schritt"
+      },
+      {
+        "slug": "offene-rechnungen",
+        "name": "Offene Rechnungen im Blick behalten"
+      }
+    ],
+    "links": [
+      {
+        "title": "Rechnung kostenlos erstellen",
+        "href": "/de/rechnung-erstellen"
+      }
+    ]
+  },
+  {
+    "slug": "rechnung-versenden",
+    "translation_of": "how-to-send-an-invoice",
+    "title": "Rechnung versenden: per E-Mail, Post oder E-Rechnung | Invoicor",
+    "meta_description": "Wie Sie eine Rechnung versenden: als PDF per E-Mail, per Post oder als E-Rechnung. Mit Mustertext, dem richtigen Zeitpunkt und den Regeln ab 2027.",
+    "h1": "Rechnung versenden",
+    "subtitle": "Per E-Mail, per Post oder als E-Rechnung: welcher Weg wann passt, was in die E-Mail gehört und was sich für Geschäftskunden gerade ändert.",
+    "answer": "Die meisten Rechnungen gehen als PDF per E-Mail raus, mit einem klaren Betreff und einem kurzen Text. An Privatkunden bleibt das so. Für Geschäftskunden im Inland wird die E-Rechnung zur Pflicht: Ein PDF ist mit Zustimmung des Kunden noch bis Ende 2026 erlaubt, bei höchstens 800.000 € Vorjahresumsatz bis Ende 2027.",
+    "sections": [
+      {
+        "id": "wege",
+        "heading": "Die Wege im Überblick",
+        "paragraphs": ["Welcher Weg passt, hängt vom Kunden und vom Zeitpunkt ab."],
+        "points": [],
+        "table": [
+          ["Weg", "Für wen", "Hinweis"],
+          [
+            "PDF per E-Mail",
+            "Privatkunden; Firmen in der Übergangszeit",
+            "An Firmen nur mit Zustimmung"
+          ],
+          ["Brief", "Kunden ohne E-Mail", "In der Übergangszeit immer erlaubt"],
+          [
+            "E-Rechnung (XRechnung, ZUGFeRD)",
+            "Geschäftskunden im Inland",
+            "Wird schrittweise Pflicht"
+          ],
+          ["Kundenportal", "Große Unternehmen und Behörden", "Nach Vorgabe des Kunden"]
+        ]
+      },
+      {
+        "id": "email",
+        "heading": "Was in die E-Mail gehört",
+        "paragraphs": [
+          "Die E-Mail ist kurz und enthält alles, damit der Empfänger die Rechnung ohne Rückfrage zuordnen kann:"
+        ],
+        "points": [
+          {
+            "title": "Ein Betreff mit Nummer",
+            "text": "„Rechnung 2026-042 – Becker Haustechnik“."
+          },
+          {
+            "title": "Betrag und Fälligkeit",
+            "text": "Im Text noch einmal, damit sie auch ohne Öffnen des Anhangs sichtbar sind."
+          },
+          {
+            "title": "Die Rechnung als PDF im Anhang",
+            "text": "Mit sprechendem Dateinamen, etwa Rechnung-2026-042.pdf."
+          },
+          {
+            "title": "Die richtige Adresse",
+            "text": "Bei Firmen oft eine Sammeladresse der Buchhaltung, nicht Ihr Ansprechpartner."
+          }
+        ]
+      },
+      {
+        "id": "zeitpunkt",
+        "heading": "Wann Sie die Rechnung schicken",
+        "paragraphs": [
+          "Am besten am Tag, an dem die Arbeit fertig ist: Die Leistung ist dem Kunden noch präsent, und das Zahlungsziel beginnt früher. Bei laufenden Leistungen hilft ein fester Termin, etwa immer am Monatsende.",
+          "Gegenüber Unternehmen müssen Sie die Rechnung spätestens sechs Monate nach der Leistung ausstellen (§ 14 Abs. 2 UStG). Wer so lange wartet, verschenkt aber Liquidität."
+        ],
+        "points": []
+      },
+      {
+        "id": "e-rechnung",
+        "heading": "Wann ein PDF nicht mehr reicht",
+        "paragraphs": [
+          "Seit dem 1. Januar 2025 müssen alle Unternehmen in Deutschland E-Rechnungen empfangen können; dafür reicht ein E-Mail-Postfach. Ausstellen müssen Sie eine E-Rechnung, wenn Sie und Ihr Geschäftskunde im Inland ansässig sind. Bis Ende 2026 ist stattdessen ein PDF mit Zustimmung des Kunden erlaubt, bei höchstens 800.000 € Vorjahresumsatz bis Ende 2027. Ausgenommen sind Kleinbetragsrechnungen bis 250 € und Kleinunternehmer nach § 19 UStG.",
+          "Invoicor erstellt PDF-Rechnungen, keine XRechnung oder ZUGFeRD-Dateien. Für Privatkunden und Kunden im Ausland bleibt das PDF erlaubt; für deutsche Geschäftskunden brauchen Sie nach der Übergangszeit eine Software, die E-Rechnungen erzeugt."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "Eine E-Mail zur Rechnung",
+      "intro": "An einen neuen Geschäftskunden, der der PDF-Rechnung zugestimmt hat.",
+      "body": "Betreff: Rechnung 2026-042 – Becker Haustechnik\n\nGuten Tag Frau Krüger,\n\nanbei erhalten Sie unsere Rechnung 2026-042 über 380,80 € für den Austausch der Küchenarmatur am 28.11.2026. Bitte überweisen Sie den Betrag bis 14.12.2026 auf das in der Rechnung genannte Konto.\n\nBei Fragen erreichen Sie mich unter 0221 123456.\n\nViele Grüße\nJonas Becker"
+    },
+    "mistakes": [
+      {
+        "title": "Rechnung an die falsche Person",
+        "text": "Ihr Ansprechpartner bezahlt oft nicht selbst. Fragen Sie nach der Rechnungsadresse der Buchhaltung."
+      },
+      {
+        "title": "Word-Datei statt PDF",
+        "text": "Eine Word-Datei sieht beim Kunden anders aus und lässt sich ändern. Schicken Sie immer ein PDF."
+      },
+      {
+        "title": "Die Übergangsfrist übersehen",
+        "text": "Ab 2027 bzw. 2028 reicht ein PDF an deutsche Geschäftskunden nicht mehr. Prüfen Sie rechtzeitig, welche Frist für Sie gilt."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Darf ich eine Rechnung per E-Mail schicken?",
+        "answer": "An Privatkunden ja. An Geschäftskunden im Inland ist ein PDF nur in der Übergangszeit und mit Zustimmung erlaubt; danach braucht es eine E-Rechnung."
+      },
+      {
+        "question": "Ist ein PDF eine E-Rechnung?",
+        "answer": "Nein. Eine E-Rechnung ist eine strukturierte Datei, etwa XRechnung oder ZUGFeRD."
+      },
+      {
+        "question": "Muss ich E-Rechnungen empfangen können?",
+        "answer": "Ja, seit 1. Januar 2025 jedes Unternehmen. Ein E-Mail-Postfach genügt."
+      },
+      {
+        "question": "Wie schnell muss ich die Rechnung schicken?",
+        "answer": "An Unternehmen spätestens sechs Monate nach der Leistung, besser am selben Tag."
+      }
+    ],
+    "templates": ["rechnung-freiberufler", "anzahlungsrechnung", "schlussrechnung"],
+    "tools": ["/de/tools/zahlungsziel-rechner"],
+    "related": [
+      {
+        "slug": "rechnung-schreiben",
+        "name": "Rechnung schreiben: Schritt für Schritt"
+      },
+      {
+        "slug": "offene-rechnungen",
+        "name": "Offene Rechnungen im Blick behalten"
+      }
+    ],
+    "links": [
+      {
+        "title": "Rechnung kostenlos erstellen",
+        "href": "/de/rechnung-erstellen"
+      },
+      {
+        "title": "Pflichtangaben auf der Rechnung",
+        "href": "/de/rechnung-pflichtangaben"
+      }
+    ]
+  },
+  {
+    "slug": "rechnung-als-freelancer",
+    "translation_of": "how-to-invoice-as-a-freelancer",
+    "title": "Rechnung schreiben als Freelancer: Anleitung | Invoicor",
+    "meta_description": "Rechnungen als Freelancer: Steuernummer, Kleinunternehmer oder Umsatzsteuer, Stunden oder Pauschale, Kunden im EU-Ausland und pünktliche Zahlung.",
+    "h1": "Rechnung schreiben als Freelancer",
+    "subtitle": "Was Sie als Freiberufler oder Selbstständiger vor der ersten Rechnung klären, was darauf gehört und wie Sie pünktlich bezahlt werden.",
+    "answer": "Als Freelancer schreiben Sie Rechnungen wie jedes Unternehmen: mit Ihrer Steuernummer oder USt-IdNr., fortlaufender Nummer, Leistung, Leistungsdatum und Umsatzsteuer, falls Sie nicht Kleinunternehmer sind. Klären Sie Preis, Abrechnungsart und Zahlungsziel vorher mit dem Kunden, und schreiben Sie das Fälligkeitsdatum auf die Rechnung.",
+    "sections": [
+      {
+        "id": "vorher",
+        "heading": "Bevor Sie anfangen: die Grundlagen",
+        "paragraphs": [
+          "Vor der ersten Rechnung brauchen Sie eine Steuernummer vom Finanzamt; die bekommen Sie mit der Anmeldung Ihrer Selbstständigkeit. Für Kunden in der EU beantragen Sie zusätzlich eine USt-IdNr. beim Bundeszentralamt für Steuern.",
+          "Entscheiden Sie außerdem, ob Sie die Kleinunternehmerregelung nutzen. Seit 2025 gilt sie, wenn Ihr Umsatz im Vorjahr höchstens 25.000 € betrug und im laufenden Jahr 100.000 € nicht übersteigt. Dann weisen Sie keine Umsatzsteuer aus, müssen aber auf die Befreiung hinweisen."
+        ],
+        "points": []
+      },
+      {
+        "id": "vom-kunden",
+        "heading": "Was Sie vom Kunden brauchen",
+        "paragraphs": ["Fragen Sie beim Start des Projekts, nicht erst bei der Rechnung:"],
+        "points": [
+          {
+            "title": "Die genaue Rechnungsanschrift",
+            "text": "Firmenname und Anschrift, wie sie in der Buchhaltung stehen."
+          },
+          {
+            "title": "Eine Bestell- oder Referenznummer",
+            "text": "Viele Unternehmen zahlen nur mit dieser Nummer auf der Rechnung."
+          },
+          {
+            "title": "Die E-Mail-Adresse für Rechnungen",
+            "text": "Oft eine Sammeladresse der Buchhaltung."
+          },
+          {
+            "title": "Die USt-IdNr., wenn der Kunde im EU-Ausland sitzt",
+            "text": "Für die Rechnung im Reverse-Charge-Verfahren."
+          }
+        ]
+      },
+      {
+        "id": "abrechnung",
+        "heading": "Projekt, Stunden, Tagessatz oder Pauschale",
+        "paragraphs": ["Wie Sie abrechnen, bestimmt, wie die Rechnung aussieht."],
+        "points": [],
+        "table": [
+          ["Art", "Auf der Rechnung", "Passt für"],
+          ["Projektpreis", "Eine Position mit Leistungsumfang", "Klar abgegrenzte Aufträge"],
+          ["Stunden", "Stunden × Stundensatz, gern mit Nachweis", "Offene Aufgaben, Beratung"],
+          ["Tagessatz", "Tage × Tagessatz", "Einsätze beim Kunden"],
+          ["Monatspauschale", "Ein fester Betrag pro Monat", "Laufende Betreuung"]
+        ]
+      },
+      {
+        "id": "steuer",
+        "heading": "Umsatzsteuer auf der Rechnung",
+        "paragraphs": [
+          "Sind Sie umsatzsteuerpflichtig, weisen Sie 19 % aus, für manche Leistungen 7 %. Als Kleinunternehmer schreiben Sie einen Hinweis wie „Gemäß § 19 UStG wird keine Umsatzsteuer berechnet.“ Bei Kunden im EU-Ausland gilt meist das Reverse-Charge-Verfahren: keine deutsche Umsatzsteuer, beide USt-IdNr. und der Hinweis „Steuerschuldnerschaft des Leistungsempfängers“."
+        ],
+        "points": []
+      },
+      {
+        "id": "puenktlich",
+        "heading": "Pünktlich bezahlt werden",
+        "paragraphs": [
+          "Schreiben Sie die Rechnung am Tag der Fertigstellung, setzen Sie ein konkretes Fälligkeitsdatum und erinnern Sie freundlich kurz nach Ablauf. Bei längeren Projekten schützen Abschlagsrechnungen Ihre Liquidität. Zahlt ein Geschäftskunde nicht, kommt er spätestens 30 Tage nach Fälligkeit und Zugang der Rechnung in Verzug."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "Eine Freelancer-Rechnung",
+      "intro": "Eine Texterin, umsatzsteuerpflichtig, rechnet ein Projekt plus Zusatzstunden ab.",
+      "body": "Rechnung 2026-031 · Rechnungsdatum 28.11.2026 · Leistungszeitraum 03.–21.11.2026\nIhre Referenz: Bestellung 4500-1187\n\nWebtexte zum Produktlaunch, Pauschale gemäß Angebot   1.800,00 €\nZusätzliche Korrekturrunde, 3 Std. × 85,00 €          255,00 €\n\nNettobetrag 2.055,00 € · USt 19 % 390,45 € · Gesamt 2.445,45 €\nZahlbar bis 28.12.2026 auf IBAN DE12 3704 0044 0532 0130 00.\nSteuernummer 215/5123/4567"
+    },
+    "mistakes": [
+      {
+        "title": "Kein Hinweis als Kleinunternehmer",
+        "text": "Ohne den Hinweis auf § 19 UStG wirkt eine Rechnung ohne Umsatzsteuer fehlerhaft, und Kunden fragen nach."
+      },
+      {
+        "title": "Zusatzarbeit im Pauschalpreis verstecken",
+        "text": "Erhöhen Sie nicht die Pauschale, sondern führen Sie Zusatzstunden als eigene Position auf."
+      },
+      {
+        "title": "Rechnungen sammeln und spät schicken",
+        "text": "Wer erst am Quartalsende abrechnet, wartet entsprechend länger auf sein Geld."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Brauche ich als Freelancer eine Steuernummer für die Rechnung?",
+        "answer": "Ja, Ihre Steuernummer oder Ihre USt-IdNr. gehört auf jede Rechnung."
+      },
+      {
+        "question": "Muss ich als Freelancer Umsatzsteuer berechnen?",
+        "answer": "Ja, es sei denn, Sie sind Kleinunternehmer nach § 19 UStG: Vorjahresumsatz bis 25.000 €, laufendes Jahr bis 100.000 €."
+      },
+      {
+        "question": "Wie rechne ich mit Kunden im EU-Ausland ab?",
+        "answer": "Meist ohne deutsche Umsatzsteuer, mit beiden USt-IdNr. und dem Hinweis auf die Steuerschuldnerschaft des Leistungsempfängers."
+      },
+      {
+        "question": "Stunden oder Pauschale?",
+        "answer": "Pauschalen für klar abgegrenzte Aufträge, Stunden für offene Aufgaben. Beides lässt sich auf einer Rechnung kombinieren."
+      }
+    ],
+    "templates": [
+      "rechnung-freiberufler",
+      "stundenrechnung",
+      "rechnung-grafikdesigner",
+      "kleinunternehmer-rechnung"
+    ],
+    "tools": ["/de/tools/stundensatz-rechner", "/de/tools/stundenrechner"],
+    "related": [
+      {
+        "slug": "rechnung-schreiben",
+        "name": "Rechnung schreiben: Schritt für Schritt"
+      },
+      {
+        "slug": "zahlungsziel-30-tage",
+        "name": "Zahlungsziel 30 Tage: was es bedeutet"
+      }
+    ],
+    "links": [
+      {
+        "title": "Rechnung kostenlos erstellen",
+        "href": "/de/rechnung-erstellen"
+      },
+      {
+        "title": "Reverse-Charge-Rechnung an EU-Kunden",
+        "href": "/de/reverse-charge-rechnung"
+      }
+    ]
+  },
+  {
+    "slug": "rechnung-mit-dem-iphone",
+    "translation_of": "how-to-make-an-invoice-on-iphone",
+    "title": "Rechnung mit dem iPhone schreiben: 3 Wege | Invoicor",
+    "meta_description": "Rechnung am iPhone schreiben: mit einer Numbers-Vorlage, einem kostenlosen Generator in Safari oder einer Rechnungs-App. Was jeweils passt.",
+    "h1": "Rechnung mit dem iPhone schreiben",
+    "subtitle": "Drei Wege, eine Rechnung auf dem iPhone zu erstellen, was jeder kann und was Sie vorher einrichten.",
+    "answer": "Am iPhone erstellen Sie eine Rechnung mit einer Vorlage in Numbers, mit einem kostenlosen Generator im Browser oder mit einer Rechnungs-App. Für einzelne Rechnungen reicht der Generator; wer regelmäßig abrechnet, spart mit einer App Zeit, weil sie Kunden, Artikel und Rechnungsnummern speichert.",
+    "sections": [
+      {
+        "id": "numbers",
+        "heading": "Weg 1: eine Vorlage in Numbers",
+        "paragraphs": [
+          "Apples Numbers bringt Rechnungsvorlagen mit. Sie tragen Ihre Angaben ein, ändern die Positionen und exportieren ein PDF. Das kostet nichts, aber Summen, Umsatzsteuer und Nummern pflegen Sie selbst, und auf dem kleinen Bildschirm ist das mühsam."
+        ],
+        "points": []
+      },
+      {
+        "id": "generator",
+        "heading": "Weg 2: ein kostenloser Generator in Safari",
+        "paragraphs": [
+          "Ein Online-Generator wie der von Invoicor läuft im Browser: Sie füllen ein Formular aus, die Rechnung rechnet Summen und Umsatzsteuer selbst und gibt ein PDF aus. Ohne Anmeldung, ideal für die gelegentliche Rechnung. Speichern Sie jede PDF selbst, denn der Generator ist kein Archiv."
+        ],
+        "points": []
+      },
+      {
+        "id": "app",
+        "heading": "Weg 3: eine Rechnungs-App",
+        "paragraphs": [
+          "Eine App speichert Kunden, Artikel und Ihre Nummernfolge, sodass die nächste Rechnung in einer Minute fertig ist. Invoicor zeigt außerdem, welche Rechnungen bezahlt, offen oder überfällig sind, und schickt das PDF direkt per Mail oder Nachricht. Bis zu einer bestimmten Zahl an Rechnungen ist sie kostenlos."
+        ],
+        "points": []
+      },
+      {
+        "id": "vergleich",
+        "heading": "Welcher Weg passt",
+        "paragraphs": ["Die Wahl hängt davon ab, wie oft Sie Rechnungen schreiben."],
+        "points": [],
+        "table": [
+          ["Weg", "Gut für", "Grenze"],
+          ["Numbers", "Wer schon mit Numbers arbeitet", "Summen und Nummern von Hand"],
+          ["Generator in Safari", "Gelegentliche Rechnungen", "Kein Archiv, keine Kundenliste"],
+          ["Rechnungs-App", "Regelmäßige Rechnungen", "Ab einer bestimmten Menge kostenpflichtig"]
+        ]
+      },
+      {
+        "id": "einrichten",
+        "heading": "Was Sie vorher einrichten",
+        "paragraphs": [
+          "Egal welcher Weg: Legen Sie einmal Ihre Firmendaten an, also Name, Anschrift, Steuernummer oder USt-IdNr. und Bankverbindung, dazu ein Logo und Ihren Nummernkreis, etwa 2026-001. Prüfen Sie den Steuersatz, meist 19 %, oder den Hinweis als Kleinunternehmer. An deutsche Geschäftskunden reicht ein PDF nur noch in der Übergangszeit; danach braucht es eine E-Rechnung, die Invoicor nicht erstellt."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "Eine Rechnung unterwegs",
+      "intro": "Eine Gebäudereinigung rechnet direkt nach dem Einsatz beim Kunden ab.",
+      "body": "1. Kunde aus der Liste wählen: Hausverwaltung Sommer GmbH.\n2. Gespeicherte Artikel antippen: „Treppenhausreinigung, monatlich“ 1 × 180,00 €, „Fensterreinigung Eingang“ 1 × 26,00 €.\n3. Die App rechnet: 206,00 € netto, 39,14 € USt, 245,14 € gesamt, Nummer 2026-118, zahlbar in 14 Tagen.\n4. PDF per Mail an die Rechnungsadresse schicken, Status: offen."
+    },
+    "mistakes": [
+      {
+        "title": "Nummern von Hand vergeben",
+        "text": "Unterwegs vergisst man schnell, welche Nummer zuletzt dran war. Eine App vergibt sie fortlaufend."
+      },
+      {
+        "title": "Keine Kopie behalten",
+        "text": "Rechnungen aus einem Generator müssen Sie selbst ablegen; aufbewahren müssen Sie sie acht Jahre."
+      },
+      {
+        "title": "Firmendaten jedes Mal neu tippen",
+        "text": "Tippfehler bei IBAN oder Steuernummer kosten Zeit. Legen Sie die Daten einmal an."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Kann ich am iPhone eine Rechnung kostenlos schreiben?",
+        "answer": "Ja, mit Numbers oder einem kostenlosen Generator im Browser. Viele Apps haben auch einen Gratisplan."
+      },
+      {
+        "question": "Ist eine Rechnung vom iPhone gültig?",
+        "answer": "Ja, wenn alle Pflichtangaben darauf stehen. Das Gerät spielt keine Rolle."
+      },
+      {
+        "question": "Kann ich die Rechnung direkt vom iPhone schicken?",
+        "answer": "Ja, als PDF per E-Mail oder Nachricht. An deutsche Geschäftskunden ist ein PDF nur in der Übergangszeit erlaubt."
+      },
+      {
+        "question": "Braucht Invoicor ein Konto?",
+        "answer": "Der Generator im Browser nicht. Die App speichert Ihre Daten in einem Konto, damit nichts verloren geht."
+      }
+    ],
+    "templates": [
+      "rechnung-freiberufler",
+      "rechnung-heizung-sanitaer",
+      "rechnung-gebaeudereinigung"
+    ],
+    "tools": ["/de/tools/mehrwertsteuer-rechner"],
+    "related": [
+      {
+        "slug": "rechnung-schreiben",
+        "name": "Rechnung schreiben: Schritt für Schritt"
+      },
+      {
+        "slug": "rechnung-versenden",
+        "name": "Rechnung versenden"
+      }
+    ],
+    "links": [
+      {
+        "title": "Rechnung kostenlos erstellen",
+        "href": "/de/rechnung-erstellen"
+      }
+    ]
+  },
+  {
+    "slug": "offene-rechnungen",
+    "translation_of": "how-to-track-invoices",
+    "title": "Offene Rechnungen im Blick behalten: so geht's | Invoicor",
+    "meta_description": "Offene Posten im Griff: welche Rechnungsstatus zählen, drei Wege zur Übersicht, eine Routine für zehn Minuten pro Woche und was Sie aufbewahren müssen.",
+    "h1": "Offene Rechnungen im Blick behalten",
+    "subtitle": "Welche Rechnungen bezahlt, offen oder überfällig sind: welche Status zählen, wie Sie den Überblick behalten und was Sie aufbewahren müssen.",
+    "answer": "Führen Sie zu jeder Rechnung einen Status: Entwurf, versendet, bezahlt oder überfällig. Prüfen Sie einmal pro Woche die offenen Posten gegen Ihr Bankkonto und erinnern Sie bei Überfälligem sofort. Mit fortlaufenden Nummern und acht Jahren Aufbewahrung ist auch das Finanzamt zufrieden.",
+    "sections": [
+      {
+        "id": "status",
+        "heading": "Die Status, die zählen",
+        "paragraphs": ["Mehr als vier Status braucht kaum jemand:"],
+        "points": [
+          {
+            "title": "Entwurf",
+            "text": "Noch nicht verschickt; die Nummer ist reserviert, aber die Rechnung noch nicht beim Kunden."
+          },
+          {
+            "title": "Versendet",
+            "text": "Beim Kunden, das Zahlungsziel läuft."
+          },
+          {
+            "title": "Bezahlt",
+            "text": "Geld auf dem Konto, mit Datum."
+          },
+          {
+            "title": "Überfällig",
+            "text": "Zahlungsziel abgelaufen, kein Geldeingang: Zeit für eine Erinnerung."
+          }
+        ]
+      },
+      {
+        "id": "wege",
+        "heading": "Drei Wege zur Übersicht",
+        "paragraphs": ["Wie Sie Buch führen, hängt von der Zahl Ihrer Rechnungen ab."],
+        "points": [],
+        "table": [
+          ["Weg", "Gut für", "Grenze"],
+          [
+            "Tabelle in Excel oder Numbers",
+            "Wenige Rechnungen im Monat",
+            "Status von Hand pflegen"
+          ],
+          ["Rechnungs-App", "Regelmäßige Rechnungen", "Kostet ab einer bestimmten Menge"],
+          [
+            "Buchhaltungssoftware",
+            "Mit Bankabgleich und Steuerberater",
+            "Mehr Aufwand beim Einrichten"
+          ]
+        ]
+      },
+      {
+        "id": "routine",
+        "heading": "Eine Routine für zehn Minuten pro Woche",
+        "paragraphs": [
+          "Suchen Sie sich einen festen Termin, etwa Freitagmorgen. Gleichen Sie die Zahlungseingänge auf dem Konto mit Ihren offenen Rechnungen ab und markieren Sie, was bezahlt ist. Für alles, was überfällig ist, schicken Sie eine freundliche Erinnerung mit Rechnungsnummer, Betrag und Datum.",
+          "Teilzahlungen notieren Sie mit Betrag und Datum, damit der Restbetrag klar ist. Und neue Aufträge stellen Sie in Rechnung, sobald sie fertig sind, damit nichts liegen bleibt."
+        ],
+        "points": []
+      },
+      {
+        "id": "nummern-aufbewahrung",
+        "heading": "Nummern und Aufbewahrung",
+        "paragraphs": [
+          "Rechnungsnummern müssen fortlaufend und einmalig sein; eine stornierte Rechnung löschen Sie nicht, sondern korrigieren sie mit einer neuen Rechnung oder einer Stornorechnung. Ausgestellte Rechnungen bewahren Sie acht Jahre auf, gerechnet ab Ende des Jahres, in dem sie ausgestellt wurden (§ 14b UStG)."
+        ],
+        "points": []
+      },
+      {
+        "id": "langsame-zahler",
+        "heading": "Langsame Zahler erkennen",
+        "paragraphs": [
+          "Ihre Liste zeigt mit der Zeit, wer regelmäßig spät zahlt. Für diese Kunden lohnen kürzere Zahlungsziele, eine Anzahlung vor dem Auftrag oder Skonto für schnelle Zahlung. Zahlt ein Geschäftskunde gar nicht, kommt er spätestens 30 Tage nach Fälligkeit und Zugang der Rechnung in Verzug, und Sie können Verzugszinsen und 40 € Pauschale verlangen."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "Eine einfache Übersicht",
+      "intro": "Die offenen Posten eines kleinen Betriebs am 28.11.2026.",
+      "body": "Nr.       Kunde                    Betrag     Fällig       Status\n2026-112  Hausverwaltung Sommer    245,14 €   12.11.2026   überfällig (16 Tage)\n2026-115  Krüger, Dana             380,80 €   07.12.2026   versendet\n2026-117  Café Nord GmbH         1.190,00 €   28.12.2026   versendet\n2026-110  Becker Immobilien        595,00 €   20.11.2026   bezahlt am 18.11.2026"
+    },
+    "mistakes": [
+      {
+        "title": "Nur auf das Postfach schauen",
+        "text": "Gesendete E-Mails sagen nichts über Zahlungen. Gleichen Sie mit dem Kontoauszug ab."
+      },
+      {
+        "title": "Zu lange mit der Erinnerung warten",
+        "text": "Je länger eine Rechnung offen ist, desto unwahrscheinlicher wird die Zahlung. Erinnern Sie kurz nach Ablauf."
+      },
+      {
+        "title": "Rechnungen löschen",
+        "text": "Eine falsche Rechnung wird storniert oder korrigiert, nicht gelöscht; sonst entsteht eine Lücke in der Nummernfolge."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Wie behalte ich offene Rechnungen im Blick?",
+        "answer": "Mit einem Status je Rechnung und einem wöchentlichen Abgleich mit dem Bankkonto, in einer Tabelle oder einer App."
+      },
+      {
+        "question": "Wie lange muss ich Rechnungen aufbewahren?",
+        "answer": "Acht Jahre ab Ende des Jahres, in dem sie ausgestellt wurden."
+      },
+      {
+        "question": "Wann ist eine Rechnung überfällig?",
+        "answer": "Sobald das Zahlungsziel abgelaufen ist und kein Geld eingegangen ist."
+      },
+      {
+        "question": "Darf ich eine falsche Rechnung löschen?",
+        "answer": "Nein. Sie stornieren oder korrigieren sie mit einem neuen Beleg, damit die Nummernfolge vollständig bleibt."
+      }
+    ],
+    "templates": ["dauerrechnung", "rechnung-freiberufler", "schlussrechnung"],
+    "tools": ["/de/tools/zahlungsziel-rechner", "/de/tools/rechnungsnummer-generator"],
+    "related": [
+      {
+        "slug": "zahlungsziel-30-tage",
+        "name": "Zahlungsziel 30 Tage: was es bedeutet"
+      },
+      {
+        "slug": "rechnung-versenden",
+        "name": "Rechnung versenden"
+      }
+    ],
+    "links": [
+      {
+        "title": "Rechnung kostenlos erstellen",
+        "href": "/de/rechnung-erstellen"
+      },
+      {
+        "title": "Gutschrift erstellen",
+        "href": "/de/gutschrift-erstellen"
+      }
+    ]
+  }
+]

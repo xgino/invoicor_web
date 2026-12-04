@@ -20,7 +20,7 @@
 
 ## T1–T20 in German
 
-[ ] Trade templates 1–20 (built) · 7/9 live in de
+[x] Trade templates 1–20 (built) · 8/8 live in de
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
@@ -49,7 +49,7 @@
 
 ### T5-de · /templates/handyman → German
 
-- [ ] **Live in de**: /de/vorlagen/rechnung-hausmeisterservice
+- [x] **Live in de**: /de/vorlagen/rechnung-hausmeisterservice
 - **English page:** [handyman invoice template](https://invoicor.com/templates/handyman) (live: use it as the source)
 - **Search words:** "[handyman, in German] Rechnung Vorlage"
 - **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -98,12 +98,7 @@
 
 - ~~**T17-de** /templates/tutoring~~ skipped in de: parked 2026-11-28 (demand gate, de): no German pages (only AT/CH)
 
-### T18-de · /templates/catering → German
-
-- [ ] **Live in de**: /de/vorlagen/rechnung-catering
-- **English page:** [catering invoice template](https://invoicor.com/templates/catering) (live: use it as the source)
-- **Search words:** "[catering, in German] Rechnung Vorlage"
-- **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**T18-de** /templates/catering~~ skipped in de: parked 2026-11-30 (demand gate, de): since 1 January 2026 food is 7 % and drinks 19 %, so a catering invoice needs two rates, and Invoicor has one tax rate per invoice (same as I15-de)
 
 - ~~**T19-de** /templates/moving~~ skipped in de: parked 2026-11-28 (demand gate, de): no dedicated pages
 
@@ -111,7 +106,7 @@
 
 ## T21–T35 in German
 
-[ ] Trade templates 21–35 (built) · 1/3 live in de
+[x] Trade templates 21–35 (built) · 3/3 live in de
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
@@ -134,14 +129,14 @@
 
 ### T27-de · /templates/drywall → German
 
-- [ ] **Live in de**: /de/vorlagen/rechnung-trockenbau
+- [x] **Live in de**: /de/vorlagen/rechnung-trockenbau
 - **English page:** [drywall invoice template](https://invoicor.com/templates/drywall) (live: use it as the source)
 - **Search words:** "[drywall, in German] Rechnung Vorlage"
 - **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### T28-de · /templates/masonry → German
 
-- [ ] **Live in de**: /de/vorlagen/rechnung-maurer
+- [x] **Live in de**: /de/vorlagen/rechnung-maurer
 - **English page:** [masonry invoice template](https://invoicor.com/templates/masonry) (live: use it as the source)
 - **Search words:** "[masonry, in German] Rechnung Vorlage"
 - **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -162,7 +157,7 @@
 
 ## T36–T50 in German
 
-[ ] Trade templates 36–50 (built) · 2/3 live in de
+[x] Trade templates 36–50 (built) · 3/3 live in de
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
@@ -180,7 +175,7 @@
 
 ### T42-de · /templates/dj → German
 
-- [ ] **Live in de**: /de/vorlagen/rechnung-dj
+- [x] **Live in de**: /de/vorlagen/rechnung-dj
 - **English page:** [dj invoice template](https://invoicor.com/templates/dj) (live: use it as the source)
 - **Search words:** "[dj, in German] Rechnung Vorlage"
 - **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -886,137 +881,51 @@
 
 ## T141–T156 in German
 
-[ ] Trades with demand of their own: auto repair, auto body, architect … · 0/16 live in de
+[x] Trades with demand of their own: auto repair, auto body, architect … · 2/2 live in de
 
 - **For every template page:** A sample invoice in the local currency and number format with the local VAT line (or the small-business note), local trade words, prices and habits of that market; the local hub and generator links.
 
 ### T141-de · /templates/auto-repair → German
 
-- [ ] **Live in de**
-- **English page:** [auto repair invoice template](../templates.md#t141--templatesauto-repair) (planned: write the English page first)
+- [x] **Live in de**: /de/vorlagen/rechnung-kfz-werkstatt
+- **English page:** [auto repair invoice template](https://invoicor.com/templates/auto-repair) (live: use it as the source)
 - **Search words:** "[auto repair, in German] Rechnung Vorlage"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Shop or mobile mechanic: parts with part numbers (new, used, OEM or aftermarket), labor by book hours vs actual hours, diagnostic fee, shop supplies fee, the vehicle (year, make, model, VIN, odometer in and out), parts and labor warranty, old parts returned; some states require itemized repair invoices (hedge; e.g. California BAR: cite and date). When it goes live, move the mechanic content off /templates/auto-detailing.
 - **Don't:** Detailing (/templates/auto-detailing); body and paint (/templates/auto-body).
 
-### T142-de · /templates/auto-body → German
+- ~~**T142-de** /templates/auto-body~~ skipped in de: parked 2026-11-30 (demand gate, de): no own demand; the Kfz template covers it
 
-- [ ] **Live in de**
-- **English page:** [auto body invoice template](../templates.md#t142--templatesauto-body) (planned: write the English page first)
-- **Search words:** "[auto body, in German] Rechnung Vorlage"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Collision and paint: the insurance claim number and adjuster, the estimate vs supplements, the deductible the customer pays vs the insurer's share, paint and materials per hour, frame time, sublet work (glass, alignment), refinish hours. Sample: an insured repair with a $500 deductible.
-- **Don't:** Mechanical repair (/templates/auto-repair); detailing (/templates/auto-detailing).
+- ~~**T143-de** /templates/dog-grooming~~ skipped in de: parked 2026-11-30 (demand gate, de): no demand; a counter trade (TSE)
 
-### T143-de · /templates/dog-grooming → German
+- ~~**T144-de** /templates/hair-salon~~ skipped in de: parked 2026-11-30 (demand gate, de): walk-in trade on a till with TSE; invoices are rare
 
-- [ ] **Live in de**
-- **English page:** [dog grooming invoice template](../templates.md#t143--templatesdog-grooming) (planned: write the English page first)
-- **Search words:** "[dog grooming, in German] Rechnung Vorlage"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per dog by size and coat (bath, full groom, hand strip), add-ons (nails, teeth, de-shedding, flea bath), matting and behaviour surcharges, the mobile van fee, no-show policy, a multi-dog discount. Sample: two dogs.
-- **Don't:** Pet sitting and walking (/templates/pet-sitting); training (/templates/dog-training).
+- ~~**T145-de** /templates/architect~~ skipped in de: parked 2026-11-30 (demand gate, de): fees follow the HOAI (prüffähige Honorarrechnung by Leistungsphase) and many clients are businesses with e-invoicing from 2027/2028; a careful page would need HOAI support
 
-### T144-de · /templates/hair-salon → German
+- ~~**T146-de** /templates/real-estate~~ skipped in de: parked 2026-11-30 (demand gate, de): weak invoice demand; regulated commission (§656c BGB)
 
-- [ ] **Live in de**
-- **English page:** [hair salon invoice template](../templates.md#t144--templateshair-salon) (planned: write the English page first)
-- **Search words:** "[hair salon, in German] Rechnung Vorlage"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): When a salon or stylist invoices instead of ringing up at the till: bridal and event hair on location, B2B work (shoots, theatre), weekly booth or chair rent the owner invoices to renters, product sales taxed apart. Say plainly that everyday salon sales are till receipts. Sample: 4 weeks of booth rent + a wedding party.
-- **Don't:** Makeup (/templates/makeup-artist); barbering (/templates/barber).
+- ~~**T147-de** /templates/equipment-rental~~ skipped in de: parked 2026-11-30 (demand gate, de): generic results; mostly business clients
 
-### T145-de · /templates/architect → German
+- ~~**T148-de** /templates/private-investigator~~ skipped in de: parked 2026-11-30 (demand gate, de): no template demand
 
-- [ ] **Live in de**
-- **English page:** [architect invoice template](../templates.md#t145--templatesarchitect) (planned: write the English page first)
-- **Search words:** "[architect, in German] Rechnung Vorlage"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Fees by phase (schematic design, design development, construction documents, bidding, construction administration) as a % of a fixed fee or of construction cost, or hourly; reimbursables at cost or with a multiplier; additional services by agreement. Sample: phase 2 at 40% of a $30,000 fee. Fee rules vary by country (Germany's HOAI: the local version; hedge).
-- **Don't:** Interior design (/templates/interior-design); construction billing (/templates/construction-progress-invoice).
+- ~~**T149-de** /templates/phone-repair~~ skipped in de: parked 2026-11-30 (demand gate, de): no demand; counter sales with TSE
 
-### T146-de · /templates/real-estate → German
-
-- [ ] **Live in de**
-- **English page:** [real estate invoice template](../templates.md#t146--templatesreal-estate) (planned: write the English page first)
-- **Search words:** "[real estate, in German] Rechnung Vorlage"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Agents and brokers invoicing a brokerage, a seller or a developer: the property, sale price, commission rate and split (agent and brokerage, co-op), referral fees, closing date; or flat-fee services. Who pays and how much is negotiated and varies by state and country (US: buyer-agent pay since the 2024 NAR settlement: cite and date). Sample: a 2.5% side on a $400,000 sale, a 70/30 split.
-- **Don't:** Property management (/templates/property-management); rent (/templates/rent); the math (the commission calculator).
-
-### T147-de · /templates/equipment-rental → German
-
-- [ ] **Live in de**
-- **English page:** [equipment rental invoice template](../templates.md#t147--templatesequipment-rental) (planned: write the English page first)
-- **Search words:** "[equipment rental, in German] Rechnung Vorlage"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Construction and tool rental: day, week and 4-week rates (and when the cheaper rate applies), delivery and pickup, fuel and cleaning charges, damage waiver, hour meter in and out, the deposit, late returns. Sample: a mini excavator for 9 days (a week + 2 days).
-- **Don't:** Party and event rentals (/templates/party-rentals); photo booths (/templates/photo-booth-rental).
-
-### T148-de · /templates/private-investigator → German
-
-- [ ] **Live in de**
-- **English page:** [private investigator invoice template](../templates.md#t148--templatesprivate-investigator) (planned: write the English page first)
-- **Search words:** "[private investigator, in German] Rechnung Vorlage"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A retainer, then hourly: surveillance hours, report writing, mileage, database search fees, court time; the licence number many US states require on documents (hedge per state); describe the work without exposing the subject. Sample: 12 h surveillance, 2 h report, 140 miles, database fees.
-- **Don't:** Security guards (/templates/security-guard).
-
-### T149-de · /templates/phone-repair → German
-
-- [ ] **Live in de**
-- **English page:** [phone repair invoice template](../templates.md#t149--templatesphone-repair) (planned: write the English page first)
-- **Search words:** "[phone repair, in German] Rechnung Vorlage"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per repair: the device (model, IMEI or serial), the fault, parts (OEM or aftermarket screen, battery), labor or a flat price, a diagnostic fee if not repaired, the part's warranty, data-loss and water-damage disclaimers. Sample: a screen + battery.
-- **Don't:** IT support for businesses (/templates/it-services); appliance repair (/templates/appliance-repair).
-
-### T150-de · /templates/furniture-assembly → German
-
-- [ ] **Live in de**
-- **English page:** [furniture assembly invoice template](../templates.md#t150--templatesfurniture-assembly) (planned: write the English page first)
-- **Search words:** "[furniture assembly, in German] Rechnung Vorlage"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per item (bed, wardrobe, desk: the box's piece count as a guide) or hourly with a minimum, wall anchoring, packaging removal, travel; client-supplied items and missing parts in the terms. Sample: 4 items for a move-in.
-- **Don't:** Handyman work in general (/templates/handyman); custom furniture making (/templates/custom-furniture).
-
-### T151-de · /templates/upholstery → German
-
-- [ ] **Live in de**
-- **English page:** [upholstery invoice template](../templates.md#t151--templatesupholstery) (planned: write the English page first)
-- **Search words:** "[upholstery, in German] Rechnung Vorlage"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Labor per piece by type (dining seat, armchair, sofa), fabric by the yard or metre (supplied, or the customer's own with a COM fee), foam and webbing, pickup and delivery, a deposit for the fabric. Sample: a sofa + 6 dining seats.
-- **Don't:** Furniture making (/templates/custom-furniture).
+- ~~**T151-de** /templates/upholstery~~ skipped in de: parked 2026-11-30 (demand gate, de): thin demand
 
 ### T152-de · /templates/life-coaching → German
 
-- [ ] **Live in de**
-- **English page:** [life coach invoice template](../templates.md#t152--templateslife-coaching) (planned: write the English page first)
+- [x] **Live in de**: /de/vorlagen/rechnung-coaching
+- **English page:** [life coach invoice template](https://invoicor.com/templates/life-coaching) (live: use it as the source)
 - **Search words:** "[life coach, in German] Rechnung Vorlage"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Packages (6 or 12 sessions), single sessions, programmes paid in instalments, cancellation and no-show rules, VAT on coaching (hedge). Not therapy: no health claims. Sample: a 6-session package in 2 instalments.
 - **Don't:** Business consulting (/templates/consulting); therapy (/templates/therapy); sports coaching (/templates/sports-coaching).
 
-### T153-de · /templates/bartending → German
+- ~~**T153-de** /templates/bartending~~ skipped in de: parked 2026-11-30 (demand gate, de): no demand; 7/19 % mix
 
-- [ ] **Live in de**
-- **English page:** [bartending invoice template](../templates.md#t153--templatesbartending) (planned: write the English page first)
-- **Search words:** "[bartending, in German] Rechnung Vorlage"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Event bartending: hours × bartenders with a minimum, setup and breakdown, a bar package per guest when the bartender supplies the drinks (licensing rules vary: hedge), mixers and ice, glassware rental, travel, a gratuity line. Sample: a 120-guest wedding, 2 bartenders, 5 hours.
-- **Don't:** Catering food service (/templates/catering).
+- ~~**T154-de** /templates/plastering~~ skipped in de: parked 2026-11-30 (demand gate, de): thin; covered by the Maler and Maurer templates
 
-### T154-de · /templates/plastering → German
+- ~~**T155-de** /templates/concrete~~ skipped in de: parked 2026-11-30 (demand gate, de): thin; covered by the Maurer template
 
-- [ ] **Live in de**
-- **English page:** [plastering invoice template](../templates.md#t154--templatesplastering) (planned: write the English page first)
-- **Search words:** "[plastering, in German] Rechnung Vorlage"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Skim coat vs full replaster by area, patching per item, ceilings and coving, drying time between coats, materials (bags, beads), access and scaffolding; UK and EU plastering, US stucco and veneer plaster. Sample: replaster a room and skim the ceiling.
-- **Don't:** Drywall hanging and taping (/templates/drywall).
-
-### T155-de · /templates/concrete → German
-
-- [ ] **Live in de**
-- **English page:** [concrete invoice template](../templates.md#t155--templatesconcrete) (planned: write the English page first)
-- **Search words:** "[concrete, in German] Rechnung Vorlage"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Flatwork: slab or driveway by square foot and thickness, cubic yards poured, rebar or mesh, forms, finish (broom, stamped, exposed aggregate), removing the old slab, pump-truck and short-load fees, curing time. Sample: a 600 sq ft driveway.
-- **Don't:** Brick, block and stone (/templates/masonry); the volume math (/tools/concrete-cost-calculator).
-
-### T156-de · /templates/event-venue → German
-
-- [ ] **Live in de**
-- **English page:** [event venue invoice template](../templates.md#t156--templatesevent-venue) (planned: write the English page first)
-- **Search words:** "[event venue, in German] Rechnung Vorlage"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Venue hire: date and hours (setup and breakdown time), the fee by day or hour, a food and beverage minimum, service charge vs gratuity, security and cleaning fees, the damage deposit, the payment schedule (deposit at booking, balance before the event). Sample: a Saturday wedding.
-- **Don't:** Event planning (/templates/event-planning); party rentals (/templates/party-rentals).
+- ~~**T156-de** /templates/event-venue~~ skipped in de: parked 2026-11-30 (demand gate, de): no demand; VAT-exempt rent next to 7/19 % catering
 
 ## T157–T174 in German
 
@@ -2246,322 +2155,202 @@
 
 ## I1–I20 in German
 
-[ ] Industry pages 1–20 (built) · 0/20 live in de
+[x] Industry pages 1–20 (built) · 11/11 live in de
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
 ### I1-de · /industries/plumbers-hvac → German
 
-- [ ] **Live in de**
+- [x] **Live in de**: /de/branchen/rechnungsprogramm-shk
 - **English page:** [invoice app for plumbers](https://invoicor.com/industries/plumbers-hvac) (live: use it as the source)
 - **Search words:** "Rechnungsprogramm für [plumbers, in German]"
 - **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### I2-de · /industries/freelance-designers → German
 
-- [ ] **Live in de**
+- [x] **Live in de**: /de/branchen/rechnungsprogramm-grafikdesigner
 - **English page:** [invoicing app for freelance designers](https://invoicor.com/industries/freelance-designers) (live: use it as the source)
 - **Search words:** "Rechnungsprogramm für [invoicing app for freelance designers, in German]"
 - **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### I3-de · /industries/landscaping-lawn-care → German
 
-- [ ] **Live in de**
+- [x] **Live in de**: /de/branchen/rechnungsprogramm-garten-landschaftsbau
 - **English page:** [landscaping invoicing software](https://invoicor.com/industries/landscaping-lawn-care) (live: use it as the source)
 - **Search words:** "Rechnungsprogramm für [landscaping invoicing software, in German]"
 - **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### I4-de · /industries/electricians → German
 
-- [ ] **Live in de**
+- [x] **Live in de**: /de/branchen/rechnungsprogramm-elektriker
 - **English page:** [invoice app for electricians](https://invoicor.com/industries/electricians) (live: use it as the source)
 - **Search words:** "Rechnungsprogramm für [electricians, in German]"
 - **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### I5-de · /industries/general-contractors → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for contractors](https://invoicor.com/industries/general-contractors) (live: use it as the source)
-- **Search words:** "Rechnungsprogramm für [contractors, in German]"
-- **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I5-de** /industries/general-contractors~~ skipped in de: parked 2026-11-28 (demand gate, de): very strong head term owned by big software brands and comparison sites; a general German head page (LO) should own it, not an industry page
 
 ### I6-de · /industries/photographers-videographers → German
 
-- [ ] **Live in de**
+- [x] **Live in de**: /de/branchen/rechnungsprogramm-fotografen
 - **English page:** [invoicing software for photographers](https://invoicor.com/industries/photographers-videographers) (live: use it as the source)
 - **Search words:** "Rechnungsprogramm für [invoicing software for photographers, in German]"
 - **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### I7-de · /industries/consultants-coaches → German
 
-- [ ] **Live in de**
+- [x] **Live in de**: /de/branchen/rechnungsprogramm-berater-coaches
 - **English page:** [invoicing software for consultants](https://invoicor.com/industries/consultants-coaches) (live: use it as the source)
 - **Search words:** "Rechnungsprogramm für [invoicing software for consultants, in German]"
 - **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### I8-de · /industries/cleaning-services → German
 
-- [ ] **Live in de**
+- [x] **Live in de**: /de/branchen/rechnungsprogramm-reinigungsfirma
 - **English page:** [invoice app for cleaning business](https://invoicor.com/industries/cleaning-services) (live: use it as the source)
 - **Search words:** "Rechnungsprogramm für [cleaning business, in German]"
 - **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### I9-de · /industries/personal-trainers → German
 
-- [ ] **Live in de**
+- [x] **Live in de**: /de/branchen/rechnungsprogramm-personal-trainer
 - **English page:** [invoicing for personal trainers](https://invoicor.com/industries/personal-trainers) (live: use it as the source)
 - **Search words:** "Rechnungsprogramm für [invoicing for personal trainers, in German]"
 - **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### I10-de · /industries/auto-detailing-mechanics → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for mechanics](https://invoicor.com/industries/auto-detailing-mechanics) (live: use it as the source)
-- **Search words:** "Rechnungsprogramm für [mechanics, in German]"
-- **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I10-de** /industries/auto-detailing-mechanics~~ skipped in de: parked 2026-11-28 (demand gate, de): strong but workshops need parts and vehicle records (weak fit for an invoice app); mobile Fahrzeugaufbereitung has no search demand
 
 ### I11-de · /industries/roofers → German
 
-- [ ] **Live in de**
+- [x] **Live in de**: /de/branchen/rechnungsprogramm-dachdecker
 - **English page:** [roofing invoice app](https://invoicor.com/industries/roofers) (live: use it as the source)
 - **Search words:** "Rechnungsprogramm für [roofing invoice app, in German]"
 - **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### I12-de · /industries/painters → German
 
-- [ ] **Live in de**
+- [x] **Live in de**: /de/branchen/rechnungsprogramm-maler
 - **English page:** [invoice app for painters](https://invoicor.com/industries/painters) (live: use it as the source)
 - **Search words:** "Rechnungsprogramm für [painters, in German]"
 - **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### I13-de · /industries/web-developers → German
 
-- [ ] **Live in de**
+- [x] **Live in de**: /de/branchen/rechnungsprogramm-webdesigner
 - **English page:** [invoice app for freelance developers](https://invoicor.com/industries/web-developers) (live: use it as the source)
 - **Search words:** "Rechnungsprogramm für [freelance developers, in German]"
 - **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### I14-de · /industries/tutors → German
+- ~~**I14-de** /industries/tutors~~ skipped in de: parked 2026-11-28 (demand gate, de): weak: no dedicated German brand pages, only auto-generated sites
 
-- [ ] **Live in de**
-- **English page:** [invoice app for tutors](https://invoicor.com/industries/tutors) (live: use it as the source)
-- **Search words:** "Rechnungsprogramm für [tutors, in German]"
-- **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I15-de** /industries/caterers~~ skipped in de: parked 2026-11-29 (demand gate, de): since 1 January 2026 food is 7 % and drinks 19 % (Steueränderungsgesetz 2025), so nearly every event-catering invoice needs two rates, and Invoicor has one tax rate per invoice: two invoices per event is no honest pitch; revisit if per-line tax ships
 
-### I15-de · /industries/caterers → German
+- ~~**I16-de** /industries/movers~~ skipped in de: parked 2026-11-28 (demand gate, de): weak: no dedicated German brand pages, only auto-generated sites
 
-- [ ] **Live in de**
-- **English page:** [invoice app for caterers](https://invoicor.com/industries/caterers) (live: use it as the source)
-- **Search words:** "Rechnungsprogramm für [caterers, in German]"
-- **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I17-de** /industries/pest-control~~ skipped in de: parked 2026-11-28 (demand gate, de): weak: no dedicated German brand pages, only auto-generated sites
 
-### I16-de · /industries/movers → German
+- ~~**I18-de** /industries/virtual-assistants~~ skipped in de: parked 2026-11-28 (demand gate, de): weak: no dedicated German brand pages, only auto-generated sites
 
-- [ ] **Live in de**
-- **English page:** [invoice app for movers](https://invoicor.com/industries/movers) (live: use it as the source)
-- **Search words:** "Rechnungsprogramm für [movers, in German]"
-- **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I19-de** /industries/pet-care~~ skipped in de: parked 2026-11-28 (demand gate, de): weak: no dedicated German brand pages, only auto-generated sites
 
-### I17-de · /industries/pest-control → German
-
-- [ ] **Live in de**
-- **English page:** [pest control invoicing software](https://invoicor.com/industries/pest-control) (live: use it as the source)
-- **Search words:** "Rechnungsprogramm für [pest control invoicing software, in German]"
-- **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I18-de · /industries/virtual-assistants → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for virtual assistants](https://invoicor.com/industries/virtual-assistants) (live: use it as the source)
-- **Search words:** "Rechnungsprogramm für [virtual assistants, in German]"
-- **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I19-de · /industries/pet-care → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for dog walkers](https://invoicor.com/industries/pet-care) (live: use it as the source)
-- **Search words:** "Rechnungsprogramm für [dog walkers, in German]"
-- **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I20-de · /industries/hair-makeup-artists → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for makeup artists](https://invoicor.com/industries/hair-makeup-artists) (live: use it as the source)
-- **Search words:** "Rechnungsprogramm für [makeup artists, in German]"
-- **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I20-de** /industries/hair-makeup-artists~~ skipped in de: parked 2026-11-28 (demand gate, de): strong for salons, but salons need a till with TSE (Kassensystem), which Invoicor isn't; mobile Visagisten have no search demand
 
 ## I21–I32 in German
 
-[ ] Industry pages 21–32 (built) · 0/12 live in de
+[x] Industry pages 21–32 (built) · 4/4 live in de
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
 ### I21-de · /industries/carpenters → German
 
-- [ ] **Live in de**
+- [x] **Live in de**: /de/branchen/rechnungsprogramm-tischler
 - **English page:** [invoice app for carpenters](https://invoicor.com/industries/carpenters) (live: use it as the source)
 - **Search words:** "Rechnungsprogramm für [carpenters, in German]"
 - **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### I22-de · /industries/flooring-installers → German
 
-- [ ] **Live in de**
+- [x] **Live in de**: /de/branchen/rechnungsprogramm-bodenleger
 - **English page:** [invoice app for flooring installers](https://invoicor.com/industries/flooring-installers) (live: use it as the source)
 - **Search words:** "Rechnungsprogramm für [flooring installers, in German]"
 - **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### I23-de · /industries/tile-installers → German
 
-- [ ] **Live in de**
+- [x] **Live in de**: /de/branchen/rechnungsprogramm-fliesenleger
 - **English page:** [invoice app for tile installers](https://invoicor.com/industries/tile-installers) (live: use it as the source)
 - **Search words:** "Rechnungsprogramm für [tile installers, in German]"
 - **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### I24-de · /industries/masons → German
 
-- [ ] **Live in de**
+- [x] **Live in de**: /de/branchen/rechnungsprogramm-maurer
 - **English page:** [invoice app for masons](https://invoicor.com/industries/masons) (live: use it as the source)
 - **Search words:** "Rechnungsprogramm für [masons, in German]"
 - **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### I25-de · /industries/pool-service → German
+- ~~**I25-de** /industries/pool-service~~ skipped in de: parked 2026-11-28 (demand gate, de): weak: no dedicated German brand pages, only auto-generated sites
 
-- [ ] **Live in de**
-- **English page:** [invoice app for pool service companies](https://invoicor.com/industries/pool-service) (live: use it as the source)
-- **Search words:** "Rechnungsprogramm für [pool service companies, in German]"
-- **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I26-de** /industries/window-cleaners~~ skipped in de: parked 2026-11-28 (demand gate, de): weak; covered as a section of the Reinigung or GaLaBau page
 
-### I26-de · /industries/window-cleaners → German
+- ~~**I27-de** /industries/pressure-washing~~ skipped in de: parked 2026-11-28 (demand gate, de): weak: no dedicated German brand pages, only auto-generated sites
 
-- [ ] **Live in de**
-- **English page:** [invoice app for window cleaners](https://invoicor.com/industries/window-cleaners) (live: use it as the source)
-- **Search words:** "Rechnungsprogramm für [window cleaners, in German]"
-- **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I28-de** /industries/tree-service~~ skipped in de: parked 2026-11-28 (demand gate, de): weak; covered as a section of the Reinigung or GaLaBau page
 
-### I27-de · /industries/pressure-washing → German
+- ~~**I29-de** /industries/snow-removal~~ skipped in de: parked 2026-11-28 (demand gate, de): weak; covered as a section of the Reinigung or GaLaBau page
 
-- [ ] **Live in de**
-- **English page:** [invoice app for pressure washing businesses](https://invoicor.com/industries/pressure-washing) (live: use it as the source)
-- **Search words:** "Rechnungsprogramm für [pressure washing businesses, in German]"
-- **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I30-de** /industries/locksmiths~~ skipped in de: parked 2026-11-28 (demand gate, de): weak: no dedicated German brand pages, only auto-generated sites
 
-### I28-de · /industries/tree-service → German
+- ~~**I31-de** /industries/appliance-repair~~ skipped in de: parked 2026-11-28 (demand gate, de): weak: no dedicated German brand pages, only auto-generated sites
 
-- [ ] **Live in de**
-- **English page:** [invoice app for tree service companies](https://invoicor.com/industries/tree-service) (live: use it as the source)
-- **Search words:** "Rechnungsprogramm für [tree service companies, in German]"
-- **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I29-de · /industries/snow-removal → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for snow removal businesses](https://invoicor.com/industries/snow-removal) (live: use it as the source)
-- **Search words:** "Rechnungsprogramm für [snow removal businesses, in German]"
-- **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I30-de · /industries/locksmiths → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for locksmiths](https://invoicor.com/industries/locksmiths) (live: use it as the source)
-- **Search words:** "Rechnungsprogramm für [locksmiths, in German]"
-- **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I31-de · /industries/appliance-repair → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for appliance repair technicians](https://invoicor.com/industries/appliance-repair) (live: use it as the source)
-- **Search words:** "Rechnungsprogramm für [appliance repair technicians, in German]"
-- **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I32-de · /industries/junk-removal → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for junk removal businesses](https://invoicor.com/industries/junk-removal) (live: use it as the source)
-- **Search words:** "Rechnungsprogramm für [junk removal businesses, in German]"
-- **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I32-de** /industries/junk-removal~~ skipped in de: parked 2026-11-28 (demand gate, de): weak: no dedicated German brand pages, only auto-generated sites
 
 ## I33–I43 in German
 
-[ ] Industry pages 33–43 (built) · 0/11 live in de
+[x] Industry pages 33–43 (built) · 4/4 live in de
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
-### I33-de · /industries/carpet-cleaners → German
+- ~~**I33-de** /industries/carpet-cleaners~~ skipped in de: parked 2026-11-28 (demand gate, de): weak: no dedicated German brand pages, only auto-generated sites
 
-- [ ] **Live in de**
-- **English page:** [invoice app for carpet cleaners](https://invoicor.com/industries/carpet-cleaners) (live: use it as the source)
-- **Search words:** "Rechnungsprogramm für [carpet cleaners, in German]"
-- **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I34-de · /industries/interior-designers → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for interior designers](https://invoicor.com/industries/interior-designers) (live: use it as the source)
-- **Search words:** "Rechnungsprogramm für [interior designers, in German]"
-- **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I34-de** /industries/interior-designers~~ skipped in de: parked 2026-11-28 (demand gate, de): weak: no dedicated German brand pages, only auto-generated sites
 
 ### I35-de · /industries/djs → German
 
-- [ ] **Live in de**
+- [x] **Live in de**: /de/branchen/rechnungsprogramm-dj
 - **English page:** [invoice app for djs](https://invoicor.com/industries/djs) (live: use it as the source)
 - **Search words:** "Rechnungsprogramm für [djs, in German]"
 - **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### I36-de · /industries/event-planners → German
+- ~~**I36-de** /industries/event-planners~~ skipped in de: parked 2026-11-28 (demand gate, de): weak: no dedicated German brand pages, only auto-generated sites
 
-- [ ] **Live in de**
-- **English page:** [invoice app for event planners](https://invoicor.com/industries/event-planners) (live: use it as the source)
-- **Search words:** "Rechnungsprogramm für [event planners, in German]"
-- **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I37-de · /industries/florists → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for florists](https://invoicor.com/industries/florists) (live: use it as the source)
-- **Search words:** "Rechnungsprogramm für [florists, in German]"
-- **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I37-de** /industries/florists~~ skipped in de: parked 2026-11-28 (demand gate, de): weak: no dedicated German brand pages, only auto-generated sites
 
 ### I38-de · /industries/massage-therapists → German
 
-- [ ] **Live in de**
+- [x] **Live in de**: /de/branchen/rechnungsprogramm-massage
 - **English page:** [invoice app for massage therapists](https://invoicor.com/industries/massage-therapists) (live: use it as the source)
 - **Search words:** "Rechnungsprogramm für [massage therapists, in German]"
 - **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### I39-de · /industries/translators → German
 
-- [ ] **Live in de**
+- [x] **Live in de**: /de/branchen/rechnungsprogramm-uebersetzer
 - **English page:** [invoice app for translators](https://invoicor.com/industries/translators) (live: use it as the source)
 - **Search words:** "Rechnungsprogramm für [translators, in German]"
 - **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### I40-de · /industries/copywriters → German
 
-- [ ] **Live in de**
+- [x] **Live in de**: /de/branchen/rechnungsprogramm-texter
 - **English page:** [invoice app for copywriters](https://invoicor.com/industries/copywriters) (live: use it as the source)
 - **Search words:** "Rechnungsprogramm für [copywriters, in German]"
 - **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
-### I41-de · /industries/social-media-managers → German
+- ~~**I41-de** /industries/social-media-managers~~ skipped in de: parked 2026-11-28 (demand gate, de): weak: no dedicated German brand pages, only auto-generated sites
 
-- [ ] **Live in de**
-- **English page:** [invoice app for social media managers](https://invoicor.com/industries/social-media-managers) (live: use it as the source)
-- **Search words:** "Rechnungsprogramm für [social media managers, in German]"
-- **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I42-de** /industries/music-teachers~~ skipped in de: parked 2026-11-28 (demand gate, de): weak to some; recurring billing expected (Invoicor has none)
 
-### I42-de · /industries/music-teachers → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for music teachers](https://invoicor.com/industries/music-teachers) (live: use it as the source)
-- **Search words:** "Rechnungsprogramm für [music teachers, in German]"
-- **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### I43-de · /industries/bookkeepers → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for bookkeepers](https://invoicor.com/industries/bookkeepers) (live: use it as the source)
-- **Search words:** "Rechnungsprogramm für [bookkeepers, in German]"
-- **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
+- ~~**I43-de** /industries/bookkeepers~~ skipped in de: parked 2026-11-28 (demand gate, de): weak: no dedicated German brand pages, only auto-generated sites
 
 ## I44–I53 in German
 
@@ -2634,7 +2423,7 @@
 
 ## I54–I73 in German
 
-[ ] Industry pages for T61–T80's trades · 0/20 live in de
+[ ] Industry pages for T61–T80's trades · 0/17 live in de
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -2736,26 +2525,12 @@
 - **Search words:** "Rechnungsprogramm für [solar installers, in German]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: system size in kW, panels and inverter, racking, permits and interconnection, progress payments; incentives change (hedge, check the current rules). Show it as their real week of invoicing from the iPhone.
 
-### I68-de · /industries/home-stagers → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for home stagers](../industries.md#i68--industrieshome-stagers) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [home stagers, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: consultation fee, furniture and decor rental per month, install and de-stage, extending the rental when a house doesn't sell. Show it as their real week of invoicing from the iPhone.
-
 ### I69-de · /industries/security-system-installers → German
 
 - [ ] **Live in de**
 - **English page:** [invoice app for security system installers](../industries.md#i69--industriessecurity-system-installers) (planned: write the English page first)
 - **Search words:** "Rechnungsprogramm für [security system installers, in German]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: equipment (cameras, panels, sensors), install labor, monitoring per month (in the app: duplicate monthly), licensing in some states (hedge). Show it as their real week of invoicing from the iPhone.
-
-### I70-de · /industries/av-installers → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for av installers](../industries.md#i70--industriesav-installers) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [av installers, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: TV mounting, in-wall wiring, speakers, calibration, equipment supplied or resold. Show it as their real week of invoicing from the iPhone.
 
 ### I71-de · /industries/mold-remediation-companies → German
 
@@ -2771,16 +2546,9 @@
 - **Search words:** "Rechnungsprogramm für [restoration companies, in German]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: extraction, drying equipment per day (air movers, dehumidifiers), moisture logs, insurance-claim pricing (many insurers use Xactimate; mention, don't explain). Show it as their real week of invoicing from the iPhone.
 
-### I73-de · /industries/duct-cleaners → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for duct cleaners](../industries.md#i73--industriesduct-cleaners) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [duct cleaners, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: per system or per vent, dryer vent add-on, sanitizing, before/after photos sent with the invoice (not attached in the app). Show it as their real week of invoicing from the iPhone.
-
 ## I74–I93 in German
 
-[ ] Industry pages for T81–T100's trades · 0/20 live in de
+[ ] Industry pages for T81–T100's trades · 0/10 live in de
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -2805,54 +2573,12 @@
 - **Search words:** "Rechnungsprogramm für [screen printers, in German]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: price per piece by quantity break, screen setup per color, garments supplied or bought, rush fees. Show it as their real week of invoicing from the iPhone.
 
-### I77-de · /industries/embroidery-businesses → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for embroidery businesses](../industries.md#i77--industriesembroidery-businesses) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [embroidery businesses, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: stitch count, the digitizing fee, per piece by quantity, customer-supplied garments. Show it as their real week of invoicing from the iPhone.
-
 ### I78-de · /industries/tailors → German
 
 - [ ] **Live in de**
 - **English page:** [invoice app for tailors](../industries.md#i78--industriestailors) (planned: write the English page first)
 - **Search words:** "Rechnungsprogramm für [tailors, in German]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: per garment and alteration (hem, take in, zipper), rush, wedding dress fittings in stages. Show it as their real week of invoicing from the iPhone.
-
-### I79-de · /industries/jewelers → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for jewelers](../industries.md#i79--industriesjewelers) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [jewelers, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: sizing, stone setting, soldering, cleaning, the item's description and insured value on the invoice (hedge appraisals). Show it as their real week of invoicing from the iPhone.
-
-### I80-de · /industries/bike-mechanics → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for bike mechanics](../industries.md#i80--industriesbike-mechanics) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [bike mechanics, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: tune-up levels, parts and labor, e-bike work, pickup and delivery. Show it as their real week of invoicing from the iPhone.
-
-### I81-de · /industries/small-engine-mechanics → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for small engine mechanics](../industries.md#i81--industriessmall-engine-mechanics) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [small engine mechanics, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: diagnostic fee, parts, labor, seasonal tune-ups, pickup fees. Show it as their real week of invoicing from the iPhone.
-
-### I82-de · /industries/marine-mechanics → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for marine mechanics](../industries.md#i82--industriesmarine-mechanics) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [marine mechanics, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: haul-out and launch, engine hours, bottom paint, winterization, storage per month. Show it as their real week of invoicing from the iPhone.
-
-### I83-de · /industries/rv-technicians → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for rv technicians](../industries.md#i83--industriesrv-technicians) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [rv technicians, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: mobile trip charge, roof sealing, appliances, parts with lead times. Show it as their real week of invoicing from the iPhone.
 
 ### I84-de · /industries/towing-companies → German
 
@@ -2875,33 +2601,12 @@
 - **Search words:** "Rechnungsprogramm für [owner operators, in German]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: rate confirmation and load number, detention, lumper fees, fuel surcharge, the bill of lading number; factoring companies (mention). Show it as their real week of invoicing from the iPhone.
 
-### I87-de · /industries/limo-services → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for limo services](../industries.md#i87--industrieslimo-services) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [limo services, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: hourly with a minimum, gratuity, tolls and parking, waiting time, airport transfers. Show it as their real week of invoicing from the iPhone.
-
-### I88-de · /industries/photo-booth-rentals → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for photo booth rentals](../industries.md#i88--industriesphoto-booth-rentals) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [photo booth rentals, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: hours, prints, props and backdrops, setup and travel, the date-hold deposit. Show it as their real week of invoicing from the iPhone.
-
 ### I89-de · /industries/party-rental-companies → German
 
 - [ ] **Live in de**
 - **English page:** [invoice app for party rental companies](../industries.md#i89--industriesparty-rental-companies) (planned: write the English page first)
 - **Search words:** "Rechnungsprogramm für [party rental companies, in German]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: items per day (tents, tables, chairs), delivery and setup, a damage deposit, late returns. Show it as their real week of invoicing from the iPhone.
-
-### I90-de · /industries/officiants → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for wedding officiants](../industries.md#i90--industriesofficiants) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [wedding officiants, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: ceremony fee, rehearsal, travel, custom ceremony writing, filing the license (rules vary). Show it as their real week of invoicing from the iPhone.
 
 ### I91-de · /industries/illustrators → German
 
@@ -2917,16 +2622,9 @@
 - **Search words:** "Rechnungsprogramm für [video editors, in German]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: per hour or per finished minute, revision rounds, footage storage, rush delivery. Show it as their real week of invoicing from the iPhone.
 
-### I93-de · /industries/podcast-producers → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for podcast producers](../industries.md#i93--industriespodcast-producers) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [podcast producers, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: per episode, editing and mixing, show notes, hosting passed through. Show it as their real week of invoicing from the iPhone.
-
 ## I94–I113 in German
 
-[ ] Industry pages for T101–T120's trades · 0/19 live in de
+[ ] Industry pages for T101–T120's trades · 0/15 live in de
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -2944,26 +2642,12 @@
 - **Search words:** "Rechnungsprogramm für [marketing agencies, in German]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: retainer plus campaigns, ad spend passed through, creative production. Show it as their real week of invoicing from the iPhone.
 
-### I96-de · /industries/ux-designers → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for ux designers](../industries.md#i96--industriesux-designers) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [ux designers, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: research, wireframes, prototypes and testing by phase or sprint. Show it as their real week of invoicing from the iPhone.
-
 ### I97-de · /industries/app-developers → German
 
 - [ ] **Live in de**
 - **English page:** [invoice app for app developers](../industries.md#i97--industriesapp-developers) (planned: write the English page first)
 - **Search words:** "Rechnungsprogramm für [app developers, in German]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: milestones, app store fees passed through, maintenance after launch. Show it as their real week of invoicing from the iPhone.
-
-### I98-de · /industries/data-analysts → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for data analysts](../industries.md#i98--industriesdata-analysts) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [data analysts, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: hourly or per project, dashboards and reports as deliverables, data access terms. Show it as their real week of invoicing from the iPhone.
 
 ### I100-de · /industries/lawyers → German
 
@@ -3021,13 +2705,6 @@
 - **Search words:** "Rechnungsprogramm für [dance teachers, in German]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: monthly tuition, private lessons, costume and recital fees. Show it as their real week of invoicing from the iPhone.
 
-### I108-de · /industries/swim-instructors → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for swim instructors](../industries.md#i108--industriesswim-instructors) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [swim instructors, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: per lesson and packages, pool rental, group vs private. Show it as their real week of invoicing from the iPhone.
-
 ### I109-de · /industries/sports-coaches → German
 
 - [ ] **Live in de**
@@ -3049,13 +2726,6 @@
 - **Search words:** "Rechnungsprogramm für [caregivers, in German]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: non-medical home care by the hour, overnights, mileage, errands; no medical claims. Show it as their real week of invoicing from the iPhone.
 
-### I112-de · /industries/doulas → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for doulas](../industries.md#i112--industriesdoulas) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [doulas, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: the birth package, the deposit, on-call period, postpartum hours. Show it as their real week of invoicing from the iPhone.
-
 ### I113-de · /industries/barbers → German
 
 - [ ] **Live in de**
@@ -3065,7 +2735,7 @@
 
 ## I114–I133 in German
 
-[ ] Industry pages for T121–T140's trades · 0/20 live in de
+[ ] Industry pages for T121–T140's trades · 0/10 live in de
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -3083,13 +2753,6 @@
 - **Search words:** "Rechnungsprogramm für [estheticians, in German]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: facials and treatments, packages, products sold. Show it as their real week of invoicing from the iPhone.
 
-### I116-de · /industries/lash-technicians → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for lash technicians](../industries.md#i116--industrieslash-technicians) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [lash technicians, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: full sets and fills, removal, deposits for bookings. Show it as their real week of invoicing from the iPhone.
-
 ### I117-de · /industries/artists → German
 
 - [ ] **Live in de**
@@ -3104,33 +2767,12 @@
 - **Search words:** "Rechnungsprogramm für [music producers, in German]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: per track, mixing and mastering, beat leases vs exclusive rights, studio time. Show it as their real week of invoicing from the iPhone.
 
-### I119-de · /industries/recording-studios → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for recording studios](../industries.md#i119--industriesrecording-studios) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [recording studios, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: hourly or day rates, engineer, mixing, file delivery. Show it as their real week of invoicing from the iPhone.
-
-### I120-de · /industries/sound-engineers → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for sound engineers](../industries.md#i120--industriessound-engineers) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [sound engineers, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: day rates for events, equipment, load-in and overtime. Show it as their real week of invoicing from the iPhone.
-
 ### I121-de · /industries/content-creators → German
 
 - [ ] **Live in de**
 - **English page:** [invoice app for content creators](../industries.md#i121--industriescontent-creators) (planned: write the English page first)
 - **Search words:** "Rechnungsprogramm für [content creators, in German]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: deliverables per post or video, usage rights and term, exclusivity, whitelisting. Show it as their real week of invoicing from the iPhone.
-
-### I122-de · /industries/proofreaders → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for proofreaders](../industries.md#i122--industriesproofreaders) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [proofreaders, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: per word or per page, levels of editing, turnaround. Show it as their real week of invoicing from the iPhone.
 
 ### I123-de · /industries/driving-instructors → German
 
@@ -3153,20 +2795,6 @@
 - **Search words:** "Rechnungsprogramm für [print shops, in German]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: quantities and paper, design and proofs, finishing, delivery. Show it as their real week of invoicing from the iPhone.
 
-### I126-de · /industries/3d-printing-services → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for 3d printing services](../industries.md#i126--industries3d-printing-services) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [3d printing services, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: per part by material and hours, design or modeling, setup. Show it as their real week of invoicing from the iPhone.
-
-### I127-de · /industries/engravers → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for engravers](../industries.md#i127--industriesengravers) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [engravers, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: per item, setup and artwork, materials supplied or not. Show it as their real week of invoicing from the iPhone.
-
 ### I128-de · /industries/furniture-makers → German
 
 - [ ] **Live in de**
@@ -3174,40 +2802,12 @@
 - **Search words:** "Rechnungsprogramm für [furniture makers, in German]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: the design, the deposit, materials, finishing, delivery. Show it as their real week of invoicing from the iPhone.
 
-### I129-de · /industries/glaziers → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for glaziers](../industries.md#i129--industriesglaziers) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [glaziers, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: glass by size and type, labor, board-ups and emergencies. Show it as their real week of invoicing from the iPhone.
-
-### I130-de · /industries/wildlife-removal-companies → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for wildlife removal companies](../industries.md#i130--industrieswildlife-removal-companies) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [wildlife removal companies, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: inspection, trapping per visit, exclusion work, cleanup; local wildlife rules (hedge). Show it as their real week of invoicing from the iPhone.
-
-### I131-de · /industries/aquarium-services → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for aquarium services](../industries.md#i131--industriesaquarium-services) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [aquarium services, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: monthly service visits, livestock and equipment, setups. Show it as their real week of invoicing from the iPhone.
-
 ### I132-de · /industries/surveyors → German
 
 - [ ] **Live in de**
 - **English page:** [invoice app for surveyors](../industries.md#i132--industriessurveyors) (planned: write the English page first)
 - **Search words:** "Rechnungsprogramm für [surveyors, in German]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: boundary, topographic and ALTA surveys, field crew hours, recording fees. Show it as their real week of invoicing from the iPhone.
-
-### I133-de · /industries/professional-organizers → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for professional organizers](../industries.md#i133--industriesprofessional-organizers) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [professional organizers, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Their day and billing: hourly or per project, products bought, donation runs. Show it as their real week of invoicing from the iPhone.
 
 ## I134–I137 in German
 
@@ -3303,69 +2903,19 @@
 
 ## I144–I152 in German
 
-[ ] Who invoices: self-employed, freelancers, sellers · 0/7 live in de
+[ ] Who invoices: self-employed, freelancers, sellers · 0/0 live in de
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
-### I144-de · /industries/self-employed → German
+- ~~**I144-de** /industries/self-employed~~ skipped in de: parked 2026-11-29 (demand gate, de): head term owned by comparison sites and big bookkeeping brands, all leading with e-invoicing; like I5-de, a general German page (LO) should own it, not an industry page
 
-- [ ] **Live in de**
-- **English page:** [invoice app for self employed](../industries.md#i144--industriesself-employed) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [self employed, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The self-employed and UK/AU sole traders in any trade: a professional invoice from the phone, the no-VAT note below the threshold, numbering that survives a tax inspection, invoices in the client's currency. Honest: no bookkeeping or tax returns (link accounting compares).
-- **Don't:** The template's content (/templates/freelance-invoice, /templates/no-vat-invoice): link it, don't repeat it; features outside BRAND.md §10.
+- ~~**I145-de** /industries/freelancers~~ skipped in de: parked 2026-11-29 (demand gate, de): head term owned by big bookkeeping brands and comparison sites; freelancers mostly bill businesses, who need e-invoices from 2028; the German freelance template and guide already serve the honest angle
 
-### I145-de · /industries/freelancers → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for freelancers](../industries.md#i145--industriesfreelancers) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [freelancers, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Freelancers across fields: foreign clients (currencies, languages, reverse charge), project, hourly and day-rate invoices, chasing payment by re-sending the PDF. Parent of the field pages (designers, developers, writers): link them.
-- **Don't:** The template's content (/templates/freelance-invoice, /templates/hourly-invoice, /templates/day-rate-invoice): link it, don't repeat it; features outside BRAND.md §10.
-
-### I147-de · /industries/tradespeople → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for tradespeople](../industries.md#i147--industriestradespeople) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [tradespeople, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): UK, Irish, Australian and NZ tradespeople (the word they search): labour and materials, CIS or GST notes (hedge, link the country pages), invoicing on site before leaving. Link the trade pages (plumbers, electricians, carpenters).
-- **Don't:** The template's content (/templates/labor-and-materials-invoice): link it, don't repeat it; features outside BRAND.md §10.
-
-### I149-de · /industries/gig-workers → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for gig workers](../industries.md#i149--industriesgig-workers) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [gig workers, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Side jobs and gig work (deliveries, odd jobs, tutoring, events): when an invoice is needed at all, a simple free one, and when side income must be registered (hedge per country).
-- **Don't:** The template's content (/templates/personal-invoice, /templates/freelance-invoice): link it, don't repeat it; features outside BRAND.md §10.
-
-### I150-de · /industries/crafters → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for crafters](../industries.md#i150--industriescrafters) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [crafters, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Makers and crafters selling wholesale to shops, at markets and on commission: per-item lines, deposits on custom work, shipping, VAT on goods. Honest: no inventory or shop integration.
-- **Don't:** The template's content (/templates/crafts, /templates/pottery, /templates/sales-invoice): link it, don't repeat it; features outside BRAND.md §10.
-
-### I151-de · /industries/online-sellers → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for online sellers](../industries.md#i151--industriesonline-sellers) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [online sellers, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): When a marketplace order needs a proper invoice (a business buyer asks for one, VAT invoice for EU buyers, a B2B order outside the platform). Honest: no store integration; each invoice is made by hand.
-- **Don't:** The template's content (/templates/sales-invoice, /templates/commercial-invoice): link it, don't repeat it; features outside BRAND.md §10.
-
-### I152-de · /industries/wholesalers → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for wholesalers](../industries.md#i152--industrieswholesalers) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [wholesalers, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Small wholesalers and distributors: price lists by customer, case quantities, delivery dates, net terms, B2B VAT. Honest: no inventory, price lists or EDI.
-- **Don't:** The template's content (/templates/sales-invoice): link it, don't repeat it; features outside BRAND.md §10.
+- ~~**I147-de** /industries/tradespeople~~ skipped in de: parked 2026-11-29 (demand gate, de): German 'Handwerker' is one head term for general contractors and tradespeople, already parked as I5-de; the 14 German trade pages cover the trades one by one
 
 ## I153–I162 in German
 
-[ ] Specialist contractors · 0/8 live in de
+[ ] Specialist contractors · 0/4 live in de
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -3393,14 +2943,6 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): UK and EU heating engineers: boiler services, landlord safety certificates, parts and call-out fees, the registration number on every invoice (hedge). Honest: the app doesn't make gas safety certificates.
 - **Don't:** The template's content (/templates/gas-engineer): link it, don't repeat it; features outside BRAND.md §10.
 
-### I156-de · /industries/plasterers → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for plasterers](../industries.md#i156--industriesplasterers) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [plasterers, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per room or per square metre, skim vs replaster, materials, day rates, invoicing at the end of a job (UK and EU first).
-- **Don't:** The template's content (/templates/plastering): link it, don't repeat it; features outside BRAND.md §10.
-
 ### I157-de · /industries/concrete-contractors → German
 
 - [ ] **Live in de**
@@ -3409,33 +2951,9 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Flatwork by square foot, yards poured, pump and short-load fees passed on, deposits before the pour, progress billing on larger jobs.
 - **Don't:** The template's content (/templates/concrete, /templates/concrete-cutting): link it, don't repeat it; features outside BRAND.md §10.
 
-### I158-de · /industries/low-voltage-contractors → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for low voltage contractors](../industries.md#i158--industrieslow-voltage-contractors) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [low voltage contractors, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per drop, certification reports, office jobs after hours, POs from GCs and IT firms.
-- **Don't:** The template's content (/templates/low-voltage-cabling): link it, don't repeat it; features outside BRAND.md §10.
-
-### I159-de · /industries/fire-protection-companies → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for fire protection companies](../industries.md#i159--industriesfire-protection-companies) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [fire protection companies, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Inspection routes on a schedule, deficiency work invoiced separately, the report and licence number. Honest: no inspection reports or scheduling in the app.
-- **Don't:** The template's content (/templates/fire-protection, /templates/hood-cleaning): link it, don't repeat it; features outside BRAND.md §10.
-
-### I160-de · /industries/scaffolding-companies → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for scaffolding companies](../industries.md#i160--industriesscaffolding-companies) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [scaffolding companies, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Erect and dismantle as a fixed price, weekly hire after the included period (duplicate the invoice each week), alterations, invoicing main contractors.
-- **Don't:** The template's content (/templates/scaffolding): link it, don't repeat it; features outside BRAND.md §10.
-
 ## I163–I169 in German
 
-[ ] Cleaning, waste and property services · 0/3 live in de
+[ ] Cleaning, waste and property services · 0/2 live in de
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -3455,17 +2973,9 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per haul, tonnage overages, extra days, prohibited items, invoicing after the dump ticket comes back. Honest: no dispatch or container tracking.
 - **Don't:** The template's content (/templates/dumpster-rental): link it, don't repeat it; features outside BRAND.md §10.
 
-### I169-de · /industries/appraisers → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for appraisers](../industries.md#i169--industriesappraisers) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [appraisers, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Private appraisals invoiced on delivery, AMC and lender orders, rush fees, the licence number.
-- **Don't:** The template's content (/templates/appraisal): link it, don't repeat it; features outside BRAND.md §10.
-
 ## I170–I179 in German
 
-[ ] Auto shops and transport · 0/8 live in de
+[ ] Auto shops and transport · 0/3 live in de
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -3477,14 +2987,6 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Insurance jobs with deductibles and supplements, customer-pay work, sublets, invoicing at pickup. Honest: no estimating software (CCC, Mitchell).
 - **Don't:** The template's content (/templates/auto-body, /templates/paintless-dent-repair): link it, don't repeat it; features outside BRAND.md §10.
 
-### I171-de · /industries/auto-glass-shops → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for auto glass shops](../industries.md#i171--industriesauto-glass-shops) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [auto glass shops, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Mobile installs, insurance claims and deductibles, calibration lines, invoicing at the car.
-- **Don't:** The template's content (/templates/auto-glass): link it, don't repeat it; features outside BRAND.md §10.
-
 ### I172-de · /industries/tire-shops → German
 
 - [ ] **Live in de**
@@ -3492,30 +2994,6 @@
 - **Search words:** "Rechnungsprogramm für [tire shops, in German]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Tyres, mounting, disposal fees, seasonal changeovers and storage (EU), fleet accounts monthly.
 - **Don't:** The template's content (/templates/tire-service): link it, don't repeat it; features outside BRAND.md §10.
-
-### I173-de · /industries/window-tint-shops → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for window tint shops](../industries.md#i173--industrieswindow-tint-shops) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [window tint shops, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Vehicle and residential film, warranties by film, dealer accounts billed weekly.
-- **Don't:** The template's content (/templates/window-tinting): link it, don't repeat it; features outside BRAND.md §10.
-
-### I174-de · /industries/pdr-technicians → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for pdr technicians](../industries.md#i174--industriespdr-technicians) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [pdr technicians, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hail work for dealers and body shops, per-panel pricing from a dent matrix, travelling hail teams invoicing from the road.
-- **Don't:** The template's content (/templates/paintless-dent-repair): link it, don't repeat it; features outside BRAND.md §10.
-
-### I175-de · /industries/heavy-equipment-mechanics → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for heavy equipment mechanics](../industries.md#i175--industriesheavy-equipment-mechanics) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [heavy equipment mechanics, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Field calls with travel time, machine hours and serials, parts, invoicing on site so the customer signs off the job.
-- **Don't:** The template's content (/templates/heavy-equipment-repair): link it, don't repeat it; features outside BRAND.md §10.
 
 ### I177-de · /industries/freight-brokers → German
 
@@ -3525,17 +3003,9 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Invoicing shippers per load with accessorials, after the POD. Honest: no TMS, load board or carrier payments.
 - **Don't:** The template's content (/templates/freight-broker): link it, don't repeat it; features outside BRAND.md §10.
 
-### I179-de · /industries/flight-instructors → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for flight instructors](../industries.md#i179--industriesflight-instructors) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [flight instructors, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Independent instructors: flight and ground hours, aircraft time if renting your own plane, invoices after each lesson or weekly.
-- **Don't:** The template's content (/templates/flight-instruction): link it, don't repeat it; features outside BRAND.md §10.
-
 ## I180–I190 in German
 
-[ ] Professional services · 0/8 live in de
+[ ] Professional services · 0/6 live in de
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -3571,14 +3041,6 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Weekly invoices from approved timesheets per client. Honest: no timesheets or payroll; small agencies with a few clients.
 - **Don't:** The template's content (/templates/staffing-agency): link it, don't repeat it; features outside BRAND.md §10.
 
-### I184-de · /industries/mediators → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for mediators](../industries.md#i184--industriesmediators) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [mediators, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Sessions split between parties (one invoice each), prep time, agreements.
-- **Don't:** The template's content (/templates/mediation): link it, don't repeat it; features outside BRAND.md §10.
-
 ### I188-de · /industries/msps → German
 
 - [ ] **Live in de**
@@ -3595,35 +3057,11 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Small consulting engineers: inspection fees, project phases, stamped drawings, reimbursables.
 - **Don't:** The template's content (/templates/engineering): link it, don't repeat it; features outside BRAND.md §10.
 
-### I190-de · /industries/environmental-consultants → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for environmental consultants](../industries.md#i190--industriesenvironmental-consultants) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [environmental consultants, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Phase I/II reports as fixed fees, lab costs passed through, project numbers for lenders.
-- **Don't:** The template's content (/templates/environmental-consulting): link it, don't repeat it; features outside BRAND.md §10.
-
 ## I191–I200 in German
 
-[ ] Events, food and travel · 0/10 live in de
+[ ] Events, food and travel · 0/5 live in de
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
-
-### I191-de · /industries/balloon-artists → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for balloon artists](../industries.md#i191--industriesballoon-artists) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [balloon artists, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposits on booking, garlands per foot, delivery and teardown, invoicing on site.
-- **Don't:** The template's content (/templates/balloon-decor): link it, don't repeat it; features outside BRAND.md §10.
-
-### I192-de · /industries/entertainers → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for entertainers](../industries.md#i192--industriesentertainers) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [entertainers, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Shows per booking, deposits, travel, corporate POs; invoices sent from the venue.
-- **Don't:** The template's content (/templates/entertainer, /templates/face-painting): link it, don't repeat it; features outside BRAND.md §10.
 
 ### I193-de · /industries/travel-agents → German
 
@@ -3641,14 +3079,6 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Private tours and agency bookings, group tiers, entrance fees passed on. Honest: no booking system.
 - **Don't:** The template's content (/templates/tour-guide): link it, don't repeat it; features outside BRAND.md §10.
 
-### I195-de · /industries/meal-prep-businesses → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for meal prep businesses](../industries.md#i195--industriesmeal-prep-businesses) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [meal prep businesses, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Weekly plans by duplicating the invoice, corporate orders, delivery fees.
-- **Don't:** The template's content (/templates/meal-prep): link it, don't repeat it; features outside BRAND.md §10.
-
 ### I196-de · /industries/food-trucks → German
 
 - [ ] **Live in de**
@@ -3657,14 +3087,6 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Private events with minimums and deposits; the POS handles walk-up sales.
 - **Don't:** The template's content (/templates/food-truck): link it, don't repeat it; features outside BRAND.md §10.
 
-### I197-de · /industries/event-decorators → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for event decorators](../industries.md#i197--industriesevent-decorators) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [event decorators, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Design fees, rental items from stock, damage and loss, deposits and balances.
-- **Don't:** The template's content (/templates/event-decor): link it, don't repeat it; features outside BRAND.md §10.
-
 ### I198-de · /industries/wedding-vendors → German
 
 - [ ] **Live in de**
@@ -3672,14 +3094,6 @@
 - **Search words:** "Rechnungsprogramm für [wedding vendors, in German]"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The umbrella page for wedding businesses (planners, florists, DJs, photographers, decorators): deposit at booking, balance before the date, a final invoice that subtracts the deposit. Link each trade's page.
 - **Don't:** The template's content (/templates/deposit-invoice, /templates/final-invoice): link it, don't repeat it; features outside BRAND.md §10.
-
-### I199-de · /industries/bartenders → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for bartenders](../industries.md#i199--industriesbartenders) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [bartenders, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Event packages per guest or per hour, licensing (hedge), gratuity lines.
-- **Don't:** The template's content (/templates/bartending): link it, don't repeat it; features outside BRAND.md §10.
 
 ### I200-de · /industries/event-venues → German
 
@@ -3691,7 +3105,7 @@
 
 ## I201–I209 in German
 
-[ ] Creative and media · 0/9 live in de
+[ ] Creative and media · 0/2 live in de
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -3703,54 +3117,6 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Small production companies: shoot days, crew and kit, post-production milestones, POs and job numbers.
 - **Don't:** The template's content (/templates/film-production): link it, don't repeat it; features outside BRAND.md §10.
 
-### I202-de · /industries/animators → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for animators](../industries.md#i202--industriesanimators) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [animators, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per project or per second, revision rounds, usage rights, international studio clients.
-- **Don't:** The template's content (/templates/animation): link it, don't repeat it; features outside BRAND.md §10.
-
-### I203-de · /industries/3d-artists → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for 3d artists](../industries.md#i203--industries3d-artists) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [3d artists, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per render or per animation second, architects and agencies as clients, rush fees.
-- **Don't:** The template's content (/templates/3d-rendering): link it, don't repeat it; features outside BRAND.md §10.
-
-### I204-de · /industries/fashion-designers → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for fashion designers](../industries.md#i204--industriesfashion-designers) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [fashion designers, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Design fees, samples, production runs with fabric deposits, wholesale orders.
-- **Don't:** The template's content (/templates/fashion-design): link it, don't repeat it; features outside BRAND.md §10.
-
-### I205-de · /industries/fashion-stylists → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for fashion stylists](../industries.md#i205--industriesfashion-stylists) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [fashion stylists, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Shoot days, prep days, wardrobe budgets passed on with receipts.
-- **Don't:** The template's content (/templates/stylist, /templates/personal-shopper): link it, don't repeat it; features outside BRAND.md §10.
-
-### I206-de · /industries/actors → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for actors](../industries.md#i206--industriesactors) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [actors, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Day rates, buyouts, the agent's commission, expenses; invoices in the production's currency.
-- **Don't:** The template's content (/templates/actor): link it, don't repeat it; features outside BRAND.md §10.
-
-### I207-de · /industries/models → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for models](../industries.md#i207--industriesmodels) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [models, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Bookings with usage, overtime and travel, direct clients vs agency bookings.
-- **Don't:** The template's content (/templates/model): link it, don't repeat it; features outside BRAND.md §10.
-
 ### I208-de · /industries/creative-agencies → German
 
 - [ ] **Live in de**
@@ -3759,17 +3125,9 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Small branding and design studios: project milestones, retainers, third-party costs. Distinct from marketing agencies (/industries/marketing-agencies: link).
 - **Don't:** The template's content (/templates/milestone-invoice, /templates/retainer-invoice): link it, don't repeat it; features outside BRAND.md §10.
 
-### I209-de · /industries/game-developers → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for game developers](../industries.md#i209--industriesgame-developers) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [game developers, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Contract work for studios, milestones with publishers, asset sales.
-- **Don't:** The template's content (/templates/game-development): link it, don't repeat it; features outside BRAND.md §10.
-
 ## I210–I220 in German
 
-[ ] Health, wellness and beauty · 0/11 live in de
+[ ] Health, wellness and beauty · 0/2 live in de
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -3789,81 +3147,9 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Cash-pay practices, packages, superbills for insurance (link /templates/therapy).
 - **Don't:** The template's content (/templates/chiropractic): link it, don't repeat it; features outside BRAND.md §10.
 
-### I212-de · /industries/acupuncturists → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for acupuncturists](../industries.md#i212--industriesacupuncturists) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [acupuncturists, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Sessions and herbs, superbills for clients who claim (link).
-- **Don't:** The template's content (/templates/acupuncture): link it, don't repeat it; features outside BRAND.md §10.
-
-### I213-de · /industries/speech-therapists → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for speech therapists](../industries.md#i213--industriesspeech-therapists) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [speech therapists, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Private clients and school contracts, evaluations, teletherapy sessions.
-- **Don't:** The template's content (/templates/speech-therapy): link it, don't repeat it; features outside BRAND.md §10.
-
-### I214-de · /industries/occupational-therapists → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for occupational therapists](../industries.md#i214--industriesoccupational-therapists) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [occupational therapists, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Assessments, reports for funders, home visits with mileage.
-- **Don't:** The template's content (/templates/occupational-therapy): link it, don't repeat it; features outside BRAND.md §10.
-
-### I215-de · /industries/locums → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for locums](../industries.md#i215--industrieslocums) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [locums, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Sessions across practices, monthly invoices per practice, registration numbers; pension and tax notes hedged.
-- **Don't:** The template's content (/templates/locum): link it, don't repeat it; features outside BRAND.md §10.
-
-### I216-de · /industries/nurses → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for nurses](../industries.md#i216--industriesnurses) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [nurses, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Shifts per facility or private client, mileage, licence numbers.
-- **Don't:** The template's content (/templates/nursing): link it, don't repeat it; features outside BRAND.md §10.
-
-### I217-de · /industries/midwives → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for midwives](../industries.md#i217--industriesmidwives) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [midwives, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Care packages in stages, birth supplies, payment plans; insurance billing differs by country (hedge).
-- **Don't:** The template's content (/templates/midwife, /templates/lactation-consultant): link it, don't repeat it; features outside BRAND.md §10.
-
-### I218-de · /industries/holistic-practitioners → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for holistic practitioners](../industries.md#i218--industriesholistic-practitioners) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [holistic practitioners, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Reiki, hypnotherapy, sound healing and similar: sessions, packages, classes; no health claims.
-- **Don't:** The template's content (/templates/reiki, /templates/hypnotherapy, /templates/sleep-consultant): link it, don't repeat it; features outside BRAND.md §10.
-
-### I219-de · /industries/spray-tan-artists → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for spray tan artists](../industries.md#i219--industriesspray-tan-artists) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [spray tan artists, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Mobile sessions, bridal parties, packages.
-- **Don't:** The template's content (/templates/spray-tanning): link it, don't repeat it; features outside BRAND.md §10.
-
-### I220-de · /industries/pmu-artists → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for pmu artists](../industries.md#i220--industriespmu-artists) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [pmu artists, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposits to book, touch-ups, consent handled separately.
-- **Don't:** The template's content (/templates/microblading): link it, don't repeat it; features outside BRAND.md §10.
-
 ## I221–I230 in German
 
-[ ] Education and childcare · 0/9 live in de
+[ ] Education and childcare · 0/3 live in de
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -3883,14 +3169,6 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): UK and EU home-based childminders: hours per child, funded hours vs paid hours (hedge), meals and outings.
 - **Don't:** The template's content (/templates/daycare, /templates/after-school-program): link it, don't repeat it; features outside BRAND.md §10.
 
-### I224-de · /industries/summer-camps → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for summer camps](../industries.md#i224--industriessummer-camps) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [summer camps, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Weekly registrations, deposits, extended care. Honest: no registration forms.
-- **Don't:** The template's content (/templates/summer-camp): link it, don't repeat it; features outside BRAND.md §10.
-
 ### I225-de · /industries/language-teachers → German
 
 - [ ] **Live in de**
@@ -3899,49 +3177,9 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Lesson packages, company classes, online students abroad (currencies).
 - **Don't:** The template's content (/templates/language-lessons): link it, don't repeat it; features outside BRAND.md §10.
 
-### I226-de · /industries/corporate-trainers → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for corporate trainers](../industries.md#i226--industriescorporate-trainers) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [corporate trainers, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Day rates, per-participant fees, materials, POs.
-- **Don't:** The template's content (/templates/corporate-training): link it, don't repeat it; features outside BRAND.md §10.
-
-### I227-de · /industries/speakers → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for speakers](../industries.md#i227--industriesspeakers) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [speakers, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposits and balances, travel, bureau commissions.
-- **Don't:** The template's content (/templates/public-speaking): link it, don't repeat it; features outside BRAND.md §10.
-
-### I228-de · /industries/riding-instructors → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for riding instructors](../industries.md#i228--industriesriding-instructors) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [riding instructors, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Lesson packages, horse use, show coaching.
-- **Don't:** The template's content (/templates/horse-riding-lessons): link it, don't repeat it; features outside BRAND.md §10.
-
-### I229-de · /industries/martial-arts-schools → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for martial arts schools](../industries.md#i229--industriesmartial-arts-schools) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [martial arts schools, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Monthly memberships (duplicate), belt tests, gear. Honest: no automatic membership billing.
-- **Don't:** The template's content (/templates/martial-arts): link it, don't repeat it; features outside BRAND.md §10.
-
-### I230-de · /industries/cpr-instructors → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for cpr instructors](../industries.md#i230--industriescpr-instructors) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [cpr instructors, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Workplace classes per participant, certification card fees.
-- **Don't:** The template's content (/templates/cpr-training): link it, don't repeat it; features outside BRAND.md §10.
-
 ## I231–I239 in German
 
-[ ] Animals, farms and outdoors · 0/9 live in de
+[ ] Animals, farms and outdoors · 0/1 live in de
 
 - **For every industry page:** A day in the job in that country, local line items and prices, local tax and licensing notes (hedged); "invoices in your language", never "the app in your language".
 
@@ -3953,83 +3191,11 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Takes 'dog grooming invoice' from /industries/pet-care (dog walkers and sitters stay there): per dog by size and coat, add-ons, mobile vans invoicing in the driveway.
 - **Don't:** The template's content (/templates/dog-grooming): link it, don't repeat it; features outside BRAND.md §10.
 
-### I232-de · /industries/kennels → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for kennels](../industries.md#i232--industrieskennels) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [kennels, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Nightly stays, holiday surcharges, daycare days, invoicing at checkout. Honest: no booking calendar.
-- **Don't:** The template's content (/templates/pet-boarding): link it, don't repeat it; features outside BRAND.md §10.
-
-### I233-de · /industries/farriers → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for farriers](../industries.md#i233--industriesfarriers) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [farriers, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Barn visits with several horses (one invoice per owner), shoeing cycles every 6–8 weeks by duplicating the invoice.
-- **Don't:** The template's content (/templates/farrier): link it, don't repeat it; features outside BRAND.md §10.
-
-### I234-de · /industries/stables → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for stables](../industries.md#i234--industriesstables) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [stables, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Monthly board per horse (duplicate), extras, farrier and vet costs passed on.
-- **Don't:** The template's content (/templates/horse-boarding): link it, don't repeat it; features outside BRAND.md §10.
-
-### I235-de · /industries/horse-trainers → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for horse trainers](../industries.md#i235--industrieshorse-trainers) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [horse trainers, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Training board per month, rides per week, shows and hauling.
-- **Don't:** The template's content (/templates/horse-boarding, /templates/horse-riding-lessons): link it, don't repeat it; features outside BRAND.md §10.
-
-### I236-de · /industries/outfitters → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for outfitters](../industries.md#i236--industriesoutfitters) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [outfitters, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposits a season ahead, trophy fees, lodging; invoicing from camp.
-- **Don't:** The template's content (/templates/hunting-guide): link it, don't repeat it; features outside BRAND.md §10.
-
-### I237-de · /industries/fishing-charters → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for fishing charters](../industries.md#i237--industriesfishing-charters) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [fishing charters, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Trip deposits, balances on the dock, fuel surcharges.
-- **Don't:** The template's content (/templates/fishing-charter): link it, don't repeat it; features outside BRAND.md §10.
-
-### I238-de · /industries/custom-harvesters → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for custom harvesters](../industries.md#i238--industriescustom-harvesters) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [custom harvesters, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per acre or hectare, hauling, fuel; invoicing farmers field by field (Lohnunternehmer, loonwerker in the local versions).
-- **Don't:** The template's content (/templates/custom-harvesting): link it, don't repeat it; features outside BRAND.md §10.
-
-### I239-de · /industries/loggers → German
-
-- [ ] **Live in de**
-- **English page:** [invoice app for loggers](../industries.md#i239--industriesloggers) (planned: write the English page first)
-- **Search words:** "Rechnungsprogramm für [loggers, in German]"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Timber sales settlements, per-tonne hauling, firewood sales.
-- **Don't:** The template's content (/templates/logging, /templates/firewood, /templates/land-clearing): link it, don't repeat it; features outside BRAND.md §10.
-
 ## B1–B20 in German
 
-[ ] Billing types I · 0/20 live in de
+[ ] Billing types I · 0/17 live in de
 
 - **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B1-de · /templates/photography-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [photography deposit invoice](../billing.md#b1--templatesphotography-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "photography deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The deposit (retainer) invoice a photographer sends when a client books a date: what it secures (the date, prep time), usual sizes (25–50%), non-refundable wording and the cancellation and reschedule policy, due before the date is held. Sample: a wedding booking deposit. Show how the balance invoice later lists the deposit as a negative line. FAQs: deposit vs retainer, refundable or not, rescheduling, how it appears on the final invoice.
-- **Don't:** General photography invoice fields, usage rights and licensing (owned by /templates/photography): one sentence and a link.
 
 ### B2-de · /templates/catering-deposit-invoice → German
 
@@ -4062,14 +3228,6 @@
 - **Search words:** the German term for "painting deposit invoice"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The deposit a painter takes for paint and the booked days: color selection before ordering, change orders after the deposit, interior vs exterior weather terms. Sample: an exterior repaint deposit.
 - **Don't:** Per-room and per-square-foot pricing, prep lines (owned by /templates/painting).
-
-### B6-de · /templates/dj-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [dj deposit invoice](../billing.md#b6--templatesdj-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "dj deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The date-hold deposit for a DJ booking: deposit size, what it covers, non-refundable terms, balance due before the event, overtime rate agreed in advance. Sample: a wedding DJ deposit.
-- **Don't:** Full DJ invoice lines (hours, equipment, travel; owned by /templates/dj).
 
 ### B7-de · /templates/construction-progress-invoice → German
 
@@ -4126,14 +3284,6 @@
 - **Search words:** the German term for "bookkeeping hourly invoice"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hourly bookkeeping: catch-up and clean-up work billed by the hour vs the usual monthly fixed fee, what to list per entry, year-end extras. Sample: a catch-up project of 3 months of books.
 - **Don't:** The monthly fixed-fee bookkeeping invoice (owned by /templates/bookkeeping).
-
-### B14-de · /templates/plumbing-labor-and-materials-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [plumbing labor and materials invoice](../billing.md#b14--templatesplumbing-labor-and-materials-invoice) (planned: write the English page first)
-- **Search words:** the German term for "plumbing labor and materials invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Separating labor and parts: labor as hours × rate or a flat fee, each part on its own line, markup on parts (be transparent), parts vs workmanship warranty; sales tax on parts vs labor differs by state, and the app applies one tax rate per invoice (say how to handle it). Sample: a water heater replacement.
-- **Don't:** General plumbing invoice fields (owned by /templates/plumbing).
 
 ### B15-de · /templates/electrical-labor-and-materials-invoice → German
 
@@ -4349,1180 +3499,6 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Weekly visits per month, chemicals, repairs extra; duplicate monthly.
 - **Don't:** General fields of the trade (owned by /templates/pool-service): one sentence and a link.
 
-## B41–B60 in German
-
-[ ] Billing types III · 0/19 live in de
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B41-de · /templates/monthly-lawn-care-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [monthly lawn care invoice](../billing.md#b41--templatesmonthly-lawn-care-invoice) (planned: write the English page first)
-- **Search words:** the German term for "monthly lawn care invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Visits per month, seasonal extras; duplicate monthly.
-- **Don't:** General fields of the trade (owned by /templates/landscaping): one sentence and a link.
-
-### B42-de · /templates/commercial-cleaning-monthly-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [monthly cleaning invoice](../billing.md#b42--templatescommercial-cleaning-monthly-invoice) (planned: write the English page first)
-- **Search words:** the German term for "monthly cleaning invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The monthly contract price, extra services, supplies.
-- **Don't:** General fields of the trade (owned by /templates/cleaning-services): one sentence and a link.
-
-### B43-de · /templates/seasonal-snow-removal-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [seasonal snow removal invoice](../billing.md#b43--templatesseasonal-snow-removal-invoice) (planned: write the English page first)
-- **Search words:** the German term for "seasonal snow removal invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Seasonal contract vs per push, installments.
-- **Don't:** General fields of the trade (owned by /templates/snow-removal): one sentence and a link.
-
-### B44-de · /templates/quarterly-pest-control-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [quarterly pest control invoice](../billing.md#b44--templatesquarterly-pest-control-invoice) (planned: write the English page first)
-- **Search words:** the German term for "quarterly pest control invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The plan price per quarter, callbacks included.
-- **Don't:** General fields of the trade (owned by /templates/pest-control): one sentence and a link.
-
-### B45-de · /templates/personal-training-package-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [personal training package invoice](../billing.md#b45--templatespersonal-training-package-invoice) (planned: write the English page first)
-- **Search words:** the German term for "personal training package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Prepaid packs, sessions used, expiry.
-- **Don't:** General fields of the trade (owned by /templates/personal-training): one sentence and a link.
-
-### B46-de · /templates/dog-training-package-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [dog training package invoice](../billing.md#b46--templatesdog-training-package-invoice) (planned: write the English page first)
-- **Search words:** the German term for "dog training package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Packages and board-and-train.
-- **Don't:** General fields of the trade (owned by /templates/dog-training): one sentence and a link.
-
-### B47-de · /templates/monthly-music-lesson-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [monthly music lesson invoice](../billing.md#b47--templatesmonthly-music-lesson-invoice) (planned: write the English page first)
-- **Search words:** the German term for "monthly music lesson invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Lessons per month, missed lessons, recital fees.
-- **Don't:** General fields of the trade (owned by /templates/music-lessons): one sentence and a link.
-
-### B48-de · /templates/photography-final-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [photography final invoice](../billing.md#b48--templatesphotography-final-invoice) (planned: write the English page first)
-- **Search words:** the German term for "photography final invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The balance after the deposit, extras, gallery delivery on payment.
-- **Don't:** General fields of the trade (owned by /templates/photography): one sentence and a link.
-
-### B49-de · /templates/videography-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [videography deposit invoice](../billing.md#b49--templatesvideography-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "videography deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The date-hold deposit, balance before delivery.
-- **Don't:** General fields of the trade (owned by /templates/videography): one sentence and a link.
-
-### B50-de · /templates/catering-final-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [catering final invoice](../billing.md#b50--templatescatering-final-invoice) (planned: write the English page first)
-- **Search words:** the German term for "catering final invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The final headcount, extras, the deposit subtracted.
-- **Don't:** General fields of the trade (owned by /templates/catering): one sentence and a link.
-
-### B51-de · /templates/emergency-plumbing-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [emergency plumbing invoice](../billing.md#b51--templatesemergency-plumbing-invoice) (planned: write the English page first)
-- **Search words:** the German term for "emergency plumbing invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): After-hours rates, call-out fee, temporary fixes.
-- **Don't:** General fields of the trade (owned by /templates/plumbing): one sentence and a link.
-
-### B52-de · /templates/hvac-maintenance-plan-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [hvac maintenance plan invoice](../billing.md#b52--templateshvac-maintenance-plan-invoice) (planned: write the English page first)
-- **Search words:** the German term for "hvac maintenance plan invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The yearly plan, visits included, discounts on repairs.
-- **Don't:** General fields of the trade (owned by /templates/hvac): one sentence and a link.
-
-### B53-de · /templates/electrician-service-call-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [electrician service call invoice](../billing.md#b53--templateselectrician-service-call-invoice) (planned: write the English page first)
-- **Search words:** the German term for "electrician service call invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The trip and diagnostic fee, credited if hired.
-- **Don't:** General fields of the trade (owned by /templates/electrician): one sentence and a link.
-
-### B54-de · /templates/appliance-repair-service-call-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [appliance repair service call invoice](../billing.md#b54--templatesappliance-repair-service-call-invoice) (planned: write the English page first)
-- **Search words:** the German term for "appliance repair service call invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The diagnostic fee, parts ordered, second visit.
-- **Don't:** General fields of the trade (owned by /templates/appliance-repair): one sentence and a link.
-
-### B55-de · /templates/emergency-locksmith-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [emergency locksmith invoice](../billing.md#b55--templatesemergency-locksmith-invoice) (planned: write the English page first)
-- **Search words:** the German term for "emergency locksmith invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): After-hours call-out, lockout vs rekey.
-- **Don't:** General fields of the trade (owned by /templates/locksmith): one sentence and a link.
-
-### B56-de · /templates/moving-hourly-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [moving hourly invoice](../billing.md#b56--templatesmoving-hourly-invoice) (planned: write the English page first)
-- **Search words:** the German term for "moving hourly invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Crew size × hours, travel time, minimums.
-- **Don't:** General fields of the trade (owned by /templates/moving): one sentence and a link.
-
-### B58-de · /templates/graphic-design-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [graphic design deposit invoice](../billing.md#b58--templatesgraphic-design-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "graphic design deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Same fields as the templates, with a sample invoice of this billing type; link the trade's template both ways. 50% upfront, rounds of revisions, files on final payment.
-- **Don't:** General fields of the trade (owned by /templates/freelance-design): one sentence and a link.
-
-### B59-de · /templates/virtual-assistant-retainer-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [virtual assistant retainer invoice](../billing.md#b59--templatesvirtual-assistant-retainer-invoice) (planned: write the English page first)
-- **Search words:** the German term for "virtual assistant retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Monthly hours block, rollover, overage.
-- **Don't:** General fields of the trade (owned by /templates/virtual-assistant): one sentence and a link.
-
-### B60-de · /templates/handyman-labor-and-materials-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [handyman labor and materials invoice](../billing.md#b60--templateshandyman-labor-and-materials-invoice) (planned: write the English page first)
-- **Search words:** the German term for "handyman labor and materials invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Materials at cost or markup, labor, trip charge.
-- **Don't:** General fields of the trade (owned by /templates/handyman): one sentence and a link.
-
-## B61–B71 in German
-
-[ ] Deposits: events and weddings · 0/11 live in de
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B61-de · /templates/photo-booth-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [photo booth deposit invoice](../billing.md#b61--templatesphoto-booth-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "photo booth deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A booking fee to hold the date (often non-refundable), the package and hours, the balance due before the event; the final invoice subtracts it.
-- **Don't:** General fields of the trade (owned by /templates/photo-booth-rental): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B62-de · /templates/party-rental-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [party rental deposit invoice](../billing.md#b62--templatesparty-rental-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "party rental deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Two kinds on one page: the booking deposit (part of the price) and the refundable damage deposit (returned after inspection) — keep them on separate lines.
-- **Don't:** General fields of the trade (owned by /templates/party-rentals): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B63-de · /templates/wedding-officiant-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [wedding officiant deposit invoice](../billing.md#b63--templateswedding-officiant-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "wedding officiant deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The retainer that holds the date, rehearsal and travel later, the balance before the ceremony.
-- **Don't:** General fields of the trade (owned by /templates/wedding-officiant): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B64-de · /templates/venue-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [venue deposit invoice](../billing.md#b64--templatesvenue-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "venue deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Booking deposit plus the separate security deposit, the payment schedule to the event date, cancellation tiers by notice.
-- **Don't:** General fields of the trade (owned by /templates/event-venue): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B65-de · /templates/balloon-decor-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [balloon decor deposit invoice](../billing.md#b65--templatesballoon-decor-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "balloon decor deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Same fields as the templates, with a sample invoice of this billing type; link the trade's template both ways and the general /templates/deposit-invoice up. 50% to book (balloons are bought for the order), the balance on delivery, rush orders paid in full.
-- **Don't:** General fields of the trade (owned by /templates/balloon-decor): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B66-de · /templates/bartending-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [bartending deposit invoice](../billing.md#b66--templatesbartending-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "bartending deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit to book staff and stock, the final headcount date, the balance before the event.
-- **Don't:** General fields of the trade (owned by /templates/bartending): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B67-de · /templates/limo-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [limo deposit invoice](../billing.md#b67--templateslimo-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "limo deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit on the booking, the minimum hours, overtime and gratuity settled on the final invoice.
-- **Don't:** General fields of the trade (owned by /templates/limousine-service): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B68-de · /templates/entertainer-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [entertainer deposit invoice](../billing.md#b68--templatesentertainer-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "entertainer deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The deposit in the performance agreement, cancellation by notice period, the balance on the day.
-- **Don't:** General fields of the trade (owned by /templates/entertainer): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B69-de · /templates/food-truck-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [food truck deposit invoice](../billing.md#b69--templatesfood-truck-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "food truck deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit against the guaranteed minimum, the final guest count, the balance after the event if sales fall short.
-- **Don't:** General fields of the trade (owned by /templates/food-truck): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B70-de · /templates/event-decor-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [event decor deposit invoice](../billing.md#b70--templatesevent-decor-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "event decor deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A design fee plus a deposit for rentals and florals bought in, the balance two weeks before, the damage deposit on its own line.
-- **Don't:** General fields of the trade (owned by /templates/event-decor): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B71-de · /templates/wedding-invitation-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [wedding invitation deposit invoice](../billing.md#b71--templateswedding-invitation-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "wedding invitation deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The design deposit, approval of proofs, the balance before printing (custom print can't be returned).
-- **Don't:** General fields of the trade (owned by /templates/wedding-invitations): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-## B72–B84 in German
-
-[ ] Deposits: custom and made-to-order work · 0/13 live in de
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B72-de · /templates/custom-furniture-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [custom furniture deposit invoice](../billing.md#b72--templatescustom-furniture-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "custom furniture deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Same fields as the templates, with a sample invoice of this billing type; link the trade's template both ways and the general /templates/deposit-invoice up. 50% to start (materials), the balance on delivery, changes after approval as a new line.
-- **Don't:** General fields of the trade (owned by /templates/custom-furniture): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B73-de · /templates/cabinet-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [cabinet deposit invoice](../billing.md#b73--templatescabinet-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "cabinet deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit when the cabinets are ordered (lead time), the install invoice later, what happens if the client cancels after ordering.
-- **Don't:** General fields of the trade (owned by /templates/cabinet-installation): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B74-de · /templates/countertop-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [countertop deposit invoice](../billing.md#b74--templatescountertop-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "countertop deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The deposit at templating (the slab is cut to size), the balance at install, sinks and cut-outs on the final invoice.
-- **Don't:** General fields of the trade (owned by /templates/countertop-installation): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B75-de · /templates/upholstery-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [upholstery deposit invoice](../billing.md#b75--templatesupholstery-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "upholstery deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit for fabric ordered for the piece, the balance on pickup, customer's own material (COM) without a fabric deposit.
-- **Don't:** General fields of the trade (owned by /templates/upholstery): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B76-de · /templates/custom-jewelry-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [custom jewelry deposit invoice](../billing.md#b76--templatescustom-jewelry-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "custom jewelry deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The deposit covers metal and stones at the day's price, the balance on collection; a resize later as its own invoice.
-- **Don't:** General fields of the trade (owned by /templates/jewelry-making): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B77-de · /templates/fashion-design-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [fashion design deposit invoice](../billing.md#b77--templatesfashion-design-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "fashion design deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Fabric and pattern deposit, fittings, the balance at the final fitting.
-- **Don't:** General fields of the trade (owned by /templates/fashion-design): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B78-de · /templates/art-commission-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [art commission deposit invoice](../billing.md#b78--templatesart-commission-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "art commission deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A non-refundable deposit to start the sketch, the balance before delivery of the final file or piece, usage rights stated.
-- **Don't:** General fields of the trade (owned by /templates/art-commission): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B79-de · /templates/mural-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [mural deposit invoice](../billing.md#b79--templatesmural-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "mural deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The design fee and a deposit for paint and lifts, stage payments on large walls.
-- **Don't:** General fields of the trade (owned by /templates/muralist): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B80-de · /templates/taxidermy-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [taxidermy deposit invoice](../billing.md#b80--templatestaxidermy-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "taxidermy deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposit at drop-off (often half), the balance at pickup, the unclaimed-mount policy.
-- **Don't:** General fields of the trade (owned by /templates/taxidermy): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B81-de · /templates/sign-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [sign deposit invoice](../billing.md#b81--templatessign-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "sign deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Same fields as the templates, with a sample invoice of this billing type; link the trade's template both ways and the general /templates/deposit-invoice up. 50% on approval of the proof, the balance on install; permits and install on the final invoice.
-- **Don't:** General fields of the trade (owned by /templates/sign-making): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B82-de · /templates/window-treatment-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [blinds deposit invoice](../billing.md#b82--templateswindow-treatment-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "blinds deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit when custom blinds or shutters are ordered (made to measure), the balance at install.
-- **Don't:** General fields of the trade (owned by /templates/window-treatments): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B83-de · /templates/screen-printing-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [screen printing deposit invoice](../billing.md#b83--templatesscreen-printing-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "screen printing deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Same fields as the templates, with a sample invoice of this billing type; link the trade's template both ways and the general /templates/deposit-invoice up. 50% on order (blanks bought), screens and setup in the deposit, the balance on pickup.
-- **Don't:** General fields of the trade (owned by /templates/screen-printing): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B84-de · /templates/embroidery-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [embroidery deposit invoice](../billing.md#b84--templatesembroidery-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "embroidery deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Digitising fee and a deposit on bulk orders, the balance on delivery.
-- **Don't:** General fields of the trade (owned by /templates/embroidery): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-## B85–B97 in German
-
-[ ] Deposits: contractors and home projects · 0/13 live in de
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B85-de · /templates/fence-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [fence deposit invoice](../billing.md#b85--templatesfence-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "fence deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit for materials before the dig, the balance on completion; state limits on contractor deposits (hedge: some states cap them).
-- **Don't:** General fields of the trade (owned by /templates/fence-installation): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B86-de · /templates/deck-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [deck deposit invoice](../billing.md#b86--templatesdeck-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "deck deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposit for lumber or composite, permit fees on their own line, the balance after inspection; deposit caps by state (hedge).
-- **Don't:** General fields of the trade (owned by /templates/deck-building): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B87-de · /templates/solar-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [solar deposit invoice](../billing.md#b87--templatessolar-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "solar deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The deposit at signing, equipment ordered, the next payments at install and at interconnection (progress: link /templates/solar-installation-progress-invoice).
-- **Don't:** General fields of the trade (owned by /templates/solar-installation): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B88-de · /templates/siding-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [siding deposit invoice](../billing.md#b88--templatessiding-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "siding deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit for siding ordered by colour, the balance at completion, rot repairs found on site as a new line.
-- **Don't:** General fields of the trade (owned by /templates/siding): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B89-de · /templates/window-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [window installation deposit invoice](../billing.md#b89--templateswindow-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "window installation deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Custom windows are made to measure: the deposit at ordering, the balance after install.
-- **Don't:** General fields of the trade (owned by /templates/window-installation): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B90-de · /templates/remodeling-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [remodeling deposit invoice](../billing.md#b90--templatesremodeling-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "remodeling deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The deposit at signing (and its legal cap, hedge), then progress invoices (link the remodeling progress page).
-- **Don't:** General fields of the trade (owned by /templates/remodeling): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B91-de · /templates/flooring-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [flooring deposit invoice](../billing.md#b91--templatesflooring-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "flooring deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit for material ordered by the box, the balance after install, leftover boxes returned or left.
-- **Don't:** General fields of the trade (owned by /templates/flooring): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B92-de · /templates/tile-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [tile deposit invoice](../billing.md#b92--templatestile-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "tile deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A deposit for tile and setting materials, the balance at grout and seal.
-- **Don't:** General fields of the trade (owned by /templates/tile-installation): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B93-de · /templates/foundation-repair-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [foundation repair deposit invoice](../billing.md#b93--templatesfoundation-repair-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "foundation repair deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposit at signing, engineer's report and permits, the balance after the final inspection.
-- **Don't:** General fields of the trade (owned by /templates/foundation-repair): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B94-de · /templates/well-drilling-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [well drilling deposit invoice](../billing.md#b94--templateswell-drilling-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "well drilling deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A mobilisation deposit, drilling billed per foot after, what's owed for a dry hole.
-- **Don't:** General fields of the trade (owned by /templates/well-drilling): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B95-de · /templates/masonry-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [masonry deposit invoice](../billing.md#b95--templatesmasonry-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "masonry deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposit for stone or brick ordered, the balance at completion, weather delays.
-- **Don't:** General fields of the trade (owned by /templates/masonry): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B96-de · /templates/concrete-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [concrete deposit invoice](../billing.md#b96--templatesconcrete-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "concrete deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposit before the pour (the plant is booked), the balance after finishing, extra yards on the final invoice.
-- **Don't:** General fields of the trade (owned by /templates/concrete): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-### B97-de · /templates/paving-deposit-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [paving deposit invoice](../billing.md#b97--templatespaving-deposit-invoice) (planned: write the English page first)
-- **Search words:** the German term for "paving deposit invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Deposit to book the crew and plant, the balance on completion, tonnage over the estimate.
-- **Don't:** General fields of the trade (owned by /templates/asphalt-paving): one sentence and a link; the general deposit invoice (owned by /templates/deposit-invoice); any claim that the app tracks deposits, payments or time.
-
-## B98–B106 in German
-
-[ ] Progress invoices: construction trades · 0/9 live in de
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B98-de · /templates/excavation-progress-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [excavation progress invoice](../billing.md#b98--templatesexcavation-progress-invoice) (planned: write the English page first)
-- **Search words:** the German term for "excavation progress invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Monthly progress by quantities (cubic yards moved, trench feet) against the schedule of values, retainage.
-- **Don't:** General fields of the trade (owned by /templates/excavation): one sentence and a link; the general progress invoice (owned by /templates/construction-progress-invoice); any claim that the app tracks deposits, payments or time.
-
-### B99-de · /templates/solar-installation-progress-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [solar progress invoice](../billing.md#b99--templatessolar-installation-progress-invoice) (planned: write the English page first)
-- **Search words:** the German term for "solar progress invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Payments at equipment delivery, install complete and interconnection approval; link the deposit page.
-- **Don't:** General fields of the trade (owned by /templates/solar-installation): one sentence and a link; the general progress invoice (owned by /templates/construction-progress-invoice); any claim that the app tracks deposits, payments or time.
-
-### B100-de · /templates/drywall-progress-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [drywall progress invoice](../billing.md#b100--templatesdrywall-progress-invoice) (planned: write the English page first)
-- **Search words:** the German term for "drywall progress invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Billing a GC by stage (hang, tape, finish) or % complete, retainage held, change orders by number.
-- **Don't:** General fields of the trade (owned by /templates/drywall): one sentence and a link; the general progress invoice (owned by /templates/construction-progress-invoice); any claim that the app tracks deposits, payments or time.
-
-### B101-de · /templates/insulation-progress-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [insulation progress invoice](../billing.md#b101--templatesinsulation-progress-invoice) (planned: write the English page first)
-- **Search words:** the German term for "insulation progress invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Commercial jobs billed by area completed per floor, retainage.
-- **Don't:** General fields of the trade (owned by /templates/insulation): one sentence and a link; the general progress invoice (owned by /templates/construction-progress-invoice); any claim that the app tracks deposits, payments or time.
-
-### B102-de · /templates/carpentry-progress-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [carpentry progress invoice](../billing.md#b102--templatescarpentry-progress-invoice) (planned: write the English page first)
-- **Search words:** the German term for "carpentry progress invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Framing and finish carpentry billed by stage to a GC or owner, retainage, extras by change order.
-- **Don't:** General fields of the trade (owned by /templates/carpentry): one sentence and a link; the general progress invoice (owned by /templates/construction-progress-invoice); any claim that the app tracks deposits, payments or time.
-
-### B103-de · /templates/window-installation-progress-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [window installation progress invoice](../billing.md#b103--templateswindow-installation-progress-invoice) (planned: write the English page first)
-- **Search words:** the German term for "window installation progress invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Larger jobs: windows installed per floor or elevation against the contract, retainage.
-- **Don't:** General fields of the trade (owned by /templates/window-installation): one sentence and a link; the general progress invoice (owned by /templates/construction-progress-invoice); any claim that the app tracks deposits, payments or time.
-
-### B104-de · /templates/architect-progress-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [architect progress invoice](../billing.md#b104--templatesarchitect-progress-invoice) (planned: write the English page first)
-- **Search words:** the German term for "architect progress invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Fees by phase completed (schematic, design development, documents, construction administration) as % of the fee, reimbursables.
-- **Don't:** General fields of the trade (owned by /templates/architect): one sentence and a link; the general progress invoice (owned by /templates/construction-progress-invoice); any claim that the app tracks deposits, payments or time.
-
-### B105-de · /templates/demolition-progress-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [demolition progress invoice](../billing.md#b105--templatesdemolition-progress-invoice) (planned: write the English page first)
-- **Search words:** the German term for "demolition progress invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Progress by area demolished and loads hauled, abatement subcontracted, retainage.
-- **Don't:** General fields of the trade (owned by /templates/demolition): one sentence and a link; the general progress invoice (owned by /templates/construction-progress-invoice); any claim that the app tracks deposits, payments or time.
-
-### B106-de · /templates/fabrication-progress-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [steel fabrication progress invoice](../billing.md#b106--templatesfabrication-progress-invoice) (planned: write the English page first)
-- **Search words:** the German term for "steel fabrication progress invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Fabrication jobs billed at drawings approved, material purchased, fabrication and erection complete.
-- **Don't:** General fields of the trade (owned by /templates/welding): one sentence and a link; the general progress invoice (owned by /templates/construction-progress-invoice); any claim that the app tracks deposits, payments or time.
-
-## B107–B119 in German
-
-[ ] Monthly and seasonal service invoices · 0/13 live in de
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B107-de · /templates/monthly-window-cleaning-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [monthly window cleaning invoice](../billing.md#b107--templatesmonthly-window-cleaning-invoice) (planned: write the English page first)
-- **Search words:** the German term for "monthly window cleaning invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Storefront routes: visits that month, inside or outside, skipped visits credited.
-- **Don't:** General fields of the trade (owned by /templates/window-cleaning): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B108-de · /templates/monthly-dog-walking-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [monthly dog walking invoice](../billing.md#b108--templatesmonthly-dog-walking-invoice) (planned: write the English page first)
-- **Search words:** the German term for "monthly dog walking invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Walks per week × weeks, holidays at a higher rate, cancellations inside 24 hours charged.
-- **Don't:** General fields of the trade (owned by /templates/pet-sitting): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B109-de · /templates/monthly-aquarium-maintenance-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [monthly aquarium maintenance invoice](../billing.md#b109--templatesmonthly-aquarium-maintenance-invoice) (planned: write the English page first)
-- **Search words:** the German term for "monthly aquarium maintenance invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Visits per month, livestock and supplies as extra lines, emergency visits.
-- **Don't:** General fields of the trade (owned by /templates/aquarium-maintenance): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B110-de · /templates/monthly-bookkeeping-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [monthly bookkeeping invoice](../billing.md#b110--templatesmonthly-bookkeeping-invoice) (planned: write the English page first)
-- **Search words:** the German term for "monthly bookkeeping invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A fixed monthly fee by transaction volume, catch-up work and payroll as extras.
-- **Don't:** General fields of the trade (owned by /templates/bookkeeping): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B111-de · /templates/monthly-seo-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [monthly seo invoice](../billing.md#b111--templatesmonthly-seo-invoice) (planned: write the English page first)
-- **Search words:** the German term for "monthly seo invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A monthly SEO fee, the deliverables that month, tools passed on, minimum terms.
-- **Don't:** General fields of the trade (owned by /templates/seo-services): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B112-de · /templates/monthly-security-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [monthly security guard invoice](../billing.md#b112--templatesmonthly-security-invoice) (planned: write the English page first)
-- **Search words:** the German term for "monthly security guard invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hours per post per month at the contract rate, overtime and holiday rates, extra cover.
-- **Don't:** General fields of the trade (owned by /templates/security-guard): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B113-de · /templates/property-management-fee-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [property management fee invoice](../billing.md#b113--templatesproperty-management-fee-invoice) (planned: write the English page first)
-- **Search words:** the German term for "property management fee invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The monthly fee (% of rent collected), leasing fees, maintenance coordination; the owner statement vs the invoice.
-- **Don't:** General fields of the trade (owned by /templates/property-management): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B114-de · /templates/monthly-dance-class-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [monthly dance class invoice](../billing.md#b114--templatesmonthly-dance-class-invoice) (planned: write the English page first)
-- **Search words:** the German term for "monthly dance class invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Monthly tuition by classes per week, costume and recital fees, sibling discounts.
-- **Don't:** General fields of the trade (owned by /templates/dance-lessons): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B115-de · /templates/weekly-home-care-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [weekly home care invoice](../billing.md#b115--templatesweekly-home-care-invoice) (planned: write the English page first)
-- **Search words:** the German term for "weekly home care invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hours per day × days that week, overnight and weekend rates, mileage for errands.
-- **Don't:** General fields of the trade (owned by /templates/caregiving): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B116-de · /templates/monthly-courier-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [monthly courier invoice](../billing.md#b116--templatesmonthly-courier-invoice) (planned: write the English page first)
-- **Search words:** the German term for "monthly courier invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Business accounts: every delivery that month by date and job number, waiting time, fuel surcharge.
-- **Don't:** General fields of the trade (owned by /templates/courier): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B117-de · /templates/pool-opening-closing-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [pool opening and closing invoice](../billing.md#b117--templatespool-opening-closing-invoice) (planned: write the English page first)
-- **Search words:** the German term for "pool opening and closing invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Seasonal openings and closings with chemicals, cover handling and winterising; the monthly service invoice is separate.
-- **Don't:** General fields of the trade (owned by /templates/pool-service): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B118-de · /templates/sprinkler-winterization-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [sprinkler winterization invoice](../billing.md#b118--templatessprinkler-winterization-invoice) (planned: write the English page first)
-- **Search words:** the German term for "sprinkler winterization invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Autumn blowouts and spring start-ups per zone, repairs found during start-up.
-- **Don't:** General fields of the trade (owned by /templates/irrigation): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B119-de · /templates/seasonal-gutter-cleaning-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [seasonal gutter cleaning invoice](../billing.md#b119--templatesseasonal-gutter-cleaning-invoice) (planned: write the English page first)
-- **Search words:** the German term for "seasonal gutter cleaning invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Spring and autumn visits on one contract, billed per visit or as a season.
-- **Don't:** General fields of the trade (owned by /templates/gutter-cleaning): one sentence and a link; the general monthly invoice (owned by /templates/monthly-invoice); any claim that the app tracks deposits, payments or time.
-
-## B120–B129 in German
-
-[ ] Retainers for professionals · 0/10 live in de
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B120-de · /templates/legal-retainer-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [legal retainer invoice](../billing.md#b120--templateslegal-retainer-invoice) (planned: write the English page first)
-- **Search words:** the German term for "legal retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The advance into the client trust account, hours drawn against it, the remaining balance, replenishment; trust-account rules hedged (no legal advice).
-- **Don't:** General fields of the trade (owned by /templates/attorney): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-### B121-de · /templates/marketing-retainer-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [marketing agency retainer invoice](../billing.md#b121--templatesmarketing-retainer-invoice) (planned: write the English page first)
-- **Search words:** the German term for "marketing agency retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A monthly retainer for a scope of work, out-of-scope work billed apart, ad spend not included.
-- **Don't:** General fields of the trade (owned by /templates/marketing-agency): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-### B122-de · /templates/copywriting-retainer-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [copywriting retainer invoice](../billing.md#b122--templatescopywriting-retainer-invoice) (planned: write the English page first)
-- **Search words:** the German term for "copywriting retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A monthly number of pieces or words, unused work by the agreement, rush pieces as extras.
-- **Don't:** General fields of the trade (owned by /templates/copywriting): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-### B123-de · /templates/graphic-design-retainer-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [graphic design retainer invoice](../billing.md#b123--templatesgraphic-design-retainer-invoice) (planned: write the English page first)
-- **Search words:** the German term for "graphic design retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A monthly block of design hours, the request log as lines, overage at the hourly rate.
-- **Don't:** General fields of the trade (owned by /templates/freelance-design): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-### B124-de · /templates/ux-retainer-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [ux design retainer invoice](../billing.md#b124--templatesux-retainer-invoice) (planned: write the English page first)
-- **Search words:** the German term for "ux design retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A monthly product-design retainer by days per month, sprints delivered.
-- **Don't:** General fields of the trade (owned by /templates/ux-design): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-### B125-de · /templates/private-investigator-retainer-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [private investigator retainer invoice](../billing.md#b125--templatesprivate-investigator-retainer-invoice) (planned: write the English page first)
-- **Search words:** the German term for "private investigator retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The retainer paid upfront, hours and expenses drawn against it, the refund of what's unused.
-- **Don't:** General fields of the trade (owned by /templates/private-investigator): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-### B126-de · /templates/financial-advisor-retainer-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [financial advisor retainer invoice](../billing.md#b126--templatesfinancial-advisor-retainer-invoice) (planned: write the English page first)
-- **Search words:** the German term for "financial advisor retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A flat annual or quarterly retainer for ongoing planning (duplicate each quarter), what's included.
-- **Don't:** General fields of the trade (owned by /templates/financial-advisor): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-### B127-de · /templates/accounting-retainer-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [accounting retainer invoice](../billing.md#b127--templatesaccounting-retainer-invoice) (planned: write the English page first)
-- **Search words:** the German term for "accounting retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A fixed monthly fee for a package (bookkeeping review, payroll, quarterly returns), out-of-scope work billed apart.
-- **Don't:** General fields of the trade (owned by /templates/accounting): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-### B128-de · /templates/expert-witness-retainer-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [expert witness retainer invoice](../billing.md#b128--templatesexpert-witness-retainer-invoice) (planned: write the English page first)
-- **Search words:** the German term for "expert witness retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The initial retainer, hours drawn against it, deposition and trial days at their own rates.
-- **Don't:** General fields of the trade (owned by /templates/expert-witness): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-### B129-de · /templates/video-editing-retainer-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [video editing retainer invoice](../billing.md#b129--templatesvideo-editing-retainer-invoice) (planned: write the English page first)
-- **Search words:** the German term for "video editing retainer invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A monthly number of videos for a creator or brand, extra revisions, rush edits.
-- **Don't:** General fields of the trade (owned by /templates/video-editing): one sentence and a link; the general retainer invoice (owned by /templates/retainer-invoice); any claim that the app tracks deposits, payments or time.
-
-## B130–B136 in German
-
-[ ] Hourly billing for professionals and care · 0/7 live in de
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B130-de · /templates/legal-hourly-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [legal hourly invoice](../billing.md#b130--templateslegal-hourly-invoice) (planned: write the English page first)
-- **Search words:** the German term for "legal hourly invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Time entries in tenths of an hour per task, rates per lawyer or paralegal, costs advanced; link the retainer page.
-- **Don't:** General fields of the trade (owned by /templates/attorney): one sentence and a link; the general hourly invoice (owned by /templates/hourly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B131-de · /templates/it-hourly-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [it services hourly invoice](../billing.md#b131--templatesit-hourly-invoice) (planned: write the English page first)
-- **Search words:** the German term for "it services hourly invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Ad hoc support by the hour with a minimum, remote vs on-site rates, after-hours.
-- **Don't:** General fields of the trade (owned by /templates/it-services): one sentence and a link; the general hourly invoice (owned by /templates/hourly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B132-de · /templates/translation-hourly-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [translation hourly invoice](../billing.md#b132--templatestranslation-hourly-invoice) (planned: write the English page first)
-- **Search words:** the German term for "translation hourly invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Work that isn't per word (editing, review, DTP, project management) by the hour; link the per-word page.
-- **Don't:** General fields of the trade (owned by /templates/translation): one sentence and a link; the general hourly invoice (owned by /templates/hourly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B133-de · /templates/video-editing-hourly-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [video editing hourly invoice](../billing.md#b133--templatesvideo-editing-hourly-invoice) (planned: write the English page first)
-- **Search words:** the German term for "video editing hourly invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Edit hours by day, revision rounds included, render and export time.
-- **Don't:** General fields of the trade (owned by /templates/video-editing): one sentence and a link; the general hourly invoice (owned by /templates/hourly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B134-de · /templates/home-care-hourly-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [home care hourly invoice](../billing.md#b134--templateshome-care-hourly-invoice) (planned: write the English page first)
-- **Search words:** the German term for "home care hourly invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hours per visit with a minimum, rates by time of day, mileage; link the weekly page.
-- **Don't:** General fields of the trade (owned by /templates/caregiving): one sentence and a link; the general hourly invoice (owned by /templates/hourly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B135-de · /templates/data-analysis-hourly-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [data analysis hourly invoice](../billing.md#b135--templatesdata-analysis-hourly-invoice) (planned: write the English page first)
-- **Search words:** the German term for "data analysis hourly invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hours per task (cleaning, modelling, dashboards), meetings, tools passed on.
-- **Don't:** General fields of the trade (owned by /templates/data-analysis): one sentence and a link; the general hourly invoice (owned by /templates/hourly-invoice); any claim that the app tracks deposits, payments or time.
-
-### B136-de · /templates/ux-design-hourly-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [ux design hourly invoice](../billing.md#b136--templatesux-design-hourly-invoice) (planned: write the English page first)
-- **Search words:** the German term for "ux design hourly invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hours per phase (research, wireframes, testing), workshops at a day rate.
-- **Don't:** General fields of the trade (owned by /templates/ux-design): one sentence and a link; the general hourly invoice (owned by /templates/hourly-invoice); any claim that the app tracks deposits, payments or time.
-
-## B137–B146 in German
-
-[ ] Packages: lessons, wellness and coaching · 0/10 live in de
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B137-de · /templates/swim-lesson-package-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [swim lesson package invoice](../billing.md#b137--templatesswim-lesson-package-invoice) (planned: write the English page first)
-- **Search words:** the German term for "swim lesson package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A block of lessons paid upfront, make-ups for missed lessons, pool fees.
-- **Don't:** General fields of the trade (owned by /templates/swim-lessons): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B138-de · /templates/yoga-class-pack-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [yoga class pack invoice](../billing.md#b138--templatesyoga-class-pack-invoice) (planned: write the English page first)
-- **Search words:** the German term for "yoga class pack invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Class packs and private series, expiry dates, studio vs private.
-- **Don't:** General fields of the trade (owned by /templates/yoga): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B139-de · /templates/massage-package-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [massage package invoice](../billing.md#b139--templatesmassage-package-invoice) (planned: write the English page first)
-- **Search words:** the German term for "massage package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Prepaid series (5 or 10 sessions) at a discount, expiry, sessions used so far.
-- **Don't:** General fields of the trade (owned by /templates/massage-therapy): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B140-de · /templates/driving-lesson-package-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [driving lesson package invoice](../billing.md#b140--templatesdriving-lesson-package-invoice) (planned: write the English page first)
-- **Search words:** the German term for "driving lesson package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Blocks of lessons, the test-day fee, missed-lesson charges.
-- **Don't:** General fields of the trade (owned by /templates/driving-instructor): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B141-de · /templates/riding-lesson-package-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [riding lesson package invoice](../billing.md#b141--templatesriding-lesson-package-invoice) (planned: write the English page first)
-- **Search words:** the German term for "riding lesson package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Lesson blocks, school horse vs own horse, expiry.
-- **Don't:** General fields of the trade (owned by /templates/horse-riding-lessons): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B142-de · /templates/nutrition-package-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [nutrition package invoice](../billing.md#b142--templatesnutrition-package-invoice) (planned: write the English page first)
-- **Search words:** the German term for "nutrition package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A programme (assessment + follow-ups + meal plans) in one or more payments.
-- **Don't:** General fields of the trade (owned by /templates/nutrition): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B143-de · /templates/facial-package-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [facial package invoice](../billing.md#b143--templatesfacial-package-invoice) (planned: write the English page first)
-- **Search words:** the German term for "facial package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Treatment series (peels, microneedling) paid upfront, products separate.
-- **Don't:** General fields of the trade (owned by /templates/esthetician): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B144-de · /templates/coaching-package-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [sports coaching package invoice](../billing.md#b144--templatescoaching-package-invoice) (planned: write the English page first)
-- **Search words:** the German term for "sports coaching package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Private sessions in blocks, team clinics per player.
-- **Don't:** General fields of the trade (owned by /templates/sports-coaching): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B145-de · /templates/language-lesson-package-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [language lesson package invoice](../billing.md#b145--templateslanguage-lesson-package-invoice) (planned: write the English page first)
-- **Search words:** the German term for "language lesson package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Lesson blocks, company courses per participant, materials.
-- **Don't:** General fields of the trade (owned by /templates/language-lessons): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B146-de · /templates/physiotherapy-package-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [physiotherapy package invoice](../billing.md#b146--templatesphysiotherapy-package-invoice) (planned: write the English page first)
-- **Search words:** the German term for "physiotherapy package invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A treatment plan of sessions paid upfront, health-insurance claims per session (hedge).
-- **Don't:** General fields of the trade (owned by /templates/physiotherapy): one sentence and a link; the general package invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-## B147–B157 in German
-
-[ ] Service calls, emergencies and insurance jobs · 0/11 live in de
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B147-de · /templates/garage-door-service-call-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [garage door service call invoice](../billing.md#b147--templatesgarage-door-service-call-invoice) (planned: write the English page first)
-- **Search words:** the German term for "garage door service call invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The service call fee, credited if repaired, parts, after-hours rates.
-- **Don't:** General fields of the trade (owned by /templates/garage-door-repair): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B148-de · /templates/emergency-towing-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [emergency towing invoice](../billing.md#b148--templatesemergency-towing-invoice) (planned: write the English page first)
-- **Search words:** the German term for "emergency towing invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hook-up fee, mileage, after-hours and winching, motor club or insurance billing.
-- **Don't:** General fields of the trade (owned by /templates/towing): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B149-de · /templates/emergency-tree-removal-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [emergency tree removal invoice](../billing.md#b149--templatesemergency-tree-removal-invoice) (planned: write the English page first)
-- **Search words:** the German term for "emergency tree removal invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Storm call-outs at emergency rates, crane and crew hours, insurance claims (hedge).
-- **Don't:** General fields of the trade (owned by /templates/tree-service): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B150-de · /templates/emergency-drain-cleaning-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [emergency drain cleaning invoice](../billing.md#b150--templatesemergency-drain-cleaning-invoice) (planned: write the English page first)
-- **Search words:** the German term for "emergency drain cleaning invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): After-hours call-outs, the trip fee, camera inspection offered after.
-- **Don't:** General fields of the trade (owned by /templates/drain-cleaning): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B151-de · /templates/emergency-board-up-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [emergency board up invoice](../billing.md#b151--templatesemergency-board-up-invoice) (planned: write the English page first)
-- **Search words:** the German term for "emergency board up invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Board-up after a break-in or storm, the return visit to glaze, insurance billing.
-- **Don't:** General fields of the trade (owned by /templates/glazier): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B152-de · /templates/refrigeration-service-call-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [refrigeration service call invoice](../billing.md#b152--templatesrefrigeration-service-call-invoice) (planned: write the English page first)
-- **Search words:** the German term for "refrigeration service call invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Emergency rates, refrigerant by weight, stock-loss risk noted, the maintenance contract offered.
-- **Don't:** General fields of the trade (owned by /templates/commercial-refrigeration): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B153-de · /templates/restaurant-equipment-service-call-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [restaurant equipment service call invoice](../billing.md#b153--templatesrestaurant-equipment-service-call-invoice) (planned: write the English page first)
-- **Search words:** the German term for "restaurant equipment service call invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Trip charge, diagnosis, parts on order and the return visit.
-- **Don't:** General fields of the trade (owned by /templates/restaurant-equipment-repair): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B154-de · /templates/field-service-call-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [field service call invoice](../billing.md#b154--templatesfield-service-call-invoice) (planned: write the English page first)
-- **Search words:** the German term for "field service call invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Travel time both ways, the service truck rate, labor on site, parts.
-- **Don't:** General fields of the trade (owned by /templates/heavy-equipment-repair): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B155-de · /templates/call-out-charge-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [call out charge invoice](../billing.md#b155--templatescall-out-charge-invoice) (planned: write the English page first)
-- **Search words:** the German term for "call out charge invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The call-out charge (UK), the first hour, parts, out-of-hours rates.
-- **Don't:** General fields of the trade (owned by /templates/gas-engineer): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B156-de · /templates/water-damage-insurance-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [water damage insurance invoice](../billing.md#b156--templateswater-damage-insurance-invoice) (planned: write the English page first)
-- **Search words:** the German term for "water damage insurance invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Emergency extraction, drying equipment per day, the claim number, the deductible and the insurer's share on one invoice.
-- **Don't:** General fields of the trade (owned by /templates/water-damage-restoration): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B157-de · /templates/mold-remediation-insurance-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [mold remediation insurance invoice](../billing.md#b157--templatesmold-remediation-insurance-invoice) (planned: write the English page first)
-- **Search words:** the German term for "mold remediation insurance invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Containment and removal, testing, the claim number and what the policy covers (hedge).
-- **Don't:** General fields of the trade (owned by /templates/mold-remediation): one sentence and a link; the general service call invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-## B158–B166 in German
-
-[ ] Milestones: creative, tech and engineering projects · 0/9 live in de
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B158-de · /templates/game-development-milestone-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [game development milestone invoice](../billing.md#b158--templatesgame-development-milestone-invoice) (planned: write the English page first)
-- **Search words:** the German term for "game development milestone invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Publisher milestones (prototype, alpha, beta, gold), acceptance criteria, advances against royalties (hedge).
-- **Don't:** General fields of the trade (owned by /templates/game-development): one sentence and a link; the general milestone invoice (owned by /templates/milestone-invoice); any claim that the app tracks deposits, payments or time.
-
-### B159-de · /templates/animation-milestone-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [animation milestone invoice](../billing.md#b159--templatesanimation-milestone-invoice) (planned: write the English page first)
-- **Search words:** the German term for "animation milestone invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Script and storyboard, animatic, final animation, delivery; revisions per stage.
-- **Don't:** General fields of the trade (owned by /templates/animation): one sentence and a link; the general milestone invoice (owned by /templates/milestone-invoice); any claim that the app tracks deposits, payments or time.
-
-### B160-de · /templates/film-production-milestone-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [film production milestone invoice](../billing.md#b160--templatesfilm-production-milestone-invoice) (planned: write the English page first)
-- **Search words:** the German term for "film production milestone invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Pre-production, shoot, rough cut, final delivery; the production's PO.
-- **Don't:** General fields of the trade (owned by /templates/film-production): one sentence and a link; the general milestone invoice (owned by /templates/milestone-invoice); any claim that the app tracks deposits, payments or time.
-
-### B161-de · /templates/engineering-milestone-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [engineering milestone invoice](../billing.md#b161--templatesengineering-milestone-invoice) (planned: write the English page first)
-- **Search words:** the German term for "engineering milestone invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Phases (study, design, permitting, construction support) as % of the fee.
-- **Don't:** General fields of the trade (owned by /templates/engineering): one sentence and a link; the general milestone invoice (owned by /templates/milestone-invoice); any claim that the app tracks deposits, payments or time.
-
-### B162-de · /templates/illustration-milestone-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [illustration milestone invoice](../billing.md#b162--templatesillustration-milestone-invoice) (planned: write the English page first)
-- **Search words:** the German term for "illustration milestone invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Book projects: sketches, final art, delivery, the advance and kill fee.
-- **Don't:** General fields of the trade (owned by /templates/illustration): one sentence and a link; the general milestone invoice (owned by /templates/milestone-invoice); any claim that the app tracks deposits, payments or time.
-
-### B163-de · /templates/music-production-milestone-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [music production milestone invoice](../billing.md#b163--templatesmusic-production-milestone-invoice) (planned: write the English page first)
-- **Search words:** the German term for "music production milestone invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Pre-production, tracking, mixing, mastering per song or album, points or royalties (hedge).
-- **Don't:** General fields of the trade (owned by /templates/music-production): one sentence and a link; the general milestone invoice (owned by /templates/milestone-invoice); any claim that the app tracks deposits, payments or time.
-
-### B164-de · /templates/marketing-project-milestone-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [marketing project milestone invoice](../billing.md#b164--templatesmarketing-project-milestone-invoice) (planned: write the English page first)
-- **Search words:** the German term for "marketing project milestone invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Campaign projects: strategy, creative, launch, report; link the retainer page.
-- **Don't:** General fields of the trade (owned by /templates/marketing-agency): one sentence and a link; the general milestone invoice (owned by /templates/milestone-invoice); any claim that the app tracks deposits, payments or time.
-
-### B165-de · /templates/technical-writing-milestone-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [technical writing milestone invoice](../billing.md#b165--templatestechnical-writing-milestone-invoice) (planned: write the English page first)
-- **Search words:** the German term for "technical writing milestone invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Outline, first draft, review, final; documentation sets per release.
-- **Don't:** General fields of the trade (owned by /templates/technical-writing): one sentence and a link; the general milestone invoice (owned by /templates/milestone-invoice); any claim that the app tracks deposits, payments or time.
-
-### B166-de · /templates/environmental-consulting-phase-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [environmental consulting phase invoice](../billing.md#b166--templatesenvironmental-consulting-phase-invoice) (planned: write the English page first)
-- **Search words:** the German term for "environmental consulting phase invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Phase II sampling and lab results, reporting, remediation oversight by phase.
-- **Don't:** General fields of the trade (owned by /templates/environmental-consulting): one sentence and a link; the general milestone invoice (owned by /templates/milestone-invoice); any claim that the app tracks deposits, payments or time.
-
-## B167–B173 in German
-
-[ ] Final invoices: events and custom work · 0/7 live in de
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B167-de · /templates/dj-final-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [dj final invoice](../billing.md#b167--templatesdj-final-invoice) (planned: write the English page first)
-- **Search words:** the German term for "dj final invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The balance after the deposit, overtime played on the night, the final invoice before or after the event.
-- **Don't:** General fields of the trade (owned by /templates/dj): one sentence and a link; the general final invoice (owned by /templates/final-invoice); any claim that the app tracks deposits, payments or time.
-
-### B168-de · /templates/event-planner-final-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [event planner final invoice](../billing.md#b168--templatesevent-planner-final-invoice) (planned: write the English page first)
-- **Search words:** the German term for "event planner final invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The planning fee balance, vendor payments passed on, the deposit subtracted.
-- **Don't:** General fields of the trade (owned by /templates/event-planning): one sentence and a link; the general final invoice (owned by /templates/final-invoice); any claim that the app tracks deposits, payments or time.
-
-### B169-de · /templates/florist-final-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [florist final invoice](../billing.md#b169--templatesflorist-final-invoice) (planned: write the English page first)
-- **Search words:** the German term for "florist final invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Final counts two weeks out, the deposit subtracted, rentals and delivery.
-- **Don't:** General fields of the trade (owned by /templates/florist): one sentence and a link; the general final invoice (owned by /templates/final-invoice); any claim that the app tracks deposits, payments or time.
-
-### B170-de · /templates/band-final-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [band final invoice](../billing.md#b170--templatesband-final-invoice) (planned: write the English page first)
-- **Search words:** the German term for "band final invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The balance due on the day, overtime sets, travel.
-- **Don't:** General fields of the trade (owned by /templates/musician): one sentence and a link; the general final invoice (owned by /templates/final-invoice); any claim that the app tracks deposits, payments or time.
-
-### B171-de · /templates/venue-final-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [venue final invoice](../billing.md#b171--templatesvenue-final-invoice) (planned: write the English page first)
-- **Search words:** the German term for "venue final invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The final bill after the event: F&B over the minimum, overtime, damage from the security deposit.
-- **Don't:** General fields of the trade (owned by /templates/event-venue): one sentence and a link; the general final invoice (owned by /templates/final-invoice); any claim that the app tracks deposits, payments or time.
-
-### B172-de · /templates/party-rental-final-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [party rental final invoice](../billing.md#b172--templatesparty-rental-final-invoice) (planned: write the English page first)
-- **Search words:** the German term for "party rental final invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): After pickup: missing or damaged items, late returns, the deposit settled.
-- **Don't:** General fields of the trade (owned by /templates/party-rentals): one sentence and a link; the general final invoice (owned by /templates/final-invoice); any claim that the app tracks deposits, payments or time.
-
-### B173-de · /templates/custom-furniture-final-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [custom furniture final invoice](../billing.md#b173--templatescustom-furniture-final-invoice) (planned: write the English page first)
-- **Search words:** the German term for "custom furniture final invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The balance on delivery, approved changes, delivery and install.
-- **Don't:** General fields of the trade (owned by /templates/custom-furniture): one sentence and a link; the general final invoice (owned by /templates/final-invoice); any claim that the app tracks deposits, payments or time.
-
-## B174–B178 in German
-
-[ ] Per-unit billing: per word, mile and minute · 0/5 live in de
-
-- **For every template (billing type) page:** How this billing type works there (deposit and final invoice rules, VAT on deposits), a sample in the local currency; link the local trade template.
-
-### B174-de · /templates/proofreading-per-word-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [proofreading per word invoice](../billing.md#b174--templatesproofreading-per-word-invoice) (planned: write the English page first)
-- **Search words:** the German term for "proofreading per word invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per word or per 1,000 words by level (proofread, copy-edit), turnaround tiers.
-- **Don't:** General fields of the trade (owned by /templates/proofreading): one sentence and a link; the general service invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B175-de · /templates/voice-over-per-word-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [voice over per word invoice](../billing.md#b175--templatesvoice-over-per-word-invoice) (planned: write the English page first)
-- **Search words:** the German term for "voice over per word invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per word or per finished minute, usage and buyouts, pickups.
-- **Don't:** General fields of the trade (owned by /templates/voice-over): one sentence and a link; the general service invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B176-de · /templates/courier-per-mile-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [courier per mile invoice](../billing.md#b176--templatescourier-per-mile-invoice) (planned: write the English page first)
-- **Search words:** the German term for "courier per mile invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Per mile with a base fee, waiting time, weight surcharges; link the monthly account page.
-- **Don't:** General fields of the trade (owned by /templates/courier): one sentence and a link; the general service invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B177-de · /templates/towing-per-mile-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [towing per mile invoice](../billing.md#b177--templatestowing-per-mile-invoice) (planned: write the English page first)
-- **Search words:** the German term for "towing per mile invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hook-up fee + per mile loaded, storage per day; link the emergency page.
-- **Don't:** General fields of the trade (owned by /templates/towing): one sentence and a link; the general service invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
-### B178-de · /templates/trucking-rate-per-mile-invoice → German
-
-- [ ] **Live in de**
-- **English page:** [trucking rate per mile invoice](../billing.md#b178--templatestrucking-rate-per-mile-invoice) (planned: write the English page first)
-- **Search words:** the German term for "trucking rate per mile invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Loaded miles × rate, deadhead, fuel surcharge, detention; the rate confirmation number.
-- **Don't:** General fields of the trade (owned by /templates/trucking): one sentence and a link; the general service invoice (owned by /templates/service-invoice); any claim that the app tracks deposits, payments or time.
-
 ## D1–D20 in German
 
 [x] Invoice types: the general documents · 12/12 live in de
@@ -5729,7 +3705,7 @@
 
 ## TL5–TL15 in German
 
-[ ] Free tools I · 0/9 live in de
+[ ] Free tools I · 6/9 live in de
 
 - **For every tool page:** The local rates and presets (number format, currency, VAT), local units (metric), the local slug in the route table.
 
@@ -5749,45 +3725,45 @@
 
 ### TL7-de · /tools/due-date-calculator → German
 
-- [ ] **Live in de**
-- **English page:** [invoice due date calculator](../tools.md#tl7--toolsdue-date-calculator) (planned: write the English page first)
+- [x] **Live in de**: /de/tools/zahlungsziel-rechner
+- **English page:** [invoice due date calculator](https://invoicor.com/tools/due-date-calculator) (live: use it as the source)
 - **Search words:** "[invoice due date, in German] Rechner"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. Invoice date + terms (due on receipt, Net 7/15/30/60, end of month, end of month + 30) = the due date, with the weekday; explain each term in one line.
 - **Don't:** What payment terms mean in depth (not this page's topic).
 
 ### TL8-de · /tools/invoice-number-generator → German
 
-- [ ] **Live in de**
-- **English page:** [invoice number generator](../tools.md#tl8--toolsinvoice-number-generator) (planned: write the English page first)
+- [x] **Live in de**: /de/tools/rechnungsnummer-generator
+- **English page:** [invoice number generator](https://invoicor.com/tools/invoice-number-generator) (live: use it as the source)
 - **Search words:** "[invoice number, in German] Rechner"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. Build an invoice number format (prefix, year, client code, sequence) and show the next 5 numbers; the rules in one paragraph (unique, sequential; in the EU no gaps). Copy to the generator.
 - **Don't:** How to number invoices in general (/tools/invoice-number-generator: link it).
 
 ### TL9-de · /tools/discount-calculator → German
 
-- [ ] **Live in de**
-- **English page:** [discount calculator](../tools.md#tl9--toolsdiscount-calculator) (planned: write the English page first)
+- [x] **Live in de**: /de/tools/rabattrechner
+- **English page:** [discount calculator](https://invoicor.com/tools/discount-calculator) (live: use it as the source)
 - **Search words:** "[discount, in German] Rechner"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. A discount as a percentage or an amount, before or after tax, with the new total; explain early-payment discounts (e.g. 2/10 net 30).
 
 ### TL10-de · /tools/markup-calculator → German
 
-- [ ] **Live in de**
-- **English page:** [markup calculator](../tools.md#tl10--toolsmarkup-calculator) (planned: write the English page first)
+- [x] **Live in de**: /de/tools/aufschlag-rechner
+- **English page:** [markup calculator](https://invoicor.com/tools/markup-calculator) (live: use it as the source)
 - **Search words:** "[markup, in German] Rechner"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. Cost + markup % = price, and the margin that gives; the difference between markup and margin in plain words (link the margin calculator). Useful for parts and materials on trade invoices.
 
 ### TL11-de · /tools/profit-margin-calculator → German
 
-- [ ] **Live in de**
-- **English page:** [profit margin calculator](../tools.md#tl11--toolsprofit-margin-calculator) (planned: write the English page first)
+- [x] **Live in de**: /de/tools/margenrechner
+- **English page:** [profit margin calculator](https://invoicor.com/tools/profit-margin-calculator) (live: use it as the source)
 - **Search words:** "[profit margin, in German] Rechner"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Roadmap T8. Price and cost = margin % and profit; or cost and target margin = price. Link the markup calculator both ways.
 
 ### TL12-de · /tools/deposit-calculator → German
 
-- [ ] **Live in de**
-- **English page:** [deposit calculator](../tools.md#tl12--toolsdeposit-calculator) (planned: write the English page first)
+- [x] **Live in de**: /de/tools/anzahlung-berechnen
+- **English page:** [deposit calculator](https://invoicor.com/tools/deposit-calculator) (live: use it as the source)
 - **Search words:** "[deposit, in German] Rechner"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The deposit (% or amount) of a job total, the balance due, and both as invoice lines: the deposit invoice and the final invoice with the deposit subtracted, each one click into the generator. Link the deposit templates.
 
@@ -5800,16 +3776,9 @@
 
 ## TL16–TL25 in German
 
-[ ] Free tools II · 0/8 live in de
+[ ] Free tools II · 0/5 live in de
 
 - **For every tool page:** The local rates and presets (number format, currency, VAT), local units (metric), the local slug in the route table.
-
-### TL17-de · /tools/hourly-to-salary-calculator → German
-
-- [ ] **Live in de**
-- **English page:** [hourly to salary calculator](../tools.md#tl17--toolshourly-to-salary-calculator) (planned: write the English page first)
-- **Search words:** "[hourly to salary, in German] Rechner"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Hourly rate × hours × weeks = yearly, and back; link the hourly rate calculator (that one is for freelancers setting a rate).
 
 ### TL18-de · /tools/day-rate-calculator → German
 
@@ -5817,20 +3786,6 @@
 - **English page:** [day rate calculator](../tools.md#tl18--toolsday-rate-calculator) (planned: write the English page first)
 - **Search words:** "[day rate, in German] Rechner"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A day rate from an hourly rate or a yearly target; half days; link the hourly rate calculator.
-
-### TL19-de · /tools/overtime-calculator → German
-
-- [ ] **Live in de**
-- **English page:** [overtime calculator](../tools.md#tl19--toolsovertime-calculator) (planned: write the English page first)
-- **Search words:** "[overtime, in German] Rechner"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Regular and overtime hours and the multiplier (1.5×, 2×) = the amount; the rules for employees differ by country (hedge); for invoicing contractors' overtime.
-
-### TL20-de · /tools/price-per-square-foot-calculator → German
-
-- [ ] **Live in de**
-- **English page:** [price per square foot calculator](../tools.md#tl20--toolsprice-per-square-foot-calculator) (planned: write the English page first)
-- **Search words:** "[price per square foot, in German] Rechner"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Area (with a rooms helper) × price, or total ÷ area; square meters in metric languages; for trades (flooring, painting).
 
 ### TL21-de · /tools/break-even-calculator → German
 
@@ -5862,7 +3817,7 @@
 
 ## TL26–TL45 in German
 
-[ ] Pricing calculators for trades · 0/20 live in de
+[ ] Pricing calculators for trades · 0/14 live in de
 
 - **For every tool page:** The local rates and presets (number format, currency, VAT), local units (metric), the local slug in the route table.
 
@@ -5954,38 +3909,6 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Sheets from wall and ceiling area + waste, mud, tape and screws per sheet (stated assumptions), hang and finish labor per sheet or square foot, a price step per finish level.
 - **Don't:** The drywall template's content (link it: /templates/drywall); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
 
-### TL37-de · /tools/flooring-installation-cost-calculator → German
-
-- [ ] **Live in de**
-- **English page:** [flooring installation cost calculator](../tools.md#tl37--toolsflooring-installation-cost-calculator) (planned: write the English page first)
-- **Search words:** "[flooring installation cost, in German] Rechner"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Area + waste by layout (straight, diagonal, herringbone), material per square foot (pro- or client-supplied), underlayment, removing the old floor, labor per square foot, transitions and stairs.
-- **Don't:** The flooring template's content (link it: /templates/flooring); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
-
-### TL38-de · /tools/tile-installation-cost-calculator → German
-
-- [ ] **Live in de**
-- **English page:** [tile installation cost calculator](../tools.md#tl38--toolstile-installation-cost-calculator) (planned: write the English page first)
-- **Search words:** "[tile installation cost, in German] Rechner"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Area + waste by tile size and pattern, tiles per box, thinset and grout bags (assumptions), labor per square foot by surface (floor, wall, shower), prep (backer board, waterproofing).
-- **Don't:** The tile-installation template's content (link it: /templates/tile-installation); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
-
-### TL39-de · /tools/fence-installation-cost-calculator → German
-
-- [ ] **Live in de**
-- **English page:** [fence installation cost calculator](../tools.md#tl39--toolsfence-installation-cost-calculator) (planned: write the English page first)
-- **Search words:** "[fence installation cost, in German] Rechner"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Length → posts at a spacing, panels or pickets, concrete bags per post, gates; material per foot at the pro's prices, labor per foot, removing the old fence, a permit line.
-- **Don't:** The fence-installation template's content (link it: /templates/fence-installation); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
-
-### TL40-de · /tools/deck-building-cost-calculator → German
-
-- [ ] **Live in de**
-- **English page:** [deck cost calculator](../tools.md#tl40--toolsdeck-building-cost-calculator) (planned: write the English page first)
-- **Search words:** "[deck cost, in German] Rechner"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Deck area, joists at spacing, decking boards, footings, railing per linear foot, stairs per step; material at the pro's prices (pressure-treated or composite), labor per square foot, permit.
-- **Don't:** The deck-building template's content (link it: /templates/deck-building); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
-
 ### TL41-de · /tools/roofing-estimate-calculator → German
 
 - [ ] **Live in de**
@@ -5994,14 +3917,6 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Footprint × pitch factor → squares, waste by roof complexity, bundles per square, underlayment, tear-off layers, flashing and ridge, labor per square.
 - **Don't:** The roofing template's content (link it: /templates/roofing); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
 
-### TL42-de · /tools/concrete-cost-calculator → German
-
-- [ ] **Live in de**
-- **English page:** [concrete cost calculator](../tools.md#tl42--toolsconcrete-cost-calculator) (planned: write the English page first)
-- **Search words:** "[concrete cost, in German] Rechner"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Slab volume (length × width × thickness → cubic yards or m³, + waste), ready-mix per yard or bags, rebar or mesh, forms, finish, labor per square foot, a short-load fee under the supplier's minimum.
-- **Don't:** The concrete template's content (link it: /templates/concrete); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
-
 ### TL43-de · /tools/pool-cleaning-pricing-calculator → German
 
 - [ ] **Live in de**
@@ -6009,14 +3924,6 @@
 - **Search words:** "[pool cleaning pricing, in German] Rechner"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. A monthly route price: visits a month × time per visit × rate, chemicals included or billed, pool size and screen enclosure, travel; a green-to-clean as its own price.
 - **Don't:** The pool-service template's content (link it: /templates/pool-service); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
-
-### TL44-de · /tools/catering-cost-calculator → German
-
-- [ ] **Live in de**
-- **English page:** [catering cost calculator](../tools.md#tl44--toolscatering-cost-calculator) (planned: write the English page first)
-- **Search words:** "[catering cost, in German] Rechner"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); the steps in plain words; 'Put on an invoice' fills the generator. Per guest: food cost per head ÷ the target food-cost share (e.g. 30%) → menu price, staff hours × rate, rentals, travel, service charge and gratuity as their own lines, the deposit share.
-- **Don't:** The catering template's content (link it: /templates/catering); price-per-square-foot math in general (/tools/price-per-square-foot-calculator).
 
 ### TL45-de · /tools/cake-pricing-calculator → German
 
@@ -6058,33 +3965,27 @@
 
 ## TL63–TL75 in German
 
-[ ] Payment fees, terms and payment details · 0/13 live in de
+[ ] Payment fees, terms and payment details · 4/7 live in de
 
 - **For every tool page:** The local rates and presets (number format, currency, VAT), local units (metric), the local slug in the route table.
 
 ### TL63-de · /tools/paypal-fee-calculator → German
 
-- [ ] **Live in de**
-- **English page:** [paypal fee calculator](../tools.md#tl63--toolspaypal-fee-calculator) (planned: write the English page first)
+- [x] **Live in de**: /de/tools/paypal-gebuehrenrechner
+- **English page:** [paypal fee calculator](https://invoicor.com/tools/paypal-fee-calculator) (live: use it as the source)
 - **Search words:** "[paypal fee, in German] Rechner"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. PayPal's fees by country and payment type (invoices, goods and services, international, currency conversion), and the reverse: how much to invoice to receive X. Fees from PayPal's own fee page with the date.
 - **Don't:** Rates without a source and date; claims the tool can't back up.
 
 ### TL64-de · /tools/stripe-fee-calculator → German
 
-- [ ] **Live in de**
-- **English page:** [stripe fee calculator](../tools.md#tl64--toolsstripe-fee-calculator) (planned: write the English page first)
+- [x] **Live in de**: /de/tools/stripe-gebuehrenrechner
+- **English page:** [stripe fee calculator](https://invoicor.com/tools/stripe-fee-calculator) (live: use it as the source)
 - **Search words:** "[stripe fee, in German] Rechner"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Stripe's card fees by country, international and currency surcharges, invoicing fees, the gross-up. From Stripe's pricing page, dated.
 - **Don't:** What /compare/stripe-invoices already explains (link it); rates without a source and date.
 
-### TL65-de · /tools/square-fee-calculator → German
-
-- [ ] **Live in de**
-- **English page:** [square fee calculator](../tools.md#tl65--toolssquare-fee-calculator) (planned: write the English page first)
-- **Search words:** "[square fee, in German] Rechner"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Square's fees for invoices, card-present and online, by country, the gross-up. From Square's pricing page, dated.
-- **Don't:** What /compare/square-invoices already explains (link it); rates without a source and date.
+- ~~**TL65-de** /tools/square-fee-calculator~~ skipped in de: parked 2026-11-29 (de): Square doesn't offer its service in Germany (its markets: US, UK, CA, AU, IE, FR, ES, JP)
 
 ### TL66-de · /tools/credit-card-surcharge-calculator → German
 
@@ -6096,43 +3997,19 @@
 
 ### TL67-de · /tools/early-payment-discount-calculator → German
 
-- [ ] **Live in de**
-- **English page:** [early payment discount calculator](../tools.md#tl67--toolsearly-payment-discount-calculator) (planned: write the English page first)
+- [x] **Live in de**: /de/tools/skonto-rechner
+- **English page:** [early payment discount calculator](https://invoicor.com/tools/early-payment-discount-calculator) (live: use it as the source)
 - **Search words:** "[early payment discount, in German] Rechner"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Terms like 2/10 net 30: the discounted amount, the last discount date, and the effective annual cost of not taking it.
 - **Don't:** What /tools/due-date-calculator already explains (link it); rates without a source and date.
 
-### TL68-de · /tools/invoice-factoring-calculator → German
-
-- [ ] **Live in de**
-- **English page:** [invoice factoring calculator](../tools.md#tl68--toolsinvoice-factoring-calculator) (planned: write the English page first)
-- **Search words:** "[invoice factoring, in German] Rechner"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Advance rate, factoring fee per 30 days, reserve released on payment → what you receive and the effective cost. Not advice; terms vary.
-- **Don't:** What /templates/trucking already explains (link it); rates without a source and date.
-
 ### TL69-de · /tools/prorated-invoice-calculator → German
 
-- [ ] **Live in de**
-- **English page:** [prorated invoice calculator](../tools.md#tl69--toolsprorated-invoice-calculator) (planned: write the English page first)
+- [x] **Live in de**: /de/tools/anteilig-berechnen
+- **English page:** [prorated invoice calculator](https://invoicor.com/tools/prorated-invoice-calculator) (live: use it as the source)
 - **Search words:** "[prorated invoice, in German] Rechner"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. A monthly or yearly price for part of a period: by days in the month or a 30-day month, start and end dates, the amount to invoice.
 - **Don't:** What /templates/monthly-invoice already explains (link it); rates without a source and date.
-
-### TL70-de · /tools/business-days-calculator → German
-
-- [ ] **Live in de**
-- **English page:** [business days calculator](../tools.md#tl70--toolsbusiness-days-calculator) (planned: write the English page first)
-- **Search words:** "[business days, in German] Rechner"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Business days between two dates or N business days from a date, without weekends and the public holidays of the chosen country (holiday lists sourced, per year).
-- **Don't:** What /tools/due-date-calculator already explains (link it); rates without a source and date.
-
-### TL71-de · /tools/dso-calculator → German
-
-- [ ] **Live in de**
-- **English page:** [days sales outstanding calculator](../tools.md#tl71--toolsdso-calculator) (planned: write the English page first)
-- **Search words:** "[days sales outstanding, in German] Rechner"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Receivables ÷ credit sales × days, what it means for a small business, a target by payment terms.
-- **Don't:** What /tools/late-payment-interest-calculator already explains (link it); rates without a source and date.
 
 ### TL72-de · /tools/sepa-qr-code-generator → German
 
@@ -6150,25 +4027,9 @@
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. The Swiss QR-bill payment part: creditor, QR-IBAN or IBAN, reference, amount → the payment slip as PDF/PNG. Spec: SIX Swiss Payment Standards, dated.
 - **Don't:** What /invoice-generator-switzerland already explains (link it); rates without a source and date.
 
-### TL74-de · /tools/amount-in-words-converter → German
-
-- [ ] **Live in de**
-- **English page:** [amount in words converter](../tools.md#tl74--toolsamount-in-words-converter) (planned: write the English page first)
-- **Search words:** "[amount in words converter, in German] Rechner"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. An amount → words with the currency ('one thousand two hundred euros and 50 cents'), in the page's language, for invoices and cheques where the words are expected.
-- **Don't:** Rates without a source and date; claims the tool can't back up.
-
-### TL75-de · /tools/invoice-currency-converter → German
-
-- [ ] **Live in de**
-- **English page:** [invoice currency converter](../tools.md#tl75--toolsinvoice-currency-converter) (planned: write the English page first)
-- **Search words:** "[invoice currency converter, in German] Rechner"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Works in the browser; the steps in plain words; every rate or rule with its official source and the date checked (re-check every 6 months); 'Put on an invoice' fills the generator where the result is an amount. Needs a decision first: the rate source (ECB daily reference rates are free). An amount at the day's reference rate with the date and source, for the 'converted at' note on an invoice.
-- **Don't:** What /templates/international-invoice already explains (link it); rates without a source and date.
-
 ## TL76–TL90 in German
 
-[ ] Job costing and materials for contractors · 0/13 live in de
+[ ] Job costing and materials for contractors · 0/4 live in de
 
 - **For every tool page:** The local rates and presets (number format, currency, VAT), local units (metric), the local slug in the route table.
 
@@ -6203,78 +4064,6 @@
 - **Search words:** "[equipment cost per hour, in German] Rechner"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Purchase price, life, resale, fuel, maintenance, insurance ÷ hours a year → the hourly rate to charge for a machine.
 - **Don't:** What /templates/equipment-rental already explains (link it); rates without a source and date.
-
-### TL82-de · /tools/insulation-cost-calculator → German
-
-- [ ] **Live in de**
-- **English page:** [insulation cost calculator](../tools.md#tl82--toolsinsulation-cost-calculator) (planned: write the English page first)
-- **Search words:** "[insulation cost, in German] Rechner"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Area × the depth for the target R-value (or U-value) by material (batts, blown), bags or rolls needed, labour per square foot.
-- **Don't:** What /templates/insulation already explains (link it); rates without a source and date.
-
-### TL83-de · /tools/siding-cost-calculator → German
-
-- [ ] **Live in de**
-- **English page:** [siding cost calculator](../tools.md#tl83--toolssiding-cost-calculator) (planned: write the English page first)
-- **Search words:** "[siding cost, in German] Rechner"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Wall area minus openings → squares + waste, trim and J-channel by linear foot, removal of old siding, labour per square.
-- **Don't:** What /templates/siding already explains (link it); rates without a source and date.
-
-### TL84-de · /tools/paver-cost-calculator → German
-
-- [ ] **Live in de**
-- **English page:** [paver cost calculator](../tools.md#tl84--toolspaver-cost-calculator) (planned: write the English page first)
-- **Search words:** "[paver cost, in German] Rechner"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Area → pavers by size + waste, base gravel and sand by depth, edging, labour per square foot.
-- **Don't:** What /templates/masonry already explains (link it); rates without a source and date.
-
-### TL85-de · /tools/retaining-wall-cost-calculator → German
-
-- [ ] **Live in de**
-- **English page:** [retaining wall cost calculator](../tools.md#tl85--toolsretaining-wall-cost-calculator) (planned: write the English page first)
-- **Search words:** "[retaining wall cost, in German] Rechner"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Length × height → blocks, caps, base and drainage gravel, labour per face foot; walls over a set height need an engineer (hedge).
-- **Don't:** What /templates/masonry already explains (link it); rates without a source and date.
-
-### TL86-de · /tools/landscape-material-calculator → German
-
-- [ ] **Live in de**
-- **English page:** [landscape material calculator](../tools.md#tl86--toolslandscape-material-calculator) (planned: write the English page first)
-- **Search words:** "[landscape material, in German] Rechner"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Area × depth → cubic yards or m³ of mulch, gravel or topsoil, bags vs bulk, delivery, the price to put on the invoice.
-- **Don't:** What /templates/landscaping already explains (link it); rates without a source and date.
-
-### TL87-de · /tools/sod-cost-calculator → German
-
-- [ ] **Live in de**
-- **English page:** [sod cost calculator](../tools.md#tl87--toolssod-cost-calculator) (planned: write the English page first)
-- **Search words:** "[sod cost, in German] Rechner"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Area → pallets or rolls of sod, soil prep, labour per square foot, watering in.
-- **Don't:** What /templates/landscaping already explains (link it); rates without a source and date.
-
-### TL88-de · /tools/gutter-installation-cost-calculator → German
-
-- [ ] **Live in de**
-- **English page:** [gutter installation cost calculator](../tools.md#tl88--toolsgutter-installation-cost-calculator) (planned: write the English page first)
-- **Search words:** "[gutter installation cost, in German] Rechner"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Linear feet by material, downspouts by count and height, guards, removal of old gutters.
-- **Don't:** What /templates/gutter-installation already explains (link it); rates without a source and date.
-
-### TL89-de · /tools/epoxy-floor-cost-calculator → German
-
-- [ ] **Live in de**
-- **English page:** [epoxy floor cost calculator](../tools.md#tl89--toolsepoxy-floor-cost-calculator) (planned: write the English page first)
-- **Search words:** "[epoxy floor cost, in German] Rechner"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Area → kits or gallons by system and coats, grinding and crack repair, flakes, labour per square foot.
-- **Don't:** What /templates/epoxy-flooring already explains (link it); rates without a source and date.
-
-### TL90-de · /tools/wallpaper-calculator → German
-
-- [ ] **Live in de**
-- **English page:** [wallpaper calculator](../tools.md#tl90--toolswallpaper-calculator) (planned: write the English page first)
-- **Search words:** "[wallpaper, in German] Rechner"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The pro enters their own rates (defaults are labelled examples, no market prices as facts); 'Put on an invoice' fills the generator. Wall area, roll size and pattern repeat → rolls needed + waste, removal and hanging labour per roll.
-- **Don't:** What /templates/wallpaper-installation already explains (link it); rates without a source and date.
 
 ## TL91–TL106 in German
 
@@ -6471,109 +4260,166 @@
 
 ## G2–G5 in German
 
-[ ] Document generators (receipt, estimate, proforma, credit note) · 0/4 live in de
+[x] Document generators (receipt, estimate, proforma, credit note) · 4/4 live in de
 
 - **For every generator page:** The local document name and its rules there; the local generator presets.
 
 ### G2-de · /free-receipt-generator → German
 
-- [ ] **Live in de**
-- **English page:** [free receipt generator](../generators.md#g2--free-receipt-generator) (planned: write the English page first)
+- [x] **Live in de**: /de/quittung-erstellen
+- **English page:** [free receipt generator](https://invoicor.com/free-receipt-generator) (live: use it as the source)
 - **Search words:** the German term for "free receipt generator"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The page says plainly that the app itself makes invoices, not receipts.
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The generator's receipt mode exists (task S6, lib/generator/documents.ts): the page's tool opens /free-invoice-generator?doc=receipt (or embeds the generator in that mode). The page says plainly that the app itself makes invoices, not receipts.
 
 ### G3-de · /free-estimate-generator → German
 
-- [ ] **Live in de**
-- **English page:** [free estimate generator](../generators.md#g3--free-estimate-generator) (planned: write the English page first)
+- [x] **Live in de**: /de/kostenvoranschlag-erstellen
+- **English page:** [free estimate generator](https://invoicor.com/free-estimate-generator) (live: use it as the source)
 - **Search words:** the German term for "free estimate generator"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The page says plainly that the app has no estimates or quotes.
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The generator's estimate mode exists (task S6, lib/generator/documents.ts): the page's tool opens /free-invoice-generator?doc=estimate (or embeds the generator in that mode). The page says plainly that the app has no estimates or quotes.
 
 ### G4-de · /free-proforma-invoice-generator → German
 
-- [ ] **Live in de**
-- **English page:** [proforma invoice generator](../generators.md#g4--free-proforma-invoice-generator) (planned: write the English page first)
+- [x] **Live in de**: /de/proforma-rechnung-erstellen
+- **English page:** [proforma invoice generator](https://invoicor.com/free-proforma-invoice-generator) (live: use it as the source)
 - **Search words:** the German term for "proforma invoice generator"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Explain when a proforma is used (prepayment, customs, quotes for imports). The app itself makes invoices only.
 - **Don't:** What a proforma invoice is in depth: link /free-proforma-invoice-generator.
 
 ### G5-de · /free-credit-note-generator → German
 
-- [ ] **Live in de**
-- **English page:** [credit note generator](../generators.md#g5--free-credit-note-generator) (planned: write the English page first)
+- [x] **Live in de**: /de/gutschrift-erstellen
+- **English page:** [credit note generator](https://invoicor.com/free-credit-note-generator) (live: use it as the source)
 - **Search words:** the German term for "credit note generator"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The app has no credit notes: say so; in the app you cancel and duplicate.
 - **Don't:** What a credit note is in depth: link /free-credit-note-generator.
 
 ## G6–G10 in German
 
-[ ] Document generators II (purchase order, delivery note, statement, debit note, work order) · 0/5 live in de
+[x] Document generators II (purchase order, delivery note, statement, debit note, work order) · 2/2 live in de
 
 - **For every generator page:** The local document name and its rules there; the local generator presets.
 
-### G6-de · /free-purchase-order-generator → German
-
-- [ ] **Live in de**
-- **English page:** [purchase order generator](../generators.md#g6--free-purchase-order-generator) (planned: write the English page first)
-- **Search words:** the German term for "purchase order generator"; known local terms: Bestellung (de), bon de commande (fr), inkooporder (nl): check the local word
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Same blueprint as the invoice generator page. The page says plainly that the app itself makes invoices only. A PO a small business sends to a supplier: PO number, supplier and ship-to address, items with quantities and agreed prices, delivery date, terms; no tax invoice wording. Show how the supplier's invoice then quotes the PO number (link /templates/purchase-order-invoice).
-- **Don't:** Invoicing against a PO (/templates/purchase-order-invoice: link it both ways).
+- ~~**G6-de** /free-purchase-order-generator~~ skipped in de: parked 2026-11-29 at the demand gate (de): weak and mixed: results are order confirmations (lexware.de) and order forms (clickup.com, jotform.com), not purchase orders to suppliers
 
 ### G7-de · /free-delivery-note-generator → German
 
-- [ ] **Live in de**
-- **English page:** [delivery note generator](../generators.md#g7--free-delivery-note-generator) (planned: write the English page first)
+- [x] **Live in de**: /de/lieferschein-erstellen
+- **English page:** [delivery note generator](https://invoicor.com/free-delivery-note-generator) (live: use it as the source)
 - **Search words:** the German term for "delivery note generator"; known local terms: Lieferschein (de), bon de livraison (fr), pakbon (nl), albarán (es): big local searches
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Same blueprint as the invoice generator page. The page says plainly that the app itself makes invoices only. A delivery note or packing slip: what was delivered, quantities, the order or PO number, no prices (or an option to show them), a line for the receiver's signature and date (printed, not e-signed: the generator has no e-signatures). How it differs from the invoice that follows.
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The generator's delivery note mode exists (task S8, lib/generator/documents.ts: prices and totals are hidden, Deliver to replaces Bill to, a delivery date replaces the due date); the page opens /free-invoice-generator in it like G2–G5 (GeneratorPage doc prop, lib/i18n/pages/generator/documents-en.ts). Same blueprint as the invoice generator page. The page says plainly that the app itself makes invoices only. A delivery note or packing slip: what was delivered, quantities, the order or PO number, no prices (or an option to show them), a line for the receiver's signature and date (printed, not e-signed: the generator has no e-signatures). How it differs from the invoice that follows.
 - **Don't:** Customs documents (/templates/commercial-invoice: link it).
 
-### G8-de · /free-statement-of-account-generator → German
-
-- [ ] **Live in de**
-- **English page:** [statement of account generator](../generators.md#g8--free-statement-of-account-generator) (planned: write the English page first)
-- **Search words:** the German term for "statement of account generator"; known local terms: Kontoauszug means a bank statement in German: use Offene-Posten-Liste / Saldenbestätigung (check)
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Same blueprint as the invoice generator page. The page says plainly that the app itself makes invoices only. A statement for one client over a period: opening balance, each invoice and payment by date and number, the balance due, an ageing line (current, 30, 60, 90+ days). The user types the invoices in (no link to the app's data: say so). When to send one (month end, before chasing).
-- **Don't:** Re-sending one overdue invoice (/templates/past-due-invoice: link it); DSO math (/tools/dso-calculator).
-
-### G9-de · /free-debit-note-generator → German
-
-- [ ] **Live in de**
-- **English page:** [debit note generator](../generators.md#g9--free-debit-note-generator) (planned: write the English page first)
-- **Search words:** the German term for "debit note generator"; known local terms: note de débit (fr, Belgium), debetnota (nl), nota de débito (es)
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Same blueprint as the invoice generator page. The page says plainly that the app itself makes invoices only. A debit note: raising the amount of an earlier invoice (an extra charge, a price correction upward) or, in some countries, the buyer's note to the seller for a return (India GST: both uses, check; say which one the page means). It refers to the original invoice number. Pair it with the credit note.
-- **Don't:** Credit notes (/free-credit-note-generator: link it both ways); revised invoices (/templates/revised-invoice).
+- ~~**G8-de** /free-statement-of-account-generator~~ skipped in de: parked 2026-11-29 at the demand gate (de): none: results are bank statements and balance confirmations (Saldenbestätigung), a different document
 
 ### G10-de · /free-work-order-generator → German
 
-- [ ] **Live in de**
-- **English page:** [work order generator](../generators.md#g10--free-work-order-generator) (planned: write the English page first)
+- [x] **Live in de**: /de/arbeitsauftrag-erstellen
+- **English page:** [work order generator](https://invoicor.com/free-work-order-generator) (live: use it as the source)
 - **Search words:** the German term for "work order generator"; known local terms: Arbeitsauftrag / Auftragszettel (de), bon d'intervention (fr), werkbon (nl): check
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Same blueprint as the invoice generator page. The page says plainly that the app itself makes invoices only. A work order for a job: client and site, the work to do, parts and hours used, the technician, a line for the client's signature on paper; then turn it into an invoice in one click (prefill the invoice generator with the lines). For trades: plumbing, HVAC, repairs.
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): The generator's work order mode exists (task S8, lib/generator/documents.ts: a completion date replaces the due date, no pay-online button; switch the same draft to Invoice when the job is done); the page opens /free-invoice-generator in it like G2–G5 (GeneratorPage doc prop, lib/i18n/pages/generator/documents-en.ts). Same blueprint as the invoice generator page. The page says plainly that the app itself makes invoices only. A work order for a job: client and site, the work to do, parts and hours used, the technician, a line for the client's signature on paper; then turn it into an invoice in one click (prefill the invoice generator with the lines). For trades: plumbing, HVAC, repairs.
 - **Don't:** The estimate before the job (/free-estimate-generator); labor and materials invoices (/templates/labor-and-materials-invoice: link it).
+
+## GU1–GU10 in German
+
+[x] Guides I: writing, sending and getting paid for an invoice · 9/9 live in de
+
+- **For every guide page:** The question as people in that country ask it (their search words), answered under that country's rules and habits (payment terms, reminders, the documents they use), with the local sources and dates; local templates and tools linked.
+
+### GU1-de · /guides/how-to-write-an-invoice → German
+
+- [x] **Live in de**: /de/ratgeber/rechnung-schreiben
+- **English page:** [how to write an invoice](https://invoicor.com/guides/how-to-write-an-invoice) (live: use it as the source)
+- **Search words:** the German term for "how to write an invoice"; known local terms: rechnung schreiben (de), factuur maken (nl), comment faire une facture (fr), cómo hacer una factura (es)
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). The parent guide: the things every invoice needs (seller and buyer details, invoice number, issue and due date, line items with qty × rate, subtotal, tax, total, payment details, terms), in order, with a worked example (math checked); the extra fields some clients or countries require (PO number, VAT or tax ID, supply date), hedged, linking the country pages once they exist; three ways to make one (the free generator, a template, the app on iPhone), honest about each. FAQ: can I write an invoice by hand, do I need a business to invoice, what if I make a mistake (credit note, revised invoice).
+- **Don't:** Trade fields (the trade templates: link 3); each invoice type in depth (D pages: link deposit, final, freelance); country rules (CT and LO pages); numbering (/tools/invoice-number-generator).
+
+### GU2-de · /guides/what-is-an-invoice → German
+
+- [x] **Live in de**: /de/ratgeber/was-ist-eine-rechnung
+- **English page:** [what is an invoice](https://invoicor.com/guides/what-is-an-invoice) (live: use it as the source)
+- **Search words:** the German term for "what is an invoice"
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). The definition in two sentences, then: who sends one and when (after the work, before payment), how it differs from a quote, a receipt and a bill (one line each, linking the two comparison guides), the kinds of invoices (a short list linking the D pages: deposit, final, hourly, commercial …), an annotated real sample, and why it matters (the record for tax, getting paid). FAQ: is an invoice a legal document, is an invoice the same as a bill, who keeps the invoice.
+- **Don't:** The step by step (/guides/how-to-write-an-invoice: link it); the comparisons in depth (/guides/invoice-vs-receipt, /guides/quote-vs-invoice); each type in depth (the D pages).
+
+### GU3-de · /guides/invoice-vs-receipt → German
+
+- [x] **Live in de**: /de/ratgeber/rechnung-oder-quittung
+- **English page:** [invoice vs receipt](https://invoicor.com/guides/invoice-vs-receipt) (live: use it as the source)
+- **Search words:** the German term for "invoice vs receipt"; known local terms: Rechnung oder Quittung (de), factuur of kwitantie (nl), facture ou reçu (fr), factura o recibo (es)
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). A side-by-side table (when it's sent, what it asks for or proves, the fields, who keeps it), the order in a real sale (quote → invoice → payment → receipt), when you need both and when a paid invoice is enough (marking an invoice paid: the app does that), the same job as an invoice and as a receipt. FAQ: can an invoice be a receipt, does a receipt need a number, which one do I need for taxes (hedged).
+- **Don't:** Making a receipt (/free-receipt-generator once it exists: link it); the paid invoice document (/templates/paid-invoice).
+
+### GU4-de · /guides/quote-vs-invoice → German
+
+- [x] **Live in de**: /de/ratgeber/angebot-oder-rechnung
+- **English page:** [quote vs invoice](https://invoicor.com/guides/quote-vs-invoice) (live: use it as the source)
+- **Search words:** the German term for "quote vs invoice"; known local terms: Angebot vs Rechnung (de), offerte vs factuur (nl), devis vs facture (fr), presupuesto vs factura (es)
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). A table (before or after the work, binding or not, what it asks for), quote vs estimate in one paragraph (a fixed price vs a best guess), how a quote turns into an invoice (the same lines, the deposit, changes as change orders), the same job as a quote and as the final invoice. Honest: the app makes invoices, not quotes; the free estimate generator once it exists (G3). FAQ: is a quote binding (hedged), can I invoice more than the quote, does a quote need a number.
+- **Don't:** Making an estimate (/free-estimate-generator: link it); deposits (/templates/deposit-invoice); change orders (/templates/change-order-invoice).
+
+### GU5-de · /guides/net-30 → German
+
+- [x] **Live in de**: /de/ratgeber/zahlungsziel-30-tage
+- **English page:** [net 30 payment terms](https://invoicor.com/guides/net-30) (live: use it as the source)
+- **Search words:** the German term for "net 30 payment terms"; known local terms: Zahlungsziel (de), betalingstermijn (nl), délai de paiement (fr: LO60–LO66 has a local page, run the key check), plazo de pago (es)
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). Net 30 in one sentence (due 30 days after the invoice date), then the other terms (due on receipt, net 7/15/60/90, EOM, 2/10 net 30) in a table with what each means and who uses it; how to write terms on the invoice (the wording plus a real due date); choosing terms for small jobs vs business clients; legal limits where they exist (EU Late Payment Directive, sourced and dated); a worked example with dates. FAQ: does net 30 include weekends, when does it start, can I charge a late fee after it.
+- **Don't:** Due date math (/tools/due-date-calculator), early-payment discounts (/tools/early-payment-discount-calculator), late fees and interest (/tools/late-fee-calculator, /tools/late-payment-interest-calculator): link them, don't compute.
+
+### GU6-de · /guides/how-to-send-an-invoice → German
+
+- [x] **Live in de**: /de/ratgeber/rechnung-versenden
+- **English page:** [how to send an invoice](https://invoicor.com/guides/how-to-send-an-invoice) (live: use it as the source)
+- **Search words:** the German term for "how to send an invoice"; known local terms: Rechnung per E-Mail versenden (de), factuur versturen (nl), envoyer une facture (fr), enviar una factura (es)
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). The ways (email with a PDF, a link, a message app, post) and when each fits; three sample invoice emails with subject lines (a new client, a regular client, a large job with a deposit already paid); naming the PDF; when to send. One hedged paragraph on B2B e-invoicing coming in Europe. Honest app facts: the app shares the PDF by email or any app from the iPhone share sheet (BRAND.md §10). FAQ: should the invoice be in the email body, how do I know they got it, can I send it by WhatsApp.
+- **Don't:** Reminders after the due date (/guides/unpaid-invoice); e-invoicing rules per country (the LO pages).
+
+### GU8-de · /guides/how-to-invoice-as-a-freelancer → German
+
+- [x] **Live in de**: /de/ratgeber/rechnung-als-freelancer
+- **English page:** [how to invoice as a freelancer](https://invoicor.com/guides/how-to-invoice-as-a-freelancer) (live: use it as the source)
+- **Search words:** the German term for "how to invoice as a freelancer"; known local terms: als Freiberufler Rechnung schreiben (de), factureren als zzp'er (nl), facturer en freelance (fr), cómo facturar como autónomo (es)
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). The process from the first client: agree the rate and terms in writing, what to ask the client for (legal name, billing email, PO number, tax ID), how to bill (per project, hourly, day rate, deposit then final: link the D pages), send and track, set money aside for tax (hedged per country), foreign clients (currency, reverse charge: link). A worked first freelance invoice. Only what BRAND.md §10 backs up. FAQ: do I need a business to invoice, a client asks for a W-9 or a tax number, how much to charge (link /tools/hourly-rate-calculator).
+- **Don't:** The freelance invoice document (/templates/freelance-invoice), the app pitch (/industries/freelancers once it exists), the field templates (design, writing, web): link them.
+
+### GU9-de · /guides/how-to-make-an-invoice-on-iphone → German
+
+- [x] **Live in de**: /de/ratgeber/rechnung-mit-dem-iphone
+- **English page:** [how to make an invoice on iphone](https://invoicor.com/guides/how-to-make-an-invoice-on-iphone) (live: use it as the source)
+- **Search words:** the German term for "how to make an invoice on iphone"
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). The honest options on an iPhone: a Pages or Numbers template, a web generator in Safari (ours, free), an invoice app (Invoicor: the steps with real app screens, from a new client to sending the PDF). A comparison table (time, look, saved clients, numbering, paid status). Only what BRAND.md §10 backs up; say what the app doesn't do (no estimates, reminders or recurring invoices). FAQ: is it free, can I add my logo, can I send it by WhatsApp.
+- **Don't:** The feature list (/features once it exists), pricing (/#pricing), the help pages per screen (/help).
+
+### GU10-de · /guides/how-to-track-invoices → German
+
+- [x] **Live in de**: /de/ratgeber/offene-rechnungen
+- **English page:** [how to track invoices](https://invoicor.com/guides/how-to-track-invoices) (live: use it as the source)
+- **Search words:** the German term for "how to track invoices"; known local terms: Rechnungen im Blick behalten / offene Posten (de), facturen bijhouden (nl), suivi des factures (fr), control de facturas (es)
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). Seller's side: the statuses an invoice goes through (draft, sent, paid, overdue, cancelled), three ways to keep track (a spreadsheet with the columns to use, accounting software, an invoice app) with what each costs in time, a weekly 10-minute routine (what's due, what's late, who to chase), numbering so nothing goes missing, what to keep for tax and for how long (hedged, link the country rules). Honest app facts: the app shows each invoice's paid status and keeps the history (BRAND.md §10); it doesn't sync with a bank or send reminders. FAQ: how long to keep invoices, spreadsheet or app, what counts as overdue.
+- **Don't:** Chasing a late payment (/guides/unpaid-invoice); numbering math (/tools/invoice-number-generator); accounts payable (bills you receive): not our angle.
 
 ## CT1–CT7 in German
 
-[ ] Country pages I (English-speaking countries + EU reverse charge) · 0/1 live in de
+[x] Country pages I (English-speaking countries + EU reverse charge) · 1/1 live in de
 
 - **For every country page:** That country's own terms for the rule (the local terms list), with the local official source.
 
 ### CT7-de · /reverse-charge-invoice → German
 
-- [ ] **Live in de**
-- **English page:** [eu reverse charge invoice](../country.md#ct7--reverse-charge-invoice) (planned: write the English page first)
+- [x] **Live in de**: /de/reverse-charge-rechnung
+- **English page:** [eu reverse charge invoice](https://invoicor.com/reverse-charge-invoice) (live: use it as the source)
 - **Search words:** the German term for "eu reverse charge invoice"
-- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): A generator preset with 0% and the note filled in. Sources: the EU's Your Europe pages, dated.
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S3): write it in content/countries.json (countrySchema in lib/content-countries.ts, a dated source for every rule) and add its route file (tests/unit/countries.test.ts says what goes in it; the first one also adds the /countries hub): EU business-to-business invoices across borders: when the reverse charge applies (services and goods between VAT-registered businesses in different EU countries), both VAT numbers, no VAT charged, the reverse-charge note (VAT Directive art. 196), checking the client's VAT number in VIES. A generator preset with 0% and the note filled in. Sources: the EU's Your Europe pages, dated.
 - **Don't:** Country VAT rates (owned by /tools/vat-calculator); the Irish rules (/invoice-generator-ireland).
 
 ## P1–P9 in German
 
-[ ] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 4/8 live in de
+[x] Core pages (built): home, hubs, help, affiliate, terms, privacy, Android · 6/6 live in de
 
 - **For every home page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every hub page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every support page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every program page:** The same facts (BRAND.md §10), written naturally in that language.
-- **For every legal page:** The same facts (BRAND.md §10), written naturally in that language.
 - **For every android page:** The same facts (BRAND.md §10), written naturally in that language.
 
 ### P1-de · / → German
@@ -6592,7 +4438,7 @@
 
 ### P3-de · /industries → German
 
-- [ ] **Live in de**
+- [x] **Live in de**: /de/branchen
 - **English page:** [invoicing software by industry](https://invoicor.com/industries) (live: use it as the source)
 - **Search words:** the German term for "invoicing software by industry"
 - **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
@@ -6606,23 +4452,9 @@
 
 ### P6-de · /affiliate → German
 
-- [ ] **Live in de**
+- [x] **Live in de**: /de/partnerprogramm
 - **English page:** [invoicor affiliate program](https://invoicor.com/affiliate) (live: use it as the source)
 - **Search words:** the German term for "invoicor affiliate program"
-- **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### P7-de · /terms → German
-
-- [ ] **Live in de**
-- **English page:** [invoicor terms of service](https://invoicor.com/terms) (live: use it as the source)
-- **Search words:** the German term for "invoicor terms of service"
-- **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
-
-### P8-de · /privacy → German
-
-- [ ] **Live in de**
-- **English page:** [invoicor privacy policy](https://invoicor.com/privacy) (live: use it as the source)
-- **Search words:** the German term for "invoicor privacy policy"
 - **Write:** the live page rewritten for Germany, Austria, Switzerland: keep its sections and depth, replace its prices, units, tax lines and rules with local ones (each fact checked for that country), local trade words in the examples and FAQs.
 
 ### P9-de · /android → German
@@ -6674,3 +4506,17 @@
 - **Search words:** the German term for "invoicor data security"
 - **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Where the data lives (servers in Germany: BRAND.md), that Invoicor never handles payments (you paste your own payment link), how to export or delete your data and account (check the app and the privacy policy), who can see it. Only what's true today; no certificates or audits unless we have them.
 - **Don't:** The privacy policy text (/privacy: link it, don't repeat it).
+
+## P20–P20 in German
+
+[x] The guides hub · 1/1 live in de
+
+- **For every hub page:** The same facts (BRAND.md §10), written naturally in that language.
+
+### P20-de · /guides → German
+
+- [x] **Live in de**: /de/ratgeber
+- **English page:** [invoicing guides](https://invoicor.com/guides) (live: use it as the source)
+- **Search words:** the German term for "invoicing guides"
+- **Write:** the English brief, adapted to the country (local rules, prices and units instead of US ones): Page type ready (task S7): write it in content/guides.json (guideSchema in lib/content.ts); the first guide also adds the route file (tests/unit/guides.test.ts). The hub of the GU guides (RULES.md §5 P, hubs): H1, a 2–3 sentence intro, a card per guide (from the data), a short explainer that walks an invoice from quote to payment and links each guide at its step, FAQ (3–5), one CTA. JSON-LD CollectionPage with an ItemList.
+- **Don't:** The templates hub (/templates) and the tools hub (/tools): link them.

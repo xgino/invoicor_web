@@ -35,6 +35,7 @@ export const sv: GeneratorDict = {
 
     detailsTitle: "Fakturauppgifter",
     detailsHint: "Nummer, datum och när du vill ha betalt",
+    documentType: "Dokument",
     invoiceNumber: "Fakturanummer",
     invoiceNumberHint: "Använd ett löpnummer, till exempel 1001, 1002",
     issueDate: "Fakturadatum",
@@ -212,7 +213,7 @@ export const sv: GeneratorDict = {
       { title: "Kvitto", text: "Efter betalningen: ett bevis på att pengarna har kommit in." },
     ],
     typesNote:
-      "Den här generatorn skapar fakturor. Många företag skickar samma dokument märkt ”Betald” som kvitto när pengarna har kommit in.",
+      "Under ”Dokument” i steg 2 väljer du faktura, kvitto, offert, proformafaktura eller kreditfaktura: rubrik, nummer och datum anpassas.",
 
     termsEyebrow: "Få betalt",
     termsTitle: "Betalningsvillkor som ger betalt i tid",

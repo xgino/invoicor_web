@@ -1,5 +1,5 @@
 /**
- * Installs from paid ads, without cookies (ROADMAP R96). A visitor who arrives from an ad
+ * Installs from paid ads, without cookies (ROADMAP M2). A visitor who arrives from an ad
  * (`?utm_source=meta`) gets App Store links with the ad network in front of the campaign name:
  * `ct=hero` becomes `ct=meta-hero`. App Store Connect then shows installs from Meta ads for every
  * visitor, whether or not they accepted cookies: nothing is stored in the browser and nothing is

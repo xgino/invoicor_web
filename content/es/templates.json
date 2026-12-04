@@ -1002,5 +1002,2564 @@
       }
     ],
     "invoice_types": []
+  },
+  {
+    "slug": "factura-fontanero",
+    "translation_of": "plumbing",
+    "niche": "Factura de fontanero",
+    "title": "Factura fontanero: plantilla y ejemplo | Invoicor",
+    "meta_description": "Factura de fontanero con desplazamiento, horas y piezas, el IVA del 10 % en viviendas y el medio de pago que lo permite. Ejemplo y PDF gratis.",
+    "h1": "Factura fontanero: plantilla y ejemplo gratis",
+    "subtitle": "La salida, las horas y cada pieza en su línea, con el IVA de una vivienda y el pago que lo permite.",
+    "intro_paragraph": "Un fontanero autónomo factura sobre todo a particulares: una fuga bajo el fregadero, un termo que gotea, una bajante atascada en domingo. La factura deja por escrito qué hiciste, con qué piezas y a qué precio, y fija el IVA: muchas reparaciones en casa del cliente van al 10 %, con condiciones que cambian el 1 de diciembre de 2026. En España un PDF sigue valiendo como factura: la factura electrónica entre empresas llega el 6 de octubre de 2027 si facturas más de 8 millones de euros y el 6 de octubre de 2028 para el resto (RD 238/2026), y Verifactu el 6 de octubre de 2028 (RDL 43/2026). Invoicor genera facturas en PDF, no facturas electrónicas ni registros Verifactu. En México (CFDI) y casi toda Latinoamérica la factura debe ser electrónica y un PDF no sirve.",
+    "include_title": "Qué debe incluir una factura de fontanero",
+    "what_to_include_intro": "Los datos de toda factura completa (art. 6.1 del Reglamento de facturación) y lo propio de un aviso de fontanería.",
+    "req_1_title": "El desplazamiento en la primera línea",
+    "req_1_text": "La salida tiene precio aunque el arreglo dure diez minutos. Ponla arriba con su importe y, si la descuentas al aceptar el trabajo, que se vea.",
+    "req_2_title": "La mano de obra en horas y con su precio",
+    "req_2_text": "«Mano de obra oficial, 1,5 h a 40,00 €» se entiende; «reparación, 160 €» no. Si cobras por fracciones, dilo antes y aplícalo igual.",
+    "req_3_title": "El recargo de urgencia, a la vista",
+    "req_3_text": "Noches, festivos y fines de semana suelen llevar suplemento. Dale su propia línea con el día; si solo lo dijiste por teléfono, el cliente dará por hecho que no existe.",
+    "req_4_title": "Cada pieza con cantidad y precio unitario",
+    "req_4_text": "El reglamento pide el precio unitario sin impuestos (art. 6.1 RF). Cada pieza en su línea: así compruebas también el límite de materiales del 10 %.",
+    "req_5_title": "El tipo de IVA y cómo te pagan",
+    "req_5_text": "Un tipo por factura: 10 % si es una reparación de vivienda que cumple los requisitos, 21 % si no. Desde el 1 de diciembre de 2026, anota el medio de pago.",
+    "req_6_title": "La fecha y la dirección del aviso",
+    "req_6_text": "Si reparaste un día y facturas otro, la fecha del trabajo debe constar (art. 6.1 RF). Invoicor no tiene campo para ella: va en una línea o en las notas.",
+    "what_to_include_outro": "Si tributas en módulos y facturas a una empresa, debes aplicar una retención del 1 % (art. 95.6 RIRPF); Invoicor no la calcula. Esta plantilla está pensada para avisos de particulares, que nunca llevan retención.",
+    "paper_label": "Factura de fontanero · ejemplo",
+    "sample_breakdown_title": "Ejemplo de factura de fontanero",
+    "sample_breakdown_intro": "Un fontanero de Valencia cambia un domingo el grupo de seguridad de un termo en el piso donde vive su clienta, en un edificio de 1998. El material no llega al 40 % de la base y la clienta paga con tarjeta: 10 % de IVA. Comprueba tu caso con tu asesor.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Desplazamiento urgente (domingo 06/12/2026)",
+        "qty": "1",
+        "rate": "45,00 €",
+        "amount": "45,00 €"
+      },
+      {
+        "description": "Mano de obra oficial fontanero: cambio del grupo de seguridad del termo",
+        "qty": "1,5 h",
+        "rate": "40,00 €",
+        "amount": "60,00 €"
+      },
+      {
+        "description": "Suplemento urgencia domingo",
+        "qty": "1,5 h",
+        "rate": "20,00 €",
+        "amount": "30,00 €"
+      },
+      {
+        "description": "Grupo de seguridad para termo, de 3/4",
+        "qty": "1",
+        "rate": "24,90 €",
+        "amount": "24,90 €"
+      },
+      {
+        "description": "Latiguillo flexible de acero inoxidable, 35 cm",
+        "qty": "2",
+        "rate": "5,60 €",
+        "amount": "11,20 €"
+      },
+      {
+        "description": "Cinta de teflón y pequeño material",
+        "qty": "1",
+        "rate": "3,50 €",
+        "amount": "3,50 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "174,60 €",
+    "sample_breakdown_tax_label": "IVA 10 %",
+    "sample_breakdown_tax": "17,46 €",
+    "sample_breakdown_balance": "192,06 €",
+    "sample_breakdown_notes": "Aviso del 06/12/2026 en la vivienda habitual de la clienta (edificio de 1998). Material aportado: 39,60 €, menos del 40 % de la base. Pagado con tarjeta. Garantía de 6 meses en la mano de obra.",
+    "industry_notes_title": "Lo que un fontanero debe saber al facturar",
+    "industry_notes": [
+      {
+        "title": "Cuándo va al 10 % de IVA",
+        "text": "Según el art. 91.Uno.2.10º LIVA: renovación o reparación de una vivienda; cliente particular que la usa para sí, o una comunidad de propietarios; edificio terminado al menos dos años antes de empezar; material aportado de como mucho el 40 % de la base. Si falla una condición, 21 %."
+      },
+      {
+        "title": "Lo nuevo desde el 1 de diciembre de 2026",
+        "text": "El Real Decreto-ley 29/2026 (BOE del 12 de noviembre de 2026) amplía el 10 % a pisos alquilados como vivienda habitual y lo ata al pago: tarjeta, transferencia, cheque nominativo o ingreso en tu cuenta. En efectivo, 21 %."
+      },
+      {
+        "title": "Bares, oficinas y comunidades",
+        "text": "Un bar o una oficina no son vivienda: 21 %. Una comunidad de propietarios puede tener el 10 % en la instalación común, con las mismas condiciones."
+      }
+    ],
+    "mistakes_title": "Tres errores frecuentes en la factura de fontanero",
+    "mistakes": [
+      {
+        "title": "Cobrar en efectivo con el 10 %",
+        "text": "Desde diciembre de 2026, el pago en metálico lleva la reparación al 21 %. Si ya facturaste al 10 % y te pagan en efectivo, pregunta a tu asesor cómo corregirlo."
+      },
+      {
+        "title": "Una sola línea de «reparación»",
+        "text": "Sin horas ni piezas, el cliente no sabe qué paga y tú no puedes demostrar que el material no llega al 40 %."
+      },
+      {
+        "title": "Mezclar la casa y el local en una factura",
+        "text": "El piso al 10 % y el bajo comercial al 21 % no caben en una factura de Invoicor, que aplica un tipo por factura: haz dos."
+      }
+    ],
+    "tip_title": "Consejo para fontaneros",
+    "pro_tip": "Guarda en la app el desplazamiento, tu hora de oficial, el suplemento de urgencia y tus piezas habituales como productos. En el aviso eliges líneas, cambias cantidades y envías el PDF por WhatsApp antes de irte.",
+    "format_pdf_desc": "Un PDF deja por escrito horas, piezas, IVA y medio de pago: lo que te pedirá tu asesor si Hacienda pregunta por el 10 %.",
+    "faq_title": "Preguntas sobre la factura de fontanero",
+    "faqs": [
+      {
+        "question": "¿Qué IVA lleva una reparación de fontanería?",
+        "answer": "El 21 % general (art. 90 LIVA), o el 10 % en reparaciones de vivienda que cumplen el art. 91.Uno.2.10º LIVA. Desde el 1 de diciembre de 2026, además, sin pago en efectivo."
+      },
+      {
+        "question": "¿Puedo cobrar el desplazamiento si no hago la reparación?",
+        "answer": "Sí, si lo avisaste antes de ir. Factura el desplazamiento y, si hiciste un diagnóstico, su tiempo. Es una factura pequeña, pero es una factura: con número y con IVA."
+      },
+      {
+        "question": "¿Cómo facturo un aviso de urgencia?",
+        "answer": "Con el suplemento en su propia línea y el día y la hora en la descripción, tal como lo dijiste por teléfono."
+      },
+      {
+        "question": "¿Y si el arreglo lo paga el seguro del hogar?",
+        "answer": "Si la aseguradora te encarga el trabajo, normalmente le facturas a ella; si te paga el cliente, la factura va a su nombre. Pregunta a la compañía a quién facturar y a tu asesor qué IVA aplicar."
+      },
+      {
+        "question": "¿Puedo poner el 10 % y el 21 % en la misma factura?",
+        "answer": "En Invoicor, no: aplica un solo tipo por factura. Haz una factura para la parte de vivienda y otra para el resto, o pregunta a tu asesor."
+      }
+    ],
+    "cta_title": "Crea tu factura de fontanero",
+    "links_title": "Tipos de factura para fontaneros",
+    "related": [
+      {
+        "name": "Factura de electricista",
+        "slug": "factura-electricista"
+      },
+      {
+        "name": "Factura de reformas",
+        "slug": "factura-reformas"
+      }
+    ],
+    "invoice_types": [
+      "factura-mano-de-obra-y-materiales",
+      "factura-de-anticipo",
+      "factura-con-suplidos"
+    ],
+    "industry": "programa-facturacion-fontaneros"
+  },
+  {
+    "slug": "factura-electricista",
+    "translation_of": "electrician",
+    "niche": "Factura de electricista",
+    "title": "Factura electricista: plantilla y ejemplo | Invoicor",
+    "meta_description": "Factura de electricista: horas, material eléctrico y el IVA del 10 % en viviendas, con el pago que exige desde diciembre de 2026. Ejemplo y PDF gratis.",
+    "h1": "Factura electricista: plantilla y ejemplo",
+    "subtitle": "Mano de obra, cuadro, cable y mecanismos en líneas claras, con el IVA correcto para una vivienda y el certificado fuera de la factura.",
+    "intro_paragraph": "El electricista autónomo factura trabajos muy distintos: un diferencial que salta, el cuadro de un piso antiguo, enchufes nuevos en una cocina. En la vivienda de un particular, muchas reparaciones pueden ir al 10 % de IVA, y desde el 1 de diciembre de 2026 eso depende también de cómo te paguen. Por ahora un PDF es una factura válida en España: la factura electrónica entre empresas será obligatoria desde el 6 de octubre de 2027 por encima de 8 millones de euros de facturación y desde el 6 de octubre de 2028 para el resto (RD 238/2026), igual que Verifactu para los programas de facturación (RDL 43/2026). Invoicor hace facturas en PDF, no facturas electrónicas ni registros Verifactu. En México (CFDI) y la mayor parte de Latinoamérica solo vale la factura electrónica.",
+    "include_title": "Qué debe incluir una factura de electricista",
+    "what_to_include_intro": "Lo que pide toda factura completa (art. 6.1 del Reglamento de facturación) y lo que el cliente necesita para entender el precio.",
+    "req_1_title": "Precio cerrado o por horas, sin dudas",
+    "req_1_text": "Si presupuestaste el cuadro a precio cerrado, basta una línea con la tarea. Si trabajas por horas, pon las horas reales, el precio y quién trabajó: oficial y ayudante cobran distinto.",
+    "req_2_title": "El material eléctrico, pieza a pieza",
+    "req_2_text": "Diferenciales, magnetotérmicos, metros de cable, mecanismos: cantidad y precio unitario sin IVA (art. 6.1 RF). Si el cliente compró algo, dilo.",
+    "req_3_title": "Qué circuito y qué estancia",
+    "req_3_text": "«Nueva línea para placa de inducción, 6 mm², desde el cuadro» dice qué hiciste y dónde, por si luego falla otro circuito.",
+    "req_4_title": "Un solo tipo de IVA",
+    "req_4_text": "10 % para reparar una vivienda que cumple los requisitos; 21 % en locales, en edificios de menos de dos años o, desde el 1 de diciembre de 2026, con pago en efectivo. Un tipo por factura.",
+    "req_5_title": "La fecha del trabajo y el medio de pago",
+    "req_5_text": "La fecha de la intervención va en la descripción o en las notas, porque Invoicor no tiene campo para ella. Si aplicas el 10 %, añade cómo paga el cliente: tarjeta o transferencia.",
+    "req_6_title": "Tu número de empresa instaladora",
+    "req_6_text": "Muchos añaden su número de empresa instaladora habilitada; en Invoicor cabe en el campo «Número de registro». No lo pide el reglamento, pero da confianza.",
+    "what_to_include_outro": "Si tributas en módulos y facturas a una empresa, debes aplicar una retención del 1 % (art. 95.6 RIRPF); Invoicor no la calcula. Por eso el ejemplo es un trabajo para un particular.",
+    "paper_label": "Factura de electricista · ejemplo",
+    "sample_breakdown_title": "Ejemplo de factura de electricista",
+    "sample_breakdown_intro": "Un electricista de Sevilla cambia el cuadro de un piso de 1979 donde vive el propietario y añade una línea para la placa de inducción. El material no pasa del 40 % de la base y el pago es por transferencia: 10 % de IVA. Comprueba tu caso con tu asesor.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Desplazamiento",
+        "qty": "1",
+        "rate": "25,00 €",
+        "amount": "25,00 €"
+      },
+      {
+        "description": "Mano de obra oficial: cambio del cuadro (10/12/2026)",
+        "qty": "6 h",
+        "rate": "38,00 €",
+        "amount": "228,00 €"
+      },
+      {
+        "description": "Mano de obra ayudante",
+        "qty": "6 h",
+        "rate": "24,00 €",
+        "amount": "144,00 €"
+      },
+      {
+        "description": "Caja de distribución empotrable, 24 módulos",
+        "qty": "1",
+        "rate": "38,50 €",
+        "amount": "38,50 €"
+      },
+      {
+        "description": "Interruptor diferencial 40 A, 30 mA",
+        "qty": "2",
+        "rate": "42,00 €",
+        "amount": "84,00 €"
+      },
+      {
+        "description": "Magnetotérmico 1P+N (10, 16, 20 y 25 A)",
+        "qty": "6",
+        "rate": "9,80 €",
+        "amount": "58,80 €"
+      },
+      {
+        "description": "Cable de 6 mm² libre de halógenos, línea de inducción",
+        "qty": "18 m",
+        "rate": "1,90 €",
+        "amount": "34,20 €"
+      },
+      {
+        "description": "Pequeño material: bornes, regletas, tubo",
+        "qty": "1",
+        "rate": "12,50 €",
+        "amount": "12,50 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "625,00 €",
+    "sample_breakdown_tax_label": "IVA 10 %",
+    "sample_breakdown_tax": "62,50 €",
+    "sample_breakdown_balance": "687,50 €",
+    "sample_breakdown_notes": "Trabajo del 10/12/2026 en la vivienda habitual del cliente (edificio de 1979). Material: 228,00 €, el 36,5 % de la base. Pago por transferencia en 7 días.",
+    "industry_notes_title": "Lo que un electricista debe saber al facturar",
+    "industry_notes": [
+      {
+        "title": "Cuándo es el 10 % y cuándo el 21 %",
+        "text": "El art. 91.Uno.2.10º LIVA permite el 10 % en la renovación o reparación de una vivienda si el cliente es un particular que la usa para sí (o una comunidad de propietarios), el edificio tiene al menos dos años y el material que aportas no supera el 40 % de la base. Si no, 21 %."
+      },
+      {
+        "title": "Desde el 1 de diciembre de 2026, el pago cuenta",
+        "text": "El Real Decreto-ley 29/2026 (BOE del 12 de noviembre de 2026) exige para el 10 % pago con tarjeta, transferencia, cheque nominativo o ingreso en tu cuenta; en efectivo, 21 %. Y lo amplía a pisos alquilados como vivienda habitual."
+      },
+      {
+        "title": "Locales y comunidades",
+        "text": "Un local o una oficina van al 21 %. La comunidad de propietarios puede tener el 10 % en la instalación común del edificio, con las mismas condiciones."
+      }
+    ],
+    "mistakes_title": "Tres errores frecuentes en la factura de electricista",
+    "mistakes": [
+      {
+        "title": "Material caro con IVA reducido",
+        "text": "Un cargador de coche o un equipo de aire acondicionado puede hacer que el material supere el 40 % de la base, y entonces todo el trabajo va al 21 %. Haz la cuenta antes de emitir, no después."
+      },
+      {
+        "title": "No separar oficial y ayudante",
+        "text": "Doce horas a precio de oficial, cuando la mitad las hizo el ayudante, se notan. Una línea para cada uno."
+      },
+      {
+        "title": "Descripciones genéricas",
+        "text": "«Revisión eléctrica» no dice qué circuitos tocaste, y sin eso no puedes demostrar qué entraba en el trabajo."
+      }
+    ],
+    "tip_title": "Consejo para electricistas",
+    "pro_tip": "Guarda protecciones, mecanismos y metros de cable como productos con su precio sin IVA: la factura ya separa material y mano de obra, justo lo que necesitas para la cuenta del 40 %.",
+    "format_pdf_desc": "El PDF deja la lista de material y horas tal como se acordó y se archiva junto al presupuesto y la documentación de la instalación.",
+    "faq_title": "Preguntas sobre la factura de electricista",
+    "faqs": [
+      {
+        "question": "¿Qué IVA aplico a un trabajo eléctrico en un piso?",
+        "answer": "El 10 % si es una reparación de la vivienda de un particular que cumple las condiciones (edificio de más de dos años, material hasta el 40 % de la base, pago sin efectivo desde el 1 de diciembre de 2026). Si no, el 21 %."
+      },
+      {
+        "question": "¿El boletín eléctrico va en la factura?",
+        "answer": "No: si la instalación necesita certificado de instalación eléctrica (el antiguo boletín), según la normativa de tu comunidad autónoma, es un documento aparte y no un dato de la factura."
+      },
+      {
+        "question": "¿Cómo facturo un trabajo en un local comercial?",
+        "answer": "Al 21 % (art. 90 LIVA), porque el tipo reducido es solo para viviendas. Pon la razón social y el NIF de la empresa y, si te dio un número de pedido, escríbelo en las notas."
+      },
+      {
+        "question": "¿Qué pasa si el cliente paga en efectivo?",
+        "answer": "Desde el 1 de diciembre de 2026, la reparación de una vivienda pagada en efectivo va al 21 %. Acuerda el medio de pago antes de emitir la factura y anótalo en las notas."
+      },
+      {
+        "question": "¿Facturo el material que compró el cliente?",
+        "answer": "No lo cobres; menciónalo en la descripción («montaje de lámparas del cliente») para dejar claro de qué respondes."
+      }
+    ],
+    "cta_title": "Crea tu factura de electricista",
+    "links_title": "Tipos de factura para electricistas",
+    "related": [
+      {
+        "name": "Factura de fontanero",
+        "slug": "factura-fontanero"
+      },
+      {
+        "name": "Factura de reformas",
+        "slug": "factura-reformas"
+      }
+    ],
+    "invoice_types": [
+      "factura-mano-de-obra-y-materiales",
+      "factura-de-anticipo",
+      "factura-subcontratista"
+    ],
+    "industry": "programa-facturacion-electricistas"
+  },
+  {
+    "slug": "factura-pintor",
+    "translation_of": "painting",
+    "niche": "Factura de pintor",
+    "title": "Factura pintor: plantilla y ejemplo por m² | Invoicor",
+    "meta_description": "Factura de pintor por metro cuadrado, con la pintura en su línea y el IVA del 10 % en viviendas si el material no pasa del 40 %. Ejemplo y PDF gratis.",
+    "h1": "Factura pintor: plantilla y ejemplo por metro cuadrado",
+    "subtitle": "Paredes y techos por m², la pintura aparte y las condiciones del IVA reducido explicadas con números.",
+    "intro_paragraph": "Los pintores en España presupuestan casi siempre por metro cuadrado, con o sin material. La factura traduce ese presupuesto a líneas que el cliente reconozca y, en la casa de un particular, muestra que puedes aplicar el 10 % de IVA: entre otras cosas, el material que aportas no puede pasar del 40 % de la base. Hoy un PDF es una factura válida en España; la factura electrónica entre empresas llega el 6 de octubre de 2027 si facturas más de 8 millones de euros y el 6 de octubre de 2028 para el resto (RD 238/2026), y Verifactu en esa fecha de 2028 (RDL 43/2026). Invoicor crea PDF, no facturas electrónicas ni registros Verifactu. En México (CFDI) y casi toda Latinoamérica un PDF no vale como factura.",
+    "include_title": "Qué debe incluir una factura de pintor",
+    "what_to_include_intro": "Los datos de una factura completa (art. 6.1 del Reglamento de facturación) y lo que hace cuadrar la factura con el presupuesto.",
+    "req_1_title": "Superficies por m² y por tipo",
+    "req_1_text": "Paredes y techos por m²; puertas o radiadores por unidad; rodapiés y zócalos por metro lineal. Cada partida con su medida y su precio: «Paredes, plástica mate, 2 manos: 186 m² a 4,50 €».",
+    "req_2_title": "La preparación, si no estaba en el m²",
+    "req_2_text": "Rascar gotelé, tapar grietas, alisar o proteger muebles cuesta horas. Si lo presupuestaste aparte, también va aparte en la factura.",
+    "req_3_title": "La pintura y el material en sus líneas",
+    "req_3_text": "Cubos de pintura, esmalte, masilla y cinta con su precio. En casa de un particular, esas líneas prueban que el material no pasa del 40 %.",
+    "req_4_title": "Colores y acabados",
+    "req_4_text": "Marca, referencia de color y acabado (mate, satinado) en la descripción o en las notas. Si el cliente pide un retoque dentro de un año, sabrás qué comprar.",
+    "req_5_title": "Un tipo de IVA y el medio de pago",
+    "req_5_text": "10 % si se cumplen todos los requisitos; si no, 21 %. Desde el 1 de diciembre de 2026, uno de ellos es el pago sin efectivo: déjalo escrito.",
+    "req_6_title": "Las fechas de la obra",
+    "req_6_text": "Si el trabajo duró varios días, pon en las notas cuándo empezó y cuándo acabó: Invoicor no tiene campo para la fecha de la operación.",
+    "what_to_include_outro": "Si tributas en módulos y facturas a una empresa, debes aplicar una retención del 1 % (art. 95.6 RIRPF); Invoicor no la calcula. A un particular nunca se le aplica retención.",
+    "paper_label": "Factura de pintor · ejemplo",
+    "sample_breakdown_title": "Ejemplo de factura de pintor",
+    "sample_breakdown_intro": "Un pintor de Madrid pinta el piso de 1992 donde vive su clienta: paredes, techos y dos puertas, con la pintura a su cargo. El material es el 20 % de la base y el pago por transferencia: 10 % de IVA. Comprueba tu caso con tu asesor.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Protección de suelos y muebles, encintado",
+        "qty": "1",
+        "rate": "60,00 €",
+        "amount": "60,00 €"
+      },
+      {
+        "description": "Reparación de grietas y masillado (mano de obra)",
+        "qty": "4 h",
+        "rate": "30,00 €",
+        "amount": "120,00 €"
+      },
+      {
+        "description": "Paredes: plástica mate, 2 manos (mano de obra)",
+        "qty": "186 m²",
+        "rate": "4,50 €",
+        "amount": "837,00 €"
+      },
+      {
+        "description": "Techos: plástica mate, 2 manos (mano de obra)",
+        "qty": "64 m²",
+        "rate": "5,20 €",
+        "amount": "332,80 €"
+      },
+      {
+        "description": "Puertas de paso: lacado blanco (mano de obra)",
+        "qty": "2",
+        "rate": "65,00 €",
+        "amount": "130,00 €"
+      },
+      {
+        "description": "Pintura plástica mate blanca, cubo de 15 l",
+        "qty": "6",
+        "rate": "48,50 €",
+        "amount": "291,00 €"
+      },
+      {
+        "description": "Esmalte al agua satinado, 750 ml",
+        "qty": "2",
+        "rate": "19,90 €",
+        "amount": "39,80 €"
+      },
+      {
+        "description": "Masilla, cinta y plástico de protección",
+        "qty": "1",
+        "rate": "42,00 €",
+        "amount": "42,00 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "1.852,60 €",
+    "sample_breakdown_tax_label": "IVA 10 %",
+    "sample_breakdown_tax": "185,26 €",
+    "sample_breakdown_balance": "2.037,86 €",
+    "sample_breakdown_notes": "Trabajo del 9 al 11/12/2026 en la vivienda habitual de la clienta (edificio de 1992). Material: 372,80 €, el 20 % de la base. Color RAL 9010, mate. Pago por transferencia en 7 días.",
+    "industry_notes_title": "El IVA del 10 % para pintores, paso a paso",
+    "industry_notes": [
+      {
+        "title": "Las condiciones",
+        "text": "Art. 91.Uno.2.10º LIVA: pintas una vivienda (o el edificio de una comunidad de propietarios); el cliente es un particular que la usa para sí; el edificio tiene al menos dos años al empezar; el material que aportas no supera el 40 % de la base. Desde el 1 de diciembre de 2026, además, pago sin efectivo. Si falla una, 21 %."
+      },
+      {
+        "title": "Cómo hacer la cuenta del 40 %",
+        "text": "Divide el material que pones tú entre la base imponible: en el ejemplo, 372,80 € entre 1.852,60 € da un 20 %. Si cobras por m² con material incluido, lleva aparte cuánto material hay dentro. Si dudas entre precio de compra o facturado, pregunta a tu asesor."
+      },
+      {
+        "title": "Pisos alquilados",
+        "text": "Pintar un piso que el dueño alquila iba al 21 %. Desde el 1 de diciembre de 2026, el Real Decreto-ley 29/2026 (BOE del 12 de noviembre) lo lleva al 10 % si es la vivienda habitual del inquilino."
+      }
+    ],
+    "mistakes_title": "Tres errores frecuentes en la factura de pintor",
+    "mistakes": [
+      {
+        "title": "Material incluido sin saber cuánto es",
+        "text": "Si no puedes enseñar cuánto material hay en tu precio por m², tampoco puedes demostrar que no llega al 40 %."
+      },
+      {
+        "title": "El 10 % en un local o una oficina",
+        "text": "Pintar una tienda, una clínica o una oficina va al 21 %, aunque esté en un edificio de viviendas."
+      },
+      {
+        "title": "Trabajo extra sin avisar",
+        "text": "Si al rascar aparecen humedades, avisa y pide conformidad antes de seguir. Una partida nueva en la factura es una discusión segura."
+      }
+    ],
+    "tip_title": "Consejo para pintores",
+    "pro_tip": "Guarda tus partidas en la app con la unidad en el nombre («Paredes 2 manos, m²») y tus pinturas con su precio. Al facturar solo cambias los metros.",
+    "format_pdf_desc": "El PDF fija metros, precios, colores y el IVA aplicado: lo que el cliente compara con el presupuesto y lo que tú guardas por si revisan el 10 %.",
+    "faq_title": "Preguntas sobre la factura de pintor",
+    "faqs": [
+      {
+        "question": "¿Cómo se calcula una factura de pintor?",
+        "answer": "Los m² de cada superficie por su precio, más la preparación, las puertas o elementos por unidad y el material si lo pones tú. Mide igual que en el presupuesto, descontando o no los huecos de puertas y ventanas, y dilo."
+      },
+      {
+        "question": "¿Qué IVA lleva pintar un piso?",
+        "answer": "El 10 % si es la vivienda de un particular (o, desde el 1 de diciembre de 2026, de un inquilino como vivienda habitual) y se cumplen las demás condiciones de arriba. Si no, el 21 %."
+      },
+      {
+        "question": "¿Y si el cliente compra la pintura?",
+        "answer": "Entonces no aportas material y el límite del 40 % no te afecta; facturas solo la mano de obra. Anótalo en las notas: «pintura aportada por el cliente»."
+      },
+      {
+        "question": "¿Pido anticipo antes de empezar?",
+        "answer": "En pisos enteros es habitual pedir una parte para la pintura. Ese anticipo lleva su propia factura, con IVA, cuando lo cobras (art. 75.Dos LIVA); la guía de la factura de anticipo explica cómo descontarlo después."
+      },
+      {
+        "question": "¿Puedo facturar el piso al 10 % y el local al 21 % juntos?",
+        "answer": "En Invoicor, no: aplica un tipo por factura. Haz dos facturas, una por cada inmueble."
+      }
+    ],
+    "cta_title": "Crea tu factura de pintor",
+    "links_title": "Tipos de factura para pintores",
+    "related": [
+      {
+        "name": "Factura de reformas",
+        "slug": "factura-reformas"
+      },
+      {
+        "name": "Factura de carpintero",
+        "slug": "factura-carpintero"
+      }
+    ],
+    "invoice_types": [
+      "factura-mano-de-obra-y-materiales",
+      "factura-de-anticipo",
+      "factura-subcontratista"
+    ],
+    "industry": "programa-facturacion-pintores"
+  },
+  {
+    "slug": "factura-carpintero",
+    "translation_of": "carpentry",
+    "niche": "Factura de carpintero",
+    "title": "Factura carpintero: plantilla y ejemplo | Invoicor",
+    "meta_description": "Factura de carpintero: puertas, rodapiés y muebles, horas de taller y de montaje y el IVA que toca en cada caso. Ejemplo y PDF gratis.",
+    "h1": "Factura carpintero: plantilla y ejemplo gratis",
+    "subtitle": "Taller y montaje, madera y herrajes en líneas separadas, y el IVA según repares en casa del cliente o le vendas un mueble.",
+    "intro_paragraph": "Un carpintero hace dos clases de trabajo que se facturan distinto: lo que repara o renueva en la casa del cliente (puertas, rodapiés, una ventana de madera) y lo que fabrica en su taller y entrega hecho (una mesa, una estantería a medida). Lo primero puede ir al 10 % de IVA en la vivienda de un particular; lo segundo, en principio, es la venta de un mueble al 21 %. En España un PDF sigue siendo una factura válida: la factura electrónica entre empresas se exigirá desde el 6 de octubre de 2027 a quien facture más de 8 millones de euros y desde el 6 de octubre de 2028 al resto (RD 238/2026), y Verifactu desde el 6 de octubre de 2028 (RDL 43/2026). Invoicor genera PDF, no facturas electrónicas ni registros Verifactu. En México (CFDI) y casi toda Latinoamérica solo vale la factura electrónica.",
+    "include_title": "Qué debe incluir una factura de carpintero",
+    "what_to_include_intro": "Todo lo que pide una factura completa (art. 6.1 del Reglamento de facturación) y, además, lo que explica el precio de un trabajo de madera.",
+    "req_1_title": "Horas de taller y horas de montaje",
+    "req_1_text": "Si parte se hizo en el taller y parte en la casa, dos líneas: el cliente entiende el precio y tú ves dónde se va el tiempo.",
+    "req_2_title": "Madera y tableros por metro o unidad",
+    "req_2_text": "Metros lineales de rodapié, m² de tablero, unidades de puerta: cantidad y precio unitario sin IVA (art. 6.1 RF).",
+    "req_3_title": "Herrajes y acabados aparte",
+    "req_3_text": "Bisagras, manillas, guías o barniz, cada uno en su línea: es lo primero que el cliente compara.",
+    "req_4_title": "Medidas y estancia en la descripción",
+    "req_4_text": "«Ajuste y cepillado de puerta de paso, dormitorio principal, 72,5 cm» te sirve si dentro de un año vuelve a rozar.",
+    "req_5_title": "El tipo de IVA que corresponde",
+    "req_5_text": "10 % para reparar la vivienda de un particular si se cumplen los requisitos; 21 % para muebles de taller y locales. Un tipo por factura: si haces las dos cosas, dos facturas.",
+    "req_6_title": "La fecha del montaje y el pago",
+    "req_6_text": "La fecha del trabajo va en una línea o en las notas, porque Invoicor no tiene campo para ella. Con el 10 %, añade cómo paga el cliente.",
+    "what_to_include_outro": "Si tributas en módulos y facturas a una empresa, debes aplicar una retención del 1 % (art. 95.6 RIRPF); Invoicor no la calcula. El ejemplo es para un particular, sin retención.",
+    "paper_label": "Factura de carpintero · ejemplo",
+    "sample_breakdown_title": "Ejemplo de factura de carpintero",
+    "sample_breakdown_intro": "Un carpintero de Bilbao ajusta cuatro puertas, cambia sus herrajes y sustituye 24 metros de rodapié en el piso de 1985 donde viven sus clientes. El material no llega al 40 % de la base y pagan por transferencia: 10 % de IVA. Comprueba tu caso con tu asesor.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Desplazamiento",
+        "qty": "1",
+        "rate": "20,00 €",
+        "amount": "20,00 €"
+      },
+      {
+        "description": "Mano de obra: ajuste de 4 puertas y herrajes (14/12/2026)",
+        "qty": "5 h",
+        "rate": "36,00 €",
+        "amount": "180,00 €"
+      },
+      {
+        "description": "Mano de obra: cambio de rodapié (15/12/2026)",
+        "qty": "6 h",
+        "rate": "36,00 €",
+        "amount": "216,00 €"
+      },
+      {
+        "description": "Rodapié de DM lacado blanco, 7 cm",
+        "qty": "24 m",
+        "rate": "4,20 €",
+        "amount": "100,80 €"
+      },
+      {
+        "description": "Bisagra de latón, 80 mm",
+        "qty": "12",
+        "rate": "3,80 €",
+        "amount": "45,60 €"
+      },
+      {
+        "description": "Manilla con roseta, acero inoxidable",
+        "qty": "4",
+        "rate": "18,50 €",
+        "amount": "74,00 €"
+      },
+      {
+        "description": "Cola, masilla para madera y clavos",
+        "qty": "1",
+        "rate": "9,50 €",
+        "amount": "9,50 €"
+      },
+      {
+        "description": "Retirada de restos al punto limpio",
+        "qty": "1",
+        "rate": "25,00 €",
+        "amount": "25,00 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "670,90 €",
+    "sample_breakdown_tax_label": "IVA 10 %",
+    "sample_breakdown_tax": "67,09 €",
+    "sample_breakdown_balance": "737,99 €",
+    "sample_breakdown_notes": "Trabajo del 14 y 15/12/2026 en la vivienda habitual de los clientes (edificio de 1985). Material: 229,90 €, el 34 % de la base. Pago por transferencia en 10 días.",
+    "industry_notes_title": "Lo que un carpintero debe saber al facturar",
+    "industry_notes": [
+      {
+        "title": "Reparar en casa o vender un mueble",
+        "text": "El 10 % del art. 91.Uno.2.10º LIVA es para renovar o reparar viviendas. Un mueble que haces en el taller y entregas, aunque sea a medida, se parece más a una venta: lo normal es el 21 %. Un armario empotrado montado en obra queda en medio: pregunta a tu asesor."
+      },
+      {
+        "title": "El límite del 40 % pesa en carpintería",
+        "text": "Madera y herrajes son caros. Si cambias todas las puertas de un piso, el material puede pasar del 40 % de la base y todo va al 21 %. Haz la cuenta al presupuestar."
+      },
+      {
+        "title": "Lo que cambia desde el 1 de diciembre de 2026",
+        "text": "El Real Decreto-ley 29/2026 (BOE del 12 de noviembre de 2026) exige para el 10 % pago con tarjeta, transferencia, cheque nominativo o ingreso en tu cuenta; en efectivo, 21 %. Y lo amplía a pisos alquilados como vivienda habitual."
+      }
+    ],
+    "mistakes_title": "Tres errores frecuentes en la factura de carpintero",
+    "mistakes": [
+      {
+        "title": "El 10 % en un mueble de taller",
+        "text": "Una mesa o una librería que entregas hecha no es una reparación de la vivienda. Ante la duda, 21 % y consulta a tu asesor."
+      },
+      {
+        "title": "Juntar taller y montaje en una cifra",
+        "text": "«Armario: 1.800,00 €» no deja ver cuánto es madera, cuánto horas ni cuánto montaje, y sin eso no puedes justificar el límite del 40 %."
+      },
+      {
+        "title": "Olvidar la retirada de restos",
+        "text": "Desmontar rodapiés o puertas deja restos para el punto limpio. Si lo cobras, que esté en el presupuesto y en la factura."
+      }
+    ],
+    "tip_title": "Consejo para carpinteros",
+    "pro_tip": "Si al mismo cliente le reparas algo al 10 % y le vendes un mueble al 21 %, crea la primera factura y usa «Duplicate Invoice»: la copia conserva el cliente con el número siguiente y cambias líneas y tipo.",
+    "format_pdf_desc": "El PDF guarda las medidas, el material y las fechas del montaje, útil si el cliente vuelve dentro de un año con una puerta que roza.",
+    "faq_title": "Preguntas sobre la factura de carpintero",
+    "faqs": [
+      {
+        "question": "¿Qué IVA lleva un trabajo de carpintería?",
+        "answer": "El 10 % si es una reparación de la vivienda de un particular que cumple el art. 91.Uno.2.10º LIVA (incluido, desde el 1 de diciembre de 2026, el pago sin efectivo). Lo demás, al 21 %."
+      },
+      {
+        "question": "¿Un armario a medida va al 10 % o al 21 %?",
+        "answer": "Depende de si es un mueble que fabricas y entregas o una obra en la vivienda, y de cuánto material lleva. No hay una respuesta única: consúltalo con tu asesor antes de presupuestar."
+      },
+      {
+        "question": "¿Cobro por horas o por trabajo?",
+        "answer": "Las reparaciones pequeñas, por horas; un mueble o un montaje grande, a precio cerrado. En los dos casos, material y mano de obra separados."
+      },
+      {
+        "question": "¿Pido anticipo para la madera?",
+        "answer": "En encargos a medida es habitual. El anticipo lleva su propia factura con IVA cuando lo cobras (art. 75.Dos LIVA) y en la práctica se descuenta en la final; la guía de la factura de anticipo lo explica."
+      },
+      {
+        "question": "¿Qué pasa si el cliente me paga en efectivo?",
+        "answer": "Desde el 1 de diciembre de 2026, una reparación de vivienda pagada en efectivo va al 21 %. Si el medio de pago cambia después de facturar, habla con tu asesor."
+      }
+    ],
+    "cta_title": "Crea tu factura de carpintero",
+    "links_title": "Tipos de factura para carpinteros",
+    "related": [
+      {
+        "name": "Factura de pintor",
+        "slug": "factura-pintor"
+      },
+      {
+        "name": "Factura de reformas",
+        "slug": "factura-reformas"
+      }
+    ],
+    "invoice_types": [
+      "factura-mano-de-obra-y-materiales",
+      "factura-de-anticipo",
+      "factura-de-venta"
+    ],
+    "industry": "programa-facturacion-carpinteros"
+  },
+  {
+    "slug": "factura-reformas",
+    "translation_of": "remodeling",
+    "niche": "Factura de reformas",
+    "title": "Factura reformas: plantilla y ejemplo | Invoicor",
+    "meta_description": "Factura de reformas de vivienda: el IVA del 10 % y sus condiciones, lo que cambia el 1 de diciembre de 2026 y un ejemplo de baño. PDF gratis.",
+    "h1": "Factura reformas: plantilla y ejemplo con IVA del 10 %",
+    "subtitle": "Un baño facturado partida a partida, con las condiciones del IVA reducido y el nuevo requisito del pago.",
+    "intro_paragraph": "Una factura de reformas cierra semanas de obra: demolición, fontanería, alicatado, sanitarios. El cliente la compara con el presupuesto, y de ella depende si cobras el 10 % o el 21 % de IVA. Desde el 1 de diciembre de 2026 el 10 % llega a pisos alquilados como vivienda habitual y deja de valer si el cliente paga en efectivo. Hoy un PDF sigue siendo una factura válida en España: la factura electrónica entre empresas (RD 238/2026) llega el 6 de octubre de 2027 por encima de 8 millones de euros y el 6 de octubre de 2028 para el resto, la fecha de Verifactu (RDL 43/2026). Invoicor hace PDF, no facturas electrónicas ni registros Verifactu. En México (CFDI) y casi toda Latinoamérica un PDF no es factura válida.",
+    "include_title": "Qué debe incluir una factura de reformas",
+    "what_to_include_intro": "Los datos de la factura completa (art. 6.1 del Reglamento de facturación) y lo que hace que una factura de obra aguante una revisión.",
+    "req_1_title": "Las partidas del presupuesto",
+    "req_1_text": "Usa los mismos nombres y el mismo orden que en el presupuesto aceptado, para que el cliente compare línea por línea.",
+    "req_2_title": "Unidades de obra reales",
+    "req_2_text": "m² de alicatado, horas de oficial, unidades de sanitario. «Reforma de baño: 6.500,00 €» no deja comprobar nada.",
+    "req_3_title": "El material separado de la mano de obra",
+    "req_3_text": "Para el 10 %, el material que aportas no puede pasar del 40 % de la base: con el material en sus líneas, la cuenta es inmediata.",
+    "req_4_title": "Los extras aprobados, con fecha",
+    "req_4_text": "Lo añadido durante la obra, en su línea y con la fecha en que el cliente lo aceptó.",
+    "req_5_title": "Un solo tipo de IVA",
+    "req_5_text": "10 % o 21 % para toda la factura: Invoicor aplica un tipo por factura. Lo que no cumpla (el local de abajo, por ejemplo) va en otra.",
+    "req_6_title": "Fechas de la obra y medio de pago",
+    "req_6_text": "Inicio y fin de la obra en las notas (Invoicor no tiene campo para esa fecha) y el medio de pago.",
+    "what_to_include_outro": "Si tributas en módulos y facturas a una empresa, debes aplicar una retención del 1 % (art. 95.6 RIRPF); Invoicor no la calcula. Entre contratista y subcontratista de una obra de construcción o rehabilitación, la factura va sin IVA con la mención «inversión del sujeto pasivo» (art. 84.Uno.2.º f LIVA): lo explica la guía de la factura de subcontratista.",
+    "paper_label": "Factura de reformas · ejemplo",
+    "sample_breakdown_title": "Ejemplo de factura de reformas",
+    "sample_breakdown_intro": "Una empresa de Málaga rehace el baño del piso de 1988 donde vive la clienta. Ella compró lavabo e inodoro, el material de la empresa es el 36 % de la base y paga por transferencia: 10 % de IVA. Comprueba tu caso con tu asesor.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Demolición de bañera y alicatado, retirada de escombros",
+        "qty": "1",
+        "rate": "650,00 €",
+        "amount": "650,00 €"
+      },
+      {
+        "description": "Fontanería: agua y desagües (mano de obra)",
+        "qty": "14 h",
+        "rate": "38,00 €",
+        "amount": "532,00 €"
+      },
+      {
+        "description": "Electricidad: 2 puntos de luz y 1 enchufe",
+        "qty": "4 h",
+        "rate": "38,00 €",
+        "amount": "152,00 €"
+      },
+      {
+        "description": "Colocación de plato de ducha y mampara",
+        "qty": "1",
+        "rate": "280,00 €",
+        "amount": "280,00 €"
+      },
+      {
+        "description": "Alicatado de paredes y solado (mano de obra)",
+        "qty": "26 m²",
+        "rate": "32,00 €",
+        "amount": "832,00 €"
+      },
+      {
+        "description": "Montaje de lavabo e inodoro de la clienta",
+        "qty": "1",
+        "rate": "120,00 €",
+        "amount": "120,00 €"
+      },
+      {
+        "description": "Plato de ducha de resina, 140 × 80 cm",
+        "qty": "1",
+        "rate": "295,00 €",
+        "amount": "295,00 €"
+      },
+      {
+        "description": "Mampara de vidrio templado",
+        "qty": "1",
+        "rate": "340,00 €",
+        "amount": "340,00 €"
+      },
+      {
+        "description": "Azulejo y pavimento porcelánico",
+        "qty": "28 m²",
+        "rate": "18,50 €",
+        "amount": "518,00 €"
+      },
+      {
+        "description": "Tubería, desagües, cemento cola y juntas",
+        "qty": "1",
+        "rate": "310,00 €",
+        "amount": "310,00 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "4.029,00 €",
+    "sample_breakdown_tax_label": "IVA 10 %",
+    "sample_breakdown_tax": "402,90 €",
+    "sample_breakdown_balance": "4.431,90 €",
+    "sample_breakdown_notes": "Obra del 2 al 11/12/2026 según el presupuesto P-2026-118, en la vivienda habitual de la clienta (edificio de 1988). Material: 1.463,00 €, el 36 % de la base. Pago por transferencia.",
+    "industry_notes_title": "El IVA del 10 % en reformas de vivienda",
+    "industry_notes": [
+      {
+        "title": "Las condiciones de siempre",
+        "text": "Art. 91.Uno.2.10º LIVA: renovación o reparación de una vivienda; cliente particular que la usa para sí o comunidad de propietarios; edificio terminado al menos dos años antes; material aportado hasta el 40 % de la base. Si falla una, 21 % en toda la factura."
+      },
+      {
+        "title": "Lo que cambia el 1 de diciembre de 2026",
+        "text": "El Real Decreto-ley 29/2026 (BOE del 12 de noviembre de 2026) amplía el 10 % a la vivienda alquilada como residencia habitual del inquilino y lo limita a pagos con tarjeta, transferencia, cheque nominativo o ingreso en tu cuenta. En efectivo, 21 %."
+      },
+      {
+        "title": "Obras a caballo entre noviembre y diciembre",
+        "text": "Si una obra empezó antes del 1 de diciembre o cobraste un anticipo en noviembre, pregunta a tu asesor qué reglas valen para cada factura."
+      }
+    ],
+    "mistakes_title": "Tres errores frecuentes en la factura de reformas",
+    "mistakes": [
+      {
+        "title": "Pasarse del 40 % sin darse cuenta",
+        "text": "Lo que compra el cliente no cuenta como material tuyo; lo que pones tú, cuéntalo al presupuestar, no al facturar."
+      },
+      {
+        "title": "Aceptar efectivo en una factura al 10 %",
+        "text": "Desde diciembre de 2026, el pago en metálico lleva la obra al 21 %. Pacta el medio de pago en el presupuesto."
+      },
+      {
+        "title": "Extras sin papel",
+        "text": "Sin conformidad escrita, el cliente puede discutir una hornacina o un punto de luz de más. Anota cada ampliación con su fecha."
+      }
+    ],
+    "tip_title": "Consejo para empresas de reformas",
+    "pro_tip": "Si cobras por fases, ponla en la primera línea («Fase 2 de 3: alicatado») y usa «Duplicate Invoice» para la siguiente: copia cliente, líneas y notas.",
+    "format_pdf_desc": "El PDF fija partidas, material y fechas: lo que el cliente archiva con el presupuesto y lo que tu asesor revisa.",
+    "faq_title": "Preguntas sobre la factura de reformas",
+    "faqs": [
+      {
+        "question": "¿Qué IVA lleva una reforma de vivienda?",
+        "answer": "El 10 % si cumple el art. 91.Uno.2.10º LIVA y, desde el 1 de diciembre de 2026, el pago no es en efectivo. Si no, el 21 % (art. 90 LIVA)."
+      },
+      {
+        "question": "¿Cómo calculo si el material pasa del 40 %?",
+        "answer": "Divide el material que aportas entre la base: en el ejemplo, 1.463,00 € entre 4.029,00 € da un 36 %. Lo que compra el cliente no cuenta. Si dudas de cómo valorarlo, pregunta a tu asesor."
+      },
+      {
+        "question": "¿Cómo descuento el anticipo en la factura final?",
+        "answer": "El anticipo lleva su factura con IVA al cobrarlo (art. 75.Dos LIVA). En la práctica, la final resta su base: en el generador gratis, con una línea negativa; en la app, que no admite precios negativos, factura lo pendiente y cita la factura del anticipo en las notas."
+      },
+      {
+        "question": "¿Puedo aplicar el 10 % a un propietario que alquila el piso?",
+        "answer": "Desde el 1 de diciembre de 2026, sí, si es la vivienda habitual del inquilino y se cumple lo demás. Para un piso turístico o de temporada, consulta a tu asesor."
+      },
+      {
+        "question": "¿Puede Invoicor hacer una factura con el 10 % y el 21 %?",
+        "answer": "No: un tipo por factura. Si parte de la obra va al 21 %, haz dos facturas o pregunta a tu asesor cómo repartirla."
+      }
+    ],
+    "cta_title": "Crea tu factura de reformas",
+    "links_title": "Tipos de factura para reformas",
+    "related": [
+      {
+        "name": "Factura de pintor",
+        "slug": "factura-pintor"
+      },
+      {
+        "name": "Factura de fontanero",
+        "slug": "factura-fontanero"
+      }
+    ],
+    "invoice_types": [
+      "factura-mano-de-obra-y-materiales",
+      "factura-de-anticipo",
+      "factura-subcontratista"
+    ],
+    "industry": "programa-facturacion-reformas"
+  },
+  {
+    "slug": "factura-jardinero",
+    "translation_of": "landscaping",
+    "niche": "Factura de jardinero",
+    "title": "Factura jardinero: modelo gratis y ejemplo | Invoicor",
+    "meta_description": "Factura de jardinero en España: mantenimiento mensual, poda por metro, restos al punto limpio y el 21 % de IVA, con un ejemplo real. Crea tu PDF gratis.",
+    "h1": "Factura jardinero: modelo y ejemplo para jardinería",
+    "subtitle": "Para jardineros autónomos y pequeñas empresas: cómo facturar el mantenimiento mensual, la poda y los restos a particulares y comunidades.",
+    "intro_paragraph": "Un jardinero factura dos clases de trabajo: el mantenimiento que repite cada semana en el mismo chalet y los encargos sueltos, como la poda de otoño o un césped nuevo. El primero pide facturas rápidas y casi iguales; el segundo, líneas que expliquen metros, horas y restos. Un PDF es hoy una factura válida en España: la factura electrónica entre empresas llega el 6 de octubre de 2027 si facturas más de 8 millones de euros y el 6 de octubre de 2028 para el resto (RD 238/2026), y los requisitos de Verifactu para el software, también el 6 de octubre de 2028 (RDL 43/2026). Invoicor hace facturas en PDF, no facturas electrónicas ni registros Verifactu. En México (CFDI) y en casi toda Latinoamérica la factura es electrónica y un PDF no vale.",
+    "include_title": "Qué debe incluir una factura de jardinero",
+    "what_to_include_intro": "Además de los datos de toda factura completa (art. 6.1 del Reglamento de facturación), la de jardinería necesita estos detalles.",
+    "req_1_title": "Las fechas de cada visita",
+    "req_1_text": "Si cobras el mantenimiento por meses, escribe en la línea los días que fuiste: «visitas del 05/11, 12/11, 19/11 y 26/11». La factura debe recoger la fecha de la operación si no coincide con la de emisión (art. 6.1 RF), e Invoicor no tiene campo para ella: va en la descripción o en las notas.",
+    "req_2_title": "Qué entra en el mantenimiento",
+    "req_2_text": "«Mantenimiento de jardín» a secas invita a discutir. Detalla lo pactado: siega, desbroce, hojas, riego. Así la poda de árboles o una plaga se cobran aparte.",
+    "req_3_title": "La poda, por metro o por unidad",
+    "req_3_text": "Los setos se cobran por metro lineal según su altura; los árboles, por unidad o por horas. Pon cantidad y precio unitario («36 m de seto de arizónica a 4,50 €/m»): el cliente puede medirlo.",
+    "req_4_title": "Restos vegetales y desplazamiento",
+    "req_4_text": "Llevar la poda al punto limpio o a un gestor de residuos cuesta tiempo y gasoil: dale su propia línea, igual que al desplazamiento si el jardín queda lejos.",
+    "req_5_title": "Abono, sustrato y otros materiales",
+    "req_5_text": "El mantillo, el abono o el césped en tepes van en líneas propias, con su unidad: sacos, kilos, metros cuadrados. Así se ve qué parte es material y cuál es tu trabajo.",
+    "req_6_title": "El IVA del 21 %",
+    "req_6_text": "El mantenimiento y la poda llevan el 21 % general (art. 90 LIVA). Que el jardín sea de una vivienda no lo baja al 10 %: ese tipo es para obras de renovación o reparación de viviendas, y cuidar un jardín normalmente no lo es.",
+    "what_to_include_outro": "Tu factura de jardinería no lleva retención de IRPF: a un particular nunca se le aplica, y la del 1 % de los módulos no incluye la jardinería (epígrafe 911 del IAE).",
+    "paper_label": "Factura de jardinero · ejemplo",
+    "sample_breakdown_title": "Ejemplo de factura de jardinero",
+    "sample_breakdown_intro": "Un jardinero de Las Rozas (Madrid) cuida el jardín de un chalet: cuatro visitas en noviembre y, el día 19, la poda de otoño del seto y de tres árboles. Una factura a la propietaria, al 21 % de IVA.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Mantenimiento de jardín, noviembre 2026 (visitas del 05/11, 12/11, 19/11 y 26/11)",
+        "qty": "4",
+        "rate": "45,00 €",
+        "amount": "180,00 €"
+      },
+      {
+        "description": "Poda de seto de arizónica, altura hasta 2 m (19/11/2026)",
+        "qty": "36 m",
+        "rate": "4,50 €",
+        "amount": "162,00 €"
+      },
+      {
+        "description": "Poda de olivo y dos frutales (19/11/2026)",
+        "qty": "3",
+        "rate": "40,00 €",
+        "amount": "120,00 €"
+      },
+      {
+        "description": "Carga y retirada de restos vegetales al punto limpio",
+        "qty": "1",
+        "rate": "35,00 €",
+        "amount": "35,00 €"
+      },
+      {
+        "description": "Mantillo orgánico, saco de 50 l",
+        "qty": "4",
+        "rate": "8,50 €",
+        "amount": "34,00 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "531,00 €",
+    "sample_breakdown_tax_label": "IVA 21 %",
+    "sample_breakdown_tax": "111,51 €",
+    "sample_breakdown_balance": "642,51 €",
+    "sample_breakdown_notes": "Factura J-2026-087. Mantenimiento: 45,00 € por visita más IVA. Poda del 19/11/2026; restos al punto limpio el mismo día. Pago por transferencia antes del 15/12/2026.",
+    "industry_notes_title": "Lo que conviene saber al facturar jardinería",
+    "industry_notes": [
+      {
+        "title": "Mantenimiento mensual: duplica la factura",
+        "text": "Invoicor no crea facturas recurrentes. Cada mes, duplica la anterior con «Duplicate Invoice»: copia el cliente, las líneas y las notas con el número siguiente. Cambia el mes, las fechas y los extras, y envíala."
+      },
+      {
+        "title": "Cuota fija o precio por visita",
+        "text": "Con cuota fija, el cliente paga lo mismo aunque una semana llueva; déjalo escrito. Con precio por visita, facturas solo los días que fuiste."
+      },
+      {
+        "title": "Si además vendes plantas",
+        "text": "La venta de flores y plantas vivas lleva el 10 % (art. 91 LIVA). Si las plantas forman parte de tu trabajo de jardinería, el tipo puede ser otro: consúltalo con tu asesor. Invoicor aplica un tipo por factura: una venta al 10 % y un servicio al 21 % van en dos facturas."
+      }
+    ],
+    "mistakes_title": "Tres errores de los jardineros al facturar",
+    "mistakes": [
+      {
+        "title": "Meter la poda en la cuota sin decirlo",
+        "text": "La poda de un seto largo puede costar más que dos meses de mantenimiento. Sin línea propia, el cliente la dará por incluida el año que viene."
+      },
+      {
+        "title": "Esperar a fin de mes con un encargo grande",
+        "text": "Las visitas de mantenimiento se agrupan en la factura mensual, pero un césped nuevo o una poda grande se facturan al terminar, sin adelantar material y combustible durante semanas."
+      },
+      {
+        "title": "Olvidar los encargos de última hora",
+        "text": "«Ya que estás, quítame las malas hierbas del patio.» Si no lo apuntas antes de irte, no llega a la factura, y media hora regalada cada semana son más de veinte horas al año."
+      }
+    ],
+    "tip_title": "Un consejo para tus facturas de jardinería",
+    "pro_tip": "En la factura de noviembre, anuncia lo de primavera: «En marzo: escarificado y resiembra del césped, unos 180,00 € más IVA». El cliente decide con tiempo y tú llenas la agenda antes de la temporada.",
+    "format_pdf_desc": "Un PDF desde el móvil al salir del jardín llega antes que un papel en el buzón.",
+    "faq_title": "Preguntas sobre la factura de jardinero",
+    "faqs": [
+      {
+        "question": "¿Qué IVA lleva una factura de jardinería?",
+        "answer": "El 21 % general (art. 90 LIVA), también en una vivienda: el mantenimiento de un jardín normalmente no cumple los requisitos del 10 % de las obras de renovación y reparación de viviendas. La venta de flores o plantas sueltas va al 10 %."
+      },
+      {
+        "question": "¿Lleva retención de IRPF la factura de un jardinero?",
+        "answer": "No. A un particular nunca se le practica retención, y la del 1 % de los módulos no incluye la jardinería (epígrafe 911)."
+      },
+      {
+        "question": "¿Cómo facturo a una comunidad de propietarios?",
+        "answer": "A nombre de la comunidad, con su NIF y su dirección, no del presidente ni del administrador. Cita el contrato en las notas, con el periodo y las zonas cuidadas."
+      },
+      {
+        "question": "¿Puedo hacer una sola factura al mes con todas las visitas?",
+        "answer": "Es lo más cómodo: una factura mensual con la fecha de cada visita. Los encargos grandes, mejor en su propia factura al terminarlos."
+      },
+      {
+        "question": "¿Invoicor envía cada mes la factura del mantenimiento?",
+        "answer": "No: no hay facturas recurrentes ni recordatorios. Duplica la del mes anterior, cambia las fechas y envíala."
+      }
+    ],
+    "cta_title": "Crea tu factura de jardinero",
+    "links_title": "Tipos de factura para jardineros",
+    "related": [
+      {
+        "name": "Factura de limpieza",
+        "slug": "factura-limpieza"
+      }
+    ],
+    "invoice_types": [
+      "factura-recurrente",
+      "factura-mano-de-obra-y-materiales",
+      "factura-de-venta"
+    ],
+    "industry": "programa-facturacion-jardineros"
+  },
+  {
+    "slug": "factura-limpieza",
+    "translation_of": "cleaning-services",
+    "niche": "Factura de limpieza",
+    "title": "Factura limpieza: modelo y ejemplo con IVA | Invoicor",
+    "meta_description": "Factura de limpieza para hogares y comunidades: horas, extras, fechas y el 21 % de IVA, sin retención de IRPF. Ejemplo real. Crea tu PDF gratis.",
+    "h1": "Factura limpieza: modelo para hogares y comunidades",
+    "subtitle": "Para autónomos y pequeñas empresas de limpieza: cómo facturar la limpieza de pisos, portales y escaleras con las horas, los extras y el IVA correctos.",
+    "intro_paragraph": "La limpieza se cobra poco a poco: tres horas cada martes en un piso, el portal de una comunidad dos veces por semana, una limpieza a fondo en una mudanza. Son importes pequeños que se repiten, y una factura confusa basta para que un cliente pague tarde. Aquí verás qué poner, un ejemplo de un mes con extras y por qué no lleva retención. En España un PDF sirve hoy como factura: la factura electrónica entre empresas empieza el 6 de octubre de 2027 para las de más de 8 millones de euros y el 6 de octubre de 2028 para las demás (RD 238/2026), y Verifactu se aplica al software de facturación desde el 6 de octubre de 2028 (RDL 43/2026). Con Invoicor creas facturas en PDF, no facturas electrónicas ni registros Verifactu. En México (CFDI) y en casi toda Latinoamérica la factura es electrónica, y un PDF no es válido allí.",
+    "include_title": "Qué debe incluir una factura de limpieza",
+    "what_to_include_intro": "Lleva los datos de toda factura completa (art. 6.1 del Reglamento de facturación). Para la limpieza, añade lo siguiente.",
+    "req_1_title": "El tipo de limpieza",
+    "req_1_text": "No es lo mismo un mantenimiento semanal que una limpieza a fondo de entrada o salida de piso, con horno, armarios por dentro y azulejos. Nombra el servicio en cada línea y el cliente no esperará la limpieza a fondo al precio de la semanal.",
+    "req_2_title": "Las fechas y la dirección",
+    "req_2_text": "Pon los días trabajados en la línea o en las notas: la factura debe indicar la fecha de la operación si no coincide con la de emisión (art. 6.1 RF), e Invoicor no tiene campo para ella. Con varios pisos, la dirección de cada uno.",
+    "req_3_title": "Horas o precio cerrado",
+    "req_3_text": "En los hogares se cobra casi siempre por horas: «12 h a 15,00 €». En las comunidades, una cantidad cerrada por mes según las plantas y la frecuencia. Elige una forma por cliente y mantenla, así las facturas se comparan de un mes a otro.",
+    "req_4_title": "Los extras en líneas propias",
+    "req_4_text": "Cristales, persianas, el interior de la nevera, una terraza después de una obra: cada extra en su línea, con su fecha. El cliente aprende que lo que no entra en el servicio habitual tiene precio.",
+    "req_5_title": "Los productos, si los pones tú",
+    "req_5_text": "Si llevas tú los productos, dilo: una línea con su importe o una frase en las notas que aclare que van en el precio por hora.",
+    "req_6_title": "El IVA del 21 % y sin retención",
+    "req_6_text": "La limpieza de hogares, portales y oficinas lleva el 21 % de IVA (art. 90 LIVA), sin retención de IRPF: ni el 15 % de los profesionales ni el 1 % de los módulos se aplican a la limpieza (epígrafe 922 del IAE).",
+    "what_to_include_outro": "Algunos modelos de internet traen una retención del 15 %: en una factura de limpieza no corresponde, no la copies.",
+    "paper_label": "Factura de limpieza · ejemplo",
+    "sample_breakdown_title": "Ejemplo de factura de limpieza",
+    "sample_breakdown_intro": "Una limpiadora autónoma de Valencia limpia cada semana un piso de 90 m² y cobra por horas. En noviembre hubo dos extras. Factura mensual a la clienta, al 21 % de IVA.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Limpieza semanal del piso, 3 h por visita (04/11, 11/11, 18/11 y 25/11/2026)",
+        "qty": "12 h",
+        "rate": "15,00 €",
+        "amount": "180,00 €"
+      },
+      {
+        "description": "Extra: limpieza a fondo de horno y nevera (11/11/2026)",
+        "qty": "1",
+        "rate": "35,00 €",
+        "amount": "35,00 €"
+      },
+      {
+        "description": "Extra: cristales y persianas de todo el piso (18/11/2026)",
+        "qty": "2 h",
+        "rate": "18,00 €",
+        "amount": "36,00 €"
+      },
+      {
+        "description": "Productos de limpieza aportados, noviembre",
+        "qty": "1",
+        "rate": "12,00 €",
+        "amount": "12,00 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "263,00 €",
+    "sample_breakdown_tax_label": "IVA 21 %",
+    "sample_breakdown_tax": "55,23 €",
+    "sample_breakdown_balance": "318,23 €",
+    "sample_breakdown_notes": "Factura L-2026-112. Piso de la calle Sueca, Valencia: servicio semanal, 15,00 € por hora más IVA. Visitas canceladas con menos de 24 horas de aviso: se cobran. Pago por transferencia antes del 10/12/2026.",
+    "industry_notes_title": "Lo que conviene saber al facturar limpieza",
+    "industry_notes": [
+      {
+        "title": "Comunidades de propietarios",
+        "text": "Factura a nombre de la comunidad, con su NIF y su dirección, aunque te pague el administrador de fincas. Indica el mes, la frecuencia pactada y los extras, como el garaje: el administrador cuadra tu factura con el contrato."
+      },
+      {
+        "title": "Limpieza de fin de obra",
+        "text": "La limpieza tras una reforma que te encarga el particular es un servicio de limpieza al 21 %, aunque la obra fuera al 10 %. Cóbrala por horas o por metros, con los metros en la línea."
+      },
+      {
+        "title": "Pisos turísticos",
+        "text": "Si limpias pisos de alquiler turístico, haz una factura al mes por propietario con cada salida y su fecha. Al propietario le sirve para cuadrar las reservas, y a ti para ver cuántas limpiezas hiciste."
+      }
+    ],
+    "mistakes_title": "Tres errores al facturar servicios de limpieza",
+    "mistakes": [
+      {
+        "title": "Copiar la retención de otro modelo",
+        "text": "Una factura de limpieza con un 15 % de IRPF restado cobra de menos y confunde al cliente. La tuya lleva IVA y no lleva retención."
+      },
+      {
+        "title": "Cobrar la primera limpieza como las demás",
+        "text": "La primera visita a un piso descuidado dura el doble. Factúrala como limpieza a fondo, con sus horas reales, y pasa después al precio de mantenimiento."
+      },
+      {
+        "title": "No cobrar la visita perdida",
+        "text": "Llegas, nadie abre y la mañana está perdida. Pon tu política de cancelación en las notas de cada factura y aplícala igual a todos los clientes."
+      }
+    ],
+    "tip_title": "Un consejo para tus facturas de limpieza",
+    "pro_tip": "Usa las notas para pedir recomendaciones: «Si una vecina busca limpieza, dile que pregunte por mí». En limpieza, el boca a boca de la escalera es tu mejor anuncio.",
+    "format_pdf_desc": "El PDF se manda por WhatsApp o correo al terminar la última visita del mes, y la clienta lo guarda con sus recibos; el administrador de la comunidad lo archiva tal cual.",
+    "faq_title": "Preguntas sobre la factura de limpieza",
+    "faqs": [
+      {
+        "question": "¿Qué IVA lleva una factura de limpieza?",
+        "answer": "El 21 % (art. 90 LIVA), para hogares, comunidades y oficinas. Que el servicio se preste en una vivienda no lo baja al 10 %: ese tipo es para obras de renovación o reparación de viviendas, y una limpieza normalmente no lo es."
+      },
+      {
+        "question": "¿Lleva retención de IRPF una factura de limpieza?",
+        "answer": "No. La limpieza (epígrafe 922) no lleva la retención del 15 % ni la del 1 %, y a los particulares nunca se les retiene."
+      },
+      {
+        "question": "¿Cada cuánto debo facturar a mis clientes de limpieza?",
+        "answer": "Con clientes fijos, lo habitual es una factura al mes con la fecha de cada visita; una limpieza a fondo suelta, el mismo día."
+      },
+      {
+        "question": "¿Cómo facturo la limpieza mensual sin rehacerla cada vez?",
+        "answer": "Duplícala con «Duplicate Invoice»: mantiene el cliente, las líneas y las notas, con el número siguiente. Cambia las fechas y los extras. Invoicor no envía facturas recurrentes."
+      },
+      {
+        "question": "¿Puedo cobrar por horas y también un precio cerrado?",
+        "answer": "Sí, en líneas distintas: el mantenimiento por horas y una limpieza a fondo a precio cerrado. Lo que no conviene es cambiar de forma cada mes con el mismo cliente."
+      }
+    ],
+    "cta_title": "Crea tu factura de limpieza",
+    "links_title": "Tipos de factura para empresas de limpieza",
+    "related": [
+      {
+        "name": "Factura de jardinero",
+        "slug": "factura-jardinero"
+      }
+    ],
+    "invoice_types": ["factura-recurrente", "factura-con-suplidos", "factura-sin-iva"],
+    "industry": "programa-facturacion-empresas-limpieza"
+  },
+  {
+    "slug": "factura-taller-mecanico",
+    "translation_of": "auto-detailing",
+    "niche": "Factura de taller mecánico",
+    "title": "Factura taller mecánico: modelo y ejemplo | Invoicor",
+    "meta_description": "Factura de taller mecánico: piezas y mano de obra por separado, matrícula y kilómetros, 21 % de IVA y presupuesto. Ejemplo real. Crea tu PDF gratis.",
+    "h1": "Factura taller mecánico: piezas, mano de obra y ejemplo",
+    "subtitle": "Para talleres pequeños y mecánicos autónomos: cómo facturar una reparación con las piezas, las horas de mano de obra y los datos del vehículo bien separados.",
+    "intro_paragraph": "En un taller, la factura es a la vez el cobro y el historial del coche: el cliente la guarda en la guantera, la enseña al venderlo y la saca si el ruido vuelve. Por eso debe decir qué coche, qué piezas y cuántas horas, sin un «reparación de frenos» que lo mezcle todo. Un PDF es hoy una factura válida en España. La factura electrónica entre empresas será obligatoria desde el 6 de octubre de 2027 si facturas más de 8 millones de euros y desde el 6 de octubre de 2028 para los demás (RD 238/2026); Verifactu, para el software de facturación, desde el 6 de octubre de 2028 (RDL 43/2026). Invoicor crea facturas en PDF, no facturas electrónicas ni registros Verifactu. En México (CFDI) y casi toda Latinoamérica la factura es electrónica y un PDF no sirve.",
+    "include_title": "Qué debe incluir una factura de taller mecánico",
+    "what_to_include_intro": "Primero, los datos de toda factura completa (art. 6.1 del Reglamento de facturación). Después, lo propio de un taller.",
+    "req_1_title": "Los datos del vehículo",
+    "req_1_text": "Marca, modelo, matrícula y kilómetros a la entrada; el bastidor si cambias una pieza en garantía. Invoicor no tiene campos para el vehículo: ponlos en las notas o en la primera línea.",
+    "req_2_title": "Piezas y mano de obra por separado",
+    "req_2_text": "Cada pieza en su línea, con marca o referencia y precio unitario: «Pastillas de freno delanteras, juego». La mano de obra aparte, en horas y con tu precio por hora. El cliente ve lo que pagó por material y lo que pagó por tu trabajo.",
+    "req_3_title": "El presupuesto aceptado",
+    "req_3_text": "Cita el número y la fecha del presupuesto que aceptó el cliente y explica cualquier diferencia. Según tu comunidad autónoma, puede ser obligatorio ofrecer presupuesto por escrito y entregar un resguardo al recibir el coche: compruébalo.",
+    "req_4_title": "Aceites, filtros y residuos",
+    "req_4_text": "El aceite va por litros («4,5 l de 5W-30»), los filtros por unidad. Si cobras la gestión de residuos, dale su línea con un importe fijo, nunca un porcentaje escondido.",
+    "req_5_title": "La fecha de la reparación",
+    "req_5_text": "Si entregas el coche un día y facturas otro, la fecha de la operación debe constar (art. 6.1 RF). Invoicor no tiene un campo para ella: escríbela en las notas, junto a los kilómetros de salida.",
+    "req_6_title": "La garantía de la reparación",
+    "req_6_text": "Indica en las notas qué cubre tu garantía y por cuánto tiempo o kilómetros; la normativa fija mínimos, compruébalos en tu comunidad autónoma.",
+    "what_to_include_outro": "La reparación de vehículos lleva el 21 % de IVA (art. 90 LIVA) en piezas y mano de obra, así que todo cabe en una factura. Y no lleva retención de IRPF, tampoco cuando el cliente es una empresa.",
+    "paper_label": "Factura de taller mecánico · ejemplo",
+    "sample_breakdown_title": "Ejemplo de factura de taller mecánico",
+    "sample_breakdown_intro": "Un taller de Zaragoza hace la revisión de un SEAT León de 2018 y cambia discos y pastillas delanteros, según el presupuesto aceptado. Factura a un particular, al 21 % de IVA.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Mano de obra: sustitución de discos y pastillas de freno delanteros",
+        "qty": "1,5 h",
+        "rate": "48,00 €",
+        "amount": "72,00 €"
+      },
+      {
+        "description": "Discos de freno delanteros ventilados (par)",
+        "qty": "1",
+        "rate": "68,00 €",
+        "amount": "68,00 €"
+      },
+      {
+        "description": "Pastillas de freno delanteras (juego)",
+        "qty": "1",
+        "rate": "39,50 €",
+        "amount": "39,50 €"
+      },
+      {
+        "description": "Mano de obra: cambio de aceite y filtro, revisión de niveles",
+        "qty": "0,5 h",
+        "rate": "48,00 €",
+        "amount": "24,00 €"
+      },
+      {
+        "description": "Aceite de motor sintético 5W-30",
+        "qty": "4,5 l",
+        "rate": "9,00 €",
+        "amount": "40,50 €"
+      },
+      {
+        "description": "Filtro de aceite",
+        "qty": "1",
+        "rate": "11,20 €",
+        "amount": "11,20 €"
+      },
+      {
+        "description": "Gestión de residuos: aceite usado y filtro",
+        "qty": "1",
+        "rate": "3,50 €",
+        "amount": "3,50 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "258,70 €",
+    "sample_breakdown_tax_label": "IVA 21 %",
+    "sample_breakdown_tax": "54,33 €",
+    "sample_breakdown_balance": "313,03 €",
+    "sample_breakdown_notes": "Factura T-2026-341. SEAT León 1.5 TSI, matrícula 1234 KXZ, 96.410 km. Presupuesto P-2026-298 aceptado el 23/11/2026; coche entregado el 25/11/2026. Piezas sustituidas a disposición del cliente.",
+    "industry_notes_title": "Lo que conviene saber al facturar en un taller",
+    "industry_notes": [
+      {
+        "title": "Si el trabajo cambia a mitad",
+        "text": "Abres y el disco trasero también está mal. Llama al cliente y anota su respuesta: «Autoriza por teléfono el 24/11 la sustitución de discos traseros». Esa frase en las notas evita discusiones en el mostrador."
+      },
+      {
+        "title": "Clientes con flota",
+        "text": "Una empresa con furgonetas querrá una factura por vehículo o una mensual con cada matrícula en su línea; pregunta a su gestoría. A las empresas puedes emitirla hasta el día 16 del mes siguiente (art. 11 RF)."
+      },
+      {
+        "title": "Piezas que trae el cliente",
+        "text": "Si el cliente trae sus propias piezas, factura solo la mano de obra y escríbelo en las notas: «Pastillas aportadas por el cliente; la garantía cubre el montaje, no la pieza». Evitas responder de un recambio que no elegiste."
+      }
+    ],
+    "mistakes_title": "Tres errores de los talleres al facturar",
+    "mistakes": [
+      {
+        "title": "Un solo importe para todo",
+        "text": "«Reparación de frenos: 179,50 €» no le dice al cliente qué pagó. Si un día reclama, no podrás demostrar qué piezas pusiste ni cuántas horas dedicaste."
+      },
+      {
+        "title": "Hacer trabajos que nadie autorizó",
+        "text": "Cambiar las escobillas «porque estaban mal» y cobrarlas sin preguntar acaba en un cliente enfadado. Lo que no está en el presupuesto, consúltalo primero y apunta el sí."
+      },
+      {
+        "title": "Olvidar los kilómetros",
+        "text": "Sin los kilómetros de entrada no puedes medir la garantía ni recordar al cliente la próxima revisión. Es un número; escríbelo siempre."
+      }
+    ],
+    "tip_title": "Un consejo para tus facturas de taller",
+    "pro_tip": "Acaba las notas con la próxima cita: «Próximo cambio de aceite: a los 111.000 km o en noviembre de 2027». La factura de la guantera trae al cliente de vuelta.",
+    "format_pdf_desc": "El PDF llega al móvil del cliente antes de que recoja el coche, puede pagarlo con tu enlace de pago y lo guarda junto a las demás facturas del vehículo para cuando lo venda.",
+    "faq_title": "Preguntas sobre la factura de taller mecánico",
+    "faqs": [
+      {
+        "question": "¿Qué IVA lleva la factura de un taller mecánico?",
+        "answer": "El 21 % general (art. 90 LIVA), tanto en las piezas como en la mano de obra. No hay tipo reducido para la reparación de coches."
+      },
+      {
+        "question": "¿Tengo que separar piezas y mano de obra?",
+        "answer": "Es lo que espera el cliente y lo que te protege si reclama: cada pieza con su precio y la mano de obra en horas. La normativa de tu comunidad autónoma puede pedir más; compruébalo."
+      },
+      {
+        "question": "¿Puedo hacer el presupuesto con Invoicor?",
+        "answer": "No. Invoicor hace facturas, no presupuestos. Prepara el presupuesto aparte, que lo firme el cliente y cita su número en la factura."
+      },
+      {
+        "question": "¿Lleva retención de IRPF la factura de un taller?",
+        "answer": "No. La retención del 1 % de los módulos no incluye la reparación de vehículos (epígrafe 691.2), y en estimación directa no hay retención. A un particular nunca se le retiene."
+      },
+      {
+        "question": "¿Cómo facturo a un cliente que paga en varias veces?",
+        "answer": "Una sola factura por la reparación, con los pagos acordados en las notas. Invoicor no sigue pagos parciales: al cobrar el último, márcala como «Paid»."
+      }
+    ],
+    "cta_title": "Crea tu factura de taller",
+    "links_title": "Tipos de factura para talleres mecánicos",
+    "related": [
+      {
+        "name": "Factura de electricista",
+        "slug": "factura-electricista"
+      }
+    ],
+    "invoice_types": [
+      "factura-mano-de-obra-y-materiales",
+      "factura-de-anticipo",
+      "factura-de-venta"
+    ]
+  },
+  {
+    "slug": "factura-fotografo",
+    "translation_of": "photography",
+    "niche": "Factura de fotógrafo",
+    "title": "Factura fotógrafo: modelo y ejemplo de boda | Invoicor",
+    "meta_description": "Factura de fotógrafo en España: la señal de la boda, el 21 % de IVA, sin retención, desplazamiento y álbum. Ejemplo con la señal restada. Crea tu PDF.",
+    "h1": "Factura fotógrafo: modelo y ejemplo para bodas y sesiones",
+    "subtitle": "Para fotógrafos autónomos de bodas, eventos y empresa: cómo facturar la señal, el reportaje, el álbum y el desplazamiento con el IVA correcto.",
+    "intro_paragraph": "Un fotógrafo de bodas cobra en dos tiempos: una señal meses antes para reservar la fecha y el resto después, antes de entregar las fotos. Cada cobro tiene su factura, y la segunda resta lo que ya pagaron los novios. Hoy en España un PDF es una factura válida: la factura electrónica entre empresas se exigirá desde el 6 de octubre de 2027 a quien facture más de 8 millones de euros y desde el 6 de octubre de 2028 al resto (RD 238/2026), y Verifactu, para los programas de facturación, desde el 6 de octubre de 2028 (RDL 43/2026). Invoicor hace facturas en PDF, no facturas electrónicas ni registros Verifactu. En México (CFDI) y casi toda Latinoamérica la factura es electrónica y un PDF no se acepta.",
+    "include_title": "Qué debe incluir una factura de fotógrafo",
+    "what_to_include_intro": "Pon los datos de toda factura completa (art. 6.1 del Reglamento de facturación); en una boda, los de quien paga. Y además esto.",
+    "req_1_title": "El reportaje, con horas y fecha",
+    "req_1_text": "«Reportaje de boda» no basta. Escribe las horas de cobertura, qué partes del día incluye (preparativos, ceremonia, banquete) y la fecha de la boda. Invoicor no tiene un campo para la fecha de la operación: va en la descripción.",
+    "req_2_title": "La señal ya cobrada",
+    "req_2_text": "La señal es un anticipo: lleva su factura con IVA el día que la cobras (art. 75.Dos LIVA, art. 2.1 RF). En la final, en la práctica, pones el precio completo y la restas citando su factura.",
+    "req_3_title": "Álbum, copias y extras",
+    "req_3_text": "El álbum, las ampliaciones o un segundo fotógrafo van en líneas propias, con tamaño, páginas u horas. Si el paquete los incluye, ponlos con «incluido».",
+    "req_4_title": "El desplazamiento",
+    "req_4_text": "Las fincas de boda suelen estar lejos. Cobra los kilómetros de ida y vuelta a un precio por kilómetro, o una cantidad fija por zona; si hay noche de hotel, en otra línea.",
+    "req_5_title": "Qué se entrega y cuándo",
+    "req_5_text": "Escribe cuántas fotos editadas entregas, en qué formato (galería online, descarga) y el plazo. Si las entregas cuando se paga el resto, dilo en las notas: es la condición que el cliente debe conocer antes de pagar.",
+    "req_6_title": "El uso de las fotos",
+    "req_6_text": "En un trabajo para una empresa, indica qué uso le cedes (web, redes, catálogo impreso) y por cuánto tiempo. El detalle de la cesión va en el contrato; la factura lo resume en una línea.",
+    "what_to_include_outro": "La fotografía (epígrafe 973.1 del IAE) no lleva retención de IRPF. Si tu alta es en un epígrafe profesional y facturas a empresas, sí la llevaría; Invoicor no la calcula: consúltalo con tu asesor.",
+    "paper_label": "Factura de fotógrafo · ejemplo",
+    "sample_breakdown_title": "Ejemplo de factura de fotógrafo",
+    "sample_breakdown_intro": "Una fotógrafa de Sevilla cubrió una boda el 17/10/2026 en una finca a 60 km. En marzo cobró 500,00 € más IVA de señal, con su factura. La final resta esa señal con una línea negativa (generador gratis) y aplica el 21 % a lo que falta.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Reportaje de boda, 10 h: preparativos, ceremonia y banquete (17/10/2026)",
+        "qty": "1",
+        "rate": "1.650,00 €",
+        "amount": "1.650,00 €"
+      },
+      {
+        "description": "Segundo fotógrafo, 8 h (17/10/2026)",
+        "qty": "1",
+        "rate": "350,00 €",
+        "amount": "350,00 €"
+      },
+      {
+        "description": "Álbum de 30 × 30 cm, 40 páginas, tapa de lino",
+        "qty": "1",
+        "rate": "390,00 €",
+        "amount": "390,00 €"
+      },
+      {
+        "description": "Desplazamiento a la finca, ida y vuelta",
+        "qty": "120 km",
+        "rate": "0,30 €",
+        "amount": "36,00 €"
+      },
+      {
+        "description": "Menos señal, factura F-2026-031 del 10/03/2026 (base)",
+        "qty": "1",
+        "rate": "-500,00 €",
+        "amount": "-500,00 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "1.926,00 €",
+    "sample_breakdown_tax_label": "IVA 21 %",
+    "sample_breakdown_tax": "404,46 €",
+    "sample_breakdown_balance": "2.330,46 €",
+    "sample_breakdown_notes": "Factura F-2026-118. Señal: 500,00 € más 105,00 € de IVA, cobrada el 10/03/2026 (F-2026-031). Entrega de 450 fotos editadas y el álbum al recibir este pago. Transferencia antes del 15/12/2026.",
+    "industry_notes_title": "Lo que conviene saber al facturar fotografía",
+    "industry_notes": [
+      {
+        "title": "IVA del 21 %, también en bodas",
+        "text": "Reportajes de boda, sesiones y trabajos para empresas llevan el 21 % (art. 90 LIVA). El 10 % solo alcanza a una obra de arte entregada por su autor, un caso estrecho: si crees que es el tuyo, consúltalo con tu asesor."
+      },
+      {
+        "title": "La señal en la app",
+        "text": "En el generador gratis puedes restar la señal con una línea negativa, como en el ejemplo. La app no acepta precios negativos: allí factura lo que falta (1.926,00 € de base) y cita la factura de la señal en las notas. El resultado es el mismo."
+      },
+      {
+        "title": "Si la boda se cancela",
+        "text": "Qué pasa con la señal depende de tu contrato y de las normas de consumo. Si devuelves dinero, lo habitual es una factura rectificativa; pregunta a tu asesor."
+      }
+    ],
+    "mistakes_title": "Tres errores de los fotógrafos al facturar",
+    "mistakes": [
+      {
+        "title": "Cobrar la señal sin factura",
+        "text": "El IVA de la señal se devenga al cobrarla, no el día de la boda. Si esperas a la factura final para declararla, el impuesto cae en un trimestre que no le toca."
+      },
+      {
+        "title": "Restar la señal con su IVA incluido",
+        "text": "Si restas 605,00 € antes de calcular el IVA, cobras de menos: la línea negativa va por la base (500,00 €), porque su IVA ya está en la factura de la señal."
+      },
+      {
+        "title": "Añadir una retención que no toca",
+        "text": "Restar un 15 % de IRPF copiado de otro modelo deja mal la factura de una boda: en el epígrafe 973.1 no hay retención."
+      }
+    ],
+    "tip_title": "Un consejo para tus facturas de fotografía",
+    "pro_tip": "En la factura de la señal, escribe el resto y cuándo llega: «Resto: 1.926,00 € más IVA, a la entrega de las fotos». Así nadie se lleva sorpresas.",
+    "format_pdf_desc": "Un PDF por cobro, señal y final, que los novios reenvían a quien paga y que nadie cambia sin querer.",
+    "faq_title": "Preguntas sobre la factura de fotógrafo",
+    "faqs": [
+      {
+        "question": "¿Qué IVA lleva la factura de un fotógrafo de bodas?",
+        "answer": "El 21 % general (art. 90 LIVA). El 10 % de las obras de arte entregadas por su autor no cubre reportajes ni sesiones."
+      },
+      {
+        "question": "¿Un fotógrafo lleva retención de IRPF?",
+        "answer": "No, la actividad de fotografía (epígrafe 973.1 del IAE) no lleva retención, tampoco al facturar a una empresa. Si tu alta es en otro epígrafe, confírmalo con tu asesor."
+      },
+      {
+        "question": "¿Hay que hacer factura de la señal?",
+        "answer": "Sí. Todo pago recibido antes de prestar el servicio necesita factura (art. 2.1 RF), y su IVA se devenga al cobrarlo (art. 75.Dos LIVA). La factura final la descuenta después."
+      },
+      {
+        "question": "¿Cómo pongo la señal en la factura final?",
+        "answer": "Precio completo y una línea que resta la base de la señal, citando su factura; el IVA sale sobre lo que falta. En la app, factura el resto y cita la señal en las notas."
+      },
+      {
+        "question": "¿Puedo cobrar el desplazamiento aparte?",
+        "answer": "Sí, en su línea: por kilómetro o una cantidad fija por zona, con el mismo IVA que el reportaje."
+      }
+    ],
+    "cta_title": "Crea tu factura de fotógrafo",
+    "links_title": "Tipos de factura para fotógrafos",
+    "related": [
+      {
+        "name": "Factura de clases particulares",
+        "slug": "factura-clases-particulares"
+      }
+    ],
+    "invoice_types": ["factura-de-anticipo", "factura-con-suplidos", "factura-sin-iva"],
+    "industry": "programa-facturacion-fotografos"
+  },
+  {
+    "slug": "factura-clases-particulares",
+    "translation_of": "tutoring",
+    "niche": "Factura de clases particulares",
+    "title": "Factura clases particulares: modelo sin IVA | Invoicor",
+    "meta_description": "Factura de clases particulares: cuándo están exentas de IVA, la mención que exige la ley y un ejemplo mensual para familias. Crea tu PDF gratis.",
+    "h1": "Factura clases particulares: modelo exento de IVA y ejemplo",
+    "subtitle": "Para profesores particulares que facturan a familias y alumnos: las clases, las fechas, la exención de IVA y la mención que debe llevar cada factura.",
+    "intro_paragraph": "Quien paga las clases particulares casi nunca está en ellas: los padres leen la factura y quieren ver horas, asignatura y días. Y un detalle que muchos profesores desconocen: las clases de materias de los planes de estudio oficiales, dadas por una persona física, están exentas de IVA, y la factura debe decirlo. Un PDF vale hoy como factura en España: la factura electrónica entre empresas será obligatoria el 6 de octubre de 2027 si se facturan más de 8 millones de euros y el 6 de octubre de 2028 para el resto (RD 238/2026), y Verifactu, para el software de facturación, el 6 de octubre de 2028 (RDL 43/2026). Invoicor crea facturas en PDF, no facturas electrónicas ni registros Verifactu. En México (CFDI) y casi toda Latinoamérica la factura debe ser electrónica y un PDF no es válido.",
+    "include_title": "Qué debe incluir una factura de clases particulares",
+    "what_to_include_intro": "Lleva los datos de toda factura completa (art. 6.1 del Reglamento de facturación). El NIF de la familia solo es obligatorio en algunos casos; si te lo dan, ponlo. Además:",
+    "req_1_title": "El alumno y la asignatura",
+    "req_1_text": "Factura al padre o la madre, pero nombra al alumno, el curso y la asignatura en cada línea: «Lucía, Matemáticas II, 2.º de Bachillerato».",
+    "req_2_title": "Las horas y los días",
+    "req_2_text": "Pon las horas y las fechas en la línea o en las notas: la factura debe recoger la fecha de la operación si no coincide con la de emisión (art. 6.1 RF), e Invoicor no tiene campo para ella.",
+    "req_3_title": "La mención de la exención",
+    "req_3_text": "Si tus clases están exentas, la factura debe citar la norma (art. 6.1.j RF). Escribe en las notas: «Operación exenta de IVA, art. 20.Uno.10º LIVA». Sin esa frase, una factura sin IVA parece un error.",
+    "req_4_title": "Las clases extra, aparte",
+    "req_4_text": "Un repaso intensivo antes de un examen o una sesión más larga de lo normal van en su propia línea, con su fecha y sus horas. Los padres ven por qué este mes cuesta más.",
+    "req_5_title": "Tu política de cancelación",
+    "req_5_text": "Escribe en las notas cuánto aviso necesitas para mover una clase (24 horas es lo habitual) y qué pasa si no llega. Escrito en cada factura, nadie lo descubre el día que se aplica.",
+    "req_6_title": "Una nota sobre el mes",
+    "req_6_text": "No es obligatoria, pero es lo que más leen los padres: una o dos frases sobre lo trabajado y lo siguiente.",
+    "what_to_include_outro": "Esta plantilla es para facturar a familias y alumnos. Si facturas a una academia, tu factura lleva una retención de IRPF del 15 % que Invoicor no calcula: consúltalo con tu asesor.",
+    "paper_label": "Factura de clases particulares · ejemplo",
+    "sample_breakdown_title": "Ejemplo de factura de clases particulares",
+    "sample_breakdown_intro": "Un profesor de Granada da Matemáticas de 2.º de Bachillerato a Lucía e Inglés de 3.º de ESO a su hermano Pablo. Factura de noviembre a la madre, exenta: el PDF imprime «IVA (0%)» con 0,00 € y la mención de las notas lo explica.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Lucía, Matemáticas II (2.º de Bachillerato), clases de 1 h: 03/11, 05/11, 10/11, 12/11, 17/11, 19/11, 24/11 y 26/11",
+        "qty": "8 h",
+        "rate": "20,00 €",
+        "amount": "160,00 €"
+      },
+      {
+        "description": "Lucía, repaso intensivo antes del examen de derivadas (21/11/2026)",
+        "qty": "1,5 h",
+        "rate": "20,00 €",
+        "amount": "30,00 €"
+      },
+      {
+        "description": "Pablo, Inglés (3.º de ESO), clases de 1 h: 06/11, 13/11, 20/11 y 27/11",
+        "qty": "4 h",
+        "rate": "18,00 €",
+        "amount": "72,00 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "262,00 €",
+    "sample_breakdown_tax_label": "IVA 0 % (exenta)",
+    "sample_breakdown_tax": "0,00 €",
+    "sample_breakdown_balance": "262,00 €",
+    "sample_breakdown_notes": "Operación exenta de IVA, art. 20.Uno.10º LIVA. Factura C-2026-011, noviembre de 2026. Lucía: derivadas; en diciembre, integrales. Pablo: pasado simple y continuo. Clases canceladas con menos de 24 horas de aviso: se cobran. Transferencia antes del 5/12/2026.",
+    "industry_notes_title": "Lo que conviene saber al facturar clases",
+    "industry_notes": [
+      {
+        "title": "Qué clases están exentas",
+        "text": "El art. 20.Uno.10º LIVA deja exentas las clases que da una persona física sobre materias incluidas en los planes de estudio oficiales, de cualquier nivel: matemáticas, idiomas del colegio, materias de la universidad. No lo están las clases cuya actividad exige alta en las tarifas empresariales o artísticas del IAE."
+      },
+      {
+        "title": "Qué clases llevan IVA",
+        "text": "El ajedrez, el pilates o el gimnasio llevan el 21 %. La música probablemente esté exenta como enseñanza artística oficial, pero no hay una consulta concreta que lo confirme: pregúntalo a tu asesor."
+      },
+      {
+        "title": "Libros y material",
+        "text": "La exención cubre las clases, no lo que vendas: un libro o un cuadernillo puede llevar IVA. Consulta el tipo con tu asesor y hazlo en otra factura, porque Invoicor aplica un solo tipo por factura."
+      }
+    ],
+    "mistakes_title": "Tres errores al facturar clases particulares",
+    "mistakes": [
+      {
+        "title": "Poner IVA a unas clases exentas",
+        "text": "Cobrar un 21 % por clases de matemáticas encarece tu precio y declara un impuesto que no toca. Comprueba la exención antes de la primera factura."
+      },
+      {
+        "title": "Quitar el IVA sin la mención",
+        "text": "Una factura sin IVA y sin la mención del art. 20.Uno.10º LIVA está incompleta (art. 6.1.j RF). Guarda la frase en tus notas por defecto."
+      },
+      {
+        "title": "Facturar sin fechas",
+        "text": "«12 clases» lleva a «solo fueron 11». Las fechas en la línea cierran esa conversación antes de empezar."
+      }
+    ],
+    "tip_title": "Un consejo para tus facturas de clases",
+    "pro_tip": "Acaba las notas con un logro del mes: «Lucía resolvió sola el examen de derivadas». Los padres lo cuentan a otros padres, y así llegan alumnos nuevos.",
+    "format_pdf_desc": "Un PDF a final de mes, por correo o WhatsApp, que los padres reenvían y guardan con los gastos del curso.",
+    "faq_title": "Preguntas sobre la factura de clases particulares",
+    "faqs": [
+      {
+        "question": "¿Las clases particulares llevan IVA?",
+        "answer": "No, si las da una persona física y son de materias de los planes de estudio oficiales, de cualquier nivel (art. 20.Uno.10º LIVA). El ajedrez, el pilates o el gimnasio van al 21 %."
+      },
+      {
+        "question": "¿Qué frase pongo en una factura de clases exentas?",
+        "answer": "«Operación exenta de IVA, art. 20.Uno.10º LIVA». La factura de una operación exenta debe citar la norma o indicar que está exenta (art. 6.1.j RF). Ponla en las notas."
+      },
+      {
+        "question": "¿Por qué el PDF muestra «IVA (0%)»?",
+        "answer": "El PDF de Invoicor siempre imprime la línea de IVA, también al 0 %, con 0,00 €. No se puede ocultar. La mención de las notas explica que la operación está exenta, que es lo que exige la norma."
+      },
+      {
+        "question": "¿Las clases de música están exentas?",
+        "answer": "Probablemente, como enseñanza artística oficial, pero no hay un criterio concreto; confírmalo con tu asesor antes de facturar sin IVA."
+      },
+      {
+        "question": "¿Y si facturo a una academia?",
+        "answer": "La academia es una empresa y te aplica una retención del 15 %. Invoicor no calcula retenciones, así que para ese caso consulta con tu asesor."
+      }
+    ],
+    "cta_title": "Crea tu factura de clases particulares",
+    "links_title": "Tipos de factura para clases particulares",
+    "related": [
+      {
+        "name": "Factura de fotógrafo",
+        "slug": "factura-fotografo"
+      }
+    ],
+    "invoice_types": ["factura-recurrente", "factura-sin-iva", "factura-de-anticipo"],
+    "industry": "programa-facturacion-clases-particulares"
+  },
+  {
+    "slug": "factura-instalador-climatizacion",
+    "translation_of": "hvac",
+    "niche": "Factura de instalador de aire acondicionado",
+    "title": "Factura instalador aire acondicionado: plantilla | Invoicor",
+    "meta_description": "Factura de instalador de aire acondicionado: equipo, instalación y mantenimiento en líneas, el 10 % solo con material hasta el 40 %. Ejemplo y tu PDF.",
+    "h1": "Factura de instalador de aire acondicionado: plantilla y ejemplo",
+    "subtitle": "Para instaladores de climatización: cómo facturar la instalación de un split, una revisión o una reparación, con el equipo separado de la mano de obra y el tipo de IVA bien calculado.",
+    "intro_paragraph": "Un split nuevo cuesta más en el equipo que en las horas, y eso decide el IVA: en una vivienda, el 10 % solo vale si el material que aportas no pasa del 40 % de la base. Una factura que separa equipo, instalación y materiales deja la cuenta a la vista, para el cliente y para Hacienda.",
+    "include_title": "Qué debe incluir una factura de instalador de aire acondicionado",
+    "what_to_include_intro": "Además de los datos obligatorios, estas líneas evitan dudas sobre el precio y el tipo.",
+    "req_1_title": "El equipo con marca y modelo",
+    "req_1_text": "Marca, modelo, potencia y referencia del equipo. Es material aportado y cuenta para la regla del 40 %.",
+    "req_2_title": "La instalación por separado",
+    "req_2_text": "Montaje de unidades, línea frigorífica en metros, desagüe y puesta en marcha: en líneas propias, con horas o precio cerrado.",
+    "req_3_title": "Mantenimiento y revisiones",
+    "req_3_text": "Limpieza de filtros, comprobación de presiones, carga de gas: cada operación en su línea y la fecha de la visita.",
+    "req_4_title": "El tipo de IVA y su cálculo",
+    "req_4_text": "El 21 % general, o el 10 % si se cumplen las condiciones de las obras en vivienda. Con un equipo nuevo, el material suele pasar del 40 % y toda la factura va al 21 %.",
+    "req_5_title": "Fecha del trabajo y forma de pago",
+    "req_5_text": "Invoicor no tiene campo para la fecha del trabajo: va en las notas, con la dirección y la forma de pago, que importa para el 10 %.",
+    "req_6_title": "Tus datos de empresa habilitada",
+    "req_6_text": "El nombre de tu empresa instaladora y, si quieres, tu número de registro como empresa habilitada en las notas: tranquiliza al cliente.",
+    "what_to_include_outro": "Así la factura justifica el tipo de IVA línea a línea y el cliente ve qué pagó por el equipo y qué por el trabajo.",
+    "paper_label": "Factura de climatización · ejemplo",
+    "sample_breakdown_title": "Ejemplo de factura de instalador de aire acondicionado",
+    "sample_breakdown_intro": "Instalación de un split en el salón de un piso de particular. El equipo supone más del 40 % de la base, así que la factura va al 21 %.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Equipo split 1x1 3.000 frigorías, inverter, A++",
+        "qty": "1",
+        "rate": "620,00 €",
+        "amount": "620,00 €"
+      },
+      {
+        "description": "Instalación de unidades interior y exterior",
+        "qty": "1",
+        "rate": "220,00 €",
+        "amount": "220,00 €"
+      },
+      {
+        "description": "Línea frigorífica y desagüe",
+        "qty": "4 m",
+        "rate": "28,00 €",
+        "amount": "112,00 €"
+      },
+      {
+        "description": "Soporte de pared y material de instalación",
+        "qty": "1",
+        "rate": "45,00 €",
+        "amount": "45,00 €"
+      },
+      {
+        "description": "Puesta en marcha y prueba de estanqueidad",
+        "qty": "1",
+        "rate": "40,00 €",
+        "amount": "40,00 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "1.037,00 €",
+    "sample_breakdown_tax_label": "IVA 21 %",
+    "sample_breakdown_tax": "217,77 €",
+    "sample_breakdown_balance": "1.254,77 €",
+    "sample_breakdown_notes": "Trabajo realizado el 20 de noviembre de 2026 en calle Colón 14, 3.º B, Valencia. Equipo y material: 777,00 € de 1.037,00 € de base (75 %), por encima del 40 %: IVA al 21 %. Garantía del fabricante del equipo de tres años. Pago con tarjeta.",
+    "industry_notes_title": "Lo que conviene saber al facturar climatización",
+    "industry_notes": [
+      {
+        "title": "Cuándo llega al 10 %",
+        "text": "Una reparación o un mantenimiento en una vivienda suelen quedar por debajo del 40 % de material y pueden ir al 10 %, si el cliente es particular, el edificio tiene más de dos años y no paga en efectivo. Una instalación con equipo nuevo casi nunca: calcula el porcentaje antes de facturar."
+      },
+      {
+        "title": "Gases fluorados",
+        "text": "Manipular el circuito frigorífico exige la certificación correspondiente para la persona y la habilitación de la empresa. No hace falta en la factura, pero un número de registro en las notas da confianza."
+      },
+      {
+        "title": "Locales y comunidades",
+        "text": "Un local comercial o una oficina van al 21 %. Una comunidad de propietarios puede tener el 10 % en una instalación común que cumpla las condiciones."
+      }
+    ],
+    "mistakes_title": "Tres errores en las facturas de climatización",
+    "mistakes": [
+      {
+        "title": "Aplicar el 10 % a un equipo nuevo",
+        "text": "Si el split que aportas pasa del 40 % de la base, el 10 % no se aplica a nada de la factura. Haz la cuenta con la base real."
+      },
+      {
+        "title": "Equipo y trabajo en un precio",
+        "text": "«Instalación aire acondicionado: 1.250 €» no permite comprobar la regla del 40 % ni comparar presupuestos. Separa equipo e instalación."
+      },
+      {
+        "title": "Cobrar en efectivo con el 10 %",
+        "text": "Desde el 1 de diciembre de 2026, el tipo reducido en obras de vivienda no vale si el cliente paga en efectivo. Escribe la forma de pago en las notas."
+      }
+    ],
+    "tip_title": "Consejo para instaladores",
+    "pro_tip": "Anota en las notas la fecha recomendada de la próxima revisión. El cliente guarda la factura con la garantía del equipo, y cuando llegue el verano te llamará a ti.",
+    "format_pdf_desc": "El PDF se ve igual en cualquier móvil, no se modifica por el camino y puedes enviarlo en el mismo correo que el presupuesto firmado o las fotos del trabajo.",
+    "faq_title": "Preguntas sobre la factura de climatización",
+    "faqs": [
+      {
+        "question": "¿Qué IVA lleva instalar un aire acondicionado?",
+        "answer": "El 21 % en la mayoría de los casos, porque el equipo suele pasar del 40 % de la base. El 10 % solo si es una obra de vivienda que cumple todas las condiciones y el material no pasa del 40 %."
+      },
+      {
+        "question": "¿Y una reparación o un mantenimiento?",
+        "answer": "En una vivienda de particular con más de dos años, sin pago en efectivo y con poco material, puede ir al 10 %. En un local, al 21 %."
+      },
+      {
+        "question": "¿Lleva retención la factura?",
+        "answer": "Si tributas en módulos y facturas a una empresa, debes aplicar una retención del 1 % (art. 95.6 RIRPF), que Invoicor no calcula; a los particulares nunca se les retiene."
+      },
+      {
+        "question": "¿Puedo hacer el presupuesto con Invoicor?",
+        "answer": "No, Invoicor solo hace facturas. Haz el presupuesto con tu herramienta habitual y cita su número en las notas."
+      },
+      {
+        "question": "¿Sirve un PDF?",
+        "answer": "Hoy un PDF sigue siendo una factura válida en España. La factura electrónica entre empresas será obligatoria el 6 de octubre de 2027 si facturas más de 8 millones de euros y el 6 de octubre de 2028 para el resto, y desde esa misma fecha los programas de facturación deben cumplir Verifactu (RDL 43/2026). Invoicor crea facturas en PDF, no facturas electrónicas ni registros Verifactu."
+      }
+    ],
+    "cta_title": "Crea tu factura de climatización",
+    "links_title": "Tipos de factura para instaladores",
+    "related": [
+      {
+        "name": "Factura fontanero",
+        "slug": "factura-fontanero"
+      },
+      {
+        "name": "Factura electricista",
+        "slug": "factura-electricista"
+      }
+    ],
+    "invoice_types": ["factura-mano-de-obra-y-materiales", "factura-de-anticipo"]
+  },
+  {
+    "slug": "factura-mudanza",
+    "translation_of": "moving",
+    "niche": "Factura de mudanza",
+    "title": "Factura de mudanza: plantilla y ejemplo | Invoicor",
+    "meta_description": "Factura de mudanza: transporte, operarios, embalaje y montaje en líneas, con IVA al 21 % y el seguro indicado. Ejemplo de factura, luego tu PDF gratis.",
+    "h1": "Factura de mudanza: plantilla y ejemplo",
+    "subtitle": "Para empresas y autónomos de mudanzas: cómo facturar una mudanza de vivienda con transporte, operarios, embalaje, desmontaje y montaje, y qué dejar escrito sobre el seguro.",
+    "intro_paragraph": "El cliente de una mudanza compara presupuestos y luego compara la factura con el presupuesto. Si los operarios, las horas, el embalaje y el elevador están en líneas separadas, la factura cuadra y se paga. Si todo va en una cifra, aparece la primera caja rota y empieza la discusión.",
+    "include_title": "Qué debe incluir una factura de mudanza",
+    "what_to_include_intro": "Estas líneas hacen que la factura cuadre con el presupuesto aceptado.",
+    "req_1_title": "Origen, destino y fecha",
+    "req_1_text": "Las dos direcciones, la fecha y, si hubo, los pisos sin ascensor. Invoicor no tiene campo para la fecha: va en la línea o en las notas.",
+    "req_2_title": "Vehículo y operarios",
+    "req_2_text": "Camión con conductor y número de operarios con horas, o precio cerrado según presupuesto.",
+    "req_3_title": "Embalaje y material",
+    "req_3_text": "Cajas, papel, mantas, embalaje de cuadros o vajilla: en su línea, con cantidades.",
+    "req_4_title": "Desmontaje, montaje y elevador",
+    "req_4_text": "Muebles desmontados y montados, guardamuebles o plataforma elevadora: cada servicio aparte.",
+    "req_5_title": "El seguro",
+    "req_5_text": "Qué cubre el seguro de la mercancía y hasta qué importe, o la referencia de las condiciones del presupuesto.",
+    "req_6_title": "IVA y forma de pago",
+    "req_6_text": "El 21 % general. La forma de pago y la referencia del presupuesto en las notas.",
+    "what_to_include_outro": "Así el cliente encuentra en la factura cada partida que aceptó en el presupuesto.",
+    "paper_label": "Factura de mudanza · ejemplo",
+    "sample_breakdown_title": "Ejemplo de factura de mudanza",
+    "sample_breakdown_intro": "Mudanza de un piso de dos habitaciones dentro de Madrid, con embalaje y montaje de muebles. IVA al 21 %.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Camión de 20 m³ con conductor",
+        "qty": "6 h",
+        "rate": "55,00 €",
+        "amount": "330,00 €"
+      },
+      {
+        "description": "Operarios de carga y descarga",
+        "qty": "12 h",
+        "rate": "22,00 €",
+        "amount": "264,00 €"
+      },
+      {
+        "description": "Cajas, papel y mantas",
+        "qty": "1",
+        "rate": "85,00 €",
+        "amount": "85,00 €"
+      },
+      {
+        "description": "Desmontaje y montaje de muebles",
+        "qty": "1",
+        "rate": "140,00 €",
+        "amount": "140,00 €"
+      },
+      {
+        "description": "Plataforma elevadora en destino",
+        "qty": "1",
+        "rate": "120,00 €",
+        "amount": "120,00 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "939,00 €",
+    "sample_breakdown_tax_label": "IVA 21 %",
+    "sample_breakdown_tax": "197,19 €",
+    "sample_breakdown_balance": "1.136,19 €",
+    "sample_breakdown_notes": "Mudanza del 21 de noviembre de 2026 de calle Alcalá 230, 4.º, a calle Bravo Murillo 105, 2.º, Madrid. Según presupuesto P-2026-118 aceptado el 10 de noviembre. Mercancía asegurada según las condiciones del presupuesto. Pago por transferencia.",
+    "industry_notes_title": "Lo que conviene saber al facturar mudanzas",
+    "industry_notes": [
+      {
+        "title": "Presupuesto y condiciones",
+        "text": "El presupuesto aceptado fija el precio y las condiciones del seguro; la factura debe coincidir. Los extras pedidos el mismo día van en líneas con su fecha."
+      },
+      {
+        "title": "Daños y reclamaciones",
+        "text": "Si algo llega dañado, la responsabilidad depende del contrato y del seguro. Anota en las notas cualquier reserva que el cliente haga al recibir los muebles."
+      },
+      {
+        "title": "Empresas y traslados de oficina",
+        "text": "Para una empresa, la factura completa con sus datos fiscales; hasta el día 16 del mes siguiente puedes emitirla. Plazo de pago entre empresas: 30 días, como mucho 60 (Ley 3/2004)."
+      }
+    ],
+    "mistakes_title": "Tres errores en las facturas de mudanza",
+    "mistakes": [
+      {
+        "title": "Todo en una cifra",
+        "text": "«Mudanza: 1.000 €» no se compara con el presupuesto. Separa camión, operarios, embalaje y servicios."
+      },
+      {
+        "title": "Extras sin fecha",
+        "text": "«Desmontar armario extra» añadido sin fecha ni acuerdo se discute. Anota cuándo y quién lo pidió."
+      },
+      {
+        "title": "El seguro sin mencionar",
+        "text": "Si no consta qué cubre el seguro, la primera reclamación llega sin referencia. Cita las condiciones."
+      }
+    ],
+    "tip_title": "Consejo para empresas de mudanzas",
+    "pro_tip": "Haz fotos de los muebles delicados antes de cargarlos y envíalas con la factura. Si después hay una reclamación, todos parten de las mismas imágenes.",
+    "format_pdf_desc": "El PDF se ve igual en cualquier móvil, no se modifica por el camino y puedes enviarlo en el mismo correo que el presupuesto firmado o las fotos del trabajo.",
+    "faq_title": "Preguntas sobre la factura de mudanza",
+    "faqs": [
+      {
+        "question": "¿Qué IVA lleva una mudanza?",
+        "answer": "El 21 % general (art. 90 LIVA), tanto para particulares como para empresas."
+      },
+      {
+        "question": "¿Puedo cobrar un anticipo?",
+        "answer": "Sí, con su propia factura de anticipo; su IVA se devenga al cobrarlo. La factura final descuenta lo cobrado."
+      },
+      {
+        "question": "¿Cómo facturo un guardamuebles?",
+        "answer": "Como servicio aparte, por mes o por metro cúbico. Invoicor no envía facturas periódicas: duplica la del mes anterior y cambia el periodo."
+      },
+      {
+        "question": "¿Lleva retención?",
+        "answer": "No. La mudanza es una actividad empresarial y a los particulares nunca se les retiene; si tributas en módulos y facturas a una empresa, consulta la retención del 1 % con tu asesor."
+      },
+      {
+        "question": "¿Sirve un PDF?",
+        "answer": "Hoy un PDF sigue siendo una factura válida en España. La factura electrónica entre empresas será obligatoria el 6 de octubre de 2027 si facturas más de 8 millones de euros y el 6 de octubre de 2028 para el resto, y desde esa misma fecha los programas de facturación deben cumplir Verifactu (RDL 43/2026). Invoicor crea facturas en PDF, no facturas electrónicas ni registros Verifactu."
+      }
+    ],
+    "cta_title": "Crea tu factura de mudanza",
+    "links_title": "Tipos de factura para mudanzas",
+    "related": [
+      {
+        "name": "Factura limpieza",
+        "slug": "factura-limpieza"
+      },
+      {
+        "name": "Factura carpintero",
+        "slug": "factura-carpintero"
+      }
+    ],
+    "invoice_types": ["factura-de-anticipo", "factura-de-venta"]
+  },
+  {
+    "slug": "factura-maquilladora",
+    "translation_of": "makeup-artist",
+    "niche": "Factura de maquilladora",
+    "title": "Factura maquilladora: plantilla para bodas | Invoicor",
+    "meta_description": "Factura de maquilladora: prueba, maquillaje de novia e invitadas, desplazamiento y señal en líneas, IVA al 21 %. Ejemplo de factura, luego tu PDF gratis.",
+    "h1": "Factura de maquilladora: plantilla y ejemplo",
+    "subtitle": "Para maquilladoras profesionales: cómo facturar una boda con prueba, maquillaje de novia e invitadas y desplazamiento, descontando la señal de la reserva.",
+    "intro_paragraph": "En una boda, la maquilladora cobra la reserva meses antes y el resto el día. La novia quiere ver en la factura la prueba, su maquillaje, el de las invitadas y el desplazamiento, y que la señal ya pagada esté descontada. Una factura así se paga sin preguntas.",
+    "include_title": "Qué debe incluir una factura de maquilladora",
+    "what_to_include_intro": "Estas líneas dejan claro qué incluye el servicio de la boda.",
+    "req_1_title": "La prueba",
+    "req_1_text": "La prueba de maquillaje con su fecha, si se cobra aparte.",
+    "req_2_title": "El maquillaje de novia",
+    "req_2_text": "El servicio del día, con la hora y el lugar.",
+    "req_3_title": "Las invitadas",
+    "req_3_text": "Número de personas maquilladas y precio por persona.",
+    "req_4_title": "Desplazamiento",
+    "req_4_text": "Kilómetros o tarifa fija, y la hora de inicio si es muy temprano.",
+    "req_5_title": "La señal de la reserva",
+    "req_5_text": "La factura de la señal y su importe en las notas; la factura final cobra el resto.",
+    "req_6_title": "IVA y forma de pago",
+    "req_6_text": "El 21 % general, o la exención correspondiente si te aplica, y la forma de pago en las notas.",
+    "what_to_include_outro": "Así la novia ve en una página todo lo que contrató y lo que ya pagó.",
+    "paper_label": "Factura de maquilladora · ejemplo",
+    "sample_breakdown_title": "Ejemplo de factura de maquilladora",
+    "sample_breakdown_intro": "Factura final de una boda en Sevilla, con la señal de 100,00 € de base ya facturada aparte. Esta factura cobra lo pendiente. IVA al 21 %.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Maquillaje de novia, resto tras la señal",
+        "qty": "1",
+        "rate": "80,00 €",
+        "amount": "80,00 €"
+      },
+      {
+        "description": "Prueba de maquillaje, 7 de noviembre de 2026",
+        "qty": "1",
+        "rate": "60,00 €",
+        "amount": "60,00 €"
+      },
+      {
+        "description": "Maquillaje de invitadas",
+        "qty": "3",
+        "rate": "45,00 €",
+        "amount": "135,00 €"
+      },
+      {
+        "description": "Desplazamiento a la finca",
+        "qty": "1",
+        "rate": "35,00 €",
+        "amount": "35,00 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "310,00 €",
+    "sample_breakdown_tax_label": "IVA 21 %",
+    "sample_breakdown_tax": "65,10 €",
+    "sample_breakdown_balance": "375,10 €",
+    "sample_breakdown_notes": "Boda del 28 de noviembre de 2026, finca en Dos Hermanas (Sevilla), inicio a las 9:00. Señal de 100,00 € + IVA facturada el 3 de mayo de 2026 (factura 2026-018). Pago por transferencia o Bizum.",
+    "industry_notes_title": "Lo que conviene saber al facturar maquillaje",
+    "industry_notes": [
+      {
+        "title": "La señal, con su factura",
+        "text": "La señal que reserva la fecha es un pago anticipado: lleva factura y su IVA se devenga al cobrarla. En la app, que no admite precios negativos, la factura final cobra lo pendiente y cita la señal en las notas."
+      },
+      {
+        "title": "Cancelaciones",
+        "text": "Qué pasa con la señal si la boda se cancela depende de tu contrato. Escríbelo en las condiciones de la reserva, no en la factura."
+      },
+      {
+        "title": "Trabajo para productoras",
+        "text": "Si maquillas para una productora o una marca, factúrale a ella con sus datos fiscales; el plazo de pago entre empresas es de 30 días, como mucho 60 (Ley 3/2004)."
+      }
+    ],
+    "mistakes_title": "Tres errores en las facturas de maquillaje",
+    "mistakes": [
+      {
+        "title": "La señal sin descontar",
+        "text": "Una factura final por el precio completo hace pagar dos veces la señal. Cita su factura y cobra el resto."
+      },
+      {
+        "title": "Invitadas sin número",
+        "text": "«Maquillaje invitadas» sin cuántas ni a qué precio genera dudas. Pon el número."
+      },
+      {
+        "title": "El desplazamiento olvidado",
+        "text": "Una finca a 30 km son horas y gasolina. Si no está en la factura, lo pagas tú."
+      }
+    ],
+    "tip_title": "Consejo para maquilladoras",
+    "pro_tip": "Apunta en las notas los productos clave que usaste en la novia, como la base y el labial. Si quiere repetir el look en el aniversario, lo tendrá en tu factura, con tu teléfono.",
+    "format_pdf_desc": "El PDF se ve igual en cualquier móvil, no se modifica por el camino y puedes enviarlo en el mismo correo que el presupuesto firmado o las fotos del trabajo.",
+    "faq_title": "Preguntas sobre la factura de maquilladora",
+    "faqs": [
+      {
+        "question": "¿Qué IVA lleva el maquillaje de novia?",
+        "answer": "El 21 % general (art. 90 LIVA)."
+      },
+      {
+        "question": "¿Cómo facturo la señal de la reserva?",
+        "answer": "Con una factura de anticipo al cobrarla. La factura final cobra lo pendiente y cita la de la señal en las notas."
+      },
+      {
+        "question": "¿Lleva retención?",
+        "answer": "Para particulares, nunca. Si facturas a una empresa, depende de tu epígrafe: consúltalo con tu asesor, porque Invoicor no tiene línea de retención."
+      },
+      {
+        "question": "¿Puedo cobrar por Bizum?",
+        "answer": "Sí, y puedes escribirlo en las notas. Invoicor no cobra por ti, pero puedes añadir tu propio enlace de pago al PDF."
+      },
+      {
+        "question": "¿Sirve un PDF?",
+        "answer": "Hoy un PDF sigue siendo una factura válida en España. La factura electrónica entre empresas será obligatoria el 6 de octubre de 2027 si facturas más de 8 millones de euros y el 6 de octubre de 2028 para el resto, y desde esa misma fecha los programas de facturación deben cumplir Verifactu (RDL 43/2026). Invoicor crea facturas en PDF, no facturas electrónicas ni registros Verifactu."
+      }
+    ],
+    "cta_title": "Crea tu factura de maquilladora",
+    "links_title": "Tipos de factura para maquilladoras",
+    "related": [
+      {
+        "name": "Factura fotógrafo",
+        "slug": "factura-fotografo"
+      },
+      {
+        "name": "Factura masajista",
+        "slug": "factura-masajista"
+      }
+    ],
+    "invoice_types": ["factura-de-anticipo", "factura-de-venta"]
+  },
+  {
+    "slug": "factura-albanil",
+    "translation_of": "masonry",
+    "niche": "Factura de albañil",
+    "title": "Factura albañil: plantilla con IVA al 10 % | Invoicor",
+    "meta_description": "Factura de albañil: tabiques, enlucidos, rozas y material en líneas, la regla del 40 % para el 10 % e inversión del sujeto pasivo en subcontratas. Ejemplo.",
+    "h1": "Factura de albañil: plantilla y ejemplo",
+    "subtitle": "Para albañiles autónomos: cómo facturar pequeñas obras de albañilería con la mano de obra separada del material, el IVA al 10 % bien justificado y la inversión del sujeto pasivo cuando trabajas para otra empresa.",
+    "intro_paragraph": "Un tabique, un enlucido, unas rozas para el electricista: en albañilería el material es poco y las horas, muchas. Eso suele dejar la obra por debajo del 40 % de material y abre el 10 % en viviendas, siempre que el resto de condiciones se cumplan y quede a la vista en la factura.",
+    "include_title": "Qué debe incluir una factura de albañil",
+    "what_to_include_intro": "Estas líneas justifican el tipo de IVA y permiten comparar con el presupuesto.",
+    "req_1_title": "Partidas por metros",
+    "req_1_text": "Tabiques, enlucidos, solados: en m², con el tipo de material. Es lo que el cliente compara con el presupuesto.",
+    "req_2_title": "Horas de oficial y peón",
+    "req_2_text": "Rozas, ayudas a otros oficios, reparaciones: por horas, con el precio de cada categoría.",
+    "req_3_title": "Material separado",
+    "req_3_text": "Ladrillo, cemento, yeso: en su línea. Así se ve que no pasa del 40 % de la base.",
+    "req_4_title": "Escombros y contenedor",
+    "req_4_text": "Retirada de escombros o alquiler de contenedor en su línea.",
+    "req_5_title": "IVA y condiciones del 10 %",
+    "req_5_text": "Particular que usa la vivienda, edificio con más de dos años, material hasta el 40 % y pago sin efectivo: anótalo en las notas.",
+    "req_6_title": "Subcontrata",
+    "req_6_text": "Si trabajas para otra empresa en una obra, a menudo hay inversión del sujeto pasivo: sin IVA y con la mención.",
+    "what_to_include_outro": "Así la factura muestra el peso del material y el cliente comprueba cada partida.",
+    "paper_label": "Factura de albañil · ejemplo",
+    "sample_breakdown_title": "Ejemplo de factura de albañil",
+    "sample_breakdown_intro": "Un tabique nuevo y su enlucido en un piso de particular de los años ochenta en Zaragoza. Material por debajo del 40 % de la base: IVA al 10 %.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Tabique de ladrillo hueco doble",
+        "qty": "12 m²",
+        "rate": "28,00 €",
+        "amount": "336,00 €"
+      },
+      {
+        "description": "Enlucido de yeso a dos caras",
+        "qty": "24 m²",
+        "rate": "12,00 €",
+        "amount": "288,00 €"
+      },
+      {
+        "description": "Rozas para el electricista, oficial",
+        "qty": "4 h",
+        "rate": "30,00 €",
+        "amount": "120,00 €"
+      },
+      {
+        "description": "Material: ladrillo, cemento y yeso",
+        "qty": "1",
+        "rate": "210,00 €",
+        "amount": "210,00 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "954,00 €",
+    "sample_breakdown_tax_label": "IVA 10 %",
+    "sample_breakdown_tax": "95,40 €",
+    "sample_breakdown_balance": "1.049,40 €",
+    "sample_breakdown_notes": "Obra del 16 al 19 de noviembre de 2026, calle Delicias 45, 2.º A, Zaragoza. Material aportado: 210,00 € de 954,00 € de base (22 %). Vivienda habitual del cliente, edificio de 1984. Pago por transferencia.",
+    "industry_notes_title": "Lo que conviene saber al facturar albañilería",
+    "industry_notes": [
+      {
+        "title": "Inversión del sujeto pasivo",
+        "text": "Si trabajas como subcontrata de otra empresa en una obra de construcción o rehabilitación, se aplica a menudo la inversión del sujeto pasivo (art. 84.Uno.2.f LIVA): elige 0 % en Invoicor y escribe la mención en las notas."
+      },
+      {
+        "title": "Módulos y empresas",
+        "text": "Si tributas en módulos y facturas a una empresa, debes aplicar una retención del 1 % (art. 95.6 RIRPF), que Invoicor no calcula; a los particulares nunca se les retiene."
+      },
+      {
+        "title": "Obra nueva",
+        "text": "Construir de cero o ampliar no es renovación: va al 21 %, o al 10 % en la construcción de viviendas según otras reglas. Consulta a tu asesor antes de presupuestar."
+      }
+    ],
+    "mistakes_title": "Tres errores en las facturas de albañil",
+    "mistakes": [
+      {
+        "title": "Calcular el 40 % al final",
+        "text": "Si el material pasa del 40 %, toda la factura va al 21 %. Calcúlalo al presupuestar."
+      },
+      {
+        "title": "IVA a la constructora",
+        "text": "Como subcontrata, una factura con IVA cuando procede la inversión del sujeto pasivo se devuelve."
+      },
+      {
+        "title": "Escombros sin facturar",
+        "text": "El contenedor y el vertedero cuestan. Si no están en una línea, los pagas tú."
+      }
+    ],
+    "tip_title": "Consejo para albañiles",
+    "pro_tip": "Si el cliente compra él mismo los azulejos o el sanitario, no cuentan para el 40 %. Díselo al presupuestar: muchas obras pequeñas llegan así al 10 %.",
+    "format_pdf_desc": "El PDF se ve igual en cualquier móvil, no se modifica por el camino y puedes enviarlo en el mismo correo que el presupuesto firmado o las fotos del trabajo.",
+    "faq_title": "Preguntas sobre la factura de albañil",
+    "faqs": [
+      {
+        "question": "¿Qué IVA lleva una obra de albañilería?",
+        "answer": "El 10 % si es renovación o reparación de vivienda y se cumplen las condiciones, incluido material hasta el 40 % y pago sin efectivo; si no, el 21 %."
+      },
+      {
+        "question": "¿Cómo facturo como subcontrata?",
+        "answer": "Si procede la inversión del sujeto pasivo, sin IVA: elige 0 % y escribe «Inversión del sujeto pasivo, art. 84.Uno.2.f LIVA» en las notas."
+      },
+      {
+        "question": "¿Lleva retención?",
+        "answer": "Si tributas en módulos y facturas a una empresa, debes aplicar una retención del 1 % (art. 95.6 RIRPF), que Invoicor no calcula; a los particulares nunca se les retiene."
+      },
+      {
+        "question": "¿Puedo hacer el presupuesto con Invoicor?",
+        "answer": "No, solo facturas. Cita el número de tu presupuesto en las notas."
+      },
+      {
+        "question": "¿Sirve un PDF?",
+        "answer": "Hoy un PDF sigue siendo una factura válida en España. La factura electrónica entre empresas será obligatoria el 6 de octubre de 2027 si facturas más de 8 millones de euros y el 6 de octubre de 2028 para el resto, y desde esa misma fecha los programas de facturación deben cumplir Verifactu (RDL 43/2026). Invoicor crea facturas en PDF, no facturas electrónicas ni registros Verifactu."
+      }
+    ],
+    "cta_title": "Crea tu factura de albañil",
+    "links_title": "Tipos de factura para albañiles",
+    "related": [
+      {
+        "name": "Factura reformas",
+        "slug": "factura-reformas"
+      },
+      {
+        "name": "Factura pintor",
+        "slug": "factura-pintor"
+      }
+    ],
+    "invoice_types": ["factura-mano-de-obra-y-materiales", "factura-subcontratista"]
+  },
+  {
+    "slug": "factura-cerrajero",
+    "translation_of": "locksmith",
+    "niche": "Factura de cerrajero",
+    "title": "Factura cerrajero: plantilla y ejemplo | Invoicor",
+    "meta_description": "Factura de cerrajero: desplazamiento, mano de obra, cerradura y suplementos en líneas, IVA al 21 %, comunidades y seguros. Ejemplo, luego tu PDF gratis.",
+    "h1": "Factura de cerrajero: plantilla y ejemplo",
+    "subtitle": "Para cerrajeros: cómo facturar el cambio de una cerradura, una apertura o la reparación de la puerta de un portal, con la pieza separada de la mano de obra y el cliente correcto en la factura.",
+    "intro_paragraph": "Una cerradura de seguridad cuesta más que la hora que tardas en montarla, y el cliente lo entiende si lo ve escrito. Separar la pieza, la mano de obra y el desplazamiento convierte una cifra sospechosa en una factura razonable, ya sea para un vecino, para una comunidad o para la aseguradora del hogar.",
+    "include_title": "Qué debe incluir una factura de cerrajero",
+    "what_to_include_intro": "Estas líneas responden a las preguntas del cliente antes de que las haga.",
+    "req_1_title": "La pieza con su modelo",
+    "req_1_text": "Cerradura o bombín: marca, modelo, nivel de seguridad y número de llaves entregadas.",
+    "req_2_title": "Mano de obra y desplazamiento",
+    "req_2_text": "Las horas de montaje y el desplazamiento, cada uno en su línea, con el precio anunciado.",
+    "req_3_title": "Suplementos anunciados",
+    "req_3_text": "Noche, festivo o urgencia: en su propia línea y solo si lo dijiste por teléfono.",
+    "req_4_title": "El cliente correcto",
+    "req_4_text": "Un particular, una comunidad de propietarios con su NIF o la aseguradora con el número de siniestro: quien encarga, recibe la factura.",
+    "req_5_title": "Fecha y dirección",
+    "req_5_text": "En las notas, con la forma de pago; Invoicor no tiene campo para la fecha del trabajo.",
+    "req_6_title": "El IVA",
+    "req_6_text": "El 21 % general. Un cambio de cerradura dentro de una reparación de vivienda solo puede ir al 10 % si se cumplen todas las condiciones, y una cerradura de seguridad suele pasar del 40 % de material.",
+    "what_to_include_outro": "Así el cliente ve qué pagó por la cerradura y qué por tu trabajo.",
+    "paper_label": "Factura de cerrajero · ejemplo",
+    "sample_breakdown_title": "Ejemplo de factura de cerrajero",
+    "sample_breakdown_intro": "Sustitución de la cerradura de una puerta de piso por una de seguridad, en Valladolid. La cerradura supera el 40 % de la base: IVA al 21 %.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Cerradura de seguridad multipunto, 5 llaves",
+        "qty": "1",
+        "rate": "260,00 €",
+        "amount": "260,00 €"
+      },
+      {
+        "description": "Mano de obra de desmontaje y montaje",
+        "qty": "1,5 h",
+        "rate": "45,00 €",
+        "amount": "67,50 €"
+      },
+      {
+        "description": "Desplazamiento",
+        "qty": "1",
+        "rate": "30,00 €",
+        "amount": "30,00 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "357,50 €",
+    "sample_breakdown_tax_label": "IVA 21 %",
+    "sample_breakdown_tax": "75,08 €",
+    "sample_breakdown_balance": "432,58 €",
+    "sample_breakdown_notes": "Trabajo del 25 de noviembre de 2026, calle Santiago 12, 3.º C, Valladolid. Se entregan 5 llaves y tarjeta de propiedad. Pago con tarjeta en el momento.",
+    "industry_notes_title": "Lo que conviene saber al facturar cerrajería",
+    "industry_notes": [
+      {
+        "title": "Comunidades de propietarios",
+        "text": "La puerta del portal se factura a nombre de la comunidad, con su NIF y su dirección, aunque te llame el administrador o el presidente."
+      },
+      {
+        "title": "Seguros de hogar",
+        "text": "Si paga la aseguradora, factúrale a ella o a quien te haya encargado el trabajo, con el número de siniestro en las notas. Si estás en módulos y facturas a una empresa, consulta la retención del 1 %, que Invoicor no calcula."
+      },
+      {
+        "title": "Consumo y precios",
+        "text": "Las normas de consumo de cada comunidad autónoma regulan la información de precios, el presupuesto previo y las hojas de reclamaciones. Revisa las de la tuya."
+      }
+    ],
+    "mistakes_title": "Tres errores en las facturas de cerrajería",
+    "mistakes": [
+      {
+        "title": "Un importe sin detalle",
+        "text": "«Cambio de cerradura: 400 €» parece arbitrario. Pieza, horas y desplazamiento separados, no."
+      },
+      {
+        "title": "Un suplemento no anunciado",
+        "text": "Si el recargo de noche aparece por primera vez en la factura, acaba en reclamación. Anúncialo antes."
+      },
+      {
+        "title": "Factura al presidente",
+        "text": "A nombre del presidente de la comunidad no sirve. Va a nombre de la comunidad, con su NIF."
+      }
+    ],
+    "tip_title": "Consejo para cerrajeros",
+    "pro_tip": "Escribe en la línea de la cerradura cuántas llaves entregas y si hay tarjeta de propiedad. Cuando el cliente necesite una copia, lo tendrá en tu factura, con tu teléfono.",
+    "format_pdf_desc": "El PDF se ve igual en cualquier móvil, no se modifica por el camino y puedes enviarlo en el mismo correo que el presupuesto firmado o las fotos del trabajo.",
+    "faq_title": "Preguntas sobre la factura de cerrajero",
+    "faqs": [
+      {
+        "question": "¿Qué IVA lleva cambiar una cerradura?",
+        "answer": "Normalmente el 21 %. El 10 % de las reparaciones de vivienda exige todas sus condiciones, y una cerradura de seguridad suele pasar del 40 % de la base."
+      },
+      {
+        "question": "¿A quién facturo si paga el seguro?",
+        "answer": "A quien te encarga el trabajo, cliente o aseguradora, con el número de siniestro en las notas."
+      },
+      {
+        "question": "¿Lleva retención?",
+        "answer": "Si tributas en módulos y facturas a una empresa, debes aplicar una retención del 1 % (art. 95.6 RIRPF), que Invoicor no calcula; a los particulares nunca se les retiene."
+      },
+      {
+        "question": "¿Puedo cobrar con tarjeta en el momento?",
+        "answer": "Invoicor no cobra, pero puedes añadir tu propio enlace de pago al PDF o usar tu datáfono y marcar la factura como «Paid»."
+      },
+      {
+        "question": "¿Sirve un PDF?",
+        "answer": "Hoy un PDF sigue siendo una factura válida en España. La factura electrónica entre empresas será obligatoria el 6 de octubre de 2027 si facturas más de 8 millones de euros y el 6 de octubre de 2028 para el resto, y desde esa misma fecha los programas de facturación deben cumplir Verifactu (RDL 43/2026). Invoicor crea facturas en PDF, no facturas electrónicas ni registros Verifactu."
+      }
+    ],
+    "cta_title": "Crea tu factura de cerrajero",
+    "links_title": "Tipos de factura para cerrajeros",
+    "related": [
+      {
+        "name": "Factura carpintero",
+        "slug": "factura-carpintero"
+      },
+      {
+        "name": "Factura electricista",
+        "slug": "factura-electricista"
+      }
+    ],
+    "invoice_types": ["factura-mano-de-obra-y-materiales", "factura-de-venta"],
+    "industry": "programa-facturacion-cerrajeros"
+  },
+  {
+    "slug": "factura-reparacion-electrodomesticos",
+    "translation_of": "appliance-repair",
+    "niche": "Factura de reparación de electrodomésticos",
+    "title": "Factura reparación electrodomésticos: plantilla | Invoicor",
+    "meta_description": "Factura de reparación de electrodomésticos: aparato, avería, piezas y mano de obra, garantía de la reparación y presupuesto. Ejemplo y tu PDF gratis.",
+    "h1": "Factura de reparación de electrodomésticos: plantilla y ejemplo",
+    "subtitle": "Para técnicos de reparación de electrodomésticos: cómo facturar una reparación a domicilio con el aparato identificado, la avería, las piezas, la mano de obra y la garantía de la reparación.",
+    "intro_paragraph": "Una lavadora que no centrifuga, una nevera que no enfría: el cliente quiere saber qué falló, qué pieza cambiaste y cuánto dura la garantía. La normativa de consumo sobre reparación de aparatos de uso doméstico pide un desglose claro y una garantía sobre la reparación. Una factura bien hecha cumple las dos cosas.",
+    "include_title": "Qué debe incluir una factura de reparación de electrodomésticos",
+    "what_to_include_intro": "Estas líneas responden a lo que la norma y el cliente esperan.",
+    "req_1_title": "El aparato",
+    "req_1_text": "Tipo, marca, modelo y número de serie: la factura queda ligada al aparato reparado.",
+    "req_2_title": "La avería y lo que hiciste",
+    "req_2_text": "«No centrifuga: sustitución de escobillas del motor». En una línea o en las notas.",
+    "req_3_title": "Piezas y mano de obra separadas",
+    "req_3_text": "Cada pieza con su referencia y precio, y el tiempo de mano de obra aparte.",
+    "req_4_title": "Desplazamiento",
+    "req_4_text": "La visita a domicilio en su línea, con el precio anunciado.",
+    "req_5_title": "La garantía de la reparación",
+    "req_5_text": "Indica el plazo de garantía de la reparación en las notas; la normativa estatal prevé un mínimo de tres meses.",
+    "req_6_title": "El presupuesto",
+    "req_6_text": "Si hiciste presupuesto previo, su número; si el cliente renunció a él, anótalo.",
+    "what_to_include_outro": "Así el cliente sabe qué se arregló, qué pagó y hasta cuándo está cubierto.",
+    "paper_label": "Factura de reparación · ejemplo",
+    "sample_breakdown_title": "Ejemplo de factura de reparación de electrodomésticos",
+    "sample_breakdown_intro": "Reparación a domicilio de una lavadora de un particular en Logroño: cambio de escobillas del motor. IVA al 21 %.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Desplazamiento a domicilio",
+        "qty": "1",
+        "rate": "30,00 €",
+        "amount": "30,00 €"
+      },
+      {
+        "description": "Diagnóstico y sustitución de escobillas del motor",
+        "qty": "1 h",
+        "rate": "38,00 €",
+        "amount": "38,00 €"
+      },
+      {
+        "description": "Juego de escobillas motor (ref. 481236248004)",
+        "qty": "1",
+        "rate": "24,50 €",
+        "amount": "24,50 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "92,50 €",
+    "sample_breakdown_tax_label": "IVA 21 %",
+    "sample_breakdown_tax": "19,43 €",
+    "sample_breakdown_balance": "111,93 €",
+    "sample_breakdown_notes": "Lavadora Balay 3TS873B, n.º de serie 400712345, reparada el 23 de noviembre de 2026 en calle Portales 20, Logroño. Avería: no centrifuga. Garantía de la reparación: tres meses. Pieza sustituida entregada al cliente. Pago con tarjeta.",
+    "industry_notes_title": "Lo que conviene saber al facturar reparaciones",
+    "industry_notes": [
+      {
+        "title": "La normativa de reparación",
+        "text": "El Real Decreto 58/1988 regula la reparación de aparatos de uso doméstico: presupuesto previo salvo renuncia del cliente, resguardo de depósito cuando te llevas el aparato, piezas sustituidas a disposición del cliente y una garantía mínima sobre la reparación. Varias comunidades autónomas tienen normas propias: revisa la tuya."
+      },
+      {
+        "title": "Aparatos en garantía del fabricante",
+        "text": "Si reparas dentro de la garantía del fabricante, la factura va al fabricante o al servicio técnico oficial, no al cliente. Pregunta antes de hacer la factura."
+      },
+      {
+        "title": "IVA",
+        "text": "El 21 % general (art. 90 LIVA). Una reparación de un aparato no es una obra de vivienda, así que no entra en el 10 %."
+      }
+    ],
+    "mistakes_title": "Tres errores en las facturas de reparación",
+    "mistakes": [
+      {
+        "title": "Sin el aparato identificado",
+        "text": "Sin marca, modelo ni número de serie, la garantía de la reparación no se puede aplicar después."
+      },
+      {
+        "title": "Pieza y horas en un precio",
+        "text": "«Reparación lavadora: 112 €» no deja ver qué pieza se cambió. Sepárala."
+      },
+      {
+        "title": "Sin plazo de garantía",
+        "text": "Si no figura la garantía, el cliente no sabe hasta cuándo puede volver a llamarte."
+      }
+    ],
+    "tip_title": "Consejo para técnicos",
+    "pro_tip": "Haz una foto de la pieza averiada y de la placa con el número de serie antes de irte, y envíala con la factura. Si el aparato vuelve a fallar, sabrás al instante qué cambiaste.",
+    "format_pdf_desc": "El PDF se ve igual en cualquier móvil, no se modifica por el camino y puedes enviarlo en el mismo correo que el presupuesto firmado o las fotos del trabajo.",
+    "faq_title": "Preguntas sobre la factura de reparación de electrodomésticos",
+    "faqs": [
+      {
+        "question": "¿Qué IVA lleva reparar un electrodoméstico?",
+        "answer": "El 21 %. La reparación de un aparato no es una obra de renovación de vivienda."
+      },
+      {
+        "question": "¿Cuánto dura la garantía de una reparación?",
+        "answer": "La normativa estatal prevé un mínimo de tres meses sobre la reparación. Escribe el plazo en las notas de la factura."
+      },
+      {
+        "question": "¿Tengo que dar presupuesto?",
+        "answer": "Según la normativa de reparación de aparatos de uso doméstico, el cliente tiene derecho a un presupuesto previo, al que puede renunciar. Anota en la factura su número o la renuncia."
+      },
+      {
+        "question": "¿Lleva retención?",
+        "answer": "A los particulares nunca se les retiene. Si facturas a una empresa y estás en módulos, consulta la retención del 1 % con tu asesor."
+      },
+      {
+        "question": "¿Sirve un PDF?",
+        "answer": "Hoy un PDF sigue siendo una factura válida en España. La factura electrónica entre empresas será obligatoria el 6 de octubre de 2027 si facturas más de 8 millones de euros y el 6 de octubre de 2028 para el resto, y desde esa misma fecha los programas de facturación deben cumplir Verifactu (RDL 43/2026). Invoicor crea facturas en PDF, no facturas electrónicas ni registros Verifactu."
+      }
+    ],
+    "cta_title": "Crea tu factura de reparación",
+    "links_title": "Tipos de factura para técnicos de reparación",
+    "related": [
+      {
+        "name": "Factura electricista",
+        "slug": "factura-electricista"
+      },
+      {
+        "name": "Factura taller mecánico",
+        "slug": "factura-taller-mecanico"
+      }
+    ],
+    "invoice_types": ["factura-mano-de-obra-y-materiales", "factura-de-venta"]
+  },
+  {
+    "slug": "factura-interiorista",
+    "translation_of": "interior-design",
+    "niche": "Factura de interiorista",
+    "title": "Factura interiorista: plantilla y ejemplo | Invoicor",
+    "meta_description": "Factura de interiorista o decorador: asesoramiento, planos, lista de compras y visitas en líneas, suplidos separados, IVA al 21 %. Ejemplo y tu PDF gratis.",
+    "h1": "Factura de interiorista: plantilla y ejemplo",
+    "subtitle": "Para interioristas y decoradores: cómo facturar una asesoría de decoración o una fase de proyecto a un particular, y cómo separar tus honorarios de los suplidos y de lo que compras y revendes.",
+    "intro_paragraph": "Una asesoría de decoración se vende a veces en una visita, otras en un proyecto por fases. El cliente paga algo que ve poco: un moodboard, un plano, una lista de compras. La factura tiene que mostrarlo y dejar claro qué son tus honorarios y qué es lo que pagaste por él.",
+    "include_title": "Qué debe incluir una factura de interiorista",
+    "what_to_include_intro": "Estas líneas hacen visibles tus honorarios y correcta la base del IVA.",
+    "req_1_title": "La asesoría o la fase",
+    "req_1_text": "«Visita de asesoramiento, 2 h», «moodboard y plano de distribución del salón», «anteproyecto aprobado el 12 de noviembre».",
+    "req_2_title": "Los entregables",
+    "req_2_text": "Moodboard, planos, lista de compras con enlaces: lo que el cliente recibe.",
+    "req_3_title": "Las visitas",
+    "req_3_text": "Cada visita de seguimiento con su fecha, más allá de las incluidas.",
+    "req_4_title": "Suplidos y compras revendidas",
+    "req_4_text": "Lo que pagas en nombre y por cuenta del cliente y repercutes al céntimo con justificante es un suplido, fuera de la base del IVA (art. 78.Tres.3.º LIVA). Un mueble que compras tú y revendes sí lleva IVA.",
+    "req_5_title": "El cliente particular",
+    "req_5_text": "Esta plantilla es para particulares, que nunca llevan retención. Si facturas como profesional a una empresa, la factura lleva retención de IRPF, que Invoicor no tiene.",
+    "req_6_title": "IVA y forma de pago",
+    "req_6_text": "El 21 % general; la forma de pago en las notas.",
+    "what_to_include_outro": "Así el cliente ve lo que recibió y el IVA solo grava lo que debe gravar.",
+    "paper_label": "Factura de interiorista · ejemplo",
+    "sample_breakdown_title": "Ejemplo de factura de interiorista",
+    "sample_breakdown_intro": "Una asesoría de decoración del salón para una particular en Málaga: visita, moodboard y plano, lista de compras. IVA al 21 %.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Visita de asesoramiento a domicilio",
+        "qty": "2 h",
+        "rate": "70,00 €",
+        "amount": "140,00 €"
+      },
+      {
+        "description": "Moodboard y plano de distribución del salón",
+        "qty": "1",
+        "rate": "380,00 €",
+        "amount": "380,00 €"
+      },
+      {
+        "description": "Lista de compras comentada con enlaces",
+        "qty": "1",
+        "rate": "120,00 €",
+        "amount": "120,00 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "640,00 €",
+    "sample_breakdown_tax_label": "IVA 21 %",
+    "sample_breakdown_tax": "134,40 €",
+    "sample_breakdown_balance": "774,40 €",
+    "sample_breakdown_notes": "Asesoría del 5 al 19 de noviembre de 2026, calle Larios 8, Málaga. Entregables enviados el 19 de noviembre. Pago por transferencia en 15 días.",
+    "industry_notes_title": "Lo que conviene saber al facturar interiorismo",
+    "industry_notes": [
+      {
+        "title": "Suplidos en una factura aparte",
+        "text": "Como Invoicor aplica un solo tipo por factura, pon los suplidos en una factura al 0 % con la mención de suplidos y los justificantes, o consúltalo con tu asesor."
+      },
+      {
+        "title": "Honorarios y obra",
+        "text": "El 10 % de las obras de vivienda es para quien ejecuta la obra; tus honorarios de proyecto van al 21 %."
+      },
+      {
+        "title": "Proyecto por fases",
+        "text": "Factura cada fase aprobada y cita las anteriores en las notas; duplica la última factura, que toma el número siguiente."
+      }
+    ],
+    "mistakes_title": "Tres errores en las facturas de interiorismo",
+    "mistakes": [
+      {
+        "title": "Suplidos con IVA",
+        "text": "Repercutir con tu IVA lo que pagaste en nombre del cliente infla la base. Sepáralo."
+      },
+      {
+        "title": "Sin entregables",
+        "text": "«Asesoría decoración: 570 €» no dice qué recibió el cliente. Lista los entregables."
+      },
+      {
+        "title": "Facturar a una empresa sin retención",
+        "text": "Si eres profesional y facturas a una empresa, la retención de IRPF es obligatoria; Invoicor aún no la tiene."
+      }
+    ],
+    "tip_title": "Consejo para interioristas",
+    "pro_tip": "Pide la aprobación de cada entregable por correo antes de facturarlo y cita la fecha en las notas. El cliente paga lo que ya aprobó.",
+    "format_pdf_desc": "El PDF se ve igual en cualquier móvil, no se modifica por el camino y puedes enviarlo en el mismo correo que el presupuesto firmado o las fotos del trabajo.",
+    "faq_title": "Preguntas sobre la factura de interiorista",
+    "faqs": [
+      {
+        "question": "¿Qué IVA lleva una asesoría de interiorismo?",
+        "answer": "El 21 %. El 10 % de las obras de vivienda corresponde a quien ejecuta la obra."
+      },
+      {
+        "question": "¿Cómo facturo un suplido?",
+        "answer": "Por el importe exacto pagado en nombre del cliente, con el justificante, fuera de la base del IVA; en Invoicor, en una factura al 0 % con la mención."
+      },
+      {
+        "question": "¿Lleva retención?",
+        "answer": "A un particular, nunca. A una empresa, si facturas como profesional, sí: en general el 15 %, y Invoicor no tiene esa línea."
+      },
+      {
+        "question": "¿Puedo cobrar un porcentaje de la obra?",
+        "answer": "Sí: calcula el importe y escribe la base y el porcentaje en la descripción."
+      },
+      {
+        "question": "¿Sirve un PDF?",
+        "answer": "Hoy un PDF sigue siendo una factura válida en España. La factura electrónica entre empresas será obligatoria el 6 de octubre de 2027 si facturas más de 8 millones de euros y el 6 de octubre de 2028 para el resto, y desde esa misma fecha los programas de facturación deben cumplir Verifactu (RDL 43/2026). Invoicor crea facturas en PDF, no facturas electrónicas ni registros Verifactu."
+      }
+    ],
+    "cta_title": "Crea tu factura de interiorista",
+    "links_title": "Tipos de factura para interioristas",
+    "related": [
+      {
+        "name": "Factura reformas",
+        "slug": "factura-reformas"
+      },
+      {
+        "name": "Factura fotógrafo",
+        "slug": "factura-fotografo"
+      }
+    ],
+    "invoice_types": ["factura-con-suplidos", "factura-de-anticipo"],
+    "industry": "programa-facturacion-interioristas"
+  },
+  {
+    "slug": "factura-masajista",
+    "translation_of": "massage-therapy",
+    "niche": "Factura de masajista",
+    "title": "Factura masajista: plantilla con IVA | Invoicor",
+    "meta_description": "Factura de masajista o quiromasajista: sesiones, bonos y desplazamiento en líneas, IVA al 21 % y cuándo un masaje está exento. Ejemplo y tu PDF gratis.",
+    "h1": "Factura de masajista: plantilla y ejemplo",
+    "subtitle": "Para masajistas y quiromasajistas: cómo facturar sesiones sueltas, bonos y masajes a domicilio, y por qué un masaje de bienestar lleva IVA aunque alivie una contractura.",
+    "intro_paragraph": "Muchos clientes piden factura de su masaje para su seguro o su empresa, y muchos masajistas dudan del IVA. La regla es sencilla: solo están exentas las prestaciones sanitarias de profesionales sanitarios. Un masaje de bienestar o de quiromasaje lleva el 21 %, y la factura debe mostrarlo.",
+    "include_title": "Qué debe incluir una factura de masajista",
+    "what_to_include_intro": "Estas líneas aclaran qué se pagó y con qué IVA.",
+    "req_1_title": "La sesión con fecha y duración",
+    "req_1_text": "«Masaje descontracturante, 60 min, 12 de noviembre». Invoicor no tiene campo para la fecha: va en la línea.",
+    "req_2_title": "Bonos",
+    "req_2_text": "Un bono de sesiones se factura al venderlo, con el número de sesiones y la caducidad.",
+    "req_3_title": "Desplazamiento",
+    "req_3_text": "Para masajes a domicilio u hoteles, el desplazamiento en su línea.",
+    "req_4_title": "El IVA correcto",
+    "req_4_text": "El 21 % para masajes de bienestar y quiromasaje. Exentas solo las prestaciones sanitarias de profesionales sanitarios titulados, como la fisioterapia (art. 20.Uno.3.º LIVA).",
+    "req_5_title": "Precios con IVA incluido",
+    "req_5_text": "Si tu tarifa es con IVA, pon el IVA como incluido: el PDF muestra base, IVA y total.",
+    "req_6_title": "Empresas",
+    "req_6_text": "Para masajes en una empresa, la factura va a su nombre, con sus datos fiscales.",
+    "what_to_include_outro": "Así el cliente tiene una factura correcta para su seguro o su empresa.",
+    "paper_label": "Factura de masajista · ejemplo",
+    "sample_breakdown_title": "Ejemplo de factura de masajista",
+    "sample_breakdown_intro": "Un bono de cinco masajes de 60 minutos y un desplazamiento a domicilio para un cliente particular en Granada. IVA al 21 %.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Bono de 5 masajes de 60 min, caducidad 6 meses",
+        "qty": "1",
+        "rate": "220,00 €",
+        "amount": "220,00 €"
+      },
+      {
+        "description": "Desplazamiento a domicilio, primera sesión",
+        "qty": "1",
+        "rate": "15,00 €",
+        "amount": "15,00 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "235,00 €",
+    "sample_breakdown_tax_label": "IVA 21 %",
+    "sample_breakdown_tax": "49,35 €",
+    "sample_breakdown_balance": "284,35 €",
+    "sample_breakdown_notes": "Bono vendido el 26 de noviembre de 2026, válido hasta el 26 de mayo de 2027. Primera sesión a domicilio en calle Recogidas 30, Granada. Pago con Bizum.",
+    "industry_notes_title": "Lo que conviene saber al facturar masajes",
+    "industry_notes": [
+      {
+        "title": "Masaje no es fisioterapia",
+        "text": "La exención del art. 20.Uno.3.º LIVA cubre la asistencia sanitaria de profesionales sanitarios. Un quiromasajista o masajista de bienestar factura con el 21 %, aunque el masaje alivie una dolencia."
+      },
+      {
+        "title": "Bonos y sesiones consumidas",
+        "text": "El bono se factura al venderlo. Invoicor no descuenta sesiones: lleva el control aparte y anota las sesiones restantes en las notas."
+      },
+      {
+        "title": "Tickets en el centro",
+        "text": "Si cobras en un centro con caja, puedes emitir factura simplificada hasta 400 € IVA incluido. Invoicor hace facturas en PDF, no tickets de caja."
+      }
+    ],
+    "mistakes_title": "Tres errores en las facturas de masaje",
+    "mistakes": [
+      {
+        "title": "Facturar sin IVA como si fuera sanitario",
+        "text": "Sin titulación sanitaria, la exención no se aplica: el IVA no cobrado lo pagas tú."
+      },
+      {
+        "title": "Bonos sin caducidad",
+        "text": "Un bono sin fecha de caducidad genera discusiones meses después. Escríbela."
+      },
+      {
+        "title": "La empresa sin sus datos",
+        "text": "Para un masaje en una oficina, la factura va a nombre de la empresa con su NIF, no del empleado."
+      }
+    ],
+    "tip_title": "Consejo para masajistas",
+    "pro_tip": "Anota en las notas cuántas sesiones le quedan al cliente en su bono cada vez que le envíes una factura. Sabrá dónde está, y renovará el bono a tiempo.",
+    "format_pdf_desc": "El PDF se ve igual en cualquier móvil, no se modifica por el camino y puedes enviarlo en el mismo correo que el presupuesto firmado o las fotos del trabajo.",
+    "faq_title": "Preguntas sobre la factura de masajista",
+    "faqs": [
+      {
+        "question": "¿Un masaje lleva IVA?",
+        "answer": "Sí, el 21 %, salvo que sea asistencia sanitaria prestada por un profesional sanitario, como un fisioterapeuta (art. 20.Uno.3.º LIVA)."
+      },
+      {
+        "question": "¿Cómo facturo un bono de masajes?",
+        "answer": "Al venderlo, en una línea con el número de sesiones y la caducidad. Las sesiones consumidas las controlas aparte."
+      },
+      {
+        "question": "¿Puedo poner precios con IVA incluido?",
+        "answer": "Sí: pon el IVA como incluido y escribe tus precios de tarifa; el PDF muestra base, IVA y total."
+      },
+      {
+        "question": "¿Lleva retención?",
+        "answer": "A los particulares nunca se les retiene. Si facturas a una empresa, consulta tu epígrafe con tu asesor."
+      },
+      {
+        "question": "¿Sirve un PDF?",
+        "answer": "Hoy un PDF sigue siendo una factura válida en España. La factura electrónica entre empresas será obligatoria el 6 de octubre de 2027 si facturas más de 8 millones de euros y el 6 de octubre de 2028 para el resto, y desde esa misma fecha los programas de facturación deben cumplir Verifactu (RDL 43/2026). Invoicor crea facturas en PDF, no facturas electrónicas ni registros Verifactu."
+      }
+    ],
+    "cta_title": "Crea tu factura de masajista",
+    "links_title": "Tipos de factura para masajistas",
+    "related": [
+      {
+        "name": "Factura maquilladora",
+        "slug": "factura-maquilladora"
+      },
+      {
+        "name": "Factura clases particulares",
+        "slug": "factura-clases-particulares"
+      }
+    ],
+    "invoice_types": ["factura-de-venta", "factura-sin-iva"]
+  },
+  {
+    "slug": "factura-inmobiliaria",
+    "translation_of": "real-estate",
+    "niche": "Factura de inmobiliaria",
+    "title": "Factura inmobiliaria: honorarios de agencia | Invoicor",
+    "meta_description": "Factura de inmobiliaria: honorarios de venta o alquiler en porcentaje, inmueble y operación identificados, IVA al 21 %. Ejemplo de factura y tu PDF gratis.",
+    "h1": "Factura de inmobiliaria: plantilla y ejemplo",
+    "subtitle": "Para agencias y agentes inmobiliarios: cómo facturar los honorarios de una compraventa o de un alquiler a un particular, con el inmueble, la operación y el cálculo del porcentaje a la vista.",
+    "intro_paragraph": "Los honorarios de una venta suelen cobrarse el día de la escritura, y el vendedor quiere ver de dónde sale la cifra: qué porcentaje, sobre qué precio, por qué inmueble. Una factura que lo detalla se paga en la notaría sin discusión.",
+    "include_title": "Qué debe incluir una factura de inmobiliaria",
+    "what_to_include_intro": "Estas líneas hacen comprobable el cálculo de los honorarios.",
+    "req_1_title": "El inmueble",
+    "req_1_text": "Dirección, referencia catastral o del encargo: la factura queda ligada a la operación.",
+    "req_2_title": "La operación y la fecha",
+    "req_2_text": "Compraventa escriturada el día X, o contrato de alquiler firmado el día X.",
+    "req_3_title": "El cálculo de los honorarios",
+    "req_3_text": "Porcentaje pactado en la nota de encargo y precio de la operación: «3 % sobre 230.000 €».",
+    "req_4_title": "La nota de encargo",
+    "req_4_text": "Su referencia y fecha, donde consta el porcentaje y quién paga.",
+    "req_5_title": "El cliente",
+    "req_5_text": "Quien encargó el servicio: el vendedor o el propietario. En alquileres de vivienda, los gastos de gestión corren a cargo del arrendador (Ley 12/2023).",
+    "req_6_title": "IVA",
+    "req_6_text": "El 21 % general sobre los honorarios.",
+    "what_to_include_outro": "Así el cliente comprueba el cálculo con su nota de encargo y paga en la notaría.",
+    "paper_label": "Factura de inmobiliaria · ejemplo",
+    "sample_breakdown_title": "Ejemplo de factura de inmobiliaria",
+    "sample_breakdown_intro": "Honorarios de venta de un piso de un particular en Alicante, al 3 % del precio de escritura. IVA al 21 %.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Honorarios de intermediación en compraventa, 3 % sobre 230.000 €",
+        "qty": "1",
+        "rate": "6.900,00 €",
+        "amount": "6.900,00 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "6.900,00 €",
+    "sample_breakdown_tax_label": "IVA 21 %",
+    "sample_breakdown_tax": "1.449,00 €",
+    "sample_breakdown_balance": "8.349,00 €",
+    "sample_breakdown_notes": "Inmueble: avenida de Maisonnave 22, 5.º A, Alicante, ref. catastral 9876543YH1597N0005XZ. Escritura de compraventa del 27 de noviembre de 2026. Nota de encargo NE-2026-044 del 3 de junio de 2026. Pago por transferencia en la notaría.",
+    "industry_notes_title": "Lo que conviene saber al facturar como inmobiliaria",
+    "industry_notes": [
+      {
+        "title": "Alquiler de vivienda",
+        "text": "Desde la Ley 12/2023, en los alquileres de vivienda los gastos de gestión inmobiliaria corren a cargo del arrendador. Factura al propietario, no al inquilino."
+      },
+      {
+        "title": "Registros autonómicos",
+        "text": "Algunas comunidades autónomas exigen inscribir a los agentes inmobiliarios en un registro propio. Si es tu caso, el número puede ir en las notas."
+      },
+      {
+        "title": "Retención",
+        "text": "A un particular nunca se le retiene. Si facturas a una empresa y tu alta es como profesional, la factura lleva retención de IRPF, que Invoicor no tiene: consúltalo con tu asesor."
+      }
+    ],
+    "mistakes_title": "Tres errores en las facturas de inmobiliaria",
+    "mistakes": [
+      {
+        "title": "Un importe sin cálculo",
+        "text": "«Honorarios: 6.900 €» no deja comprobar el porcentaje. Escribe base y porcentaje."
+      },
+      {
+        "title": "Cobrar al inquilino",
+        "text": "En alquiler de vivienda, los gastos de gestión los paga el arrendador desde 2023. Una factura al inquilino es un problema."
+      },
+      {
+        "title": "Sin nota de encargo",
+        "text": "Sin la referencia del encargo, cualquier discusión sobre el porcentaje no tiene apoyo."
+      }
+    ],
+    "tip_title": "Consejo para inmobiliarias",
+    "pro_tip": "Prepara la factura antes de la firma con el precio previsto y revísala con el de la escritura. En la notaría solo tienes que enviarla, y el cobro sale ese mismo día.",
+    "format_pdf_desc": "El PDF se ve igual en cualquier móvil, no se modifica por el camino y puedes enviarlo en el mismo correo que el presupuesto firmado o las fotos del trabajo.",
+    "faq_title": "Preguntas sobre la factura de inmobiliaria",
+    "faqs": [
+      {
+        "question": "¿Qué IVA llevan los honorarios de una inmobiliaria?",
+        "answer": "El 21 % general sobre los honorarios."
+      },
+      {
+        "question": "¿Quién paga los honorarios de un alquiler de vivienda?",
+        "answer": "Desde la Ley 12/2023, el arrendador. La factura va a su nombre."
+      },
+      {
+        "question": "¿Lleva retención?",
+        "answer": "A un particular, nunca. A una empresa, si facturas como profesional, sí, y Invoicor no tiene esa línea: consúltalo con tu asesor."
+      },
+      {
+        "question": "¿Puedo facturar un anticipo de honorarios?",
+        "answer": "Sí, con su factura de anticipo; su IVA se devenga al cobrarlo. La factura final descuenta lo cobrado."
+      },
+      {
+        "question": "¿Sirve un PDF?",
+        "answer": "Hoy un PDF sigue siendo una factura válida en España. La factura electrónica entre empresas será obligatoria el 6 de octubre de 2027 si facturas más de 8 millones de euros y el 6 de octubre de 2028 para el resto, y desde esa misma fecha los programas de facturación deben cumplir Verifactu (RDL 43/2026). Invoicor crea facturas en PDF, no facturas electrónicas ni registros Verifactu."
+      }
+    ],
+    "cta_title": "Crea tu factura de inmobiliaria",
+    "links_title": "Tipos de factura para inmobiliarias",
+    "related": [
+      {
+        "name": "Factura interiorista",
+        "slug": "factura-interiorista"
+      },
+      {
+        "name": "Factura reformas",
+        "slug": "factura-reformas"
+      }
+    ],
+    "invoice_types": ["factura-de-anticipo", "factura-de-venta"]
   }
 ]

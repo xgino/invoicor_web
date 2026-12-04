@@ -1,0 +1,441 @@
+[
+  {
+    "slug": "vad-ska-sta-pa-en-faktura",
+    "kind": "country",
+    "translation_of": "invoice-generator-sweden",
+    "country": "Sverige",
+    "title": "Vad ska stå på en faktura? Skatteverkets krav | Invoicor",
+    "meta_description": "Vad en faktura ska innehålla enligt momslagen: fullständig och förenklad faktura, gränsen 4 000 kr, F-skatt, omvänd moms och momssatser 2026.",
+    "h1": "Vad ska stå på en faktura?",
+    "subtitle": "Skatteverkets krav på en fullständig faktura, när en förenklad faktura räcker och vilka texter som måste stå med i särskilda fall.",
+    "answer": "En fullständig faktura ska ha fakturadatum, ett unikt löpnummer, ditt momsregistreringsnummer, säljarens och köparens namn och adress, vad som sålts och när, beskattningsunderlag och pris utan moms, momssats och momsbelopp. Är beloppet högst 4 000 kronor inklusive moms räcker en förenklad faktura. Vid omvänd betalningsskyldighet ska fakturan också ha texten \"Omvänd betalningsskyldighet\" och köparens momsregistreringsnummer.",
+    "preset": {
+      "currency": "SEK",
+      "tax_rate": 25,
+      "label": "Moms, normalsats: 25 %"
+    },
+    "checklist": [
+      {
+        "title": "Fakturadatum",
+        "text": "Datumet då fakturan utfärdas."
+      },
+      {
+        "title": "Ett unikt löpnummer",
+        "text": "Baserat på en eller flera serier, så att fakturan kan identifieras."
+      },
+      {
+        "title": "Ditt momsregistreringsnummer",
+        "text": "Till exempel SE556677889901: landskoden SE, organisations- eller personnumret och 01."
+      },
+      {
+        "title": "Köparens momsregistreringsnummer",
+        "text": "När köparen är skyldig att betala momsen (omvänd betalningsskyldighet)."
+      },
+      {
+        "title": "Säljarens och köparens namn och adress",
+        "text": "Fullständiga uppgifter för båda parter."
+      },
+      {
+        "title": "Vad som sålts",
+        "text": "Mängd och art av varorna, eller omfattning och art av tjänsterna."
+      },
+      {
+        "title": "Leveransdatum",
+        "text": "Eller datum för förskott eller a conto, om det kan fastställas och skiljer sig från fakturadatum."
+      },
+      {
+        "title": "Beskattningsunderlag och pris",
+        "text": "Per momssats eller undantag, pris per enhet utan moms och rabatter som inte ingår i enhetspriset."
+      },
+      {
+        "title": "Momssats och momsbelopp",
+        "text": "Den momssats som gäller och det momsbelopp som ska betalas."
+      }
+    ],
+    "sections": [
+      {
+        "id": "fullstandig-och-forenklad",
+        "heading": "Fullständig eller förenklad faktura",
+        "paragraphs": [
+          "Kraven i checklistan gäller en fullständig faktura och fungerar för alla försäljningar. Skatteverket tillåter en förenklad faktura i vissa fall, främst när det totala beloppet är högst 4 000 kronor inklusive moms. Den får också användas för ändringsfakturor, till exempel en kreditfaktura, och av företag som är befriade från moms på grund av låg omsättning.",
+          "En förenklad faktura får inte användas när köparen finns i ett annat EU-land och själv ska redovisa momsen där. Tänk också på köparen: över 4 000 kronor inklusive moms kan köparen inte dra av momsen på en förenklad faktura, så ett företag som köper av dig vill i regel ha en fullständig faktura."
+        ],
+        "table": [
+          ["Faktura", "När", "Vad den ska innehålla"],
+          ["Fullständig faktura", "Alltid tillåten", "Alla uppgifter i checklistan"],
+          [
+            "Förenklad faktura",
+            "Högst 4 000 kr inkl. moms, ändringsfakturor och momsbefriade småföretag",
+            "Fakturadatum, säljarens momsregistrerings-, person- eller organisationsnummer, vad som sålts och momsbeloppet (eller uppgifter så att det kan räknas fram)"
+          ],
+          [
+            "Ändringsfaktura (t.ex. kredit)",
+            "När en tidigare faktura ändras",
+            "En tydlig hänvisning till den ursprungliga fakturan och dess nummer, och de uppgifter som ändras"
+          ]
+        ]
+      },
+      {
+        "id": "sarskilda-texter",
+        "heading": "Texter som måste stå på fakturan i särskilda fall",
+        "paragraphs": [
+          "Vissa försäljningar kräver en uttrycklig upplysning på fakturan. Hos Invoicor skriver du sådana texter i anteckningsfältet, som skrivs ut på PDF:en."
+        ],
+        "points": [
+          {
+            "title": "Omvänd betalningsskyldighet",
+            "text": "Skriv \"Omvänd betalningsskyldighet\" eller \"Reverse charge\" och ange köparens momsregistreringsnummer. Det gäller till exempel byggtjänster till ett byggföretag i Sverige, samt viss skrot, utsläppsrätter och guld. Fakturor för bygg- och installationstjänster ska utfärdas senast vid utgången av andra månaden efter månaden då tjänsten utfördes."
+          },
+          {
+            "title": "Undantag från moms",
+            "text": "Hänvisa till bestämmelsen i momslagen eller mervärdesskattedirektivet, eller skriv \"Undantag från momsplikt\", vilket Skatteverket anser räcker."
+          },
+          {
+            "title": "Momsbefriad på grund av låg omsättning",
+            "text": "Är företagets årsomsättning i Sverige högst 120 000 kronor och du valt momsbefrielse tar du inte ut moms, men du måste skriva på fakturan att försäljningen är undantagen från momsplikt."
+          },
+          {
+            "title": "Självfakturering och vinstmarginalbeskattning",
+            "text": "Ställer köparen ut fakturan ska det stå \"Självfakturering\". Vid vinstmarginalbeskattning ska det stå till exempel \"Vinstmarginalbeskattning för begagnade varor\", och inget momsbelopp anges."
+          },
+          {
+            "title": "Fakturerar du i utländsk valuta",
+            "text": "Ska svensk moms redovisas måste momsbeloppet också anges i kronor."
+          }
+        ]
+      },
+      {
+        "id": "f-skatt",
+        "heading": "Måste \"Godkänd för F-skatt\" stå på fakturan?",
+        "paragraphs": [
+          "F-skatten finns inte med bland momslagens krav på fakturans innehåll, så en faktura blir inte ogiltig för momsen utan den. Men Skatteverket säger att du visar att du är godkänd genom att skriva det i offerten eller avtalet och \"Godkänd för F-skatt\" på varje faktura. Uppgiften spelar roll för din kund när du säljer tjänster: är du godkänd för F-skatt ska kunden inte dra skatt eller betala arbetsgivaravgifter på ersättningen. Saknar du F-skatt måste kunden normalt göra skatteavdrag.",
+          "Har du FA-skatt är det strängare. Du måste hänvisa skriftligt till din F-skatt i varje uppdrag, till exempel i offerten eller på fakturan. Gör du inte det gäller din A-skatt och kunden ska dra skatt. Återkallas godkännandet måste du ta bort uppgiften från dina fakturor och offerter."
+        ]
+      },
+      {
+        "id": "momssatser-2026",
+        "heading": "Momssatser 2026",
+        "paragraphs": [
+          "Normalsatsen är 25 procent och gäller nästan alla varor och tjänster. Livsmedel har tillfälligt sänkts från 12 till 6 procent från och med den 1 april 2026 till och med den 31 december 2027. Restaurang- och cateringtjänster ligger kvar på 12 procent, medan hämtmat räknas som livsmedel med 6 procent.",
+          "Invoicor använder en momssats per faktura och skriver alltid ut momsraden, även vid 0 %. Säljer du varor med olika momssatser gör du en faktura per momssats."
+        ],
+        "table": [
+          ["Momssats", "Exempel"],
+          [
+            "25 %",
+            "De flesta varor och tjänster, till exempel konsulttjänster, hantverkstjänster och godstransporter"
+          ],
+          [
+            "12 %",
+            "Restaurang- och cateringtjänster, hotellrum, camping och vissa reparationer (cyklar, skor, kläder)"
+          ],
+          [
+            "6 %",
+            "Livsmedel (från 1 april 2026 till och med 31 december 2027), böcker, tidningar, persontransporter inom Sverige och entré till konserter och teater"
+          ]
+        ]
+      },
+      {
+        "id": "offentlig-sektor-och-arkivering",
+        "heading": "Offentlig sektor och arkivering",
+        "paragraphs": [
+          "Säljer du till en myndighet, kommun eller region efter en offentlig upphandling som påbörjats den 1 april 2019 eller senare måste du skicka e-faktura enligt lagen (2018:1277) om elektroniska fakturor till följd av offentlig upphandling. Myndigheten för digital förvaltning (DIGG) rekommenderar formatet Peppol BIS Billing 3 via Peppol-nätverket. Invoicor skickar inte e-fakturor, så till offentliga kunder behöver du en Peppol-tjänst. Till företag och privatpersoner fungerar en PDF-faktura från Invoicor.",
+          "Du ska spara en kopia av varje faktura du utfärdar. Enligt bokföringslagen ska räkenskapsinformation bevaras till och med det sjunde året efter utgången av det kalenderår då räkenskapsåret avslutades. Fakturan ska vara läsbar och oförändrad hela tiden. Är du osäker på något i ditt fall, fråga din redovisningskonsult eller Skatteverket."
+        ]
+      }
+    ],
+    "sample": {
+      "title": "Exempelfaktura: webbkonsult, 25 % moms",
+      "intro": "En fullständig faktura från en enskild firma med F-skatt till ett aktiebolag.",
+      "body": "FAKTURA nr 2026-041\nFakturadatum: 2026-11-30\nLeveransdatum: november 2026\nFörfallodatum: 2026-12-30\n\nFrån: Lind Webb, Storgatan 4, 411 38 Göteborg\nMomsreg.nr: SE800101123401\nGodkänd för F-skatt\n\nTill: Bergström Bygg AB, Industrivägen 12, 721 30 Västerås\n\nWebbutveckling, 12 timmar x 950 kr = 11 400 kr\nInstallation av webbhotell, 1 st x 1 600 kr = 1 600 kr\n\nSumma exkl. moms: 13 000 kr\nMoms 25 %: 3 250 kr\nAtt betala: 16 250 kr\n\nBetala till bankgiro 123-4567, ange fakturanummer."
+    },
+    "sources": [
+      {
+        "title": "Skatteverket: Momslagens regler om fakturering",
+        "url": "https://www.skatteverket.se/foretag/moms/saljavarorochtjanster/momslagensregleromfakturering.4.58d555751259e4d66168000403.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Skatteverket: F-skatt och FA-skatt",
+        "url": "https://skatteverket.se/foretag/drivaforetag/startaochregistrera/fochfaskatt",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Skatteverket: Momssatser och undantag från moms",
+        "url": "https://www.skatteverket.se/foretag/moms/saljavarorochtjanster/momssatserochundantagfranmoms.4.58d555751259e4d66168000409.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Skatteverket: Livsmedelsmomsen sänks till 6 procent",
+        "url": "https://www.skatteverket.se/omoss/pressochmedia/nyheter/2026/nyheter/livsmedelsmomsensankstill6procent.5.70685bee19c85dd5dd0a3f.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Skatteverket: I vissa fall behöver du inte registrera ditt företag för moms",
+        "url": "https://www.skatteverket.se/foretag/moms/momsregistrering/ivissafallbehoverduinteregistreradittforetagformoms.4.3152d9ac158968eb8fd1efe.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Skatteverket: Momsregistreringsnummer (VAT-nummer) i EU-länderna",
+        "url": "https://www.skatteverket.se/foretag/moms/saljavarorochtjanster/forsaljningtillandraeulander/kontrolleramomsregistreringsnummervatnummer/momsregistreringsnummer.4.18e1b10334ebe8bc80002649.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "DIGG: Regler för e-handel och e-faktura",
+        "url": "https://digg.se/kunskap-och-stod/e-handel/lag-forordning-och-foreskrifter-for-e-handel/lag-forordning-och-foreskrifter-inom-e-handel-for-leverantorer-till-offentlig-sektor",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Riksdagen: Bokföringslag (1999:1078), 7 kap. 2 §",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/bokforingslag-19991078_sfs-1999-1078/",
+        "checked": "2026-11-29"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Är det olagligt att skicka en faktura utan \"Godkänd för F-skatt\"?",
+        "answer": "Nej, momslagens krav på fakturans innehåll nämner inte F-skatt. Skatteverket rekommenderar ändå att du skriver \"Godkänd för F-skatt\" på varje faktura, eftersom kunden då vet att den inte ska dra skatt. Har du FA-skatt måste du hänvisa skriftligt till F-skatten i varje uppdrag."
+      },
+      {
+        "question": "Hur stort belopp får en förenklad faktura gälla?",
+        "answer": "Högst 4 000 kronor inklusive moms. Förenklad faktura får även användas för ändringsfakturor och av företag som är momsbefriade på grund av låg omsättning, men inte till en köpare i ett annat EU-land som redovisar momsen där."
+      },
+      {
+        "question": "Måste fakturanumren komma i följd?",
+        "answer": "Numret ska vara unikt och bygga på en eller flera serier. Du kan alltså ha flera serier, till exempel en per år, så länge varje faktura går att identifiera. Invoicor föreslår nästa nummer automatiskt, även när du duplicerar en faktura."
+      },
+      {
+        "question": "Vilken moms gäller på mat 2026?",
+        "answer": "6 procent från och med den 1 april 2026 till och med den 31 december 2027. Mat som äts på plats på en restaurang eller ett café har 12 procent."
+      },
+      {
+        "question": "Kan jag skicka en PDF-faktura till en kommun?",
+        "answer": "Inte om köpet gjorts efter en offentlig upphandling som påbörjats den 1 april 2019 eller senare. Då krävs e-faktura, och DIGG rekommenderar Peppol BIS Billing 3. Invoicor skickar inte e-fakturor."
+      },
+      {
+        "question": "Hur länge ska jag spara mina fakturor?",
+        "answer": "Till och med det sjunde året efter utgången av det kalenderår då räkenskapsåret avslutades, enligt bokföringslagen. Fakturorna får sparas digitalt."
+      }
+    ],
+    "links": [
+      {
+        "title": "Skapa faktura gratis",
+        "href": "/sv/skapa-faktura"
+      },
+      {
+        "title": "Faktura med omvänd byggmoms",
+        "href": "/sv/mallar/omvand-byggmoms-faktura"
+      },
+      {
+        "title": "Faktura utan moms",
+        "href": "/sv/mallar/faktura-utan-moms"
+      },
+      {
+        "title": "Faktura för frilansare",
+        "href": "/sv/mallar/faktura-frilans"
+      },
+      {
+        "title": "Momsräknare",
+        "href": "/sv/verktyg/momsraknare"
+      }
+    ],
+    "labels": {
+      "eyebrow": "Fakturaregler",
+      "short": "Kort sagt",
+      "checklist": "Det här ska stå på fakturan",
+      "sample": "Exempelfaktura",
+      "faq": "Vanliga frågor",
+      "sources": "Källor",
+      "checked": "kontrollerad",
+      "links": "Läs också",
+      "cta": "Skapa faktura",
+      "hub": "Fakturaregler"
+    }
+  },
+  {
+    "slug": "omvand-betalningsskyldighet-faktura",
+    "kind": "topic",
+    "translation_of": "reverse-charge-invoice",
+    "country": "Sverige och EU",
+    "title": "Faktura med omvänd betalningsskyldighet till EU | Invoicor",
+    "meta_description": "Fakturera utan moms till ett företag i ett annat EU-land: båda momsnumren, ”omvänd betalningsskyldighet”, senast den 15:e och periodisk sammanställning.",
+    "h1": "Faktura med omvänd betalningsskyldighet till kunder i EU",
+    "subtitle": "När du inte tar ut moms av ett företag i ett annat EU-land, vad fakturan då ska innehålla och hur du kontrollerar kundens momsregistreringsnummer.",
+    "answer": "Säljer du tjänster till ett företag i ett annat EU-land, eller skickar varor dit, tar du oftast inte ut svensk moms: kunden betalar momsen i sitt land. Fakturan ska ha ditt och kundens momsregistreringsnummer, inget momsbelopp och, vid tjänster, uppgiften ”omvänd betalningsskyldighet”; vid varor en hänvisning till undantaget från skatteplikt. Du utfärdar fakturan senast den 15:e i månaden efter och redovisar försäljningen i momsdeklarationen och i en periodisk sammanställning.",
+    "preset": {
+      "currency": "EUR",
+      "tax_rate": 0,
+      "label": "Ingen moms: 0 %, med texten ”omvänd betalningsskyldighet”"
+    },
+    "checklist": [
+      {
+        "title": "Ditt momsregistreringsnummer",
+        "text": "Numret som börjar med SE (mervärdesskattelagen 17 kap. 24 § 3)."
+      },
+      {
+        "title": "Kundens momsregistreringsnummer",
+        "text": "När kunden är betalningsskyldig eller vid varuleverans till annat EU-land (24 § 4); kontrollera det i VIES."
+      },
+      {
+        "title": "Uppgiften ”omvänd betalningsskyldighet”",
+        "text": "När köparen är skyldig att betala momsen (24 § 14)."
+      },
+      {
+        "title": "Vid varor: hänvisning till undantaget",
+        "text": "Till bestämmelsen i momslagen eller mervärdesskattedirektivet, eller en annan uppgift om att leveransen är undantagen (24 § 13)."
+      },
+      {
+        "title": "Inget momsbelopp",
+        "text": "Momssats 0 %: kunden redovisar momsen i sitt land."
+      },
+      {
+        "title": "Utfärdad senast den 15:e i månaden efter",
+        "text": "För varor till annat EU-land och för tjänster som ska med i den periodiska sammanställningen (17 kap. 17 och 18 §§)."
+      },
+      {
+        "title": "Fullständig faktura",
+        "text": "Förenklad faktura får inte användas för varuleveranser till annat EU-land (17 kap. 27 §)."
+      }
+    ],
+    "sections": [
+      {
+        "id": "nar",
+        "heading": "När omvänd betalningsskyldighet gäller",
+        "paragraphs": [
+          "När du säljer de flesta tjänster till ett företag är tjänsten omsatt där kunden är etablerad. Finns kunden i ett annat EU-land är det kunden som betalar momsen där, och du skriver ingen svensk moms på fakturan. Skickar du varor till ett företag i ett annat EU-land är leveransen undantagen från skatteplikt, om kunden har ett giltigt momsregistreringsnummer i ett annat EU-land och varorna lämnar Sverige.",
+          "Det gäller bara försäljning mellan företag. Säljer du till privatpersoner i andra EU-länder gäller andra regler, ofta med tjänsten för en enda kontaktpunkt (OSS). Har kunden inget giltigt momsregistreringsnummer tar du i regel ut svensk moms som vid försäljning i Sverige."
+        ]
+      },
+      {
+        "id": "kontrollera",
+        "heading": "Kontrollera momsregistreringsnumret",
+        "paragraphs": [
+          "Kontrollera kundens momsregistreringsnummer i VIES, Europeiska kommissionens tjänst, innan du fakturerar utan moms. Är numret ogiltigt är det inte registrerat för handel inom EU, inte aktiverat eller finns inte. Spara resultatet, så att du kan visa det vid en kontroll."
+        ]
+      },
+      {
+        "id": "redovisa",
+        "heading": "Tidsgränser och periodisk sammanställning",
+        "paragraphs": [
+          "Fakturan ska utfärdas senast den 15:e i månaden efter den månad då leveransen eller tjänsten skedde. Försäljningen redovisar du i momsdeklarationen och i en periodisk sammanställning till Skatteverket: för varor varje kalendermånad, för tjänster varje kalenderkvartal, och varje månad om du säljer både varor och tjänster. För varor kan du begära kvartal om försäljningen inte överstiger 500 000 kronor exklusive moms per kvartal.",
+          "Den periodiska sammanställningen ska ha kommit in senast den 25:e i månaden efter perioden om du lämnar den elektroniskt, annars senast den 20:e. Fakturan kan du skicka som PDF: e-faktura krävs bara till offentlig sektor efter upphandling. På EU-nivå blir e-faktura och digital rapportering regel för handel mellan företag i olika EU-länder från den 1 juli 2030."
+        ]
+      },
+      {
+        "id": "byggmoms",
+        "heading": "Omvänd betalningsskyldighet inom Sverige",
+        "paragraphs": [
+          "Omvänd betalningsskyldighet finns också inom landet, till exempel för byggtjänster mellan företag i byggbranschen (omvänd byggmoms). Även då står ”omvänd betalningsskyldighet” och köparens momsregistreringsnummer på fakturan. Det fallet förklarar vi i mallen för omvänd byggmoms; den här sidan handlar om kunder i andra EU-länder."
+        ]
+      },
+      {
+        "id": "invoicor",
+        "heading": "I Invoicor och den kostnadsfria generatorn",
+        "paragraphs": [
+          "Lägg in ditt momsregistreringsnummer bland dina uppgifter och kundens bland kundens, sätt momssatsen till 0 % och skriv ”omvänd betalningsskyldighet” (vid varor: ”undantagen från skatteplikt, unionsintern leverans”) i anteckningarna. Knappen på den här sidan öppnar generatorn med 0 % redan inställt."
+        ]
+      }
+    ],
+    "sample": {
+      "title": "Exempel: faktura med omvänd betalningsskyldighet till ett tyskt företag",
+      "intro": "En frilansande utvecklare i Göteborg fakturerar ett företag i Berlin för apputveckling i november 2026.",
+      "body": "Lindqvist Utveckling\nAvenyn 10, 411 36 Göteborg\nMomsreg.nr: SE556677889901 · Godkänd för F-skatt\n\nTill: Nordlicht GmbH, Hauptstraße 5, 10115 Berlin, Tyskland\nMomsreg.nr: DE123456789\n\nFaktura nr 2026-0142\nFakturadatum: 2026-11-30\nPeriod: 3–28 november 2026\n\nApputveckling, november: 40 tim × 85,00 € = 3 400,00 €\n\nSumma exkl. moms: 3 400,00 €\nMoms 0 %: 0,00 €\nAtt betala: 3 400,00 €\n\nOmvänd betalningsskyldighet.\nFörfallodatum: 2026-12-30."
+    },
+    "sources": [
+      {
+        "title": "Mervärdesskattelag (2023:200), 17 kap. 17, 18, 24 och 27 §§ (riksdagen.se)",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/mervardesskattelag-2023200_sfs-2023-200/",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Skatteförfarandelag (2011:1244), 35 kap. Periodiska sammanställningar (riksdagen.se)",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/skatteforfarandelag-20111244_sfs-2011-1244/",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Skatteverket: momslagens regler om fakturering",
+        "url": "https://www.skatteverket.se/foretag/moms/saljavarorochtjanster/momslagensregleromfakturering.4.58d555751259e4d66168000403.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Skatteverket: kontrollera momsregistreringsnummer (VAT-nummer)",
+        "url": "https://www.skatteverket.se/foretag/moms/saljavarorochtjanster/forsaljningtillandraeulander/kontrolleramomsregistreringsnummervatnummer/momsregistreringsnummer.4.18e1b10334ebe8bc80002649.html",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Europeiska kommissionen: VIES",
+        "url": "https://ec.europa.eu/taxation_customs/vies/",
+        "checked": "2026-11-29"
+      },
+      {
+        "title": "Direktiv (EU) 2025/516 (moms i den digitala tidsåldern)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202500516",
+        "checked": "2026-11-29"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "När tar jag inte ut moms av en kund i EU?",
+        "answer": "När kunden är ett företag i ett annat EU-land med giltigt momsregistreringsnummer: för de flesta tjänster och för varor som skickas till kundens land."
+      },
+      {
+        "question": "Vad ska stå på fakturan?",
+        "answer": "Båda momsregistreringsnumren, inget momsbelopp och ”omvänd betalningsskyldighet”. Vid varor en hänvisning till att leveransen är undantagen från skatteplikt."
+      },
+      {
+        "question": "När ska fakturan utfärdas?",
+        "answer": "Senast den 15:e i månaden efter den månad då du levererade varorna eller utförde tjänsten."
+      },
+      {
+        "question": "Hur ofta lämnar jag periodisk sammanställning?",
+        "answer": "Varje månad för varor och varje kvartal för tjänster; säljer du båda, varje månad. Lämnas den elektroniskt ska den vara inne senast den 25:e."
+      },
+      {
+        "question": "Får jag skicka fakturan som PDF?",
+        "answer": "Ja. E-faktura krävs bara vid försäljning till offentlig sektor efter upphandling."
+      },
+      {
+        "question": "Gäller det kunder i Storbritannien, Norge eller Schweiz?",
+        "answer": "Nej, de ingår inte i EU:s momssystem. Då blir det ingen periodisk sammanställning; vad som gäller för tjänsten beror på reglerna för export."
+      }
+    ],
+    "links": [
+      {
+        "title": "Skapa faktura gratis",
+        "href": "/sv/skapa-faktura"
+      },
+      {
+        "title": "Vad ska stå på en faktura?",
+        "href": "/sv/vad-ska-sta-pa-en-faktura"
+      },
+      {
+        "title": "Faktura med omvänd byggmoms",
+        "href": "/sv/mallar/omvand-byggmoms-faktura"
+      },
+      {
+        "title": "Faktura utan moms",
+        "href": "/sv/mallar/faktura-utan-moms"
+      },
+      {
+        "title": "Kreditfaktura",
+        "href": "/sv/kreditfaktura"
+      },
+      {
+        "title": "Momsräknare",
+        "href": "/sv/verktyg/momsraknare"
+      }
+    ],
+    "labels": {
+      "eyebrow": "Fakturaregler",
+      "short": "Kort sagt",
+      "checklist": "Det här ska stå på fakturan",
+      "sample": "Exempelfaktura",
+      "faq": "Vanliga frågor",
+      "sources": "Källor",
+      "checked": "kontrollerad",
+      "links": "Läs också",
+      "cta": "Skapa faktura",
+      "hub": "Fakturaregler"
+    }
+  }
+]

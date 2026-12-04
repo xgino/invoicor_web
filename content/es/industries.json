@@ -1,1 +1,1564 @@
-[]
+[
+  {
+    "slug": "programa-facturacion-fontaneros",
+    "translation_of": "plumbers-hvac",
+    "industry": "Fontaneros",
+    "icon": "Droplets",
+    "color": "blue",
+    "title": "Programa de facturación para fontaneros | Invoicor",
+    "meta_description": "Programa de facturación para fontaneros: desplazamiento, mano de obra y material en líneas, IVA al 10 % o al 21 %, factura en PDF desde el iPhone.",
+    "badge_text": "Fontanería y calefacción",
+    "h1": "El programa de facturación del fontanero: la factura, antes de cerrar la caja de herramientas",
+    "subtitle": "Un aviso de urgencia se cobra mejor si la factura sale en el momento. Con Invoicor, fontaneros y técnicos de calefacción hacen la factura en el iPhone, con desplazamiento, horas y piezas en líneas separadas, mientras el cliente comprueba que ya no gotea. Pensado para autónomos que trabajan para particulares: Invoicor crea facturas en PDF, no presupuestos, facturas electrónicas ni registros Verifactu.",
+    "stats_label": "Fontaneros en resumen",
+    "industry_stats": [
+      {
+        "label": "IVA",
+        "value": "10 % en reparaciones de vivienda, 21 % si no"
+      },
+      {
+        "label": "Facturación",
+        "value": "Desplazamiento, horas, material"
+      },
+      {
+        "label": "Pago",
+        "value": "Sin efectivo para el 10 % desde diciembre de 2026"
+      }
+    ],
+    "industry_mistakes_title": "Errores frecuentes de los fontaneros",
+    "industry_mistake_1_title": "Aplicar el 10 % a una caldera nueva.",
+    "industry_mistake_1_text": "Cambiar una caldera o un termo en un piso de particular suena a reparación, pero si el aparato que aportas pasa del 40 % de la base, la factura va al 21 %. Calcula el porcentaje antes de facturar, no después de una inspección.",
+    "industry_mistake_2_title": "Cobrar en efectivo y facturar al 10 %.",
+    "industry_mistake_2_text": "Desde el 1 de diciembre de 2026, el tipo reducido de las obras en vivienda exige pago con tarjeta, transferencia, cheque nominativo o ingreso en tu cuenta. Si el cliente paga en billetes, la factura va al 21 %. Pon el medio de pago en las notas.",
+    "industry_mistake_3_title": "Un total sin detalle.",
+    "industry_mistake_3_text": "«Reparación: 180 €» invita a discutir. El desplazamiento, el tiempo y cada pieza en su línea muestran lo que pagó el cliente, y la fecha del aviso en las notas cumple el requisito de la fecha de la operación.",
+    "features_title": "Cómo facturan los fontaneros con Invoicor",
+    "feature_1_title": "Tus piezas y tarifas guardadas",
+    "feature_1_text": "Guarda una vez el desplazamiento, la hora de mano de obra, el suplemento de urgencia y tus piezas habituales: grifo, latiguillo, mecanismo de cisterna. En casa del cliente eliges los artículos, pones cantidades y Invoicor calcula base, IVA y total.",
+    "feature_2_title": "Fecha del aviso y medio de pago en las notas",
+    "feature_2_text": "Invoicor no tiene campo para la fecha del trabajo: escríbela en las notas con la dirección, el medio de pago y, si aplica el 10 %, que el cliente usa la vivienda para sí. El PDF imprime tu NIF en el campo «NIF/CIF» y tu logo en una de las 31 plantillas.",
+    "feature_3_title": "La revisión de cada año, duplicada",
+    "feature_3_text": "Las mismas calderas cada otoño: duplica la factura del año pasado, toma el número siguiente y cambias la fecha. Envía el PDF por correo, iMessage o WhatsApp y márcala como «Paid» cuando cobres.",
+    "expert_tip_title": "Consejo de profesional: fotografía la pieza que cambias",
+    "expert_tip_text": "Haz una foto del latiguillo reventado o del mecanismo roto antes de tirarlo y envíala con la factura. El cliente entiende por qué paga la pieza, y su seguro de hogar también si hubo daños por agua.",
+    "real_scenario_title": "Una cisterna que pierde en Valencia",
+    "real_scenario_text": "Una vecina de Valencia te llama porque la cisterna no deja de correr y los latiguillos del lavabo gotean. En dos horas y media está resuelto. Antes de irte abres Invoicor y eliges tus artículos: desplazamiento 30,00 €, mano de obra 2,5 h a 40,00 € (100,00 €), mecanismo de cisterna 24,00 € y dos latiguillos a 6,00 € (12,00 €). Base 166,00 €, con un material del 22 % de la base; IVA al 10 % 16,60 €; total 182,60 €. En las notas: fecha, dirección, pago con tarjeta y que el piso es su vivienda. Recibe el PDF antes de que cierres el armario del baño.",
+    "line_items_title": "Líneas habituales en una factura de fontanero",
+    "common_line_items": [
+      {
+        "name": "Desplazamiento",
+        "desc": "Fijo o por zona.",
+        "type": "Tarifa fija"
+      },
+      {
+        "name": "Mano de obra",
+        "desc": "Horas y precio por hora.",
+        "type": "Por hora"
+      },
+      {
+        "name": "Suplemento de urgencia",
+        "desc": "Noche, festivo, fin de semana.",
+        "type": "Tarifa fija"
+      },
+      {
+        "name": "Localización de fugas",
+        "desc": "Método y duración.",
+        "type": "Tarifa fija"
+      },
+      {
+        "name": "Grifería y latiguillos",
+        "desc": "Marca y modelo.",
+        "type": "Por unidad"
+      },
+      {
+        "name": "Termo o calentador",
+        "desc": "Capacidad, suministro e instalación.",
+        "type": "Por unidad"
+      },
+      {
+        "name": "Pequeño material",
+        "desc": "Juntas, teflón, racores.",
+        "type": "Material"
+      }
+    ],
+    "industry_glossary_title": "Vocabulario de fontanería",
+    "industry_glossary": [
+      {
+        "term": "Aviso",
+        "definition": "Una llamada de reparación a domicilio, a menudo urgente."
+      },
+      {
+        "term": "Latiguillo",
+        "definition": "El tubo flexible que une la toma de agua con el grifo o la cisterna."
+      },
+      {
+        "term": "Regla del 40 %",
+        "definition": "El material que aporta el profesional no puede superar el 40 % de la base para aplicar el 10 % en obras de vivienda."
+      },
+      {
+        "term": "Comunidad de propietarios",
+        "definition": "Puede tener el 10 % en la instalación común, con las mismas condiciones."
+      },
+      {
+        "term": "Factura simplificada",
+        "definition": "Una factura con menos datos, posible hasta 400 € IVA incluido, o 3.000 € en algunas actividades."
+      }
+    ],
+    "tax_or_compliance_title": "IVA, retenciones y Verifactu para fontaneros",
+    "tax_or_compliance_text": "El tipo general es el 21 % (art. 90 LIVA). El 10 % exige, según el art. 91.Uno.2.10º LIVA, una obra de renovación o reparación de una vivienda, un cliente particular que la usa para sí o una comunidad de propietarios, un edificio terminado al menos dos años antes y material aportado de como mucho el 40 % de la base. Desde el 1 de diciembre de 2026 (RDL 29/2026) alcanza también a la vivienda alquilada como residencia habitual y no vale con pago en efectivo. Un bar o una oficina no son vivienda: 21 %. Invoicor aplica un solo tipo de IVA por factura: una caldera al 21 % y una reparación al 10 % van en dos facturas. Si tributas en módulos y facturas a una empresa, debes aplicar una retención del 1 % (art. 95.6 RIRPF); Invoicor no la calcula, así que esta página está pensada para particulares, que nunca llevan retención. Hoy un PDF sigue siendo una factura válida en España. La factura electrónica entre empresas (Ley Crea y Crece, RD 238/2026) será obligatoria el 6 de octubre de 2027 si facturas más de 8 millones de euros y el 6 de octubre de 2028 para el resto; desde esa misma fecha, quien factura con un programa necesita uno adaptado a Verifactu (RDL 43/2026), también para las facturas a particulares. Invoicor crea facturas en PDF, no facturas electrónicas ni registros Verifactu. Esta página es para territorio común: el País Vasco y Navarra tienen sistemas propios, como TicketBAI. Conserva tus facturas al menos cuatro años, y seis a efectos mercantiles.",
+    "faq_title": "Preguntas de fontaneros",
+    "faqs": [
+      {
+        "question": "¿Para quién es Invoicor?",
+        "answer": "Para fontaneros autónomos y pequeñas empresas que facturan sobre todo a particulares, a menudo en el momento. Presupuestos, partes de trabajo y contabilidad siguen en tus otras herramientas, y desde el 6 de octubre de 2028 necesitarás un programa adaptado a Verifactu, que Invoicor no es."
+      },
+      {
+        "question": "¿Qué IVA lleva cambiar una caldera?",
+        "answer": "El 10 % si es una reparación de una vivienda que cumple las condiciones y la caldera que aportas no pasa del 40 % de la base, lo que en una caldera nueva casi nunca ocurre. Si no, el 21 %. Haz la cuenta con la base real o pregunta a tu asesor."
+      },
+      {
+        "question": "¿Puedo hacer un presupuesto con Invoicor?",
+        "answer": "No. Invoicor solo hace facturas. Haz el presupuesto con tu herramienta de siempre y cita su número en las notas de la factura, para que el cliente vea que las líneas coinciden."
+      },
+      {
+        "question": "El cliente compró el grifo: ¿qué facturo?",
+        "answer": "Solo la instalación, con «grifo aportado por el cliente» en la descripción. Lo que compra el cliente no cuenta para el 40 %."
+      },
+      {
+        "question": "¿Puedo poner un enlace de pago?",
+        "answer": "Sí. Pega tu enlace de PayPal, Stripe u otro y aparece en el PDF. Invoicor no cobra por ti ni se queda nada del importe."
+      }
+    ],
+    "cta_title": "Tu próxima factura de fontanero desde el iPhone.",
+    "related": [
+      {
+        "name": "Electricistas",
+        "slug": "programa-facturacion-electricistas"
+      },
+      {
+        "name": "Empresas de reformas",
+        "slug": "programa-facturacion-reformas"
+      }
+    ]
+  },
+  {
+    "slug": "programa-facturacion-electricistas",
+    "translation_of": "electricians",
+    "industry": "Electricistas",
+    "icon": "Zap",
+    "color": "yellow",
+    "title": "Programa de facturación para electricistas | Invoicor",
+    "meta_description": "Programa de facturación para electricistas: cuadro, mecanismos y horas en líneas, el 10 % solo si el material no pasa del 40 %. PDF desde el iPhone.",
+    "badge_text": "Electricistas e instaladores",
+    "h1": "El programa de facturación del electricista: factura cuando vuelve la luz",
+    "subtitle": "Un cuadro nuevo no se ve cuando se cierra la puerta del armario. Con Invoicor, los electricistas detallan material, puntos y horas en el iPhone y entregan la factura el mismo día. Pensado para autónomos que trabajan para particulares: Invoicor crea facturas en PDF, no presupuestos, certificados de instalación, facturas electrónicas ni registros Verifactu.",
+    "stats_label": "Electricistas en resumen",
+    "industry_stats": [
+      {
+        "label": "IVA",
+        "value": "21 %, o 10 % si cumple la regla del 40 %"
+      },
+      {
+        "label": "Facturación",
+        "value": "Por punto, por hora o cerrado"
+      },
+      {
+        "label": "Certificado",
+        "value": "CIE para instalaciones nuevas o modificadas"
+      }
+    ],
+    "industry_mistakes_title": "Errores frecuentes de los electricistas",
+    "industry_mistake_1_title": "Dar por hecho el 10 % en un cuadro nuevo.",
+    "industry_mistake_1_text": "En una reparación de vivienda el 10 % parece natural, pero un cuadro con diferenciales y magnetotérmicos suele superar el 40 % de la base. Si lo supera, el 10 % no se aplica a nada de la factura: toda va al 21 %.",
+    "industry_mistake_2_title": "Mezclar material y mano de obra en un precio.",
+    "industry_mistake_2_text": "«Cambio de cuadro: 650 €» no permite comprobar la regla del 40 % ni comparar con otro presupuesto. Separa el material de las horas y el cálculo queda a la vista.",
+    "industry_mistake_3_title": "Olvidar el trabajo que se añadió.",
+    "industry_mistake_3_text": "«Ya que estás, ponme un enchufe en la cocina.» Pídelo por mensaje y factúralo en su línea con la fecha, para que la factura cuadre con el presupuesto más lo que se pidió.",
+    "features_title": "Cómo facturan los electricistas con Invoicor",
+    "feature_1_title": "Puntos, cuadros y horas guardados",
+    "feature_1_text": "Guarda una vez el punto de luz, el enchufe, el cambio de cuadro, la hora de mano de obra y el desplazamiento. En la obra eliges artículos y cantidades, e Invoicor calcula base, IVA y total; tú compruebas el porcentaje de material.",
+    "feature_2_title": "Fecha y certificado en las notas",
+    "feature_2_text": "No hay campo para la fecha del trabajo: anótala en las notas con la dirección, la referencia del presupuesto y, si emites el certificado de instalación, su número. El PDF lleva tu logo en una de las 31 plantillas.",
+    "feature_3_title": "Pisos iguales del mismo propietario",
+    "feature_3_text": "Tres pisos iguales de un mismo propietario: duplica la factura, toma el número siguiente y cambias la dirección y las cantidades. Las facturas cobradas pasan a «Paid» y ves lo pendiente.",
+    "expert_tip_title": "Consejo de profesional: etiqueta el cuadro",
+    "expert_tip_text": "Deja rotulados los circuitos en la tapa del cuadro y menciónalo en las notas de la factura. El cliente sabe qué automático corresponde a la cocina, y tu teléfono está en el papel que guarda.",
+    "real_scenario_title": "Un cuadro nuevo en Sevilla",
+    "real_scenario_text": "En un piso de los años ochenta en Sevilla cambias el cuadro eléctrico y añades tres enchufes. Al terminar abres Invoicor: cuadro con diferenciales y magnetotérmicos 340,00 €, tres enchufes a 18,00 € (54,00 €), mano de obra 6 h a 38,00 € (228,00 €) y desplazamiento 30,00 €. Base 652,00 €. El material es el 60 % de la base, más del 40 %, así que la factura va al 21 %: IVA 136,92 €, total 788,92 €. En las notas, la fecha y el presupuesto. El cliente tiene el PDF antes de que guardes la escalera.",
+    "line_items_title": "Líneas habituales en una factura de electricista",
+    "common_line_items": [
+      {
+        "name": "Cambio de cuadro eléctrico",
+        "desc": "Diferenciales y magnetotérmicos.",
+        "type": "Precio cerrado"
+      },
+      {
+        "name": "Punto de luz o enchufe",
+        "desc": "Suministro e instalación.",
+        "type": "Por unidad"
+      },
+      {
+        "name": "Mano de obra",
+        "desc": "Horas y precio por hora.",
+        "type": "Por hora"
+      },
+      {
+        "name": "Búsqueda de avería",
+        "desc": "Duración y causa encontrada.",
+        "type": "Tarifa fija"
+      },
+      {
+        "name": "Cable y tubo",
+        "desc": "Sección y metros.",
+        "type": "Por metro"
+      },
+      {
+        "name": "Desplazamiento",
+        "desc": "Fijo o por zona.",
+        "type": "Tarifa fija"
+      },
+      {
+        "name": "Pequeño material",
+        "desc": "Regletas, cajas, tacos.",
+        "type": "Material"
+      }
+    ],
+    "industry_glossary_title": "Vocabulario del electricista",
+    "industry_glossary": [
+      {
+        "term": "Diferencial",
+        "definition": "El aparato que corta la corriente si hay una fuga a tierra."
+      },
+      {
+        "term": "Magnetotérmico",
+        "definition": "El automático que protege cada circuito de sobrecargas y cortocircuitos."
+      },
+      {
+        "term": "CIE",
+        "definition": "El certificado de instalación eléctrica que firma el instalador autorizado para dar de alta o modificar una instalación."
+      },
+      {
+        "term": "REBT",
+        "definition": "El Reglamento electrotécnico para baja tensión, la norma de las instalaciones."
+      },
+      {
+        "term": "Regla del 40 %",
+        "definition": "Para el 10 % en obras de vivienda, el material aportado no puede pasar del 40 % de la base."
+      }
+    ],
+    "tax_or_compliance_title": "IVA, retenciones y Verifactu para electricistas",
+    "tax_or_compliance_text": "El tipo general es el 21 %. El 10 % exige, según el art. 91.Uno.2.10º LIVA, una obra de renovación o reparación de una vivienda, un cliente particular que la usa para sí o una comunidad de propietarios, un edificio terminado al menos dos años antes y material aportado de como mucho el 40 % de la base. Desde el 1 de diciembre de 2026 (RDL 29/2026) alcanza también a la vivienda alquilada como residencia habitual y no vale con pago en efectivo. Un local comercial o una oficina van al 21 %. Invoicor aplica un solo tipo de IVA por factura. Si tributas en módulos y facturas a una empresa, debes aplicar una retención del 1 % (art. 95.6 RIRPF); Invoicor no la calcula, así que esta página está pensada para particulares, que nunca llevan retención. Hoy un PDF sigue siendo una factura válida en España. La factura electrónica entre empresas (Ley Crea y Crece, RD 238/2026) será obligatoria el 6 de octubre de 2027 si facturas más de 8 millones de euros y el 6 de octubre de 2028 para el resto; desde esa misma fecha, quien factura con un programa necesita uno adaptado a Verifactu (RDL 43/2026), también para las facturas a particulares. Invoicor crea facturas en PDF, no facturas electrónicas ni registros Verifactu. Esta página es para territorio común: el País Vasco y Navarra tienen sistemas propios, como TicketBAI. Conserva tus facturas al menos cuatro años, y seis a efectos mercantiles.",
+    "faq_title": "Preguntas de electricistas",
+    "faqs": [
+      {
+        "question": "¿Para quién es Invoicor?",
+        "answer": "Para electricistas autónomos y pequeñas empresas que facturan a particulares. Presupuestos, certificados de instalación y contabilidad siguen en tus otras herramientas, y desde el 6 de octubre de 2028 hará falta un programa adaptado a Verifactu."
+      },
+      {
+        "question": "¿Cómo sé si llego al 10 %?",
+        "answer": "Divide el material que aportas entre la base de la factura. Si pasa del 40 %, o si falta otra condición, toda la factura va al 21 %. Lo que compra el propio cliente no cuenta."
+      },
+      {
+        "question": "¿Puedo hacer el presupuesto con Invoicor?",
+        "answer": "No. Invoicor solo hace facturas. Haz el presupuesto con tu herramienta de siempre y cita su número en las notas de la factura, para que el cliente vea que las líneas coinciden."
+      },
+      {
+        "question": "El cliente compró las lámparas: ¿qué IVA pongo?",
+        "answer": "Facturas la instalación; si es una reparación de su vivienda y cumple las condiciones, al 10 %. Escribe «lámparas aportadas por el cliente» en la línea."
+      },
+      {
+        "question": "¿Puedo facturar en inglés a un cliente extranjero?",
+        "answer": "Sí. Invoicor hace facturas en 11 idiomas y 38 monedas. La app está en inglés; la factura sale en el idioma que elijas."
+      }
+    ],
+    "cta_title": "Tu próxima factura de electricista desde el iPhone.",
+    "related": [
+      {
+        "name": "Fontaneros",
+        "slug": "programa-facturacion-fontaneros"
+      },
+      {
+        "name": "Pintores",
+        "slug": "programa-facturacion-pintores"
+      }
+    ]
+  },
+  {
+    "slug": "programa-facturacion-pintores",
+    "translation_of": "painters",
+    "industry": "Pintores",
+    "icon": "Paintbrush",
+    "color": "blue",
+    "title": "Programa de facturación para pintores | Invoicor",
+    "meta_description": "Programa de facturación para pintores: preparación, paredes y techos por m², pintura aparte, IVA al 10 % en vivienda, factura en PDF desde el iPhone.",
+    "badge_text": "Pintores y decoradores",
+    "h1": "El programa de facturación del pintor: factura al recoger los plásticos",
+    "subtitle": "El cliente ve paredes limpias, no el lijado, el plaste y el encintado que llevaron medio día. Con Invoicor, los pintores detallan preparación, metros y pintura en el iPhone y entregan la factura al terminar. Pensado para autónomos que pintan para particulares y comunidades: Invoicor crea facturas en PDF, no presupuestos, facturas electrónicas ni registros Verifactu.",
+    "stats_label": "Pintores en resumen",
+    "industry_stats": [
+      {
+        "label": "IVA",
+        "value": "10 % en vivienda con condiciones, 21 % si no"
+      },
+      {
+        "label": "Facturación",
+        "value": "Por m² o por horas"
+      },
+      {
+        "label": "Material",
+        "value": "Casi siempre por debajo del 40 %"
+      }
+    ],
+    "industry_mistakes_title": "Errores frecuentes de los pintores",
+    "industry_mistake_1_title": "Esconder la preparación en el precio por metro.",
+    "industry_mistake_1_text": "Quitar gotelé, plastecer y lijar una pared en mal estado cuesta tanto como pintarla. Si va todo en un precio por metro, tu presupuesto parece caro al lado de uno que lo omite. Una línea de preparación muestra el trabajo real.",
+    "industry_mistake_2_title": "Medir a ojo.",
+    "industry_mistake_2_text": "Facturar 95 m² cuando el cliente mide 85 acaba en reclamación. Mide al terminar, aplica lo que diga tu presupuesto sobre huecos y envía la medición con la factura.",
+    "industry_mistake_3_title": "No apuntar el color.",
+    "industry_mistake_3_text": "Dentro de dos años el cliente querrá retocar una mancha. Si la referencia del color no está en ningún sitio, llamará a otro. Apunta marca, color y acabado por estancia.",
+    "features_title": "Cómo facturan los pintores con Invoicor",
+    "feature_1_title": "Metros y preparación guardados",
+    "feature_1_text": "Guarda una vez las paredes a dos manos por m², los techos, la preparación por horas, el quitado de gotelé y la protección. Tras medir, escribes los metros, también con decimales, e Invoicor calcula base, IVA y total.",
+    "feature_2_title": "Colores y fechas en las notas",
+    "feature_2_text": "No hay campo para la fecha de la obra: escribe en las notas el periodo, los colores por estancia, el medio de pago y que el cliente usa la vivienda para sí. El PDF lleva tu logo en una de las 31 plantillas.",
+    "feature_3_title": "Pisos de una misma administración",
+    "feature_3_text": "Mismo administrador, tres pisos que pintar: duplica la última factura, toma el número siguiente y cambias dirección y metros. Marca «Paid» lo cobrado.",
+    "expert_tip_title": "Consejo de profesional: deja un bote etiquetado",
+    "expert_tip_text": "Deja al cliente un bote cerrado con la estancia y el color escritos, y menciónalo en las notas de la factura. El retoque saldrá del mismo color, y la próxima obra será tuya.",
+    "real_scenario_title": "Salón y dormitorio en Madrid",
+    "real_scenario_text": "En un piso antiguo de Madrid has pintado el salón y un dormitorio en cuatro días. Al terminar abres Invoicor: preparación de paredes 6 h a 30,00 € (180,00 €), paredes a dos manos 85 m² a 7,50 € (637,50 €), techos 30 m² a 8,00 € (240,00 €) y pintura y material 160,00 €. Base 1.217,50 €, con un material del 13 % de la base; IVA al 10 % 121,75 €; total 1.339,25 €, por transferencia. En las notas: periodo, colores por estancia y que la vivienda es suya. Tiene el PDF antes de que quites el último plástico.",
+    "line_items_title": "Líneas habituales en una factura de pintor",
+    "common_line_items": [
+      {
+        "name": "Preparación de paredes",
+        "desc": "Plastecer, lijar, encintar.",
+        "type": "Por hora"
+      },
+      {
+        "name": "Quitar gotelé",
+        "desc": "Metros tratados.",
+        "type": "Por m²"
+      },
+      {
+        "name": "Paredes a dos manos",
+        "desc": "Tras medición, color por estancia.",
+        "type": "Por m²"
+      },
+      {
+        "name": "Techos",
+        "desc": "Tras medición.",
+        "type": "Por m²"
+      },
+      {
+        "name": "Puertas y carpintería",
+        "desc": "Lijado, imprimación, esmalte.",
+        "type": "Por unidad"
+      },
+      {
+        "name": "Protección y limpieza",
+        "desc": "Plásticos, cinta, retirada.",
+        "type": "Tarifa fija"
+      },
+      {
+        "name": "Pintura y material",
+        "desc": "Marca y cantidades.",
+        "type": "Material"
+      }
+    ],
+    "industry_glossary_title": "Vocabulario del pintor",
+    "industry_glossary": [
+      {
+        "term": "Gotelé",
+        "definition": "El acabado rugoso de pintura en gotas, muy común en pisos antiguos."
+      },
+      {
+        "term": "Plastecer",
+        "definition": "Rellenar grietas y agujeros con masilla antes de pintar."
+      },
+      {
+        "term": "Imprimación",
+        "definition": "La primera capa que fija el soporte e iguala su absorción."
+      },
+      {
+        "term": "Acabado",
+        "definition": "El aspecto de la pintura: mate, satinado o brillo."
+      },
+      {
+        "term": "Comunidad de propietarios",
+        "definition": "Puede facturarse al 10 % en zonas comunes de un edificio de viviendas, con las mismas condiciones."
+      }
+    ],
+    "tax_or_compliance_title": "IVA, retenciones y Verifactu para pintores",
+    "tax_or_compliance_text": "El tipo general es el 21 %. El 10 % exige, según el art. 91.Uno.2.10º LIVA, una obra de renovación o reparación de una vivienda, un cliente particular que la usa para sí o una comunidad de propietarios, un edificio terminado al menos dos años antes y material aportado de como mucho el 40 % de la base. Desde el 1 de diciembre de 2026 (RDL 29/2026) alcanza también a la vivienda alquilada como residencia habitual y no vale con pago en efectivo. En pintura el material rara vez llega al 40 %, así que el 10 % suele aplicarse en viviendas; en un local o una oficina, 21 %. Invoicor aplica un solo tipo de IVA por factura. Si tributas en módulos y facturas a una empresa, debes aplicar una retención del 1 % (art. 95.6 RIRPF); Invoicor no la calcula, así que esta página está pensada para particulares, que nunca llevan retención. Hoy un PDF sigue siendo una factura válida en España. La factura electrónica entre empresas (Ley Crea y Crece, RD 238/2026) será obligatoria el 6 de octubre de 2027 si facturas más de 8 millones de euros y el 6 de octubre de 2028 para el resto; desde esa misma fecha, quien factura con un programa necesita uno adaptado a Verifactu (RDL 43/2026), también para las facturas a particulares. Invoicor crea facturas en PDF, no facturas electrónicas ni registros Verifactu. Esta página es para territorio común: el País Vasco y Navarra tienen sistemas propios, como TicketBAI. Conserva tus facturas al menos cuatro años, y seis a efectos mercantiles.",
+    "faq_title": "Preguntas de pintores",
+    "faqs": [
+      {
+        "question": "¿Para quién es Invoicor?",
+        "answer": "Para pintores autónomos y pequeñas empresas que facturan a particulares y comunidades. Presupuestos y contabilidad siguen en tus otras herramientas, y desde el 6 de octubre de 2028 hará falta un programa adaptado a Verifactu."
+      },
+      {
+        "question": "¿Puedo facturar por metros?",
+        "answer": "Sí. Guarda «paredes a dos manos, por m²» y escribe los metros medidos, también con decimales. Invoicor calcula el importe; envía la medición con el PDF."
+      },
+      {
+        "question": "¿A nombre de quién facturo en una comunidad?",
+        "answer": "A nombre de la comunidad de propietarios, con su NIF y su dirección, aunque te pague el administrador. Indica la escalera o zona pintada en las notas."
+      },
+      {
+        "question": "¿Cómo descuento un anticipo?",
+        "answer": "La app no admite precios negativos: factura lo pendiente y cita la factura del anticipo en las notas. En el generador web gratis puedes restar el anticipo con una línea negativa."
+      },
+      {
+        "question": "¿Puedo hacer el presupuesto con Invoicor?",
+        "answer": "No. Invoicor solo hace facturas. Haz el presupuesto con tu herramienta de siempre y cita su número en las notas de la factura, para que el cliente vea que las líneas coinciden."
+      }
+    ],
+    "cta_title": "Tu próxima factura de pintor desde el iPhone.",
+    "related": [
+      {
+        "name": "Empresas de reformas",
+        "slug": "programa-facturacion-reformas"
+      },
+      {
+        "name": "Electricistas",
+        "slug": "programa-facturacion-electricistas"
+      }
+    ]
+  },
+  {
+    "slug": "programa-facturacion-carpinteros",
+    "translation_of": "carpenters",
+    "industry": "Carpinteros",
+    "icon": "Hammer",
+    "color": "orange",
+    "title": "Programa de facturación para carpinteros | Invoicor",
+    "meta_description": "Programa de facturación para carpinteros: anticipo al encargar, fabricación y montaje en líneas, el IVA del mueble a medida. PDF desde el iPhone.",
+    "badge_text": "Carpintería y ebanistería",
+    "h1": "El programa de facturación del carpintero: del taller al montaje, una factura clara",
+    "subtitle": "Un armario a medida se diseña, se fabrica en el taller y se monta en un día en casa del cliente. Con Invoicor, los carpinteros facturan el anticipo al encargar y el resto el día del montaje, desde el iPhone, con fabricación, montaje y herrajes en líneas separadas. Pensado para autónomos y pequeños talleres que trabajan para particulares: Invoicor crea facturas en PDF, no presupuestos, facturas electrónicas ni registros Verifactu.",
+    "stats_label": "Carpinteros en resumen",
+    "industry_stats": [
+      {
+        "label": "IVA",
+        "value": "21 % casi siempre en muebles a medida"
+      },
+      {
+        "label": "Facturación",
+        "value": "Precio cerrado y montaje por horas"
+      },
+      {
+        "label": "Anticipo",
+        "value": "Factura al cobrarlo"
+      }
+    ],
+    "industry_mistakes_title": "Errores frecuentes de los carpinteros",
+    "industry_mistake_1_title": "Fabricar sin anticipo.",
+    "industry_mistake_1_text": "La madera, los tableros y los herrajes se compran semanas antes del montaje. Si el cliente cambia de idea, se quedan en tu taller. Cobra un anticipo al encargar y haz su factura: su IVA se devenga al cobrarlo.",
+    "industry_mistake_2_title": "Poner el 10 % a un armario a medida.",
+    "industry_mistake_2_text": "Un mueble que fabricas y entregas es una entrega de bienes al 21 %. Incluso un armario empotrado dentro de una reforma solo puede ir al 10 % si el material aportado no pasa del 40 % de la base, y en carpintería casi siempre lo pasa.",
+    "industry_mistake_3_title": "Cambios sin dejar rastro.",
+    "industry_mistake_3_text": "«Al final, los frentes en roble.» Después del encargo cambia la madera y el tiempo. Pídelo por escrito y factura la diferencia en una línea con fecha.",
+    "features_title": "Cómo facturan los carpinteros con Invoicor",
+    "feature_1_title": "Fabricación, montaje y herrajes guardados",
+    "feature_1_text": "Guarda una vez la hora de montaje, el desplazamiento, la toma de medidas y tus herrajes habituales. El precio de fabricación del presupuesto lo escribes en una línea con su referencia. Invoicor calcula base, descuento, IVA y total.",
+    "feature_2_title": "Madera, acabado y cuidados en las notas",
+    "feature_2_text": "No hay campo para la fecha del montaje: escríbela en las notas con la madera, el acabado, cómo cuidarlo y la factura del anticipo. El PDF lleva tu logo en una de las 31 plantillas.",
+    "feature_3_title": "Del anticipo a la factura final",
+    "feature_3_text": "Duplica la factura del anticipo para preparar la final: toma el número siguiente, cambias las líneas y citas el anticipo en las notas. Las facturas cobradas pasan a «Paid».",
+    "expert_tip_title": "Consejo de profesional: escribe los cuidados",
+    "expert_tip_text": "Añade en las notas cómo cuidar el acabado, por ejemplo «aceitado: una mano de aceite al año». La factura es el papel que el cliente guarda: ahí encontrará la madera, los cuidados y tu teléfono para el siguiente encargo.",
+    "real_scenario_title": "Un armario empotrado en Zaragoza",
+    "real_scenario_text": "Para un piso de Zaragoza has fabricado un armario empotrado a medida, montado en un día. Al encargarlo facturaste un anticipo de 800,00 € de base. Al terminar el montaje abres Invoicor: armario empotrado según presupuesto, pendiente tras el anticipo, 1.300,00 €; montaje 6 h a 35,00 € (210,00 €). Base 1.510,00 €, IVA al 21 % 317,10 €, total 1.827,10 €. En las notas: el número de la factura del anticipo, la madera, el acabado y la fecha del montaje. El cliente tiene el PDF mientras cargas la furgoneta.",
+    "line_items_title": "Líneas habituales en una factura de carpintero",
+    "common_line_items": [
+      {
+        "name": "Mueble o armario a medida",
+        "desc": "Según presupuesto, madera y acabado.",
+        "type": "Precio cerrado"
+      },
+      {
+        "name": "Montaje",
+        "desc": "Ajuste y fijación en casa del cliente.",
+        "type": "Por hora"
+      },
+      {
+        "name": "Toma de medidas",
+        "desc": "Visita y croquis.",
+        "type": "Tarifa fija"
+      },
+      {
+        "name": "Puertas de paso",
+        "desc": "Suministro y colocación.",
+        "type": "Por unidad"
+      },
+      {
+        "name": "Reparación y ajuste",
+        "desc": "Puertas que rozan, cajones.",
+        "type": "Por hora"
+      },
+      {
+        "name": "Desplazamiento",
+        "desc": "Fijo o por zona.",
+        "type": "Tarifa fija"
+      },
+      {
+        "name": "Herrajes",
+        "desc": "Bisagras, guías, tiradores.",
+        "type": "Material"
+      }
+    ],
+    "industry_glossary_title": "Vocabulario de carpintería",
+    "industry_glossary": [
+      {
+        "term": "Armario empotrado",
+        "definition": "Un armario construido en un hueco de la pared, a medida."
+      },
+      {
+        "term": "Frente",
+        "definition": "La puerta o el frontal de cajón de un mueble, su parte más visible."
+      },
+      {
+        "term": "Tablero",
+        "definition": "La placa de madera o aglomerado con la que se fabrican cuerpos y estantes."
+      },
+      {
+        "term": "Anticipo",
+        "definition": "Un pago antes de fabricar; necesita su propia factura y su IVA se devenga al cobrarlo."
+      },
+      {
+        "term": "Entrega de bienes",
+        "definition": "La venta de un objeto, como un mueble, frente a una obra; suele ir al 21 %."
+      }
+    ],
+    "tax_or_compliance_title": "IVA, anticipos y Verifactu para carpinteros",
+    "tax_or_compliance_text": "Un mueble a medida que fabricas y entregas va al 21 % (art. 90 LIVA). El 10 % de las obras de vivienda solo cabe en una renovación o reparación que cumpla todas las condiciones, incluido que el material aportado no pase del 40 % de la base, y desde el 1 de diciembre de 2026 sin pago en efectivo. El anticipo lleva su factura y su IVA se devenga al cobrarlo (art. 75.Dos LIVA). Invoicor aplica un solo tipo de IVA por factura. Si tributas en módulos y facturas a una empresa, debes aplicar una retención del 1 % (art. 95.6 RIRPF); Invoicor no la calcula, así que esta página está pensada para particulares, que nunca llevan retención. Hoy un PDF sigue siendo una factura válida en España. La factura electrónica entre empresas (Ley Crea y Crece, RD 238/2026) será obligatoria el 6 de octubre de 2027 si facturas más de 8 millones de euros y el 6 de octubre de 2028 para el resto; desde esa misma fecha, quien factura con un programa necesita uno adaptado a Verifactu (RDL 43/2026), también para las facturas a particulares. Invoicor crea facturas en PDF, no facturas electrónicas ni registros Verifactu. Esta página es para territorio común: el País Vasco y Navarra tienen sistemas propios, como TicketBAI. Conserva tus facturas al menos cuatro años, y seis a efectos mercantiles.",
+    "faq_title": "Preguntas de carpinteros",
+    "faqs": [
+      {
+        "question": "¿Para quién es Invoicor?",
+        "answer": "Para carpinteros autónomos y pequeños talleres que facturan encargos a particulares. Diseño, despiece, presupuestos y contabilidad siguen en tus otras herramientas, y desde el 6 de octubre de 2028 hará falta un programa adaptado a Verifactu."
+      },
+      {
+        "question": "¿Cómo hago la factura final después del anticipo?",
+        "answer": "La app no admite precios negativos: factura lo pendiente y cita la factura del anticipo en las notas. En el generador web gratis puedes restar el anticipo con una línea negativa."
+      },
+      {
+        "question": "¿Un armario empotrado puede ir al 10 %?",
+        "answer": "Solo si es parte de una renovación o reparación de vivienda que cumple todas las condiciones y el material que aportas no pasa del 40 % de la base. En un armario a medida, el material suele pasarlo: 21 %. Consúltalo con tu asesor."
+      },
+      {
+        "question": "¿Puedo hacer el presupuesto con Invoicor?",
+        "answer": "No. Invoicor solo hace facturas. Haz el presupuesto con tu herramienta de siempre y cita su número en las notas de la factura, para que el cliente vea que las líneas coinciden."
+      },
+      {
+        "question": "¿Puedo aplicar un descuento?",
+        "answer": "Sí, en porcentaje o en importe fijo sobre la factura. Se aplica antes del IVA y el total se recalcula."
+      }
+    ],
+    "cta_title": "Tu próxima factura de carpintero desde el iPhone.",
+    "related": [
+      {
+        "name": "Empresas de reformas",
+        "slug": "programa-facturacion-reformas"
+      },
+      {
+        "name": "Pintores",
+        "slug": "programa-facturacion-pintores"
+      }
+    ]
+  },
+  {
+    "slug": "programa-facturacion-reformas",
+    "translation_of": "general-contractors",
+    "industry": "Empresas de reformas",
+    "icon": "Hammer",
+    "color": "orange",
+    "title": "Programa de facturación para reformas | Invoicor",
+    "meta_description": "Programa de facturación para reformas: mano de obra y material en líneas, la regla del 40 %, anticipos e inversión del sujeto pasivo. PDF en iPhone.",
+    "badge_text": "Reformas y pequeñas obras",
+    "h1": "El programa de facturación para reformas: el 10 % con las cuentas a la vista",
+    "subtitle": "En una reforma de vivienda, la diferencia entre el 10 % y el 21 % está en la factura: quién es el cliente, cuánto material aportas y cómo te paga. Con Invoicor, los autónomos y pequeñas empresas de reformas separan mano de obra y material en el iPhone y entregan la factura al terminar cada obra. Invoicor crea facturas en PDF, no presupuestos, certificaciones de obra, facturas electrónicas ni registros Verifactu.",
+    "stats_label": "Reformas en resumen",
+    "industry_stats": [
+      {
+        "label": "IVA",
+        "value": "10 % con condiciones, 21 % si no"
+      },
+      {
+        "label": "Material",
+        "value": "Como mucho el 40 % de la base para el 10 %"
+      },
+      {
+        "label": "Subcontratas",
+        "value": "Inversión del sujeto pasivo"
+      }
+    ],
+    "industry_mistakes_title": "Errores frecuentes en las facturas de reformas",
+    "industry_mistake_1_title": "Calcular el 40 % al final.",
+    "industry_mistake_1_text": "Si el material que aportas pasa del 40 % de la base, el 10 % se cae para toda la factura. Calcúlalo antes de cerrar el presupuesto, con el material separado de la mano de obra, y deja que el cliente compre lo que prefiera elegir él: lo que compra no cuenta.",
+    "industry_mistake_2_title": "Olvidar el medio de pago.",
+    "industry_mistake_2_text": "Desde el 1 de diciembre de 2026, el 10 % en obras de vivienda exige tarjeta, transferencia, cheque nominativo o ingreso en tu cuenta. Una reforma pagada en efectivo va al 21 %. Escribe en las notas cómo se pagó.",
+    "industry_mistake_3_title": "Facturar IVA a la constructora.",
+    "industry_mistake_3_text": "Si trabajas como subcontrata de otra empresa en una obra, a menudo se aplica la inversión del sujeto pasivo: sin IVA en tu factura y con la mención correspondiente. Una factura con IVA se devuelve y el cobro espera.",
+    "features_title": "Cómo facturan las reformas con Invoicor",
+    "feature_1_title": "Partidas y materiales guardados",
+    "feature_1_text": "Guarda una vez la demolición, el alicatado por m², la fontanería, la hora de oficial y tus materiales habituales. En cada obra eliges las partidas y pones cantidades; Invoicor calcula base, IVA y total, y tú ves el peso del material.",
+    "feature_2_title": "Condiciones del 10 % en las notas",
+    "feature_2_text": "Escribe en las notas que el cliente usa la vivienda para sí, la antigüedad del edificio, el porcentaje de material y el medio de pago. El PDF imprime tu NIF en «NIF/CIF» y tu logo en una de las 31 plantillas.",
+    "feature_3_title": "Una factura por fase",
+    "feature_3_text": "Invoicor no hace certificaciones acumuladas. En una obra larga, factura cada fase terminada duplicando la anterior: toma el número siguiente y citas las fases ya facturadas en las notas. Marca «Paid» lo cobrado.",
+    "expert_tip_title": "Consejo de profesional: deja que el cliente compre los sanitarios",
+    "expert_tip_text": "Si el cliente elige y compra él mismo los sanitarios o la grifería en la tienda, ese material no cuenta para el 40 %. Díselo al presupuestar: muchas reformas llegan así al 10 % sin cambiar nada más.",
+    "real_scenario_title": "Un baño reformado en Málaga",
+    "real_scenario_text": "En un piso de los años setenta en Málaga has convertido la bañera en ducha y renovado el baño en dos semanas. Al terminar abres Invoicor: demolición y desescombro 620,00 €, instalación de fontanería 780,00 €, alicatado y solado 26 m² a 42,00 € 1.092,00 €, colocación de sanitarios y mampara 688,00 €; y de material, azulejos y material de agarre 720,00 €, plato de ducha y mampara 560,00 €, sanitarios y grifería 440,00 €. Base 4.900,00 €; el material es el 35 % de la base, así que se cumple la regla del 40 %. IVA al 10 % 490,00 €, total 5.390,00 €, por transferencia. En las notas: periodo de la obra, que la vivienda es suya, el porcentaje de material y el medio de pago. Recibe el PDF el mismo día de la entrega.",
+    "line_items_title": "Líneas habituales en una factura de reformas",
+    "common_line_items": [
+      {
+        "name": "Demolición y desescombro",
+        "desc": "Con retirada de escombros.",
+        "type": "Precio cerrado"
+      },
+      {
+        "name": "Fontanería",
+        "desc": "Tomas, desagües, instalación.",
+        "type": "Precio cerrado"
+      },
+      {
+        "name": "Alicatado y solado",
+        "desc": "Metros y formato de la pieza.",
+        "type": "Por m²"
+      },
+      {
+        "name": "Electricidad",
+        "desc": "Puntos y mecanismos.",
+        "type": "Por unidad"
+      },
+      {
+        "name": "Mano de obra de oficial",
+        "desc": "Horas y precio por hora.",
+        "type": "Por hora"
+      },
+      {
+        "name": "Contenedor",
+        "desc": "Días de alquiler.",
+        "type": "Por día"
+      },
+      {
+        "name": "Materiales aportados",
+        "desc": "Separados para la regla del 40 %.",
+        "type": "Material"
+      }
+    ],
+    "industry_glossary_title": "Vocabulario de las reformas",
+    "industry_glossary": [
+      {
+        "term": "Regla del 40 %",
+        "definition": "El material aportado por quien hace la obra no puede pasar del 40 % de la base para aplicar el 10 %."
+      },
+      {
+        "term": "Inversión del sujeto pasivo",
+        "definition": "En ciertas obras subcontratadas, es la empresa que contrata quien declara el IVA."
+      },
+      {
+        "term": "Certificación de obra",
+        "definition": "El documento de avance de una obra grande; Invoicor no lo hace."
+      },
+      {
+        "term": "Comunidad de propietarios",
+        "definition": "Puede tener el 10 % en obras de zonas comunes de un edificio de viviendas."
+      },
+      {
+        "term": "Anticipo",
+        "definition": "Un pago antes de empezar; necesita su propia factura."
+      }
+    ],
+    "tax_or_compliance_title": "IVA, subcontratas y Verifactu en reformas",
+    "tax_or_compliance_text": "El tipo general es el 21 %. El 10 % exige, según el art. 91.Uno.2.10º LIVA, una obra de renovación o reparación de una vivienda, un cliente particular que la usa para sí o una comunidad de propietarios, un edificio terminado al menos dos años antes y material aportado de como mucho el 40 % de la base. Desde el 1 de diciembre de 2026 (RDL 29/2026) alcanza también a la vivienda alquilada como residencia habitual y no vale con pago en efectivo. Si falla una condición, toda la factura va al 21 %. Como subcontrata de otra empresa en una obra, puede aplicarse la inversión del sujeto pasivo (art. 84.Uno.2.f LIVA): elige 0 % en Invoicor y escribe la mención en las notas. Invoicor aplica un solo tipo de IVA por factura. Si tributas en módulos y facturas a una empresa, debes aplicar una retención del 1 % (art. 95.6 RIRPF); Invoicor no la calcula, así que esta página está pensada para particulares, que nunca llevan retención. Hoy un PDF sigue siendo una factura válida en España. La factura electrónica entre empresas (Ley Crea y Crece, RD 238/2026) será obligatoria el 6 de octubre de 2027 si facturas más de 8 millones de euros y el 6 de octubre de 2028 para el resto; desde esa misma fecha, quien factura con un programa necesita uno adaptado a Verifactu (RDL 43/2026), también para las facturas a particulares. Invoicor crea facturas en PDF, no facturas electrónicas ni registros Verifactu. Esta página es para territorio común: el País Vasco y Navarra tienen sistemas propios, como TicketBAI. Conserva tus facturas al menos cuatro años, y seis a efectos mercantiles.",
+    "faq_title": "Preguntas de empresas de reformas",
+    "faqs": [
+      {
+        "question": "¿Para quién es Invoicor?",
+        "answer": "Para autónomos y pequeñas empresas de reformas que facturan obras a particulares. Las obras grandes con certificaciones, retenciones de garantía y factura electrónica para empresas necesitan un programa de construcción, que Invoicor no es."
+      },
+      {
+        "question": "¿Cómo calculo si el material pasa del 40 %?",
+        "answer": "Divide el material que aportas entre la base: en el ejemplo, 1.720,00 € entre 4.900,00 € da un 35 %. Lo que compra el cliente no cuenta. Si dudas de cómo valorarlo, pregunta a tu asesor."
+      },
+      {
+        "question": "¿Cómo facturo como subcontrata?",
+        "answer": "Si se aplica la inversión del sujeto pasivo, sin IVA: elige 0 % y escribe «Inversión del sujeto pasivo, art. 84.Uno.2.f LIVA» en las notas. El PDF muestra «IVA (0%)», que la mención explica."
+      },
+      {
+        "question": "¿Puedo hacer el presupuesto con Invoicor?",
+        "answer": "No. Invoicor solo hace facturas. Haz el presupuesto con tu herramienta de siempre y cita su número en las notas de la factura, para que el cliente vea que las líneas coinciden."
+      },
+      {
+        "question": "¿Cómo descuento el anticipo en la factura final?",
+        "answer": "La app no admite precios negativos: factura lo pendiente y cita la factura del anticipo en las notas. En el generador web gratis puedes restarlo con una línea negativa."
+      }
+    ],
+    "cta_title": "Tu próxima factura de reforma desde el iPhone.",
+    "related": [
+      {
+        "name": "Fontaneros",
+        "slug": "programa-facturacion-fontaneros"
+      },
+      {
+        "name": "Carpinteros",
+        "slug": "programa-facturacion-carpinteros"
+      }
+    ]
+  },
+  {
+    "slug": "programa-facturacion-cerrajeros",
+    "translation_of": "locksmiths",
+    "industry": "Cerrajeros",
+    "icon": "KeyRound",
+    "color": "yellow",
+    "title": "Programa de facturación para cerrajeros | Invoicor",
+    "meta_description": "Programa de facturación para cerrajeros: aperturas, suplementos de noche y bombines en líneas, factura en PDF en el rellano. Desde el iPhone.",
+    "badge_text": "Cerrajería",
+    "h1": "El programa de facturación del cerrajero: la factura en el rellano, a las dos de la mañana",
+    "subtitle": "Una apertura de urgencia se hace en minutos, y el cliente, a esas horas, quiere ver por escrito qué paga. Con Invoicor, los cerrajeros hacen la factura en el iPhone en la puerta, con apertura, suplemento y bombín en líneas separadas. Pensado para autónomos que atienden avisos de particulares: Invoicor crea facturas en PDF, no presupuestos, facturas electrónicas ni registros Verifactu.",
+    "stats_label": "Cerrajeros en resumen",
+    "industry_stats": [
+      {
+        "label": "IVA",
+        "value": "21 % en la mayoría de servicios"
+      },
+      {
+        "label": "Facturación",
+        "value": "Apertura, suplemento, material"
+      },
+      {
+        "label": "Urgencias",
+        "value": "Suplemento anunciado por teléfono"
+      }
+    ],
+    "industry_mistakes_title": "Errores frecuentes de los cerrajeros",
+    "industry_mistake_1_title": "Un suplemento que el cliente no conocía.",
+    "industry_mistake_1_text": "Si el recargo de noche o de festivo aparece por primera vez en la factura, la discusión está servida, y puede acabar en una hoja de reclamaciones. Dilo por teléfono y ponlo en su propia línea, con la hora del aviso.",
+    "industry_mistake_2_title": "Un importe redondo sin detalle.",
+    "industry_mistake_2_text": "«Servicio cerrajería: 260 €» a medianoche parece arbitrario. La apertura, el suplemento y el bombín por separado, cada uno con su precio, convierten una queja en un pago.",
+    "industry_mistake_3_title": "Facturar a la aseguradora sin sus datos.",
+    "industry_mistake_3_text": "Cuando paga el seguro de hogar, la factura va a nombre de quien te encarga el servicio, con el número de siniestro. Pregunta a quién facturar antes de empezar, no al día siguiente.",
+    "features_title": "Cómo facturan los cerrajeros con Invoicor",
+    "feature_1_title": "Tus servicios guardados",
+    "feature_1_text": "Guarda una vez la apertura de puerta, el suplemento nocturno y festivo, el desplazamiento y tus bombines y cerraduras habituales. En el rellano eliges los artículos y la factura está lista en un minuto.",
+    "feature_2_title": "Hora del aviso y siniestro en las notas",
+    "feature_2_text": "Escribe en las notas la fecha y hora del aviso, la dirección y, si interviene un seguro, el número de siniestro. El PDF lleva tu logo en una de las 31 plantillas y se envía por WhatsApp o correo desde la puerta.",
+    "feature_3_title": "Lo pendiente, a la vista",
+    "feature_3_text": "Marca como «Paid» lo cobrado en el momento; lo que paga una aseguradora queda pendiente y lo ves en la lista. Si cobras con tarjeta o enlace, pega tu enlace de pago en la factura.",
+    "expert_tip_title": "Consejo de profesional: deja las llaves contadas",
+    "expert_tip_text": "Al cambiar un bombín, escribe en la descripción cuántas llaves entregas y el modelo. Si el cliente pide copias o pierde una, todo está en la factura que guardó, con tu teléfono.",
+    "real_scenario_title": "Una puerta cerrada de madrugada en Valladolid",
+    "real_scenario_text": "A la una de la madrugada, un vecino de Valladolid se ha quedado fuera con las llaves dentro. Abres sin dañar la puerta y, a petición suya, cambias el bombín por uno de seguridad. En el rellano abres Invoicor: apertura de puerta 90,00 €, suplemento nocturno 40,00 € y bombín de seguridad con cinco llaves 85,00 €. Base 215,00 €, IVA al 21 % 45,15 €, total 260,15 €. En las notas, la hora del aviso y la dirección. Paga con tarjeta y tiene el PDF antes de cerrar la puerta.",
+    "line_items_title": "Líneas habituales en una factura de cerrajero",
+    "common_line_items": [
+      {
+        "name": "Apertura de puerta",
+        "desc": "Sin daños, tipo de cerradura.",
+        "type": "Tarifa fija"
+      },
+      {
+        "name": "Suplemento nocturno o festivo",
+        "desc": "Hora del aviso.",
+        "type": "Tarifa fija"
+      },
+      {
+        "name": "Cambio de bombín",
+        "desc": "Modelo y número de llaves.",
+        "type": "Por unidad"
+      },
+      {
+        "name": "Cerradura de seguridad",
+        "desc": "Suministro e instalación.",
+        "type": "Por unidad"
+      },
+      {
+        "name": "Copia de llaves",
+        "desc": "Tipo de llave.",
+        "type": "Por unidad"
+      },
+      {
+        "name": "Desplazamiento",
+        "desc": "Fijo o por zona.",
+        "type": "Tarifa fija"
+      },
+      {
+        "name": "Mano de obra",
+        "desc": "Horas y precio por hora.",
+        "type": "Por hora"
+      }
+    ],
+    "industry_glossary_title": "Vocabulario de cerrajería",
+    "industry_glossary": [
+      {
+        "term": "Bombín",
+        "definition": "El cilindro de la cerradura donde entra la llave; se cambia sin cambiar la cerradura."
+      },
+      {
+        "term": "Apertura sin daños",
+        "definition": "Abrir una puerta sin romper la cerradura ni el marco."
+      },
+      {
+        "term": "Puerta blindada",
+        "definition": "Una puerta reforzada con chapa y varios puntos de cierre."
+      },
+      {
+        "term": "Hoja de reclamaciones",
+        "definition": "El impreso oficial que el consumidor puede pedir para quejarse ante la autoridad de consumo."
+      },
+      {
+        "term": "Número de siniestro",
+        "definition": "La referencia del parte del seguro de hogar; va en la factura cuando paga la aseguradora."
+      }
+    ],
+    "tax_or_compliance_title": "IVA, consumo y Verifactu para cerrajeros",
+    "tax_or_compliance_text": "Las aperturas y los servicios de cerrajería van, en general, al 21 %. Un cambio de cerradura dentro de una reparación de vivienda solo puede ir al 10 % si cumple todas las condiciones del art. 91.Uno.2.10º LIVA, incluido que el material no pase del 40 % de la base, cosa rara con un bombín de seguridad: consulta tu caso con tu asesor. Invoicor aplica un solo tipo de IVA por factura. Las normas de consumo de cada comunidad autónoma regulan los precios a la vista, el presupuesto previo y las hojas de reclamaciones; revisa las de la tuya. Si tributas en módulos y facturas a una empresa, debes aplicar una retención del 1 % (art. 95.6 RIRPF); Invoicor no la calcula, así que esta página está pensada para particulares, que nunca llevan retención. Hoy un PDF sigue siendo una factura válida en España. La factura electrónica entre empresas (Ley Crea y Crece, RD 238/2026) será obligatoria el 6 de octubre de 2027 si facturas más de 8 millones de euros y el 6 de octubre de 2028 para el resto; desde esa misma fecha, quien factura con un programa necesita uno adaptado a Verifactu (RDL 43/2026), también para las facturas a particulares. Invoicor crea facturas en PDF, no facturas electrónicas ni registros Verifactu. Esta página es para territorio común: el País Vasco y Navarra tienen sistemas propios, como TicketBAI. Conserva tus facturas al menos cuatro años, y seis a efectos mercantiles.",
+    "faq_title": "Preguntas de cerrajeros",
+    "faqs": [
+      {
+        "question": "¿Para quién es Invoicor?",
+        "answer": "Para cerrajeros autónomos que atienden avisos de particulares y facturan en el momento. Gestión de avisos, presupuestos y contabilidad siguen en otras herramientas, y desde el 6 de octubre de 2028 hará falta un programa adaptado a Verifactu."
+      },
+      {
+        "question": "¿Qué IVA lleva una apertura de puerta?",
+        "answer": "En general el 21 % (art. 90 LIVA). Si crees que tu servicio entra en el 10 % de las reparaciones de vivienda, comprueba todas las condiciones con tu asesor."
+      },
+      {
+        "question": "¿Cómo facturo un servicio que paga el seguro?",
+        "answer": "A nombre de quien te encarga el trabajo, cliente o aseguradora, con el número de siniestro en las notas. Si facturas a una empresa y estás en módulos, tu actividad puede llevar retención del 1 %, que Invoicor no calcula: consúltalo."
+      },
+      {
+        "question": "¿Puedo cobrar con tarjeta en la puerta?",
+        "answer": "Invoicor no cobra, pero puedes pegar tu enlace de pago en la factura o usar tu datáfono y marcar la factura como «Paid»."
+      },
+      {
+        "question": "¿Puedo hacer el presupuesto con Invoicor?",
+        "answer": "No. Invoicor solo hace facturas. Haz el presupuesto con tu herramienta de siempre y cita su número en las notas de la factura, para que el cliente vea que las líneas coinciden."
+      }
+    ],
+    "cta_title": "Tu próxima factura de cerrajero desde el iPhone.",
+    "related": [
+      {
+        "name": "Fontaneros",
+        "slug": "programa-facturacion-fontaneros"
+      },
+      {
+        "name": "Electricistas",
+        "slug": "programa-facturacion-electricistas"
+      }
+    ]
+  },
+  {
+    "slug": "programa-facturacion-jardineros",
+    "translation_of": "landscaping-lawn-care",
+    "industry": "Jardineros",
+    "icon": "Leaf",
+    "color": "green",
+    "title": "Programa de facturación para jardineros | Invoicor",
+    "meta_description": "Programa de facturación para jardineros: cuota mensual por duplicado, podas y retirada de restos en líneas, plantas al 10 % aparte. PDF en iPhone.",
+    "badge_text": "Jardinería y paisajismo",
+    "h1": "El programa de facturación del jardinero: la factura del mes en un minuto",
+    "subtitle": "La mayoría de tus clientes paga lo mismo cada mes, con algún extra cuando toca podar. Con Invoicor, los jardineros duplican la factura del mes anterior en el iPhone, cambian las fechas y añaden los extras. Pensado para autónomos que cuidan jardines de particulares y comunidades: Invoicor crea facturas en PDF; no envía facturas automáticas ni hace facturas electrónicas o registros Verifactu.",
+    "stats_label": "Jardineros en resumen",
+    "industry_stats": [
+      {
+        "label": "IVA",
+        "value": "21 % en servicios, 10 % en plantas vendidas"
+      },
+      {
+        "label": "Facturación",
+        "value": "Cuota mensual o por visita"
+      },
+      {
+        "label": "Retención",
+        "value": "Ninguna, tampoco en módulos"
+      }
+    ],
+    "industry_mistakes_title": "Errores frecuentes de los jardineros",
+    "industry_mistake_1_title": "Plantas y servicio en la misma factura.",
+    "industry_mistake_1_text": "La venta de plantas vivas va al 10 % y el mantenimiento al 21 %. Invoicor aplica un solo tipo por factura, y con dos tipos uno de los importes saldría mal: haz dos facturas, o pregunta a tu asesor si las plantas forman parte del servicio.",
+    "industry_mistake_2_title": "La poda extra sin facturar.",
+    "industry_mistake_2_text": "«Ya que vienes, poda el seto del fondo.» Son dos horas más y una carga de restos. Si no entran en la cuota, van en su línea con la fecha.",
+    "industry_mistake_3_title": "Facturar al presidente de la comunidad.",
+    "industry_mistake_3_text": "La factura va a nombre de la comunidad de propietarios, con su NIF, aunque te pague el administrador. Una factura a nombre del presidente no le sirve a nadie.",
+    "features_title": "Cómo facturan los jardineros con Invoicor",
+    "feature_1_title": "La cuota del mes por duplicado",
+    "feature_1_text": "Invoicor no crea facturas recurrentes: cada mes duplicas la anterior, toma el número siguiente y cambias el mes y las fechas de visita. Así una factura mensual es cuestión de un minuto.",
+    "feature_2_title": "Tus trabajos guardados",
+    "feature_2_text": "Guarda la visita de mantenimiento, la hora de poda, la retirada de restos, el tratamiento y el desbroce. Para extras, los eliges y escribes la cantidad; Invoicor calcula base, IVA y total.",
+    "feature_3_title": "Lo cobrado y lo pendiente",
+    "feature_3_text": "Marca como «Paid» lo que cobras y ve en la lista qué clientes deben el mes. Envía el PDF por correo o WhatsApp, con tu logo en una de las 31 plantillas.",
+    "expert_tip_title": "Consejo de profesional: deja escrito qué incluye la cuota",
+    "expert_tip_text": "Escribe en las notas qué incluye la cuota mensual: siega, riego, limpieza de hojas. Cuando llegue la primera poda grande, el cliente sabrá que es un extra porque ya lo leyó en cada factura.",
+    "real_scenario_title": "El chalé de cada mes en Murcia",
+    "real_scenario_text": "Llevas el jardín de un chalé en Murcia con cuatro visitas al mes. A final de mes abres Invoicor, duplicas la factura de octubre y cambias las fechas: mantenimiento 4 visitas a 45,00 € (180,00 €), poda del seto del fondo 2 h a 25,00 € (50,00 €) y retirada de restos 20,00 €. Base 250,00 €, IVA al 21 % 52,50 €, total 302,50 €. En las notas, las fechas de las visitas y qué incluye la cuota. El cliente tiene el PDF el último día del mes.",
+    "line_items_title": "Líneas habituales en una factura de jardinero",
+    "common_line_items": [
+      {
+        "name": "Mantenimiento mensual",
+        "desc": "Visitas y fechas.",
+        "type": "Cuota mensual"
+      },
+      {
+        "name": "Siega de césped",
+        "desc": "Superficie.",
+        "type": "Por visita"
+      },
+      {
+        "name": "Poda de setos o árboles",
+        "desc": "Metros o ejemplares.",
+        "type": "Por hora"
+      },
+      {
+        "name": "Desbroce",
+        "desc": "Superficie de la parcela.",
+        "type": "Por m²"
+      },
+      {
+        "name": "Tratamiento fitosanitario",
+        "desc": "Producto y zona.",
+        "type": "Tarifa fija"
+      },
+      {
+        "name": "Retirada de restos",
+        "desc": "Viajes o volumen.",
+        "type": "Tarifa fija"
+      },
+      {
+        "name": "Plantas",
+        "desc": "Venta aparte, al 10 %.",
+        "type": "Por unidad"
+      }
+    ],
+    "industry_glossary_title": "Vocabulario de jardinería",
+    "industry_glossary": [
+      {
+        "term": "Desbroce",
+        "definition": "Quitar la maleza y la vegetación que ha crecido sin control en una parcela."
+      },
+      {
+        "term": "Escarificar",
+        "definition": "Peinar el césped para quitar el musgo y la hierba muerta."
+      },
+      {
+        "term": "Riego por goteo",
+        "definition": "Un sistema que aporta el agua gota a gota al pie de cada planta."
+      },
+      {
+        "term": "Cuota mensual",
+        "definition": "Un precio fijo por el mantenimiento de cada mes, llueva o no."
+      },
+      {
+        "term": "Comunidad de propietarios",
+        "definition": "Cliente habitual de jardinería; la factura va a su nombre y con su NIF."
+      }
+    ],
+    "tax_or_compliance_title": "IVA, retenciones y Verifactu para jardineros",
+    "tax_or_compliance_text": "El mantenimiento de jardines va al 21 % (art. 90 LIVA), también en una vivienda: no suele cumplir las condiciones del 10 % de las obras de renovación. La venta de flores y plantas vivas va al 10 %. Invoicor aplica un solo tipo de IVA por factura: plantas al 10 % y servicio al 21 % van en dos facturas. La jardinería no lleva retención de IRPF: a un particular nunca se le retiene, y la del 1 % de los módulos no incluye esta actividad. Hoy un PDF sigue siendo una factura válida en España. La factura electrónica entre empresas (Ley Crea y Crece, RD 238/2026) será obligatoria el 6 de octubre de 2027 si facturas más de 8 millones de euros y el 6 de octubre de 2028 para el resto; desde esa misma fecha, quien factura con un programa necesita uno adaptado a Verifactu (RDL 43/2026), también para las facturas a particulares. Invoicor crea facturas en PDF, no facturas electrónicas ni registros Verifactu. Esta página es para territorio común: el País Vasco y Navarra tienen sistemas propios, como TicketBAI. Conserva tus facturas al menos cuatro años, y seis a efectos mercantiles.",
+    "faq_title": "Preguntas de jardineros",
+    "faqs": [
+      {
+        "question": "¿Para quién es Invoicor?",
+        "answer": "Para jardineros autónomos que facturan cada mes a particulares y comunidades. Rutas, planificación y contabilidad siguen en tus otras herramientas, y desde el 6 de octubre de 2028 hará falta un programa adaptado a Verifactu."
+      },
+      {
+        "question": "¿Invoicor envía la factura mensual solo?",
+        "answer": "No, no hay facturas programadas. Duplica la del mes anterior y cambia las fechas: copia cliente, líneas y notas con el número siguiente."
+      },
+      {
+        "question": "¿Qué IVA lleva el mantenimiento de un jardín?",
+        "answer": "El 21 %. La venta de plantas sueltas va al 10 %; si las plantas forman parte del servicio, el tipo puede ser otro, pregunta a tu asesor."
+      },
+      {
+        "question": "¿Lleva retención la factura de un jardinero?",
+        "answer": "No. A un particular nunca se le retiene, y la retención del 1 % de los módulos no incluye la jardinería."
+      },
+      {
+        "question": "¿Cómo facturo a una comunidad?",
+        "answer": "A nombre de la comunidad de propietarios, con su NIF y su dirección. Cita el contrato en las notas, con el periodo y las zonas cuidadas."
+      }
+    ],
+    "cta_title": "Tu próxima factura de jardinería desde el iPhone.",
+    "related": [
+      {
+        "name": "Empresas de limpieza",
+        "slug": "programa-facturacion-empresas-limpieza"
+      },
+      {
+        "name": "Empresas de reformas",
+        "slug": "programa-facturacion-reformas"
+      }
+    ]
+  },
+  {
+    "slug": "programa-facturacion-empresas-limpieza",
+    "translation_of": "cleaning-services",
+    "industry": "Empresas de limpieza",
+    "icon": "Home",
+    "color": "teal",
+    "title": "Programa de facturación para empresas de limpieza | Invoicor",
+    "meta_description": "Programa de facturación para limpieza: hogares, comunidades y pisos turísticos, una factura al mes por duplicado, IVA al 21 %. PDF desde el iPhone.",
+    "badge_text": "Limpieza",
+    "h1": "El programa de facturación para limpieza: una factura al mes, cada limpieza con su fecha",
+    "subtitle": "Tus clientes fijos esperan una factura al mes con cada visita, y los propietarios de pisos turísticos, cada salida. Con Invoicor, las empresas y autónomos de limpieza duplican la factura del mes anterior en el iPhone y cambian fechas y cantidades. Invoicor crea facturas en PDF; no envía facturas automáticas, no organiza turnos y no hace facturas electrónicas ni registros Verifactu.",
+    "stats_label": "Limpieza en resumen",
+    "industry_stats": [
+      {
+        "label": "IVA",
+        "value": "21 % en hogares, comunidades y oficinas"
+      },
+      {
+        "label": "Facturación",
+        "value": "Por hora, por servicio o cuota mensual"
+      },
+      {
+        "label": "Retención",
+        "value": "Ninguna"
+      }
+    ],
+    "industry_mistakes_title": "Errores frecuentes en las facturas de limpieza",
+    "industry_mistake_1_title": "Poner el 10 % por ser una vivienda.",
+    "industry_mistake_1_text": "Que limpies un piso no baja el IVA al 10 %: ese tipo es para obras de renovación o reparación de viviendas, y una limpieza no lo es. Hogares, comunidades y oficinas van al 21 %.",
+    "industry_mistake_2_title": "Una factura sin fechas.",
+    "industry_mistake_2_text": "«Limpieza noviembre: 563 €» no permite al propietario cuadrar las reservas ni a ti contar los servicios. Pon cada limpieza con su fecha, o el número de salidas en la línea y las fechas en las notas.",
+    "industry_mistake_3_title": "Los extras olvidados.",
+    "industry_mistake_3_text": "Ropa de cama, cristales, limpieza a fondo: si no los apuntas el día que los haces, a fin de mes no estarán en la factura.",
+    "features_title": "Cómo facturan las empresas de limpieza con Invoicor",
+    "feature_1_title": "Tus servicios guardados",
+    "feature_1_text": "Guarda una vez la hora de limpieza, la limpieza de salida de un piso turístico, el cambio de ropa, los cristales y la limpieza a fondo. A fin de mes pones las cantidades e Invoicor calcula base, IVA y total.",
+    "feature_2_title": "El mes siguiente por duplicado",
+    "feature_2_text": "Invoicor no crea facturas recurrentes: duplica la del mes anterior, toma el número siguiente y cambias el mes y las cantidades. Una factura por cliente en pocos minutos.",
+    "feature_3_title": "Lo pendiente, a la vista",
+    "feature_3_text": "Marca como «Paid» lo cobrado y ve qué propietarios deben el mes. Envía el PDF por correo o WhatsApp, con tu logo en una de las 31 plantillas.",
+    "expert_tip_title": "Consejo de profesional: una nota por salida",
+    "expert_tip_text": "En pisos turísticos, apunta cada salida el mismo día en una nota del móvil con la fecha y los extras. A fin de mes copias las fechas en las notas de la factura y no se queda ninguna limpieza sin cobrar.",
+    "real_scenario_title": "Pisos turísticos en Alicante",
+    "real_scenario_text": "Limpias los apartamentos turísticos de un propietario en Alicante. A final de mes duplicas su factura de octubre en Invoicor y cambias las cantidades: 11 limpiezas de salida a 35,00 € (385,00 €), 11 cambios de ropa de cama a 8,00 € (88,00 €) y una limpieza a fondo 90,00 €. Base 563,00 €, IVA al 21 % 118,23 €, total 681,23 €. En las notas, la fecha de cada salida. El propietario cuadra el PDF con sus reservas en cinco minutos.",
+    "line_items_title": "Líneas habituales en una factura de limpieza",
+    "common_line_items": [
+      {
+        "name": "Limpieza por horas",
+        "desc": "Horas y precio por hora.",
+        "type": "Por hora"
+      },
+      {
+        "name": "Limpieza de salida",
+        "desc": "Piso turístico, fecha de cada salida.",
+        "type": "Por servicio"
+      },
+      {
+        "name": "Cambio de ropa de cama",
+        "desc": "Número de camas.",
+        "type": "Por servicio"
+      },
+      {
+        "name": "Limpieza de cristales",
+        "desc": "Ventanas o metros.",
+        "type": "Tarifa fija"
+      },
+      {
+        "name": "Limpieza a fondo o de fin de obra",
+        "desc": "Metros o horas.",
+        "type": "Tarifa fija"
+      },
+      {
+        "name": "Comunidad de propietarios",
+        "desc": "Escaleras, portal, garaje, frecuencia.",
+        "type": "Cuota mensual"
+      },
+      {
+        "name": "Productos especiales",
+        "desc": "Si se facturan aparte.",
+        "type": "Material"
+      }
+    ],
+    "industry_glossary_title": "Vocabulario de la limpieza",
+    "industry_glossary": [
+      {
+        "term": "Limpieza de salida",
+        "definition": "La limpieza de un piso turístico entre la salida de un huésped y la llegada del siguiente."
+      },
+      {
+        "term": "Limpieza de fin de obra",
+        "definition": "La limpieza a fondo tras una reforma; va al 21 % aunque la obra fuera al 10 %."
+      },
+      {
+        "term": "Comunidad de propietarios",
+        "definition": "Cliente habitual; la factura va a su nombre y NIF, no al del administrador."
+      },
+      {
+        "term": "Cuota mensual",
+        "definition": "Un precio fijo al mes por una frecuencia pactada."
+      },
+      {
+        "term": "Factura simplificada",
+        "definition": "Una factura con menos datos, posible hasta 400 € IVA incluido."
+      }
+    ],
+    "tax_or_compliance_title": "IVA, retenciones y Verifactu en limpieza",
+    "tax_or_compliance_text": "La limpieza va al 21 % (art. 90 LIVA), en hogares, comunidades y oficinas; la limpieza de fin de obra también, aunque la reforma fuera al 10 %. La limpieza no lleva la retención del 15 % ni la del 1 %, y a los particulares nunca se les retiene. Si contratas a personas, la nómina y la Seguridad Social van aparte, no en Invoicor. Hoy un PDF sigue siendo una factura válida en España. La factura electrónica entre empresas (Ley Crea y Crece, RD 238/2026) será obligatoria el 6 de octubre de 2027 si facturas más de 8 millones de euros y el 6 de octubre de 2028 para el resto; desde esa misma fecha, quien factura con un programa necesita uno adaptado a Verifactu (RDL 43/2026), también para las facturas a particulares. Invoicor crea facturas en PDF, no facturas electrónicas ni registros Verifactu. Esta página es para territorio común: el País Vasco y Navarra tienen sistemas propios, como TicketBAI. Conserva tus facturas al menos cuatro años, y seis a efectos mercantiles.",
+    "faq_title": "Preguntas de empresas de limpieza",
+    "faqs": [
+      {
+        "question": "¿Para quién es Invoicor?",
+        "answer": "Para autónomos y pequeñas empresas de limpieza que facturan a hogares, comunidades y propietarios de pisos turísticos. Turnos, rutas y contabilidad siguen en otras herramientas, y desde el 6 de octubre de 2028 hará falta un programa adaptado a Verifactu."
+      },
+      {
+        "question": "¿Qué IVA lleva una factura de limpieza?",
+        "answer": "El 21 % para hogares, comunidades y oficinas. Que el servicio se preste en una vivienda no lo baja al 10 %."
+      },
+      {
+        "question": "¿Lleva retención de IRPF?",
+        "answer": "No. La limpieza no lleva la retención del 15 % ni la del 1 %, y a los particulares nunca se les retiene."
+      },
+      {
+        "question": "¿Invoicor envía las facturas mensuales solo?",
+        "answer": "No, no hay facturas programadas. Duplica la del mes anterior y cambia las cantidades: copia cliente, líneas y notas con el número siguiente."
+      },
+      {
+        "question": "¿Puedo poner un enlace de pago?",
+        "answer": "Sí, pega tu enlace de PayPal, Stripe u otro y aparece en el PDF. Invoicor no se queda nada del importe."
+      }
+    ],
+    "cta_title": "Tu próxima factura de limpieza desde el iPhone.",
+    "related": [
+      {
+        "name": "Jardineros",
+        "slug": "programa-facturacion-jardineros"
+      },
+      {
+        "name": "Pintores",
+        "slug": "programa-facturacion-pintores"
+      }
+    ]
+  },
+  {
+    "slug": "programa-facturacion-fotografos",
+    "translation_of": "photographers-videographers",
+    "industry": "Fotógrafos",
+    "icon": "Camera",
+    "color": "purple",
+    "title": "Programa de facturación para fotógrafos | Invoicor",
+    "meta_description": "Programa de facturación para fotógrafos: señal al reservar, reportaje, álbum y segundo fotógrafo en líneas, IVA al 21 %, PDF con tu logo desde el iPhone.",
+    "badge_text": "Fotografía y vídeo",
+    "h1": "El programa de facturación del fotógrafo: una factura tan cuidada como tus fotos",
+    "subtitle": "Tus clientes juzgan tu trabajo por la imagen, y la factura es lo último que reciben de ti. Con Invoicor, los fotógrafos facturan la señal al reservar y el resto al entregar, desde el iPhone, con su logo en una plantilla cuidada. Invoicor crea facturas en PDF, con un tipo de IVA por factura; no hace presupuestos, facturas electrónicas ni registros Verifactu.",
+    "stats_label": "Fotógrafos en resumen",
+    "industry_stats": [
+      {
+        "label": "IVA",
+        "value": "21 %, también en bodas"
+      },
+      {
+        "label": "Retención",
+        "value": "Ninguna en el epígrafe de fotografía"
+      },
+      {
+        "label": "Reserva",
+        "value": "Señal con su propia factura"
+      }
+    ],
+    "industry_mistakes_title": "Errores frecuentes de los fotógrafos",
+    "industry_mistake_1_title": "Cobrar la señal sin factura.",
+    "industry_mistake_1_text": "La señal que fija la fecha de una boda es un pago anticipado: necesita su factura y su IVA se devenga al cobrarla. Sin factura, ni tú ni la pareja sabéis después qué quedó pagado.",
+    "industry_mistake_2_title": "Poner el 10 % por ser arte.",
+    "industry_mistake_2_text": "El 10 % de las obras de arte entregadas por su autor es un caso estrecho. Reportajes de boda, sesiones y encargos de empresa van al 21 %.",
+    "industry_mistake_3_title": "Restar la señal sin explicarla.",
+    "industry_mistake_3_text": "Una factura final que resta una cantidad sin decir de qué factura viene confunde a la pareja y a cualquier asesor. Cita el número y la fecha de la factura de la señal.",
+    "features_title": "Cómo facturan los fotógrafos con Invoicor",
+    "feature_1_title": "Tus paquetes guardados",
+    "feature_1_text": "Guarda una vez tus paquetes de boda, sesiones, el segundo fotógrafo, los álbumes y el desplazamiento. Para cada pareja eliges el paquete y ajustas la descripción; Invoicor calcula base, descuento, IVA y total.",
+    "feature_2_title": "Tu logo en una de las 31 plantillas",
+    "feature_2_text": "Elige una plantilla que encaje con tu estilo y añade tu logo. Anota en las notas la fecha de la boda, el plazo de entrega y el uso privado de las fotos. Para clientes de fuera, la factura sale en inglés u otro de sus 11 idiomas.",
+    "feature_3_title": "Señal, resto y enlace de pago",
+    "feature_3_text": "Duplica la factura de la señal para hacer la final: toma el número siguiente. Pega tu enlace de PayPal o Stripe y aparece en el PDF; Invoicor no toca el dinero. Marca «Paid» lo cobrado.",
+    "expert_tip_title": "Consejo de profesional: la galería al cobrar",
+    "expert_tip_text": "Envía una selección en baja resolución con la factura final y la galería completa al recibir el pago, y dilo en las notas. Es cordial, claro, y el pago llega antes.",
+    "real_scenario_title": "El resto de una boda en Toledo",
+    "real_scenario_text": "Fotografiaste una boda en un cigarral de Toledo; al reservar facturaste una señal de 500,00 € de base. Con la galería lista abres Invoicor: reportaje de boda completo, pendiente tras la señal, 1.300,00 €; álbum de 30 × 30 280,00 €; segundo fotógrafo 350,00 €. Base 1.930,00 €, IVA al 21 % 405,30 €, total 2.335,30 €. En las notas: el número de la factura de la señal, la fecha de la boda y el uso privado de las fotos. La pareja recibe el PDF con el enlace a la selección.",
+    "line_items_title": "Líneas habituales en una factura de fotógrafo",
+    "common_line_items": [
+      {
+        "name": "Reportaje de boda",
+        "desc": "Horas de cobertura y fotos entregadas.",
+        "type": "Precio cerrado"
+      },
+      {
+        "name": "Sesión de retrato o familia",
+        "desc": "Lugar y duración.",
+        "type": "Precio cerrado"
+      },
+      {
+        "name": "Segundo fotógrafo",
+        "desc": "Horas.",
+        "type": "Precio cerrado"
+      },
+      {
+        "name": "Vídeo de boda",
+        "desc": "Duración del montaje.",
+        "type": "Precio cerrado"
+      },
+      {
+        "name": "Álbum o copias",
+        "desc": "Formato y acabado.",
+        "type": "Por unidad"
+      },
+      {
+        "name": "Licencia de uso para empresa",
+        "desc": "Medios, duración, territorio.",
+        "type": "Precio cerrado"
+      },
+      {
+        "name": "Desplazamiento",
+        "desc": "Kilómetros o tarifa fija.",
+        "type": "Tarifa fija"
+      }
+    ],
+    "industry_glossary_title": "Vocabulario del fotógrafo",
+    "industry_glossary": [
+      {
+        "term": "Señal",
+        "definition": "El pago que reserva la fecha; necesita su propia factura."
+      },
+      {
+        "term": "Segundo fotógrafo",
+        "definition": "Un fotógrafo de apoyo que cubre otros ángulos y momentos."
+      },
+      {
+        "term": "Postproducción",
+        "definition": "La selección, el revelado y el retoque después de la sesión."
+      },
+      {
+        "term": "Licencia de uso",
+        "definition": "El permiso que das a un cliente para usar tus fotos en ciertos medios y por un tiempo."
+      },
+      {
+        "term": "Galería privada",
+        "definition": "El espacio en línea donde el cliente ve y descarga sus fotos."
+      }
+    ],
+    "tax_or_compliance_title": "IVA, retenciones y Verifactu para fotógrafos",
+    "tax_or_compliance_text": "Reportajes de boda, sesiones y trabajos para empresas van al 21 % (art. 90 LIVA). El 10 % de las obras de arte entregadas por su autor no cubre reportajes ni sesiones: si crees que es tu caso, consúltalo con tu asesor. La actividad de fotografía (epígrafe 973.1 del IAE) no lleva retención de IRPF, tampoco al facturar a una empresa; si tu alta es en otro epígrafe, confírmalo, porque Invoicor no calcula retenciones. La señal lleva su factura y su IVA se devenga al cobrarla. Hoy un PDF sigue siendo una factura válida en España. La factura electrónica entre empresas (Ley Crea y Crece, RD 238/2026) será obligatoria el 6 de octubre de 2027 si facturas más de 8 millones de euros y el 6 de octubre de 2028 para el resto; desde esa misma fecha, quien factura con un programa necesita uno adaptado a Verifactu (RDL 43/2026), también para las facturas a particulares. Invoicor crea facturas en PDF, no facturas electrónicas ni registros Verifactu. Esta página es para territorio común: el País Vasco y Navarra tienen sistemas propios, como TicketBAI. Conserva tus facturas al menos cuatro años, y seis a efectos mercantiles.",
+    "faq_title": "Preguntas de fotógrafos",
+    "faqs": [
+      {
+        "question": "¿Para quién es Invoicor?",
+        "answer": "Para fotógrafos y videógrafos autónomos que facturan sobre todo a parejas, familias y algunas empresas. Agenda, galerías y contabilidad siguen en otras herramientas, y desde el 6 de octubre de 2028 hará falta un programa adaptado a Verifactu."
+      },
+      {
+        "question": "¿Qué IVA lleva una boda?",
+        "answer": "El 21 % general. El 10 % de las obras de arte entregadas por su autor no cubre reportajes ni sesiones."
+      },
+      {
+        "question": "¿Cómo descuento la señal en la factura final?",
+        "answer": "La app no admite precios negativos: factura lo pendiente y cita la factura de la señal en las notas. En el generador web gratis puedes restar la señal con una línea negativa."
+      },
+      {
+        "question": "¿Lleva retención si facturo a una empresa?",
+        "answer": "Con el alta en fotografía (epígrafe 973.1), no. Si estás dado de alta en otro epígrafe, confírmalo con tu asesor: Invoicor no tiene línea de retención."
+      },
+      {
+        "question": "¿Puedo facturar en otra moneda?",
+        "answer": "Sí. Invoicor tiene 38 monedas y 11 idiomas de factura; la app está en inglés."
+      }
+    ],
+    "cta_title": "Tu próxima factura de fotografía desde el iPhone.",
+    "related": [
+      {
+        "name": "Interioristas",
+        "slug": "programa-facturacion-interioristas"
+      },
+      {
+        "name": "Profesores particulares",
+        "slug": "programa-facturacion-clases-particulares"
+      }
+    ]
+  },
+  {
+    "slug": "programa-facturacion-clases-particulares",
+    "translation_of": "tutors",
+    "industry": "Profesores particulares",
+    "icon": "BookOpen",
+    "color": "green",
+    "title": "Programa de facturación para clases particulares | Invoicor",
+    "meta_description": "Programa de facturación para clases particulares: clases exentas de IVA con la mención correcta, una factura al mes por alumno, PDF desde el iPhone.",
+    "badge_text": "Clases particulares",
+    "h1": "El programa de facturación para clases particulares: exentas de IVA, bien explicadas",
+    "subtitle": "Las familias pagan cada mes y algunas necesitan una factura para su empresa o su deducción. Con Invoicor, los profesores particulares hacen una factura al mes por alumno en el iPhone, con las clases, sus fechas y la mención de la exención. Invoicor crea facturas en PDF; no envía facturas automáticas ni hace facturas electrónicas o registros Verifactu.",
+    "stats_label": "Clases particulares en resumen",
+    "industry_stats": [
+      {
+        "label": "IVA",
+        "value": "Exentas si cumplen el art. 20.Uno.10º LIVA"
+      },
+      {
+        "label": "Facturación",
+        "value": "Por clase o bono mensual"
+      },
+      {
+        "label": "Mención",
+        "value": "«Operación exenta de IVA»"
+      }
+    ],
+    "industry_mistakes_title": "Errores frecuentes en las facturas de clases",
+    "industry_mistake_1_title": "Cobrar IVA a clases exentas.",
+    "industry_mistake_1_text": "Las clases que da una persona física sobre materias de los planes de estudio oficiales están exentas, de cualquier nivel. Cobrar un 21 % que no toca encarece tus clases y obliga a rectificar.",
+    "industry_mistake_2_title": "Olvidar la mención de la exención.",
+    "industry_mistake_2_text": "Una factura sin IVA debe decir por qué: «Operación exenta de IVA, art. 20.Uno.10º LIVA». Sin ella, la línea de IVA al 0 % no explica nada.",
+    "industry_mistake_3_title": "Dar por exento lo que no lo está.",
+    "industry_mistake_3_text": "El ajedrez, el pilates o la preparación física llevan el 21 %, y la exención no alcanza a las actividades dadas de alta en tarifas empresariales o artísticas. Comprueba tu caso.",
+    "features_title": "Cómo facturan los profesores con Invoicor",
+    "feature_1_title": "Una factura al mes por alumno",
+    "feature_1_text": "Duplica la factura del mes anterior de cada alumno: toma el número siguiente y cambias el número de clases y las fechas. Invoicor no crea facturas recurrentes, pero así son dos minutos al mes.",
+    "feature_2_title": "La mención en las notas",
+    "feature_2_text": "Elige el 0 % de IVA y escribe la mención de la exención en las notas; al duplicar, se mantiene. El PDF siempre imprime la línea «IVA (0%)», y la mención explica por qué.",
+    "feature_3_title": "Bonos y clases sueltas guardados",
+    "feature_3_text": "Guarda la clase de una hora, el bono de ocho clases y la clase de repaso intensivo. Marca «Paid» lo cobrado y ve qué familias deben el mes.",
+    "expert_tip_title": "Consejo de profesional: anota la materia",
+    "expert_tip_text": "Escribe en la línea la materia y el nivel, por ejemplo «Matemáticas, 2.º de Bachillerato». Así queda claro que es una materia de un plan de estudios oficial, que es lo que da la exención.",
+    "real_scenario_title": "Matemáticas en Granada",
+    "real_scenario_text": "Das clases de matemáticas de 2.º de Bachillerato a un alumno en Granada, dos veces por semana. A final de mes abres Invoicor y duplicas su factura de octubre: 8 clases de matemáticas a 20,00 € (160,00 €). IVA 0 %, total 160,00 €. En las notas: las fechas de las clases y «Operación exenta de IVA, art. 20.Uno.10º LIVA». La familia tiene el PDF el día 30.",
+    "line_items_title": "Líneas habituales en una factura de clases",
+    "common_line_items": [
+      {
+        "name": "Clase particular",
+        "desc": "Materia, nivel y fecha.",
+        "type": "Por hora"
+      },
+      {
+        "name": "Bono mensual",
+        "desc": "Número de clases incluidas.",
+        "type": "Cuota mensual"
+      },
+      {
+        "name": "Repaso intensivo",
+        "desc": "Antes de exámenes.",
+        "type": "Por hora"
+      },
+      {
+        "name": "Clase en grupo reducido",
+        "desc": "Número de alumnos.",
+        "type": "Por hora"
+      },
+      {
+        "name": "Clase en línea",
+        "desc": "Plataforma y duración.",
+        "type": "Por hora"
+      },
+      {
+        "name": "Desplazamiento",
+        "desc": "Si das la clase en casa del alumno.",
+        "type": "Tarifa fija"
+      },
+      {
+        "name": "Material",
+        "desc": "Libros o cuadernillos, en otra factura si llevan IVA.",
+        "type": "Material"
+      }
+    ],
+    "industry_glossary_title": "Vocabulario de las clases particulares",
+    "industry_glossary": [
+      {
+        "term": "Exención",
+        "definition": "Una operación sin IVA por ley; la factura debe citar la norma."
+      },
+      {
+        "term": "Plan de estudios oficial",
+        "definition": "Las materias de la enseñanza reglada, de primaria a la universidad, que dan derecho a la exención."
+      },
+      {
+        "term": "Bono",
+        "definition": "Un paquete de clases que se paga por adelantado."
+      },
+      {
+        "term": "Persona física",
+        "definition": "Un profesor autónomo, no una academia; la exención de las clases particulares es para personas físicas."
+      },
+      {
+        "term": "Mención de exención",
+        "definition": "La frase que explica en la factura por qué no hay IVA."
+      }
+    ],
+    "tax_or_compliance_title": "IVA, exención y Verifactu para profesores",
+    "tax_or_compliance_text": "El art. 20.Uno.10º LIVA deja exentas las clases que da una persona física sobre materias incluidas en los planes de estudio oficiales, de cualquier nivel. No lo están las clases cuya actividad exige alta en las tarifas empresariales o artísticas del IAE, ni el ajedrez, el pilates o el gimnasio, que van al 21 %. La música puede estar exenta como enseñanza artística oficial, pero no hay una consulta que lo confirme: pregúntalo a tu asesor. La exención cubre las clases, no los libros que vendas: Invoicor aplica un solo tipo de IVA por factura, así que van en otra factura. Si facturas a una academia, comprueba con tu asesor si hay retención: Invoicor no la calcula. Hoy un PDF sigue siendo una factura válida en España. La factura electrónica entre empresas (Ley Crea y Crece, RD 238/2026) será obligatoria el 6 de octubre de 2027 si facturas más de 8 millones de euros y el 6 de octubre de 2028 para el resto; desde esa misma fecha, quien factura con un programa necesita uno adaptado a Verifactu (RDL 43/2026), también para las facturas a particulares. Invoicor crea facturas en PDF, no facturas electrónicas ni registros Verifactu. Esta página es para territorio común: el País Vasco y Navarra tienen sistemas propios, como TicketBAI. Conserva tus facturas al menos cuatro años, y seis a efectos mercantiles.",
+    "faq_title": "Preguntas de profesores particulares",
+    "faqs": [
+      {
+        "question": "¿Para quién es Invoicor?",
+        "answer": "Para profesores particulares autónomos que facturan cada mes a familias y alumnos. Agenda, plataformas de clase y contabilidad siguen en otras herramientas, y desde el 6 de octubre de 2028 hará falta un programa adaptado a Verifactu."
+      },
+      {
+        "question": "¿Las clases particulares llevan IVA?",
+        "answer": "No, si las da una persona física y son de materias de los planes de estudio oficiales, de cualquier nivel (art. 20.Uno.10º LIVA). El ajedrez, el pilates o el gimnasio van al 21 %."
+      },
+      {
+        "question": "¿Qué frase pongo en la factura?",
+        "answer": "«Operación exenta de IVA, art. 20.Uno.10º LIVA», en las notas. La factura de una operación exenta debe citar la norma o indicar que está exenta."
+      },
+      {
+        "question": "¿Por qué el PDF muestra «IVA (0%)»?",
+        "answer": "El PDF de Invoicor siempre imprime la línea de IVA, también al 0 %, con 0,00 €. No se puede ocultar; la mención de las notas explica la exención."
+      },
+      {
+        "question": "¿Puedo facturar las clases de idiomas?",
+        "answer": "Los idiomas que forman parte de los planes de estudio oficiales pueden estar exentos. Para cursos que no encajan ahí, consulta a tu asesor antes de elegir el tipo."
+      }
+    ],
+    "cta_title": "Tu próxima factura de clases desde el iPhone.",
+    "related": [
+      {
+        "name": "Fotógrafos",
+        "slug": "programa-facturacion-fotografos"
+      },
+      {
+        "name": "Empresas de limpieza",
+        "slug": "programa-facturacion-empresas-limpieza"
+      }
+    ]
+  },
+  {
+    "slug": "programa-facturacion-interioristas",
+    "translation_of": "interior-designers",
+    "industry": "Interioristas",
+    "icon": "Sofa",
+    "color": "purple",
+    "title": "Programa de facturación para interioristas | Invoicor",
+    "meta_description": "Programa de facturación para interioristas y decoradores: honorarios por fases, visitas de obra y suplidos en líneas, para particulares. PDF en iPhone.",
+    "badge_text": "Interiorismo y decoración",
+    "h1": "El programa de facturación del interiorista: una fase aprobada, una factura enviada",
+    "subtitle": "Un proyecto de interiorismo avanza por fases: anteproyecto, proyecto, dirección de la obra. Con Invoicor, interioristas y decoradores facturan cada fase aprobada desde el iPhone, con las visitas y los suplidos en líneas aparte. Pensado para quienes trabajan para particulares: Invoicor no tiene línea de retención de IRPF, que necesitarías al facturar a empresas, ni hace presupuestos, facturas electrónicas o registros Verifactu.",
+    "stats_label": "Interioristas en resumen",
+    "industry_stats": [
+      {
+        "label": "IVA",
+        "value": "21 % en honorarios"
+      },
+      {
+        "label": "Honorarios",
+        "value": "Por fases, precio cerrado o por horas"
+      },
+      {
+        "label": "Retención",
+        "value": "Solo a empresas: no en Invoicor"
+      }
+    ],
+    "industry_mistakes_title": "Errores frecuentes de los interioristas",
+    "industry_mistake_1_title": "Facturar todo al final.",
+    "industry_mistake_1_text": "Un proyecto de seis meses facturado al entregar es medio año financiando al cliente, y un importe grande de golpe. Factura cada fase al aprobarla, como diga tu contrato.",
+    "industry_mistake_2_title": "Mezclar suplidos con compras revendidas.",
+    "industry_mistake_2_text": "Lo que pagas en nombre y por cuenta del cliente y le repercutes al céntimo, con su justificante, es un suplido y no entra en la base del IVA. Un mueble que compras tú y revendes sí entra. La factura debe dejar claro cuál es cuál.",
+    "industry_mistake_3_title": "Visitas de obra sin contar.",
+    "industry_mistake_3_text": "El contrato incluye cuatro visitas y la obra pide ocho. Si no las facturas aparte, son horas regaladas. Apunta cada visita con su fecha.",
+    "features_title": "Cómo facturan los interioristas con Invoicor",
+    "feature_1_title": "Fases y visitas guardadas",
+    "feature_1_text": "Guarda una vez el anteproyecto, el proyecto de ejecución, la visita de obra y la hora de asesoramiento. En cada proyecto ajustas el precio de la fase; Invoicor calcula base, descuento, IVA y total.",
+    "feature_2_title": "Tu logo en una de las 31 plantillas",
+    "feature_2_text": "Una plantilla sobria y tu logo, y tus facturas se parecen a tus láminas. Anota en las notas el proyecto, la dirección, la fase aprobada y su fecha.",
+    "feature_3_title": "Una fase y la siguiente",
+    "feature_3_text": "Duplica la factura de la fase anterior: toma el número siguiente, cambias la línea y citas las fases ya facturadas en las notas. Marca «Paid» lo cobrado.",
+    "expert_tip_title": "Consejo de profesional: aprobación por escrito",
+    "expert_tip_text": "Antes de facturar una fase, envía los planos o láminas y pide la aprobación por correo. Cita la fecha de esa aprobación en las notas de la factura: el cliente paga algo que ya aprobó.",
+    "real_scenario_title": "Una cocina abierta en Barcelona",
+    "real_scenario_text": "Para un piso del Eixample en Barcelona has diseñado la apertura de la cocina al salón y has seguido la obra. Al terminar abres Invoicor para la última factura: anteproyecto aprobado 900,00 €, proyecto de ejecución 1.400,00 € y cuatro visitas de obra a 90,00 € (360,00 €). Base 2.660,00 €, IVA al 21 % 558,60 €, total 3.218,60 €. En las notas: la fecha de aprobación de cada fase, la factura del encargo inicial ya cobrada y la dirección del proyecto. Los clientes reciben el PDF con los planos finales.",
+    "line_items_title": "Líneas habituales en una factura de interiorista",
+    "common_line_items": [
+      {
+        "name": "Anteproyecto",
+        "desc": "Distribución, ambiente, presupuesto estimado.",
+        "type": "Precio cerrado"
+      },
+      {
+        "name": "Proyecto de ejecución",
+        "desc": "Planos, materiales, mediciones.",
+        "type": "Precio cerrado"
+      },
+      {
+        "name": "Visita de obra",
+        "desc": "Fecha y resumen.",
+        "type": "Por unidad"
+      },
+      {
+        "name": "Asesoramiento en decoración",
+        "desc": "Sesión en casa del cliente.",
+        "type": "Por hora"
+      },
+      {
+        "name": "Compras revendidas",
+        "desc": "Muebles y objetos a tu nombre.",
+        "type": "Por unidad"
+      },
+      {
+        "name": "Suplidos",
+        "desc": "Pagos en nombre del cliente, con justificante.",
+        "type": "Suplido"
+      },
+      {
+        "name": "Desplazamiento",
+        "desc": "Kilómetros o tarifa fija.",
+        "type": "Tarifa fija"
+      }
+    ],
+    "industry_glossary_title": "Vocabulario del interiorismo",
+    "industry_glossary": [
+      {
+        "term": "Anteproyecto",
+        "definition": "La primera propuesta: distribución, estilo y presupuesto estimado."
+      },
+      {
+        "term": "Proyecto de ejecución",
+        "definition": "Los planos y la documentación para que los oficios hagan la obra."
+      },
+      {
+        "term": "Suplido",
+        "definition": "Un pago hecho en nombre y por cuenta del cliente, que se repercute sin IVA."
+      },
+      {
+        "term": "Dirección de obra",
+        "definition": "Las visitas y la coordinación de los oficios mientras dura la obra."
+      },
+      {
+        "term": "Retención de IRPF",
+        "definition": "El porcentaje que una empresa retiene en la factura de un profesional; Invoicor no tiene esa línea."
+      }
+    ],
+    "tax_or_compliance_title": "IVA, suplidos, retenciones y Verifactu",
+    "tax_or_compliance_text": "Tus honorarios van al 21 % (art. 90 LIVA); el 10 % de las obras de vivienda es para quien ejecuta la obra, no para el proyecto. Los suplidos, pagados en nombre y por cuenta del cliente y repercutidos al céntimo con justificante, no forman parte de la base (art. 78.Tres.3º LIVA); un mueble que compras y revendes, sí. Invoicor aplica un solo tipo de IVA por factura. Si facturas a una empresa o a un profesional como profesional, la factura lleva retención de IRPF, en general del 15 %; Invoicor no tiene esa línea, así que esta página es para clientes particulares, que nunca llevan retención. Hoy un PDF sigue siendo una factura válida en España. La factura electrónica entre empresas (Ley Crea y Crece, RD 238/2026) será obligatoria el 6 de octubre de 2027 si facturas más de 8 millones de euros y el 6 de octubre de 2028 para el resto; desde esa misma fecha, quien factura con un programa necesita uno adaptado a Verifactu (RDL 43/2026), también para las facturas a particulares. Invoicor crea facturas en PDF, no facturas electrónicas ni registros Verifactu. Esta página es para territorio común: el País Vasco y Navarra tienen sistemas propios, como TicketBAI. Conserva tus facturas al menos cuatro años, y seis a efectos mercantiles.",
+    "faq_title": "Preguntas de interioristas",
+    "faqs": [
+      {
+        "question": "¿Para quién es Invoicor?",
+        "answer": "Para interioristas y decoradores autónomos que facturan sobre todo a particulares, por fases o por sesiones. Si facturas a empresas con retención de IRPF, Invoicor todavía no te sirve. Gestión de proyectos y contabilidad siguen en otras herramientas."
+      },
+      {
+        "question": "¿Cómo facturo un suplido?",
+        "answer": "En una línea aparte, por el importe exacto pagado en nombre del cliente y con el justificante en el correo. Como Invoicor aplica un solo tipo por factura, puedes hacer una factura de suplidos al 0 % con la mención en las notas, o consultarlo con tu asesor."
+      },
+      {
+        "question": "¿Puedo facturar un porcentaje de la obra?",
+        "answer": "Sí: calcula el importe y escríbelo en una línea, con la base y el porcentaje en la descripción, por ejemplo «10 % sobre 38.000 € de obra»."
+      },
+      {
+        "question": "¿Puedo hacer el presupuesto con Invoicor?",
+        "answer": "No. Invoicor solo hace facturas. Haz el presupuesto con tu herramienta de siempre y cita su número en las notas de la factura, para que el cliente vea que las líneas coinciden."
+      },
+      {
+        "question": "¿Puedo aplicar un descuento?",
+        "answer": "Sí, en porcentaje o importe fijo; se aplica antes del IVA."
+      }
+    ],
+    "cta_title": "Tu próxima factura de interiorismo desde el iPhone.",
+    "related": [
+      {
+        "name": "Empresas de reformas",
+        "slug": "programa-facturacion-reformas"
+      },
+      {
+        "name": "Fotógrafos",
+        "slug": "programa-facturacion-fotografos"
+      }
+    ]
+  }
+]

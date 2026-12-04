@@ -7,11 +7,16 @@ import { CookieSettingsButton } from "@/components/consent/CookieSettingsButton"
 import { AndroidButton } from "@/components/ui/AndroidButton";
 import { AppStoreBadge } from "@/components/ui/content";
 import { CONTACT_EMAIL } from "@/lib/config";
-import { getTemplates } from "@/lib/content";
+import { getGuides, getTemplates } from "@/lib/content";
+import { getCountries } from "@/lib/content-countries";
 import { hubPath } from "@/lib/content-i18n";
+import { guideHubPath } from "@/lib/content-guides";
 import { CHROME } from "@/lib/i18n/chrome";
+import { GUIDE_TEXT } from "@/lib/i18n/pages/content/guides";
 import { DEFAULT_LOCALE, type Locale } from "@/lib/i18n/config";
+import { IMPRESSUM } from "@/lib/i18n/pages/impressum";
 import { TRUST } from "@/lib/i18n/pages/trust";
+import { AFFILIATE_TEXT } from "@/lib/i18n/pages/affiliate";
 import { ROUTES } from "@/lib/i18n/routes";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 
@@ -143,6 +148,16 @@ export function Footer({ locale = DEFAULT_LOCALE }: { locale?: Locale }) {
               <Item href="/compare" track="compare">
                 Compare invoice apps
               </Item>
+              {getGuides().length > 0 && (
+                <Item href="/guides" track="guides">
+                  Invoicing guides
+                </Item>
+              )}
+              {getCountries().length > 0 && (
+                <Item href="/countries" track="countries">
+                  Invoicing by country
+                </Item>
+              )}
             </Column>
             <Column title="Company">
               <Item href="/about" track="about">
@@ -181,6 +196,7 @@ export function Footer({ locale = DEFAULT_LOCALE }: { locale?: Locale }) {
             <Item href="/terms" track="terms">
               Terms
             </Item>
+            <ImpressumItem />
             <li>
               <CookieSettingsButton className={LINK} />
             </li>
@@ -200,6 +216,7 @@ function LocalizedFooter({ locale }: { locale: Exclude<Locale, "en"> }) {
   // This language's hubs, once it has pages (task S1); until then the English ones are linked.
   const templatesHub = hubPath("templates", locale);
   const industriesHub = hubPath("industries", locale);
+  const guidesHub = guideHubPath(locale);
   const home = ROUTES.home[locale];
   const year = new Date().getFullYear();
   return (
@@ -268,12 +285,22 @@ function LocalizedFooter({ locale }: { locale: Exclude<Locale, "en"> }) {
                   {t.industries}
                 </Item>
               )}
+              {guidesHub && GUIDE_TEXT[locale] && (
+                <Item href={guidesHub} track="guides">
+                  {GUIDE_TEXT[locale]!.footer}
+                </Item>
+              )}
               <Item href={ROUTES.about[locale] ?? "/about"} track="about">
                 {TRUST[locale].about.crumb}
               </Item>
               <Item href={ROUTES.contact[locale] ?? "/contact"} track="contact">
                 {TRUST[locale].contact.crumb}
               </Item>
+              {ROUTES.affiliate[locale] && AFFILIATE_TEXT[locale] && (
+                <Item href={ROUTES.affiliate[locale]!} track="affiliate">
+                  {AFFILIATE_TEXT[locale]!.crumb}
+                </Item>
+              )}
               <li>
                 <a
                   href={`mailto:${CONTACT_EMAIL}`}
@@ -307,6 +334,7 @@ function LocalizedFooter({ locale }: { locale: Exclude<Locale, "en"> }) {
           <ul className="flex flex-wrap gap-x-6 gap-y-2">
             <EnglishItem href="/privacy">{t.privacy}</EnglishItem>
             <EnglishItem href="/terms">{t.terms}</EnglishItem>
+            <ImpressumItem />
             <li>
               <CookieSettingsButton className={LINK} label={t.cookies} />
             </li>
@@ -314,6 +342,28 @@ function LocalizedFooter({ locale }: { locale: Exclude<Locale, "en"> }) {
         </div>
       </div>
     </footer>
+  );
+}
+
+/**
+ * The German Impressum (ROADMAP H7), in every footer: it covers the whole site, and German law
+ * wants it reachable from every page. Only once the page exists (the company details are filled).
+ */
+function ImpressumItem() {
+  const href = ROUTES.impressum.de;
+  if (!href) return null;
+  return (
+    <li>
+      <Link
+        href={href}
+        hrefLang="de"
+        className={LINK}
+        data-track="footer_click"
+        data-track-link="impressum"
+      >
+        {IMPRESSUM.footer}
+      </Link>
+    </li>
   );
 }
 

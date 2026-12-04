@@ -1510,5 +1510,2985 @@
       }
     ],
     "invoice_types": []
+  },
+  {
+    "slug": "facture-plombier",
+    "translation_of": "plumbing",
+    "niche": "Facture plombier",
+    "title": "Facture plombier : modèle et exemple à 10 % | Invoicor",
+    "meta_description": "Facture de plombier : devis avant dépannage, TVA à 10 % dans un logement, assurance décennale. Voyez l'exemple chiffré et créez votre PDF.",
+    "h1": "Modèle de facture plombier : dépannage et travaux",
+    "subtitle": "Pour les plombiers et chauffagistes qui interviennent chez des particuliers, des syndics ou des commerçants.",
+    "intro_paragraph": "Une fuite un samedi, un ballon d'eau chaude à changer : le plombier facture souvent dans l'urgence, devant un client qui découvre le prix. Pour un dépannage à domicile, le devis vient avant l'intervention et la facture avant le paiement. Dans un logement de plus de deux ans, la TVA passe en général à 10 %, si le client le certifie par écrit. Toute entreprise doit pouvoir recevoir des e-factures depuis le 1er septembre 2026 ; une petite entreprise artisanale devra en émettre au 1er septembre 2027 (impots.gouv.fr) et, jusqu'à cette date, peut facturer comme aujourd'hui. Les particuliers relèvent de l'e-reporting. Invoicor produit des PDF, pas des e-factures Factur-X ou UBL, sans plateforme agréée. En Belgique, facturer une entreprise belge passe par Peppol depuis le 1er janvier 2026.",
+    "include_title": "Ce que doit contenir une facture de plombier",
+    "what_to_include_intro": "En plus des mentions de toute facture (numéro, date, SIREN dans le champ « SIRET », totaux HT et TTC) :",
+    "req_1_title": "Le numéro du devis accepté",
+    "req_1_text": "Rappelez le devis signé (« Devis D-2026-311 du 16 novembre »). Pour un dépannage à domicile, il est obligatoire avant l'intervention (arrêté du 24 janvier 2017).",
+    "req_2_title": "Le déplacement, puis le temps passé",
+    "req_2_text": "Le déplacement a sa ligne, au forfait ou par zone. Le temps suit, en heures avec votre taux horaire HT. Une majoration de nuit ou de week-end se lit sur la ligne, pas dans un total arrondi.",
+    "req_3_title": "Chaque pièce avec quantité et prix unitaire HT",
+    "req_3_text": "Mécanisme, flexible, robinet d'arrêt : quantité et prix unitaire HT sont des mentions obligatoires (service-public, F31808). Les consommables peuvent former une ligne clairement intitulée.",
+    "req_4_title": "La date et le lieu de l'intervention",
+    "req_4_text": "L'arrêté de 2017 les demande sur la note ou la facture de dépannage. Invoicor n'a pas de champ pour la date de prestation : écrivez-la dans la ligne de main-d'œuvre ou les notes, avec l'adresse.",
+    "req_5_title": "Le taux de TVA et la mention du client",
+    "req_5_text": "10 % pour réparer ou entretenir un logement achevé depuis plus de deux ans, 20 % en local professionnel. Depuis le 1er mars 2025, l'attestation n'existe plus : le client certifie les conditions par une mention sur le devis ou la facture (loi n° 2025-127, art. 41), et vous gardez une copie.",
+    "req_6_title": "Vos références d'assurance",
+    "req_6_text": "Assurance professionnelle, coordonnées de l'assureur et couverture géographique figurent sur devis et factures (Code de l'artisanat, L132-1 et R132-1). L'attestation décennale accompagne la facture (Code des assurances, L243-2) : sans pièce jointe dans Invoicor, envoyez-la dans le même e-mail.",
+    "what_to_include_outro": "La facture se relit alors comme le compte rendu de l'intervention.",
+    "paper_label": "Facture plombier · exemple",
+    "sample_breakdown_title": "Exemple de facture de plombier",
+    "sample_breakdown_intro": "Un plombier lyonnais répare une fuite et le mécanisme d'un WC dans un appartement de 1985 : TVA à 10 %, mention signée sur le devis.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Déplacement, forfait Lyon 3e",
+        "qty": "1",
+        "rate": "40,00 €",
+        "amount": "40,00 €"
+      },
+      {
+        "description": "Recherche de fuite et réfection du raccord sous évier (17 novembre 2026)",
+        "qty": "1,5 h",
+        "rate": "62,00 €",
+        "amount": "93,00 €"
+      },
+      {
+        "description": "Remplacement du mécanisme de chasse et du robinet flotteur",
+        "qty": "1 h",
+        "rate": "62,00 €",
+        "amount": "62,00 €"
+      },
+      {
+        "description": "Mécanisme de chasse double commande",
+        "qty": "1",
+        "rate": "38,90 €",
+        "amount": "38,90 €"
+      },
+      {
+        "description": "Robinet flotteur silencieux",
+        "qty": "1",
+        "rate": "19,50 €",
+        "amount": "19,50 €"
+      },
+      {
+        "description": "Raccords, joints fibre et petites fournitures",
+        "qty": "1",
+        "rate": "12,60 €",
+        "amount": "12,60 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "266,00 €",
+    "sample_breakdown_tax_label": "TVA 10 %",
+    "sample_breakdown_tax": "26,60 €",
+    "sample_breakdown_balance": "292,60 €",
+    "sample_breakdown_notes": "Intervention du 17 novembre 2026, 24 rue Paul-Bert, 69003 Lyon. Devis D-2026-311 accepté avant l'intervention. Le client certifie que le logement est achevé depuis plus de deux ans, qu'il est affecté à l'habitation et que les travaux n'aboutissent pas à une construction neuve. Assurance décennale : contrat n° 2026-DEC-0412, [nom et adresse de l'assureur], couverture France métropolitaine ; attestation envoyée avec la facture. Règlement à réception.",
+    "industry_notes_title": "Bon à savoir pour les plombiers",
+    "industry_notes": [
+      {
+        "title": "Dépannage à domicile : devis d'abord, facture avant paiement",
+        "text": "L'arrêté du 24 janvier 2017 vise les dépannages chez un particulier (plomberie, chauffage, serrurerie, électricité…). La note ou facture, remise avant le paiement, porte la date, les parties, la date et le lieu, le détail de chaque prestation et produit, les totaux HT et TTC. Dès 25 € TTC, une note est due au consommateur (arrêté 83-50/A)."
+      },
+      {
+        "title": "Chaudière fossile : 20 % depuis 2025",
+        "text": "Depuis le 1er mars 2025, fournir et poser une chaudière gaz ou fioul se facture à 20 %, même dans un logement ancien ; l'entretien reste à 10 %. Certains travaux de rénovation énergétique (chauffage, eau chaude) relèvent de 5,5 % : quels équipements, voyez-le avec votre expert-comptable."
+      },
+      {
+        "title": "Syndic, commerce, bureau",
+        "text": "En local professionnel : 20 %, numéro de TVA du client au-delà de 150 € HT, pénalités de retard et indemnité forfaitaire de 40 € dans les notes, paiement à 30 jours sans accord contraire (service-public, F23211)."
+      }
+    ],
+    "mistakes_title": "Trois erreurs sur une facture de plombier",
+    "mistakes": [
+      {
+        "title": "Intervenir sur un simple appel",
+        "text": "Le client presse, vous réparez, le prix se découvre à la fin. Sans le devis préalable obligatoire, même une facture juste se conteste facilement."
+      },
+      {
+        "title": "Mettre 10 % sans la mention du client",
+        "text": "Le taux réduit dépend de conditions que seul le client connaît. Sans sa mention signée, c'est vous qui portez le risque d'un rappel de TVA."
+      },
+      {
+        "title": "Une chaudière gaz neuve à 10 %",
+        "text": "Pratique d'avant mars 2025 : mettez à jour vos articles enregistrés."
+      }
+    ],
+    "tip_title": "Faites signer la mention sur le devis",
+    "pro_tip": "Mettez la mention de TVA réduite au bas du devis et faites-la signer avec lui : il ne reste qu'à la recopier dans les notes de la facture.",
+    "format_pdf_desc": "Le PDF garde pièces et heures telles que facturées, utile aussi à l'assureur du client après un dégât des eaux.",
+    "faq_title": "Questions sur la facture de plombier",
+    "faqs": [
+      {
+        "question": "Faut-il un devis pour un dépannage de plomberie ?",
+        "answer": "Oui, chez un particulier : l'arrêté du 24 janvier 2017 impose un devis avant l'intervention, puis une note ou facture détaillée remise avant le paiement."
+      },
+      {
+        "question": "Quel taux de TVA sur une facture de plombier ?",
+        "answer": "10 % pour entretenir, réparer ou améliorer un logement achevé depuis plus de deux ans ; 5,5 % pour certains travaux de rénovation énergétique ; 20 % en local professionnel, pour un logement neuf et pour une chaudière fossile fournie et posée (impots.gouv.fr)."
+      },
+      {
+        "question": "L'attestation de TVA réduite existe-t-elle encore ?",
+        "answer": "Non. Depuis le 1er mars 2025, une mention du client sur le devis ou la facture la remplace (le BOFiP en propose un modèle indicatif) ; gardez-en une copie."
+      },
+      {
+        "question": "Le client a acheté son chauffe-eau : quel taux ?",
+        "answer": "Il l'a payé à 20 % chez son vendeur. Vous facturez la pose, au taux réduit si le logement remplit les conditions, et notez que l'appareil vient du client."
+      },
+      {
+        "question": "Puis-je mettre 10 % et 20 % sur une même facture Invoicor ?",
+        "answer": "Non, un seul taux s'applique à la facture. Chaudière gaz à 20 % et réparations à 10 % : deux factures, ou voyez votre expert-comptable."
+      }
+    ],
+    "cta_title": "Créez votre facture de plombier",
+    "links_title": "Types de factures pour les plombiers",
+    "related": [
+      {
+        "name": "Facture électricien",
+        "slug": "facture-electricien"
+      },
+      {
+        "name": "Facture carreleur",
+        "slug": "facture-carreleur"
+      }
+    ],
+    "invoice_types": ["facture-travaux", "facture-acompte", "facture-sous-traitant"],
+    "industry": "logiciel-facturation-plombier"
+  },
+  {
+    "slug": "facture-electricien",
+    "translation_of": "electrician",
+    "niche": "Facture électricien",
+    "title": "Facture électricien : modèle, TVA et exemple | Invoicor",
+    "meta_description": "Facture d'électricien : tableau, mise en conformité, dépannage. TVA à 10 % ou 20 %, assurance et détail du matériel. Exemple chiffré, PDF en ligne.",
+    "h1": "Modèle de facture électricien : mise en conformité et dépannage",
+    "subtitle": "Pour les électriciens qui rénovent, dépannent ou mettent aux normes, chez des particuliers comme chez des professionnels.",
+    "intro_paragraph": "Remplacer un tableau, ajouter des prises, remettre en sécurité une installation des années 1970 : sur la facture d'un électricien, le client voit surtout un gros poste « matériel » qu'il ne sait pas lire. Détailler chaque disjoncteur, chaque heure et le lieu du chantier change la conversation. Le taux de TVA dépend du lieu : 10 % dans un logement de plus de deux ans, 20 % dans une boutique ou un bureau. Depuis le 1er septembre 2026, chaque entreprise en France doit pouvoir recevoir des factures électroniques ; les PME et micro-entreprises devront en émettre au 1er septembre 2027 (impots.gouv.fr), et jusqu'à cette date vous facturez comme aujourd'hui. Les particuliers sont concernés par l'e-reporting seulement. Invoicor crée des PDF, non des factures électroniques (Factur-X, UBL), sans passer par une plateforme agréée. Entre entreprises belges, Peppol est obligatoire depuis le 1er janvier 2026.",
+    "include_title": "Ce que doit contenir une facture d'électricien",
+    "what_to_include_intro": "Une facture d'électricien suit l'installation : où, quoi, combien de temps.",
+    "req_1_title": "L'adresse du chantier et le type de local",
+    "req_1_text": "Logement ou local professionnel, et l'âge du logement si vous appliquez 10 % : ces informations décident du taux. Notez l'adresse du chantier quand elle diffère de celle du client.",
+    "req_2_title": "Le diagnostic séparé des travaux",
+    "req_2_text": "Repérage des circuits, mesure d'isolement, recherche de panne : une ligne à part, que le client comprend même si le diagnostic débouche sur un autre devis.",
+    "req_3_title": "Le matériel référence par référence",
+    "req_3_text": "Tableau, différentiels, disjoncteurs, câble au mètre : quantité et prix unitaire HT pour chacun (service-public, F31808). « Fournitures électriques » sur une ligne ne se contrôle pas.",
+    "req_4_title": "Les heures, avec la date",
+    "req_4_text": "Le temps passé et votre taux horaire HT, ou un forfait qui nomme le travail. Invoicor n'a pas de champ pour la date de l'intervention : mettez-la dans la ligne ou les notes.",
+    "req_5_title": "La mention du client pour le taux réduit",
+    "req_5_text": "Depuis le 1er mars 2025, le client certifie sur le devis ou la facture que le logement a plus de deux ans et que les travaux ne créent pas un logement neuf (loi n° 2025-127, art. 41). Gardez-en une copie.",
+    "req_6_title": "Assurance et attestation décennale",
+    "req_6_text": "Assurance professionnelle, coordonnées de l'assureur et zone couverte sur devis et factures (Code de l'artisanat, L132-1 et R132-1) ; l'attestation décennale part avec la facture (Code des assurances, L243-2), en pièce séparée de votre e-mail.",
+    "what_to_include_outro": "Ces détails resservent au prochain électricien qui ouvrira le tableau, ou au client qui vend sa maison.",
+    "paper_label": "Facture électricien · exemple",
+    "sample_breakdown_title": "Exemple de facture d'électricien",
+    "sample_breakdown_intro": "Un électricien nantais remplace le tableau d'une maison de 1978 et refait la mise à la terre, pour une propriétaire occupante. Amélioration d'un logement de plus de deux ans : TVA à 10 %. Le même chantier dans une boutique serait à 20 %.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Déplacement, Nantes et première couronne",
+        "qty": "1",
+        "rate": "35,00 €",
+        "amount": "35,00 €"
+      },
+      {
+        "description": "Diagnostic de l'installation et repérage des circuits",
+        "qty": "1 h",
+        "rate": "58,00 €",
+        "amount": "58,00 €"
+      },
+      {
+        "description": "Dépose de l'ancien tableau, pose et raccordement du nouveau, 9 circuits (12 et 13 novembre 2026)",
+        "qty": "6 h",
+        "rate": "58,00 €",
+        "amount": "348,00 €"
+      },
+      {
+        "description": "Tableau 2 rangées pré-équipé, interrupteurs différentiels 30 mA types A et AC",
+        "qty": "1",
+        "rate": "289,00 €",
+        "amount": "289,00 €"
+      },
+      {
+        "description": "Disjoncteur divisionnaire phase + neutre",
+        "qty": "9",
+        "rate": "11,80 €",
+        "amount": "106,20 €"
+      },
+      {
+        "description": "Mise à la terre : piquet, câble 16 mm², barrette de coupure",
+        "qty": "1",
+        "rate": "64,50 €",
+        "amount": "64,50 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "900,70 €",
+    "sample_breakdown_tax_label": "TVA 10 %",
+    "sample_breakdown_tax": "90,07 €",
+    "sample_breakdown_balance": "990,77 €",
+    "sample_breakdown_notes": "Travaux des 12 et 13 novembre 2026, 7 rue des Hauts-Pavés, 44000 Nantes. Devis DE-2026-088 du 3 novembre 2026. La cliente certifie que le logement est achevé depuis plus de deux ans, affecté à l'habitation, et que les travaux n'aboutissent pas à une construction neuve. Assurance décennale : contrat n° 2026-DEC-1187, [nom et adresse de l'assureur], couverture France entière ; attestation jointe à l'envoi. Paiement à réception, par virement.",
+    "industry_notes_title": "Bon à savoir pour les électriciens",
+    "industry_notes": [
+      {
+        "title": "Mise en conformité : nommer chaque point",
+        "text": "Dans un logement ancien, une mise en conformité relève en général de l'amélioration ou de l'entretien, donc de 10 % si les conditions sont remplies. Nommez chaque point traité (différentiel, terre, circuits spécialisés) plutôt qu'une « mise aux normes » globale : le client pourra le montrer à un acheteur ou à son assureur."
+      },
+      {
+        "title": "Dépannage à domicile : l'arrêté de 2017",
+        "text": "Chez un particulier, le devis précède le dépannage, et la note ou facture, remise avant le paiement, porte la date et le lieu, le détail de chaque prestation et produit et les totaux HT et TTC (arrêté du 24 janvier 2017). Dès 25 € TTC, une note est due."
+      },
+      {
+        "title": "Chauffage électrique et eau chaude",
+        "text": "Certains travaux de rénovation énergétique sur le chauffage ou l'eau chaude peuvent relever de 5,5 %, selon l'équipement : vérifiez avec votre expert-comptable. Un chantier à 5,5 % et 10 % fait deux factures, Invoicor n'appliquant qu'un taux."
+      }
+    ],
+    "mistakes_title": "Trois erreurs sur une facture d'électricien",
+    "mistakes": [
+      {
+        "title": "Un seul poste « matériel électrique »",
+        "text": "Le client compare avec un prix de grande surface et conteste. Une ligne par référence lui montre ce qu'il a dans son tableau."
+      },
+      {
+        "title": "10 % dans une maison de moins de deux ans",
+        "text": "Dans une construction récente ou un local commercial, c'est 20 %, même pour une petite intervention."
+      },
+      {
+        "title": "Pas de lieu ni de date sur un dépannage",
+        "text": "L'arrêté de 2017 les exige. Écrivez-les par habitude dans la première ligne de main-d'œuvre."
+      }
+    ],
+    "tip_title": "Enregistrez vos disjoncteurs comme articles",
+    "pro_tip": "Créez dans l'app un article par référence courante (différentiel 30 mA, disjoncteur 16 A, mètre de câble 3G2,5) avec votre prix HT : le détail se remplit en quelques touches.",
+    "format_pdf_desc": "Le PDF garde la liste des circuits et du matériel telle que facturée : le client le range avec le schéma de son installation.",
+    "faq_title": "Questions sur la facture d'électricien",
+    "faqs": [
+      {
+        "question": "Quel taux de TVA pour des travaux d'électricité ?",
+        "answer": "10 % pour améliorer, transformer, aménager ou entretenir un logement achevé depuis plus de deux ans ; 5,5 % pour certains travaux de rénovation énergétique ; 20 % en local professionnel ou dans un logement neuf (impots.gouv.fr)."
+      },
+      {
+        "question": "Une mise en conformité est-elle à 10 % ?",
+        "answer": "En général oui dans un logement de plus de deux ans, si le client le certifie sur le devis ou la facture. Dans un local commercial, 20 %."
+      },
+      {
+        "question": "Faut-il un devis avant un dépannage électrique ?",
+        "answer": "Oui, chez un particulier : un devis avant l'intervention, puis une note ou facture détaillée remise avant le paiement (arrêté du 24 janvier 2017)."
+      },
+      {
+        "question": "Comment facturer un commerce ou un bureau ?",
+        "answer": "À 20 %, avec le numéro de TVA du client au-delà de 150 € HT, une échéance (30 jours par défaut), le taux des pénalités de retard et l'indemnité forfaitaire de 40 € dans les notes, plus son bon de commande s'il en a un."
+      },
+      {
+        "question": "Puis-je remplir cette facture d'électricien en ligne ?",
+        "answer": "Oui : ouvrez l'exemple dans le générateur gratuit, mettez vos lignes et téléchargez le PDF. Dans l'app Invoicor sur iPhone, vos clients et articles restent enregistrés."
+      }
+    ],
+    "cta_title": "Créez votre facture d'électricien",
+    "links_title": "Types de factures pour les électriciens",
+    "related": [
+      {
+        "name": "Facture plombier",
+        "slug": "facture-plombier"
+      },
+      {
+        "name": "Facture maçon",
+        "slug": "facture-macon"
+      }
+    ],
+    "invoice_types": ["facture-travaux", "facture-acompte", "facture-sous-traitant"],
+    "industry": "logiciel-facturation-electricien"
+  },
+  {
+    "slug": "facture-macon",
+    "translation_of": "construction",
+    "niche": "Facture maçon",
+    "title": "Facture maçon : modèle, assurance et exemple | Invoicor",
+    "meta_description": "Facture de maçon : assurance décennale, situations de chantier, TVA à 10 % sur un logement existant, autoliquidation. Voyez l'exemple, créez le PDF.",
+    "h1": "Modèle de facture maçon : chantier, assurance et TVA",
+    "subtitle": "Pour les maçons et entreprises de gros œuvre : une ouverture de mur, une dalle ou une extension, avec les mentions d'assurance requises et le bon taux de TVA.",
+    "intro_paragraph": "Un ouvrage de maçonnerie engage votre responsabilité pour dix ans, et vos factures le montrent : un maçon y indique son assurance et envoie l'attestation décennale avec elles. Viennent ensuite le taux de TVA, selon l'âge du bâtiment et l'ampleur des travaux, et une facturation qui suit l'avancement. Toute entreprise doit pouvoir recevoir des e-factures depuis le 1er septembre 2026 ; PME et micro-entreprises en émettront au 1er septembre 2027 (impots.gouv.fr). Jusqu'à cette date, une petite entreprise de maçonnerie facture comme aujourd'hui, et ses factures aux particuliers passent par l'e-reporting. Invoicor fabrique des PDF, pas des e-factures (Factur-X, UBL), et ne se raccorde à aucune plateforme agréée. En Belgique, Peppol est obligatoire entre entreprises belges depuis le 1er janvier 2026.",
+    "include_title": "Ce que doit contenir une facture de maçon",
+    "what_to_include_intro": "Où, quoi, dans quel cadre et sous quelle assurance : voici ce que la facture d'un maçon doit dire.",
+    "req_1_title": "Le chantier et le devis signé",
+    "req_1_text": "Adresse du chantier, nature de l'ouvrage, référence du devis ou du marché. Facturé par situations, le chantier les numérote : situation 2 sur 4.",
+    "req_2_title": "Les ouvrages par poste",
+    "req_2_text": "Installation de chantier, démolition, fourniture, mise en œuvre, évacuation des gravats : une ligne chacun, avec une unité qui se mesure (m², m³, mètre linéaire, heure, forfait).",
+    "req_3_title": "Les fournitures avec quantité et prix unitaire",
+    "req_3_text": "Parpaings, béton, poutre acier : quantité et prix unitaire HT sont obligatoires (service-public, F31808). Une poutre mérite sa ligne, avec ses dimensions.",
+    "req_4_title": "L'assurance professionnelle, en toutes lettres",
+    "req_4_text": "Références du contrat, nom et coordonnées de l'assureur, couverture géographique : le Code de l'artisanat (L132-1 et R132-1) les exige sur devis et factures.",
+    "req_5_title": "L'attestation décennale, envoyée avec la facture",
+    "req_5_text": "Elle accompagne devis et factures (Code des assurances, L243-2), au modèle de l'arrêté du 5 janvier 2016. Invoicor n'a pas de pièce jointe : envoyez-la avec le PDF et signalez-la dans les notes.",
+    "req_6_title": "Le taux de TVA et sa justification",
+    "req_6_text": "10 % sur un logement de plus de deux ans, avec la mention du client sur le devis ou la facture (loi n° 2025-127, art. 41) ; 20 % pour un local professionnel ou ce qui équivaut à du neuf. Un seul taux par facture dans Invoicor.",
+    "what_to_include_outro": "La facture rejoint le dossier de l'ouvrage : gardez-la au moins dix ans (Code de commerce, L123-22).",
+    "paper_label": "Facture maçon · exemple",
+    "sample_breakdown_title": "Exemple de facture de maçon",
+    "sample_breakdown_intro": "Un maçon toulousain ouvre 2,40 m dans le mur porteur entre cuisine et séjour d'une maison de 1972, habitée par ses propriétaires. Amélioration d'un logement existant : TVA à 10 %, sous réserve de la mention du client et de votre propre vérification.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Installation de chantier, protection des sols, étaiement",
+        "qty": "1",
+        "rate": "380,00 €",
+        "amount": "380,00 €"
+      },
+      {
+        "description": "Sciage et démolition du mur porteur, ouverture de 2,40 m",
+        "qty": "1",
+        "rate": "1 150,00 €",
+        "amount": "1 150,00 €"
+      },
+      {
+        "description": "Poutre acier HEB 160, longueur 3 m, avec platines d'appui",
+        "qty": "1",
+        "rate": "465,00 €",
+        "amount": "465,00 €"
+      },
+      {
+        "description": "Pose de la poutre, scellement et calage (18 et 19 novembre 2026)",
+        "qty": "8 h",
+        "rate": "48,00 €",
+        "amount": "384,00 €"
+      },
+      {
+        "description": "Reprise des tableaux et enduit au mortier de chaux",
+        "qty": "6 h",
+        "rate": "48,00 €",
+        "amount": "288,00 €"
+      },
+      {
+        "description": "Évacuation des gravats en déchetterie professionnelle",
+        "qty": "1",
+        "rate": "190,00 €",
+        "amount": "190,00 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "2 857,00 €",
+    "sample_breakdown_tax_label": "TVA 10 %",
+    "sample_breakdown_tax": "285,70 €",
+    "sample_breakdown_balance": "3 142,70 €",
+    "sample_breakdown_notes": "Travaux du 17 au 20 novembre 2026, 15 chemin de Lardenne, 31100 Toulouse. Devis M-2026-054 du 2 octobre 2026 ; poutre selon la note de calcul fournie par le client. Le client certifie que la maison est achevée depuis plus de deux ans, affectée à l'habitation, et que les travaux n'aboutissent pas à une construction neuve. Assurance décennale : contrat n° 2026-DEC-0730, [nom et adresse de l'assureur], couverture France métropolitaine ; attestation envoyée avec cette facture. Échéance : 5 décembre 2026.",
+    "industry_notes_title": "Bon à savoir pour les maçons",
+    "industry_notes": [
+      {
+        "title": "L'assurance : sur la facture et à côté",
+        "text": "Deux obligations se cumulent : sur la facture, les références de l'assurance, l'assureur et la zone couverte ; à côté, l'attestation décennale au modèle officiel, avec chaque devis et chaque facture. Vérifiez aussi que l'activité déclarée à l'assureur (maçonnerie, gros œuvre) couvre les travaux facturés."
+      },
+      {
+        "title": "Les gros chantiers se facturent par situations",
+        "text": "Sur plusieurs semaines, une facture de situation par étape réalisée (fondations, élévation, dalle) évite d'avancer la trésorerie. L'acompte se facture avant les travaux, la situation facture ce qui est fait, avec le cumul déjà facturé. Une retenue de garantie prévue au marché se note dans les notes."
+      },
+      {
+        "title": "Sous-traitant : autoliquidation",
+        "text": "Pour une autre entreprise du bâtiment, la TVA est autoliquidée (art. 283-2 nonies du CGI) : facture HT, mention « Autoliquidation », et le PDF Invoicor affiche une TVA à 0 %. En franchise en base, c'est la mention 293 B. La facture de sous-traitant détaille ce cas."
+      }
+    ],
+    "mistakes_title": "Trois erreurs sur une facture de maçon",
+    "mistakes": [
+      {
+        "title": "Oublier l'attestation décennale",
+        "text": "Le notaire ou l'assureur du client la réclamera : joignez-la à chaque envoi."
+      },
+      {
+        "title": "Une situation en avance sur le chantier",
+        "text": "Facturer plus que ce qui est construit se conteste, et en cas de litige vous aurez encaissé un travail non fait. Facturez l'avancement constaté."
+      },
+      {
+        "title": "10 % sur une extension",
+        "text": "Une extension qui ajoute 10 % ou plus de surface de plancher compte comme une construction neuve : pas de taux réduit."
+      }
+    ],
+    "tip_title": "Une facture de chantier type",
+    "pro_tip": "Dupliquez dans l'app une facture type dont les notes portent déjà assurance, assureur, zone couverte et mention du client.",
+    "format_pdf_desc": "Envoyé avec l'attestation décennale, le PDF forme un dossier que le client garde avec les plans et que son notaire demandera à la revente.",
+    "faq_title": "Questions sur la facture de maçon",
+    "faqs": [
+      {
+        "question": "Puis-je joindre l'attestation décennale dans Invoicor ?",
+        "answer": "Non, Invoicor n'a pas de pièce jointe. Envoyez le PDF et l'attestation dans le même e-mail, avec « attestation décennale jointe à l'envoi » dans les notes."
+      },
+      {
+        "question": "Quel taux de TVA pour des travaux de maçonnerie ?",
+        "answer": "10 % sur un logement achevé depuis plus de deux ans, si les travaux n'équivalent pas à du neuf et que le client le certifie ; 20 % pour une construction neuve, une extension de 10 % ou plus de surface de plancher, ou un local professionnel (impots.gouv.fr)."
+      },
+      {
+        "question": "Et pour une terrasse ou un mur de clôture ?",
+        "answer": "Cela dépend du lien avec le logement et de la nature des travaux. Vérifiez avec votre expert-comptable avant d'appliquer 10 % à un ouvrage extérieur."
+      },
+      {
+        "question": "Comment facturer un chantier de plusieurs mois ?",
+        "answer": "Une facture d'acompte à la commande si le devis le prévoit, des factures de situation au fil de l'avancement, puis une facture de solde qui reprend ce qui a été payé."
+      },
+      {
+        "question": "Je travaille pour une entreprise générale : quelle TVA ?",
+        "answer": "En sous-traitance BTP, vous facturez HT avec la mention « Autoliquidation » (art. 283-2 nonies du CGI). En franchise en base : « TVA non applicable, art. 293 B du CGI »."
+      }
+    ],
+    "cta_title": "Créez votre facture de maçon",
+    "links_title": "Types de factures pour les maçons",
+    "related": [
+      {
+        "name": "Facture carreleur",
+        "slug": "facture-carreleur"
+      },
+      {
+        "name": "Facture peintre",
+        "slug": "facture-peintre"
+      }
+    ],
+    "invoice_types": ["facture-situation", "facture-acompte", "facture-sous-traitant"],
+    "industry": "logiciel-facturation-macon"
+  },
+  {
+    "slug": "facture-peintre",
+    "translation_of": "painting",
+    "niche": "Facture peintre",
+    "title": "Facture peintre : modèle au m² et TVA à 10 % | Invoicor",
+    "meta_description": "Facture de peintre en bâtiment : prix au m², préparation des supports, TVA à 10 % et mention du client. Exemple chiffré, PDF gratuit en ligne.",
+    "h1": "Modèle de facture peintre en bâtiment : prix au m²",
+    "subtitle": "Pour les peintres en bâtiment et décorateurs : murs, plafonds et boiseries au mètre carré, la préparation visible, le bon taux de TVA.",
+    "intro_paragraph": "Le client d'un peintre voit le résultat, rarement le travail : rebouchage, ponçage, sous-couche et protection prennent souvent autant de temps que la peinture. Une facture au m², pièce par pièce, avec la préparation sur sa ligne, explique le prix mieux qu'une discussion. Dans un logement de plus de deux ans, ces travaux sont en général à 10 %, si le client le certifie. Chaque entreprise en France doit pouvoir recevoir des e-factures depuis le 1er septembre 2026, et les PME et micro-entreprises en émettront à partir du 1er septembre 2027 (impots.gouv.fr) ; jusqu'à cette date, un peintre indépendant envoie ses factures comme aujourd'hui. Pour les particuliers, seul l'e-reporting s'applique. Invoicor génère des PDF, sans format Factur-X ou UBL ni liaison avec une plateforme agréée. Côté belge, les factures entre entreprises belges passent par Peppol depuis le 1er janvier 2026.",
+    "include_title": "Ce que doit contenir une facture de peintre",
+    "what_to_include_intro": "La meilleure facture de peintre reprend le métré du devis, pièce par pièce, avec les surfaces réellement peintes.",
+    "req_1_title": "Les surfaces par pièce, en m²",
+    "req_1_text": "Murs et plafonds séparés, avec la pièce et la surface : « Séjour, murs, 2 couches, 62 m² ». Portes et radiateurs à l'unité. Ouvertures déduites ou non : comme dans votre devis, et dites-le.",
+    "req_2_title": "La préparation, sur sa propre ligne",
+    "req_2_text": "Protection, lessivage, rebouchage, ponçage, impression : au forfait ou au m², mais visible. Le client voit ce qu'un devis moins cher a oublié.",
+    "req_3_title": "Le nombre de couches et la finition",
+    "req_3_text": "Une couche ou deux, mat, velours ou satiné : c'est ce qui distingue un rafraîchissement d'une rénovation.",
+    "req_4_title": "Les fournitures avec quantité et prix",
+    "req_4_text": "Peinture, sous-couche, enduit, bâches : quantité et prix unitaire HT, sur des lignes séparées ou une ligne détaillée (service-public, F31808).",
+    "req_5_title": "Le taux de TVA et la mention du client",
+    "req_5_text": "10 % dans un logement achevé depuis plus de deux ans, 20 % dans des bureaux ou un commerce. Depuis le 1er mars 2025, le client certifie les conditions par une mention sur le devis ou la facture (loi n° 2025-127, art. 41) ; gardez une copie.",
+    "req_6_title": "Les dates du chantier et votre assurance",
+    "req_6_text": "Pas de champ pour la date de prestation dans Invoicor : notez les dates dans les notes, avec vos références d'assurance, l'assureur et la zone couverte (Code de l'artisanat, L132-1 et R132-1).",
+    "what_to_include_outro": "Détaillée, la facture sert aussi de fiche d'entretien : dans trois ans, le client saura quelle finition a été posée.",
+    "paper_label": "Facture peintre · exemple",
+    "sample_breakdown_title": "Exemple de facture de peintre",
+    "sample_breakdown_intro": "Un peintre bordelais rénove le séjour et le couloir d'un appartement des années 1960 pour une locataire, avec l'accord du propriétaire. Logement de plus de deux ans : TVA à 10 %, mention signée sur le devis. Au m², préparation au forfait.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Protection, rebouchage des fissures et ponçage (séjour, couloir), forfait",
+        "qty": "1",
+        "rate": "260,00 €",
+        "amount": "260,00 €"
+      },
+      {
+        "description": "Impression des murs, sous-couche",
+        "qty": "62 m²",
+        "rate": "4,50 €",
+        "amount": "279,00 €"
+      },
+      {
+        "description": "Murs, 2 couches de peinture acrylique mate",
+        "qty": "62 m²",
+        "rate": "14,00 €",
+        "amount": "868,00 €"
+      },
+      {
+        "description": "Plafonds, 2 couches de peinture mate",
+        "qty": "26 m²",
+        "rate": "16,00 €",
+        "amount": "416,00 €"
+      },
+      {
+        "description": "Portes, 2 faces, laque satinée",
+        "qty": "3",
+        "rate": "85,00 €",
+        "amount": "255,00 €"
+      },
+      {
+        "description": "Fournitures : peinture, sous-couche, enduit, ruban, bâches",
+        "qty": "1",
+        "rate": "214,30 €",
+        "amount": "214,30 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "2 292,30 €",
+    "sample_breakdown_tax_label": "TVA 10 %",
+    "sample_breakdown_tax": "229,23 €",
+    "sample_breakdown_balance": "2 521,53 €",
+    "sample_breakdown_notes": "Travaux du 9 au 13 novembre 2026, 41 cours de l'Yser, 33800 Bordeaux. Devis P-2026-142 du 26 octobre 2026. Surfaces mesurées sur place, ouvertures déduites. Teintes : murs blanc cassé, couloir gris perle (référence sur les pots restants). La cliente certifie que le logement est achevé depuis plus de deux ans, affecté à l'habitation, et que les travaux n'aboutissent pas à une construction neuve. RC professionnelle : contrat n° 2026-RC-2290, [nom et adresse de l'assureur], couverture France métropolitaine. Paiement à réception.",
+    "industry_notes_title": "Bon à savoir pour les peintres",
+    "industry_notes": [
+      {
+        "title": "Le métré : la surface peinte, pas l'estimation",
+        "text": "Le devis annonce une surface, la facture reprend celle que vous avez peinte : 58 m² mesurés, 58 m² facturés, même si le devis disait 62."
+      },
+      {
+        "title": "La peinture achetée par le client",
+        "text": "Il l'a payée à 20 % en magasin ; le taux réduit ne vaut que pour votre travail. Vous facturez préparation et application, et notez que la peinture vient du client : vous ne répondez pas de son choix de produit."
+      },
+      {
+        "title": "Bureaux, boutiques, parties communes",
+        "text": "En local professionnel : 20 %, avec pénalités de retard et indemnité forfaitaire de 40 € dans les notes. Pour les parties communes d'un immeuble, voyez le taux avec votre expert-comptable avant le devis du syndic."
+      }
+    ],
+    "mistakes_title": "Trois erreurs sur une facture de peintre",
+    "mistakes": [
+      {
+        "title": "Fondre la préparation dans le m²",
+        "text": "Votre m² paraît cher face à un concurrent qui ne rebouche rien. Une ligne de préparation montre le travail que l'autre ne fera pas."
+      },
+      {
+        "title": "Recopier les surfaces du devis",
+        "text": "Le client qui mesure et trouve moins doute de toutes les autres lignes. Le métré final protège votre prix."
+      },
+      {
+        "title": "10 % sans la mention signée",
+        "text": "C'est au client de certifier les conditions. Sans sa mention, le taux réduit repose sur vous seul en cas de contrôle."
+      }
+    ],
+    "tip_title": "Notez les teintes sur la facture",
+    "pro_tip": "Écrivez la teinte et la finition de chaque pièce dans les notes. Pour une retouche, le client vous rappellera facture en main, et vous saurez quoi commander.",
+    "format_pdf_desc": "En PDF, métré et teintes restent tels que facturés : le client les retrouve dans ses e-mails le jour d'une retouche.",
+    "faq_title": "Questions sur la facture de peintre",
+    "faqs": [
+      {
+        "question": "Repeindre un appartement : TVA à 10 % ?",
+        "answer": "En général oui, si le logement est achevé depuis plus de deux ans et affecté à l'habitation, et que le client le certifie sur le devis ou la facture. Logement neuf ou local professionnel : 20 % (impots.gouv.fr)."
+      },
+      {
+        "question": "Quelle mention le client doit-il signer ?",
+        "answer": "Depuis le 1er mars 2025, plus de formulaire : le client certifie l'âge et l'usage du logement, et l'absence de construction neuve, par une mention sur le devis ou la facture. Le BOFiP propose une formulation, indicative."
+      },
+      {
+        "question": "Facturer au m² ou à l'heure ?",
+        "answer": "Au m² pour murs et plafonds, à l'unité pour portes et radiateurs, à l'heure pour les petites reprises, dans la même unité que votre devis."
+      },
+      {
+        "question": "Un ravalement de façade est-il à 10 % ?",
+        "answer": "L'entretien de la façade d'un logement de plus de deux ans relève en général de 10 %. Avec une isolation par l'extérieur, une partie peut relever de 5,5 % : vérifiez avec votre expert-comptable, un seul taux par facture."
+      },
+      {
+        "question": "Un peintre doit-il mentionner l'assurance décennale ?",
+        "answer": "Vos références d'assurance professionnelle, toujours. Si votre activité est soumise à la décennale (à vérifier avec votre assureur selon les travaux), l'attestation accompagne aussi devis et factures (Code des assurances, L243-2)."
+      }
+    ],
+    "cta_title": "Créez votre facture de peintre",
+    "links_title": "Types de factures pour les peintres",
+    "related": [
+      {
+        "name": "Facture maçon",
+        "slug": "facture-macon"
+      },
+      {
+        "name": "Facture carreleur",
+        "slug": "facture-carreleur"
+      }
+    ],
+    "invoice_types": ["facture-travaux", "facture-acompte", "facture-solde"],
+    "industry": "logiciel-facturation-peintre"
+  },
+  {
+    "slug": "facture-menuisier",
+    "translation_of": "carpentry",
+    "niche": "Facture menuisier",
+    "title": "Facture menuisier : modèle, pose et TVA | Invoicor",
+    "meta_description": "Facture de menuisier : fourniture et pose séparées, portes à 10 %, fenêtres isolantes à 5,5 % sous conditions, assurance. Exemple et PDF gratuit.",
+    "h1": "Modèle de facture menuisier : fourniture et pose",
+    "subtitle": "Pour les menuisiers poseurs et d'agencement : portes, fenêtres, escaliers, placards, entre 10 % et 5,5 %.",
+    "intro_paragraph": "Une facture de menuisier mêle deux métiers : la fourniture, commandée des semaines à l'avance, et la pose, faite en un ou deux jours. Les séparer aide le client à comprendre le prix, et vous aide à appliquer le bon taux : 10 % pour des portes dans un logement ancien, 5,5 % pour certaines fenêtres isolantes. Toute entreprise doit pouvoir recevoir des factures électroniques depuis le 1er septembre 2026 ; pour les émettre, l'échéance des PME et micro-entreprises est le 1er septembre 2027 (impots.gouv.fr). D'ici là, un menuisier artisan garde sa façon de facturer, et ses ventes aux particuliers relèvent de l'e-reporting. Invoicor édite des PDF, non des factures électroniques (Factur-X, UBL), et n'est relié à aucune plateforme agréée. En Belgique, une facture à une entreprise belge doit être une e-facture Peppol depuis le 1er janvier 2026.",
+    "include_title": "Ce que doit contenir une facture de menuisier",
+    "what_to_include_intro": "Chaque ouvrage se lit en deux temps : ce que vous avez fourni, puis ce que vous avez posé.",
+    "req_1_title": "L'ouvrage et son emplacement",
+    "req_1_text": "« Bloc-porte chambre 2 », « fenêtre séjour côté rue » : le client fait le tour de la maison avec la facture. Rappelez le devis accepté.",
+    "req_2_title": "La fourniture avec dimensions et matériau",
+    "req_2_text": "Essence, dimensions, vitrage, quincaillerie : quantité et prix unitaire HT par ligne (service-public, F31808). Pour des fenêtres, les caractéristiques thermiques justifient un éventuel 5,5 %.",
+    "req_3_title": "La pose sur des lignes séparées",
+    "req_3_text": "Dépose, pose, réglage : à l'unité, au mètre linéaire pour les plinthes, ou à l'heure. La pose ne disparaît plus dans le prix de la porte.",
+    "req_4_title": "Les acomptes déjà facturés",
+    "req_4_text": "Chaque acompte reçu a sa facture, et la TVA est due à l'encaissement. La facture finale rappelle les factures d'acompte ; dans l'app, facturez le reste et nommez-les dans les notes.",
+    "req_5_title": "Le taux de TVA et la mention du client",
+    "req_5_text": "10 % dans un logement de plus de deux ans, 5,5 % pour la rénovation énergétique qui y ouvre droit, 20 % en local professionnel. Depuis le 1er mars 2025, le client certifie les conditions par une mention sur le devis ou la facture (loi n° 2025-127, art. 41).",
+    "req_6_title": "Assurance et attestation décennale",
+    "req_6_text": "Références de l'assurance, coordonnées de l'assureur et zone couverte sur la facture (Code de l'artisanat, L132-1 et R132-1) ; l'attestation décennale envoyée avec elle (Code des assurances, L243-2), à part, faute de pièce jointe dans Invoicor.",
+    "what_to_include_outro": "Ajoutez la date de pose dans une ligne ou les notes (pas de champ dédié) : la facture devient la référence pour toute garantie.",
+    "paper_label": "Facture menuisier · exemple",
+    "sample_breakdown_title": "Exemple de facture de menuisier",
+    "sample_breakdown_intro": "Un menuisier angevin remplace trois portes intérieures et pose des plinthes dans une maison de 1990 occupée par ses propriétaires. Amélioration d'un logement de plus de deux ans : TVA à 10 %, avec la mention du client.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Déplacement et protection des sols",
+        "qty": "1",
+        "rate": "45,00 €",
+        "amount": "45,00 €"
+      },
+      {
+        "description": "Dépose des anciennes portes et huisseries, évacuation",
+        "qty": "3",
+        "rate": "55,00 €",
+        "amount": "165,00 €"
+      },
+      {
+        "description": "Bloc-porte chêne plaqué 83 cm, huisserie 72 mm, poignées inox",
+        "qty": "3",
+        "rate": "236,00 €",
+        "amount": "708,00 €"
+      },
+      {
+        "description": "Pose, calage et réglage des blocs-portes (24 novembre 2026)",
+        "qty": "3",
+        "rate": "120,00 €",
+        "amount": "360,00 €"
+      },
+      {
+        "description": "Plinthes chêne 70 mm, fourniture et pose",
+        "qty": "18 ml",
+        "rate": "14,50 €",
+        "amount": "261,00 €"
+      },
+      {
+        "description": "Ajustages, pointes, colle et petites fournitures",
+        "qty": "1",
+        "rate": "28,40 €",
+        "amount": "28,40 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "1 567,40 €",
+    "sample_breakdown_tax_label": "TVA 10 %",
+    "sample_breakdown_tax": "156,74 €",
+    "sample_breakdown_balance": "1 724,14 €",
+    "sample_breakdown_notes": "Pose du 24 novembre 2026, 9 rue Desjardins, 49100 Angers. Devis MN-2026-077 du 28 septembre 2026. Les clients certifient que le logement est achevé depuis plus de deux ans, affecté à l'habitation, et que les travaux n'aboutissent pas à une construction neuve. Assurance décennale : contrat n° 2026-DEC-0958, [nom et adresse de l'assureur], couverture France métropolitaine ; attestation envoyée avec la facture. Paiement à réception, par virement.",
+    "industry_notes_title": "Bon à savoir pour les menuisiers",
+    "industry_notes": [
+      {
+        "title": "Fenêtres isolantes : 5,5 % sous conditions",
+        "text": "Remplacer des fenêtres dans un logement de plus de deux ans peut relever de 5,5 % au titre de la rénovation énergétique. Quels produits y ont droit dépend de critères de performance : faites-les confirmer par votre fournisseur et votre expert-comptable. Fenêtres à 5,5 % et portes à 10 % : deux factures, Invoicor n'appliquant qu'un taux."
+      },
+      {
+        "title": "Sur-mesure : l'acompte à la commande",
+        "text": "Pour un escalier ou un placard fait en atelier, l'acompte couvre bois et quincaillerie : facturez-le dès réception. Un meuble simplement livré, sans pose, ne suit pas forcément le taux des travaux : vérifiez avec votre expert-comptable."
+      },
+      {
+        "title": "L'assurance que le client va chercher",
+        "text": "Fenêtres et escaliers engagent votre décennale. Vérifiez que les activités déclarées à l'assureur (menuiseries extérieures, agencement) couvrent le chantier facturé."
+      }
+    ],
+    "mistakes_title": "Trois erreurs sur une facture de menuisier",
+    "mistakes": [
+      {
+        "title": "Fourniture et pose sur une même ligne",
+        "text": "« Porte posée : 411 € » cache le prix de votre travail et brouille le taux si le client a acheté ses portes ailleurs."
+      },
+      {
+        "title": "Toutes les fenêtres à 5,5 %",
+        "text": "Une fenêtre qui ne remplit pas les critères reste à 10 % dans un logement ancien : vérifiez les fiches produits avant de facturer."
+      },
+      {
+        "title": "Encaisser un acompte sans facture",
+        "text": "Chaque acompte reçu avant les travaux appelle une facture, et un acompte oublié fausse la facture finale."
+      }
+    ],
+    "tip_title": "Un devis par taux, dès le départ",
+    "pro_tip": "Fenêtres isolantes et portes intérieures sur un même chantier ? Faites deux devis, un par taux : mention du client, acomptes et factures suivent sans recalcul à la fin.",
+    "format_pdf_desc": "Le PDF garde dimensions, références et date de pose : le client le ressort pour une garantie ou à la revente.",
+    "faq_title": "Questions sur la facture de menuisier",
+    "faqs": [
+      {
+        "question": "Quel taux de TVA pour la pose de fenêtres ?",
+        "answer": "5,5 % si elles relèvent de la rénovation énergétique dans un logement de plus de deux ans (critères de performance à vérifier) ; sinon 10 % dans un logement ancien, 20 % en local professionnel ou dans du neuf (impots.gouv.fr)."
+      },
+      {
+        "question": "Fenêtres à 5,5 % et portes à 10 % sur une même facture Invoicor ?",
+        "answer": "Non, Invoicor applique un taux unique. Faites une facture par taux, ou demandez à votre expert-comptable comment présenter le chantier."
+      },
+      {
+        "question": "Comment facturer l'acompte d'une menuiserie sur mesure ?",
+        "answer": "Par une facture d'acompte dès réception, avec la TVA, due à l'encaissement. La facture finale rappelle les factures d'acompte et, en pratique, en déduit le HT et la TVA."
+      },
+      {
+        "question": "Le client a acheté ses portes : que facturer ?",
+        "answer": "La dépose, la pose et vos petites fournitures. Les portes restent à 20 % chez son vendeur ; la pose suit le taux réduit si le logement remplit les conditions. Notez-le dans les notes."
+      },
+      {
+        "question": "Quelles mentions d'assurance sur la facture ?",
+        "answer": "Vos références d'assurance professionnelle, les coordonnées de l'assureur et la couverture géographique, plus l'attestation décennale envoyée avec la facture."
+      },
+      {
+        "question": "Et pour l'agencement d'un commerce ?",
+        "answer": "20 %, avec les mentions entre professionnels : numéro de TVA du client, échéance, pénalités de retard et indemnité forfaitaire de 40 €."
+      }
+    ],
+    "cta_title": "Créez votre facture de menuisier",
+    "links_title": "Types de factures pour les menuisiers",
+    "related": [
+      {
+        "name": "Facture peintre",
+        "slug": "facture-peintre"
+      },
+      {
+        "name": "Facture maçon",
+        "slug": "facture-macon"
+      }
+    ],
+    "invoice_types": ["facture-travaux", "facture-acompte", "facture-vente"],
+    "industry": "logiciel-facturation-menuisier"
+  },
+  {
+    "slug": "facture-carreleur",
+    "translation_of": "tile-installation",
+    "niche": "Facture carreleur",
+    "title": "Facture carreleur : modèle avec prix au m² | Invoicor",
+    "meta_description": "Facture carreleur : pose au m² par format, étanchéité, fournitures, TVA à 10 % et assurance décennale. Voyez l'exemple et créez votre PDF.",
+    "h1": "Modèle de facture carreleur : pose au m² et fournitures",
+    "subtitle": "Pour les carreleurs : salle de bains, cuisine, sols, avec la pose au m², le support, les fournitures et le bon taux de TVA.",
+    "intro_paragraph": "Un client juge un carrelage à l'œil, mais une bonne part du prix se cache dessous : dépose, ragréage, étanchéité sous la douche. Une bonne facture de carreleur rend ce travail visible, avec la pose au m² par format, les plinthes au mètre linéaire et le nom de celui qui a acheté le carrelage. Toute entreprise française doit pouvoir recevoir des factures électroniques depuis le 1er septembre 2026 ; une PME ou micro-entreprise en émettra au 1er septembre 2027 (impots.gouv.fr) et facture comme aujourd'hui jusqu'à cette date. Vos clients particuliers relèvent seulement de l'e-reporting. Invoicor crée des PDF, pas des factures électroniques (Factur-X, UBL), sans lien avec une plateforme agréée.",
+    "include_title": "Ce que doit contenir une facture de carreleur",
+    "what_to_include_intro": "Vos clients comparent les devis au m² : la facture doit se lire de la même façon.",
+    "req_1_title": "Les surfaces, pièce par pièce",
+    "req_1_text": "Nommez la pièce et chaque surface : « Salle de bains : faïence murale 18 m², sol 6 m² ». Plinthes et listels se comptent au mètre linéaire, seuils et nez de marche à la pièce.",
+    "req_2_title": "La dépose et la préparation du support",
+    "req_2_text": "Dépose de l'ancien carrelage, évacuation des gravats, ragréage, primaire d'accrochage : ces postes prennent du temps et justifient une partie du prix.",
+    "req_3_title": "L'étanchéité des pièces humides",
+    "req_3_text": "Sous une douche à l'italienne, nommez le système (SPEC, SEL, natte) et la surface traitée : c'est le poste que le client ne verra plus une fois le carrelage posé.",
+    "req_4_title": "La pose selon le format et le calepinage",
+    "req_4_text": "Grand format, mosaïque, pose en diagonale ou en chevrons ne demandent pas le même temps.",
+    "req_5_title": "Qui fournit le carrelage",
+    "req_5_text": "Fourni et posé par vous, ou acheté par le client : écrivez-le. Acheté par le client, il reste à 20 % en magasin, et seule votre pose profite du taux réduit.",
+    "req_6_title": "Le taux de TVA et la mention du client",
+    "req_6_text": "Travaux d'amélioration dans un logement achevé depuis plus de deux ans : 10 % (impots.gouv.fr). Plus d'attestation depuis le 1er mars 2025 : le client certifie les conditions par une mention sur le devis ou la facture, et vous en gardez une copie.",
+    "what_to_include_outro": "Ajoutez vos mentions habituelles (SIREN dans le champ « SIRET », date des travaux dans une ligne ou les notes) et vos références d'assurance.",
+    "paper_label": "Facture carreleur · exemple",
+    "sample_breakdown_title": "Exemple de facture de carreleur",
+    "sample_breakdown_intro": "Une carreleuse de Nantes refait la salle de bains d'un appartement de 1998 ; le client a acheté le carrelage. Logement de plus de deux ans : TVA à 10 %, conditions certifiées par le client sur le devis.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Dépose du carrelage de sol, évacuation des gravats",
+        "qty": "6 m²",
+        "rate": "22,00 €",
+        "amount": "132,00 €"
+      },
+      {
+        "description": "Ragréage du sol avant pose",
+        "qty": "6 m²",
+        "rate": "18,00 €",
+        "amount": "108,00 €"
+      },
+      {
+        "description": "Système d'étanchéité liquide (SEL), zone de douche",
+        "qty": "5 m²",
+        "rate": "35,00 €",
+        "amount": "175,00 €"
+      },
+      {
+        "description": "Pose de faïence murale 30×60, pose droite",
+        "qty": "18 m²",
+        "rate": "52,00 €",
+        "amount": "936,00 €"
+      },
+      {
+        "description": "Pose de carrelage de sol en grès cérame 60×60",
+        "qty": "6 m²",
+        "rate": "48,00 €",
+        "amount": "288,00 €"
+      },
+      {
+        "description": "Pose de plinthes assorties",
+        "qty": "8 ml",
+        "rate": "12,00 €",
+        "amount": "96,00 €"
+      },
+      {
+        "description": "Colle, joints et profilés de finition",
+        "qty": "1",
+        "rate": "165,00 €",
+        "amount": "165,00 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "1 900,00 €",
+    "sample_breakdown_tax_label": "TVA 10 %",
+    "sample_breakdown_tax": "190,00 €",
+    "sample_breakdown_deposit_label": "Acompte versé, facture 2026-041",
+    "sample_breakdown_deposit": "-627,00 €",
+    "sample_breakdown_balance": "1 463,00 €",
+    "sample_breakdown_notes": "Travaux du 9 au 13 novembre 2026, 14 rue Paul-Bellamy, Nantes. TVA à 10 % : mention signée par le client sur le devis D-2026-058. Carrelage fourni par le client. Joints gris perle, époxy en douche. Assurance décennale : Atlantique Assurances Artisans, contrat n° 48213, 5 quai de la Fosse, Nantes ; couverture France métropolitaine ; attestation envoyée avec la facture. Échéance : à réception. Escompte pour paiement anticipé : néant. Pénalités de retard : 3 fois le taux d'intérêt légal.",
+    "industry_notes_title": "Ce que le carreleur vérifie avant de facturer",
+    "industry_notes": [
+      {
+        "title": "Les mentions d'assurance",
+        "text": "Le Code de l'artisanat (L132-1, R132-1) impose sur devis et factures les références de votre assurance professionnelle, les coordonnées de l'assureur et la couverture géographique ; l'attestation décennale doit y être jointe (Code des assurances, L243-2). Invoicor n'a pas de pièce jointe : références dans les notes, attestation envoyée avec le PDF."
+      },
+      {
+        "title": "Deux taux sur un même chantier",
+        "text": "Une salle de bains à 10 % et une boutique à 20 % : Invoicor applique un seul taux par facture, donc une facture par taux, ou l'avis de votre expert-comptable. Pas de taux réduit quand les travaux reviennent à une construction neuve, par exemple une surface augmentée de 10 % ou plus."
+      },
+      {
+        "title": "En sous-traitance",
+        "text": "Vous posez pour une entreprise générale ? Facture HT avec la mention « Autoliquidation » (art. 283-2 nonies du CGI) : la page facture de sous-traitant détaille ce cas."
+      }
+    ],
+    "mistakes_title": "Trois erreurs sur une facture de carreleur",
+    "mistakes": [
+      {
+        "title": "Un prix unique au m²",
+        "text": "Facturer la mosaïque au prix du 60×60 vous fait perdre de l'argent ; l'inverse fait tiquer le client."
+      },
+      {
+        "title": "Le taux réduit sans la mention du client",
+        "text": "Sans la mention de certification sur le devis ou la facture, rien ne prouve que les conditions du 10 % étaient réunies."
+      },
+      {
+        "title": "Aucune trace du carrelage et des joints",
+        "text": "Sans la référence des carreaux et la teinte des joints, une réparation dans cinq ans devient une devinette."
+      }
+    ],
+    "tip_title": "Photographiez l'étanchéité avant de carreler",
+    "pro_tip": "Avant de poser la faïence, photographiez l'étanchéité et le siphon et envoyez les photos au client. Notez la date d'envoi dans les notes de la facture : la preuve du travail caché reste au dossier.",
+    "format_pdf_desc": "Le PDF fige surfaces, taux et références d'assurance. En cas de sinistre ou de revente du logement, c'est le document que le client ressort.",
+    "faq_title": "Questions sur la facture de carreleur",
+    "faqs": [
+      {
+        "question": "Que doit contenir une facture de carreleur ?",
+        "answer": "Votre SIREN, l'adresse du chantier, la date des travaux, chaque poste avec quantité et prix unitaire HT, le taux de TVA, les totaux, l'échéance, vos références d'assurance et, à taux réduit, la mention du client."
+      },
+      {
+        "question": "Un carreleur facture-t-il au m² ou au forfait ?",
+        "answer": "Le plus souvent au m² pour la pose, au mètre linéaire pour les plinthes, au forfait pour les petits postes."
+      },
+      {
+        "question": "Quel taux de TVA pour refaire une salle de bains ?",
+        "answer": "10 % dans un logement achevé depuis plus de deux ans, si le client certifie les conditions. 20 % dans un local commercial ou pour ce qui revient à une construction neuve."
+      },
+      {
+        "question": "Le carrelage que je fournis passe-t-il aussi à 10 % ?",
+        "answer": "Fourni et posé par vous dans le cadre des travaux, il suit en principe le taux de la pose. Vérifiez votre cas avec votre expert-comptable."
+      },
+      {
+        "question": "Comment déduire l'acompte versé à la commande ?",
+        "answer": "Générateur gratuit : une ligne négative citant la facture d'acompte. App, qui refuse les prix négatifs : facturez le reste dû et citez la facture d'acompte dans les notes."
+      }
+    ],
+    "cta_title": "Créez votre facture de carreleur",
+    "links_title": "Types de factures pour les carreleurs",
+    "related": [
+      {
+        "name": "Facture maçon",
+        "slug": "facture-macon"
+      },
+      {
+        "name": "Facture plombier",
+        "slug": "facture-plombier"
+      }
+    ],
+    "invoice_types": ["facture-travaux", "facture-acompte", "facture-sous-traitant"],
+    "industry": "logiciel-facturation-carreleur"
+  },
+  {
+    "slug": "facture-graphiste",
+    "translation_of": "freelance-design",
+    "niche": "Facture graphiste",
+    "title": "Facture graphiste : droits d'auteur et TVA | Invoicor",
+    "meta_description": "Facture graphiste : cession de droits à 10 %, prestations à 20 %, précompte, franchise, tours de corrections. Voyez l'exemple et créez votre PDF.",
+    "h1": "Modèle de facture graphiste : création, droits et TVA",
+    "subtitle": "Pour les graphistes indépendants : séparer le travail d'exécution, facturé comme une prestation, de la cession de droits d'auteur, avec le bon taux et les bonnes mentions.",
+    "intro_paragraph": "Un graphiste vend deux choses : du temps d'exécution (mise en page, retouches, déclinaisons) et des créations dont il cède les droits. En France, cette différence change le taux de TVA, le régime social et la rédaction de la facture. Côté réforme : les entreprises françaises doivent pouvoir recevoir des factures électroniques depuis le 1er septembre 2026, et les PME comme les micro-entreprises en émettront au 1er septembre 2027 (impots.gouv.fr) ; jusqu'à cette date, un PDF reste possible. Invoicor produit des factures PDF, pas des e-factures (Factur-X, UBL), et ne se connecte à aucune plateforme agréée. En Belgique, les factures entre entreprises belges passent par Peppol depuis le 1er janvier 2026.",
+    "include_title": "Ce que doit contenir une facture de graphiste",
+    "what_to_include_intro": "Votre client doit savoir ce qu'il a commandé, ce qu'il peut en faire et à quel taux il paie.",
+    "req_1_title": "Le livrable, décrit précisément",
+    "req_1_text": "« Logo », c'est flou. « Logo principal et deux variantes, fichiers vectoriels AI, SVG et PDF, version noir et blanc » ne l'est pas.",
+    "req_2_title": "Les tours de corrections inclus",
+    "req_2_text": "Indiquez combien de tours le prix comprend, et facturez les suivants à l'heure, sur leur propre ligne, avec la date de la demande.",
+    "req_3_title": "Ce qui est cédé, et pour quel usage",
+    "req_3_text": "Une cession de droits d'auteur précise les droits cédés (reproduction, représentation, adaptation), les supports, le territoire et la durée. La facture renvoie au contrat de cession ou en résume l'étendue.",
+    "req_4_title": "Le bon taux selon la nature de la ligne",
+    "req_4_text": "Cession de droits d'auteur : 10 % (art. 279 g du CGI). Mise en page, exécution, prestations techniques : 20 %. Invoicor applique un seul taux par facture : une facture pour la cession, une autre pour la prestation.",
+    "req_5_title": "Le montant brut, si vous êtes artiste-auteur",
+    "req_5_text": "Pour une création rémunérée en droits d'auteur, le diffuseur verse une contribution de 1,1 % et précompte vos cotisations, sauf si vous avez une dispense de précompte. Votre facture indique le montant brut ; la retenue est son affaire.",
+    "req_6_title": "Les achats refacturés",
+    "req_6_text": "Polices sous licence, photos de banque d'images, impression : une ligne chacun. Refacturés, ils entrent en principe dans votre prix et portent la TVA, sauf vrais débours (art. 267 II 2° du CGI).",
+    "what_to_include_outro": "Ajoutez SIREN, numéro de TVA du client, échéance, pénalités et indemnité de 40 € : la facture passe le service comptable du premier coup.",
+    "paper_label": "Facture graphiste · exemple",
+    "sample_breakdown_title": "Exemple de facture de graphiste",
+    "sample_breakdown_intro": "Une graphiste lyonnaise en entreprise individuelle, assujettie à la TVA, réalise pour une PME une brochure et des supports de salon sur une charte existante : du travail d'exécution, facturé à 20 %. Son logo de l'an dernier avait eu sa propre facture de cession à 10 %. La frontière entre création et exécution se discute : vérifiez avec votre expert-comptable ou l'Urssaf.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Mise en page d'une brochure A4 de 12 pages sur la charte existante",
+        "qty": "12 pages",
+        "rate": "85,00 €",
+        "amount": "1 020,00 €"
+      },
+      {
+        "description": "Retouche et détourage de photos produits",
+        "qty": "18",
+        "rate": "12,00 €",
+        "amount": "216,00 €"
+      },
+      {
+        "description": "Déclinaison kakémono 85×200 et flyer A5",
+        "qty": "1",
+        "rate": "340,00 €",
+        "amount": "340,00 €"
+      },
+      {
+        "description": "Tour de corrections supplémentaire, demandé le 17 novembre 2026",
+        "qty": "2 h",
+        "rate": "55,00 €",
+        "amount": "110,00 €"
+      },
+      {
+        "description": "Préparation des fichiers pour l'imprimeur (PDF/X, fonds perdus)",
+        "qty": "1",
+        "rate": "90,00 €",
+        "amount": "90,00 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "1 776,00 €",
+    "sample_breakdown_tax_label": "TVA 20 %",
+    "sample_breakdown_tax": "355,20 €",
+    "sample_breakdown_balance": "2 131,20 €",
+    "sample_breakdown_notes": "Prestations réalisées du 3 au 21 novembre 2026. Bon de commande : BC-1187. Aucune cession de droits d'auteur n'est facturée ici. Échéance : 30 jours, soit le 28 décembre 2026, par virement. Escompte pour paiement anticipé : néant. Pénalités de retard : 3 fois le taux d'intérêt légal. Indemnité forfaitaire pour frais de recouvrement : 40 €.",
+    "industry_notes_title": "Ce que le graphiste vérifie avant de facturer",
+    "industry_notes": [
+      {
+        "title": "Artiste-auteur ou freelance, selon le travail",
+        "text": "Seules la création originale et la cession de droits relèvent du régime des artistes-auteurs ; le travail technique (mise en page sur charte, intégration, retouche courante) se facture comme un freelance ordinaire. Vous faites les deux ? Des factures distinctes, et vérifiez votre situation auprès de l'Urssaf."
+      },
+      {
+        "title": "La franchise de TVA",
+        "text": "Les artistes-auteurs ont une franchise jusqu'à 50 000 € de recettes, perdue au-delà de 55 000 € dans l'année ; pour les prestations de services, le seuil est de 37 500 € (41 250 € majoré). Mention : « TVA non applicable, art. 293 B du CGI », la référence actuelle, à revérifier avec la renumérotation du CGI en 2027. Le PDF imprime alors « TVA (0%) » à 0,00 €, que la mention explique. Si vous cumulez les deux activités, demandez quel seuil s'applique."
+      },
+      {
+        "title": "Clients dans l'Union européenne",
+        "text": "Pour une entreprise cliente dans un autre pays de l'UE, vous facturez HT avec la mention « Autoliquidation » et les deux numéros de TVA : le client déclare la TVA chez lui."
+      }
+    ],
+    "mistakes_title": "Trois erreurs sur une facture de graphiste",
+    "mistakes": [
+      {
+        "title": "Livrer les sources avant le paiement",
+        "text": "Envoyez des aperçus basse définition, et les fichiers finaux à réception du paiement. Une fois les sources parties, votre levier aussi."
+      },
+      {
+        "title": "Une cession sans périmètre",
+        "text": "« Cession de tous droits », sans supports, territoire ni durée, ouvre la porte aux litiges. Fixez l'étendue dans le contrat et rappelez-la sur la facture."
+      },
+      {
+        "title": "Mélanger 10 % et 20 %",
+        "text": "Une ligne de cession et une ligne de mise en page au même taux : l'une des deux est fausse."
+      }
+    ],
+    "tip_title": "Enregistrez vos tarifs comme articles",
+    "pro_tip": "Enregistrez vos prestations courantes (page mise en page, détourage, tour de corrections) comme articles dans l'app, avec leur prix HT : vos tarifs restent cohérents d'un client à l'autre.",
+    "format_pdf_desc": "Le PDF fige les livrables, le taux et l'étendue de la cession : utile si, deux ans plus tard, le client utilise votre travail sur un support non couvert.",
+    "faq_title": "Questions sur la facture de graphiste",
+    "faqs": [
+      {
+        "question": "Quel taux de TVA pour un graphiste ?",
+        "answer": "20 % pour les prestations de services (mise en page, exécution, retouches), 10 % pour la cession de droits d'auteur (art. 279 g du CGI)."
+      },
+      {
+        "question": "Qu'est-ce que le précompte sur une facture de droits d'auteur ?",
+        "answer": "Le diffuseur, votre client, retient vos cotisations sociales sur le montant brut et les verse pour vous, en plus de sa propre contribution de 1,1 %. Avec une dispense de précompte, il ne retient rien. Dans les deux cas, la facture indique le montant brut."
+      },
+      {
+        "question": "Faut-il une facture séparée pour la cession de droits ?",
+        "answer": "Avec Invoicor, oui dès que les taux diffèrent : un seul taux par facture."
+      },
+      {
+        "question": "Comment facturer des corrections en plus ?",
+        "answer": "À l'heure ou au forfait par tour, sur une ligne datée, une fois les tours inclus dépassés. Annoncez leur nombre dès le devis."
+      },
+      {
+        "question": "Puis-je demander un acompte avant de commencer ?",
+        "answer": "Oui, c'est courant pour une identité visuelle : fixez le pourcentage au devis, émettez une facture d'acompte, puis une facture de solde qui la cite."
+      }
+    ],
+    "cta_title": "Créez votre facture de graphiste",
+    "links_title": "Types de factures pour les graphistes",
+    "related": [
+      {
+        "name": "Facture consultant",
+        "slug": "facture-consultant"
+      }
+    ],
+    "invoice_types": ["facture-freelance", "facture-acompte", "facture-sans-tva"]
+  },
+  {
+    "slug": "facture-consultant",
+    "translation_of": "consulting",
+    "niche": "Facture consultant",
+    "title": "Facture consultant : TJM, frais et mentions | Invoicor",
+    "meta_description": "Facture consultant : jours au TJM, frais de mission, bon de commande, délais de paiement et indemnité de 40 €. Voyez l'exemple et créez votre PDF.",
+    "h1": "Modèle de facture consultant : TJM, frais et mentions",
+    "subtitle": "Pour les consultants indépendants, en micro-entreprise ou en société : facturer des jours au TJM, des frais de mission et des conditions de paiement qu'un service achats accepte.",
+    "intro_paragraph": "Un consultant vend du temps et un savoir-faire, rarement un objet : la facture est la seule trace tangible de la mission. Chez un grand compte, la comptabilité fournisseurs la rapproche du bon de commande et la renvoie s'il manque une référence. La plupart des indépendants facturent au TJM, le taux journalier, parfois au forfait. Pour la facturation électronique, la réception est obligatoire pour toutes les entreprises depuis le 1er septembre 2026 ; l'émission arrive au 1er septembre 2027 pour les PME et micro-entreprises (impots.gouv.fr), qui peuvent jusqu'à cette date facturer comme aujourd'hui. Invoicor crée des PDF, pas des factures électroniques (Factur-X, UBL), et n'est relié à aucune plateforme agréée. En Belgique, une facture d'entreprise belge à entreprise belge doit passer par Peppol depuis le 1er janvier 2026.",
+    "include_title": "Ce que doit contenir une facture de consultant",
+    "what_to_include_intro": "Le service qui paie n'a pas assisté à la mission : tout ce qu'il doit vérifier doit être écrit.",
+    "req_1_title": "Le bon de commande et la référence de mission",
+    "req_1_text": "Le numéro de bon de commande du client fait partie des mentions obligatoires quand il existe (service-public, F31808). Ajoutez l'intitulé de la mission.",
+    "req_2_title": "Les jours au TJM, avec la période",
+    "req_2_text": "« Diagnostic : 6 jours à 650 € HT, du 3 au 21 novembre 2026. » La date de la prestation est obligatoire et Invoicor n'a pas de champ pour elle : mettez la période dans la ligne. Une demi-journée se compte 0,5 jour.",
+    "req_3_title": "Les livrables remis",
+    "req_3_text": "Rapport, atelier, comité de pilotage : nommez ce qui a été remis, pour qu'on retrouve à quoi correspondent les jours.",
+    "req_4_title": "Les frais de mission, un par ligne",
+    "req_4_text": "Train, hôtel, repas : une ligne par nature, avec la date. Repris sur la facture, ils font partie du prix et portent la TVA, sauf débours (dépenses au nom et pour le compte du client, avec mandat).",
+    "req_5_title": "Votre statut et vos numéros",
+    "req_5_text": "Forme juridique (EI, SASU, EURL, capital pour une société), SIREN, numéros de TVA des deux parties au-delà de 150 € HT. Dans Invoicor, le SIREN va dans le champ « SIRET ».",
+    "req_6_title": "Les conditions de paiement",
+    "req_6_text": "Échéance, pénalités de retard (au moins trois fois le taux d'intérêt légal), indemnité de 40 € et escompte. Délai par défaut : 30 jours après la prestation ; au plus 60 jours après l'émission, ou 45 jours fin de mois si convenu (service-public, F23211).",
+    "what_to_include_outro": "Invoicor n'a pas de champ dédié pour ces mentions : mettez-les dans les notes ou les conditions de paiement.",
+    "paper_label": "Facture consultant · exemple",
+    "sample_breakdown_title": "Exemple de facture de consultant",
+    "sample_breakdown_intro": "Un consultant en organisation, en SASU à Paris, facture à un client industriel nantais six jours de diagnostic en novembre, un atelier de restitution au forfait, un aller-retour en train et une nuit d'hôtel. TVA à 20 %, le taux des prestations de conseil.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Diagnostic organisationnel au TJM, du 3 au 21 novembre 2026",
+        "qty": "6 jours",
+        "rate": "650,00 €",
+        "amount": "3 900,00 €"
+      },
+      {
+        "description": "Atelier de restitution au comité de direction, 24 novembre 2026 (forfait demi-journée)",
+        "qty": "1",
+        "rate": "325,00 €",
+        "amount": "325,00 €"
+      },
+      {
+        "description": "Frais de déplacement : train Paris-Nantes aller-retour, 23 et 24 novembre",
+        "qty": "1",
+        "rate": "98,00 €",
+        "amount": "98,00 €"
+      },
+      {
+        "description": "Frais d'hébergement : hôtel à Nantes, nuit du 23 novembre",
+        "qty": "1",
+        "rate": "112,00 €",
+        "amount": "112,00 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "4 435,00 €",
+    "sample_breakdown_tax_label": "TVA 20 %",
+    "sample_breakdown_tax": "887,00 €",
+    "sample_breakdown_balance": "5 322,00 €",
+    "sample_breakdown_notes": "Mission « Diagnostic organisationnel », bon de commande n° 4500021873. Frais refacturés au réel, justificatifs envoyés avec la facture. Relevé de jours validé par le client le 21 novembre. Échéance : 30 jours après émission, soit le 28 décembre 2026, par virement. Escompte pour paiement anticipé : néant. Pénalités de retard : 3 fois le taux d'intérêt légal. Indemnité forfaitaire pour frais de recouvrement : 40 €.",
+    "industry_notes_title": "Ce que le consultant vérifie avant de facturer",
+    "industry_notes": [
+      {
+        "title": "Le TJM et la facture mensuelle",
+        "text": "Sur une mission longue, on facture souvent en fin de mois les jours passés, d'après un relevé validé par le client ; délai plafonné à 45 jours pour une facture périodique (F23211). Invoicor ne suit pas le temps et ne fait pas de factures récurrentes : dupliquez celle du mois précédent et changez la période."
+      },
+      {
+        "title": "Petits consultants et franchise",
+        "text": "Sous 37 500 € de chiffre d'affaires (41 250 € majoré), un consultant en micro-entreprise peut rester en franchise : pas de TVA, avec la mention « TVA non applicable, art. 293 B du CGI », référence actuelle à revérifier avec la renumérotation du CGI en 2027. Le PDF imprime « TVA (0%) » à 0,00 €, que la mention explique."
+      },
+      {
+        "title": "Clients à l'étranger",
+        "text": "Entreprise cliente dans un autre pays de l'UE : facture HT, mention « Autoliquidation », numéros de TVA des deux parties. Client hors UE : vérifiez la mention avec votre expert-comptable."
+      }
+    ],
+    "mistakes_title": "Trois erreurs sur une facture de consultant",
+    "mistakes": [
+      {
+        "title": "Des jours sans contenu",
+        "text": "« 6 jours de conseil » ne dit rien au contrôleur de gestion du client. Une ligne par phase ou livrable, avec la période."
+      },
+      {
+        "title": "Oublier pénalités et indemnité",
+        "text": "Entre professionnels, elles font partie des mentions obligatoires (F31808), même si vous ne comptez pas les réclamer."
+      },
+      {
+        "title": "Accepter un délai hors la loi",
+        "text": "Un client qui impose 90 jours dépasse le plafond de 60 jours après émission, ou 45 jours fin de mois. Rappelez la règle avant de signer, pas au moment de relancer."
+      }
+    ],
+    "tip_title": "Faites valider le relevé de jours",
+    "pro_tip": "Faites valider le relevé de jours avant de facturer et envoyez-le avec le PDF. Notez la date de validation dans les notes : le service comptable n'a plus rien à vérifier.",
+    "format_pdf_desc": "Le PDF arrive tel quel dans l'outil de traitement du client, numéro de commande et période lisibles. Demandez à vos grands comptes s'ils attendent déjà un format électronique.",
+    "faq_title": "Questions sur la facture de consultant",
+    "faqs": [
+      {
+        "question": "Comment facturer au TJM ?",
+        "answer": "Multipliez les jours passés par votre taux journalier HT, avec une ligne par phase et la période. Le TJM se fixe au contrat ou au devis ; la facture ne fait que l'appliquer."
+      },
+      {
+        "question": "Puis-je facturer une demi-journée ?",
+        "answer": "Oui : 0,5 jour au TJM, ou un forfait demi-journée sur sa propre ligne, comme l'atelier de l'exemple."
+      },
+      {
+        "question": "L'indemnité de 40 € s'applique-t-elle à chaque facture ?",
+        "answer": "Oui, par facture payée en retard par un client professionnel, en plus des pénalités. Elle ne porte pas de TVA et ne concerne pas les clients particuliers."
+      },
+      {
+        "question": "Faut-il facturer la TVA à un client européen ?",
+        "answer": "Non, si c'est une entreprise établie dans un autre pays de l'UE : facture HT avec la mention « Autoliquidation » et les deux numéros de TVA."
+      },
+      {
+        "question": "Comment refacturer mes frais de déplacement ?",
+        "answer": "Une ligne par frais, au réel, justificatifs envoyés avec la facture. Ils portent la TVA, en principe au taux de la prestation ; en cas de doute, demandez à votre expert-comptable."
+      }
+    ],
+    "cta_title": "Créez votre facture de consultant",
+    "links_title": "Types de factures pour les consultants",
+    "related": [
+      {
+        "name": "Facture graphiste",
+        "slug": "facture-graphiste"
+      }
+    ],
+    "invoice_types": ["facture-prestation-de-services", "facture-freelance", "refacturation-frais"]
+  },
+  {
+    "slug": "facture-nettoyage",
+    "translation_of": "cleaning-services",
+    "niche": "Facture nettoyage",
+    "title": "Facture nettoyage : ménage SAP et bureaux | Invoicor",
+    "meta_description": "Facture nettoyage : ménage SAP à 10 % avec heures et intervenant, crédit d'impôt, entretien de bureaux à 20 %. Voyez l'exemple et créez votre PDF.",
+    "h1": "Modèle de facture nettoyage : ménage à domicile et bureaux",
+    "subtitle": "Pour les entreprises de ménage et de nettoyage : la facture de services à la personne, avec heures et intervenant, et celle de l'entretien de locaux professionnels.",
+    "intro_paragraph": "Ménage chez un particulier ou entretien de bureaux : le métier se ressemble, la facture beaucoup moins. Une entreprise déclarée en services à la personne (SAP) facture le ménage à domicile à 10 %, avec des mentions précises, et son client récupère la moitié de la dépense en crédit d'impôt. L'entretien de locaux professionnels se facture à 20 %, comme une prestation ordinaire. Toute entreprise doit pouvoir recevoir des factures électroniques depuis le 1er septembre 2026 ; une PME ou une micro-entreprise devra en émettre au 1er septembre 2027 (impots.gouv.fr) et peut facturer comme aujourd'hui jusqu'à cette date. Les factures aux particuliers relèvent seulement de l'e-reporting. Invoicor fait des PDF, pas des factures électroniques (Factur-X, UBL), sans connexion à une plateforme agréée. En Belgique, les factures entre entreprises belges sont des e-factures Peppol depuis le 1er janvier 2026.",
+    "include_title": "Ce que doit contenir une facture de nettoyage",
+    "what_to_include_intro": "Pour un particulier en SAP, l'article D7233-1 du Code du travail fixe le contenu.",
+    "req_1_title": "Votre déclaration SAP",
+    "req_1_text": "Nom et adresse de l'organisme, numéro et date de la déclaration de services à la personne. C'est ce qui permet au client de rattacher la facture à son crédit d'impôt.",
+    "req_2_title": "La nature exacte du service",
+    "req_2_text": "« Ménage » reste vague : écrivez « entretien courant du logement et repassage ». Pour des bureaux, précisez les surfaces, la fréquence et les tâches.",
+    "req_3_title": "Les heures, le taux horaire ou le forfait",
+    "req_3_text": "En SAP, la facture indique le taux horaire ou le prix forfaitaire, le temps passé et le prix de chaque prestation. Ajoutez les dates de passage : Invoicor n'a pas de champ pour la date du service, mettez-les dans la ligne.",
+    "req_4_title": "La personne qui est intervenue",
+    "req_4_text": "L'identification de l'intervenant fait partie des mentions SAP. Un prénom et une initiale, ou un code intervenant, suffisent en général.",
+    "req_5_title": "Les frais de déplacement",
+    "req_5_text": "S'ils sont facturés, ils figurent sur leur propre ligne (art. D7233-1). Pour des bureaux, ils sont souvent inclus dans le prix mensuel ou forfaitisés par passage.",
+    "req_6_title": "Le bon taux de TVA",
+    "req_6_text": "Ménage au domicile par un organisme SAP déclaré : 10 %. Entretien de locaux professionnels : 20 %. En micro-entreprise sous le seuil de franchise, pas de TVA, avec la mention « TVA non applicable, art. 293 B du CGI ».",
+    "what_to_include_outro": "Ajoutez le nom et l'adresse du client et la somme effectivement payée : pour un particulier, la facture devient la pièce qui justifie son crédit d'impôt.",
+    "paper_label": "Facture nettoyage · exemple",
+    "sample_breakdown_title": "Exemple de facture de nettoyage",
+    "sample_breakdown_intro": "Une entreprise de ménage de Bordeaux, déclarée en services à la personne, facture un mois d'entretien chez une cliente : quatre passages de trois heures, un nettoyage de vitres au forfait et les déplacements. TVA à 10 %, le taux du ménage à domicile en SAP.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Entretien courant du logement et repassage, 3 h par passage (4, 11, 18 et 25 novembre 2026), intervenante : Sonia M.",
+        "qty": "12 h",
+        "rate": "27,00 €",
+        "amount": "324,00 €"
+      },
+      {
+        "description": "Nettoyage des vitres, intérieur et extérieur, forfait de 2 h (18 novembre 2026)",
+        "qty": "1",
+        "rate": "60,00 €",
+        "amount": "60,00 €"
+      },
+      {
+        "description": "Frais de déplacement, par passage",
+        "qty": "4",
+        "rate": "3,50 €",
+        "amount": "14,00 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "398,00 €",
+    "sample_breakdown_tax_label": "TVA 10 %",
+    "sample_breakdown_tax": "39,80 €",
+    "sample_breakdown_balance": "437,80 €",
+    "sample_breakdown_notes": "Organisme déclaré de services à la personne : déclaration n° SAP812345678 du 3 mars 2025. Cliente : Mme Claire Dumas, 22 cours de Verdun, Bordeaux. Taux horaire : 27,00 € HT, soit 29,70 € TTC. Somme acquittée le 30 novembre 2026 par prélèvement : 437,80 €. Les sommes versées ouvrent droit au crédit d'impôt selon les conditions en vigueur ; l'attestation fiscale annuelle vous sera envoyée avant le 31 mars 2027.",
+    "industry_notes_title": "Ce que l'entreprise de nettoyage vérifie avant de facturer",
+    "industry_notes": [
+      {
+        "title": "Le crédit d'impôt et l'attestation",
+        "text": "Votre client particulier récupère 50 % des sommes versées, dans la limite de 12 000 € par an en 2026, majorée de 1 500 € par personne à charge jusqu'à 15 000 €. En contrepartie, vous lui envoyez avant le 31 mars une attestation fiscale annuelle. Invoicor fait les factures, pas cette attestation : préparez-la à part."
+      },
+      {
+        "title": "Bureaux : un contrat, une facture par mois",
+        "text": "En entretien de locaux, le prix est souvent mensuel et fixé au contrat. Invoicor n'envoie pas de factures récurrentes : dupliquez la facture du mois précédent et changez la période. À 20 %, avec le numéro de TVA du client et l'indemnité de 40 € dans les conditions de paiement."
+      },
+      {
+        "title": "Jardinage et petit bricolage",
+        "text": "Proposez-vous aussi du jardinage ? En SAP, il relève de 20 % et d'un plafond de crédit d'impôt de 5 000 € ; le petit bricolage, de 10 % et 500 €. Un seul taux par facture dans Invoicor : facturez le jardinage à part."
+      }
+    ],
+    "mistakes_title": "Trois erreurs sur une facture de nettoyage",
+    "mistakes": [
+      {
+        "title": "Oublier le numéro de déclaration",
+        "text": "C'est la première chose que regarde un client qui déclare son crédit d'impôt. Mettez-le dans les notes de chaque facture SAP."
+      },
+      {
+        "title": "Un forfait mensuel sans les heures",
+        "text": "En SAP, le temps passé doit figurer. « Ménage de novembre : 398 € » ne suffit pas : indiquez les heures, les dates et le taux."
+      },
+      {
+        "title": "Mettre 10 % sur des bureaux",
+        "text": "Le taux réduit vise les services rendus au domicile d'un particulier par un organisme déclaré. Un cabinet médical ou une agence se facture à 20 %."
+      }
+    ],
+    "tip_title": "Un article par prestation",
+    "pro_tip": "Enregistrez « heure de ménage », « vitres » et « déplacement » comme articles dans l'app. En fin de mois, dupliquez la facture de chaque cliente et changez dates et heures.",
+    "format_pdf_desc": "Le PDF reste lisible pendant des années : votre cliente le range avec son attestation fiscale, au cas où l'administration lui poserait une question sur son crédit d'impôt.",
+    "faq_title": "Questions sur la facture de nettoyage",
+    "faqs": [
+      {
+        "question": "Quelles mentions sur une facture de ménage à domicile ?",
+        "answer": "Celles de l'article D7233-1 du Code du travail : nom, adresse, numéro et date de déclaration de l'organisme, nom et adresse du client, nature exacte des services, sommes payées, identification de l'intervenant, taux horaire ou prix forfaitaire, temps passé, prix de chaque prestation et frais de déplacement s'il y en a."
+      },
+      {
+        "question": "Quel taux de TVA pour le ménage ?",
+        "answer": "10 % pour le ménage au domicile d'un particulier par un organisme SAP déclaré, 20 % pour l'entretien de locaux d'entreprise. La plupart des micro-entrepreneurs sont en franchise et ne facturent pas de TVA."
+      },
+      {
+        "question": "Mon client a-t-il droit au crédit d'impôt ?",
+        "answer": "Oui s'il est particulier et que vous êtes un organisme SAP déclaré : 50 % des sommes payées, dans la limite de 12 000 € en 2026, plus 1 500 € par personne à charge, jusqu'à 15 000 €."
+      },
+      {
+        "question": "Faut-il facturer avant ou après le ménage ?",
+        "answer": "Pour des passages réguliers, en fin de mois sur les heures faites ; pour un grand nettoyage ponctuel, le jour même."
+      },
+      {
+        "question": "Dois-je envoyer une attestation fiscale chaque année ?",
+        "answer": "Oui : l'organisme SAP envoie à chaque client particulier une attestation fiscale annuelle avant le 31 mars."
+      }
+    ],
+    "cta_title": "Créez votre facture de nettoyage",
+    "links_title": "Types de factures pour les entreprises de nettoyage",
+    "related": [
+      {
+        "name": "Facture cours particuliers",
+        "slug": "facture-cours-particuliers"
+      }
+    ],
+    "invoice_types": ["facture-recurrente", "facture-prestation-de-services", "facture-sans-tva"]
+  },
+  {
+    "slug": "facture-cours-particuliers",
+    "translation_of": "tutoring",
+    "niche": "Facture cours particuliers",
+    "title": "Facture cours particuliers : TVA et exemple | Invoicor",
+    "meta_description": "Facture cours particuliers : exonération de TVA, mention à écrire, séances datées, soutien scolaire en SAP, cours de musique. Voyez l'exemple.",
+    "h1": "Modèle de facture cours particuliers : soutien, langues, musique",
+    "subtitle": "Pour les professeurs particuliers de soutien scolaire, de langues ou de musique : des séances datées, la bonne mention de TVA et, en SAP, ce qu'il faut pour le crédit d'impôt.",
+    "intro_paragraph": "Un cours particulier est souvent payé par des parents qui n'étaient pas dans la pièce. La facture leur montre ce qu'ils ont acheté : combien de séances, quelle matière, à quelles dates. En France, elle règle aussi la question de la TVA : un professeur qui enseigne lui-même et que ses élèves paient directement peut être exonéré, tandis que le soutien scolaire à domicile proposé par un organisme de services à la personne suit ses propres règles. Cette page vaut aussi pour les cours de musique, de langue ou de sport. Vos clients sont des particuliers : pour la réforme de la facturation électronique, ces factures relèvent seulement de l'e-reporting (impots.gouv.fr).",
+    "include_title": "Ce que doit contenir une facture de cours particuliers",
+    "what_to_include_intro": "Les parents relisent la facture, votre comptable aussi. Voici ce qu'elle doit montrer.",
+    "req_1_title": "L'élève et la matière",
+    "req_1_text": "Le payeur est souvent un parent : la facture est à son nom, mais nommez l'élève et la matière (« Cours de mathématiques pour Hugo, première »).",
+    "req_2_title": "Chaque séance, avec sa date et sa durée",
+    "req_2_text": "Listez les dates dans la description : Invoicor n'a pas de champ pour la date du service. La durée (1 h, 1 h 30) explique le prix.",
+    "req_3_title": "La mention d'exonération",
+    "req_3_text": "Si vous remplissez les conditions de l'article 261-4-4° b du CGI, écrivez « Exonération de TVA, art. 261-4-4° b du CGI ». Le PDF d'Invoicor imprime une ligne « TVA (0%) » à 0,00 € : c'est la mention qui l'explique.",
+    "req_4_title": "Le cadre SAP, le cas échéant",
+    "req_4_text": "Déclaré en services à la personne pour du soutien scolaire à domicile ? Ajoutez le numéro et la date de déclaration, l'intervenant, le taux horaire, le temps passé et le prix de chaque prestation (Code du travail, D7233-1).",
+    "req_5_title": "Les devoirs corrigés et les bilans",
+    "req_5_text": "Préparation et correction d'un devoir sur table, bilan écrit de fin de trimestre : une ligne chacun, pour que les parents voient le travail fait hors séance.",
+    "req_6_title": "Votre règle pour les séances annulées",
+    "req_6_text": "Séance annulée moins de 24 h avant : due, reportée ou offerte ? Écrivez la règle dans les notes. Elle évite une discussion gênante le jour où une séance saute.",
+    "what_to_include_outro": "Ajoutez votre nom, votre SIREN dans le champ « SIRET », le nom et l'adresse du payeur, un numéro de facture et l'échéance.",
+    "paper_label": "Facture cours particuliers · exemple",
+    "sample_breakdown_title": "Exemple de facture de cours particuliers",
+    "sample_breakdown_intro": "Un professeur de mathématiques de Lille, en entreprise individuelle, donne lui-même des cours chez lui à un élève de première, réglés directement par les parents. Les conditions de l'exonération sont réunies : pas de TVA, mention dans les notes, et le PDF affiche « TVA (0%) » à 0,00 €.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Cours de mathématiques, niveau première, séances d'1 h 30 (4, 7, 11, 14, 18, 21, 25 et 28 novembre 2026)",
+        "qty": "8",
+        "rate": "45,00 €",
+        "amount": "360,00 €"
+      },
+      {
+        "description": "Séance de révision avant le contrôle, 1 h (26 novembre 2026)",
+        "qty": "1",
+        "rate": "30,00 €",
+        "amount": "30,00 €"
+      },
+      {
+        "description": "Préparation et correction d'un devoir sur table, sujet type bac",
+        "qty": "1",
+        "rate": "40,00 €",
+        "amount": "40,00 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "430,00 €",
+    "sample_breakdown_balance": "430,00 €",
+    "sample_breakdown_notes": "Exonération de TVA, art. 261-4-4° b du CGI. Élève : Hugo Martin, première générale. Cours donnés personnellement par le professeur et réglés directement par la famille. Toute séance annulée moins de 24 h à l'avance est due. Échéance : 10 décembre 2026, par virement. Escompte pour paiement anticipé : néant. Pénalités de retard : 3 fois le taux d'intérêt légal. Suivi : les dérivées sont acquises, prochain objectif les suites.",
+    "industry_notes_title": "Ce que le professeur particulier vérifie avant de facturer",
+    "industry_notes": [
+      {
+        "title": "Les conditions de l'exonération",
+        "text": "L'article 261-4-4° b du CGI exonère l'enseignement scolaire, universitaire, professionnel, artistique ou sportif donné par une personne physique payée directement par ses élèves. Le Conseil d'État (1er juillet 2025) précise qu'elle doit enseigner elle-même, sans que personne d'autre n'y contribue. Si vous êtes payé par l'intermédiaire d'une plateforme, l'exonération ne s'applique pas."
+      },
+      {
+        "title": "Soutien scolaire à domicile en SAP",
+        "text": "Un organisme déclaré en services à la personne facture le soutien scolaire à domicile à 10 % et les autres cours à domicile à 20 % ; ses clients ont droit au crédit d'impôt de 50 %, et il leur envoie une attestation fiscale avant le 31 mars. Professeur indépendant et déclaré SAP à la fois ? Vérifiez avec votre expert-comptable quel régime vaut pour quels cours."
+      },
+      {
+        "title": "Les cours de musique",
+        "text": "Un professeur de piano ou de guitare qui enseigne seul et que ses élèves paient directement relève de la même exonération, au titre de l'enseignement artistique. Une école qui emploie des professeurs est un autre cas, à voir avec un expert-comptable."
+      }
+    ],
+    "mistakes_title": "Trois erreurs sur une facture de cours particuliers",
+    "mistakes": [
+      {
+        "title": "Des séances sans dates",
+        "text": "« 8 cours : 360 € » ne permet pas aux parents de vérifier. Listez les dates : c'est aussi votre preuve si une séance est contestée."
+      },
+      {
+        "title": "Choisir la mention au hasard",
+        "text": "L'exonération de l'article 261-4-4° b et la franchise de l'article 293 B ne disent pas la même chose. Demandez à votre expert-comptable laquelle vous concerne, puis gardez-la sur toutes vos factures."
+      },
+      {
+        "title": "Facturer quand on y pense",
+        "text": "Une facture tous les trois mois, et le total surprend. Facturez chaque mois, à date fixe."
+      }
+    ],
+    "tip_title": "Ajoutez une phrase de suivi",
+    "pro_tip": "Terminez les notes par une ligne sur les progrès de l'élève, comme dans l'exemple : les parents lisent la facture avec intérêt, et vous gardez la trace du suivi.",
+    "format_pdf_desc": "Un PDF s'envoie aux deux parents et se range avec les papiers de l'année scolaire, sans qu'un montant puisse changer.",
+    "faq_title": "Questions sur la facture de cours particuliers",
+    "faqs": [
+      {
+        "question": "Les cours particuliers sont-ils soumis à la TVA ?",
+        "answer": "Pas s'ils remplissent les conditions de l'article 261-4-4° b du CGI : un enseignement donné personnellement par une personne physique payée directement par ses élèves. Via une plateforme ou dans un organisme SAP, d'autres règles s'appliquent."
+      },
+      {
+        "question": "Quelle mention écrire sur la facture ?",
+        "answer": "« Exonération de TVA, art. 261-4-4° b du CGI ». C'est la référence actuelle ; le CGI est renuméroté en 2027, pensez à la vérifier à ce moment-là."
+      },
+      {
+        "question": "Pourquoi le PDF affiche-t-il une ligne TVA à 0 % ?",
+        "answer": "Invoicor imprime toujours la ligne de TVA, même à 0 %. Avec la mention d'exonération dans les notes, elle se lit sans ambiguïté : aucune TVA n'est facturée."
+      },
+      {
+        "question": "Mes clients ont-ils droit au crédit d'impôt ?",
+        "answer": "Si vous êtes déclaré en services à la personne et que les cours ont lieu au domicile de l'élève, oui : 50 % des sommes payées, dans les plafonds de l'année. Dans les autres cas, vérifiez votre situation avant de l'annoncer aux familles."
+      },
+      {
+        "question": "Faut-il facturer une séance annulée ?",
+        "answer": "Si votre règle le prévoit et que la famille l'a acceptée, oui : une ligne avec la date et le motif (« annulée moins de 24 h avant »)."
+      }
+    ],
+    "cta_title": "Créez votre facture de cours particuliers",
+    "links_title": "Types de factures pour les cours particuliers",
+    "related": [
+      {
+        "name": "Facture nettoyage",
+        "slug": "facture-nettoyage"
+      }
+    ],
+    "invoice_types": ["facture-recurrente", "facture-sans-tva", "facture-freelance"]
+  },
+  {
+    "slug": "facture-photographe",
+    "translation_of": "photography",
+    "niche": "Facture de photographe",
+    "title": "Facture photographe : modèle, droits et TVA | Invoicor",
+    "meta_description": "Facture de photographe : séance, retouches, tirages et cession de droits en lignes, TVA à 20 %, 10 % ou 5,5 % selon l'opération. Exemple, puis votre PDF.",
+    "h1": "Facture photographe : modèle et exemple",
+    "subtitle": "Pour les photographes indépendants : facturer une séance, des retouches, des tirages ou une cession de droits, au bon taux de TVA, avec l'acompte de réservation déduit.",
+    "intro_paragraph": "Une famille qui reçoit sa galerie veut savoir ce qu'elle paie : la séance, les images retouchées, les tirages. Une entreprise veut savoir ce qu'elle a le droit de faire des photos. La facture répond aux deux, à condition de séparer les prestations, car en France le taux de TVA n'est pas le même pour une séance, une cession de droits et un tirage d'art.",
+    "include_title": "Ce que doit contenir une facture de photographe",
+    "what_to_include_intro": "Au-delà des mentions obligatoires, ces lignes évitent les questions et le mauvais taux.",
+    "req_1_title": "La séance, datée",
+    "req_1_text": "« Séance photo famille en extérieur, 8 novembre 2026, 1 h 30 ». La date de la prestation est une mention obligatoire ; Invoicor n'a pas de champ dédié, écrivez-la dans la ligne ou les notes.",
+    "req_2_title": "Retouches et images livrées",
+    "req_2_text": "Le nombre d'images retouchées et livrées, au forfait ou à l'image. Le client sait ce qu'il reçoit et ce qu'une image en plus coûterait.",
+    "req_3_title": "Tirages et albums à part",
+    "req_3_text": "Format, finition et quantité. Un tirage courant suit le taux normal ; un tirage d'art signé et numéroté par son auteur, limité à 30 exemplaires, peut relever de 5,5 %.",
+    "req_4_title": "La cession de droits",
+    "req_4_text": "Pour un client professionnel : supports, durée, territoire. La cession de droits d'auteur relève en principe de 10 %, la séance de 20 % : le taux suit la nature réelle de l'opération.",
+    "req_5_title": "L'acompte de réservation",
+    "req_5_text": "Rappelez la facture d'acompte et son montant, puis le reste à payer. La TVA de l'acompte a été due à l'encaissement.",
+    "req_6_title": "Mentions de paiement",
+    "req_6_text": "Échéance, pénalités de retard et, pour un client professionnel, l'indemnité forfaitaire de 40 €.",
+    "what_to_include_outro": "Avec ces lignes, le client particulier comprend sa facture d'un coup d'œil, et le client professionnel sait ce qu'il peut publier.",
+    "paper_label": "Facture photographe · exemple",
+    "sample_breakdown_title": "Exemple de facture de photographe",
+    "sample_breakdown_intro": "Une séance famille en extérieur pour un particulier, avec retouches et tirages courants. TVA à 20 %.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Séance photo famille en extérieur, 8 novembre 2026, 1 h 30",
+        "qty": "1",
+        "rate": "280,00 €",
+        "amount": "280,00 €"
+      },
+      {
+        "description": "Retouche et livraison en haute définition",
+        "qty": "25 images",
+        "rate": "6,00 €",
+        "amount": "150,00 €"
+      },
+      {
+        "description": "Tirages 20 × 30 cm, papier mat",
+        "qty": "4",
+        "rate": "18,00 €",
+        "amount": "72,00 €"
+      },
+      {
+        "description": "Déplacement",
+        "qty": "1",
+        "rate": "30,00 €",
+        "amount": "30,00 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "532,00 €",
+    "sample_breakdown_tax_label": "TVA 20 %",
+    "sample_breakdown_tax": "106,40 €",
+    "sample_breakdown_balance": "638,40 €",
+    "sample_breakdown_notes": "Galerie en ligne livrée le 15 novembre 2026. Usage privé des images. Paiement à réception ; en cas de retard, pénalités au taux légal.",
+    "industry_notes_title": "Ce qu'il faut savoir pour facturer en photographie",
+    "industry_notes": [
+      {
+        "title": "Trois taux, une facture par taux",
+        "text": "Séance et reportage à 20 %, cession de droits à 10 %, tirage d'art à 5,5 %, sous conditions. Invoicor applique un seul taux par facture : séparez les opérations, et faites valider le classement par votre expert-comptable."
+      },
+      {
+        "title": "Artiste-auteur ou micro-entreprise",
+        "text": "Un photographe d'auteur déclaré comme artiste-auteur suit un régime social propre (précompte par le diffuseur) ; un photographe de mariage en micro-entreprise facture comme un commerçant. Le statut change la facture : voyez-le avant la première."
+      },
+      {
+        "title": "Mariages et réservations",
+        "text": "Une date réservée se facture par un acompte, numéroté comme une facture. Pour le solde, l'app n'accepte pas de ligne négative : rappelez l'acompte dans les notes ; le générateur gratuit permet de le déduire en négatif."
+      }
+    ],
+    "mistakes_title": "Trois erreurs sur une facture de photographe",
+    "mistakes": [
+      {
+        "title": "Tout au même taux",
+        "text": "Facturer une cession de droits au milieu d'une séance à 20 % ou un tirage d'art à 20 % fausse la TVA. Une opération, un taux, une facture."
+      },
+      {
+        "title": "Des droits non écrits",
+        "text": "Sans ligne sur l'usage, le client professionnel utilise les images partout. Écrivez supports, durée et territoire."
+      },
+      {
+        "title": "L'acompte oublié",
+        "text": "Une facture de solde qui ne rappelle pas l'acompte laisse croire au client qu'il paie deux fois."
+      }
+    ],
+    "tip_title": "Un conseil de photographe",
+    "pro_tip": "Envoyez la facture avec une sélection en basse définition et la galerie complète au paiement, en le disant dans les notes. C'est clair, courtois, et le règlement arrive plus vite.",
+    "format_pdf_desc": "Le PDF s'affiche de la même façon partout, ne se modifie pas en route et part dans le même e-mail que le devis signé, les photos ou l'attestation d'assurance.",
+    "faq_title": "Questions sur la facture de photographe",
+    "faqs": [
+      {
+        "question": "Quel taux de TVA pour un photographe ?",
+        "answer": "20 % pour une séance ou un reportage, 10 % pour une cession de droits d'auteur, 5,5 % pour un tirage d'art signé et numéroté par l'auteur, limité à 30 exemplaires. Le taux suit la nature réelle de l'opération."
+      },
+      {
+        "question": "Comment facturer l'acompte d'un mariage ?",
+        "answer": "Par une facture d'acompte à la réservation, au taux de la prestation. Le solde rappelle l'acompte et le reste à payer."
+      },
+      {
+        "question": "Faut-il écrire les droits d'utilisation ?",
+        "answer": "Pour un client professionnel, oui : supports, durée, territoire. Pour un particulier, « usage privé » suffit en général."
+      },
+      {
+        "question": "Je suis en micro-entreprise : quelle mention ?",
+        "answer": "En franchise en base : « TVA non applicable, article 293 B du CGI » dans les notes, et une TVA à 0 %."
+      },
+      {
+        "question": "Mes clients professionnels peuvent-ils recevoir un PDF ?",
+        "answer": "Pour un client particulier ou étranger, le PDF reste possible. Depuis le 1er septembre 2026, toute entreprise doit pouvoir recevoir des factures électroniques ; une PME ou une micro-entreprise peut envoyer des PDF à ses clients professionnels jusqu'au 31 août 2027, puis elle passe par une plateforme agréée. Invoicor crée des PDF, pas de Factur-X."
+      }
+    ],
+    "cta_title": "Créez votre facture de photographe",
+    "links_title": "Types de factures pour les photographes",
+    "related": [
+      {
+        "name": "Facture graphiste",
+        "slug": "facture-graphiste"
+      },
+      {
+        "name": "Facture architecte d'intérieur",
+        "slug": "facture-architecte-interieur"
+      }
+    ],
+    "invoice_types": ["facture-acompte", "facture-solde"],
+    "industry": "logiciel-facturation-photographe"
+  },
+  {
+    "slug": "facture-chauffagiste",
+    "translation_of": "hvac",
+    "niche": "Facture de chauffagiste",
+    "title": "Facture chauffagiste : entretien et TVA | Invoicor",
+    "meta_description": "Facture de chauffagiste : entretien annuel, pièces et main-d'œuvre en lignes, TVA à 10 %, 5,5 % ou 20 % selon l'équipement. Exemple, puis votre PDF.",
+    "h1": "Facture chauffagiste : modèle et exemple",
+    "subtitle": "Pour les chauffagistes et frigoristes : facturer l'entretien annuel d'une chaudière, un dépannage ou une pompe à chaleur, au bon taux, avec l'attestation d'entretien en pièce jointe.",
+    "intro_paragraph": "Chaque automne, les mêmes chaudières à entretenir, et chaque client attend sa facture et son attestation. Entre l'entretien à 10 %, la pompe à chaleur à 5,5 % et la chaudière gaz posée à 20 % depuis 2025, le taux dépend de ce que vous avez fait. Une facture qui sépare l'entretien, les pièces et la main-d'œuvre le montre.",
+    "include_title": "Ce que doit contenir une facture de chauffagiste",
+    "what_to_include_intro": "Ces lignes rendent la facture lisible et justifient le taux appliqué.",
+    "req_1_title": "L'appareil et l'adresse",
+    "req_1_text": "Marque, modèle et type d'énergie de l'appareil, adresse du logement. Pour un entretien, la facture complète l'attestation remise au client.",
+    "req_2_title": "L'entretien au forfait",
+    "req_2_text": "« Entretien annuel chaudière gaz murale » au forfait. La visite est obligatoire pour les chaudières de 4 à 400 kW, et l'attestation se remet au client dans les quinze jours.",
+    "req_3_title": "Pièces et main-d'œuvre séparées",
+    "req_3_text": "Chaque pièce avec sa référence et son prix HT, puis le temps passé. Ce sont des mentions obligatoires (quantité et prix unitaire).",
+    "req_4_title": "Le taux et la mention du client",
+    "req_4_text": "10 % pour l'entretien dans un logement de plus de deux ans, 5,5 % pour certaines pompes à chaleur, 20 % pour une chaudière gaz ou fioul fournie et posée depuis le 1er mars 2025. Le client certifie les conditions du taux réduit par une mention.",
+    "req_5_title": "Dépannage : devis et note",
+    "req_5_text": "Pour un dépannage chez un particulier, un devis détaillé précède l'intervention et la note est remise avant le paiement (arrêté du 24 janvier 2017).",
+    "req_6_title": "Date et conditions",
+    "req_6_text": "Date d'intervention dans les notes, échéance, pénalités de retard et, pour un client professionnel, indemnité de 40 €.",
+    "what_to_include_outro": "Ainsi la facture justifie le taux, sert de preuve d'entretien et se range avec l'attestation.",
+    "paper_label": "Facture chauffagiste · exemple",
+    "sample_breakdown_title": "Exemple de facture de chauffagiste",
+    "sample_breakdown_intro": "Entretien annuel d'une chaudière gaz chez un particulier, avec le remplacement d'une électrode d'allumage. Logement de plus de deux ans : TVA à 10 %.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Entretien annuel chaudière gaz murale, forfait",
+        "qty": "1",
+        "rate": "120,00 €",
+        "amount": "120,00 €"
+      },
+      {
+        "description": "Électrode d'allumage (réf. 87167714520)",
+        "qty": "1",
+        "rate": "38,00 €",
+        "amount": "38,00 €"
+      },
+      {
+        "description": "Main-d'œuvre remplacement électrode",
+        "qty": "0,5 h",
+        "rate": "60,00 €",
+        "amount": "30,00 €"
+      },
+      {
+        "description": "Déplacement",
+        "qty": "1",
+        "rate": "25,00 €",
+        "amount": "25,00 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "213,00 €",
+    "sample_breakdown_tax_label": "TVA 10 %",
+    "sample_breakdown_tax": "21,30 €",
+    "sample_breakdown_balance": "234,30 €",
+    "sample_breakdown_notes": "Intervention du 18 novembre 2026, 12 rue des Lilas, 69003 Lyon. Attestation d'entretien remise le jour même. Le client certifie que le logement est achevé depuis plus de deux ans (mention signée sur le devis).",
+    "industry_notes_title": "Ce qu'il faut savoir pour facturer le chauffage",
+    "industry_notes": [
+      {
+        "title": "Un taux par facture dans Invoicor",
+        "text": "Pose d'une chaudière gaz à 20 % et réparation à 10 % le même jour : deux factures. Invoicor applique un seul taux par facture, et la ligne de TVA s'imprime toujours."
+      },
+      {
+        "title": "Pompes à chaleur et rénovation énergétique",
+        "text": "Certaines pompes à chaleur et équipements de chauffage relèvent de 5,5 %, selon des critères de performance. Faites confirmer l'équipement par votre fournisseur et votre expert-comptable."
+      },
+      {
+        "title": "Contrat d'entretien",
+        "text": "Pour un contrat annuel, Invoicor n'envoie pas de factures automatiques : dupliquez celle de l'an dernier, elle prend le numéro suivant, et changez la date."
+      }
+    ],
+    "mistakes_title": "Trois erreurs sur une facture de chauffagiste",
+    "mistakes": [
+      {
+        "title": "La chaudière gaz à 10 %",
+        "text": "Depuis le 1er mars 2025, fournir et poser une chaudière gaz ou fioul relève de 20 %, même dans un logement ancien. L'entretien, lui, reste à 10 %."
+      },
+      {
+        "title": "Pas de mention du client",
+        "text": "Le taux réduit repose sur la déclaration du client. Sans mention sur le devis ou la facture, il ne tient pas en cas de contrôle."
+      },
+      {
+        "title": "Une ligne unique",
+        "text": "« Intervention chauffage : 243 € » ne montre ni la pièce ni le temps. Détaillez, c'est obligatoire et ça évite l'appel."
+      }
+    ],
+    "tip_title": "Un conseil de chauffagiste",
+    "pro_tip": "Notez dans les notes le prochain entretien à prévoir, « prochaine visite conseillée : novembre 2027 ». Le client garde la facture avec l'attestation, et c'est vous qu'il rappelle.",
+    "format_pdf_desc": "Le PDF s'affiche de la même façon partout, ne se modifie pas en route et part dans le même e-mail que le devis signé, les photos ou l'attestation d'assurance.",
+    "faq_title": "Questions sur la facture de chauffagiste",
+    "faqs": [
+      {
+        "question": "Quel taux de TVA pour l'entretien d'une chaudière ?",
+        "answer": "10 % dans un logement achevé depuis plus de deux ans, avec la mention du client. 20 % en local professionnel ou en logement neuf."
+      },
+      {
+        "question": "Et pour une pompe à chaleur ?",
+        "answer": "Certaines relèvent de 5,5 % au titre de la rénovation énergétique, selon leurs performances. Vérifiez l'équipement avec votre expert-comptable."
+      },
+      {
+        "question": "L'attestation d'entretien remplace-t-elle la facture ?",
+        "answer": "Non, ce sont deux documents. L'attestation prouve l'entretien, la facture le fait payer. Envoyez-les dans le même e-mail."
+      },
+      {
+        "question": "Puis-je facturer un contrat d'entretien chaque année ?",
+        "answer": "Oui, en dupliquant la facture précédente dans Invoicor : elle prend le numéro suivant. Il n'y a pas d'envoi automatique."
+      },
+      {
+        "question": "Puis-je envoyer un PDF à un syndic ?",
+        "answer": "Pour un client particulier ou étranger, le PDF reste possible. Depuis le 1er septembre 2026, toute entreprise doit pouvoir recevoir des factures électroniques ; une PME ou une micro-entreprise peut envoyer des PDF à ses clients professionnels jusqu'au 31 août 2027, puis elle passe par une plateforme agréée. Invoicor crée des PDF, pas de Factur-X."
+      }
+    ],
+    "cta_title": "Créez votre facture de chauffagiste",
+    "links_title": "Types de factures pour les chauffagistes",
+    "related": [
+      {
+        "name": "Facture plombier",
+        "slug": "facture-plombier"
+      },
+      {
+        "name": "Facture électricien",
+        "slug": "facture-electricien"
+      }
+    ],
+    "invoice_types": ["facture-travaux", "facture-recurrente"],
+    "industry": "logiciel-facturation-plombier"
+  },
+  {
+    "slug": "facture-multiservices",
+    "translation_of": "handyman",
+    "niche": "Facture de petit bricolage",
+    "title": "Facture petit bricolage et multiservices | Invoicor",
+    "meta_description": "Facture de petit bricolage : montage, fixations et petites réparations en lignes, franchise ou TVA, services à la personne expliqués. Exemple en PDF.",
+    "h1": "Facture petit bricolage : modèle et exemple",
+    "subtitle": "Pour les bricoleurs multiservices : facturer montage de meubles, fixations et petites réparations chez un particulier, avec ou sans TVA, et savoir quand les services à la personne changent la facture.",
+    "intro_paragraph": "Monter une armoire, fixer trois étagères, changer un joint : ce sont de petites interventions, mais chacune doit apparaître. Le client règle une facture claire sans discuter, et s'il compte sur un crédit d'impôt, la facture doit suivre les règles des services à la personne, qu'Invoicor ne couvre pas.",
+    "include_title": "Ce que doit contenir une facture de petit bricolage",
+    "what_to_include_intro": "Pour de petites interventions, la clarté fait la différence.",
+    "req_1_title": "Chaque tâche sur sa ligne",
+    "req_1_text": "« Montage armoire 2 portes », « fixation de 4 étagères au mur », « pose d'une tringle ». À l'heure ou à la pièce, comme annoncé.",
+    "req_2_title": "Le temps passé",
+    "req_2_text": "Pour un travail à l'heure, le temps réel et votre taux horaire HT.",
+    "req_3_title": "Le déplacement",
+    "req_3_text": "Au forfait, annoncé avant de venir.",
+    "req_4_title": "Fournitures à part",
+    "req_4_text": "Chevilles, vis, joints : sur une ligne, ou fournis par le client, ce que vous écrivez.",
+    "req_5_title": "La TVA ou sa mention",
+    "req_5_text": "Beaucoup de bricoleurs sont en franchise en base : TVA à 0 % et la mention de l'article 293 B. Sinon, 10 % pour des travaux d'entretien dans un logement de plus de deux ans, 20 % pour du montage de meubles qui n'est pas un travail immobilier.",
+    "req_6_title": "Date et adresse",
+    "req_6_text": "La date d'intervention et l'adresse dans les notes ; Invoicor n'a pas de champ pour la date de la prestation.",
+    "what_to_include_outro": "Une facture courte, mais où chaque intervention se lit.",
+    "paper_label": "Facture petit bricolage · exemple",
+    "sample_breakdown_title": "Exemple de facture de petit bricolage",
+    "sample_breakdown_intro": "Un bricoleur en micro-entreprise, en franchise en base, intervient chez une particulière : montage, fixations, pose d'une tringle. Pas de TVA.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Montage armoire 2 portes",
+        "qty": "1,5 h",
+        "rate": "35,00 €",
+        "amount": "52,50 €"
+      },
+      {
+        "description": "Fixation d'étagères au mur, chevilles comprises",
+        "qty": "4",
+        "rate": "15,00 €",
+        "amount": "60,00 €"
+      },
+      {
+        "description": "Pose d'une tringle à rideaux",
+        "qty": "1",
+        "rate": "25,00 €",
+        "amount": "25,00 €"
+      },
+      {
+        "description": "Déplacement",
+        "qty": "1",
+        "rate": "15,00 €",
+        "amount": "15,00 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "152,50 €",
+    "sample_breakdown_tax_label": "TVA 0 %",
+    "sample_breakdown_tax": "0,00 €",
+    "sample_breakdown_balance": "152,50 €",
+    "sample_breakdown_notes": "Intervention du 21 novembre 2026, 4 rue Victor-Hugo, 35000 Rennes. TVA non applicable, article 293 B du CGI. Paiement à réception par virement.",
+    "industry_notes_title": "Ce qu'il faut savoir pour facturer le petit bricolage",
+    "industry_notes": [
+      {
+        "title": "Services à la personne",
+        "text": "Déclaré en services à la personne, le petit bricolage ouvre au client un crédit d'impôt de 50 %, dans la limite de 500 € par an, pour des interventions de deux heures au plus. La facture suit alors des mentions propres et vous envoyez une attestation fiscale annuelle : Invoicor ne fait ni l'un ni l'autre."
+      },
+      {
+        "title": "Montage ou travaux",
+        "text": "Monter un meuble n'est pas un travail immobilier : 20 % si vous facturez la TVA. Réparer une porte ou un robinet dans un logement de plus de deux ans relève de 10 %, avec la mention du client."
+      },
+      {
+        "title": "Franchise en base",
+        "text": "En 2026, la franchise en base s'applique jusqu'à 37 500 € de recettes pour les prestations de services. Au-delà, vous facturez la TVA : prévenez vos clients habitués."
+      }
+    ],
+    "mistakes_title": "Trois erreurs sur une facture de petit bricolage",
+    "mistakes": [
+      {
+        "title": "Promettre un crédit d'impôt",
+        "text": "Sans déclaration en services à la personne, la facture n'ouvre aucun crédit d'impôt. Ne le promettez pas."
+      },
+      {
+        "title": "Oublier la mention 293 B",
+        "text": "Sans TVA et sans mention, la facture est incomplète, et le PDF affiche une TVA à 0 % sans explication."
+      },
+      {
+        "title": "Tout en une ligne",
+        "text": "« Bricolage : 152,50 € » ne dit pas ce qui a été fait. Une ligne par tâche suffit."
+      }
+    ],
+    "tip_title": "Un conseil de bricoleur",
+    "pro_tip": "Enregistrez vos interventions courantes comme articles, avec leur prix : montage de meuble, fixation, pose de tringle. La facture se fait en une minute chez le client, et vos prix restent les mêmes.",
+    "format_pdf_desc": "Le PDF s'affiche de la même façon partout, ne se modifie pas en route et part dans le même e-mail que le devis signé, les photos ou l'attestation d'assurance.",
+    "faq_title": "Questions sur la facture de petit bricolage",
+    "faqs": [
+      {
+        "question": "Faut-il facturer la TVA sur du petit bricolage ?",
+        "answer": "En franchise en base, non : TVA à 0 % et la mention de l'article 293 B. Sinon, 20 % pour le montage de meubles, 10 % pour l'entretien d'un logement de plus de deux ans."
+      },
+      {
+        "question": "Mon client aura-t-il un crédit d'impôt ?",
+        "answer": "Seulement si vous êtes déclaré en services à la personne et respectez leurs règles (interventions de deux heures au plus, plafond de 500 € par an). Invoicor ne gère pas ce régime."
+      },
+      {
+        "question": "Puis-je facturer le déplacement ?",
+        "answer": "Oui, s'il est annoncé avant l'intervention, sur sa propre ligne."
+      },
+      {
+        "question": "Puis-je faire un devis avec Invoicor ?",
+        "answer": "Non, Invoicor ne fait que des factures. Reprenez la référence de votre devis dans les notes."
+      },
+      {
+        "question": "Comment envoyer la facture ?",
+        "answer": "Depuis le PDF, par e-mail, iMessage ou WhatsApp. Ajoutez votre lien de paiement si vous en avez un."
+      }
+    ],
+    "cta_title": "Créez votre facture de petit bricolage",
+    "links_title": "Types de factures pour le petit bricolage",
+    "related": [
+      {
+        "name": "Facture menuisier",
+        "slug": "facture-menuisier"
+      },
+      {
+        "name": "Facture peintre",
+        "slug": "facture-peintre"
+      }
+    ],
+    "invoice_types": ["facture-sans-tva", "facture-travaux"]
+  },
+  {
+    "slug": "facture-paysagiste",
+    "translation_of": "landscaping",
+    "niche": "Facture de paysagiste",
+    "title": "Facture paysagiste : modèle et TVA | Invoicor",
+    "meta_description": "Facture de paysagiste : tonte, taille de haies, désherbage et évacuation des déchets verts en lignes, TVA à 20 % ou 10 % pour la clôture. Exemple en PDF.",
+    "h1": "Facture paysagiste : modèle et exemple",
+    "subtitle": "Pour les paysagistes et jardiniers indépendants : facturer l'entretien d'un jardin, les tailles et l'évacuation des déchets verts, au bon taux, et savoir ce que change le régime des services à la personne.",
+    "intro_paragraph": "Un passage d'entretien, c'est une tonte, une haie taillée, des massifs désherbés et une remorque de déchets verts. Chaque ligne a son prix et le client les compare d'une visite à l'autre. La facture doit aussi suivre le bon taux : les espaces verts sont à 20 %, même autour d'une maison ancienne.",
+    "include_title": "Ce que doit contenir une facture de paysagiste",
+    "what_to_include_intro": "Ces lignes permettent au client de comparer et d'accepter la facture d'un passage à l'autre.",
+    "req_1_title": "Chaque travail sur sa ligne",
+    "req_1_text": "Tonte, taille de haies au mètre linéaire, désherbage, ramassage de feuilles : une ligne chacun, avec l'unité.",
+    "req_2_title": "Les déchets verts",
+    "req_2_text": "L'évacuation en déchetterie a un coût : une ligne au forfait ou au volume.",
+    "req_3_title": "Végétaux et fournitures",
+    "req_3_text": "Plants, paillage, terreau : variété et quantité, séparés de la main-d'œuvre.",
+    "req_4_title": "Le taux de TVA",
+    "req_4_text": "20 % pour la création et l'entretien des espaces verts. Le mur de clôture, le portail et l'allée d'accès principale d'une maison de plus de deux ans peuvent relever de 10 %.",
+    "req_5_title": "Les dates de passage",
+    "req_5_text": "Pour un entretien régulier, les dates dans les notes : le client vérifie le nombre de passages.",
+    "req_6_title": "Mentions de paiement",
+    "req_6_text": "Échéance, pénalités de retard ; pour une copropriété ou une entreprise, l'indemnité de 40 €.",
+    "what_to_include_outro": "Ainsi chaque passage se compare au précédent, et le taux est justifié ligne par ligne.",
+    "paper_label": "Facture paysagiste · exemple",
+    "sample_breakdown_title": "Exemple de facture de paysagiste",
+    "sample_breakdown_intro": "Un passage d'automne chez un particulier, paysagiste non déclaré en services à la personne. TVA à 20 %.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Tonte pelouse 300 m², forfait",
+        "qty": "1",
+        "rate": "45,00 €",
+        "amount": "45,00 €"
+      },
+      {
+        "description": "Taille de haie de thuyas",
+        "qty": "25 ml",
+        "rate": "6,00 €",
+        "amount": "150,00 €"
+      },
+      {
+        "description": "Désherbage des massifs",
+        "qty": "1,5 h",
+        "rate": "40,00 €",
+        "amount": "60,00 €"
+      },
+      {
+        "description": "Évacuation des déchets verts en déchetterie",
+        "qty": "1",
+        "rate": "40,00 €",
+        "amount": "40,00 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "295,00 €",
+    "sample_breakdown_tax_label": "TVA 20 %",
+    "sample_breakdown_tax": "59,00 €",
+    "sample_breakdown_balance": "354,00 €",
+    "sample_breakdown_notes": "Passage du 14 novembre 2026, 8 allée des Tilleuls, 49100 Angers. Prochain passage prévu en mars. Paiement à 15 jours.",
+    "industry_notes_title": "Ce qu'il faut savoir pour facturer le jardin",
+    "industry_notes": [
+      {
+        "title": "Clôture et allée à part",
+        "text": "Un mur de clôture (hors haies vives), un portail ou l'allée d'accès principale d'une maison de plus de deux ans peuvent relever de 10 %. Invoicor applique un seul taux par facture : faites une facture pour la clôture."
+      },
+      {
+        "title": "Services à la personne",
+        "text": "Déclaré pour le jardinage, vous ouvrez à votre client un crédit d'impôt de 50 %, dans la limite de 5 000 € par an ; la facture suit des mentions propres et vous envoyez une attestation fiscale annuelle. Invoicor ne fait pas cette attestation."
+      },
+      {
+        "title": "Contrat d'entretien",
+        "text": "Pour un contrat à l'année, dupliquez la facture du passage précédent : elle prend le numéro suivant. Invoicor n'envoie pas de factures automatiques."
+      }
+    ],
+    "mistakes_title": "Trois erreurs sur une facture de paysagiste",
+    "mistakes": [
+      {
+        "title": "Le jardin à 10 %",
+        "text": "L'entretien d'un jardin relève de 20 %, même chez un particulier dans une maison ancienne. Le taux réduit ne vise que certains ouvrages : clôture, portail, allée d'accès."
+      },
+      {
+        "title": "Les déchets oubliés",
+        "text": "La déchetterie coûte du temps et parfois une redevance. Sans ligne, c'est vous qui la payez."
+      },
+      {
+        "title": "Une haie sans métrage",
+        "text": "« Taille de haie : 150 € » d'une année à l'autre sans métrage, et le client compare mal. Écrivez la longueur."
+      }
+    ],
+    "tip_title": "Un conseil de paysagiste",
+    "pro_tip": "Écrivez dans les notes la date conseillée du prochain passage. Le client garde la facture, et votre rendez-vous suivant est déjà dans sa tête.",
+    "format_pdf_desc": "Le PDF s'affiche de la même façon partout, ne se modifie pas en route et part dans le même e-mail que le devis signé, les photos ou l'attestation d'assurance.",
+    "faq_title": "Questions sur la facture de paysagiste",
+    "faqs": [
+      {
+        "question": "Quel taux de TVA pour un paysagiste ?",
+        "answer": "20 % pour l'entretien et la création des espaces verts. 10 % possible pour une clôture, un portail ou l'allée d'accès principale d'une maison de plus de deux ans."
+      },
+      {
+        "question": "Mon client peut-il avoir un crédit d'impôt ?",
+        "answer": "Si vous êtes déclaré en services à la personne pour le jardinage : 50 % des sommes, dans la limite de 5 000 € par an. La facture suit alors des mentions propres, et Invoicor ne fait pas l'attestation annuelle."
+      },
+      {
+        "question": "Faut-il facturer l'évacuation des déchets ?",
+        "answer": "Oui, sur sa propre ligne, au forfait ou au volume, si elle a été annoncée."
+      },
+      {
+        "question": "Comment facturer un entretien régulier ?",
+        "answer": "Une facture par passage ou par mois, en dupliquant la précédente dans Invoicor ; il n'y a pas d'envoi automatique."
+      },
+      {
+        "question": "Une copropriété peut-elle recevoir un PDF ?",
+        "answer": "Pour un client particulier ou étranger, le PDF reste possible. Depuis le 1er septembre 2026, toute entreprise doit pouvoir recevoir des factures électroniques ; une PME ou une micro-entreprise peut envoyer des PDF à ses clients professionnels jusqu'au 31 août 2027, puis elle passe par une plateforme agréée. Invoicor crée des PDF, pas de Factur-X."
+      }
+    ],
+    "cta_title": "Créez votre facture de paysagiste",
+    "links_title": "Types de factures pour les paysagistes",
+    "related": [
+      {
+        "name": "Facture nettoyage",
+        "slug": "facture-nettoyage"
+      },
+      {
+        "name": "Facture maçon",
+        "slug": "facture-macon"
+      }
+    ],
+    "invoice_types": ["facture-recurrente", "facture-prestation-de-services"],
+    "industry": "logiciel-facturation-paysagiste"
+  },
+  {
+    "slug": "facture-garage",
+    "translation_of": "auto-detailing",
+    "niche": "Facture de garage",
+    "title": "Facture garage : modèle de réparation auto | Invoicor",
+    "meta_description": "Facture de garage : immatriculation, kilométrage, main-d'œuvre et pièces en lignes, recyclage de l'huile, TVA à 20 %. Exemple de facture, puis votre PDF.",
+    "h1": "Facture garage : modèle et exemple",
+    "subtitle": "Pour les garagistes et mécaniciens indépendants : facturer une réparation avec les données du véhicule, le temps passé et chaque pièce, en cohérence avec l'ordre de réparation.",
+    "intro_paragraph": "Un client qui récupère sa voiture veut comprendre la facture et la garder dans le carnet d'entretien. L'immatriculation, le kilométrage, chaque opération avec son temps et chaque pièce avec sa référence répondent à ses questions, et en cas de revente, la facture sert de preuve d'entretien.",
+    "include_title": "Ce que doit contenir une facture de garage",
+    "what_to_include_intro": "Ces lignes rendent la facture conforme à l'ordre de réparation et utile au client.",
+    "req_1_title": "Le véhicule",
+    "req_1_text": "Marque, modèle, immatriculation et kilométrage à l'entrée. La facture est rattachée au véhicule et vaut preuve d'entretien.",
+    "req_2_title": "L'ordre de réparation",
+    "req_2_text": "Rappelez son numéro et sa date : la facture doit correspondre aux travaux acceptés par le client.",
+    "req_3_title": "Chaque opération et son temps",
+    "req_3_text": "« Remplacement plaquettes avant, 1 h ». Le taux horaire HT s'applique à chaque opération.",
+    "req_4_title": "Les pièces avec référence",
+    "req_4_text": "Désignation, référence et prix unitaire HT. Si vous proposez des pièces de réemploi, dites-le sur la ligne.",
+    "req_5_title": "Huiles et déchets",
+    "req_5_text": "Le recyclage des huiles usagées et des pièces sur sa propre ligne, s'il est facturé.",
+    "req_6_title": "Mentions de paiement",
+    "req_6_text": "Échéance, pénalités de retard ; pour une entreprise ou une flotte, l'indemnité de 40 €.",
+    "what_to_include_outro": "Ainsi la facture concorde avec l'ordre de réparation, et le client la range dans son carnet.",
+    "paper_label": "Facture garage · exemple",
+    "sample_breakdown_title": "Exemple de facture de garage",
+    "sample_breakdown_intro": "Vidange et plaquettes de frein avant pour un particulier. TVA à 20 %.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Remplacement des plaquettes de frein avant",
+        "qty": "1 h",
+        "rate": "72,00 €",
+        "amount": "72,00 €"
+      },
+      {
+        "description": "Plaquettes de frein avant (réf. 0986494)",
+        "qty": "1",
+        "rate": "64,90 €",
+        "amount": "64,90 €"
+      },
+      {
+        "description": "Vidange et remplacement du filtre à huile",
+        "qty": "0,5 h",
+        "rate": "72,00 €",
+        "amount": "36,00 €"
+      },
+      {
+        "description": "Huile moteur 5W30",
+        "qty": "5 l",
+        "rate": "12,00 €",
+        "amount": "60,00 €"
+      },
+      {
+        "description": "Filtre à huile",
+        "qty": "1",
+        "rate": "14,50 €",
+        "amount": "14,50 €"
+      },
+      {
+        "description": "Recyclage huiles usagées",
+        "qty": "1",
+        "rate": "4,00 €",
+        "amount": "4,00 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "251,40 €",
+    "sample_breakdown_tax_label": "TVA 20 %",
+    "sample_breakdown_tax": "50,28 €",
+    "sample_breakdown_balance": "301,68 €",
+    "sample_breakdown_notes": "Peugeot 208, AB-123-CD, 86 420 km. Ordre de réparation n° 2026-412 du 19 novembre 2026. Pièces remplacées tenues à disposition du client. Paiement à l'enlèvement du véhicule.",
+    "industry_notes_title": "Ce qu'il faut savoir pour facturer en garage",
+    "industry_notes": [
+      {
+        "title": "Ordre de réparation",
+        "text": "Les travaux se font sur un ordre de réparation accepté par le client ; la facture en reprend le contenu, plus ce qu'il a accepté en cours de route. Notez ces ajouts avec leur date."
+      },
+      {
+        "title": "Pièces de réemploi",
+        "text": "Les garages doivent proposer au client des pièces issues de l'économie circulaire pour certaines réparations. Si le client les choisit, indiquez-le sur la ligne de la pièce."
+      },
+      {
+        "title": "Encaissement au comptoir",
+        "text": "Si vous encaissez au comptoir avec un logiciel de caisse, il doit être certifié. Invoicor n'est pas une caisse : il fait la facture PDF, par exemple pour un mécanicien à domicile."
+      }
+    ],
+    "mistakes_title": "Trois erreurs sur une facture de garage",
+    "mistakes": [
+      {
+        "title": "Pas de kilométrage",
+        "text": "Sans kilométrage, la facture ne prouve plus l'entretien et les garanties sont plus difficiles à suivre. Il est sur chaque facture."
+      },
+      {
+        "title": "Un temps global",
+        "text": "« Main-d'œuvre 2,5 h » pour trois opérations laisse le client deviner. Un temps par opération."
+      },
+      {
+        "title": "Des travaux non validés",
+        "text": "Une opération ajoutée sans accord du client est contestée. Faites-la valider, et datez-la sur la facture."
+      }
+    ],
+    "tip_title": "Un conseil de garagiste",
+    "pro_tip": "Enregistrez vos opérations courantes avec leur temps forfaitaire : vidange, plaquettes, distribution. La facture se fait en une minute à la restitution, et vos tarifs restent cohérents.",
+    "format_pdf_desc": "Le PDF s'affiche de la même façon partout, ne se modifie pas en route et part dans le même e-mail que le devis signé, les photos ou l'attestation d'assurance.",
+    "faq_title": "Questions sur la facture de garage",
+    "faqs": [
+      {
+        "question": "Que doit contenir une facture de garage ?",
+        "answer": "Les mentions obligatoires, plus le véhicule (immatriculation, kilométrage), chaque opération avec son temps et chaque pièce avec sa référence et son prix HT."
+      },
+      {
+        "question": "Quel taux de TVA pour une réparation automobile ?",
+        "answer": "20 %. En franchise en base, pas de TVA et la mention de l'article 293 B."
+      },
+      {
+        "question": "Dois-je rendre les pièces remplacées ?",
+        "answer": "Le client peut les demander ; beaucoup de garages l'indiquent sur l'ordre de réparation et sur la facture."
+      },
+      {
+        "question": "Invoicor remplace-t-il un logiciel de garage ?",
+        "answer": "Non. Historique du véhicule, stock de pièces et caisse n'y sont pas. Invoicor fait la facture PDF, par exemple pour un mécanicien indépendant."
+      },
+      {
+        "question": "Une flotte d'entreprise peut-elle recevoir un PDF ?",
+        "answer": "Pour un client particulier ou étranger, le PDF reste possible. Depuis le 1er septembre 2026, toute entreprise doit pouvoir recevoir des factures électroniques ; une PME ou une micro-entreprise peut envoyer des PDF à ses clients professionnels jusqu'au 31 août 2027, puis elle passe par une plateforme agréée. Invoicor crée des PDF, pas de Factur-X."
+      }
+    ],
+    "cta_title": "Créez votre facture de garage",
+    "links_title": "Types de factures pour les garages",
+    "related": [
+      {
+        "name": "Facture électricien",
+        "slug": "facture-electricien"
+      },
+      {
+        "name": "Facture plombier",
+        "slug": "facture-plombier"
+      }
+    ],
+    "invoice_types": ["facture-travaux", "facture-vente"]
+  },
+  {
+    "slug": "facture-couvreur",
+    "translation_of": "roofing",
+    "niche": "Facture de couvreur",
+    "title": "Facture couvreur : modèle, TVA et décennale | Invoicor",
+    "meta_description": "Facture de couvreur : démoussage, traitement, gouttières et nacelle au m² ou au mètre, TVA à 10 % en rénovation, mentions d'assurance. Exemple en PDF.",
+    "h1": "Facture couvreur : modèle et exemple",
+    "subtitle": "Pour les couvreurs et zingueurs : facturer l'entretien d'une toiture, une réparation ou une réfection au métré, au bon taux de TVA, avec les mentions d'assurance que le client et son assureur attendent.",
+    "intro_paragraph": "Le client voit rarement son toit de près ; il voit votre facture. Surfaces traitées, mètres de gouttière nettoyés, nacelle ou échafaudage : chaque ligne doit se comprendre sans monter sur l'échelle. Et pour un logement de plus de deux ans, le taux réduit suppose la mention du client.",
+    "include_title": "Ce que doit contenir une facture de couvreur",
+    "what_to_include_intro": "Ces lignes rendent le métré vérifiable et le taux justifié.",
+    "req_1_title": "Les surfaces et longueurs",
+    "req_1_text": "Démoussage, traitement, réfection : en m² ; gouttières, faîtage, rives : en mètres linéaires. Le métré joint à l'e-mail permet de vérifier.",
+    "req_2_title": "Les moyens d'accès",
+    "req_2_text": "Nacelle, échafaudage, sécurisation : sur leur propre ligne, avec la durée.",
+    "req_3_title": "Matériaux à part",
+    "req_3_text": "Tuiles, ardoises, produits de traitement : désignation et quantité, séparés de la main-d'œuvre.",
+    "req_4_title": "Le taux et la mention du client",
+    "req_4_text": "10 % pour des travaux dans un logement achevé depuis plus de deux ans, 5,5 % pour certains travaux de rénovation énergétique, 20 % en logement neuf ou en local professionnel ; depuis le 1er mars 2025, une mention du client sur le devis ou la facture remplace l'attestation.",
+    "req_5_title": "Vos références d'assurance",
+    "req_5_text": "Assurance professionnelle, coordonnées de l'assureur et zone couverte figurent sur devis et factures ; l'attestation décennale accompagne la facture.",
+    "req_6_title": "Date et adresse du chantier",
+    "req_6_text": "Dans les notes : la période des travaux et l'adresse ; Invoicor n'a pas de champ pour la date de prestation.",
+    "what_to_include_outro": "Ainsi le client comprend ce qui a été fait sur son toit, et son assureur aussi en cas de sinistre.",
+    "paper_label": "Facture couvreur · exemple",
+    "sample_breakdown_title": "Exemple de facture de couvreur",
+    "sample_breakdown_intro": "Entretien d'une toiture en tuiles d'une maison des années 1980 : démoussage, traitement hydrofuge, nettoyage des gouttières, avec nacelle. TVA à 10 %.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Démoussage de la toiture",
+        "qty": "120 m²",
+        "rate": "9,00 €",
+        "amount": "1 080,00 €"
+      },
+      {
+        "description": "Traitement hydrofuge",
+        "qty": "120 m²",
+        "rate": "7,00 €",
+        "amount": "840,00 €"
+      },
+      {
+        "description": "Nettoyage des gouttières",
+        "qty": "24 ml",
+        "rate": "4,00 €",
+        "amount": "96,00 €"
+      },
+      {
+        "description": "Nacelle, 1 jour",
+        "qty": "1",
+        "rate": "220,00 €",
+        "amount": "220,00 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "2 236,00 €",
+    "sample_breakdown_tax_label": "TVA 10 %",
+    "sample_breakdown_tax": "223,60 €",
+    "sample_breakdown_balance": "2 459,60 €",
+    "sample_breakdown_notes": "Travaux du 12 au 13 novembre 2026, 5 impasse des Mouettes, 29200 Brest. Mention du client pour le taux réduit signée sur le devis D-2026-208. Assurance décennale : Mutuelle du Bâtiment, contrat n° 123456, couverture France métropolitaine ; attestation jointe à l'envoi.",
+    "industry_notes_title": "Ce qu'il faut savoir pour facturer la couverture",
+    "industry_notes": [
+      {
+        "title": "Isolation à 5,5 %, réparation à 10 %",
+        "text": "L'isolation de la toiture peut relever de 5,5 % au titre de la rénovation énergétique, selon des critères de performance ; la réparation et l'entretien sont à 10 %. Invoicor applique un seul taux par facture : deux taux, deux factures."
+      },
+      {
+        "title": "Sinistre et assurance",
+        "text": "Après une tempête, votre facture part chez l'assureur du client, souvent avec un expert. Date du sinistre, versant, matériaux et heures dans les notes accélèrent l'indemnisation."
+      },
+      {
+        "title": "Sous-traitance",
+        "text": "Pour une autre entreprise du bâtiment, la TVA est autoliquidée (art. 283-2 nonies du CGI) : facture HT et mention « Autoliquidation »."
+      }
+    ],
+    "mistakes_title": "Trois erreurs sur une facture de couvreur",
+    "mistakes": [
+      {
+        "title": "La nacelle oubliée",
+        "text": "Louée ou à vous, elle coûte dès le premier jour. Sans ligne, elle sort de votre marge."
+      },
+      {
+        "title": "Pas de mention du client",
+        "text": "Le taux de 10 % repose sur la mention du client depuis 2025. Sans elle, le taux réduit ne tient pas."
+      },
+      {
+        "title": "Un forfait sans métré",
+        "text": "« Entretien toiture : 2 236 € » ne se vérifie pas. Les m² et les mètres, si."
+      }
+    ],
+    "tip_title": "Un conseil de couvreur",
+    "pro_tip": "Prenez une photo avant et une après, du même angle, et envoyez-les avec la facture. Le client voit enfin son toit, et vous avez la preuve en cas de litige.",
+    "format_pdf_desc": "Le PDF s'affiche de la même façon partout, ne se modifie pas en route et part dans le même e-mail que le devis signé, les photos ou l'attestation d'assurance.",
+    "faq_title": "Questions sur la facture de couvreur",
+    "faqs": [
+      {
+        "question": "Quel taux de TVA pour l'entretien d'une toiture ?",
+        "answer": "10 % dans un logement achevé depuis plus de deux ans, avec la mention du client ; 20 % en neuf ou en local professionnel ; 5,5 % pour certaines isolations."
+      },
+      {
+        "question": "Faut-il mentionner l'assurance décennale ?",
+        "answer": "Oui : assureur, coordonnées et zone couverte sur devis et factures, et l'attestation décennale jointe à la facture."
+      },
+      {
+        "question": "Comment facturer un acompte ?",
+        "answer": "Par une facture d'acompte au taux de l'opération. Le solde rappelle l'acompte dans les notes ; l'app n'accepte pas de ligne négative."
+      },
+      {
+        "question": "Puis-je faire un devis avec Invoicor ?",
+        "answer": "Non, Invoicor ne fait que des factures. Reprenez la référence du devis dans les notes."
+      },
+      {
+        "question": "Un syndic peut-il recevoir un PDF ?",
+        "answer": "Pour un client particulier ou étranger, le PDF reste possible. Depuis le 1er septembre 2026, toute entreprise doit pouvoir recevoir des factures électroniques ; une PME ou une micro-entreprise peut envoyer des PDF à ses clients professionnels jusqu'au 31 août 2027, puis elle passe par une plateforme agréée. Invoicor crée des PDF, pas de Factur-X."
+      }
+    ],
+    "cta_title": "Créez votre facture de couvreur",
+    "links_title": "Types de factures pour les couvreurs",
+    "related": [
+      {
+        "name": "Facture maçon",
+        "slug": "facture-macon"
+      },
+      {
+        "name": "Facture menuisier",
+        "slug": "facture-menuisier"
+      }
+    ],
+    "invoice_types": ["facture-travaux", "facture-acompte", "facture-sous-traitant"],
+    "industry": "logiciel-facturation-couvreur"
+  },
+  {
+    "slug": "facture-coach-sportif",
+    "translation_of": "personal-training",
+    "niche": "Facture de coach sportif",
+    "title": "Facture coach sportif : modèle et TVA | Invoicor",
+    "meta_description": "Facture de coach sportif : séances, carnets et bilans en lignes, TVA à 20 % ou franchise en base, services à la personne expliqués. Exemple en PDF.",
+    "h1": "Facture coach sportif : modèle et exemple",
+    "subtitle": "Pour les coachs sportifs indépendants : facturer des séances à l'unité, un carnet ou un suivi, à domicile, en salle ou en extérieur, avec ou sans TVA.",
+    "intro_paragraph": "Vos clients achètent des séances, souvent par carnet, parfois avec un bilan au départ. La facture doit dire ce qui a été payé et ce qu'il reste. Elle doit aussi suivre le bon régime : beaucoup de coachs sont en franchise en base, et certaines séances à domicile peuvent relever des services à la personne, avec leurs propres règles.",
+    "include_title": "Ce que doit contenir une facture de coach sportif",
+    "what_to_include_intro": "Ces lignes évitent les questions sur les séances payées et restantes.",
+    "req_1_title": "Le carnet ou les séances",
+    "req_1_text": "« Carnet de 10 séances d'une heure, à domicile » ou chaque séance avec sa date.",
+    "req_2_title": "Le bilan de départ",
+    "req_2_text": "Un bilan ou un programme personnalisé vendu à part a sa propre ligne.",
+    "req_3_title": "Le lieu",
+    "req_3_text": "À domicile, en salle, en extérieur ou en visio : il change parfois le prix et le régime.",
+    "req_4_title": "La TVA ou la mention 293 B",
+    "req_4_text": "TVA à 20 % si vous y êtes soumis ; sinon, TVA à 0 % et la mention « TVA non applicable, article 293 B du CGI ».",
+    "req_5_title": "Les dates",
+    "req_5_text": "Les dates des séances dans les notes ; Invoicor n'a pas de champ pour la date de prestation.",
+    "req_6_title": "Mentions de paiement",
+    "req_6_text": "Échéance et pénalités de retard ; pour un comité d'entreprise ou une société, l'indemnité de 40 €.",
+    "what_to_include_outro": "Le client sait ce qu'il a payé et ce qu'il lui reste à faire.",
+    "paper_label": "Facture coach sportif · exemple",
+    "sample_breakdown_title": "Exemple de facture de coach sportif",
+    "sample_breakdown_intro": "Un carnet de dix séances à domicile avec un bilan de départ, pour une cliente particulière. TVA à 20 %.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Bilan forme et programme personnalisé",
+        "qty": "1",
+        "rate": "60,00 €",
+        "amount": "60,00 €"
+      },
+      {
+        "description": "Carnet de 10 séances d'une heure à domicile",
+        "qty": "10",
+        "rate": "55,00 €",
+        "amount": "550,00 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "610,00 €",
+    "sample_breakdown_tax_label": "TVA 20 %",
+    "sample_breakdown_tax": "122,00 €",
+    "sample_breakdown_balance": "732,00 €",
+    "sample_breakdown_notes": "Séances du 3 novembre 2026 au 26 janvier 2027 selon le planning convenu. Carnet valable six mois. Paiement à la commande par virement.",
+    "industry_notes_title": "Ce qu'il faut savoir pour facturer le coaching sportif",
+    "industry_notes": [
+      {
+        "title": "Services à la personne",
+        "text": "Certaines activités à domicile ouvrent droit au crédit d'impôt des services à la personne, si vous êtes déclaré et respectez leurs règles (mentions, attestation fiscale annuelle). Vérifiez votre activité sur le site des services à la personne ; Invoicor ne fait pas l'attestation."
+      },
+      {
+        "title": "Carnets payés d'avance",
+        "text": "Un carnet payé d'avance se facture à la vente. Invoicor ne décompte pas les séances : tenez le compte à part et notez le solde de séances dans les notes de la facture suivante."
+      },
+      {
+        "title": "Entreprises et comités",
+        "text": "Pour un cours collectif en entreprise, le client est une société : mentions professionnelles et, à partir du 1er septembre 2027 pour une petite entreprise, facture électronique."
+      }
+    ],
+    "mistakes_title": "Trois erreurs sur une facture de coach sportif",
+    "mistakes": [
+      {
+        "title": "Un carnet sans validité",
+        "text": "Sans durée de validité, un carnet entamé il y a un an fait débat. Écrivez-la sur la facture."
+      },
+      {
+        "title": "La franchise sans mention",
+        "text": "Sans TVA et sans la mention de l'article 293 B, la facture est incomplète."
+      },
+      {
+        "title": "Promettre un crédit d'impôt",
+        "text": "Sans déclaration en services à la personne, il n'y en a pas. Ne le promettez pas sur la facture."
+      }
+    ],
+    "tip_title": "Un conseil de coach",
+    "pro_tip": "Écrivez dans les notes le nombre de séances restantes à chaque nouvelle facture. Le client voit où il en est, et le renouvellement du carnet vient naturellement.",
+    "format_pdf_desc": "Le PDF s'affiche de la même façon partout, ne se modifie pas en route et part dans le même e-mail que le devis signé, les photos ou l'attestation d'assurance.",
+    "faq_title": "Questions sur la facture de coach sportif",
+    "faqs": [
+      {
+        "question": "Un coach sportif facture-t-il la TVA ?",
+        "answer": "En franchise en base, non : TVA à 0 % et la mention de l'article 293 B. Au-delà des seuils, 20 %."
+      },
+      {
+        "question": "Comment facturer un carnet de séances ?",
+        "answer": "À la vente, sur une ligne avec le nombre de séances et la durée de validité. Le décompte se tient à part."
+      },
+      {
+        "question": "Mes clients ont-ils un crédit d'impôt ?",
+        "answer": "Seulement si votre activité relève des services à la personne et que vous êtes déclaré. Invoicor ne fait pas l'attestation fiscale annuelle."
+      },
+      {
+        "question": "Puis-je mettre un lien de paiement ?",
+        "answer": "Oui, votre lien PayPal ou Stripe s'affiche sur la facture ; Invoicor ne prend rien sur le montant."
+      },
+      {
+        "question": "Une entreprise peut-elle recevoir un PDF ?",
+        "answer": "Pour un client particulier ou étranger, le PDF reste possible. Depuis le 1er septembre 2026, toute entreprise doit pouvoir recevoir des factures électroniques ; une PME ou une micro-entreprise peut envoyer des PDF à ses clients professionnels jusqu'au 31 août 2027, puis elle passe par une plateforme agréée. Invoicor crée des PDF, pas de Factur-X."
+      }
+    ],
+    "cta_title": "Créez votre facture de coach sportif",
+    "links_title": "Types de factures pour les coachs sportifs",
+    "related": [
+      {
+        "name": "Facture cours particuliers",
+        "slug": "facture-cours-particuliers"
+      },
+      {
+        "name": "Facture coaching",
+        "slug": "facture-coaching"
+      }
+    ],
+    "invoice_types": ["facture-prestation-de-services", "facture-sans-tva"]
+  },
+  {
+    "slug": "facture-plaquiste",
+    "translation_of": "drywall",
+    "niche": "Facture de plaquiste",
+    "title": "Facture plaquiste : modèle et autoliquidation | Invoicor",
+    "meta_description": "Facture de plaquiste : cloisons, doublages, plafonds et bandes au m², autoliquidation en sous-traitance, TVA à 10 % en rénovation. Exemple, puis votre PDF.",
+    "h1": "Facture plaquiste : modèle et exemple",
+    "subtitle": "Pour les plaquistes et plâtriers : facturer cloisons, doublages et plafonds au mètre carré, en direct pour un particulier ou en sous-traitance pour une entreprise du bâtiment, avec la bonne TVA.",
+    "intro_paragraph": "Un plaquiste travaille souvent pour une autre entreprise : la facture est alors sans TVA, avec la mention « Autoliquidation ». Pour un particulier, c'est 10 % dans un logement de plus de deux ans. Dans les deux cas, le conducteur de travaux ou le client compare la facture au métré : la composition de la cloison et la finition doivent s'y lire.",
+    "include_title": "Ce que doit contenir une facture de plaquiste",
+    "what_to_include_intro": "Ces lignes permettent de vérifier la facture contre le métré et le marché.",
+    "req_1_title": "Le type d'ouvrage",
+    "req_1_text": "« Cloison 72/48, plaque BA13, laine minérale 45 mm » : rails, plaques et isolant déterminent le prix et l'isolation acoustique.",
+    "req_2_title": "Les surfaces au métré",
+    "req_2_text": "Cloisons, doublages et plafonds en m², séparés. Indiquez si les ouvertures sont déduites.",
+    "req_3_title": "Bandes et enduits",
+    "req_3_text": "Le traitement des joints a sa ligne, avec le niveau de finition attendu.",
+    "req_4_title": "Les accessoires à la pièce",
+    "req_4_text": "Trappes de visite, huisseries, renforts pour charges lourdes.",
+    "req_5_title": "La TVA ou l'autoliquidation",
+    "req_5_text": "En sous-traitance pour une entreprise du bâtiment : facture HT et « Autoliquidation » (art. 283-2 nonies du CGI). Pour un particulier : 10 % pour des travaux dans un logement achevé depuis plus de deux ans, 5,5 % pour certains travaux de rénovation énergétique, 20 % en logement neuf ou en local professionnel ; depuis le 1er mars 2025, une mention du client sur le devis ou la facture remplace l'attestation.",
+    "req_6_title": "Chantier et références",
+    "req_6_text": "Adresse du chantier, période et numéro de commande du donneur d'ordre dans les notes.",
+    "what_to_include_outro": "Ainsi la facture se rapproche du métré en quelques minutes, et la TVA ne fait pas revenir la facture.",
+    "paper_label": "Facture plaquiste · exemple",
+    "sample_breakdown_title": "Exemple de facture de plaquiste",
+    "sample_breakdown_intro": "Sous-traitance pour une entreprise générale sur un plateau de bureaux à Lyon : cloisons, doublages, bandes et enduits. TVA autoliquidée.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Cloison 72/48, BA13, laine minérale 45 mm",
+        "qty": "42 m²",
+        "rate": "38,00 €",
+        "amount": "1 596,00 €"
+      },
+      {
+        "description": "Doublage isolant collé",
+        "qty": "30 m²",
+        "rate": "42,00 €",
+        "amount": "1 260,00 €"
+      },
+      {
+        "description": "Bandes et enduits, finition standard",
+        "qty": "110 m²",
+        "rate": "6,00 €",
+        "amount": "660,00 €"
+      },
+      {
+        "description": "Trappe de visite 40 × 40",
+        "qty": "2",
+        "rate": "65,00 €",
+        "amount": "130,00 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "3 646,00 €",
+    "sample_breakdown_tax_label": "TVA 0 % (autoliquidation)",
+    "sample_breakdown_tax": "0,00 €",
+    "sample_breakdown_balance": "3 646,00 €",
+    "sample_breakdown_notes": "Chantier : aménagement de bureaux, 25 rue Garibaldi, 69003 Lyon, 3e étage. Travaux du 2 au 20 novembre 2026. Commande n° C-2026-311. Autoliquidation. N° TVA du donneur d'ordre : FR12345678901.",
+    "industry_notes_title": "Ce qu'il faut savoir pour facturer en plâtrerie",
+    "industry_notes": [
+      {
+        "title": "Quand l'autoliquidation s'applique",
+        "text": "Pour des travaux de construction sous-traités par une entreprise du bâtiment, c'est le donneur d'ordre qui déclare la TVA. Pour un particulier, un commerçant ou un bureau qui ne construit pas, vous facturez la TVA. Dans le doute, voyez votre expert-comptable."
+      },
+      {
+        "title": "Un taux par facture",
+        "text": "Invoicor applique un seul taux : une isolation à 5,5 % et une cloison à 10 % sur le même chantier font deux factures."
+      },
+      {
+        "title": "Facture électronique",
+        "text": "Le donneur d'ordre est une entreprise : PDF possible jusqu'au 31 août 2027 pour une petite entreprise, puis facture électronique via une plateforme agréée. Invoicor ne fait pas de Factur-X."
+      }
+    ],
+    "mistakes_title": "Trois erreurs sur une facture de plaquiste",
+    "mistakes": [
+      {
+        "title": "De la TVA en sous-traitance",
+        "text": "Une facture avec TVA à une entreprise du bâtiment qui autoliquide revient, et le paiement attend."
+      },
+      {
+        "title": "Une cloison sans composition",
+        "text": "« Cloisons : 42 m² » ne permet pas de vérifier le prix ni l'acoustique. Écrivez la composition."
+      },
+      {
+        "title": "Les ouvertures non précisées",
+        "text": "Déduites ou non ? Sans le dire, le conducteur de travaux recalcule autrement."
+      }
+    ],
+    "tip_title": "Un conseil de plaquiste",
+    "pro_tip": "Photographiez l'isolant et les rails avant de fermer la deuxième face, et joignez les photos à la facture. En cas de réclamation acoustique, vous montrez ce qu'il y a dans la cloison.",
+    "format_pdf_desc": "Le PDF s'affiche de la même façon partout, ne se modifie pas en route et part dans le même e-mail que le devis signé, les photos ou l'attestation d'assurance.",
+    "faq_title": "Questions sur la facture de plaquiste",
+    "faqs": [
+      {
+        "question": "Un plaquiste sous-traitant facture-t-il la TVA ?",
+        "answer": "Non, si le donneur d'ordre est une entreprise du bâtiment : la TVA est autoliquidée. Facture HT, mention « Autoliquidation » et le numéro de TVA du client."
+      },
+      {
+        "question": "Et pour un particulier ?",
+        "answer": "10 % pour des travaux dans un logement achevé depuis plus de deux ans, 5,5 % pour certains travaux de rénovation énergétique, 20 % en logement neuf ou en local professionnel ; depuis le 1er mars 2025, une mention du client sur le devis ou la facture remplace l'attestation."
+      },
+      {
+        "question": "Comment faire une facture d'autoliquidation dans Invoicor ?",
+        "answer": "Choisissez 0 % et écrivez « Autoliquidation » dans les notes, avec les deux numéros de TVA. Le PDF affiche « TVA (0%) », que la mention explique."
+      },
+      {
+        "question": "Puis-je facturer par situations ?",
+        "answer": "Invoicor ne gère pas les situations cumulées ; faites une facture par étape terminée et rappelez les précédentes dans les notes."
+      },
+      {
+        "question": "Le donneur d'ordre peut-il recevoir un PDF ?",
+        "answer": "Pour un client particulier ou étranger, le PDF reste possible. Depuis le 1er septembre 2026, toute entreprise doit pouvoir recevoir des factures électroniques ; une PME ou une micro-entreprise peut envoyer des PDF à ses clients professionnels jusqu'au 31 août 2027, puis elle passe par une plateforme agréée. Invoicor crée des PDF, pas de Factur-X."
+      }
+    ],
+    "cta_title": "Créez votre facture de plaquiste",
+    "links_title": "Types de factures pour les plaquistes",
+    "related": [
+      {
+        "name": "Facture peintre",
+        "slug": "facture-peintre"
+      },
+      {
+        "name": "Facture maçon",
+        "slug": "facture-macon"
+      }
+    ],
+    "invoice_types": ["facture-sous-traitant", "facture-situation", "facture-travaux"]
+  },
+  {
+    "slug": "facture-serrurier",
+    "translation_of": "locksmith",
+    "niche": "Facture de serrurier",
+    "title": "Facture serrurier : modèle de dépannage | Invoicor",
+    "meta_description": "Facture de serrurier : déplacement, ouverture, cylindre et majoration en lignes, devis préalable et note remise avant paiement. Exemple, puis votre PDF.",
+    "h1": "Facture serrurier : modèle et exemple",
+    "subtitle": "Pour les serruriers : facturer une ouverture de porte, un changement de cylindre ou une mise en sécurité, avec la note détaillée que la réglementation du dépannage à domicile impose.",
+    "intro_paragraph": "Une porte claquée à 22 h, un client inquiet du prix : c'est exactement la situation que la réglementation encadre. Devis détaillé avant d'intervenir, prix annoncés, note remise avant le paiement. Une facture qui sépare déplacement, ouverture, pièce et majoration rassure le client et vous protège.",
+    "include_title": "Ce que doit contenir une facture de serrurier",
+    "what_to_include_intro": "Ces lignes répondent aux règles du dépannage à domicile et aux questions du client.",
+    "req_1_title": "Le devis accepté",
+    "req_1_text": "Pour un dépannage chez un particulier, un devis détaillé précède l'intervention, quel que soit le montant (arrêté du 24 janvier 2017). Rappelez sa référence sur la facture.",
+    "req_2_title": "Le déplacement",
+    "req_2_text": "Au forfait, tel qu'annoncé avant de venir.",
+    "req_3_title": "L'intervention",
+    "req_3_text": "Ouverture, remplacement de cylindre, mise en sécurité : chaque prestation sur sa ligne, avec le temps si vous facturez à l'heure.",
+    "req_4_title": "La pièce",
+    "req_4_text": "Cylindre, serrure : marque, modèle, niveau de sécurité et nombre de clés.",
+    "req_5_title": "La majoration",
+    "req_5_text": "Nuit, week-end ou jour férié : sur sa propre ligne, comme annoncée.",
+    "req_6_title": "Date, heure et adresse",
+    "req_6_text": "Dans les notes, avec le mode de paiement. La note est remise avant le paiement.",
+    "what_to_include_outro": "Ainsi le client voit exactement ce qu'il paie, au moment où il le paie.",
+    "paper_label": "Facture serrurier · exemple",
+    "sample_breakdown_title": "Exemple de facture de serrurier",
+    "sample_breakdown_intro": "Ouverture d'une porte claquée en soirée chez un particulier, puis remplacement du cylindre à sa demande. Logement de plus de deux ans : TVA à 10 %.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Déplacement",
+        "qty": "1",
+        "rate": "39,00 €",
+        "amount": "39,00 €"
+      },
+      {
+        "description": "Ouverture de porte claquée, sans dégât",
+        "qty": "1",
+        "rate": "89,00 €",
+        "amount": "89,00 €"
+      },
+      {
+        "description": "Majoration intervention après 20 h",
+        "qty": "1",
+        "rate": "45,00 €",
+        "amount": "45,00 €"
+      },
+      {
+        "description": "Cylindre de sécurité, 5 clés",
+        "qty": "1",
+        "rate": "115,00 €",
+        "amount": "115,00 €"
+      },
+      {
+        "description": "Pose du cylindre",
+        "qty": "0,5 h",
+        "rate": "60,00 €",
+        "amount": "30,00 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "318,00 €",
+    "sample_breakdown_tax_label": "TVA 10 %",
+    "sample_breakdown_tax": "31,80 €",
+    "sample_breakdown_balance": "349,80 €",
+    "sample_breakdown_notes": "Intervention du 24 novembre 2026 à 22 h 10, 7 rue des Carmes, 31000 Toulouse. Devis D-2026-541 accepté avant l'intervention. Mention du client pour le taux réduit signée. Réglé par carte le jour même.",
+    "industry_notes_title": "Ce qu'il faut savoir pour facturer la serrurerie",
+    "industry_notes": [
+      {
+        "title": "Les règles du dépannage à domicile",
+        "text": "L'arrêté du 24 janvier 2017 impose l'information sur les prix, un devis détaillé avant l'intervention et une note détaillée remise avant le paiement, pour les dépannages chez un particulier. Invoicor fait la facture ; le devis se fait avec votre outil habituel."
+      },
+      {
+        "title": "Le taux de TVA",
+        "text": "Dans un logement achevé depuis plus de deux ans, les travaux d'entretien et de remplacement relèvent en principe de 10 %, avec la mention du client ; en local professionnel, 20 %. Faites valider votre pratique par votre expert-comptable."
+      },
+      {
+        "title": "Prix et confiance",
+        "text": "Le secteur fait l'objet de nombreuses plaintes pour prix abusifs. Des tarifs affichés, une majoration annoncée et une facture détaillée sont votre meilleure publicité."
+      }
+    ],
+    "mistakes_title": "Trois erreurs sur une facture de serrurier",
+    "mistakes": [
+      {
+        "title": "Pas de devis préalable",
+        "text": "Chez un particulier, intervenir sans devis détaillé expose à une amende administrative et à un litige. Faites-le signer avant d'ouvrir."
+      },
+      {
+        "title": "Un total sans détail",
+        "text": "« Ouverture de porte : 318 € » attire la contestation. Le détail est obligatoire."
+      },
+      {
+        "title": "La majoration surprise",
+        "text": "Une majoration non annoncée est contestée à juste titre. Annoncez-la au téléphone."
+      }
+    ],
+    "tip_title": "Un conseil de serrurier",
+    "pro_tip": "Notez sur la ligne du cylindre le nombre de clés remises et le numéro de la carte de propriété, s'il y en a une. Le client retrouve tout sur la facture le jour où il veut un double.",
+    "format_pdf_desc": "Le PDF s'affiche de la même façon partout, ne se modifie pas en route et part dans le même e-mail que le devis signé, les photos ou l'attestation d'assurance.",
+    "faq_title": "Questions sur la facture de serrurier",
+    "faqs": [
+      {
+        "question": "Un devis est-il obligatoire pour une ouverture de porte ?",
+        "answer": "Chez un particulier, oui : l'arrêté du 24 janvier 2017 impose un devis détaillé avant l'intervention, quel que soit le montant."
+      },
+      {
+        "question": "Quel taux de TVA pour un serrurier ?",
+        "answer": "En principe 10 % pour des travaux dans un logement de plus de deux ans, avec la mention du client, et 20 % en local professionnel. Validez votre cas avec votre expert-comptable."
+      },
+      {
+        "question": "Quand remettre la facture ?",
+        "answer": "Avant le paiement, sur place. Depuis Invoicor, envoyez le PDF par e-mail ou message avant d'encaisser."
+      },
+      {
+        "question": "Puis-je facturer une majoration de nuit ?",
+        "answer": "Oui, si elle a été annoncée au client avant l'intervention, sur sa propre ligne."
+      },
+      {
+        "question": "Puis-je faire le devis avec Invoicor ?",
+        "answer": "Non, Invoicor ne fait que des factures. Reprenez la référence du devis dans les notes."
+      }
+    ],
+    "cta_title": "Créez votre facture de serrurier",
+    "links_title": "Types de factures pour les serruriers",
+    "related": [
+      {
+        "name": "Facture plombier",
+        "slug": "facture-plombier"
+      },
+      {
+        "name": "Facture électricien",
+        "slug": "facture-electricien"
+      }
+    ],
+    "invoice_types": ["facture-travaux", "facture-vente"]
+  },
+  {
+    "slug": "facture-architecte-interieur",
+    "translation_of": "interior-design",
+    "niche": "Facture d'architecte d'intérieur",
+    "title": "Facture architecte d'intérieur : modèle | Invoicor",
+    "meta_description": "Facture d'architecte d'intérieur ou de décorateur : conseil, planches, plans et visites en lignes, débours distingués, TVA à 20 %. Exemple, puis votre PDF.",
+    "h1": "Facture architecte d'intérieur : modèle et exemple",
+    "subtitle": "Pour les architectes d'intérieur et décorateurs : facturer une mission de conseil, une phase de projet ou des visites, et distinguer vos honoraires des débours et des achats revendus.",
+    "intro_paragraph": "Une mission de décoration se vend parfois en une visite conseil, parfois en un projet complet par phases. Dans les deux cas, le client paie un travail qu'il voit peu : des planches, des plans, une liste d'achats. La facture doit le montrer, et dire clairement ce qui est votre honoraire et ce qui est un achat fait pour lui.",
+    "include_title": "Ce que doit contenir une facture d'architecte d'intérieur",
+    "what_to_include_intro": "Ces lignes rendent vos honoraires lisibles et la TVA juste.",
+    "req_1_title": "La mission ou la phase",
+    "req_1_text": "« Visite conseil 2 h », « planche tendance et plan d'aménagement du séjour », « phase avant-projet validée le 12 novembre ».",
+    "req_2_title": "Les livrables",
+    "req_2_text": "Planches, plans, liste d'achats, carnet de références : ce que le client reçoit.",
+    "req_3_title": "Les visites",
+    "req_3_text": "Chaque visite de chantier ou de suivi avec sa date, au-delà de celles comprises.",
+    "req_4_title": "Débours et achats revendus",
+    "req_4_text": "Un achat fait au nom et pour le compte du client, refacturé à l'identique avec justificatif, est un débours hors TVA (art. 267 du CGI). Un meuble acheté par vous et revendu porte la TVA.",
+    "req_5_title": "Le titre",
+    "req_5_text": "« Architecte » est un titre protégé, réservé aux inscrits à l'Ordre : écrivez « architecte d'intérieur » ou « décorateur ».",
+    "req_6_title": "Mentions de paiement",
+    "req_6_text": "Échéance et pénalités de retard ; pour une entreprise, l'indemnité de 40 €.",
+    "what_to_include_outro": "Le client voit ce qu'il a reçu, et la TVA ne porte que sur ce qui doit la porter.",
+    "paper_label": "Facture architecte d'intérieur · exemple",
+    "sample_breakdown_title": "Exemple de facture d'architecte d'intérieur",
+    "sample_breakdown_intro": "Une mission de conseil en décoration pour le séjour d'un particulier : visite, planche tendance et plan d'aménagement, liste d'achats. TVA à 20 %.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Visite conseil à domicile",
+        "qty": "2 h",
+        "rate": "90,00 €",
+        "amount": "180,00 €"
+      },
+      {
+        "description": "Planche tendance et plan d'aménagement du séjour",
+        "qty": "1",
+        "rate": "450,00 €",
+        "amount": "450,00 €"
+      },
+      {
+        "description": "Liste d'achats commentée avec liens",
+        "qty": "1",
+        "rate": "120,00 €",
+        "amount": "120,00 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "750,00 €",
+    "sample_breakdown_tax_label": "TVA 20 %",
+    "sample_breakdown_tax": "150,00 €",
+    "sample_breakdown_balance": "900,00 €",
+    "sample_breakdown_notes": "Mission réalisée du 4 au 18 novembre 2026, 12 boulevard Voltaire, 75011 Paris. Livrables envoyés le 18 novembre. Paiement à 15 jours.",
+    "industry_notes_title": "Ce qu'il faut savoir pour facturer la décoration",
+    "industry_notes": [
+      {
+        "title": "Débours sur une facture à part",
+        "text": "Comme Invoicor applique un seul taux par facture, mettez les débours sur une facture à 0 % avec la mention « Débours » et les justificatifs, ou voyez avec votre expert-comptable."
+      },
+      {
+        "title": "Honoraires et taux réduit",
+        "text": "Vos honoraires relèvent en général de 20 %. Si votre mission porte sur des travaux d'un logement éligibles au taux réduit, demandez à votre expert-comptable si une part peut suivre ce taux."
+      },
+      {
+        "title": "Projet par phases",
+        "text": "Pour un projet complet, facturez chaque phase validée et rappelez les précédentes dans les notes ; dupliquez la dernière facture, elle prend le numéro suivant."
+      }
+    ],
+    "mistakes_title": "Trois erreurs sur une facture d'architecte d'intérieur",
+    "mistakes": [
+      {
+        "title": "Débours mêlés aux honoraires",
+        "text": "Refacturer un achat du client avec la TVA de vos honoraires fausse la base. Séparez débours et honoraires."
+      },
+      {
+        "title": "Des livrables absents",
+        "text": "« Prestation déco : 900 € » ne dit pas ce que le client a reçu. Listez les livrables."
+      },
+      {
+        "title": "Le titre d'architecte",
+        "text": "Sans inscription à l'Ordre, le titre « architecte » seul est interdit. Écrivez « architecte d'intérieur »."
+      }
+    ],
+    "tip_title": "Un conseil d'architecte d'intérieur",
+    "pro_tip": "Faites valider chaque livrable par e-mail avant de facturer, et citez la date de validation dans les notes. Le client paie ce qu'il a déjà approuvé.",
+    "format_pdf_desc": "Le PDF s'affiche de la même façon partout, ne se modifie pas en route et part dans le même e-mail que le devis signé, les photos ou l'attestation d'assurance.",
+    "faq_title": "Questions sur la facture d'architecte d'intérieur",
+    "faqs": [
+      {
+        "question": "Quel taux de TVA pour un architecte d'intérieur ?",
+        "answer": "20 % en général sur les honoraires. Les débours refacturés à l'identique sont hors TVA ; les achats revendus suivent leur propre taux."
+      },
+      {
+        "question": "Comment facturer des débours ?",
+        "answer": "À l'identique, avec les justificatifs, hors base de TVA. Dans Invoicor, sur une facture à 0 % avec la mention « Débours »."
+      },
+      {
+        "question": "Puis-je facturer au pourcentage des travaux ?",
+        "answer": "Oui : calculez le montant et écrivez la base et le pourcentage dans la description."
+      },
+      {
+        "question": "Puis-je faire un devis avec Invoicor ?",
+        "answer": "Non, Invoicor ne fait que des factures. Reprenez la référence de votre proposition dans les notes."
+      },
+      {
+        "question": "Un client professionnel peut-il recevoir un PDF ?",
+        "answer": "Pour un client particulier ou étranger, le PDF reste possible. Depuis le 1er septembre 2026, toute entreprise doit pouvoir recevoir des factures électroniques ; une PME ou une micro-entreprise peut envoyer des PDF à ses clients professionnels jusqu'au 31 août 2027, puis elle passe par une plateforme agréée. Invoicor crée des PDF, pas de Factur-X."
+      }
+    ],
+    "cta_title": "Créez votre facture d'architecte d'intérieur",
+    "links_title": "Types de factures pour les architectes d'intérieur",
+    "related": [
+      {
+        "name": "Facture architecte",
+        "slug": "facture-architecte"
+      },
+      {
+        "name": "Facture photographe",
+        "slug": "facture-photographe"
+      }
+    ],
+    "invoice_types": ["refacturation-frais", "facture-acompte"],
+    "industry": "logiciel-facturation-architecte-interieur"
+  },
+  {
+    "slug": "facture-traducteur",
+    "translation_of": "translation",
+    "niche": "Facture de traducteur",
+    "title": "Facture traducteur : modèle et autoliquidation | Invoicor",
+    "meta_description": "Facture de traducteur : au mot ou à la page, relecture et urgence en lignes, autoliquidation pour une agence de l'UE, 11 langues. Exemple en PDF.",
+    "h1": "Facture traducteur : modèle et exemple",
+    "subtitle": "Pour les traducteurs et interprètes : facturer une agence, une entreprise ou un particulier, au mot, à la page ou à l'heure, avec le bon régime de TVA selon le pays du client.",
+    "intro_paragraph": "Une agence à Munich, un éditeur à Paris, un particulier pour un acte : chaque client a sa règle. L'agence de l'Union européenne ne paie pas de TVA française, le particulier si. Et toutes veulent savoir ce qui a été compté : mots source ou cible, répétitions ou pas.",
+    "include_title": "Ce que doit contenir une facture de traducteur",
+    "what_to_include_intro": "Ces lignes évitent la question la plus fréquente : comment avez-vous compté ?",
+    "req_1_title": "La paire de langues et le document",
+    "req_1_text": "« Allemand > français, manuel utilisateur v3 ». Le client rattache la facture au projet.",
+    "req_2_title": "L'unité et ce qui a été compté",
+    "req_2_text": "« 6 400 mots source » : l'unité, le texte compté et, pour une agence, l'analyse de l'outil de TAO jointe.",
+    "req_3_title": "Relecture et urgence",
+    "req_3_text": "La relecture, la révision et la majoration d'urgence sur leurs lignes.",
+    "req_4_title": "La traduction assermentée",
+    "req_4_text": "Pour un particulier : le document, le nombre de pages, les exemplaires certifiés et l'envoi.",
+    "req_5_title": "Le régime de TVA",
+    "req_5_text": "Pour une entreprise d'un autre pays de l'UE : facture HT, les deux numéros de TVA et la mention « Autoliquidation ». En franchise en base : la mention 293 B.",
+    "req_6_title": "La référence de commande",
+    "req_6_text": "Le numéro de bon de commande de l'agence et la date de livraison.",
+    "what_to_include_outro": "Ainsi l'agence rapproche la facture de sa commande sans vous écrire.",
+    "paper_label": "Facture traducteur · exemple",
+    "sample_breakdown_title": "Exemple de facture de traducteur",
+    "sample_breakdown_intro": "Une traduction technique pour une agence établie en Allemagne. TVA autoliquidée par le client.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Traduction allemand > français, manuel utilisateur, mots source",
+        "qty": "6 400 mots",
+        "rate": "0,10 €",
+        "amount": "640,00 €"
+      },
+      {
+        "description": "Relecture finale",
+        "qty": "2 h",
+        "rate": "40,00 €",
+        "amount": "80,00 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "720,00 €",
+    "sample_breakdown_tax_label": "TVA 0 % (autoliquidation)",
+    "sample_breakdown_tax": "0,00 €",
+    "sample_breakdown_balance": "720,00 €",
+    "sample_breakdown_notes": "Bon de commande PO-88412 de l'agence. Livré le 20 novembre 2026. Autoliquidation. N° TVA client : DE123456789 ; n° TVA prestataire : FR12345678901. Analyse TAO jointe.",
+    "industry_notes_title": "Ce qu'il faut savoir pour facturer la traduction",
+    "industry_notes": [
+      {
+        "title": "Clients dans l'UE",
+        "text": "Pour une entreprise établie dans un autre pays de l'Union, la prestation est imposable chez le client : pas de TVA française, mention « Autoliquidation », et la déclaration européenne de services."
+      },
+      {
+        "title": "Hors de l'UE",
+        "text": "Pour un client professionnel hors de l'Union, la prestation n'est en général pas soumise à la TVA française ; faites confirmer la mention par votre expert-comptable."
+      },
+      {
+        "title": "Traductions littéraires",
+        "text": "Un traducteur littéraire qui cède des droits d'auteur relève d'un régime propre (artiste-auteur, TVA à 10 % sur les droits) : voyez-le avant de facturer un éditeur."
+      }
+    ],
+    "mistakes_title": "Trois erreurs sur une facture de traducteur",
+    "mistakes": [
+      {
+        "title": "De la TVA à une agence européenne",
+        "text": "Une facture avec 20 % à une agence allemande revient : c'est l'agence qui autoliquide."
+      },
+      {
+        "title": "Une unité floue",
+        "text": "« Traduction : 720 € » sans nombre de mots ni texte compté appelle une question. Écrivez l'unité."
+      },
+      {
+        "title": "Pas de bon de commande",
+        "text": "Sans la référence de l'agence, la facture attend dans un circuit de validation."
+      }
+    ],
+    "tip_title": "Un conseil de traducteur",
+    "pro_tip": "Joignez l'analyse de votre outil de TAO au même e-mail que la facture. L'agence rapproche au lieu de demander, et vous êtes payé au premier cycle de paiement.",
+    "format_pdf_desc": "Le PDF s'affiche de la même façon partout, ne se modifie pas en route et part dans le même e-mail que le devis signé, les photos ou l'attestation d'assurance.",
+    "faq_title": "Questions sur la facture de traducteur",
+    "faqs": [
+      {
+        "question": "Faut-il facturer la TVA à une agence étrangère ?",
+        "answer": "Pour une entreprise d'un autre pays de l'UE, non : autoliquidation, avec les deux numéros de TVA. Hors UE, voyez la mention avec votre expert-comptable."
+      },
+      {
+        "question": "Au mot ou à la page ?",
+        "answer": "Les deux se pratiquent ; l'essentiel est d'écrire l'unité et le texte compté, source ou cible."
+      },
+      {
+        "question": "Comment faire une facture d'autoliquidation dans Invoicor ?",
+        "answer": "Choisissez 0 % et écrivez « Autoliquidation » et les deux numéros de TVA dans les notes. La facture peut être en anglais ou en allemand."
+      },
+      {
+        "question": "Puis-je facturer en livres ou en dollars ?",
+        "answer": "Oui, Invoicor propose 38 devises et 11 langues de facture ; l'app elle-même est en anglais."
+      },
+      {
+        "question": "Une agence française peut-elle recevoir un PDF ?",
+        "answer": "Pour un client particulier ou étranger, le PDF reste possible. Depuis le 1er septembre 2026, toute entreprise doit pouvoir recevoir des factures électroniques ; une PME ou une micro-entreprise peut envoyer des PDF à ses clients professionnels jusqu'au 31 août 2027, puis elle passe par une plateforme agréée. Invoicor crée des PDF, pas de Factur-X."
+      }
+    ],
+    "cta_title": "Créez votre facture de traducteur",
+    "links_title": "Types de factures pour les traducteurs",
+    "related": [
+      {
+        "name": "Facture graphiste",
+        "slug": "facture-graphiste"
+      },
+      {
+        "name": "Facture consultant",
+        "slug": "facture-consultant"
+      }
+    ],
+    "invoice_types": ["facture-freelance", "facture-prestation-de-services"],
+    "industry": "logiciel-facturation-traducteur"
+  },
+  {
+    "slug": "facture-architecte",
+    "translation_of": "architect",
+    "niche": "Facture d'architecte",
+    "title": "Facture architecte : honoraires par phase | Invoicor",
+    "meta_description": "Facture d'architecte : honoraires par phase (esquisse, APD, permis), base et pourcentage, numéro d'inscription à l'Ordre, TVA à 20 %. Exemple en PDF.",
+    "h1": "Facture architecte : modèle et exemple",
+    "subtitle": "Pour les architectes : facturer les honoraires d'une mission phase par phase, au forfait ou au pourcentage du coût des travaux, avec les mentions que la profession attend.",
+    "intro_paragraph": "Une mission d'architecte se paie au rythme des phases : esquisse, avant-projets, dépôt du permis, consultation des entreprises, chantier. Le maître d'ouvrage veut savoir quelle phase il paie, sur quelle base et ce qu'il a déjà réglé. Une facture d'étape qui le dit évite les relances.",
+    "include_title": "Ce que doit contenir une facture d'architecte",
+    "what_to_include_intro": "Ces lignes relient la facture au contrat de maîtrise d'œuvre.",
+    "req_1_title": "La phase facturée",
+    "req_1_text": "« APD, avant-projet définitif, validé le 30 octobre 2026 » : une ligne par phase, avec la date de validation.",
+    "req_2_title": "La base de calcul",
+    "req_2_text": "Forfait du contrat ou pourcentage du coût prévisionnel des travaux : écrivez la base et le pourcentage de la phase.",
+    "req_3_title": "Les phases déjà facturées",
+    "req_3_text": "Dans les notes : les factures précédentes et le cumul, pour que le client voie où en est la mission.",
+    "req_4_title": "Votre inscription à l'Ordre",
+    "req_4_text": "Votre numéro d'inscription au tableau de l'Ordre, et les références de votre assurance professionnelle, que vous joignez au contrat.",
+    "req_5_title": "Les frais",
+    "req_5_text": "Tirages, déplacements hors zone, frais de dépôt : sur leurs lignes, ou en débours s'ils sont payés au nom du client.",
+    "req_6_title": "Mentions de paiement",
+    "req_6_text": "Échéance et pénalités de retard ; pour un promoteur ou une entreprise, l'indemnité de 40 €.",
+    "what_to_include_outro": "Le maître d'ouvrage paie une phase qu'il a validée, sur une base qu'il connaît.",
+    "paper_label": "Facture architecte · exemple",
+    "sample_breakdown_title": "Exemple de facture d'architecte",
+    "sample_breakdown_intro": "Facture d'étape pour l'extension d'une maison individuelle, honoraires de 10 % d'un coût de travaux de 180 000 € HT. Esquisse et APS ont été facturés auparavant. TVA à 20 %.",
+    "sample_breakdown_rows": [
+      {
+        "description": "APD, avant-projet définitif (15 % des honoraires de 18 000 €)",
+        "qty": "1",
+        "rate": "2 700,00 €",
+        "amount": "2 700,00 €"
+      },
+      {
+        "description": "Dossier de permis de construire, déposé le 14 novembre 2026 (10 %)",
+        "qty": "1",
+        "rate": "1 800,00 €",
+        "amount": "1 800,00 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "4 500,00 €",
+    "sample_breakdown_tax_label": "TVA 20 %",
+    "sample_breakdown_tax": "900,00 €",
+    "sample_breakdown_balance": "5 400,00 €",
+    "sample_breakdown_notes": "Contrat de maîtrise d'œuvre du 2 septembre 2026, extension, 18 chemin des Vignes, 44300 Nantes. Déjà facturé : esquisse et APS (facture 2026-031, 2 700,00 € HT). Architecte inscrit au tableau de l'Ordre des Pays de la Loire sous le n° 012345. Paiement à 30 jours.",
+    "industry_notes_title": "Ce qu'il faut savoir pour facturer une mission d'architecte",
+    "industry_notes": [
+      {
+        "title": "Le recours à l'architecte",
+        "text": "Un particulier qui construit pour lui-même doit recourir à un architecte au-delà de 150 m² de surface de plancher. Beaucoup de vos clients sont donc des particuliers : pour eux, le PDF reste possible."
+      },
+      {
+        "title": "Honoraires et TVA",
+        "text": "Les honoraires relèvent en général de 20 %. Pour une mission portant sur des travaux d'un logement éligibles au taux réduit, demandez à votre expert-comptable si une part peut suivre ce taux."
+      },
+      {
+        "title": "Promoteurs et entreprises",
+        "text": "Pour un client professionnel, la facture électronique sera obligatoire au plus tard le 1er septembre 2027 pour une petite structure. Invoicor fait des PDF, pas de Factur-X."
+      }
+    ],
+    "mistakes_title": "Trois erreurs sur une facture d'architecte",
+    "mistakes": [
+      {
+        "title": "Facturer avant la validation",
+        "text": "Une phase facturée avant d'être validée par le maître d'ouvrage est contestée. Datez la validation sur la facture."
+      },
+      {
+        "title": "Pas de base de calcul",
+        "text": "« Honoraires : 4 500 € » ne dit ni la phase ni le pourcentage. Le client ne peut pas vérifier."
+      },
+      {
+        "title": "Le cumul absent",
+        "text": "Sans le rappel des phases déjà facturées, le client ne sait plus où en est la mission."
+      }
+    ],
+    "tip_title": "Un conseil d'architecte",
+    "pro_tip": "Écrivez dans les notes le cumul facturé et le reste de la mission. Le maître d'ouvrage suit son budget sans vous appeler, et la facture suivante ne le surprend pas.",
+    "format_pdf_desc": "Le PDF s'affiche de la même façon partout, ne se modifie pas en route et part dans le même e-mail que le devis signé, les photos ou l'attestation d'assurance.",
+    "faq_title": "Questions sur la facture d'architecte",
+    "faqs": [
+      {
+        "question": "Comment facturer des honoraires d'architecte ?",
+        "answer": "Par phase, selon le contrat : au forfait ou au pourcentage du coût des travaux, avec la date de validation de la phase et le rappel des phases déjà facturées."
+      },
+      {
+        "question": "Quel taux de TVA sur des honoraires d'architecte ?",
+        "answer": "20 % en général. Pour une mission liée à des travaux éligibles au taux réduit dans un logement, voyez avec votre expert-comptable."
+      },
+      {
+        "question": "Faut-il indiquer mon numéro d'inscription à l'Ordre ?",
+        "answer": "Oui, c'est l'usage sur vos documents professionnels ; vos références d'assurance accompagnent le contrat."
+      },
+      {
+        "question": "Puis-je facturer des frais de tirage ?",
+        "answer": "Oui, sur leur ligne avec la TVA, ou en débours sur une facture à 0 % s'ils sont payés au nom du client."
+      },
+      {
+        "question": "Un promoteur peut-il recevoir un PDF ?",
+        "answer": "Pour un client particulier ou étranger, le PDF reste possible. Depuis le 1er septembre 2026, toute entreprise doit pouvoir recevoir des factures électroniques ; une PME ou une micro-entreprise peut envoyer des PDF à ses clients professionnels jusqu'au 31 août 2027, puis elle passe par une plateforme agréée. Invoicor crée des PDF, pas de Factur-X."
+      }
+    ],
+    "cta_title": "Créez votre facture d'architecte",
+    "links_title": "Types de factures pour les architectes",
+    "related": [
+      {
+        "name": "Facture architecte d'intérieur",
+        "slug": "facture-architecte-interieur"
+      },
+      {
+        "name": "Facture maçon",
+        "slug": "facture-macon"
+      }
+    ],
+    "invoice_types": ["facture-acompte", "facture-situation"]
+  },
+  {
+    "slug": "facture-coaching",
+    "translation_of": "life-coaching",
+    "niche": "Facture de coaching",
+    "title": "Facture coaching : modèle pour coachs | Invoicor",
+    "meta_description": "Facture de coaching : séances datées, accompagnement au forfait, TVA à 20 % ou franchise en base, entreprise ou particulier. Exemple, puis votre PDF.",
+    "h1": "Facture coaching : modèle et exemple",
+    "subtitle": "Pour les coachs de vie, coachs professionnels et coachs en développement personnel : facturer un accompagnement ou des séances, à un particulier ou à l'entreprise qui le finance.",
+    "intro_paragraph": "Un accompagnement se vend en forfait de séances, parfois avec une séance de bilan. Le client, ou l'entreprise qui finance, veut voir les séances, leurs dates et ce qui reste. La facture doit aussi rester claire sur ce qu'est le coaching : une prestation de services à 20 %, pas un soin exonéré.",
+    "include_title": "Ce que doit contenir une facture de coaching",
+    "what_to_include_intro": "Ces lignes rendent la facture lisible pour le client et pour l'entreprise qui paie.",
+    "req_1_title": "L'accompagnement ou les séances",
+    "req_1_text": "« Accompagnement de 6 séances de 1 h 30 » ou chaque séance avec sa date.",
+    "req_2_title": "Les dates",
+    "req_2_text": "Les dates des séances dans les notes ; Invoicor n'a pas de champ pour la date de prestation.",
+    "req_3_title": "La nature de la prestation",
+    "req_3_text": "« Coaching professionnel » ou « coaching de vie » plutôt que « séance » : la nature de la prestation est une mention obligatoire, et elle montre qu'il ne s'agit pas d'un soin.",
+    "req_4_title": "Le payeur",
+    "req_4_text": "Si l'entreprise finance, la facture est à son nom, avec le nom du collaborateur dans la description et les mentions professionnelles.",
+    "req_5_title": "La TVA ou la mention 293 B",
+    "req_5_text": "Le coaching n'est pas un soin : TVA à 20 %, ou TVA à 0 % avec la mention de l'article 293 B en franchise en base.",
+    "req_6_title": "Le bon de commande de l'entreprise",
+    "req_6_text": "Quand une entreprise finance, son numéro de bon de commande ou d'engagement : sans lui, la facture attend dans un circuit de validation.",
+    "what_to_include_outro": "Ainsi le client voit ce qu'il a suivi, et l'entreprise ce qu'elle finance.",
+    "paper_label": "Facture coaching · exemple",
+    "sample_breakdown_title": "Exemple de facture de coaching",
+    "sample_breakdown_intro": "Un accompagnement de six séances pour une particulière, avec une séance de bilan. TVA à 20 %.",
+    "sample_breakdown_rows": [
+      {
+        "description": "Accompagnement, séances de 1 h 30",
+        "qty": "6",
+        "rate": "90,00 €",
+        "amount": "540,00 €"
+      },
+      {
+        "description": "Séance de bilan et plan d'action écrit",
+        "qty": "1",
+        "rate": "120,00 €",
+        "amount": "120,00 €"
+      }
+    ],
+    "sample_breakdown_subtotal": "660,00 €",
+    "sample_breakdown_tax_label": "TVA 20 %",
+    "sample_breakdown_tax": "132,00 €",
+    "sample_breakdown_balance": "792,00 €",
+    "sample_breakdown_notes": "Séances du 6 octobre au 24 novembre 2026, en visio et au cabinet, 9 rue Paradis, 13001 Marseille. Paiement à réception.",
+    "industry_notes_title": "Ce qu'il faut savoir pour facturer le coaching",
+    "industry_notes": [
+      {
+        "title": "Coaching et soins",
+        "text": "Seuls certains soins dispensés par des professions de santé réglementées sont exonérés de TVA. Le coaching, même en développement personnel, est une prestation à 20 % si vous n'êtes pas en franchise."
+      },
+      {
+        "title": "Quand l'entreprise paie",
+        "text": "La facture va à l'entreprise. À partir du 1er septembre 2027, une petite entreprise devra lui envoyer une facture électronique via une plateforme agréée ; Invoicor fait des PDF."
+      },
+      {
+        "title": "Bilan de compétences et CPF",
+        "text": "Un bilan de compétences financé par le CPF passe par la plateforme Mon Compte Formation, avec une certification Qualiopi : ce n'est pas une facture ordinaire, et Invoicor ne s'y connecte pas."
+      }
+    ],
+    "mistakes_title": "Trois erreurs sur une facture de coaching",
+    "mistakes": [
+      {
+        "title": "Le mot « thérapie »",
+        "text": "Écrire « thérapie » ou « psychothérapie » sur la facture, c'est utiliser un titre réservé et brouiller le régime de TVA. Écrivez « coaching »."
+      },
+      {
+        "title": "Exonérer comme un soin",
+        "text": "Le coaching n'est pas un acte de santé : sans franchise, la TVA est due."
+      },
+      {
+        "title": "Facturer le collaborateur",
+        "text": "Quand l'entreprise finance, la facture va à l'entreprise, pas au salarié."
+      }
+    ],
+    "tip_title": "Un conseil de coach",
+    "pro_tip": "Joignez à la dernière facture d'un accompagnement une page qui reprend les objectifs du départ et ce qui a changé. Le client règle une étape franchie, et l'entreprise qui finance a de quoi justifier la dépense.",
+    "format_pdf_desc": "Le PDF s'affiche de la même façon partout, ne se modifie pas en route et part dans le même e-mail que le devis signé, les photos ou l'attestation d'assurance.",
+    "faq_title": "Questions sur la facture de coaching",
+    "faqs": [
+      {
+        "question": "Un coach facture-t-il la TVA ?",
+        "answer": "Oui, 20 %, sauf en franchise en base : TVA à 0 % et la mention de l'article 293 B. Le coaching n'est pas un soin exonéré."
+      },
+      {
+        "question": "Comment facturer un accompagnement ?",
+        "answer": "Sur une ligne avec le nombre de séances et leur durée, les dates dans les notes."
+      },
+      {
+        "question": "L'entreprise de mon client paie : à qui facturer ?",
+        "answer": "À l'entreprise, avec le nom du collaborateur dans la description et les mentions professionnelles."
+      },
+      {
+        "question": "Puis-je facturer un bilan de compétences financé par le CPF ?",
+        "answer": "Pas avec une facture ordinaire : le CPF passe par Mon Compte Formation, avec une certification Qualiopi. Invoicor ne s'y connecte pas."
+      },
+      {
+        "question": "Une entreprise peut-elle recevoir un PDF ?",
+        "answer": "Pour un client particulier ou étranger, le PDF reste possible. Depuis le 1er septembre 2026, toute entreprise doit pouvoir recevoir des factures électroniques ; une PME ou une micro-entreprise peut envoyer des PDF à ses clients professionnels jusqu'au 31 août 2027, puis elle passe par une plateforme agréée. Invoicor crée des PDF, pas de Factur-X."
+      }
+    ],
+    "cta_title": "Créez votre facture de coaching",
+    "links_title": "Types de factures pour les coachs",
+    "related": [
+      {
+        "name": "Facture consultant",
+        "slug": "facture-consultant"
+      },
+      {
+        "name": "Facture coach sportif",
+        "slug": "facture-coach-sportif"
+      }
+    ],
+    "invoice_types": ["facture-prestation-de-services", "facture-acompte"]
   }
 ]

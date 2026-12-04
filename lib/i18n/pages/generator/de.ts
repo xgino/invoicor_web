@@ -39,6 +39,7 @@ export const de: GeneratorDict = {
 
     detailsTitle: "Rechnungsdaten",
     detailsHint: "Nummer, Datum und wann Sie Ihr Geld erwarten",
+    documentType: "Dokument",
     invoiceNumber: "Rechnungsnummer",
     invoiceNumberHint: "Fortlaufend und einmalig, z. B. RE-0001, RE-0002",
     issueDate: "Rechnungsdatum",
@@ -217,7 +218,7 @@ export const de: GeneratorDict = {
       { title: "Quittung", text: "Nach der Zahlung: der Nachweis, dass das Geld eingegangen ist." },
     ],
     typesNote:
-      "Dieser Generator erstellt Rechnungen. Viele Betriebe schicken dieselbe Rechnung mit dem Vermerk „Bezahlt“ als Beleg, sobald das Geld da ist.",
+      "Unter „Dokument“ in Schritt 2 wählst du Rechnung, Quittung, Kostenvoranschlag, Proforma-Rechnung oder Gutschrift: Überschrift, Nummer und Daten passen sich an.",
 
     termsEyebrow: "Pünktlich bezahlt werden",
     termsTitle: "Zahlungsbedingungen, die funktionieren",

@@ -1,0 +1,1072 @@
+[
+  {
+    "slug": "hvordan-lage-en-faktura",
+    "translation_of": "how-to-write-an-invoice",
+    "title": "Hvordan lage en faktura? Steg og eksempel | Invoicor",
+    "meta_description": "Slik lager du en faktura som følger bokføringsforskriften: alt som skal med, i riktig rekkefølge, et regnet eksempel og hva EHF-kravet fra 2027 betyr.",
+    "h1": "Hvordan lage en faktura?",
+    "subtitle": "Det som skal stå på hver faktura, i den rekkefølgen kunden venter, med et eksempel du kan ta utgangspunkt i.",
+    "answer": "Øverst står fakturanummer og dato, ditt navn og organisasjonsnummer (med MVA etter hvis du er mva-registrert), og kundens navn og adresse. Så kommer hva du har levert, når og hvor, beløpet med mva spesifisert i kroner, og til slutt forfallsdato og kontonummer. Fra 2027 må fakturaer til bedrifter i ELMA sendes som EHF; til privatkunder er PDF fortsatt i orden.",
+    "sections": [
+      {
+        "id": "innhold",
+        "heading": "Dette skal stå på hver faktura",
+        "paragraphs": [
+          "En faktura er et krav om betaling, men også et bilag i regnskapet. Derfor sier bokføringsforskriften hva et salgsdokument skal inneholde, enten det sendes på papir, som PDF eller som e-faktura."
+        ],
+        "points": [
+          {
+            "title": "Nummer og dato",
+            "text": "Hver faktura skal ha sitt eget nummer og en dato."
+          },
+          {
+            "title": "Ditt navn og organisasjonsnummer",
+            "text": "Med MVA etter nummeret hvis du er registrert i Merverdiavgiftsregisteret; for aksjeselskaper også ordet Foretaksregisteret."
+          },
+          {
+            "title": "Kundens navn og adresse",
+            "text": "Eller organisasjonsnummer; er kunden mva-registrert, skal MVA stå etter også der."
+          },
+          {
+            "title": "Hva, når og hvor",
+            "text": "Ytelsens art og omfang, og tidspunkt og sted for levering."
+          },
+          {
+            "title": "Beløp og mva",
+            "text": "Vederlaget, og merverdiavgiften spesifisert i norske kroner."
+          },
+          {
+            "title": "Forfallsdato og kontonummer",
+            "text": "Når og hvor kunden skal betale, gjerne med KID."
+          }
+        ]
+      },
+      {
+        "id": "steg",
+        "heading": "Steg for steg",
+        "paragraphs": [
+          "Begynn med toppen: logoen din hvis du har en, dine opplysninger og kundens ved siden av eller under. Fakturanummer, fakturadato og forfallsdato står tydelig øverst til høyre.",
+          "Så linjene. Beskriv jobben slik kunden kjenner den igjen: «Skifte av stoppekran og kjøkkenbatteri» i stedet for «Rørleggerarbeid». Skriv antall og pris per enhet også ved fast pris (1 × 4 500,00 kr). Selger du til forbrukere og jobben er håndverk, kan kunden kreve arbeid og materialer spesifisert hver for seg.",
+          "Deretter beløpene: sum eks. mva, eventuell rabatt, mva med 25 % og totalen. Regn etter: en feil sum er den raskeste veien til sen betaling.",
+          "Avslutt med forfallsdato, kontonummer og en takk. Lagre fakturaen som PDF, og send den snarest mulig: den skal utstedes senest en måned etter leveringen."
+        ],
+        "points": []
+      },
+      {
+        "id": "ehf-og-mva",
+        "heading": "Mva-registrering, forskudd og EHF",
+        "paragraphs": [
+          "Er avgiftspliktig omsetning over 50 000 kroner i løpet av tolv måneder, må du registrere deg i Merverdiavgiftsregisteret. Før det beregner du ikke mva og skriver ikke MVA etter organisasjonsnummeret. En faktura med mva skal som hovedregel ikke utstedes før leveringen. Vil du ha forskudd, ber du om det med en proformafaktura, og fakturerer når jobben er levert.",
+          "Fra 1. januar 2027 må bokføringspliktige som hovedregel sende e-faktura (EHF eller Peppol BIS) når de selger til andre bokføringspliktige som er registrert i ELMA, og en PDF oppfyller ikke det kravet. PDF er fortsatt lov til privatkunder, kunder i utlandet, kjøpere som ikke er registrert i ELMA og ved kontantsalg, og selgere med omsetning på høyst 50 000 kroner i året er unntatt. Invoicor lager PDF og sender ikke EHF."
+        ],
+        "points": []
+      },
+      {
+        "id": "maater",
+        "heading": "Tre måter å lage en faktura på",
+        "paragraphs": [
+          "Du kan lage en faktura i Word eller Excel, med en gratis fakturagenerator på nett eller i en fakturaapp. Word holder til én faktura, men ved den tiende blir nummereringen og de kopierte linjene et problem."
+        ],
+        "points": [],
+        "table": [
+          ["Måte", "Passer for", "Pass på"],
+          ["Word eller Excel", "En enkelt faktura", "Nummer og summer for hånd"],
+          ["Gratis generator", "Fakturaer av og til, til privatkunder", "Lagre hver PDF selv"],
+          ["Regnskapsprogram med EHF", "Fakturaer til bedrifter i ELMA fra 2027", "Et abonnement"]
+        ]
+      }
+    ],
+    "example": {
+      "title": "Et eksempel",
+      "intro": "En liten rørleggerjobb hos en familie, fakturert samme ettermiddag.",
+      "body": "FAKTURA 2026-042\nFakturadato: 30.11.2026 · Levert: 30.11.2026, Nordstrandveien 12, 1163 Oslo\nForfallsdato: 14.12.2026\n\nFra: Berg Rør, Lindeveien 14, 0571 Oslo · Org.nr. 912 345 678 MVA\nTil: Ingrid og Ola Nilsen, Nordstrandveien 12, 1163 Oslo\n\nSkifte av stoppekran inkl. deler   1 × 1 850,00 kr = 1 850,00 kr\nOppmøte og første time             1 × 750,00 kr   = 750,00 kr\nEkstra arbeid                    0,5 × 600,00 kr   = 300,00 kr\n\nSum eks. mva 2 900,00 kr · Mva 25 % 725,00 kr · Å betale 3 625,00 kr\n\nBetales innen 14.12.2026 til konto 1234 56 78901, KID 0204260. Takk for oppdraget!"
+    },
+    "mistakes": [
+      {
+        "title": "Ingen forfallsdato",
+        "text": "Uten dato havner fakturaen nederst i bunken. Skriv en dato, ikke bare «14 dager»."
+      },
+      {
+        "title": "MVA etter org.nr. uten registrering",
+        "text": "Skriv bare MVA etter organisasjonsnummeret når du faktisk er registrert i Merverdiavgiftsregisteret."
+      },
+      {
+        "title": "PDF til en bedrift i ELMA fra 2027",
+        "text": "Fra 1. januar 2027 må fakturaen til bokføringspliktige kjøpere i ELMA være EHF; en PDF på e-post oppfyller ikke kravet."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Kan jeg skrive en faktura for hånd?",
+        "answer": "Ja, hvis alt som skal med står der. Til bedrifter i ELMA må fakturaen fra 2027 være EHF."
+      },
+      {
+        "question": "Må organisasjonsnummeret stå på fakturaen?",
+        "answer": "Ja, sammen med navnet ditt, og med MVA etter hvis du er mva-registrert."
+      },
+      {
+        "question": "Hvor raskt må fakturaen sendes?",
+        "answer": "Snarest mulig og senest en måned etter leveringen."
+      },
+      {
+        "question": "Hvor lenge skal jeg ta vare på fakturaene?",
+        "answer": "Salgsdokumenter oppbevares i fem år etter regnskapsårets slutt."
+      }
+    ],
+    "templates": [
+      "faktura-arbeid-og-materialer",
+      "faktura-rorlegger",
+      "faktura-uten-mva",
+      "faktura-elektriker"
+    ],
+    "tools": ["/nb/verktoy/mva-kalkulator", "/nb/verktoy/fakturanummer-generator"],
+    "related": [
+      {
+        "slug": "hva-er-en-faktura",
+        "name": "Hva er en faktura?"
+      },
+      {
+        "slug": "sende-faktura",
+        "name": "Sende en faktura"
+      }
+    ],
+    "links": [
+      {
+        "title": "Lag faktura gratis",
+        "href": "/nb/lag-faktura"
+      },
+      {
+        "title": "Krav til faktura i Norge",
+        "href": "/nb/krav-til-faktura"
+      },
+      {
+        "title": "Lag en kreditnota",
+        "href": "/nb/lage-kreditnota"
+      }
+    ]
+  },
+  {
+    "slug": "hva-er-en-faktura",
+    "translation_of": "what-is-an-invoice",
+    "title": "Hva er en faktura? Betydning og typer | Invoicor",
+    "meta_description": "Hva en faktura er, når du må sende en, forskjellen på tilbud, kvittering og pakkseddel, hvilke typer som finnes og hva EHF fra 2027 betyr.",
+    "h1": "Hva er en faktura?",
+    "subtitle": "Hva en faktura brukes til, når du må sende en, og hvordan den skiller seg fra tilbud, kvittering og pakkseddel.",
+    "answer": "En faktura er salgsdokumentet du bruker for å få betalt for en vare eller tjeneste: hvem som selger, til hvem, hva, når og for hvor mye. For selgeren er den dokumentasjon i regnskapet, og for en bedriftskunde er den grunnlaget for fradrag for inngående mva. Derfor sier bokføringsforskriften hva den skal inneholde.",
+    "sections": [
+      {
+        "id": "formaal",
+        "heading": "Hva en faktura brukes til",
+        "paragraphs": [
+          "En faktura gjør tre ting på én gang. Den krever kunden for betaling, med beløp og forfallsdato. Den er dokumentasjon i regnskapet ditt, som du tar vare på i fem år. Og for en bedriftskunde er den bilaget for fradraget for mva.",
+          "En faktura viser ikke at det er betalt, bare hva kunden skylder. Betalingen ser du på kontoutskriften, på en kvittering eller ved at fakturaen merkes som betalt."
+        ],
+        "points": []
+      },
+      {
+        "id": "naar",
+        "heading": "Hvem sender faktura, og når",
+        "paragraphs": [
+          "Fakturaen skal utstedes snarest mulig og senest en måned etter leveringen. En faktura med mva skal som hovedregel ikke utstedes før leveringen. Vil du ha forskudd, ber du om det med en proformafaktura, og fakturerer når jobben er levert.",
+          "Selger du til private, kan du sende fakturaen som PDF, på papir eller som eFaktura i nettbanken. Selger du til bedrifter som er registrert i ELMA, må fakturaen fra 1. januar 2027 sendes som EHF."
+        ],
+        "points": []
+      },
+      {
+        "id": "forskjeller",
+        "heading": "Faktura, tilbud, kvittering og pakkseddel",
+        "paragraphs": ["Dokumentene ligner, men hører til ulike tidspunkter."],
+        "points": [],
+        "table": [
+          ["Dokument", "Når", "Til hva"],
+          [
+            "Tilbud eller prisoverslag",
+            "Før oppdraget",
+            "Foreslå pris; akseptert blir det en avtale"
+          ],
+          ["Pakkseddel", "Ved leveringen", "Vise hva som er levert"],
+          ["Faktura", "Etter leveringen", "Kreve betaling, gi fradrag for mva"],
+          ["Kvittering", "Ved betalingen", "Vise at det er betalt, typisk ved kontantsalg"]
+        ]
+      },
+      {
+        "id": "typer",
+        "heading": "Typer fakturaer",
+        "paragraphs": [
+          "I tillegg til den vanlige fakturaen finnes det varianter for bestemte situasjoner:"
+        ],
+        "points": [
+          {
+            "title": "Kreditnota",
+            "text": "Retter eller annullerer en faktura."
+          },
+          {
+            "title": "Proformafaktura",
+            "text": "Et dokument før salget, for eksempel for å be om forskudd; ikke en faktura."
+          },
+          {
+            "title": "Handelsfaktura",
+            "text": "Følger varer ut av landet, til toll og kunde."
+          },
+          {
+            "title": "Faktura uten mva",
+            "text": "Fra selgere som ikke er mva-registrert, eller ved salg til utlandet."
+          },
+          {
+            "title": "EHF-faktura",
+            "text": "En strukturert fil som sendes via Peppol, påbudt til bedrifter i ELMA fra 2027."
+          }
+        ]
+      }
+    ],
+    "example": {
+      "title": "En faktura i én setning",
+      "intro": "Hva de viktigste opplysningene sier til sammen.",
+      "body": "«Berg Rør (org.nr. 912 345 678 MVA) skiftet en stoppekran hos Ingrid og Ola Nilsen 30.11.2026 og krever med faktura 2026-042 av samme dag 3 625,00 kr, hvorav 725,00 kr mva, betalt innen 14.12.2026.»"
+    },
+    "mistakes": [
+      {
+        "title": "Sende tilbudet som faktura",
+        "text": "Et tilbud er et forslag, ikke et krav om betaling. Send en ordentlig faktura med eget nummer etter leveringen."
+      },
+      {
+        "title": "Faktura med mva før leveringen",
+        "text": "Be om forskudd med en proformafaktura, og send fakturaen når jobben er levert."
+      },
+      {
+        "title": "Utelate opplysninger",
+        "text": "En bedriftskunde trenger alle opplysningene for fradraget; en mangelfull faktura forsinker betalingen."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Er en faktura det samme som en regning?",
+        "answer": "I dagligtale ja: begge er et skriftlig krav om betaling."
+      },
+      {
+        "question": "Er en PDF en e-faktura?",
+        "answer": "Ikke etter de nye reglene. En e-faktura er en strukturert fil i EHF- eller Peppol-format."
+      },
+      {
+        "question": "Må alle sende EHF fra 2027?",
+        "answer": "Bokføringspliktige som selger til andre bokføringspliktige i ELMA. Til privatkunder, utlandet og ved kontantsalg er PDF fortsatt lov."
+      },
+      {
+        "question": "Hvor lenge skal fakturaer oppbevares?",
+        "answer": "I fem år etter regnskapsårets slutt."
+      }
+    ],
+    "templates": [
+      "faktura-arbeid-og-materialer",
+      "handelsfaktura",
+      "faktura-uten-mva",
+      "faktura-snekker"
+    ],
+    "tools": ["/nb/verktoy/mva-kalkulator"],
+    "related": [
+      {
+        "slug": "hvordan-lage-en-faktura",
+        "name": "Hvordan lage en faktura?"
+      },
+      {
+        "slug": "faktura-eller-kvittering",
+        "name": "Faktura eller kvittering: forskjellen"
+      },
+      {
+        "slug": "tilbud-eller-faktura",
+        "name": "Tilbud, prisoverslag eller faktura"
+      }
+    ],
+    "links": [
+      {
+        "title": "Lag faktura gratis",
+        "href": "/nb/lag-faktura"
+      },
+      {
+        "title": "Krav til faktura i Norge",
+        "href": "/nb/krav-til-faktura"
+      },
+      {
+        "title": "Proformafaktura",
+        "href": "/nb/proformafaktura"
+      }
+    ]
+  },
+  {
+    "slug": "faktura-eller-kvittering",
+    "translation_of": "invoice-vs-receipt",
+    "title": "Faktura eller kvittering: hva er forskjellen? | Invoicor",
+    "meta_description": "Faktura eller kvittering? Fakturaen krever betaling, kvitteringen viser at det er betalt. Når du trenger hva, kontantsalg og hva en kvittering skal vise.",
+    "h1": "Faktura eller kvittering: forskjellen",
+    "subtitle": "Når du sender faktura, når du gir kvittering, når en betalt faktura er nok, og hva en kvittering bør vise.",
+    "answer": "Fakturaen kommer før betalingen og krever penger. Kvitteringen kommer ved eller etter betalingen og viser at det er betalt. Betaler kunden med en gang, kan én og samme salgsdokument gjøre begge deler: en faktura merket «Betalt» med dato og betalingsmåte. Ved kontantsalg er det kvitteringen som er salgsdokumentet.",
+    "sections": [
+      {
+        "id": "sammenligning",
+        "heading": "Faktura og kvittering side om side",
+        "paragraphs": [
+          "Begge nevner deg, kunden, hva det gjelder og beløpet. Forskjellen er tidspunktet og formålet."
+        ],
+        "points": [],
+        "table": [
+          ["", "Faktura", "Kvittering"],
+          ["Tidspunkt", "Før betalingen", "Ved eller etter betalingen"],
+          ["Formål", "Kreve betaling", "Vise at det er betalt"],
+          ["Dato", "Forfallsdato", "Betalingsdato"],
+          ["EHF-plikt fra 2027", "Til bedrifter i ELMA", "Nei, kontantsalg er unntatt"]
+        ]
+      },
+      {
+        "id": "rekkefolge",
+        "heading": "Hvor de hører hjemme i et salg",
+        "paragraphs": [
+          "Fakturerer du i etterkant, sender du fakturaen når jobben er ferdig. Kunden betaler til kontoen din, og kontoutskriften viser betalingen; en egen kvittering trengs sjelden.",
+          "Betaler kunden på stedet, kontant, med kort eller Vipps, skjer alt på én gang. Da er det et kontantsalg, og kunden skal ha et salgsdokument, som regel en kvittering."
+        ],
+        "points": []
+      },
+      {
+        "id": "betalt-faktura",
+        "heading": "Når en betalt faktura er nok",
+        "paragraphs": [
+          "En faktura med «Betalt med Vipps 30.11.2026» er både faktura og betalingsbevis. For en bedriftskunde er det ofte best: kunden har opplysningene for fradraget og ser at ingenting gjenstår.",
+          "Driver du butikk eller tar betalt på stedet hver dag, gjelder egne regler for kassasystem og kvitteringer. Invoicor er ikke et kassasystem."
+        ],
+        "points": []
+      },
+      {
+        "id": "innhold",
+        "heading": "Dette bør stå på en kvittering",
+        "paragraphs": [
+          "En kvittering viser at en betaling er gjort. For ditt og kundens regnskap bør den inneholde:"
+        ],
+        "points": [
+          {
+            "title": "Hvem som betalte, og hvem som mottok",
+            "text": "Med ditt navn, adresse og organisasjonsnummer."
+          },
+          {
+            "title": "Beløpet",
+            "text": "Med mva spesifisert hvis du er mva-registrert."
+          },
+          {
+            "title": "Hva det gjelder",
+            "text": "Fakturanummeret eller hva som er kjøpt."
+          },
+          {
+            "title": "Dato og betalingsmåte",
+            "text": "Kontant, kort, Vipps eller bankoverføring."
+          }
+        ]
+      }
+    ],
+    "example": {
+      "title": "En kvittering til en faktura",
+      "intro": "Kunden betaler fakturaen med Vipps på stedet.",
+      "body": "KVITTERING K-0012\n\nMottatt fra Ingrid Nilsen, Nordstrandveien 12, 1163 Oslo: 3 625,00 kr (herav mva 725,00 kr), betalt med Vipps, for faktura 2026-042 av 30.11.2026.\n\nOslo, 30.11.2026\nBerg Rør, Lindeveien 14, 0571 Oslo · Org.nr. 912 345 678 MVA"
+    },
+    "mistakes": [
+      {
+        "title": "En kvittering uten hva det gjelder",
+        "text": "«Mottatt 2 000 kr» uten fakturanummer eller vare sier lite. Skriv hva betalingen gjelder."
+      },
+      {
+        "title": "Kvittering i stedet for faktura til en bedrift",
+        "text": "En bedriftskunde som betaler senere, trenger en faktura; fra 2027 som EHF hvis kunden er i ELMA."
+      },
+      {
+        "title": "Samme nummerserie for kvitteringer og fakturaer",
+        "text": "Gi kvitteringene et eget prefiks, for eksempel K-0001, så de ikke kolliderer med fakturanumrene."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Er en kvittering en faktura?",
+        "answer": "Ikke i seg selv. Ved kontantsalg er kvitteringen salgsdokumentet; ved kreditsalg sender du faktura."
+      },
+      {
+        "question": "Må jeg gi kvittering?",
+        "answer": "Ved kontantsalg skal kunden ha et salgsdokument. Ved betaling til konto er kontoutskriften som regel nok."
+      },
+      {
+        "question": "Kan fakturaen brukes som kvittering?",
+        "answer": "Ja, hvis den er tydelig merket som betalt med dato og betalingsmåte."
+      },
+      {
+        "question": "Gjelder EHF-kravet for kvitteringer?",
+        "answer": "Nei. Kontantsalg og salg til privatpersoner er ikke omfattet av EHF-plikten."
+      }
+    ],
+    "templates": ["faktura-vaskehjelp", "faktura-personlig-trener", "faktura-uten-mva"],
+    "tools": ["/nb/verktoy/mva-kalkulator"],
+    "related": [
+      {
+        "slug": "hva-er-en-faktura",
+        "name": "Hva er en faktura?"
+      },
+      {
+        "slug": "tilbud-eller-faktura",
+        "name": "Tilbud, prisoverslag eller faktura"
+      }
+    ],
+    "links": [
+      {
+        "title": "Lag faktura gratis",
+        "href": "/nb/lag-faktura"
+      },
+      {
+        "title": "Krav til faktura i Norge",
+        "href": "/nb/krav-til-faktura"
+      }
+    ]
+  },
+  {
+    "slug": "tilbud-eller-faktura",
+    "translation_of": "quote-vs-invoice",
+    "title": "Tilbud, prisoverslag eller faktura: forskjellen | Invoicor",
+    "meta_description": "Tilbud, prisoverslag og faktura side om side: hva som binder, 15 %-grensen i håndverkertjenesteloven og hvordan et akseptert tilbud blir en faktura.",
+    "h1": "Tilbud, prisoverslag eller faktura",
+    "subtitle": "Tilbud, prisoverslag og faktura side om side: hva som binder, hva håndverkertjenesteloven sier og hvordan et akseptert tilbud blir en faktura.",
+    "answer": "Et tilbud kommer før oppdraget, og etter avtaleloven er du bundet av det så lenge svarfristen løper. Et prisoverslag er et anslag: for håndverkertjenester til forbrukere kan prisen ikke overstige det vesentlig og ikke med mer enn 15 %. Fakturaen kommer etter leveringen og krever betaling, med eget nummer og alt bokføringsforskriften krever.",
+    "sections": [
+      {
+        "id": "sammenligning",
+        "heading": "Tilbud, prisoverslag og faktura side om side",
+        "paragraphs": ["De gjelder samme jobb, men på ulike tidspunkter."],
+        "points": [],
+        "table": [
+          ["", "Tilbud (fastpris)", "Prisoverslag", "Faktura"],
+          ["Når", "Før oppdraget", "Før oppdraget", "Etter leveringen"],
+          ["Pris", "Fast", "Anslått", "Endelig"],
+          [
+            "Binder",
+            "Ja, i svarfristen",
+            "Høyst 15 % over, for håndverk til forbrukere",
+            "Kravet om betaling"
+          ],
+          ["Nummer", "Fritt", "Fritt", "Fortløpende"]
+        ]
+      },
+      {
+        "id": "binder",
+        "heading": "Hva som binder",
+        "paragraphs": [
+          "Etter avtaleloven er et tilbud bindende for den som gir det, så lenge svarfristen løper. Skriv derfor alltid hvor lenge tilbudet gjelder. Sier kunden ja innen fristen, er avtalen inngått til prisen du skrev.",
+          "For håndverkertjenester til forbrukere sier håndverkertjenesteloven § 32 at et prisoverslag ikke kan overstiges vesentlig, og i alle fall ikke med mer enn 15 %, med mindre en annen prisgrense er uttrykkelig avtalt. Ved uenighet er det du som må vise om prisen var fast pris, maksimalpris, prisoverslag eller bare en antydning, så skriv det tydelig."
+        ],
+        "points": []
+      },
+      {
+        "id": "godt-tilbud",
+        "heading": "Dette bør stå i et godt tilbud",
+        "paragraphs": ["Et tydelig tilbud forebygger diskusjoner om fakturaen:"],
+        "points": [
+          {
+            "title": "Jobben i detalj",
+            "text": "Hva som er med og ikke, med antall og priser."
+          },
+          {
+            "title": "Priser med og uten mva",
+            "text": "Til forbrukere skal totalprisen med mva komme tydelig fram."
+          },
+          {
+            "title": "Fast pris eller prisoverslag",
+            "text": "Og hvor lenge tilbudet gjelder."
+          },
+          {
+            "title": "Betalingsbetingelser",
+            "text": "For eksempel forskudd før oppstart og betalingsfrist."
+          }
+        ]
+      },
+      {
+        "id": "fra-tilbud-til-faktura",
+        "heading": "Fra tilbud til faktura",
+        "paragraphs": [
+          "Når tilbudet er akseptert og jobben ferdig, lager du fakturaen: ta med linjene fra tilbudet, legg til godkjent tilleggsarbeid og vis til tilbudet («iht. tilbud T-2026-017 av 03.11.2026»). Forbrukeren kan kreve arbeid, materialer og andre kostnader spesifisert hver for seg (§ 36).",
+          "Fakturaen får et nummer i fakturaserien din, leveringstidspunkt, mva og forfallsdato. En faktura med mva skal som hovedregel ikke utstedes før leveringen. Vil du ha forskudd, ber du om det med en proformafaktura, og fakturerer når jobben er levert."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "Fra prisoverslag til faktura",
+      "intro": "Et malerfirma fakturerer en jobb hjemme hos en forbruker, innenfor 15 %.",
+      "body": "Prisoverslag T-2026-017 av 03.11.2026: maling av stue, 42 m², ca. 10 500,00 kr eks. mva, akseptert 05.11.2026.\n\nFaktura 2026-061 av 24.11.2026, arbeidet utført 17.–21.11.2026, iht. prisoverslag T-2026-017:\nArbeid, maling av stue, 18 timer × 450,00 kr     8 100,00 kr\nMaling og materialer                            2 400,00 kr\nTilleggsarbeid: lakking av to dørkarmer (avtalt 18.11)   1 200,00 kr\nSum eks. mva 11 700,00 kr · Mva 25 % 2 925,00 kr · Å betale 14 625,00 kr\nForfallsdato 08.12.2026."
+    },
+    "mistakes": [
+      {
+        "title": "Et tilbud uten frist",
+        "text": "Uten dato er det uklart hvor lenge prisen gjelder. Skriv «gjelder til …»."
+      },
+      {
+        "title": "Gå over prisoverslaget uten å si fra",
+        "text": "Ring kunden før du går over, og skriv det dere avtalte i merknadene; mot forbrukere er grensen 15 %."
+      },
+      {
+        "title": "Faktura med mva før oppstart",
+        "text": "Be om forskudd med en proformafaktura; fakturaen kommer etter leveringen."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Er et tilbud bindende?",
+        "answer": "Ja, etter avtaleloven så lenge svarfristen løper. Sier kunden ja innen fristen, er avtalen inngått."
+      },
+      {
+        "question": "Hvor mye kan et prisoverslag overskrides?",
+        "answer": "For håndverkertjenester til forbrukere ikke vesentlig, og ikke med mer enn 15 %, med mindre noe annet er uttrykkelig avtalt."
+      },
+      {
+        "question": "Kan jeg sende faktura på forskuddet?",
+        "answer": "En faktura med mva skal som hovedregel ikke utstedes før leveringen. Be om forskuddet med en proformafaktura."
+      },
+      {
+        "question": "Må fakturaen vise arbeid og materialer hver for seg?",
+        "answer": "Forbrukeren kan kreve det etter håndverkertjenesteloven § 36, så det er lurt å gjøre det fra starten."
+      }
+    ],
+    "templates": [
+      "faktura-arbeid-og-materialer",
+      "faktura-malerfirma",
+      "faktura-snekker",
+      "faktura-elektriker"
+    ],
+    "tools": ["/nb/verktoy/beregn-forskudd"],
+    "related": [
+      {
+        "slug": "hva-er-en-faktura",
+        "name": "Hva er en faktura?"
+      },
+      {
+        "slug": "hvordan-lage-en-faktura",
+        "name": "Hvordan lage en faktura?"
+      }
+    ],
+    "links": [
+      {
+        "title": "Lag et tilbud gratis",
+        "href": "/nb/lage-tilbud"
+      },
+      {
+        "title": "Lag faktura gratis",
+        "href": "/nb/lag-faktura"
+      },
+      {
+        "title": "Proformafaktura for forskudd",
+        "href": "/nb/proformafaktura"
+      }
+    ]
+  },
+  {
+    "slug": "betalingsfrist-faktura",
+    "translation_of": "net-30",
+    "title": "Betalingsfrist på faktura: 14 eller 30 dager? | Invoicor",
+    "meta_description": "Hvilken betalingsfrist du bør sette på fakturaen, hva forsinkelsesrenteloven sier, når forsinkelsesrenten løper og når du kan sende purring.",
+    "h1": "Betalingsfrist på fakturaen",
+    "subtitle": "Hva «netto 14 dager» og «30 dager» betyr, når fristen løper fra, hva loven sier og hva som skjer hvis kunden betaler for sent.",
+    "answer": "Betalingsfristen er tiden kunden har til å betale, regnet fra fakturadatoen. 14 dager er vanlig til privatkunder, 30 dager mellom bedrifter. Skriv forfallsdatoen på fakturaen: da løper forsinkelsesrenten fra den dagen. Uten forfallsdato løper den først fra 30 dager etter at du har sendt et skriftlig betalingskrav.",
+    "sections": [
+      {
+        "id": "vanlige",
+        "heading": "Vanlige betalingsfrister",
+        "paragraphs": ["Fristen avtaler dere selv."],
+        "points": [],
+        "table": [
+          ["Frist", "Vanlig når"],
+          ["Kontant eller Vipps", "Betaling på stedet"],
+          ["Netto 10 eller 14 dager", "Privatkunder og mindre beløp"],
+          ["Netto 30 dager", "Mellom bedrifter"],
+          ["2 % kontantrabatt innen 10 dager, netto 30", "En grunn til å betale tidligere"]
+        ]
+      },
+      {
+        "id": "lopet",
+        "heading": "Når fristen løper fra",
+        "paragraphs": [
+          "«Netto 14 dager» betyr at hele beløpet skal betales innen 14 dager fra fakturadatoen. Skriv derfor forfallsdatoen på fakturaen: «Forfallsdato 14.12.2026» i stedet for bare «14 dager». Forfallskalkulatoren regner den ut for deg.",
+          "Etter forsinkelsesrenteloven løper renten fra forfallsdagen når den er fastsatt på forhånd. Er den ikke det, løper renten først fra 30 dager etter at du har sendt kunden et skriftlig påkrav med oppfordring om å betale. En forfallsdato på fakturaen gir deg altså raskere rett til rente."
+        ],
+        "points": []
+      },
+      {
+        "id": "velge",
+        "heading": "Velg riktig frist",
+        "paragraphs": [
+          "En kort frist hjelper likviditeten, en lengre kan passe større kunder. Til privatkunder er 10 til 14 dager vanlig. Vil du ha pengene raskere, kan du gi kontantrabatt eller be om forskudd med en proformafaktura på større jobber.",
+          "Fakturerer du bedrifter som er registrert i ELMA, må fakturaen fra 1. januar 2027 sendes som EHF, uansett betalingsfrist. Invoicor lager PDF og sender ikke EHF."
+        ],
+        "points": []
+      },
+      {
+        "id": "for-sent",
+        "heading": "Hvis kunden betaler for sent",
+        "paragraphs": [
+          "Da løper forsinkelsesrente fra forfallsdatoen; satsen fastsettes hvert halvår og var 12,25 % i året fra 1. juli 2026. En purring kan tidligst sendes 14 dager etter forfall, med et purregebyr etter inkassoforskriften (38 kr i 2026), og deretter et inkassovarsel med ny frist på minst 14 dager."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "Slik står det på fakturaen",
+      "intro": "En faktura av 30.11.2026 til en privatkunde.",
+      "body": "Fakturadato: 30.11.2026\nBetalingsbetingelser: netto 14 dager\nForfallsdato: 14.12.2026\nKonto 1234 56 78901, KID 0204260.\nVed for sen betaling beregnes forsinkelsesrente etter forsinkelsesrenteloven."
+    },
+    "mistakes": [
+      {
+        "title": "Bare «14 dager» uten dato",
+        "text": "Da er det uklart når fristen løper ut, og renten kan først kreves etter et skriftlig påkrav. Skriv forfallsdatoen."
+      },
+      {
+        "title": "Purre for tidlig",
+        "text": "Purregebyr kan tidligst kreves 14 dager etter forfall."
+      },
+      {
+        "title": "PDF til en bedrift i ELMA",
+        "text": "Fra 2027 må fakturaen dit være EHF, ellers oppfyller du ikke kravet."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hva betyr netto 14 dager?",
+        "answer": "At hele beløpet skal betales innen 14 dager fra fakturadatoen. Skriv forfallsdatoen på fakturaen."
+      },
+      {
+        "question": "Når løper forsinkelsesrenten?",
+        "answer": "Fra forfallsdagen når den er fastsatt på forhånd, ellers fra 30 dager etter et skriftlig påkrav."
+      },
+      {
+        "question": "Hvor høy er forsinkelsesrenten?",
+        "answer": "Den fastsettes hvert halvår; fra 1. juli 2026 var den 12,25 % i året."
+      },
+      {
+        "question": "Når kan jeg sende purring?",
+        "answer": "Tidligst 14 dager etter forfall."
+      }
+    ],
+    "templates": [
+      "faktura-arbeid-og-materialer",
+      "faktura-privatundervisning",
+      "faktura-musikklaerer"
+    ],
+    "tools": ["/nb/verktoy/beregn-forfallsdato", "/nb/verktoy/beregn-kontantrabatt"],
+    "related": [
+      {
+        "slug": "hvordan-lage-en-faktura",
+        "name": "Hvordan lage en faktura?"
+      },
+      {
+        "slug": "hold-oversikt-over-fakturaer",
+        "name": "Hold oversikt over fakturaene"
+      }
+    ],
+    "links": [
+      {
+        "title": "Lag faktura gratis",
+        "href": "/nb/lag-faktura"
+      },
+      {
+        "title": "Krav til faktura i Norge",
+        "href": "/nb/krav-til-faktura"
+      }
+    ]
+  },
+  {
+    "slug": "sende-faktura",
+    "translation_of": "how-to-send-an-invoice",
+    "title": "Sende faktura: PDF på e-post eller EHF fra 2027 | Invoicor",
+    "meta_description": "Slik sender du en faktura: PDF på e-post til privatkunder, EHF til bedrifter i ELMA fra 2027, eFaktura i nettbanken og en e-post du kan bruke.",
+    "h1": "Sende en faktura",
+    "subtitle": "PDF, eFaktura eller EHF: hvilken måte som passer, hva e-posten skal inneholde og hva som endres 1. januar 2027.",
+    "answer": "Til privatkunder kan du sende fakturaen som PDF på e-post, med en tydelig emnelinje og en kort tekst. Fra 1. januar 2027 må bokføringspliktige som hovedregel sende e-faktura (EHF eller Peppol BIS) når de selger til andre bokføringspliktige som er registrert i ELMA, og en PDF oppfyller ikke det kravet. PDF er fortsatt lov til privatkunder, kunder i utlandet, kjøpere som ikke er registrert i ELMA og ved kontantsalg, og selgere med omsetning på høyst 50 000 kroner i året er unntatt. Invoicor lager PDF og sender ikke EHF.",
+    "sections": [
+      {
+        "id": "maater",
+        "heading": "Måtene å sende på",
+        "paragraphs": ["Hvilken måte som passer, avhenger av kunden."],
+        "points": [],
+        "table": [
+          ["Måte", "Til hvem", "Husk"],
+          [
+            "PDF på e-post",
+            "Privatkunder, utlandet, kjøpere utenfor ELMA",
+            "Fil som ikke lett kan redigeres"
+          ],
+          ["Papir", "Kunder uten e-post", "Tar lengre tid"],
+          [
+            "eFaktura i nettbanken",
+            "Privatkunder som ønsker det",
+            "Krever en tjeneste som sender dit"
+          ],
+          [
+            "EHF via Peppol",
+            "Bedrifter i ELMA fra 2027, det offentlige nå",
+            "Krever et program som sender EHF"
+          ]
+        ]
+      },
+      {
+        "id": "epost",
+        "heading": "Dette skal stå i e-posten",
+        "paragraphs": [
+          "E-posten er kort og inneholder alt mottakeren trenger for å betale uten å spørre:"
+        ],
+        "points": [
+          {
+            "title": "En emnelinje med nummeret",
+            "text": "«Faktura 2026-042 – Berg Rør»."
+          },
+          {
+            "title": "Beløp og forfallsdato",
+            "text": "I teksten, så de synes uten å åpne vedlegget."
+          },
+          {
+            "title": "Fakturaen som PDF",
+            "text": "Med tydelig filnavn, for eksempel Faktura-2026-042.pdf."
+          },
+          {
+            "title": "Kontonummer og KID",
+            "text": "Så betalingen blir riktig merket."
+          }
+        ]
+      },
+      {
+        "id": "naar",
+        "heading": "Når du sender fakturaen",
+        "paragraphs": [
+          "Samme dag som jobben er ferdig: kunden husker hva du gjorde, og betalingsfristen begynner å løpe tidligere. Fakturaen skal utstedes snarest mulig og senest en måned etter leveringen. Ved løpende oppdrag hjelper en fast dag, for eksempel siste dag i måneden."
+        ],
+        "points": []
+      },
+      {
+        "id": "ehf",
+        "heading": "Hva som endres 1. januar 2027",
+        "paragraphs": [
+          "Fra 1. januar 2027 skal bokføringspliktige som selger til andre bokføringspliktige registrert i ELMA, sende e-faktura i EHF- eller Peppol-format. Skatteetaten er tydelig på at en PDF ikke oppfyller kravet. Fra 2027 til og med 2029 kan partene avtale et annet elektronisk format, men krever kjøperen EHF, må du bruke det. Til det offentlige kreves EHF allerede.",
+          "Invoicor lager PDF-fakturaer og sender ikke EHF. Til privatkunder, kunder i utlandet og kjøpere som ikke er i ELMA er PDF-en fortsatt i orden; til bedrifter i ELMA trenger du et faktura- eller regnskapsprogram som sender EHF."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "En e-post med fakturaen",
+      "intro": "Til en privatkunde.",
+      "body": "Emne: Faktura 2026-042 – Berg Rør\n\nHei Ingrid,\n\nHer er faktura 2026-042 på 3 625,00 kr for skiftet av stoppekranen 30.11.2026. Betal innen 14.12.2026 til konto 1234 56 78901 med KID 0204260.\n\nRing meg gjerne på 912 34 567 hvis du har spørsmål.\n\nVennlig hilsen\nJonas Berg"
+    },
+    "mistakes": [
+      {
+        "title": "PDF til en bedrift i ELMA fra 2027",
+        "text": "Da oppfyller du ikke e-fakturakravet. Sjekk om kunden er registrert i ELMA."
+      },
+      {
+        "title": "En Word-fil",
+        "text": "En Word-fil ser annerledes ut hos kunden og kan endres. Send alltid PDF."
+      },
+      {
+        "title": "Vente med å fakturere",
+        "text": "Fakturaen skal utstedes senest en måned etter leveringen, og jo senere den kommer, jo senere blir du betalt."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Kan jeg sende faktura på e-post?",
+        "answer": "Ja, som PDF til privatkunder, kunder i utlandet og kjøpere som ikke er i ELMA. Til bedrifter i ELMA må den fra 2027 være EHF."
+      },
+      {
+        "question": "Er en PDF en e-faktura?",
+        "answer": "Nei. Skatteetaten sier at en PDF ikke oppfyller kravet til elektronisk fakturaformat."
+      },
+      {
+        "question": "Hvordan vet jeg om kunden er i ELMA?",
+        "answer": "Du kan slå opp organisasjonsnummeret i ELMA-registeret, eller spørre kunden."
+      },
+      {
+        "question": "Kan jeg sende fakturaen på SMS?",
+        "answer": "Til en privatkunde, ja, hvis PDF-en er komplett. Ta alltid vare på en kopi selv."
+      }
+    ],
+    "templates": ["faktura-arbeid-og-materialer", "faktura-rorlegger", "faktura-fotograf"],
+    "tools": ["/nb/verktoy/beregn-forfallsdato"],
+    "related": [
+      {
+        "slug": "hvordan-lage-en-faktura",
+        "name": "Hvordan lage en faktura?"
+      },
+      {
+        "slug": "hold-oversikt-over-fakturaer",
+        "name": "Hold oversikt over fakturaene"
+      }
+    ],
+    "links": [
+      {
+        "title": "Lag faktura gratis",
+        "href": "/nb/lag-faktura"
+      },
+      {
+        "title": "Krav til faktura i Norge",
+        "href": "/nb/krav-til-faktura"
+      },
+      {
+        "title": "Faktura uten mva til utlandet",
+        "href": "/nb/faktura-uten-mva-til-utlandet"
+      }
+    ]
+  },
+  {
+    "slug": "lage-faktura-pa-iphone",
+    "translation_of": "how-to-make-an-invoice-on-iphone",
+    "title": "Lage faktura på iPhone: tre måter | Invoicor",
+    "meta_description": "Lag faktura på iPhone med en mal i Numbers, en gratis generator i Safari eller en fakturaapp. Hva som passer deg, og når du trenger EHF fra 2027.",
+    "h1": "Lage faktura på iPhone",
+    "subtitle": "Tre måter å lage en faktura på iPhone, hva hver av dem klarer, og hva du stiller inn først.",
+    "answer": "På iPhone lager du en faktura med en mal i Numbers, med en gratis fakturagenerator i nettleseren eller med en fakturaapp. Til en enkelt faktura holder generatoren; fakturerer du privatkunder ofte, sparer en app tid. Fakturerer du bedrifter i ELMA, trenger du fra 2027 et program som sender EHF.",
+    "sections": [
+      {
+        "id": "numbers",
+        "heading": "Måte 1: en mal i Numbers",
+        "paragraphs": [
+          "Apples Numbers har fakturamaler. Du fyller inn opplysningene dine, endrer linjene og eksporterer en PDF. Det er gratis, men summer, mva og numre holder du styr på selv, og på en liten skjerm blir det fort pirkete."
+        ],
+        "points": []
+      },
+      {
+        "id": "generator",
+        "heading": "Måte 2: en gratis generator i Safari",
+        "paragraphs": [
+          "En fakturagenerator som Invoicors kjører i nettleseren: du fyller ut et skjema, fakturaen regner ut summer og mva, og du får en PDF. Uten konto, fint til fakturaer av og til. Lagre hver PDF selv, generatoren er ikke et arkiv."
+        ],
+        "points": []
+      },
+      {
+        "id": "app",
+        "heading": "Måte 3: en fakturaapp",
+        "paragraphs": [
+          "En app husker kunder, varer og nummerserie, så neste faktura er klar på et minutt. Invoicor viser også hvilke fakturaer som er betalt, ubetalt eller forfalt, og sender PDF-en på e-post eller som melding. Den er gratis opp til et visst antall fakturaer. Den sender ikke EHF."
+        ],
+        "points": []
+      },
+      {
+        "id": "sammenligning",
+        "heading": "Hvilken måte passer",
+        "paragraphs": ["Det kommer mest an på hvem du fakturerer og hvor ofte."],
+        "points": [],
+        "table": [
+          ["Måte", "Passer for", "Begrensning"],
+          ["Numbers", "Deg som allerede bruker Numbers", "Summer og numre for hånd"],
+          [
+            "Generator i Safari",
+            "Fakturaer av og til, til privatkunder",
+            "Ikke arkiv eller kunderegister"
+          ],
+          ["Invoicor-appen", "Privatkunder hver uke", "Ikke EHF til bedrifter i ELMA"],
+          ["Regnskapsprogram med EHF", "Bedriftskunder i ELMA fra 2027", "Mer å sette opp"]
+        ]
+      },
+      {
+        "id": "innstillinger",
+        "heading": "Dette stiller du inn først",
+        "paragraphs": [
+          "Uansett måte: legg inn firmaopplysningene én gang, med navn, adresse, organisasjonsnummer (med MVA hvis du er registrert), kontonummer, logo og nummerserie, for eksempel 2026-001. Sjekk mva-satsen, eller la mva være hvis du ikke er registrert. Til bedrifter i ELMA må fakturaen fra 2027 være EHF, som Invoicor ikke sender."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "En faktura mellom to oppdrag",
+      "intro": "En vaskehjelp fakturerer en privatkunde rett etter jobben.",
+      "body": "1. Velg kunden i listen: familien Haugen.\n2. Trykk på lagrede varer: «Husvask, 4 timer» 1 × 1 800,00 kr, «Vindusvask, stue» 1 × 260,00 kr.\n3. Appen regner: 2 060,00 kr eks. mva, 515,00 kr mva, 2 575,00 kr å betale, nummer 2026-118, netto 14 dager.\n4. Send PDF-en på e-post: status ubetalt."
+    },
+    "mistakes": [
+      {
+        "title": "Holde styr på numrene for hånd",
+        "text": "På farten glemmer man lett hvilket nummer som var det siste. En app holder orden på serien."
+      },
+      {
+        "title": "Ikke ta vare på en kopi",
+        "text": "Fakturaer fra en generator lagrer du selv, i fem år."
+      },
+      {
+        "title": "Bruke appen til bedrifter i ELMA fra 2027",
+        "text": "Der må fakturaen være EHF; bruk et program som sender det."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Kan jeg lage faktura gratis på iPhone?",
+        "answer": "Ja, med Numbers eller en gratis generator i nettleseren. Mange apper har også en gratisplan."
+      },
+      {
+        "question": "Er en faktura fra iPhone gyldig?",
+        "answer": "Ja, hvis alt som skal med står der. Til bedrifter i ELMA må den fra 2027 sendes som EHF."
+      },
+      {
+        "question": "Kan Invoicor sende EHF?",
+        "answer": "Nei. Invoicor lager PDF; til bedrifter i ELMA og det offentlige trenger du et program som sender EHF."
+      },
+      {
+        "question": "Trenger jeg konto for Invoicor?",
+        "answer": "Ikke for generatoren i nettleseren. Appen lagrer opplysningene dine i en konto, så ingenting forsvinner."
+      }
+    ],
+    "templates": ["faktura-vaskehjelp", "faktura-rorlegger", "faktura-personlig-trener"],
+    "tools": ["/nb/verktoy/mva-kalkulator"],
+    "related": [
+      {
+        "slug": "hvordan-lage-en-faktura",
+        "name": "Hvordan lage en faktura?"
+      },
+      {
+        "slug": "sende-faktura",
+        "name": "Sende en faktura"
+      }
+    ],
+    "links": [
+      {
+        "title": "Lag faktura gratis",
+        "href": "/nb/lag-faktura"
+      },
+      {
+        "title": "Krav til faktura i Norge",
+        "href": "/nb/krav-til-faktura"
+      }
+    ]
+  },
+  {
+    "slug": "hold-oversikt-over-fakturaer",
+    "translation_of": "how-to-track-invoices",
+    "title": "Hold oversikt over fakturaer: enkel kundereskontro | Invoicor",
+    "meta_description": "Hold oversikt over fakturaene: statusene som teller, tre måter å føre kundereskontro, en rutine på ti minutter i uken og hvor lenge fakturaer oppbevares.",
+    "h1": "Hold oversikt over fakturaene",
+    "subtitle": "Hvilke fakturaer som er betalt, ubetalt eller forfalt: statusene, verktøyene og en enkel rutine.",
+    "answer": "Gi hver faktura en status: utkast, sendt, betalt eller forfalt. Én gang i uken avstemmer du de ubetalte fakturaene mot kontoen og sender påminnelse med en gang for det som har forfalt. Det er kundereskontroen din. Med fortløpende numre og fakturaene oppbevart i fem år er også regnskapet i orden.",
+    "sections": [
+      {
+        "id": "status",
+        "heading": "Statusene som teller",
+        "paragraphs": ["Flere enn fire trenger du sjelden:"],
+        "points": [
+          {
+            "title": "Utkast",
+            "text": "Ikke sendt ennå."
+          },
+          {
+            "title": "Sendt",
+            "text": "Hos kunden, betalingsfristen løper."
+          },
+          {
+            "title": "Betalt",
+            "text": "Pengene er kommet, med dato."
+          },
+          {
+            "title": "Forfalt",
+            "text": "Forfallsdatoen er passert uten betaling: tid for en påminnelse."
+          }
+        ]
+      },
+      {
+        "id": "maater",
+        "heading": "Tre måter å føre kundereskontro",
+        "paragraphs": ["Hva som passer, avhenger av hvor mange fakturaer du sender."],
+        "points": [],
+        "table": [
+          ["Måte", "Passer for", "Begrensning"],
+          [
+            "Regneark i Excel eller Numbers",
+            "Noen få fakturaer i måneden",
+            "Status for hånd, ingen varsler"
+          ],
+          ["Fakturaapp", "Fakturaer til privatkunder hver uke", "Koster over et visst antall"],
+          ["Regnskapsprogram", "Med bankavstemming, KID og EHF", "Mer å sette opp"]
+        ]
+      },
+      {
+        "id": "rutine",
+        "heading": "En rutine på ti minutter i uken",
+        "paragraphs": [
+          "Velg et fast tidspunkt, for eksempel fredag formiddag. Avstem innbetalingene på kontoen mot de ubetalte fakturaene, gjerne via KID, og merk det som er betalt. Send en vennlig påminnelse med fakturanummer, beløp og forfallsdato for hver faktura som har forfalt.",
+          "Noter delbetalinger med beløp og dato, så restbeløpet er tydelig. Og fakturer hver jobb så snart den er ferdig, så ingenting blir liggende."
+        ],
+        "points": []
+      },
+      {
+        "id": "numre-oppbevaring",
+        "heading": "Numre og oppbevaring",
+        "paragraphs": [
+          "Fakturaene dine har fortløpende numre. En feil faktura sletter du ikke: du retter den med en kreditnota og lager en ny om nødvendig. Salgsdokumenter oppbevares i Norge i fem år etter regnskapsårets slutt; bokføringsloven § 13 er endret med virkning fra 2027, så sjekk gjeldende tekst med regnskapsføreren din."
+        ],
+        "points": []
+      },
+      {
+        "id": "sene-betalere",
+        "heading": "Finn dem som betaler sent",
+        "paragraphs": [
+          "Etter en stund viser oversikten hvem som alltid betaler sent. Med dem kan du korte ned fristen, be om forskudd med en proformafaktura eller gi kontantrabatt for rask betaling. Har fakturaen en forfallsdato, løper forsinkelsesrenten fra den dagen, og purring kan tidligst sendes 14 dager etter forfall."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "En enkel kundereskontro",
+      "intro": "Et lite firmas ubetalte fakturaer 30.11.2026.",
+      "body": "Nr.       Kunde                  Beløp          Forfaller    Status\n2026-112  Familien Haugen        2 575,00 kr    13.11.2026   forfalt (17 dager)\n2026-115  Ingrid Nilsen          3 625,00 kr    14.12.2026   sendt\n2026-117  Per Solberg            4 800,00 kr    14.12.2026   sendt\n2026-110  Kari Lunde             1 950,00 kr    20.11.2026   betalt 18.11.2026"
+    },
+    "mistakes": [
+      {
+        "title": "Bare se i e-posten",
+        "text": "En sendt e-post sier ingenting om betalingen. Avstem mot kontoutskriften."
+      },
+      {
+        "title": "Vente med påminnelsen",
+        "text": "Jo lenger en faktura er ubetalt, jo mindre sannsynlig er det at den blir betalt. Minn kunden på det rett etter forfall."
+      },
+      {
+        "title": "Slette en faktura",
+        "text": "En feil retter du med en kreditnota; å slette gir et hull i nummerserien."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hvordan holder jeg oversikt over fakturaene?",
+        "answer": "Med en status per faktura og en ukentlig avstemming mot kontoen, i et regneark eller en app."
+      },
+      {
+        "question": "Hva er kundereskontro?",
+        "answer": "En oversikt over kundene dine med ubetalte beløp og når de forfaller."
+      },
+      {
+        "question": "Hvor lenge skal fakturaer oppbevares?",
+        "answer": "Salgsdokumenter oppbevares i fem år etter regnskapsårets slutt."
+      },
+      {
+        "question": "Kan jeg slette en feil faktura?",
+        "answer": "Nei. Du retter den med en kreditnota, så nummerserien blir hel."
+      }
+    ],
+    "templates": [
+      "faktura-privatundervisning",
+      "faktura-vaskehjelp",
+      "faktura-arbeid-og-materialer"
+    ],
+    "tools": ["/nb/verktoy/beregn-forfallsdato", "/nb/verktoy/fakturanummer-generator"],
+    "related": [
+      {
+        "slug": "betalingsfrist-faktura",
+        "name": "Betalingsfrist på fakturaen"
+      },
+      {
+        "slug": "sende-faktura",
+        "name": "Sende en faktura"
+      }
+    ],
+    "links": [
+      {
+        "title": "Lag faktura gratis",
+        "href": "/nb/lag-faktura"
+      },
+      {
+        "title": "Lag en kreditnota",
+        "href": "/nb/lage-kreditnota"
+      }
+    ]
+  }
+]

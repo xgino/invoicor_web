@@ -1,0 +1,1191 @@
+[
+  {
+    "slug": "comment-faire-une-facture",
+    "translation_of": "how-to-write-an-invoice",
+    "title": "Comment faire une facture : étapes et exemple | Invoicor",
+    "meta_description": "Comment faire une facture conforme en France : les mentions obligatoires dans l'ordre, un exemple chiffré et les erreurs à éviter.",
+    "h1": "Comment faire une facture",
+    "subtitle": "Ce qui doit figurer sur chaque facture, dans l'ordre où vos clients l'attendent, avec un exemple à reprendre.",
+    "answer": "En haut, votre identité et votre SIREN, puis celle du client, la date et un numéro unique. Ensuite, le détail des prestations avec quantité et prix unitaire HT, le taux et le montant de TVA, et le total TTC. Terminez par la date d'échéance, les pénalités de retard et, pour un client professionnel, l'indemnité de 40 €. En franchise en base, ajoutez « TVA non applicable, article 293 B du CGI ».",
+    "sections": [
+      {
+        "id": "mentions",
+        "heading": "Ce qui doit figurer sur chaque facture",
+        "paragraphs": [
+          "La facture sert à vous faire payer, mais c'est aussi une pièce comptable : votre client professionnel s'en sert pour déduire la TVA, et l'administration la contrôle. Le Code de commerce et le Code général des impôts listent donc ses mentions obligatoires. Chaque mention manquante ou inexacte peut coûter 15 € d'amende, dans la limite d'un quart du montant de la facture."
+        ],
+        "points": [
+          {
+            "title": "Votre identité et votre SIREN",
+            "text": "Nom et adresse ; en entreprise individuelle, la mention « EI » ou « Entrepreneur individuel » après votre nom ; en société, la forme juridique et le capital."
+          },
+          {
+            "title": "L'identité du client",
+            "text": "Son nom ou sa dénomination et son adresse, et son numéro de TVA s'il est professionnel."
+          },
+          {
+            "title": "La date et un numéro unique",
+            "text": "Une séquence chronologique et continue, sans trou ni doublon."
+          },
+          {
+            "title": "La date de la vente ou de la prestation",
+            "text": "Quand vous avez livré ou terminé le travail."
+          },
+          {
+            "title": "Le détail et les totaux",
+            "text": "Désignation, quantité, prix unitaire HT, taux de TVA, puis les totaux HT, TVA et TTC."
+          },
+          {
+            "title": "L'échéance et les conditions de retard",
+            "text": "La date de paiement, l'escompte (ou « néant »), le taux des pénalités et l'indemnité forfaitaire de 40 € entre professionnels."
+          }
+        ]
+      },
+      {
+        "id": "etapes",
+        "heading": "Étape par étape",
+        "paragraphs": [
+          "Commencez par l'en-tête : votre logo si vous en avez un, vos coordonnées et votre SIREN, puis celles du client. Placez le mot « Facture », le numéro et la date bien en vue.",
+          "Viennent ensuite les lignes. Décrivez chaque prestation comme le client la reconnaîtra : « Remplacement du mitigeur de cuisine, cartouche comprise » plutôt que « Travaux de plomberie ». Indiquez la quantité et le prix unitaire HT, même pour un forfait (1 × 450,00 €).",
+          "Puis les totaux : total HT, remise éventuelle, TVA au bon taux (20 %, 10 %, 5,5 % ou 2,1 %) et total TTC. Relisez le calcul : une erreur de total est le plus sûr moyen d'être payé en retard.",
+          "Terminez par l'échéance, vos coordonnées bancaires (IBAN), les mentions sur les pénalités et un mot de remerciement. Enregistrez la facture en PDF et envoyez-la dès que le travail est fait : le Code de commerce demande de la délivrer dès la réalisation de la vente ou de la prestation."
+        ],
+        "points": []
+      },
+      {
+        "id": "cas-particuliers",
+        "heading": "Franchise en base, particuliers et facture électronique",
+        "paragraphs": [
+          "En franchise en base de TVA, vous ne facturez pas de TVA et vous écrivez « TVA non applicable, article 293 B du CGI ». Pour un client particulier, la facture n'est obligatoire que pour une prestation de services d'au moins 25 € TTC, ou s'il la demande ; elle reste conseillée dans tous les cas.",
+          "Depuis le 1er septembre 2026, toutes les entreprises doivent pouvoir recevoir des factures électroniques. Une PME ou une micro-entreprise peut encore envoyer des factures PDF à ses clients professionnels jusqu'au 31 août 2027 ; à partir du 1er septembre 2027, elle doit les émettre en facture électronique via une plateforme agréée. Un PDF envoyé par e-mail n'est pas une facture électronique au sens de la réforme. Pour vos clients particuliers et étrangers, le PDF reste possible."
+        ],
+        "points": []
+      },
+      {
+        "id": "outils",
+        "heading": "Trois façons de faire une facture",
+        "paragraphs": [
+          "Vous pouvez faire une facture dans Word ou Excel, avec un générateur gratuit en ligne ou avec une application de facturation. Un tableur suffit pour une facture, mais la numérotation à la main et les copies de l'ancienne facture finissent par créer des erreurs."
+        ],
+        "points": [],
+        "table": [
+          ["Méthode", "Pour qui", "Attention"],
+          ["Word ou Excel", "Quelques factures par an", "Numéros et calculs à la main"],
+          ["Générateur gratuit", "Factures occasionnelles", "Archiver chaque PDF soi-même"],
+          [
+            "Application de facturation",
+            "Factures régulières",
+            "Un abonnement au-delà de l'offre gratuite"
+          ]
+        ]
+      }
+    ],
+    "example": {
+      "title": "Un exemple",
+      "intro": "Un petit dépannage de plomberie, facturé le jour même.",
+      "body": "FACTURE N° 2026-042\nDate : 30/11/2026 · Prestation réalisée le 30/11/2026\nÉchéance : 14/12/2026\n\nDe : Martin Plomberie, Camille Martin EI, 14 rue des Lilas, 69003 Lyon · SIREN 812 345 678 · TVA FR12 812345678\nÀ : Julie Bernard, 22 avenue Jean Jaurès, 69007 Lyon\n\nRemplacement du mitigeur de cuisine, cartouche comprise   1 × 185,00 € = 185,00 €\nDéplacement et première heure                        1 × 75,00 €  = 75,00 €\nMain-d'œuvre supplémentaire                         0,5 × 60,00 €  = 30,00 €\n\nTotal HT 290,00 € · TVA 10 % 29,00 € · Total TTC 319,00 €\n\nPaiement par virement avant le 14/12/2026, IBAN FR76 3000 6000 0112 3456 7890 189. Escompte pour paiement anticipé : néant. Merci de votre confiance !"
+    },
+    "mistakes": [
+      {
+        "title": "Pas de date d'échéance",
+        "text": "Sans date, la facture passe sous la pile. Écrivez la date exacte, pas seulement « 30 jours »."
+      },
+      {
+        "title": "Modifier une facture déjà émise",
+        "text": "Une facture émise ne se modifie pas : on la corrige par une facture d'avoir, puis une nouvelle facture."
+      },
+      {
+        "title": "Oublier la mention 293 B",
+        "text": "En franchise en base, une facture sans TVA et sans la mention paraît fausse, et vous expose à un redressement."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Peut-on faire une facture à la main ?",
+        "answer": "Oui, une facture manuscrite est valable si toutes les mentions obligatoires y figurent. Entre entreprises, la facture électronique devient toutefois obligatoire pour les PME au 1er septembre 2027."
+      },
+      {
+        "question": "Quand faut-il faire la facture ?",
+        "answer": "Dès la réalisation de la vente ou de la prestation. Une facture récapitulative par mois est admise pour des ventes répétées au même client."
+      },
+      {
+        "question": "Comment numéroter mes factures ?",
+        "answer": "Avec une séquence chronologique et continue, par exemple 2026-001, 2026-002. Plusieurs séries sont possibles si chacune reste continue."
+      },
+      {
+        "question": "Que faire si je me trompe ?",
+        "answer": "Émettez une facture d'avoir qui annule ou corrige la première, puis une nouvelle facture si besoin. Ne supprimez jamais une facture émise."
+      }
+    ],
+    "templates": [
+      "facture-prestation-de-services",
+      "facture-freelance",
+      "facture-acompte",
+      "facture-plombier"
+    ],
+    "tools": ["/fr/outils/calcul-tva", "/fr/outils/generateur-numero-facture"],
+    "related": [
+      {
+        "slug": "qu-est-ce-qu-une-facture",
+        "name": "Qu'est-ce qu'une facture ?"
+      },
+      {
+        "slug": "envoyer-une-facture",
+        "name": "Envoyer une facture"
+      }
+    ],
+    "links": [
+      {
+        "title": "Créer une facture gratuitement",
+        "href": "/fr/creer-une-facture"
+      },
+      {
+        "title": "Les mentions obligatoires sur une facture",
+        "href": "/fr/mentions-obligatoires-facture"
+      },
+      {
+        "title": "Faire une facture d'avoir",
+        "href": "/fr/facture-d-avoir"
+      }
+    ]
+  },
+  {
+    "slug": "qu-est-ce-qu-une-facture",
+    "translation_of": "what-is-an-invoice",
+    "title": "Qu'est-ce qu'une facture ? Définition et types | Invoicor",
+    "meta_description": "Qu'est-ce qu'une facture, qui doit en émettre et quand, en quoi elle diffère du devis, du reçu et du bon de livraison, et les différents types de factures.",
+    "h1": "Qu'est-ce qu'une facture ?",
+    "subtitle": "À quoi sert une facture, quand vous devez en émettre une et ce qui la distingue du devis, du reçu et du bon de livraison.",
+    "answer": "Une facture est le document par lequel vous demandez le paiement d'une vente ou d'une prestation : qui vend, à qui, quoi, quand et à quel prix. Pour un client professionnel, c'est aussi la pièce qui lui permet de déduire la TVA. C'est pourquoi la loi fixe ses mentions obligatoires et les cas où elle est obligatoire.",
+    "sections": [
+      {
+        "id": "role",
+        "heading": "À quoi sert une facture",
+        "paragraphs": [
+          "Une facture remplit trois rôles à la fois. Elle demande le paiement et en fixe le montant et l'échéance. Elle est votre pièce comptable, que vous conservez dix ans. Et pour un client assujetti à la TVA, elle justifie la TVA qu'il déduit.",
+          "Une facture ne prouve pas que vous avez été payé : elle constate une créance. La preuve du paiement, c'est le virement reçu, ou un reçu, ou la mention « acquittée » sur la facture."
+        ],
+        "points": []
+      },
+      {
+        "id": "qui-quand",
+        "heading": "Qui émet une facture, et quand",
+        "paragraphs": [
+          "Entre professionnels, la facture est obligatoire quel que soit le montant, et elle doit être délivrée dès la réalisation de la vente ou de la prestation.",
+          "Pour un client particulier, elle est obligatoire pour une prestation de services d'au moins 25 € TTC, et sinon si le client la demande. Pour une vente de marchandises à un particulier, un ticket de caisse suffit le plus souvent, sauf demande du client."
+        ],
+        "points": []
+      },
+      {
+        "id": "differences",
+        "heading": "Facture, devis, reçu et bon de livraison",
+        "paragraphs": [
+          "Ces documents se ressemblent, mais ils n'interviennent pas au même moment."
+        ],
+        "points": [],
+        "table": [
+          ["Document", "Quand", "À quoi il sert"],
+          ["Devis", "Avant la commande", "Proposer un prix ; signé, il vaut contrat"],
+          ["Bon de livraison", "À la livraison", "Constater ce qui a été livré"],
+          ["Facture", "Après la vente ou la prestation", "Demander le paiement, justifier la TVA"],
+          ["Reçu", "Après le paiement", "Prouver que la somme a été versée"]
+        ]
+      },
+      {
+        "id": "types",
+        "heading": "Les différents types de factures",
+        "paragraphs": [
+          "Au-delà de la facture classique, plusieurs variantes répondent à des situations précises :"
+        ],
+        "points": [
+          {
+            "title": "Facture d'acompte",
+            "text": "Pour une somme versée avant la prestation ; la TVA est due dès l'encaissement de l'acompte."
+          },
+          {
+            "title": "Facture de situation et facture de solde",
+            "text": "Pour un chantier facturé par étapes ; la facture de solde déduit ce qui a déjà été payé."
+          },
+          {
+            "title": "Facture d'avoir",
+            "text": "Pour annuler ou corriger une facture émise."
+          },
+          {
+            "title": "Facture proforma",
+            "text": "Un document d'information avant la vente ; ce n'est pas une facture."
+          },
+          {
+            "title": "Facture électronique",
+            "text": "Un fichier structuré transmis via une plateforme agréée, obligatoire entre entreprises selon le calendrier de la réforme."
+          }
+        ]
+      }
+    ],
+    "example": {
+      "title": "Une facture en une phrase",
+      "intro": "Ce que disent ensemble ses principales mentions.",
+      "body": "« Camille Martin EI (SIREN 812 345 678) a remplacé un mitigeur chez Julie Bernard le 30/11/2026 et lui demande, par la facture n° 2026-042 du 30/11/2026, 319,00 € TTC dont 29,00 € de TVA, à payer avant le 14/12/2026. »"
+    },
+    "mistakes": [
+      {
+        "title": "Envoyer le devis comme facture",
+        "text": "Un devis propose un prix, il ne demande pas de paiement. Après la prestation, émettez une vraie facture avec son propre numéro."
+      },
+      {
+        "title": "Confondre proforma et facture",
+        "text": "Une proforma n'a pas de valeur comptable. La facture définitive doit suivre, avec un numéro de votre série de factures."
+      },
+      {
+        "title": "Oublier des mentions",
+        "text": "Un client professionnel a besoin de toutes les mentions pour déduire la TVA ; une facture incomplète retarde le paiement."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "La facture est-elle obligatoire ?",
+        "answer": "Entre professionnels, toujours. Pour un particulier, dès 25 € TTC pour une prestation de services, et sinon sur demande."
+      },
+      {
+        "question": "Une facture est-elle un document juridique ?",
+        "answer": "Oui. Elle constate la vente et peut servir de preuve en cas de litige ; c'est aussi une pièce comptable et fiscale."
+      },
+      {
+        "question": "Un PDF est-il une facture électronique ?",
+        "answer": "Non. Au sens de la réforme, une facture électronique est un fichier structuré transmis via une plateforme agréée."
+      },
+      {
+        "question": "Combien de temps conserver ses factures ?",
+        "answer": "Dix ans, pour les factures émises comme pour les factures reçues."
+      }
+    ],
+    "templates": ["facture-acompte", "facture-situation", "facture-solde", "facture-vente"],
+    "tools": ["/fr/outils/calcul-tva"],
+    "related": [
+      {
+        "slug": "comment-faire-une-facture",
+        "name": "Comment faire une facture"
+      },
+      {
+        "slug": "facture-ou-recu",
+        "name": "Facture ou reçu : la différence"
+      },
+      {
+        "slug": "devis-ou-facture",
+        "name": "Devis ou facture : la différence"
+      }
+    ],
+    "links": [
+      {
+        "title": "Créer une facture gratuitement",
+        "href": "/fr/creer-une-facture"
+      },
+      {
+        "title": "Les mentions obligatoires sur une facture",
+        "href": "/fr/mentions-obligatoires-facture"
+      },
+      {
+        "title": "Facture proforma",
+        "href": "/fr/facture-proforma"
+      },
+      {
+        "title": "Faire une facture d'avoir",
+        "href": "/fr/facture-d-avoir"
+      }
+    ]
+  },
+  {
+    "slug": "facture-ou-recu",
+    "translation_of": "invoice-vs-receipt",
+    "title": "Facture ou reçu : quelle différence ? | Invoicor",
+    "meta_description": "Facture ou reçu ? La facture demande le paiement, le reçu prouve qu'il a eu lieu. Quand utiliser l'un ou l'autre et ce que doit dire un reçu.",
+    "h1": "Facture ou reçu : la différence",
+    "subtitle": "Quand envoyer une facture, quand remettre un reçu, quand une facture acquittée suffit et ce qui doit figurer sur un reçu.",
+    "answer": "La facture vient avant le paiement : elle le demande. Le reçu vient après : il prouve que la somme a été versée. Quand le client paie sur-le-champ, un seul document peut faire les deux : une facture portant la mention « Acquittée le … », avec le mode de paiement.",
+    "sections": [
+      {
+        "id": "comparaison",
+        "heading": "Facture et reçu côte à côte",
+        "paragraphs": [
+          "Les deux documents nomment le vendeur, le client, la prestation et le montant. Ils diffèrent par le moment et le but."
+        ],
+        "points": [],
+        "table": [
+          ["", "Facture", "Reçu"],
+          ["Moment", "Avant le paiement", "Après le paiement"],
+          ["But", "Demander le paiement", "Prouver le paiement"],
+          ["Échéance", "Oui", "Non"],
+          [
+            "Pour déduire la TVA",
+            "Oui, avec toutes les mentions",
+            "Non, sauf s'il porte toutes les mentions d'une facture"
+          ]
+        ]
+      },
+      {
+        "id": "deroulement",
+        "heading": "Où chacun se place dans une vente",
+        "paragraphs": [
+          "Si vous travaillez sur facture, vous envoyez la facture après la prestation, avec une échéance. Le client paie par virement, et votre relevé bancaire prouve l'encaissement ; un reçu séparé est rarement utile.",
+          "Si le client paie tout de suite, en espèces ou par carte, les deux arrivent en même temps. Vous remettez alors une facture marquée « acquittée », ou un reçu."
+        ],
+        "points": []
+      },
+      {
+        "id": "facture-acquittee",
+        "heading": "Quand une facture acquittée suffit",
+        "paragraphs": [
+          "Une facture portant « Acquittée le 30/11/2026, en espèces » est à la fois facture et preuve de paiement. Pour un client professionnel, c'est souvent la meilleure solution : il a les mentions nécessaires pour déduire la TVA et voit que rien n'est dû.",
+          "Pour un particulier qui achète un service, une note est obligatoire dès 25 € TTC, une fois le service rendu et avant le paiement. Un reçu en plus reste utile pour un paiement en espèces."
+        ],
+        "points": []
+      },
+      {
+        "id": "contenu",
+        "heading": "Ce qui doit figurer sur un reçu",
+        "paragraphs": [
+          "Aucun texte n'impose de mentions précises pour un reçu, mais un bon reçu indique :"
+        ],
+        "points": [
+          {
+            "title": "Qui a payé et qui a reçu",
+            "text": "Les noms, et l'adresse de celui qui encaisse."
+          },
+          {
+            "title": "Le montant",
+            "text": "En chiffres, et en lettres pour éviter toute modification."
+          },
+          {
+            "title": "Pour quoi",
+            "text": "Le numéro de facture ou la prestation."
+          },
+          {
+            "title": "La date, le mode de paiement et une signature",
+            "text": "La signature compte surtout pour un reçu papier remis en main propre."
+          }
+        ]
+      }
+    ],
+    "example": {
+      "title": "Un reçu pour une facture",
+      "intro": "La cliente règle la facture en espèces.",
+      "body": "REÇU\n\nReçu de Julie Bernard, 22 avenue Jean Jaurès, 69007 Lyon, la somme de 319,00 € (trois cent dix-neuf euros) en espèces, en règlement de la facture n° 2026-042 du 30/11/2026.\n\nLyon, le 02/12/2026\nMartin Plomberie, Camille Martin EI, 14 rue des Lilas, 69003 Lyon\n\n(Signature)"
+    },
+    "mistakes": [
+      {
+        "title": "Un reçu sans objet",
+        "text": "« Reçu 200 € » sans numéro de facture ni prestation ne prouve pas grand-chose. Dites pour quoi le paiement a été fait."
+      },
+      {
+        "title": "Un reçu à la place de la facture pour un professionnel",
+        "text": "Un client professionnel a besoin d'une facture complète pour déduire la TVA ; un simple reçu ne la remplace pas."
+      },
+      {
+        "title": "Prouver deux fois le même paiement",
+        "text": "Si la facture est déjà marquée acquittée, un reçu en plus est inutile."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Un reçu est-il une facture ?",
+        "answer": "Non. Il prouve un paiement ; il ne vaut facture que s'il porte toutes les mentions obligatoires d'une facture."
+      },
+      {
+        "question": "Dois-je remettre un reçu ?",
+        "answer": "Aucun texte ne l'impose en général, mais il est utile, surtout en espèces. Pour un service à un particulier, c'est la note dès 25 € TTC qui est obligatoire."
+      },
+      {
+        "question": "Une facture peut-elle servir de reçu ?",
+        "answer": "Oui, avec la mention « acquittée », la date et le mode de paiement."
+      },
+      {
+        "question": "Un reçu doit-il avoir un numéro ?",
+        "answer": "Ce n'est pas obligatoire, mais un numéro aide à le retrouver et à le rapprocher de la facture."
+      }
+    ],
+    "templates": ["facture-prestation-de-services", "facture-vente", "facture-sans-tva"],
+    "tools": ["/fr/outils/calcul-tva"],
+    "related": [
+      {
+        "slug": "qu-est-ce-qu-une-facture",
+        "name": "Qu'est-ce qu'une facture ?"
+      },
+      {
+        "slug": "devis-ou-facture",
+        "name": "Devis ou facture : la différence"
+      }
+    ],
+    "links": [
+      {
+        "title": "Créer un reçu gratuitement",
+        "href": "/fr/creer-un-recu"
+      },
+      {
+        "title": "Créer une facture gratuitement",
+        "href": "/fr/creer-une-facture"
+      }
+    ]
+  },
+  {
+    "slug": "devis-ou-facture",
+    "translation_of": "quote-vs-invoice",
+    "title": "Devis ou facture : quelle différence ? | Invoicor",
+    "meta_description": "Devis et facture comparés : quand l'un ou l'autre, la valeur d'un devis signé, quand le devis est obligatoire et comment le devis devient une facture.",
+    "h1": "Devis ou facture : la différence",
+    "subtitle": "Devis et facture comparés : ce qui engage, quand le devis est obligatoire et comment un devis accepté devient une facture.",
+    "answer": "Le devis vient avant la commande : il propose un prix et, une fois signé avec « Bon pour accord », il vaut contrat. La facture vient après la vente ou la prestation : elle demande le paiement, avec un numéro de votre série de factures et toutes les mentions obligatoires.",
+    "sections": [
+      {
+        "id": "comparaison",
+        "heading": "Devis et facture côte à côte",
+        "paragraphs": [
+          "Les deux documents portent sur le même travail, mais à deux moments différents."
+        ],
+        "points": [],
+        "table": [
+          ["", "Devis", "Facture"],
+          ["Quand", "Avant la commande", "Après la vente ou la prestation"],
+          ["Prix", "Proposé, ferme une fois signé", "Définitif"],
+          ["But", "Obtenir l'accord du client", "Demander le paiement"],
+          ["Numérotation", "Libre", "Séquence chronologique continue"],
+          ["Pièce comptable", "Non", "Oui"]
+        ]
+      },
+      {
+        "id": "engagement",
+        "heading": "Ce qui engage",
+        "paragraphs": [
+          "Tant qu'il n'est pas signé, le devis reste une offre, valable jusqu'à la date indiquée. Une fois signé par le client, en général avec « Bon pour accord » ou « Bon pour travaux », il vaut contrat et fixe le prix : vous ne pouvez plus l'augmenter sans son accord.",
+          "Pour un travail supplémentaire, faites signer un devis complémentaire ou un avenant avant de le réaliser. Il apparaîtra ensuite comme une ligne à part sur la facture."
+        ],
+        "points": []
+      },
+      {
+        "id": "obligatoire",
+        "heading": "Quand le devis est obligatoire",
+        "paragraphs": [
+          "Le devis n'est pas obligatoire partout. Il l'est pour les travaux de dépannage, de réparation et d'entretien chez un particulier, dès le premier euro, comme le rappellent service-public.fr et la DGCCRF. D'autres métiers ont leurs propres règles (déménagement, services à la personne).",
+          "Un devis doit alors indiquer le détail des prestations, les prix HT et TTC avec le taux de TVA, sa durée de validité et s'il est gratuit ou payant."
+        ],
+        "points": []
+      },
+      {
+        "id": "du-devis-a-la-facture",
+        "heading": "Du devis à la facture",
+        "paragraphs": [
+          "Une fois le devis signé et le travail fait, vous émettez la facture : reprenez les lignes du devis, ajoutez les travaux complémentaires acceptés et faites référence au devis (« selon devis n° D-2026-017 du 03/11/2026 »).",
+          "La facture reçoit un numéro de votre série de factures, la date de la prestation, la TVA et l'échéance. Pour un chantier, vous pouvez demander un acompte à la signature, puis facturer par situations et terminer par une facture de solde."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "Du devis à la facture",
+      "intro": "Un peintre facture un chantier accepté.",
+      "body": "Devis D-2026-017 du 03/11/2026 : peinture du séjour, 42 m², 1 050,00 € HT, valable jusqu'au 30/11/2026, signé « Bon pour accord » le 05/11/2026.\n\nFacture 2026-061 du 24/11/2026, travaux réalisés du 17 au 21/11/2026, selon devis D-2026-017 :\nPeinture du séjour, 42 m²                     1 050,00 €\nLaquage de deux encadrements (avenant du 18/11)   120,00 €\nTotal HT 1 170,00 € · TVA 10 % 117,00 € · Total TTC 1 287,00 €\nÉchéance : 08/12/2026."
+    },
+    "mistakes": [
+      {
+        "title": "Un devis sans durée de validité",
+        "text": "Sans date, on ne sait pas combien de temps le prix tient. Indiquez « valable jusqu'au … »."
+      },
+      {
+        "title": "Le numéro du devis comme numéro de facture",
+        "text": "Devis et factures ont leurs propres numéros. La facture suit votre série continue de factures."
+      },
+      {
+        "title": "Facturer plus que le devis sans accord",
+        "text": "Un devis signé fixe le prix. Faites accepter tout supplément par écrit avant de le réaliser."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Un devis signé engage-t-il ?",
+        "answer": "Oui : signé par le client, il vaut contrat et fixe le prix. Non signé, c'est une offre valable jusqu'à la date indiquée."
+      },
+      {
+        "question": "Le devis est-il obligatoire ?",
+        "answer": "Pas toujours. Il l'est notamment pour un dépannage, une réparation ou un entretien chez un particulier, dès le premier euro."
+      },
+      {
+        "question": "Peut-on facturer un devis ?",
+        "answer": "Oui, s'il est payant et que le client en est informé avant de le demander."
+      },
+      {
+        "question": "La facture peut-elle différer du devis ?",
+        "answer": "Seulement pour des travaux supplémentaires acceptés par le client, qui figurent alors sur des lignes à part."
+      }
+    ],
+    "templates": ["facture-acompte", "facture-situation", "facture-solde", "facture-travaux"],
+    "tools": ["/fr/outils/calcul-acompte"],
+    "related": [
+      {
+        "slug": "qu-est-ce-qu-une-facture",
+        "name": "Qu'est-ce qu'une facture ?"
+      },
+      {
+        "slug": "comment-faire-une-facture",
+        "name": "Comment faire une facture"
+      }
+    ],
+    "links": [
+      {
+        "title": "Faire un devis gratuitement",
+        "href": "/fr/faire-un-devis"
+      },
+      {
+        "title": "Créer une facture gratuitement",
+        "href": "/fr/creer-une-facture"
+      },
+      {
+        "title": "Bon d'intervention",
+        "href": "/fr/bon-d-intervention"
+      }
+    ]
+  },
+  {
+    "slug": "paiement-a-30-jours",
+    "translation_of": "net-30",
+    "title": "Paiement à 30 jours : signification et règles | Invoicor",
+    "meta_description": "Ce que veut dire « paiement à 30 jours », d'où part le délai, comment l'écrire sur la facture, le « fin de mois », l'escompte et les pénalités de retard.",
+    "h1": "Paiement à 30 jours : ce que cela veut dire",
+    "subtitle": "Ce que signifie « paiement à 30 jours », d'où part le délai, comment l'écrire sur la facture et ce qui se passe en cas de retard.",
+    "answer": "« Paiement à 30 jours » veut dire que le client a 30 jours pour régler la facture. Entre professionnels, sans autre accord, c'est aussi le délai légal : 30 jours après la réception de la marchandise ou l'exécution de la prestation. Pour éviter toute discussion, écrivez sur la facture la date d'échéance exacte.",
+    "sections": [
+      {
+        "id": "conditions",
+        "heading": "Les conditions de paiement courantes",
+        "paragraphs": [
+          "Les conditions de paiement se négocient, dans les limites de la loi entre professionnels."
+        ],
+        "points": [],
+        "table": [
+          ["Formulation", "Ce qu'elle veut dire"],
+          ["Paiement à réception", "Payable dès réception de la facture"],
+          ["Paiement à 15 jours", "Courant pour les particuliers et les petits montants"],
+          ["Paiement à 30 jours", "Le délai le plus courant entre professionnels"],
+          ["45 jours fin de mois", "L'un des deux plafonds négociables entre professionnels"],
+          ["60 jours date de facture", "L'autre plafond négociable entre professionnels"]
+        ]
+      },
+      {
+        "id": "point-de-depart",
+        "heading": "D'où partent les 30 jours",
+        "paragraphs": [
+          "Le Code de commerce (article L441-10) fixe le délai à 30 jours après la réception des marchandises ou l'exécution de la prestation, sauf accord des parties. Quand vous convenez d'un délai, le plus simple est de le compter depuis la date de facture et d'écrire l'échéance : « À régler avant le 30/12/2026 » plutôt que « 30 jours ». Le calculateur de date d'échéance compte pour vous.",
+          "« 30 jours fin de mois » se comprend de deux façons selon les usages : la fin du mois puis 30 jours, ou 30 jours puis la fin du mois. Là encore, une date sur la facture évite le désaccord."
+        ],
+        "points": []
+      },
+      {
+        "id": "choisir",
+        "heading": "Choisir son délai",
+        "paragraphs": [
+          "Un délai court améliore votre trésorerie, un délai long rassure les gros clients. Pour un particulier, aucun délai légal ne s'applique : le paiement est dû à la prestation, sauf si vous lui accordez un délai, souvent 8 à 15 jours. Entre professionnels, 30 jours est la norme, et le délai convenu ne peut pas dépasser 60 jours après la date de facture ou 45 jours fin de mois.",
+          "Pour être payé plus vite, proposez un escompte pour paiement anticipé, ou demandez un acompte à la commande sur les gros montants. Sans escompte, la facture doit le dire : « Escompte pour paiement anticipé : néant »."
+        ],
+        "points": []
+      },
+      {
+        "id": "retard",
+        "heading": "Si le client paie en retard",
+        "paragraphs": [
+          "Entre professionnels, les pénalités de retard courent dès le lendemain de l'échéance, sans rappel. Leur taux, écrit sur la facture, ne peut pas être inférieur à trois fois le taux d'intérêt légal ; à défaut, c'est le taux de la BCE majoré de 10 points. S'y ajoute une indemnité forfaitaire de 40 € pour frais de recouvrement, due une fois par facture.",
+          "Le non-respect des délais entre professionnels est aussi contrôlé par la DGCCRF, qui peut infliger une amende administrative au client qui paie trop tard."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "Ce qu'on écrit sur la facture",
+      "intro": "Une facture du 30/11/2026 à un client professionnel.",
+      "body": "Date de facture : 30/11/2026\nÉchéance : 30/12/2026 (paiement à 30 jours)\nEscompte de 2 % pour paiement avant le 10/12/2026 (1 166,20 € au lieu de 1 190,00 €).\nEn cas de retard, pénalités au taux de la BCE majoré de 10 points et indemnité forfaitaire de 40 € pour frais de recouvrement."
+    },
+    "mistakes": [
+      {
+        "title": "« 30 jours » sans date",
+        "text": "On ne sait pas d'où part le délai. Écrivez la date d'échéance."
+      },
+      {
+        "title": "Oublier les mentions de retard",
+        "text": "Le taux des pénalités et l'indemnité de 40 € font partie des mentions obligatoires entre professionnels."
+      },
+      {
+        "title": "Accepter 90 jours",
+        "text": "Entre professionnels, un délai au-delà de 60 jours date de facture ou de 45 jours fin de mois n'est pas permis."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Que veut dire paiement à 30 jours ?",
+        "answer": "Que le client a 30 jours pour payer. Écrivez la date d'échéance sur la facture."
+      },
+      {
+        "question": "Le délai part-il de la date de facture ?",
+        "answer": "Le délai légal part de la livraison ou de la prestation ; un délai convenu se compte souvent depuis la date de facture. Une date écrite tranche la question."
+      },
+      {
+        "question": "Quel est le délai maximum entre professionnels ?",
+        "answer": "60 jours après la date de facture, ou 45 jours fin de mois, si les parties en conviennent."
+      },
+      {
+        "question": "Puis-je demander des pénalités de retard ?",
+        "answer": "Oui, entre professionnels elles sont dues sans rappel, avec l'indemnité de 40 €, à condition de figurer sur la facture."
+      }
+    ],
+    "templates": ["facture-prestation-de-services", "facture-recurrente", "facture-consultant"],
+    "tools": ["/fr/outils/calcul-date-echeance", "/fr/outils/calcul-escompte"],
+    "related": [
+      {
+        "slug": "comment-faire-une-facture",
+        "name": "Comment faire une facture"
+      },
+      {
+        "slug": "suivi-des-factures",
+        "name": "Suivre ses factures clients"
+      }
+    ],
+    "links": [
+      {
+        "title": "Les mentions obligatoires sur une facture",
+        "href": "/fr/mentions-obligatoires-facture"
+      },
+      {
+        "title": "Créer une facture gratuitement",
+        "href": "/fr/creer-une-facture"
+      }
+    ]
+  },
+  {
+    "slug": "envoyer-une-facture",
+    "translation_of": "how-to-send-an-invoice",
+    "title": "Envoyer une facture : par e-mail, courrier ou en ligne | Invoicor",
+    "meta_description": "Comment envoyer une facture : en PDF par e-mail, par courrier ou en facture électronique. Un modèle d'e-mail, le bon moment et le calendrier de la réforme.",
+    "h1": "Envoyer une facture",
+    "subtitle": "Par e-mail, par courrier ou en facture électronique : quel canal choisir, que mettre dans l'e-mail et ce qui change pour vos clients professionnels.",
+    "answer": "La plupart des factures partent en PDF par e-mail, avec un objet clair et un message court. Pour vos clients particuliers et étrangers, cela ne change pas. Une PME ou une micro-entreprise peut encore envoyer des factures PDF à ses clients professionnels jusqu'au 31 août 2027 ; à partir du 1er septembre 2027, elle doit les émettre en facture électronique via une plateforme agréée.",
+    "sections": [
+      {
+        "id": "canaux",
+        "heading": "Les canaux possibles",
+        "paragraphs": ["Le bon canal dépend du client et du calendrier de la réforme."],
+        "points": [],
+        "table": [
+          ["Canal", "Pour qui", "À savoir"],
+          [
+            "PDF par e-mail",
+            "Particuliers, clients étrangers, professionnels jusqu'au 31/08/2027",
+            "Avec l'accord, même tacite, du client professionnel"
+          ],
+          ["Courrier", "Clients sans e-mail", "Possible tant que le PDF l'est"],
+          [
+            "Facture électronique",
+            "Clients professionnels en France",
+            "Via une plateforme agréée, obligatoire pour les PME au 01/09/2027"
+          ],
+          [
+            "Portail du client",
+            "Grandes entreprises, secteur public",
+            "Selon les consignes du client"
+          ]
+        ]
+      },
+      {
+        "id": "email",
+        "heading": "Ce que doit contenir l'e-mail",
+        "paragraphs": [
+          "Le message est court et permet de traiter la facture sans revenir vers vous :"
+        ],
+        "points": [
+          {
+            "title": "Un objet avec le numéro",
+            "text": "« Facture 2026-042 – Martin Plomberie »."
+          },
+          {
+            "title": "Le montant et l'échéance",
+            "text": "Rappelés dans le texte, pour qu'on les voie sans ouvrir la pièce jointe."
+          },
+          {
+            "title": "La facture en PDF",
+            "text": "Avec un nom de fichier clair, par exemple Facture-2026-042.pdf."
+          },
+          {
+            "title": "La bonne adresse",
+            "text": "Chez un professionnel, souvent l'adresse de la comptabilité plutôt que celle de votre interlocuteur."
+          }
+        ]
+      },
+      {
+        "id": "moment",
+        "heading": "Quand envoyer la facture",
+        "paragraphs": [
+          "Le jour où le travail est terminé : la prestation est fraîche dans l'esprit du client et le délai de paiement part plus tôt. Le Code de commerce demande d'ailleurs de délivrer la facture dès la réalisation de la vente ou de la prestation. Pour une prestation continue, une date fixe aide, par exemple chaque fin de mois."
+        ],
+        "points": []
+      },
+      {
+        "id": "facture-electronique",
+        "heading": "Quand le PDF ne suffira plus",
+        "paragraphs": [
+          "Depuis le 1er septembre 2026, toutes les entreprises assujetties à la TVA, micro-entrepreneurs compris, doivent pouvoir recevoir des factures électroniques via une plateforme agréée. Les grandes entreprises et les ETI doivent aussi les émettre ; les PME et micro-entreprises, à partir du 1er septembre 2027.",
+          "Invoicor crée des factures PDF et ne se connecte pas à une plateforme agréée. Pour vos clients particuliers et étrangers, le PDF reste possible ; pour vos clients professionnels en France, il vous faudra une solution de facture électronique au plus tard le 1er septembre 2027."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "Un e-mail d'envoi",
+      "intro": "À un nouveau client professionnel.",
+      "body": "Objet : Facture 2026-042 – Martin Plomberie\n\nBonjour Madame Bernard,\n\nVeuillez trouver ci-joint notre facture n° 2026-042 d'un montant de 319,00 € TTC pour le remplacement du mitigeur le 30/11/2026. Merci de la régler avant le 14/12/2026 par virement sur le compte indiqué.\n\nJe reste à votre disposition au 04 78 12 34 56.\n\nBien cordialement,\nCamille Martin"
+    },
+    "mistakes": [
+      {
+        "title": "La mauvaise adresse",
+        "text": "Votre interlocuteur ne paie pas forcément lui-même. Demandez l'adresse de la comptabilité."
+      },
+      {
+        "title": "Un fichier Word",
+        "text": "Un document Word s'affiche différemment et se modifie. Envoyez toujours un PDF."
+      },
+      {
+        "title": "Oublier le calendrier",
+        "text": "À partir du 1er septembre 2027, le PDF ne suffira plus pour vos clients professionnels en France. Préparez-vous avant."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Peut-on envoyer une facture par e-mail ?",
+        "answer": "Oui, en PDF, à un particulier ou à un client étranger. À un client professionnel en France, jusqu'au 31 août 2027 pour une PME ou une micro-entreprise."
+      },
+      {
+        "question": "Un PDF est-il une facture électronique ?",
+        "answer": "Non. La facture électronique est un fichier structuré transmis via une plateforme agréée."
+      },
+      {
+        "question": "Dois-je pouvoir recevoir des factures électroniques ?",
+        "answer": "Oui, depuis le 1er septembre 2026, toute entreprise assujettie à la TVA, y compris en franchise."
+      },
+      {
+        "question": "Peut-on envoyer une facture par WhatsApp ?",
+        "answer": "À un particulier, rien ne l'interdit si le PDF est complet. Gardez une copie dans vos archives."
+      }
+    ],
+    "templates": ["facture-prestation-de-services", "facture-acompte", "facture-solde"],
+    "tools": ["/fr/outils/calcul-date-echeance"],
+    "related": [
+      {
+        "slug": "comment-faire-une-facture",
+        "name": "Comment faire une facture"
+      },
+      {
+        "slug": "suivi-des-factures",
+        "name": "Suivre ses factures clients"
+      }
+    ],
+    "links": [
+      {
+        "title": "Créer une facture gratuitement",
+        "href": "/fr/creer-une-facture"
+      },
+      {
+        "title": "Les mentions obligatoires sur une facture",
+        "href": "/fr/mentions-obligatoires-facture"
+      }
+    ]
+  },
+  {
+    "slug": "facturer-en-freelance",
+    "translation_of": "how-to-invoice-as-a-freelancer",
+    "title": "Facturer en freelance : le guide pratique | Invoicor",
+    "meta_description": "Facturer en freelance : SIRET et mention EI, franchise en base ou TVA, TJM ou forfait, clients dans l'Union européenne et mentions pour être payé à temps.",
+    "h1": "Facturer en freelance",
+    "subtitle": "Ce qu'il faut régler avant la première facture, ce qui doit y figurer et comment être payé à temps.",
+    "answer": "En freelance, vous facturez comme toute entreprise : votre SIREN, la mention « EI » si vous êtes en entreprise individuelle, un numéro continu, la prestation, sa date et la TVA, ou la mention 293 B en franchise. Convenez du tarif, du mode de facturation et du délai de paiement avant de commencer, et écrivez l'échéance sur chaque facture.",
+    "sections": [
+      {
+        "id": "avant",
+        "heading": "Avant de commencer",
+        "paragraphs": [
+          "Il vous faut d'abord un SIREN, attribué à la création de votre activité sur le guichet unique. La plupart des freelances démarrent en micro-entreprise, en franchise en base de TVA : en 2026, jusqu'à 37 500 € de recettes pour les prestations de services (seuil majoré 41 250 €). Au-delà, vous facturez la TVA.",
+          "Si vous travaillez pour des clients d'autres pays de l'Union européenne, demandez un numéro de TVA intracommunautaire à votre service des impôts, même en franchise : il doit figurer sur vos factures à ces clients."
+        ],
+        "points": []
+      },
+      {
+        "id": "client",
+        "heading": "Ce qu'il faut demander au client",
+        "paragraphs": ["Demandez-le au début de la mission, pas au moment de facturer :"],
+        "points": [
+          {
+            "title": "La raison sociale et l'adresse exactes",
+            "text": "Telles qu'elles figurent dans sa comptabilité."
+          },
+          {
+            "title": "Un numéro de bon de commande",
+            "text": "Beaucoup d'entreprises ne paient qu'avec ce numéro sur la facture, et il fait alors partie des mentions obligatoires."
+          },
+          {
+            "title": "L'adresse e-mail de facturation",
+            "text": "Souvent celle du service comptable."
+          },
+          {
+            "title": "Son numéro de TVA",
+            "text": "Pour un client professionnel, et indispensable pour l'autoliquidation d'un client européen."
+          }
+        ]
+      },
+      {
+        "id": "facturation",
+        "heading": "TJM, forfait ou régie",
+        "paragraphs": ["La façon de facturer détermine l'allure de la facture."],
+        "points": [],
+        "table": [
+          ["Mode", "Sur la facture", "Pour quoi"],
+          ["Forfait", "Une ligne avec le périmètre de la mission", "Les missions bien délimitées"],
+          ["TJM (taux journalier)", "Jours × TJM", "Les missions chez le client ou en régie"],
+          ["Taux horaire", "Heures × taux, avec un relevé", "Les tâches ouvertes, le conseil"],
+          ["Forfait mensuel", "Un montant fixe chaque mois", "Le suivi régulier"]
+        ]
+      },
+      {
+        "id": "tva",
+        "heading": "La TVA sur vos factures",
+        "paragraphs": [
+          "En franchise en base, vous écrivez « TVA non applicable, article 293 B du CGI ». Sinon, vous facturez en général 20 %. Pour un client professionnel établi dans un autre pays de l'Union, la prestation de services est en principe taxée chez lui : pas de TVA française, les deux numéros de TVA et la mention « Autoliquidation »."
+        ],
+        "points": []
+      },
+      {
+        "id": "etre-paye",
+        "heading": "Être payé à temps",
+        "paragraphs": [
+          "Facturez le jour où la mission se termine, écrivez une date d'échéance et relancez poliment juste après. Sur une longue mission, un acompte ou une facturation mensuelle protège votre trésorerie. Entre professionnels, les pénalités de retard et l'indemnité de 40 € sont dues sans rappel, à condition de figurer sur la facture."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "Une facture de freelance",
+      "intro": "Une rédactrice en micro-entreprise, en franchise en base, facture un forfait et des heures en plus.",
+      "body": "Facture 2026-031 · Date : 30/11/2026 · Prestation du 03/11 au 27/11/2026\nVotre bon de commande : BC-4500-1187\nLéa Dubois EI · SIREN 912 345 678\n\nTextes du site pour le lancement, forfait selon devis D-2026-012   1 800,00 €\nTour de corrections supplémentaire, 3 h × 60,00 €                  180,00 €\n\nTotal : 1 980,00 €\nTVA non applicable, article 293 B du CGI.\nÉchéance : 30/12/2026, par virement. Escompte pour paiement anticipé : néant.\nPénalités de retard : taux BCE + 10 points ; indemnité forfaitaire de recouvrement : 40 €."
+    },
+    "mistakes": [
+      {
+        "title": "Oublier « EI »",
+        "text": "En entreprise individuelle, la mention « EI » ou « Entrepreneur individuel » doit suivre votre nom sur vos factures."
+      },
+      {
+        "title": "Cacher un supplément dans le forfait",
+        "text": "Ne gonflez pas le forfait : ajoutez le travail supplémentaire sur une ligne à part, accepté par le client."
+      },
+      {
+        "title": "Facturer en fin de trimestre",
+        "text": "Plus vous attendez pour facturer, plus vous attendez votre argent."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Faut-il un SIRET pour facturer en freelance ?",
+        "answer": "Oui, votre SIREN figure sur chaque facture ; il est attribué à la création de votre activité."
+      },
+      {
+        "question": "Dois-je facturer la TVA ?",
+        "answer": "Pas en franchise en base : jusqu'à 37 500 € de recettes de services en 2026 (seuil majoré 41 250 €). Vous écrivez alors la mention 293 B."
+      },
+      {
+        "question": "Comment facturer un client d'un autre pays de l'Union ?",
+        "answer": "En général sans TVA française, avec les deux numéros de TVA et la mention « Autoliquidation »."
+      },
+      {
+        "question": "TJM ou forfait ?",
+        "answer": "Le forfait pour une mission bien définie, le TJM pour une mission en régie. Les deux peuvent se combiner sur une facture."
+      }
+    ],
+    "templates": [
+      "facture-freelance",
+      "facture-consultant",
+      "facture-graphiste",
+      "facture-sans-tva"
+    ],
+    "tools": ["/fr/outils/calcul-taux-horaire", "/fr/outils/calcul-heures"],
+    "related": [
+      {
+        "slug": "comment-faire-une-facture",
+        "name": "Comment faire une facture"
+      },
+      {
+        "slug": "paiement-a-30-jours",
+        "name": "Paiement à 30 jours : ce que cela veut dire"
+      }
+    ],
+    "links": [
+      {
+        "title": "Créer une facture gratuitement",
+        "href": "/fr/creer-une-facture"
+      },
+      {
+        "title": "Facture en autoliquidation pour un client européen",
+        "href": "/fr/facture-autoliquidation"
+      }
+    ]
+  },
+  {
+    "slug": "faire-une-facture-sur-iphone",
+    "translation_of": "how-to-make-an-invoice-on-iphone",
+    "title": "Faire une facture sur iPhone : 3 méthodes | Invoicor",
+    "meta_description": "Faire une facture sur iPhone : avec un modèle Numbers, un générateur gratuit dans Safari ou une application de facturation. Ce qui convient à chacun.",
+    "h1": "Faire une facture sur iPhone",
+    "subtitle": "Trois façons de faire une facture sur iPhone, ce que chacune permet et ce qu'il faut préparer avant.",
+    "answer": "Sur iPhone, vous pouvez faire une facture avec un modèle dans Numbers, avec un générateur gratuit dans le navigateur ou avec une application de facturation. Pour une facture de temps en temps, le générateur suffit ; si vous facturez souvent, une application fait gagner du temps, parce qu'elle garde vos clients, vos prestations et votre numérotation.",
+    "sections": [
+      {
+        "id": "numbers",
+        "heading": "Méthode 1 : un modèle Numbers",
+        "paragraphs": [
+          "Numbers, l'application d'Apple, propose des modèles de facture. Vous saisissez vos informations, modifiez les lignes et exportez un PDF. C'est gratuit, mais les totaux, la TVA et les numéros restent à votre charge, et sur un petit écran c'est fastidieux."
+        ],
+        "points": []
+      },
+      {
+        "id": "generateur",
+        "heading": "Méthode 2 : un générateur gratuit dans Safari",
+        "paragraphs": [
+          "Un générateur en ligne comme celui d'Invoicor fonctionne dans le navigateur : vous remplissez un formulaire, la facture calcule les totaux et la TVA et produit un PDF. Sans inscription, idéal pour une facture occasionnelle. Pensez à archiver chaque PDF : le générateur ne garde pas d'historique."
+        ],
+        "points": []
+      },
+      {
+        "id": "application",
+        "heading": "Méthode 3 : une application de facturation",
+        "paragraphs": [
+          "Une application garde vos clients, vos prestations et votre numérotation : la facture suivante est prête en une minute. Invoicor indique aussi quelles factures sont payées, en attente ou en retard, et envoie le PDF par e-mail ou par message. Elle est gratuite jusqu'à un certain nombre de factures."
+        ],
+        "points": []
+      },
+      {
+        "id": "comparaison",
+        "heading": "Quelle méthode choisir",
+        "paragraphs": ["Le choix dépend surtout de la fréquence à laquelle vous facturez."],
+        "points": [],
+        "table": [
+          ["Méthode", "Pour qui", "Limite"],
+          ["Numbers", "Ceux qui utilisent déjà Numbers", "Totaux et numéros à la main"],
+          [
+            "Générateur dans Safari",
+            "Les factures occasionnelles",
+            "Pas d'historique ni de fichier clients"
+          ],
+          [
+            "Application de facturation",
+            "Les factures régulières",
+            "Payante au-delà d'un certain volume"
+          ]
+        ]
+      },
+      {
+        "id": "preparer",
+        "heading": "Ce qu'il faut préparer",
+        "paragraphs": [
+          "Quelle que soit la méthode, saisissez une fois vos informations : nom avec « EI » le cas échéant, adresse, SIREN, numéro de TVA, IBAN, votre logo et votre série de numéros, par exemple 2026-001. Vérifiez le taux de TVA ou la mention 293 B si vous êtes en franchise. Pour vos clients professionnels en France, le PDF ne suffira plus au 1er septembre 2027 pour une PME : il faudra une facture électronique, qu'Invoicor ne produit pas."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "Une facture entre deux rendez-vous",
+      "intro": "Une entreprise de nettoyage facture juste après l'intervention.",
+      "body": "1. Choisir le client dans la liste : Syndic Lumière SAS.\n2. Toucher les prestations enregistrées : « Entretien des parties communes, mensuel » 1 × 180,00 €, « Nettoyage des vitres du hall » 1 × 26,00 €.\n3. L'application calcule : 206,00 € HT, 41,20 € de TVA à 20 %, 247,20 € TTC, numéro 2026-118, échéance à 30 jours.\n4. Envoyer le PDF à l'adresse de facturation : statut « en attente »."
+    },
+    "mistakes": [
+      {
+        "title": "Numéroter à la main",
+        "text": "En déplacement, on oublie vite le dernier numéro utilisé. Une application suit la séquence pour vous."
+      },
+      {
+        "title": "Ne pas garder de copie",
+        "text": "Les factures faites avec un générateur sont à archiver vous-même ; elles se conservent dix ans."
+      },
+      {
+        "title": "Ressaisir ses informations à chaque fois",
+        "text": "Une faute dans l'IBAN ou le SIREN coûte du temps. Enregistrez-les une fois."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Peut-on faire une facture gratuitement sur iPhone ?",
+        "answer": "Oui, avec Numbers ou un générateur gratuit dans le navigateur. Beaucoup d'applications ont aussi une offre gratuite."
+      },
+      {
+        "question": "Une facture faite sur iPhone est-elle valable ?",
+        "answer": "Oui, si toutes les mentions obligatoires y figurent. L'appareil n'a aucune importance."
+      },
+      {
+        "question": "Peut-on envoyer la facture depuis l'iPhone ?",
+        "answer": "Oui, en PDF par e-mail ou par message. Pour un client professionnel en France, le PDF est possible jusqu'au 31 août 2027 pour une PME."
+      },
+      {
+        "question": "Faut-il un compte pour Invoicor ?",
+        "answer": "Pas pour le générateur dans le navigateur. L'application enregistre vos données dans un compte pour ne rien perdre."
+      }
+    ],
+    "templates": ["facture-freelance", "facture-plombier", "facture-nettoyage"],
+    "tools": ["/fr/outils/calcul-tva"],
+    "related": [
+      {
+        "slug": "comment-faire-une-facture",
+        "name": "Comment faire une facture"
+      },
+      {
+        "slug": "envoyer-une-facture",
+        "name": "Envoyer une facture"
+      }
+    ],
+    "links": [
+      {
+        "title": "Créer une facture gratuitement",
+        "href": "/fr/creer-une-facture"
+      }
+    ]
+  },
+  {
+    "slug": "suivi-des-factures",
+    "translation_of": "how-to-track-invoices",
+    "title": "Suivi des factures clients : la méthode simple | Invoicor",
+    "meta_description": "Suivre ses factures clients : les statuts utiles, trois façons de tenir le suivi, une routine de dix minutes par semaine et la conservation.",
+    "h1": "Suivre ses factures clients",
+    "subtitle": "Savoir quelles factures sont payées, en attente ou en retard : les statuts utiles, les outils et une routine simple.",
+    "answer": "Donnez un statut à chaque facture : brouillon, envoyée, payée ou en retard. Une fois par semaine, rapprochez les factures en attente de votre compte bancaire et relancez tout de suite celles qui sont en retard. Avec une numérotation continue et dix ans de conservation, vous êtes aussi en règle avec l'administration.",
+    "sections": [
+      {
+        "id": "statuts",
+        "heading": "Les statuts qui comptent",
+        "paragraphs": ["Quatre statuts suffisent presque toujours :"],
+        "points": [
+          {
+            "title": "Brouillon",
+            "text": "Pas encore envoyée au client."
+          },
+          {
+            "title": "Envoyée",
+            "text": "Chez le client, le délai de paiement court."
+          },
+          {
+            "title": "Payée",
+            "text": "L'argent est sur le compte, avec la date."
+          },
+          {
+            "title": "En retard",
+            "text": "Échéance passée sans paiement : c'est le moment de relancer."
+          }
+        ]
+      },
+      {
+        "id": "outils",
+        "heading": "Trois façons de tenir le suivi",
+        "paragraphs": ["La bonne méthode dépend du nombre de factures que vous émettez."],
+        "points": [],
+        "table": [
+          ["Méthode", "Pour qui", "Limite"],
+          [
+            "Tableau Excel ou Numbers",
+            "Quelques factures par mois",
+            "Statuts à mettre à jour à la main, pas d'alerte"
+          ],
+          [
+            "Application de facturation",
+            "Les factures régulières",
+            "Payante au-delà d'un certain volume"
+          ],
+          [
+            "Logiciel de comptabilité",
+            "Avec rapprochement bancaire et expert-comptable",
+            "Plus long à mettre en place"
+          ]
+        ]
+      },
+      {
+        "id": "routine",
+        "heading": "Une routine de dix minutes par semaine",
+        "paragraphs": [
+          "Choisissez un moment fixe, par exemple le vendredi matin. Rapprochez les virements reçus de vos factures en attente et marquez celles qui sont payées. Pour chaque facture en retard, envoyez une relance courtoise avec le numéro, le montant et la date d'échéance.",
+          "Notez les paiements partiels avec leur montant et leur date, pour que le solde reste clair. Et facturez chaque travail dès qu'il est terminé, pour que rien ne reste en suspens."
+        ],
+        "points": []
+      },
+      {
+        "id": "numerotation-conservation",
+        "heading": "Numérotation et conservation",
+        "paragraphs": [
+          "Vos factures suivent une séquence chronologique et continue, sans trou ni doublon. Une facture erronée ne se supprime pas : vous l'annulez ou la corrigez par une facture d'avoir. Les factures émises se conservent dix ans."
+        ],
+        "points": []
+      },
+      {
+        "id": "mauvais-payeurs",
+        "heading": "Repérer les mauvais payeurs",
+        "paragraphs": [
+          "Avec le temps, votre suivi montre qui paie toujours en retard. Pour ces clients, raccourcissez le délai, demandez un acompte à la commande ou proposez un escompte pour paiement rapide. Entre professionnels, les pénalités de retard et l'indemnité de 40 € sont dues dès le lendemain de l'échéance."
+        ],
+        "points": []
+      }
+    ],
+    "example": {
+      "title": "Un suivi simple",
+      "intro": "Les factures en cours d'une petite entreprise au 30/11/2026.",
+      "body": "N°        Client                 Montant TTC   Échéance     Statut\n2026-112  Syndic Lumière SAS       247,20 €   13/11/2026   en retard (17 jours)\n2026-115  Bernard, Julie           319,00 €   07/12/2026   envoyée\n2026-117  Café du Nord SARL      1 190,00 €   30/12/2026   envoyée\n2026-110  Agence Rivoli            595,00 €   20/11/2026   payée le 18/11/2026"
+    },
+    "mistakes": [
+      {
+        "title": "Regarder seulement sa boîte mail",
+        "text": "Un e-mail envoyé ne dit rien du paiement. Rapprochez avec le relevé bancaire."
+      },
+      {
+        "title": "Attendre pour relancer",
+        "text": "Plus une facture reste impayée, moins elle a de chances d'être payée. Relancez juste après l'échéance."
+      },
+      {
+        "title": "Supprimer une facture",
+        "text": "Une facture erronée s'annule par un avoir ; la supprimer crée un trou dans la numérotation."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Comment suivre ses factures clients ?",
+        "answer": "Avec un statut par facture et un rapprochement bancaire chaque semaine, dans un tableau ou une application."
+      },
+      {
+        "question": "Combien de temps conserver ses factures ?",
+        "answer": "Dix ans, pour les factures émises comme reçues."
+      },
+      {
+        "question": "Quand une facture est-elle en retard ?",
+        "answer": "Dès le lendemain de la date d'échéance sans paiement."
+      },
+      {
+        "question": "Peut-on supprimer une facture erronée ?",
+        "answer": "Non. On l'annule ou on la corrige par une facture d'avoir, pour garder une numérotation continue."
+      }
+    ],
+    "templates": ["facture-recurrente", "facture-prestation-de-services", "facture-solde"],
+    "tools": ["/fr/outils/calcul-date-echeance", "/fr/outils/generateur-numero-facture"],
+    "related": [
+      {
+        "slug": "paiement-a-30-jours",
+        "name": "Paiement à 30 jours : ce que cela veut dire"
+      },
+      {
+        "slug": "envoyer-une-facture",
+        "name": "Envoyer une facture"
+      }
+    ],
+    "links": [
+      {
+        "title": "Créer une facture gratuitement",
+        "href": "/fr/creer-une-facture"
+      },
+      {
+        "title": "Faire une facture d'avoir",
+        "href": "/fr/facture-d-avoir"
+      }
+    ]
+  }
+]

@@ -30,13 +30,13 @@ export const en = {
     meta: {
       title: "Free Invoicing Tools: Generator & Calculators | Invoicor",
       description:
-        "Free tools for freelancers and small businesses: an online invoice generator, a VAT calculator, an hours calculator and an hourly rate calculator.",
+        "Free tools for small businesses: an invoice generator, VAT, hours and rate calculators, due dates, discounts, deposits, payment fees and payment QR codes.",
     },
     crumb: "Free tools",
     eyebrow: "Free · no signup · nothing to install",
     title: "Free tools for getting paid",
     subtitle:
-      "Make an invoice, get the VAT right, add up your hours and set a rate that pays your bills. Everything runs in your browser.",
+      "Make an invoice, get the VAT right, price the job, set the terms and check the payment details. Everything runs in your browser.",
     closing: {
       title: "All of it, on your iPhone.",
       gradient: "{n} invoices free.",

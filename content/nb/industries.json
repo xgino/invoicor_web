@@ -1,1 +1,280 @@
-[]
+[
+  {
+    "slug": "fakturaprogram-handverker",
+    "translation_of": "tradespeople",
+    "industry": "Håndverkere",
+    "icon": "Wrench",
+    "color": "orange",
+    "title": "Fakturaprogram for håndverkere: faktura på jobben | Invoicor",
+    "meta_description": "Fakturaprogram for rørleggere, elektrikere, snekkere og malere: oppmøte, timer og deler på egne linjer til privatkunder, PDF fra iPhone før du drar.",
+    "badge_text": "Rørleggere, elektrikere, snekkere og malere",
+    "h1": "Fakturaprogrammet for håndverkere: fakturaen ferdig før du har pakket bilen",
+    "subtitle": "Jobben tar en time, men fakturaen blir ofte liggende til helgen. Med Invoicor lager håndverkere fakturaen på iPhone hos kunden, med oppmøte, timer og deler på hver sin linje, slik håndverkertjenesteloven gir forbrukeren rett til. Laget for håndverkere som jobber for privatkunder: Invoicor lager PDF-fakturaer, ikke tilbud, timeføring, EHF eller regnskap.",
+    "stats_label": "Håndverkere i korte trekk",
+    "industry_stats": [
+      {
+        "label": "Mva",
+        "value": "25 % på arbeid og deler"
+      },
+      {
+        "label": "Forbruker",
+        "value": "Spesifisert regning, ingen fakturagebyr"
+      },
+      {
+        "label": "EHF",
+        "value": "Ikke til privatkunder, påkrevd mot ELMA-registrerte fra 2027"
+      }
+    ],
+    "industry_mistakes_title": "Feil håndverkere gjør på fakturaen",
+    "industry_mistake_1_title": "Fakturagebyr til forbrukere.",
+    "industry_mistake_1_text": "Håndverkertjenesteloven § 36 sier at du ikke kan kreve eget vederlag for bestilling, ordre eller fakturering fra en forbruker. Oppmøte og kjøring er reell tid og kan faktureres, men avtal prisen når kunden bestiller.",
+    "industry_mistake_2_title": "Prisoverslaget sprekker uten varsel.",
+    "industry_mistake_2_text": "Et prisoverslag kan ikke overskrides vesentlig, og i alle fall ikke med mer enn 15 % (§ 32), med mindre noe annet er uttrykkelig avtalt. Varsle kunden før jobben vokser, og fakturer tilleggsarbeidet på egen linje med dato.",
+    "industry_mistake_3_title": "Faktura før jobben er gjort.",
+    "industry_mistake_3_text": "En faktura med mva skal som hovedregel ikke utstedes før leveringen. Trenger du forskudd til materialer, be om det med en proformafaktura, og fakturer når jobben er levert.",
+    "features_title": "Slik fakturerer håndverkere med Invoicor",
+    "feature_1_title": "Timepris, oppmøte og deler lagret",
+    "feature_1_text": "Lagre timepris, oppmøte og kjøring, hastetillegg og de vanligste delene som produkter. Hos kunden velger du linjene og skriver antall; Invoicor regner sum, rabatt, mva og totalt.",
+    "feature_2_title": "Arbeid og materialer hver for seg",
+    "feature_2_text": "Forbrukeren kan kreve arbeid, materialer og andre kostnader spesifisert hver for seg. Med en linje per del og en linje for timene er det allerede gjort. Dato og adresse for jobben skriver du i merknadene.",
+    "feature_3_title": "Betalt før du drar",
+    "feature_3_text": "Skriv kontonummeret ditt eller lim inn din egen betalingslenke på fakturaen; den står på PDF-en. Invoicor står ikke mellom deg og pengene. Betalte fakturaer markerer du som «Paid».",
+    "expert_tip_title": "Tips fra en håndverker: bilde av den gamle delen",
+    "expert_tip_text": "Ta et bilde av den lekke stoppekranen eller det brente stikket før du kaster det, og send det i samme e-post som fakturaen. Kunden ser hvorfor delen koster det den gjør, og forsikringsselskapet har dokumentasjonen hvis det ble vannskade.",
+    "real_scenario_title": "Ny stoppekran og kjøkkenbatteri i Bergen",
+    "real_scenario_text": "En huseier i Bergen ringer om en stoppekran som ikke stenger og et kjøkkenbatteri som drypper. Etter to og en halv time er begge skiftet. Før du drar, åpner du Invoicor: oppmøte og kjøring 690,00 kr, arbeid 2,5 timer à 850,00 kr (2 125,00 kr) og stoppekran og kjøkkenbatteri 1 480,00 kr. Sum 4 295,00 kr, mva 25 % 1 073,75 kr, totalt 5 368,75 kr. I merknadene: dato, adresse og forfallsdato om 14 dager. Huseieren betaler i nettbanken mens du bærer verktøyet ut.",
+    "line_items_title": "Vanlige linjer på en håndverkerfaktura",
+    "common_line_items": [
+      {
+        "name": "Oppmøte og kjøring",
+        "desc": "Avtalt ved bestilling.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Arbeid",
+        "desc": "Timer og timepris.",
+        "type": "Per time"
+      },
+      {
+        "name": "Hastetillegg",
+        "desc": "Kveld, helg, helligdag.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Feilsøking",
+        "desc": "Varighet og årsak.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Deler",
+        "desc": "Merke og modell.",
+        "type": "Per stykk"
+      },
+      {
+        "name": "Tilleggsarbeid",
+        "desc": "Avtalt underveis, med dato.",
+        "type": "Per time"
+      },
+      {
+        "name": "Småmateriell",
+        "desc": "Pakninger, skruer, fugemasse.",
+        "type": "Materialer"
+      }
+    ],
+    "industry_glossary_title": "Ord for håndverkere",
+    "industry_glossary": [
+      {
+        "term": "Prisoverslag",
+        "definition": "Et anslag over prisen; overfor forbrukere kan det ikke overskrides med mer enn 15 %."
+      },
+      {
+        "term": "Spesifisert regning",
+        "definition": "Forbrukeren kan kreve arbeid, materialer og andre kostnader oppført hver for seg."
+      },
+      {
+        "term": "Proformafaktura",
+        "definition": "Et dokument som ber om forskudd før leveringen, uten å være selve fakturaen."
+      },
+      {
+        "term": "ELMA",
+        "definition": "Registeret over mottakere av e-faktura; selger du til virksomheter som er registrert der, må du sende EHF fra 2027."
+      },
+      {
+        "term": "Purregebyr",
+        "definition": "Gebyret du kan kreve tidligst 14 dager etter forfall, 38 kr i 2026."
+      }
+    ],
+    "tax_or_compliance_title": "Mva, forbrukerregler og EHF for håndverkere",
+    "tax_or_compliance_text": "Arbeid for huseiere har 25 % mva, både timer og deler, og Invoicor bruker én mva-sats per faktura. Norge har ingen skattefradrag for håndverkertjenester i hjemmet, så fakturaen har ingen fradragslinje. Er avgiftspliktig omsetning over 50 000 kroner i løpet av tolv måneder, må du være registrert i Merverdiavgiftsregisteret og skrive MVA etter organisasjonsnummeret. Overfor forbrukere gjelder håndverkertjenesteloven: uten avtalt pris betaler kunden en vanlig eller rimelig pris, et prisoverslag kan ikke overskrides med mer enn 15 %, og du kan ikke kreve fakturagebyr (§ 32 og § 36). Betaler kunden for sent, løper forsinkelsesrente fra forfallsdatoen, 12,25 % i året fra 1. juli 2026 (satsen fastsettes hvert halvår). En purring kan tidligst sendes 14 dager etter forfall, med et purregebyr etter inkassoforskriften (38 kr i 2026). Fra 1. januar 2027 må bokføringspliktige som hovedregel sende e-faktura (EHF eller Peppol BIS) når de selger til andre bokføringspliktige som er registrert i ELMA, og en PDF oppfyller ikke det kravet. PDF er fortsatt lov til privatkunder, kunder i utlandet, kjøpere som ikke er registrert i ELMA og ved kontantsalg, og selgere med omsetning på høyst 50 000 kroner i året er unntatt. Invoicor lager PDF og sender ikke EHF. Fakturaene oppbevarer du i 5 år. Invoicor lager fakturaer, ikke regnskap: mva-melding og årsoppgjør gjør du i et regnskapsprogram eller med en regnskapsfører.",
+    "faq_title": "Spørsmål fra håndverkere",
+    "faqs": [
+      {
+        "question": "Hvem er Invoicor for?",
+        "answer": "For håndverkere og små firmaer som jobber for privatkunder og vil fakturere på stedet. Jobber du mest for byggefirmaer og borettslag som er registrert i ELMA, trenger du et program som sender EHF fra 2027; tilbud, timeføring og regnskap har du i andre systemer."
+      },
+      {
+        "question": "Kan jeg ta betalt for oppmøte?",
+        "answer": "Ja, oppmøte og kjøring er reell tid og kostnad. Gi det en egen linje og si prisen når kunden bestiller. Det du ikke kan kreve av en forbruker, er eget gebyr for bestilling, ordre eller selve faktureringen."
+      },
+      {
+        "question": "Kan jeg lage tilbud i Invoicor?",
+        "answer": "Nei. Invoicor lager bare fakturaer. Skriv tilbudet som du pleier, og vis til det i merknadene på fakturaen («iht. tilbud T-2026-017»), så ser kunden at linjer og priser stemmer."
+      },
+      {
+        "question": "Kan jeg fakturere et borettslag med PDF?",
+        "answer": "Fra 1. januar 2027 ikke hvis borettslaget er registrert i ELMA: da må fakturaen være EHF, og det lager ikke Invoicor. Til privatpersoner er PDF-en fin."
+      },
+      {
+        "question": "Får kunden skattefradrag?",
+        "answer": "Nei. Norge har ingen ordning som den svenske ROT eller det danske håndværkerfradraget, så det er ikke noe fradrag å føre opp. Lov aldri kunden et fradrag."
+      }
+    ],
+    "cta_title": "Din neste håndverkerfaktura fra iPhone.",
+    "related": [
+      {
+        "name": "Enkeltpersonforetak",
+        "slug": "faktura-app-enkeltpersonforetak"
+      }
+    ],
+    "templates": ["faktura-arbeid-og-materialer"]
+  },
+  {
+    "slug": "faktura-app-enkeltpersonforetak",
+    "translation_of": "self-employed",
+    "industry": "Enkeltpersonforetak",
+    "icon": "Briefcase",
+    "color": "blue",
+    "title": "Faktura-app for enkeltpersonforetak (ENK) | Invoicor",
+    "meta_description": "Faktura-app for enkeltpersonforetak: fakturaer med org.nr, fortløpende numre og riktig mva-tekst, også før mva-registrering. PDF fra iPhone.",
+    "badge_text": "For enkeltpersonforetak",
+    "h1": "Faktura-appen for enkeltpersonforetak: bare fakturaene, uten styr",
+    "subtitle": "Med et enkeltpersonforetak ved siden av jobben eller på heltid vil du sende fakturaer, ikke lære deg et helt regnskapssystem. Med Invoicor lager du fakturaen på iPhone, med organisasjonsnummer, forfallsdato og riktig mva-tekst, og sender PDF-en med en gang. Invoicor er en faktura-app, ikke et regnskapsprogram: ingen mva-melding, ingen bankavstemming og ingen EHF.",
+    "stats_label": "Enkeltpersonforetak i korte trekk",
+    "industry_stats": [
+      {
+        "label": "Mva",
+        "value": "Registrering over 50 000 kr på tolv måneder"
+      },
+      {
+        "label": "På fakturaen",
+        "value": "Org.nr, fortløpende nummer, forfallsdato"
+      },
+      {
+        "label": "Oppbevaring",
+        "value": "5 år"
+      }
+    ],
+    "industry_mistakes_title": "Feil på fakturaer fra enkeltpersonforetak",
+    "industry_mistake_1_title": "MVA etter org.nr uten registrering.",
+    "industry_mistake_1_text": "Skriv bare MVA etter organisasjonsnummeret når du faktisk er registrert i Merverdiavgiftsregisteret. Før du passerer 50 000 kroner i avgiftspliktig omsetning på tolv måneder, beregner du ikke mva og skriver ikke MVA.",
+    "industry_mistake_2_title": "Ingen forfallsdato.",
+    "industry_mistake_2_text": "Uten dato havner fakturaen nederst i bunken. Skriv en dato, ikke bare «14 dager», så vet kunden når den skal betale, og du vet når du kan purre.",
+    "industry_mistake_3_title": "Hull i nummerserien.",
+    "industry_mistake_3_text": "Fakturaer skal nummereres fortløpende, slik at det er lett å se om noe mangler. Numre du finner på der og da, er vanskelige å følge, både for deg og for regnskapsføreren.",
+    "features_title": "Slik fakturerer enkeltpersonforetak med Invoicor",
+    "feature_1_title": "Fortløpende numre av seg selv",
+    "feature_1_text": "Invoicor nummererer fakturaene i rekkefølge, og en sendt faktura låses. Må noe rettes, kopierer du den: kopien får neste nummer, og den gamle markerer du som kansellert.",
+    "feature_2_title": "Kunder og varer lagret",
+    "feature_2_text": "Lagre kunder og det du selger med pris og mva-sats. En faktura er å velge linjer og skrive antall; Invoicor regner sum, rabatt, mva og totalt, eller mva-linjen med 0,00 kr når du ikke er registrert.",
+    "feature_3_title": "Pent fra første faktura",
+    "feature_3_text": "Velg en av 31 maler og legg til logoen din. Send PDF-en på e-post, iMessage eller WhatsApp, og marker fakturaen som «Paid» når pengene har kommet. Tre fakturaer er gratis, uten vannmerke i appen.",
+    "expert_tip_title": "Tips: skriv mva-teksten én gang",
+    "expert_tip_text": "Er du ikke mva-registrert, skriv «Selger er ikke registrert i Merverdiavgiftsregisteret» i merknadene på den første fakturaen. Når du kopierer den, blir teksten med, og du glemmer den aldri.",
+    "real_scenario_title": "Klesreparasjoner fra et ENK",
+    "real_scenario_text": "Du har et enkeltpersonforetak ved siden av jobben og syr og reparerer klær for privatkunder. Omsetningen er under 50 000 kroner, så du er ikke mva-registrert. Når kunden henter tøyet, åpner du Invoicor: legge opp to bukser à 150,00 kr (300,00 kr), sy inn en kjole 650,00 kr og skifte glidelås i en jakke 280,00 kr. Mva 0 %, totalt 1 230,00 kr. I merknadene: «Selger er ikke registrert i Merverdiavgiftsregisteret», kontonummer og forfallsdato om 14 dager.",
+    "line_items_title": "Vanlige linjer på en faktura fra et ENK",
+    "common_line_items": [
+      {
+        "name": "Tjeneste til fast pris",
+        "desc": "Det avtalte resultatet.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Arbeid per time",
+        "desc": "Timer og dato.",
+        "type": "Per time"
+      },
+      {
+        "name": "Varer",
+        "desc": "Antall og stykkpris.",
+        "type": "Per stykk"
+      },
+      {
+        "name": "Frakt",
+        "desc": "Samme mva-sats som varene.",
+        "type": "Fast pris"
+      },
+      {
+        "name": "Utlegg",
+        "desc": "Betalt på vegne av kunden.",
+        "type": "Utlegg"
+      },
+      {
+        "name": "Materialer",
+        "desc": "Det du har kjøpt inn til jobben.",
+        "type": "Materialer"
+      },
+      {
+        "name": "Rabatt",
+        "desc": "Prosent eller fast beløp.",
+        "type": "Rabatt"
+      }
+    ],
+    "industry_glossary_title": "Ord for enkeltpersonforetak",
+    "industry_glossary": [
+      {
+        "term": "Organisasjonsnummer",
+        "definition": "Foretakets nummer i Enhetsregisteret; det står på hver faktura."
+      },
+      {
+        "term": "Merverdiavgiftsregisteret",
+        "definition": "Registeret du må stå i når avgiftspliktig omsetning passerer 50 000 kroner på tolv måneder."
+      },
+      {
+        "term": "Salgsdokument",
+        "definition": "Bokføringsforskriftens ord for fakturaen og kravene til hva den skal inneholde."
+      },
+      {
+        "term": "Proformafaktura",
+        "definition": "Et dokument som ber om forskudd før leveringen."
+      },
+      {
+        "term": "ELMA",
+        "definition": "Registeret over mottakere av e-faktura; fra 2027 må du sende EHF til virksomheter som står der."
+      }
+    ],
+    "tax_or_compliance_title": "Mva, EHF og regnskap for enkeltpersonforetak",
+    "tax_or_compliance_text": "Er avgiftspliktig omsetning over 50 000 kroner i løpet av tolv måneder, må du registrere deg i Merverdiavgiftsregisteret; da er satsen vanligvis 25 %, og Invoicor bruker én sats per faktura. Før det beregner du ikke mva, velger 0 % og skriver at du ikke er registrert. En faktura med mva skal som hovedregel ikke utstedes før leveringen; forskudd ber du om med en proformafaktura. Betaler kunden for sent, løper forsinkelsesrente fra forfallsdatoen, 12,25 % i året fra 1. juli 2026 (satsen fastsettes hvert halvår). En purring kan tidligst sendes 14 dager etter forfall, med et purregebyr etter inkassoforskriften (38 kr i 2026). Fra 1. januar 2027 må bokføringspliktige som hovedregel sende e-faktura (EHF eller Peppol BIS) når de selger til andre bokføringspliktige som er registrert i ELMA, og en PDF oppfyller ikke det kravet. PDF er fortsatt lov til privatkunder, kunder i utlandet, kjøpere som ikke er registrert i ELMA og ved kontantsalg, og selgere med omsetning på høyst 50 000 kroner i året er unntatt. Invoicor lager PDF og sender ikke EHF. Fakturaene oppbevarer du i 5 år. Invoicor lager fakturaer, ikke regnskap: mva-melding og årsoppgjør gjør du i et regnskapsprogram eller med en regnskapsfører.",
+    "faq_title": "Spørsmål om enkeltpersonforetak",
+    "faqs": [
+      {
+        "question": "Hvem er Invoicor for?",
+        "answer": "For deg med enkeltpersonforetak som fakturerer privatkunder, kunder i utlandet eller virksomheter som ikke står i ELMA, og som har regnskapet et annet sted. Selger du mest til norske virksomheter som er registrert i ELMA, trenger du et program som sender EHF fra 2027."
+      },
+      {
+        "question": "Hvordan lager jeg en faktura uten mva?",
+        "answer": "Sett mva-satsen til 0 og skriv «Selger er ikke registrert i Merverdiavgiftsregisteret» i merknadene. PDF-en skriver ut mva-linjen med 0,00 kr, og teksten forklarer hvorfor."
+      },
+      {
+        "question": "Må jeg sende EHF?",
+        "answer": "Fra 1. januar 2027 som hovedregel når du selger til bokføringspliktige som er registrert i ELMA. Har du omsetning på høyst 50 000 kroner i året, er du unntatt. Til privatkunder holder PDF."
+      },
+      {
+        "question": "Hva koster det?",
+        "answer": "Tre fakturaer er gratis, uten abonnement og uten vannmerke i appen. For flere fakturaer finnes abonnement via App Store."
+      },
+      {
+        "question": "Er appen på norsk?",
+        "answer": "Selve appen er på engelsk; fakturaene lager du på norsk eller ett av ti andre språk. Kunder, varer og merknader skriver du på norsk."
+      }
+    ],
+    "cta_title": "Din neste faktura fra iPhone.",
+    "related": [
+      {
+        "name": "Håndverkere",
+        "slug": "fakturaprogram-handverker"
+      }
+    ],
+    "templates": ["faktura-uten-mva"]
+  }
+]
